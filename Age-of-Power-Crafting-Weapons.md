@@ -1,5 +1,7 @@
 # Age of Power — оружие и Bowcraft
 
+[Официальная галерея результатов крафта →](Age-of-Power-Crafting-Weapons-Gallery)
+
 ## Обычное оружие Blacksmithing
 
 Источник: [официальная таблица Weapons](https://aop-online.net/weapons/), обновлена 22.02.2018. Свойства и требования по статам на этой странице не опубликованы.

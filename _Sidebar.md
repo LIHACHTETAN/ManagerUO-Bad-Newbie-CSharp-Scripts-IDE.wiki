@@ -32,6 +32,11 @@
 - [Commands · Команды](Age-of-Power-Console-Commands)
 - [Quests · Квесты](Age-of-Power-Quests)
 - [Crafting · Крафт](Age-of-Power-Crafting)
+  - [Armor gallery · Доспехи](Age-of-Power-Crafting-Armor-Gallery)
+  - [Weapons gallery · Оружие](Age-of-Power-Crafting-Weapons-Gallery)
+  - [Carpentry gallery](Age-of-Power-Crafting-Carpentry-Gallery)
+  - [Tinkering gallery](Age-of-Power-Crafting-Tinkering-Gallery)
+  - [Consumables gallery · Расходники](Age-of-Power-Crafting-Consumables-Gallery)
 - [Resources · Ресурсы](Age-of-Power-Resources)
 
 ### Development · Разработка

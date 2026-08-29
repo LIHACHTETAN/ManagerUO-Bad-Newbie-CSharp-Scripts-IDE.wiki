@@ -12,6 +12,22 @@
 
 Официальные страницы используют несколько написаний `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; в рецептах сохранён вариант конкретного источника. Полные количества: [доспехи](Age-of-Power-Crafting-Armor), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering).
 
+### Вид стандартных ingots
+
+| Iron | Dull Copper | Shadow Iron |
+| --- | --- | --- |
+| ![Iron ingots](images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](images/aop/resources/ingot-shadow-iron.gif) |
+
+| Copper | Bronze | Gold |
+| --- | --- | --- |
+| ![Copper ingots](images/aop/resources/ingot-copper.gif) | ![Bronze ingots](images/aop/resources/ingot-bronze.gif) | ![Gold ingots](images/aop/resources/ingot-gold.gif) |
+
+| Agapite | Verite | Valorite |
+| --- | --- | --- |
+| ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
+
+Эти изображения показывают стандартный внешний вид соответствующих типов ingots. Для уникальных металлов Age of Power похожая картинка другого материала не подставляется.
+
 ## Дерево и boards
 
 | Уровень | Типы |
@@ -22,6 +38,14 @@
 | Дополнительное название Bowcraft | logs «богов» — название сохранено как в официальной таблице |
 
 Каждые boards создаются из соответствующих logs. Точные выходы, skill и мебель находятся в [Carpentry](Age-of-Power-Crafting-Carpentry); луки — в [оружии и Bowcraft](Age-of-Power-Crafting-Weapons).
+
+### Вид базовых древесных материалов
+
+| Plain Log | Boards |
+| --- | --- |
+| ![Plain Log](images/aop/resources/log-plain.gif) | ![Boards](images/aop/resources/boards-standard.gif) |
+
+Для цветных и уникальных пород Age of Power эти базовые изображения не используются как подмена.
 
 ## Кожа, ткань и останки
 
@@ -39,6 +63,14 @@
 | Daemon bones | Daemon Bone Armor |
 | Wyrm bone + Wyrm heart | Wyrm Bone Armor; Wyrm heart также используется в Shrink |
 
+### Вид базовых hides
+
+| Plain Hides |
+| --- |
+| ![Plain Hides](images/aop/resources/leather-plain-hides.gif) |
+
+Это изображение относится только к обычным hides и не обозначает Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare или Wyrm leather.
+
 ## Обычные алхимические реагенты
 
 Источник: [Reagents](https://aop-online.net/reagenty/), обновлён 22.02.2018.
@@ -53,6 +85,21 @@
 | Nightshade | Gardening и Lumberjacking | Poison; stat jewelry |
 | Spider Silk | Skinning spiders | Nightsight |
 | Sulfurous Ash | Mining | Explosion |
+
+### Официальные изображения обычных реагентов
+
+Ниже используются локальные копии изображений с официальной страницы [Reagents](https://aop-online.net/reagenty/). Изображение показывает именно ресурс, указанный в той же строке.
+
+| Изображение | Ресурс |
+| --- | --- |
+| ![Black Pearl](images/aop/resources/reagent-black-pearl.png) | Black Pearl |
+| ![Blood Moss](images/aop/resources/reagent-blood-moss.png) | Blood Moss |
+| ![Garlic](images/aop/resources/reagent-garlic.png) | Garlic |
+| ![Ginseng](images/aop/resources/reagent-ginseng.png) | Ginseng |
+| ![Mandrake Root](images/aop/resources/reagent-mandrake-root.png) | Mandrake Root |
+| ![Nightshade](images/aop/resources/reagent-nightshade.png) | Nightshade |
+| ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
+| ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
 ## Уникальные реагенты
 
@@ -69,6 +116,19 @@
 
 Количество и шанс выпадения этих реагентов официальный источник не публикует.
 
+### Официальные изображения уникальных реагентов
+
+| Изображение | Ресурс |
+| --- | --- |
+| ![Blackmoor](images/aop/resources/reagent-blackmoor.png) | Blackmoor |
+| ![Bloodspawn](images/aop/resources/reagent-bloodspawn.png) | Bloodspawn |
+| ![Eyes of Newt](images/aop/resources/reagent-eyes-of-newt.png) | Eyes of Newt |
+| ![Fertile Dirt](images/aop/resources/reagent-fertile-dirt.png) | Fertile Dirt |
+| ![Serpents Scales](images/aop/resources/reagent-serpents-scales.png) | Serpents Scales |
+| ![Volcanic Ash](images/aop/resources/reagent-volcanic-ash.png) | Volcanic Ash |
+| ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
+| ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
+
 ## Gemstones и Alchemy stones
 
 | Ресурс | Рецепт / применение |
@@ -79,6 +139,16 @@
 | Stone of Justice | Компонент Elven robe |
 | Stone of Valor | Компонент Nightmare robe |
 | Sapphire Stone | Компонент Katana of Spirit |
+
+### Официальные изображения Alchemy stones
+
+Локальные копии взяты с официальной страницы [Alchemy](https://aop-online.net/alchemy/).
+
+| Изображение | Ресурс |
+| --- | --- |
+| ![Stone of Justice](images/aop/resources/stone-of-justice.png) | Stone of Justice |
+| ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
+| ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
 ## Механические компоненты
 
@@ -91,6 +161,27 @@
 | Heating Stand + Empty Vessel | Magic-resist armor elixirs |
 
 Точные рецепты находятся в [Tinkering](Age-of-Power-Crafting-Tinkering).
+
+### Официальные изображения механических компонентов
+
+Локальные копии взяты из соответствующих строк официальной таблицы [Tinkering](https://aop-online.net/tinkering/).
+
+| Изображение | Компонент |
+| --- | --- |
+| ![Gears](images/aop/resources/component-gears.jpg) | Gears |
+| ![Hinge](images/aop/resources/component-hinge.jpg) | Hinge |
+| ![Springs](images/aop/resources/component-springs.jpg) | Springs |
+| ![Iron Crossbow Gears](images/aop/resources/component-iron-crossbow-gears.jpg) | Iron Crossbow Gears |
+| ![Agapite Crossbow Gears](images/aop/resources/component-agapite-crossbow-gears.jpg) | Agapite Crossbow Gears |
+| ![Mythril Crossbow Gears](images/aop/resources/component-mythril-crossbow-gears.jpg) | Mythril Crossbow Gears |
+| ![Iron Wire](images/aop/resources/component-iron-wire.jpg) | Iron Wire |
+| ![Copper Wire](images/aop/resources/component-copper-wire.jpg) | Copper Wire |
+| ![Silver Wire](images/aop/resources/component-silver-wire.jpg) | Silver Wire |
+| ![Gold Wire](images/aop/resources/component-gold-wire.jpg) | Gold Wire |
+| ![Valorite Wire](images/aop/resources/component-valorite-wire.jpg) | Valorite Wire |
+| ![Holy Wire](images/aop/resources/component-holy-wire.jpg) | Holy Wire |
+| ![Heating Stand](images/aop/resources/component-heating-stand.jpg) | Heating Stand |
+| ![Empty Vessel](images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
 
 ## Квестовые и редкие компоненты
 
@@ -110,5 +201,18 @@
 - Для Wyrm leather не опубликованы количества, skill и свойства.
 - Для редких реагентов не опубликованы drop rate и среднее количество.
 - Финальные материалы Arcane weapon после Vanquishing показываются в игре, но не перечислены публично.
+
+## Для каких ресурсов отдельные официальные изображения не опубликованы
+
+В использованных официальных таблицах не найдено отдельного однозначно подписанного изображения для следующих групп. Поэтому Wiki не подставляет похожую картинку другого предмета:
+
+- уникальные металлы Age of Power, для которых выше нет отдельного изображения;
+- цветные и уникальные logs/boards;
+- cut leather, colored leather, Wyrm leather, Wyrm bone и Wyrm heart;
+- исходные gemstones: Emeralds, Rubies и Star Sapphires (изображения итоговых Alchemy stones приведены выше);
+- Bowstring;
+- essence of fireproof, essence of poisonous blood и essence of boiling blood;
+- Green Band;
+- Piano Parts и связанные детали пианино.
 
 См. также: [крафт](Age-of-Power-Crafting), [доспехи](Age-of-Power-Crafting-Armor), [оружие](Age-of-Power-Crafting-Weapons), [Carpentry](Age-of-Power-Crafting-Carpentry), [Tinkering](Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](Age-of-Power-Crafting-Consumables).

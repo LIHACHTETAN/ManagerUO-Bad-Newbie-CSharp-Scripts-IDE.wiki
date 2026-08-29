@@ -2,6 +2,8 @@
 
 > Источник: [официальная таблица Tinkering](https://aop-online.net/tinkering/), обновлена 05.11.2024. Пустой skill в исходной таблице обозначен **«не опубликовано»**.
 
+[Официальная галерея результатов крафта →](Age-of-Power-Crafting-Tinkering-Gallery)
+
 ## Parts и механизмы
 
 | Изделие | Tinkering | Ресурсы |

@@ -1,5 +1,7 @@
 # Age of Power — Tailoring, Alchemy и Cooking
 
+[Официальная галерея результатов крафта →](Age-of-Power-Crafting-Consumables-Gallery)
+
 ## Tailoring — изделия из ткани
 
 Источник: [официальная таблица Tailoring](https://aop-online.net/tailoring-cut-cloth/), обновлена 22.02.2018. Формат в компактных строках: `изделие — Tailoring%; cut cloth`.

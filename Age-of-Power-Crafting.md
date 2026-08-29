@@ -6,11 +6,11 @@
 
 | Профессия / группа | Страница |
 | --- | --- |
-| Blacksmithing, Ring/Chain/Plate, leather, особые доспехи | [Крафт доспехов](Age-of-Power-Crafting-Armor) |
-| Blacksmithing weapons, golden weapons, Bowcraft и Arcane chain | [Оружие и Bowcraft](Age-of-Power-Crafting-Weapons) |
-| Boards, tables, containers, chairs, signs, shields, staves, addons | [Carpentry](Age-of-Power-Crafting-Carpentry) |
-| Parts, keys, jewelry, tools, wires, containers, bone armor, house addons | [Tinkering](Age-of-Power-Crafting-Tinkering) |
-| Tailoring, Alchemy, armor elixirs и Cooking | [Tailoring, Alchemy и Cooking](Age-of-Power-Crafting-Consumables) |
+| Blacksmithing, Ring/Chain/Plate, leather, особые доспехи | [Крафт доспехов](Age-of-Power-Crafting-Armor) · [галерея](Age-of-Power-Crafting-Armor-Gallery) |
+| Blacksmithing weapons, golden weapons, Bowcraft и Arcane chain | [Оружие и Bowcraft](Age-of-Power-Crafting-Weapons) · [галерея](Age-of-Power-Crafting-Weapons-Gallery) |
+| Boards, tables, containers, chairs, signs, shields, staves, addons | [Carpentry](Age-of-Power-Crafting-Carpentry) · [галерея](Age-of-Power-Crafting-Carpentry-Gallery) |
+| Parts, keys, jewelry, tools, wires, containers, bone armor, house addons | [Tinkering](Age-of-Power-Crafting-Tinkering) · [галерея](Age-of-Power-Crafting-Tinkering-Gallery) |
+| Tailoring, Alchemy, armor elixirs и Cooking | [Tailoring, Alchemy и Cooking](Age-of-Power-Crafting-Consumables) · [галерея](Age-of-Power-Crafting-Consumables-Gallery) |
 | Basic/unique reagents и переходы к рецептам | [Ресурсы](Age-of-Power-Resources) |
 
 ## Как читать рецепты
