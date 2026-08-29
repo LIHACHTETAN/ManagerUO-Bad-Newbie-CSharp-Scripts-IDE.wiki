@@ -6,6 +6,11 @@
 
 - [Installation](EU-Installation)
 - [Bad Newbie settings](EU-Bad-Newbie)
+- [Age of Power overview](Age-of-Power)
+- [Server console commands](Age-of-Power-Console-Commands)
+- [Quests](Age-of-Power-Quests)
+- [Crafting](Age-of-Power-Crafting)
+- [Resources](Age-of-Power-Resources)
 - [Yoko Injection Runtime and IDE](EU-Yoko)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual and Inspector](EU-API-Manual)

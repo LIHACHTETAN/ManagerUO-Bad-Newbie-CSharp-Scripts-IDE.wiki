@@ -6,6 +6,11 @@
 
 - [安裝與第一次啟動](ZH-Installation)
 - [Bad Newbie 功能與設定](ZH-Bad-Newbie)
+- [Age of Power 概覽](Age-of-Power)
+- [伺服器主控台指令](Age-of-Power-Console-Commands)
+- [任務](Age-of-Power-Quests)
+- [製作](Age-of-Power-Crafting)
+- [資源](Age-of-Power-Resources)
 - [Yoko Runtime 與 IDE](ZH-Yoko)
 - [AutoLoad、巨集與腳本保存](ZH-AutoLoad)
 - [API Manual 與 Inspector](ZH-API-Manual)
@@ -121,4 +126,4 @@ API 稽核結果：遺漏、未註冊、無效簽章、重複項目與無效範�
 
 使用自動化前請確認遊戲伺服器規則。請勿公開帳號密碼、私人設定檔、日誌或受保護的遊戲資料。
 
-[安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko](ZH-Yoko) · [AutoLoad](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
+[安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Age of Power 概覽](Age-of-Power) · [伺服器主控台指令](Age-of-Power-Console-Commands) · [任務](Age-of-Power-Quests) · [製作](Age-of-Power-Crafting) · [資源](Age-of-Power-Resources) · [Yoko](ZH-Yoko) · [AutoLoad](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)

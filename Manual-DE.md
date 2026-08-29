@@ -6,11 +6,16 @@
 
 1. [Installation und Aktualisierung](DE-Installation)
 2. [Bad-Newbie-Funktionen](DE-Bad-Newbie)
-3. [Yoko Runtime und IDE](DE-Yoko)
-4. [AutoLoad und Makros](DE-AutoLoad)
-5. [API Manual und Inspector](DE-API-Manual)
-6. [Build und Tests](DE-Build-and-Testing)
-7. [Fehlerbehebung](DE-Troubleshooting)
+3. [Age-of-Power-Übersicht](Age-of-Power)
+4. [Server-Konsolenbefehle](Age-of-Power-Console-Commands)
+5. [Quests](Age-of-Power-Quests)
+6. [Handwerk](Age-of-Power-Crafting)
+7. [Ressourcen](Age-of-Power-Resources)
+8. [Yoko Runtime und IDE](DE-Yoko)
+9. [AutoLoad und Makros](DE-AutoLoad)
+10. [API Manual und Inspector](DE-API-Manual)
+11. [Build und Tests](DE-Build-and-Testing)
+12. [Fehlerbehebung](DE-Troubleshooting)
 
 ## Über diese Edition
 
@@ -123,4 +128,4 @@ Prüfen Sie vor der Automatisierung die Regeln Ihres Servers. Veröffentlichen S
 
 ---
 
-[Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko](DE-Yoko) · [AutoLoad](DE-AutoLoad) · [API Manual](DE-API-Manual) · [Build & Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting)
+[Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Age-of-Power-Übersicht](Age-of-Power) · [Server-Konsolenbefehle](Age-of-Power-Console-Commands) · [Quests](Age-of-Power-Quests) · [Handwerk](Age-of-Power-Crafting) · [Ressourcen](Age-of-Power-Resources) · [Yoko](DE-Yoko) · [AutoLoad](DE-AutoLoad) · [API Manual](DE-API-Manual) · [Build & Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting)

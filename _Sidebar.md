@@ -1,39 +1,47 @@
 ## ClassicUO Wiki
 
-- [Главная](Home)
-- [🌐 Languages](Languages)
-- [О проекте](About-the-Project)
-- [Установка](Installation)
-- [Редакции и состав](Editions-and-Package-Layout)
+- [🌐 EU · RU · UA · FR · DE · IT · ES · ZH · JA · KO](Languages)
+- [Home · Главная](Home)
+- [About · О проекте](About-the-Project)
+- [Installation · Установка](Installation)
+- [Editions · Редакции](Editions-and-Package-Layout)
 
 ### Bad Newbie
 
-- [Обзор возможностей](Bad-Newbie-Features)
-- [Шрифты и цвета](Typography-and-Fonts)
+- [Features · Возможности](Bad-Newbie-Features)
+- [Fonts and colors · Шрифты и цвета](Typography-and-Fonts)
 - [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar)
-- [Каст и движение](Cast-Indicators-and-Movement)
-- [Локализация](Localization)
-- [Настройки и профили](Settings-and-Profiles)
+- [Casting and movement · Каст и движение](Cast-Indicators-and-Movement)
+- [Localization · Локализация](Localization)
+- [Settings and profiles · Настройки и профили](Settings-and-Profiles)
 
 ### Yoko Injection
 
 - [Runtime](Yoko-Injection-Runtime)
 - [Yoko IDE](Yoko-IDE)
-- [Быстрый старт](Scripting-Quick-Start)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [Quick start · Быстрый старт](Scripting-Quick-Start)
+- [AutoLoad and macros · AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual и Inspector](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [API по алфавиту](Runtime-API-Alphabetical-Index)
-- [Аудит Runtime API](Runtime-API-Audit)
+- [Full Runtime API · Полный Runtime API](Runtime-API-Manual)
+- [API index · API по алфавиту](Runtime-API-Alphabetical-Index)
+- [Runtime API audit · Аудит Runtime API](Runtime-API-Audit)
 
-### Разработка
+### Age of Power / AoP
 
-- [Архитектура](Project-Architecture)
-- [Сборка из исходников](Build-from-Source)
-- [Тестирование](Testing-and-Verification)
+- [Overview · Обзор](Age-of-Power)
+- [Commands · Команды](Age-of-Power-Console-Commands)
+- [Quests · Квесты](Age-of-Power-Quests)
+- [Crafting · Крафт](Age-of-Power-Crafting)
+- [Resources · Ресурсы](Age-of-Power-Resources)
+
+### Development · Разработка
+
+- [Architecture · Архитектура](Project-Architecture)
+- [Build from source · Сборка из исходников](Build-from-Source)
+- [Testing · Тестирование](Testing-and-Verification)
 - [Release Notes](Release-Notes)
-- [Решение проблем](Troubleshooting)
+- [Troubleshooting · Решение проблем](Troubleshooting)
 - [FAQ](FAQ)
-- [Безопасность и правила](Security-and-Server-Rules)
-- [Публикация Wiki](Publishing-the-Wiki)
-- [Порядок загрузки файлов](Upload-Order)
+- [Security and rules · Безопасность и правила](Security-and-Server-Rules)
+- [Publish Wiki · Публикация Wiki](Publishing-the-Wiki)
+- [Upload order · Порядок загрузки](Upload-Order)

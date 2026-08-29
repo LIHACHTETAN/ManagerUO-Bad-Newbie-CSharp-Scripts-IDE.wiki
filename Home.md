@@ -51,6 +51,17 @@
 - [Шрифты и цвета](Typography-and-Fonts)
 - [Карточки наведения и Info Bar](Hover-Cards-and-Info-Bar)
 - [Индикаторы каста и движение](Cast-Indicators-and-Movement)
+
+### Age of Power
+
+- [Обзор Age of Power](Age-of-Power)
+- [Консольные команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+
+### Yoko Injection и разработка
+
 - [Yoko Injection Runtime](Yoko-Injection-Runtime)
 - [Yoko IDE](Yoko-IDE)
 - [AutoLoad и макросы](AutoLoad-and-Macros)

@@ -36,16 +36,27 @@ GitHub Wiki хранится в отдельном репозитории `OWNER
 14. `Scripting-Quick-Start.md`
 15. `AutoLoad-and-Macros.md`
 16. `API-Manual-and-Inspector.md`
-17. `Project-Architecture.md`
-18. `Build-from-Source.md`
-19. `Testing-and-Verification.md`
-20. `Troubleshooting.md`
-21. `FAQ.md`
-22. `Security-and-Server-Rules.md`
-23. `Release-Notes.md`
-24. `Publishing-the-Wiki.md`
-25. `Upload-Order.md`
-26. `Runtime-API-Manual.md`, `Runtime-API-Alphabetical-Index.md`, `Runtime-API-Audit.md` и все `Runtime-API-??-*.md`
+17. `Age-of-Power.md`
+18. `Age-of-Power-Console-Commands.md`
+19. `Age-of-Power-Quests.md`
+20. `Age-of-Power-Quest-Archive.md`
+21. `Age-of-Power-Crafting.md`
+22. `Age-of-Power-Crafting-Armor.md`
+23. `Age-of-Power-Crafting-Weapons.md`
+24. `Age-of-Power-Crafting-Carpentry.md`
+25. `Age-of-Power-Crafting-Tinkering.md`
+26. `Age-of-Power-Crafting-Consumables.md`
+27. `Age-of-Power-Resources.md`
+28. `Project-Architecture.md`
+29. `Build-from-Source.md`
+30. `Testing-and-Verification.md`
+31. `Troubleshooting.md`
+32. `FAQ.md`
+33. `Security-and-Server-Rules.md`
+34. `Release-Notes.md`
+35. `Publishing-the-Wiki.md`
+36. `Upload-Order.md`
+37. `Runtime-API-Manual.md`, `Runtime-API-Alphabetical-Index.md`, `Runtime-API-Audit.md` и все `Runtime-API-??-*.md`
 
 После страниц загрузите папку `images` целиком, сохраняя её имя и имена файлов.
 

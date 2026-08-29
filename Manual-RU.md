@@ -16,6 +16,11 @@
 - [Шрифты и цвета](Typography-and-Fonts)
 - [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar)
 - [Индикаторы каста и движение](Cast-Indicators-and-Movement)
+- [Обзор Age of Power](Age-of-Power)
+- [Консольные команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
 - [Yoko Runtime](Yoko-Injection-Runtime)
 - [Yoko IDE](Yoko-IDE)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
@@ -52,4 +57,3 @@ END SUB
 ## Безопасность
 
 Перед использованием автоматизации проверьте правила игрового сервера. Не загружайте на GitHub логины, пароли, личные профили, журналы, закрытые скрипты и игровые данные.
-

@@ -6,6 +6,11 @@
 
 - [インストールと初回起動](JA-Installation)
 - [Bad Newbie の機能と設定](JA-Bad-Newbie)
+- [Age of Power 概要](Age-of-Power)
+- [サーバーコンソールコマンド](Age-of-Power-Console-Commands)
+- [クエスト](Age-of-Power-Quests)
+- [クラフト](Age-of-Power-Crafting)
+- [資源](Age-of-Power-Resources)
 - [Yoko Runtime と IDE](JA-Yoko)
 - [AutoLoad、マクロ、スクリプト保存](JA-AutoLoad)
 - [API Manual と Inspector](JA-API-Manual)
@@ -121,4 +126,4 @@ API の監査結果：不足、未登録、無効シグネチャ、重複、無�
 
 自動化を使用する前にサーバールールを確認してください。認証情報、個人プロファイル、ログ、保護されたゲームデータを公開しないでください。
 
-[インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [API Manual](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)
+[インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Age of Power 概要](Age-of-Power) · [サーバーコンソールコマンド](Age-of-Power-Console-Commands) · [クエスト](Age-of-Power-Quests) · [クラフト](Age-of-Power-Crafting) · [資源](Age-of-Power-Resources) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [API Manual](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)

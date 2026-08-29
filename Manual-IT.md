@@ -6,11 +6,16 @@
 
 1. [Installazione e aggiornamento](IT-Installation)
 2. [Funzioni Bad Newbie](IT-Bad-Newbie)
-3. [Yoko Runtime e IDE](IT-Yoko)
-4. [AutoLoad e macro](IT-AutoLoad)
-5. [API Manual e Inspector](IT-API-Manual)
-6. [Build e test](IT-Build-and-Testing)
-7. [Risoluzione dei problemi](IT-Troubleshooting)
+3. [Panoramica di Age of Power](Age-of-Power)
+4. [Comandi console del server](Age-of-Power-Console-Commands)
+5. [Missioni](Age-of-Power-Quests)
+6. [Artigianato](Age-of-Power-Crafting)
+7. [Risorse](Age-of-Power-Resources)
+8. [Yoko Runtime e IDE](IT-Yoko)
+9. [AutoLoad e macro](IT-AutoLoad)
+10. [API Manual e Inspector](IT-API-Manual)
+11. [Build e test](IT-Build-and-Testing)
+12. [Risoluzione dei problemi](IT-Troubleshooting)
 
 ## Informazioni sull’edizione
 
@@ -123,4 +128,4 @@ Prima di usare automazioni, verificare le regole del server. Non pubblicare cred
 
 ---
 
-[Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [API Manual](IT-API-Manual) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
+[Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Panoramica di Age of Power](Age-of-Power) · [Comandi console del server](Age-of-Power-Console-Commands) · [Missioni](Age-of-Power-Quests) · [Artigianato](Age-of-Power-Crafting) · [Risorse](Age-of-Power-Resources) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [API Manual](IT-API-Manual) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)

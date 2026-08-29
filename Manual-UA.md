@@ -6,6 +6,11 @@
 
 - [Встановлення](UA-Installation)
 - [Налаштування Bad Newbie](UA-Bad-Newbie)
+- [Огляд Age of Power](Age-of-Power)
+- [Консольні команди сервера](Age-of-Power-Console-Commands)
+- [Квести](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурси](Age-of-Power-Resources)
 - [Yoko Injection Runtime та IDE](UA-Yoko)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual та Inspector](UA-API-Manual)
