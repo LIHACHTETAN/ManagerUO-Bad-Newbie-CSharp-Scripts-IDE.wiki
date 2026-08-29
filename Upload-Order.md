@@ -45,8 +45,7 @@ GitHub Wiki хранится в отдельном репозитории `OWNER
 23. `Release-Notes.md`
 24. `Publishing-the-Wiki.md`
 25. `Upload-Order.md`
-26. `AoP-World-and-Guilds.md`
-27. `Runtime-API-Manual.md`, `Runtime-API-Alphabetical-Index.md`, `Runtime-API-Audit.md` и все `Runtime-API-??-*.md`
+26. `Runtime-API-Manual.md`, `Runtime-API-Alphabetical-Index.md`, `Runtime-API-Audit.md` и все `Runtime-API-??-*.md`
 
 После страниц загрузите папку `images` целиком, сохраняя её имя и имена файлов.
 

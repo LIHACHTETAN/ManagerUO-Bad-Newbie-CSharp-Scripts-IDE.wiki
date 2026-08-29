@@ -26,10 +26,6 @@
 - [API по алфавиту](Runtime-API-Alphabetical-Index)
 - [Аудит Runtime API](Runtime-API-Audit)
 
-### Мир AoP
-
-- [Гильдии и битва за Киев](AoP-World-and-Guilds)
-
 ### Разработка
 
 - [Архитектура](Project-Architecture)
