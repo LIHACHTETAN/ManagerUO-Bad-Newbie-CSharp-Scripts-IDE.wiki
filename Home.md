@@ -1,130 +1,198 @@
-# ClassicUO — Bad Newbie & Yoko Injection Edition
+# ClassicUO — Українське керівництво
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+## Швидкий старт
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
+- [Головна](Manual-UA)
+- [Про проєкт](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Редакції та склад](Manual-UA)
+- [Мови](Languages)
+
+## ClassicUO / Bad Newbie
+
+- [Можливості Bad Newbie](UA-Bad-Newbie)
+- [Шрифти та кольори](UA-Bad-Newbie)
+- [Hover Cards та Info Bar](UA-Bad-Newbie)
+- [Каст і рух](UA-Bad-Newbie)
+- [Локалізація](UA-Bad-Newbie)
+- [Налаштування та профілі](UA-Bad-Newbie)
+
+## Age of Power
+
+- [Огляд світу](UA-Age-of-Power)
+- [Консольні команди](UA-Age-of-Power-Console-Commands)
+- [Квести та NPC](UA-Age-of-Power-Quests)
+- [Крафт — зміст](UA-Age-of-Power-Crafting)
+- [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power)
+- [Ресурси та способи отримання](UA-Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](UA-Yoko)
+- [Yoko IDE](UA-Yoko)
+- [Швидкий старт скриптів](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual та Inspector](UA-API-Manual)
+- [Повний Runtime API](UA-API-Manual)
+- [Алфавітний покажчик API](UA-API-Manual)
+- [Аудит Runtime API](UA-API-Manual)
+
+## Розробка та публікація
+
+- [Архітектура](UA-Build-and-Testing)
+- [Складання з вихідного коду](UA-Build-and-Testing)
+- [Тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [FAQ](UA-Troubleshooting)
+- [Безпека та правила](UA-Troubleshooting)
+- [Порядок завантаження файлів](UA-Build-and-Testing)
+- [Публікація Wiki](UA-Build-and-Testing)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-![ClassicUO Age of Power — Киев, воин и украинская символика](images/wiki-hero-kyiv-warrior.png)
+![ClassicUO Age of Power — Київ, воїн і українська символіка](images/wiki-hero-kyiv-warrior.png)
 
-Добро пожаловать в Wiki неофициальной расширенной сборки **ClassicUO — Bad Newbie & Yoko Injection Edition** для Windows x64.
+## Докладні розділи українською
 
-## Язык Wiki
+- [Встановлення](UA-Installation)
+- [Налаштування Bad Newbie](UA-Bad-Newbie)
+- [Огляд Age of Power](UA-Age-of-Power)
+- [Консольні команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Yoko Injection Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual та Inspector](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
 
-[EU — English](Manual-EU) · **RU — Русский** · [UA — Українська](Manual-UA) · [FR — Français](Manual-FR) · [DE — Deutsch](Manual-DE) · [IT — Italiano](Manual-IT) · [ES — Español](Manual-ES) · [ZH — 繁體中文](Manual-ZH) · [JA — 日本語](Manual-JA) · [KO — 한국어](Manual-KO)
+## Про збірку
 
-Сборка объединяет клиент ClassicUO, настройки **Bad Newbie**, встроенный **Yoko Injection Runtime**, отдельное окно **Yoko IDE** на Eclipse Theia и автоматически сформированный **API Manual**. В архив также входит редакция без Yoko Injection.
+**ClassicUO — Bad Newbie & Yoko Injection Edition** — неофіційна збірка для Windows x64. Вона поєднує ClassicUO, розширені налаштування Bad Newbie, Yoko Injection Runtime, окреме вікно IDE на Eclipse Theia та API Manual, що створюється з фактичної реєстрації Runtime.
 
-> Проект не является официальным продуктом Electronic Arts, Broadsword, Ultima Online или команды ClassicUO. Игровые файлы Ultima Online в комплект не входят.
+Ігрові дані Ultima Online до пакета не входять. Проєкт не є офіційним продуктом Electronic Arts, Broadsword, Ultima Online або команди ClassicUO.
 
-## Что входит в сборку
+## Склад пакета
 
-| Компонент | Назначение |
+- `client` — готовий повний клієнт із Yoko;
+- `project` — вихідний код повної редакції;
+- `client-without-yoko` — готовий клієнт лише з Bad Newbie;
+- `project-without-yoko` — вихідний код без Yoko;
+- `open-font-pack` — необов’язкові шрифти з відкритими ліцензіями;
+- `verification` — звіти складання та тестів.
+
+## Встановлення
+
+1. Розпакуйте архів збірки в окрему папку з правом запису.
+2. Виберіть `client` або `client-without-yoko`.
+3. Запустіть `ClassicUO.exe`.
+4. Вкажіть каталог легально отриманих даних Ultima Online.
+5. Налаштуйте сервер та обліковий запис.
+
+Порівняйте SHA-256 архіву зі значенням у сусідньому файлі `.sha256.txt`.
+
+## Bad Newbie
+
+Відкрийте **Options → Bad Newbie**. Доступні:
+
+- дальність видимості та лінія території;
+- обхід перешкод із запасом до п’яти додаткових клітин;
+- окремі індикатори касту для свого персонажа, інших гравців і NPC/монстрів;
+- довжина індикатора `0–200` пікселів, де `0` приховує його;
+- незалежні шрифт, розмір і колір для інтерфейсу, журналу, чату, overhead, імен, шкоди, tooltip, hover-карток і підписів касту;
+- власні `.ttf` та `.otf` із папки `Fonts`;
+- картки наведення для персонажів, предметів, backpack, вкладених контейнерів, екіпірування та тайлів;
+- Info Bar, AutoLoot, AutoBuy і AutoSell.
+
+Якщо ввімкнено **Use original game/source color**, зміна шрифту зберігає початковий динамічний UO hue та не робить текст чорним.
+
+Hover-картка показує лише доступні клієнтові дані: серверну назву, локальний підпис, serial, graphic/body/tile ID, hue, кількість, координати, контейнер, layer та отримані властивості. Приховані серверні значення не вигадуються.
+
+## Yoko Runtime
+
+Точка входу Yoko BASIC:
+
+```vb
+SUB Main()
+    UO.Print('Yoko запущено')
+END SUB
+```
+
+Після відкриття або зміни одразу індексується весь файл. Прокручувати документ донизу не потрібно. Кілька скриптів можуть працювати паралельно та мають незалежні стани.
+
+У довгих циклах використовуйте `UO.Wait(...)`, щоб інтерфейс клієнта залишався чутливим.
+
+## Yoko IDE
+
+Використовується **Eclipse Theia** з Monaco. Є Explorer, Editor, Outline, Problems, Output, Debug Console, API Inspector, Variables, Watch, Call Stack і API Manual.
+
+Кольори стану: зелений — працює, жовтий — пауза, чорний/звичайний колір теми — вибраний зупинений скрипт.
+
+| Дія | Клавіша |
 | --- | --- |
-| Full Client | Готовый клиент с Bad Newbie, Yoko Runtime, IDE и API Manual |
-| Full Project | Исходный код полной редакции |
-| Bad Newbie Only Client | Клиент без Yoko Injection и встроенной IDE |
-| Bad Newbie Only Project | Исходники редакции без Yoko |
-| Open Font Pack | Необязательный набор шрифтов с открытыми лицензиями |
-| Verification | Отчёты автоматической проверки и контрольные суммы |
+| Запуск поточного скрипта | `F5` |
+| Запуск `SUB Main` без налагодження | `Ctrl+F5` |
+| Почати налагодження | `F4` |
+| Перевірити синтаксис | `F6` |
+| Пауза/продовження | `F7` |
+| Continue | `F8` |
+| Breakpoint | `F9` |
+| Step Over | `F10` |
+| Step Into | `F11` |
+| Step Out | `Shift+F11` |
+| Stop | `Shift+F5` |
+| Restart Debugging | `Ctrl+Shift+F5` |
+| Документація символу | `Ctrl+F1` |
 
-## Основные возможности
+Поточний рядок підсвічується. Покрокові команди доступні, коли налагоджувач зупинився на інструкції.
 
-- независимая настройка семейства, размера и цвета практически всех групп текста;
-- сохранение исходного игрового hue при смене шрифта;
-- карточки при наведении на персонажей, предметы, экипировку, контейнеры и тайлы;
-- настраиваемые индикаторы каста для своего персонажа, игроков и NPC/монстров;
-- улучшенный Info Bar и отображение доступных серверных характеристик предметов;
-- обход препятствий с дополнительным поиском пути до пяти клеток;
-- десять языков интерфейса;
-- Yoko BASIC Runtime с `SUB Main()` как точкой входа;
-- параллельный запуск, пауза, остановка и отладка скриптов;
-- выбор AutoLoad-файла отдельно для каждого персонажа;
-- макросы **Yoko Auto Load** и **Yoko Example**;
-- API Manual, построенный только по реально зарегистрированному Runtime API.
+## AutoLoad і макроси
 
-## С чего начать
+AutoLoad-файли лежать у корені `Autoload`, звичайні скрипти — у `Autoload\Scripts`. Підтримуються `.sc`, `.inj`, `.bas` і `.txt`.
 
-1. Выберите подходящую [редакцию](Editions-and-Package-Layout).
-2. Выполните [установку](Installation).
-3. Ознакомьтесь с [Bad Newbie](Bad-Newbie-Features) или [быстрым стартом Yoko](Scripting-Quick-Start).
-4. Перед автоматизацией проверьте [правила игрового сервера](Security-and-Server-Rules).
+Активний файл вибирається в **Options → Yoko Injection** та зберігається окремо для кожного персонажа. Під час входу запускається лише `SUB Main()` вибраного AutoLoad.
 
-## Полный справочник клиента
+У **Options → Macros → Classic**:
 
-| Раздел | Содержание |
-| --- | --- |
-| [О проекте](About-the-Project) | Назначение сборки, компоненты и границы редакций. |
-| [Установка](Installation) | Распаковка, первый запуск, игровые данные и обновление. |
-| [Редакции и состав](Editions-and-Package-Layout) | Full и Bad Newbie Only, клиенты, проекты и дополнительные файлы. |
-| [Bad Newbie](Bad-Newbie-Features) | Все группы настроек расширенного клиента. |
-| [Шрифты и цвета](Typography-and-Fonts) | Папка Fonts, загрузка TTF/OTF, размеры, hue и исходный игровой цвет. |
-| [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar) | Названия, ID, свойства предметов, Weapon Damage, рамки и разделители. |
-| [Индикаторы каста и движение](Cast-Indicators-and-Movement) | Свой персонаж, другие игроки, NPC/монстры, положение надписи и обход препятствий. |
-| [Локализация](Localization) | Доступные языки и правила переключения интерфейса. |
-| [Настройки и профили](Settings-and-Profiles) | Глобальные и персонажные параметры, Apply, FPS и сохранение. |
-| [FAQ](FAQ) | Короткие ответы по клиенту, данным сервера и автоматизации. |
+- **Yoko Auto Load** показує процедури вибраного AutoLoad та прив’язує їх до клавіш;
+- **Yoko Example** зберігає повний скрипт `SUB Main() ... END SUB` у звичайному профілі макросів.
 
-### Age of Power
+Новий безіменний файл IDE зберігається в `Autoload\Scripts`, а відкритий файл — за початковим шляхом.
 
-- [Обзор Age of Power](Age-of-Power)
-- [Консольные команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
+## API Manual
 
-### Yoko Injection и разработка
+Єдиним джерелом істини є реєстрація Runtime. Manual містить реальні сигнатури, параметри, значення за замовчуванням, return/effect, допустимі значення, маршрут даних і приклади Yoko. Користувацькі `SUB` та `FUNCTION` залишаються в Outline.
 
-- [Yoko Injection Runtime](Yoko-Injection-Runtime)
-- [Yoko IDE](Yoko-IDE)
-- [Быстрый старт Yoko BASIC](Scripting-Quick-Start)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual и Inspector](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [API по алфавиту](Runtime-API-Alphabetical-Index)
-- [Архитектура проекта](Project-Architecture)
-- [Сборка из исходников](Build-from-Source)
-- [Тестирование выпуска](Testing-and-Verification)
-- [Устранение неполадок](Troubleshooting)
-- [Безопасность и правила сервера](Security-and-Server-Rules)
+Аудит API: відсутніх, незареєстрованих, дубльованих або помилкових записів і прикладів — `0`.
 
-## Выпуск
+## Типові проблеми
 
-Состав и основные изменения описаны на странице [Release Notes](Release-Notes).
+- Порожній API Manual: перевірте повний `client` і не змішуйте його зі старими файлами IDE.
+- `Already running: Main`: зупиніть активний екземпляр перед новим запуском.
+- F10/F11 неактивні: запустіть Debug і зупиніться на breakpoint.
+- Клієнт зависає: додайте `UO.Wait(...)` у цикли.
+- Немає індикатора NPC: перевірте окремий флажок, довжину, видимість і серверні події.
+
+Перед автоматизацією перевірте правила свого сервера. Не публікуйте логіни, паролі, особисті профілі, журнали та ігрові дані.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
 
 **Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

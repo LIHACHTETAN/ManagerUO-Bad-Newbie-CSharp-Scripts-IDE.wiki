@@ -1,6 +1,53 @@
 # ClassicUO Wiki
 
-## 🌐
+## Швидкий старт
+
+- [Головна](Home)
+- [Про проєкт](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Редакції та склад](Manual-UA)
+
+## ClassicUO / Bad Newbie
+
+- [Можливості Bad Newbie](UA-Bad-Newbie)
+- [Шрифти та кольори](UA-Bad-Newbie)
+- [Hover Cards та Info Bar](UA-Bad-Newbie)
+- [Каст і рух](UA-Bad-Newbie)
+- [Локалізація](UA-Bad-Newbie)
+- [Налаштування та профілі](UA-Bad-Newbie)
+
+## Age of Power
+
+- [Огляд світу](UA-Age-of-Power)
+- [Консольні команди](UA-Age-of-Power-Console-Commands)
+- [Квести та NPC](UA-Age-of-Power-Quests)
+- [Крафт — зміст](UA-Age-of-Power-Crafting)
+- [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power)
+- [Ресурси та способи отримання](UA-Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](UA-Yoko)
+- [Yoko IDE](UA-Yoko)
+- [Швидкий старт скриптів](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual та Inspector](UA-API-Manual)
+- [Повний Runtime API](UA-API-Manual)
+- [Алфавітний покажчик API](UA-API-Manual)
+- [Аудит Runtime API](UA-API-Manual)
+
+## Розробка та публікація
+
+- [Архітектура](UA-Build-and-Testing)
+- [Складання з вихідного коду](UA-Build-and-Testing)
+- [Тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [FAQ](UA-Troubleshooting)
+- [Безпека та правила](UA-Troubleshooting)
+- [Порядок завантаження файлів](UA-Build-and-Testing)
+- [Публікація Wiki](UA-Build-and-Testing)
+
+## Мови
 
 - [English · `EU`](Manual-EU)
 - [Русский · `RU`](Manual-RU)
