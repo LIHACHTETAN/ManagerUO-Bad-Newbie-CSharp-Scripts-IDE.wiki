@@ -1,24 +1,53 @@
 # ClassicUO — 한국어 안내서
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
+## 빠른 시작
+
+- [홈](Manual-KO)
+- [프로젝트 소개](Manual-KO)
 - [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
+- [에디션 및 패키지 구성](Manual-KO)
 - [언어](Languages)
 
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
+## ClassicUO / Bad Newbie
+
+- [Bad Newbie 기능](KO-Bad-Newbie)
+- [글꼴 및 색상](KO-Bad-Newbie)
+- [Hover Cards 및 Info Bar](KO-Bad-Newbie)
+- [시전 및 이동](KO-Bad-Newbie)
+- [현지화](KO-Bad-Newbie)
+- [설정 및 프로필](KO-Bad-Newbie)
+
+## Age of Power
+
+- [세계 개요](KO-Age-of-Power)
+- [콘솔 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트 및 NPC](KO-Age-of-Power-Quests)
+- [제작 — 목차](KO-Age-of-Power-Crafting)
+- [아이템 카탈로그: 자원, 기술 및 도구](KO-Item-Guide-Age-of-Power)
+- [자원 및 획득 방법](KO-Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](KO-Yoko)
+- [Yoko IDE](KO-Yoko)
+- [스크립트 빠른 시작](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼 및 Inspector](KO-API-Manual)
+- [전체 Runtime API](KO-API-Manual)
+- [API 알파벳 색인](KO-API-Manual)
+- [Runtime API 감사](KO-API-Manual)
+
+## 개발 및 게시
+
+- [아키텍처](KO-Build-and-Testing)
+- [소스에서 빌드](KO-Build-and-Testing)
+- [테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [FAQ](KO-Troubleshooting)
+- [보안 및 규칙](KO-Troubleshooting)
+- [파일 업로드 순서](KO-Build-and-Testing)
+- [Wiki 게시](KO-Build-and-Testing)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ![ClassicUO Age of Power — 키이우, 전사, 우크라이나 상징](images/wiki-hero-kyiv-warrior.png)

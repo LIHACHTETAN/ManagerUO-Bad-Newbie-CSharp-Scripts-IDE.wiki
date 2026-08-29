@@ -1,24 +1,53 @@
 # ClassicUO — 繁體中文指南
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
+## 快速開始
+
+- [首頁](Manual-ZH)
+- [關於專案](Manual-ZH)
 - [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
+- [版本與套件內容](Manual-ZH)
 - [語言](Languages)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
+## ClassicUO / Bad Newbie
+
+- [Bad Newbie 功能](ZH-Bad-Newbie)
+- [字型與顏色](ZH-Bad-Newbie)
+- [Hover Cards 與 Info Bar](ZH-Bad-Newbie)
+- [施法與移動](ZH-Bad-Newbie)
+- [本地化](ZH-Bad-Newbie)
+- [設定與設定檔](ZH-Bad-Newbie)
+
+## Age of Power
+
+- [世界概覽](ZH-Age-of-Power)
+- [主控台指令](ZH-Age-of-Power-Console-Commands)
+- [任務與 NPC](ZH-Age-of-Power-Quests)
+- [製作 — 索引](ZH-Age-of-Power-Crafting)
+- [物品目錄：資源、技能與工具](ZH-Item-Guide-Age-of-Power)
+- [資源與取得方式](ZH-Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](ZH-Yoko)
+- [Yoko IDE](ZH-Yoko)
+- [腳本快速開始](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual 與 Inspector](ZH-API-Manual)
+- [完整 Runtime API](ZH-API-Manual)
+- [API 字母索引](ZH-API-Manual)
+- [Runtime API 稽核](ZH-API-Manual)
+
+## 開發與發布
+
+- [架構](ZH-Build-and-Testing)
+- [從原始碼建置](ZH-Build-and-Testing)
+- [測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [FAQ](ZH-Troubleshooting)
+- [安全與規則](ZH-Troubleshooting)
+- [檔案上傳順序](ZH-Build-and-Testing)
+- [發布 Wiki](ZH-Build-and-Testing)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ![ClassicUO Age of Power — 基輔、戰士與烏克蘭象徵](images/wiki-hero-kyiv-warrior.png)

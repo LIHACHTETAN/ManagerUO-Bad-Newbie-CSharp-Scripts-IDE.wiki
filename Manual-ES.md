@@ -1,24 +1,53 @@
 # ClassicUO — Guía en español
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
+## Inicio rápido
+
+- [Inicio](Manual-ES)
+- [Acerca del proyecto](Manual-ES)
 - [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
+- [Ediciones y contenido del paquete](Manual-ES)
 - [Idiomas](Languages)
 
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
+## ClassicUO / Bad Newbie
+
+- [Funciones de Bad Newbie](ES-Bad-Newbie)
+- [Fuentes y colores](ES-Bad-Newbie)
+- [Hover Cards e Info Bar](ES-Bad-Newbie)
+- [Lanzamiento y movimiento](ES-Bad-Newbie)
+- [Localización](ES-Bad-Newbie)
+- [Ajustes y perfiles](ES-Bad-Newbie)
+
+## Age of Power
+
+- [Descripción del mundo](ES-Age-of-Power)
+- [Comandos de consola](ES-Age-of-Power-Console-Commands)
+- [Misiones y NPC](ES-Age-of-Power-Quests)
+- [Fabricación — índice](ES-Age-of-Power-Crafting)
+- [Catálogo de objetos: recursos, habilidades y herramientas](ES-Item-Guide-Age-of-Power)
+- [Recursos y métodos de obtención](ES-Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](ES-Yoko)
+- [Yoko IDE](ES-Yoko)
+- [Inicio rápido de scripts](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API e Inspector](ES-API-Manual)
+- [Runtime API completa](ES-API-Manual)
+- [Índice alfabético de la API](ES-API-Manual)
+- [Auditoría de Runtime API](ES-API-Manual)
+
+## Desarrollo y publicación
+
+- [Arquitectura](ES-Build-and-Testing)
+- [Compilar desde el código fuente](ES-Build-and-Testing)
+- [Pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [FAQ](ES-Troubleshooting)
+- [Seguridad y reglas](ES-Troubleshooting)
+- [Orden de carga de archivos](ES-Build-and-Testing)
+- [Publicación de la Wiki](ES-Build-and-Testing)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ![ClassicUO Age of Power — Kyiv, guerrero y símbolos ucranianos](images/wiki-hero-kyiv-warrior.png)

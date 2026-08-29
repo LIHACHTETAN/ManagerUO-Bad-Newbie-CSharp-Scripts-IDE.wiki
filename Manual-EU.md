@@ -1,24 +1,53 @@
 # ClassicUO — English Guide
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
+## Quick start
+
+- [Home](Manual-EU)
+- [About the project](Manual-EU)
 - [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
+- [Editions and package layout](Manual-EU)
 - [Languages](Languages)
 
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
+## ClassicUO / Bad Newbie
+
+- [Bad Newbie features](EU-Bad-Newbie)
+- [Fonts and colors](EU-Bad-Newbie)
+- [Hover Cards and Info Bar](EU-Bad-Newbie)
+- [Casting and movement](EU-Bad-Newbie)
+- [Localization](EU-Bad-Newbie)
+- [Settings and profiles](EU-Bad-Newbie)
+
+## Age of Power
+
+- [World overview](EU-Age-of-Power)
+- [Console commands](EU-Age-of-Power-Console-Commands)
+- [Quests and NPCs](EU-Age-of-Power-Quests)
+- [Crafting — index](EU-Age-of-Power-Crafting)
+- [Item catalogue: resources, skills and tools](EU-Item-Guide-Age-of-Power)
+- [Resources and acquisition methods](EU-Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](EU-Yoko)
+- [Yoko IDE](EU-Yoko)
+- [Script quick start](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual and Inspector](EU-API-Manual)
+- [Full Runtime API](EU-API-Manual)
+- [Alphabetical API index](EU-API-Manual)
+- [Runtime API audit](EU-API-Manual)
+
+## Development and publishing
+
+- [Architecture](EU-Build-and-Testing)
+- [Build from source](EU-Build-and-Testing)
+- [Testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [FAQ](EU-Troubleshooting)
+- [Security and rules](EU-Troubleshooting)
+- [File upload order](EU-Build-and-Testing)
+- [Publishing the Wiki](EU-Build-and-Testing)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ![ClassicUO Age of Power — Kyiv, warrior and Ukrainian symbolism](images/wiki-hero-kyiv-warrior.png)

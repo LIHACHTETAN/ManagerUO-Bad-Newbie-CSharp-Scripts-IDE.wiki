@@ -1,24 +1,53 @@
 # ClassicUO — полное руководство на русском языке
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
+## Быстрый старт
+
+- [Главная](Manual-RU)
+- [О проекте](About-the-Project)
 - [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
+- [Редакции и состав](Editions-and-Package-Layout)
 - [Языки](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
+## ClassicUO / Bad Newbie
+
+- [Возможности Bad Newbie](Bad-Newbie-Features)
+- [Шрифты и цвета](Typography-and-Fonts)
+- [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar)
+- [Каст и движение](Cast-Indicators-and-Movement)
+- [Локализация](Localization)
+- [Настройки и профили](Settings-and-Profiles)
+
+## Age of Power
+
+- [Обзор мира](Age-of-Power)
+- [Консольные команды](Age-of-Power-Console-Commands)
+- [Квесты и NPC](Age-of-Power-Quests)
+- [Крафт — оглавление](Age-of-Power-Crafting)
+- [Каталог предметов: ресурсы, навыки и инструменты](Item-Guide-Age-of-Power)
+- [Ресурсы и способы получения](Age-of-Power-Resources)
+
+## Yoko Injection
+
+- [Runtime](Yoko-Injection-Runtime)
+- [Yoko IDE](Yoko-IDE)
+- [Быстрый старт скриптов](Scripting-Quick-Start)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual и Inspector](API-Manual-and-Inspector)
+- [Полный Runtime API](Runtime-API-Manual)
+- [Алфавитный указатель API](Runtime-API-Alphabetical-Index)
+- [Аудит Runtime API](Runtime-API-Audit)
+
+## Разработка и публикация
+
+- [Архитектура](Project-Architecture)
+- [Сборка из исходников](Build-from-Source)
+- [Тестирование](Testing-and-Verification)
+- [Решение проблем](Troubleshooting)
+- [FAQ](FAQ)
+- [Безопасность и правила](Security-and-Server-Rules)
+- [Порядок загрузки файлов](Upload-Order)
+- [Публикация Wiki](Publishing-the-Wiki)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ![ClassicUO Age of Power — Киев, воин и украинская символика](images/wiki-hero-kyiv-warrior.png)
