@@ -1,5 +1,10 @@
 # Полный Runtime API Manual
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ![API Manual — украинский тёмно-золотой стиль](images/api-manual-ukrainian.png)
 
 Это полный справочник API, сформированный непосредственно из зарегистрированного InjectionScript Runtime. Старые JSON-справочники и пользовательские процедуры не используются как источник команд.
@@ -64,3 +69,8 @@
 ## Как читать запись
 
 Для каждого элемента показаны все зарегистрированные перегрузки, тип результата, обязательность параметров, допустимые значения, пример Yoko Script, точка регистрации и раскрываемый технический маршрут до реализации Runtime/ClassicUO.
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

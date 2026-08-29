@@ -1,6 +1,9 @@
 # AutoLoad y macros — Español
 
-[Manual](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Yoko](ES-Yoko) · [API Manual](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Estructura de carpetas
 
@@ -79,4 +82,7 @@ Evite bucles activos infinitos, búsquedas síncronas grandes en cada iteración
 - Yoko Example se guarda en el perfil del personaje junto a las macros normales.
 - Haga copia de scripts y perfiles antes de sustituir el cliente.
 
-[Anterior: Yoko](ES-Yoko) · [Siguiente: API Manual](ES-API-Manual)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

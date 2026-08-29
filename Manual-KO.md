@@ -1,16 +1,19 @@
 # ClassicUO — 한국어 안내서
 
-[언어](Languages) · [Wiki 홈](Home)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 상세 안내
 
 - [설치 및 첫 실행](KO-Installation)
 - [Bad Newbie 기능 및 설정](KO-Bad-Newbie)
-- [Age of Power 개요](Age-of-Power)
-- [서버 콘솔 명령어](Age-of-Power-Console-Commands)
-- [퀘스트](Age-of-Power-Quests)
-- [제작](Age-of-Power-Crafting)
-- [자원](Age-of-Power-Resources)
+- [Age of Power 개요](KO-Age-of-Power)
+- [서버 콘솔 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
 - [Yoko Runtime 및 IDE](KO-Yoko)
 - [AutoLoad, 매크로 및 스크립트 저장](KO-AutoLoad)
 - [API Manual 및 Inspector](KO-API-Manual)
@@ -126,4 +129,7 @@ API 감사 결과: 누락, 미등록, 잘못된 시그니처, 중복 및 잘못�
 
 자동화를 사용하기 전에 서버 규칙을 확인하십시오. 로그인 정보, 개인 프로필, 로그 또는 보호되는 게임 데이터를 공개하지 마십시오.
 
-[설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Age of Power 개요](Age-of-Power) · [서버 콘솔 명령어](Age-of-Power-Console-Commands) · [퀘스트](Age-of-Power-Quests) · [제작](Age-of-Power-Crafting) · [자원](Age-of-Power-Resources) · [Yoko](KO-Yoko) · [AutoLoad](KO-AutoLoad) · [API Manual](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

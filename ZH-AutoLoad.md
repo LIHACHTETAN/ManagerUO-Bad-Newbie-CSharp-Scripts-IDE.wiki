@@ -1,6 +1,9 @@
 # AutoLoad、巨集與腳本保存
 
-[總覽](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko](ZH-Yoko) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 目錄規則
 
@@ -82,4 +85,7 @@ Yoko Auto Load 與 Yoko Example 透過共用 Runtime 排程，不應在巨集按
 - Yoko Example 內容跟隨普通巨集設定檔保存；
 - 新 IDE 檔案進入 `Autoload\Scripts`，已開啟檔案不會被另存到錯誤位置。
 
-[上一頁：Yoko](ZH-Yoko) · [下一頁：API Manual](ZH-API-Manual)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

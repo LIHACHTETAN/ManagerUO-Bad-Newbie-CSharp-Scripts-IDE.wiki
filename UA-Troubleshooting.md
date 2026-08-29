@@ -1,6 +1,9 @@
 # Усунення проблем
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання і тести](UA-Build-and-Testing) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## API Manual порожній
 
@@ -68,4 +71,7 @@
 
 Перевірте прапорець, serial дверей, відстань і правила сервера. Клієнт надсилає дію для конкретних дверей перед рухом і обмежує повторення для тих самих дверей приблизно 500 мс.
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання і тести](UA-Build-and-Testing) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

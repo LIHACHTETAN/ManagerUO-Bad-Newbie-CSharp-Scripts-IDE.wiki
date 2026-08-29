@@ -1,5 +1,10 @@
 # Сборка из исходников
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ## Требования
 
 - Windows x64;
@@ -50,3 +55,8 @@ npm run build
 ## Редакция без Yoko
 
 Её следует собирать и тестировать отдельно. Успешная сборка Full не доказывает отсутствие Yoko-зависимостей в Bad Newbie Only.
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,9 @@
 # Bad Newbie 功能與設定
 
-[總覽](Manual-ZH) · [安裝](ZH-Installation) · [Yoko](ZH-Yoko) · [AutoLoad](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 **Options → Bad Newbie** 集中管理介面、世界顯示、移動與部分自動化選項。修改後按 **Apply**；屬於角色的設定會寫入對應角色設定檔，全域設定則由安裝目錄共用。
 
@@ -74,4 +77,7 @@ Weapon Damage 只顯示能確認的資料，優先順序為：伺服器擴充狀
 
 若功能與上述行為不同，先確認沒有混用舊版檔案，再查看[疑難排解](ZH-Troubleshooting)。
 
-[上一頁：安裝](ZH-Installation) · [下一頁：Yoko](ZH-Yoko)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

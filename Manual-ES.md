@@ -1,16 +1,19 @@
 # ClassicUO — Guía en español
 
-[Idiomas](Languages) · [Wiki detallada en ruso](Home)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Wiki detallada en español
 
 1. [Instalación y actualización](ES-Installation)
 2. [Funciones de Bad Newbie](ES-Bad-Newbie)
-3. [Descripción de Age of Power](Age-of-Power)
-4. [Comandos de consola del servidor](Age-of-Power-Console-Commands)
-5. [Misiones](Age-of-Power-Quests)
-6. [Fabricación](Age-of-Power-Crafting)
-7. [Recursos](Age-of-Power-Resources)
+3. [Descripción de Age of Power](ES-Age-of-Power)
+4. [Comandos de consola del servidor](ES-Age-of-Power-Console-Commands)
+5. [Misiones](ES-Age-of-Power-Quests)
+6. [Fabricación](ES-Age-of-Power-Crafting)
+7. [Recursos](ES-Age-of-Power-Resources)
 8. [Yoko Runtime e IDE](ES-Yoko)
 9. [AutoLoad y macros](ES-AutoLoad)
 10. [API Manual e Inspector](ES-API-Manual)
@@ -128,4 +131,7 @@ Revise las reglas de su servidor antes de automatizar. No publique credenciales,
 
 ---
 
-[Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Descripción de Age of Power](Age-of-Power) · [Comandos de consola del servidor](Age-of-Power-Console-Commands) · [Misiones](Age-of-Power-Quests) · [Fabricación](Age-of-Power-Crafting) · [Recursos](Age-of-Power-Resources) · [Yoko](ES-Yoko) · [AutoLoad](ES-AutoLoad) · [API Manual](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

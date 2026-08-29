@@ -1,1 +1,1 @@
-ClassicUO — Bad Newbie & Yoko Injection Edition · Неофициальный проект
+ClassicUO — Bad Newbie & Yoko Injection Edition

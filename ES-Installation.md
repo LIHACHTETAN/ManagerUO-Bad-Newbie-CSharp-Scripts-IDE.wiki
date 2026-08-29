@@ -1,6 +1,9 @@
 # Instalación — Español
 
-[Manual](Manual-ES) · [Bad Newbie](ES-Bad-Newbie) · [Yoko](ES-Yoko) · [AutoLoad](ES-AutoLoad) · [API Manual](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Requisitos
 
@@ -77,3 +80,8 @@ Extraiga la nueva distribución en una carpeta vacía y copie solamente sus dato
 - La edición Without Yoko no muestra la página Yoko ni macros Yoko.
 
 [Siguiente: Bad Newbie](ES-Bad-Newbie)
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

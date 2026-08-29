@@ -1,6 +1,9 @@
 # Yoko Runtime e IDE — Español
 
-[Manual](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [AutoLoad](ES-AutoLoad) · [API Manual](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 Yoko Injection Runtime ejecuta scripts con sintaxis Yoko BASIC y enlaza las llamadas `UO.*` con mecanismos de ClassicUO. El entorno integrado se basa en Eclipse Theia con Monaco y una extensión del lenguaje Yoko.
 
@@ -76,4 +79,7 @@ Runtime usa caché de código preparada, contextos de trabajo aislados, yielding
 - Save All → todos los documentos modificados;
 - antes de Run se ofrece guardar el texto pendiente.
 
-[Anterior: Bad Newbie](ES-Bad-Newbie) · [Siguiente: AutoLoad](ES-AutoLoad)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

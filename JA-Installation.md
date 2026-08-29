@@ -1,6 +1,9 @@
 # インストールと初回起動
 
-[概要](Manual-JA) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [API Manual](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 必要な環境とデータ
 
@@ -69,3 +72,8 @@ IDE の新規無名ファイルは Save で `Autoload\Scripts` に保存され�
 新しい配布物は別の空フォルダーへ展開し、必要な個人データだけを移す方法を推奨します。古いコンポーネントの混在による API Manual の空表示、状態同期エラー、ショートカット異常を防げます。
 
 [次へ：Bad Newbie](JA-Bad-Newbie)
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,5 +1,10 @@
 # О проекте
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ![ClassicUO в украинском тёмно-золотом стиле](images/classicuo-overview-ukrainian.png)
 
 **ClassicUO — Bad Newbie & Yoko Injection Edition** — неофициальная расширенная редакция ClassicUO для пользователей, которым нужны глубокая настройка интерфейса и встроенная среда автоматизации Yoko.
@@ -26,3 +31,8 @@
 Основной код распространяется по **BSD 2-Clause License** с сохранением уведомления об авторских правах. Встроенная Yoko IDE использует **Eclipse Theia** и соответствующие зависимости; её пакет отмечен лицензией **EPL-2.0**. Отдельные сторонние компоненты и шрифты могут иметь собственные лицензии, которые необходимо сохранять при распространении.
 
 См. также: [архитектура](Project-Architecture), [состав архива](Editions-and-Package-Layout), [проверка выпуска](Testing-and-Verification).
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

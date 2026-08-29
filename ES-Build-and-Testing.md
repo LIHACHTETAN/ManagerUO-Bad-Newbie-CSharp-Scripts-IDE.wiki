@@ -1,6 +1,9 @@
 # Compilación y pruebas — Español
 
-[Manual](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Yoko](ES-Yoko) · [AutoLoad](ES-AutoLoad) · [API Manual](ES-API-Manual) · [Solución de problemas](ES-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Requisitos para compilar
 
@@ -73,4 +76,7 @@ Invalid Yoko Script examples: 0
 
 Las pruebas automáticas no sustituyen una conexión a un servidor real. Los gumps del servidor, extensiones packet específicas del shard, resultado visual y funciones dependientes de los datos de juego también requieren prueba interactiva.
 
-[Anterior: API Manual](ES-API-Manual) · [Siguiente: Solución de problemas](ES-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
+**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

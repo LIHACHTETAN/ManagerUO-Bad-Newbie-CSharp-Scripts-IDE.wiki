@@ -1,6 +1,9 @@
 # Yoko Injection Runtime et IDE
 
-[Guide français](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [AutoLoad](FR-AutoLoad) · [API Manual](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
+**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 Yoko Runtime exécute les scripts Yoko BASIC et transmet les appels `UO.*` enregistrés à ClassicUO. L’environnement de développement intégré repose sur Eclipse Theia, l’éditeur Monaco et une extension de langage Yoko.
 
@@ -74,4 +77,7 @@ END SUB
 
 Une boucle active infinie sans attente peut saturer le processeur et bloquer l’interface.
 
-[Guide français](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [AutoLoad](FR-AutoLoad) · [API Manual](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
+**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,9 @@
 # AutoLoad, 매크로 및 스크립트 저장
 
-[개요](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko](KO-Yoko) · [API Manual](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 디렉터리 규칙
 
@@ -82,4 +85,7 @@ Yoko Auto Load와 Yoko Example은 공용 Runtime 큐를 통해 시작되므로 �
 - Yoko Example이 일반 매크로 프로필에 저장됨;
 - 새 IDE 파일은 `Autoload\Scripts`, 기존 파일은 원래 위치에 저장됨.
 
-[이전: Yoko](KO-Yoko) · [다음: API Manual](KO-API-Manual)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

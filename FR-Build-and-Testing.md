@@ -1,6 +1,9 @@
 # Compilation et tests
 
-[Guide français](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Yoko](FR-Yoko) · [AutoLoad](FR-AutoLoad) · [API Manual](FR-API-Manual) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
+**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Prérequis de compilation
 
@@ -67,4 +70,7 @@ Après création du ZIP:
 
 Les tests automatiques ne remplacent pas une exécution visuelle sur un vrai serveur. Vérifiez séparément le rendu des données de jeu, les gump serveur, les paquets propres au shard et les fonctions alimentées par le serveur.
 
-[Guide français](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Yoko](FR-Yoko) · [AutoLoad](FR-AutoLoad) · [API Manual](FR-API-Manual) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
+**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

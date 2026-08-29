@@ -1,6 +1,9 @@
 # API Manual 및 Inspector
 
-[개요](Manual-KO) · [전체 Runtime API](Runtime-API-Manual) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko](KO-Yoko) · [AutoLoad](KO-AutoLoad) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 유일한 정보 원본
 
@@ -75,4 +78,7 @@ Invalid Yoko Script examples: 0
 
 창은 열리지만 navigation이 비어 있으면 frontend가 Runtime catalog를 받지 못했을 가능성이 큽니다. 전체 `client`를 사용하고 Yoko payload가 완전하며 이전 IDE 폴더를 덮어쓰지 않았는지 확인한 뒤 전체 클라이언트를 다시 시작하십시오. 자세한 내용은 [문제 해결](KO-Troubleshooting#api-manual이-비어-있음)을 보십시오.
 
-[이전: AutoLoad](KO-AutoLoad) · [다음: 빌드 및 테스트](KO-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

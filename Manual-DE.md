@@ -1,16 +1,19 @@
 # ClassicUO — Deutsche Anleitung
 
-[Sprachen](Languages) · [Ausführliches russisches Wiki](Home)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Ausführliche deutsche Wiki
 
 1. [Installation und Aktualisierung](DE-Installation)
 2. [Bad-Newbie-Funktionen](DE-Bad-Newbie)
-3. [Age-of-Power-Übersicht](Age-of-Power)
-4. [Server-Konsolenbefehle](Age-of-Power-Console-Commands)
-5. [Quests](Age-of-Power-Quests)
-6. [Handwerk](Age-of-Power-Crafting)
-7. [Ressourcen](Age-of-Power-Resources)
+3. [Age-of-Power-Übersicht](DE-Age-of-Power)
+4. [Server-Konsolenbefehle](DE-Age-of-Power-Console-Commands)
+5. [Quests](DE-Age-of-Power-Quests)
+6. [Handwerk](DE-Age-of-Power-Crafting)
+7. [Ressourcen](DE-Age-of-Power-Resources)
 8. [Yoko Runtime und IDE](DE-Yoko)
 9. [AutoLoad und Makros](DE-AutoLoad)
 10. [API Manual und Inspector](DE-API-Manual)
@@ -128,4 +131,7 @@ Prüfen Sie vor der Automatisierung die Regeln Ihres Servers. Veröffentlichen S
 
 ---
 
-[Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Age-of-Power-Übersicht](Age-of-Power) · [Server-Konsolenbefehle](Age-of-Power-Console-Commands) · [Quests](Age-of-Power-Quests) · [Handwerk](Age-of-Power-Crafting) · [Ressourcen](Age-of-Power-Resources) · [Yoko](DE-Yoko) · [AutoLoad](DE-AutoLoad) · [API Manual](DE-API-Manual) · [Build & Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

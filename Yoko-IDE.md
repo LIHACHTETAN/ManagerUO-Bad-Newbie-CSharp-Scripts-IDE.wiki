@@ -1,5 +1,10 @@
 # Yoko IDE
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ![Yoko IDE — встроенная среда разработки](images/yoko-ide-ukrainian.png)
 
 Активная встроенная среда разработки основана на **Eclipse Theia** с редактором Monaco и расширением языка Yoko. Устаревшие описания прежней IDE не следует использовать как инструкцию к текущей сборке.
@@ -75,3 +80,8 @@
 - перед запуском IDE предлагает сохранить несохранённый текст.
 
 Закрытие окна IDE не останавливает уже запущенные скрипты, пока работает ClassicUO Runtime. После повторного открытия состояние должно снова отображаться.
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

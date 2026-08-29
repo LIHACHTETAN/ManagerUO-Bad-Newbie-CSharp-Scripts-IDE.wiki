@@ -1,6 +1,9 @@
 # API Manual та Inspector
 
-[Українське керівництво](Manual-UA) · [Повний Runtime API](Runtime-API-Manual) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [Складання і тести](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Джерело істини
 
@@ -70,4 +73,7 @@ Invalid Yoko Script examples: 0
 
 Це підтверджує відповідність каталогу, але не замінює ігровий тест на сервері. Якщо навігація порожня, відкрийте [усунення проблем](UA-Troubleshooting).
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [Складання і тести](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

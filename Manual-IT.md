@@ -1,16 +1,19 @@
 # ClassicUO — Guida italiana
 
-[Lingue](Languages) · [Wiki dettagliata in russo](Home)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Wiki dettagliata in italiano
 
 1. [Installazione e aggiornamento](IT-Installation)
 2. [Funzioni Bad Newbie](IT-Bad-Newbie)
-3. [Panoramica di Age of Power](Age-of-Power)
-4. [Comandi console del server](Age-of-Power-Console-Commands)
-5. [Missioni](Age-of-Power-Quests)
-6. [Artigianato](Age-of-Power-Crafting)
-7. [Risorse](Age-of-Power-Resources)
+3. [Panoramica di Age of Power](IT-Age-of-Power)
+4. [Comandi console del server](IT-Age-of-Power-Console-Commands)
+5. [Missioni](IT-Age-of-Power-Quests)
+6. [Artigianato](IT-Age-of-Power-Crafting)
+7. [Risorse](IT-Age-of-Power-Resources)
 8. [Yoko Runtime e IDE](IT-Yoko)
 9. [AutoLoad e macro](IT-AutoLoad)
 10. [API Manual e Inspector](IT-API-Manual)
@@ -128,4 +131,7 @@ Prima di usare automazioni, verificare le regole del server. Non pubblicare cred
 
 ---
 
-[Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Panoramica di Age of Power](Age-of-Power) · [Comandi console del server](Age-of-Power-Console-Commands) · [Missioni](Age-of-Power-Quests) · [Artigianato](Age-of-Power-Crafting) · [Risorse](Age-of-Power-Resources) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [API Manual](IT-API-Manual) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,9 @@
 # Bad Newbie settings
 
-[English guide](Manual-EU) · [Installation](EU-Installation) · [Yoko](EU-Yoko) · [AutoLoad](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
+**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 Open **Options → Bad Newbie**. Changes are applied with **Apply** and are stored in the appropriate character profile or global settings area.
 
@@ -42,10 +45,13 @@ Selectable fields include the server label, local label, serial, graphic/body/ti
 
 Info Bar supports 25 player values. It measures each cell from its text, draws an outer frame and separators, and wraps or stacks cells when the bar becomes narrow. Text should not cross a separator.
 
-Weapon Damage uses confirmed data in priority order: extended server status, weapon OPL, known client base data, then `N/A`. Hidden attributes that the server never sends cannot be reconstructed and must not be invented.
+Weapon Damage uses available data in priority order: extended server status, weapon OPL, known client base data, then `N/A`. Hidden attributes that the server never sends cannot be reconstructed.
 
 ## Automation and experimental options
 
 Bad Newbie also contains AutoLoot, AutoBuy and AutoSell rules and experimental options such as Auto Open Doors, click automove and standard UO hotkey handling. Auto Open Doors acts on a concrete door serial before a step and limits repeated action for the same door to roughly 500 ms. Experimental checkboxes are saved with **Apply**.
 
-[English guide](Manual-EU) · [Installation](EU-Installation) · [Yoko](EU-Yoko) · [AutoLoad](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
+**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

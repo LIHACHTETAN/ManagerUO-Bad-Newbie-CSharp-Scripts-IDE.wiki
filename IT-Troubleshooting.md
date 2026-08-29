@@ -1,6 +1,9 @@
 # Risoluzione dei problemi — Italiano
 
-[Manuale](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [API Manual](IT-API-Manual) · [Build e test](IT-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## API Manual vuoto
 
@@ -73,4 +76,7 @@ Controllare checkbox, distanza, serial raggiungibile e regole del server. L’az
 
 Controllare permessi di scrittura, profilo attivo ed eventuali client simultanei che scrivono le stesse impostazioni. Le opzioni Experimental devono rimanere salvate dopo Apply e riapertura.
 
-[Indietro: Build e test](IT-Build-and-Testing) · [Al manuale italiano](Manual-IT)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

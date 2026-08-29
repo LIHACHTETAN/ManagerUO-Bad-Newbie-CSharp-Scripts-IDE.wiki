@@ -1,5 +1,10 @@
 # Локализация
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 Сборка содержит десять вариантов интерфейса.
 
 | Код в меню | Язык |
@@ -33,3 +38,8 @@
 Выбор применяется сразу и сохраняется в настройках. Внутри кода используется culture-safe сопоставление, поэтому запуск не должен завершаться `CultureNotFoundException` даже в режиме invariant globalization.
 
 Если отдельное пояснение осталось на английском, это означает отсутствующий перевод конкретной строки, а не изменение имени API-команды.
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

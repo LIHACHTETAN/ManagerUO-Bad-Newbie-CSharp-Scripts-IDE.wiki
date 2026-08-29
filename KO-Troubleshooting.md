@@ -1,6 +1,9 @@
 # 문제 해결
 
-[개요](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko](KO-Yoko) · [AutoLoad](KO-AutoLoad) · [API Manual](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## API Manual이 비어 있음
 
@@ -93,4 +96,7 @@ self/Other Player/NPC/Monster 중 같은 그룹의 설정을 사용하고 있는
 - 계정, 비밀번호 및 비공개 서버 정보를 제거한 최소 스크립트;
 - 항상 발생하는지, 특정 shard/데이터에서만 발생하는지.
 
-[이전: 빌드 및 테스트](KO-Build-and-Testing) · [개요로 돌아가기](Manual-KO)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

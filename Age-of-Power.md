@@ -1,40 +1,34 @@
 # Age of Power — справочник сервера
 
-Этот раздел собирает подтверждённую публичную информацию об игровом сервере **Age of Power** отдельно от документации клиента ClassicUO и Yoko Injection.
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
+Здесь собрана игровая информация сервера **Age of Power**: команды, квесты, NPC, координаты, крафт, ресурсы и изображения предметов.
 
 ## Разделы
 
 | Раздел | Что находится внутри |
 | --- | --- |
 | [Консольные команды игроков](Age-of-Power-Console-Commands) | Серверные речевые команды, точное написание и назначение. |
-| [Постоянные квесты](Age-of-Power-Quests) | Квестовые NPC, официальные изображения и ориентиры, координаты, стоимость, цели, порядок выполнения и награды. |
-| [Архив квестов и событий](Age-of-Power-Quest-Archive) | Прошедшие или датированные события; они не выдаются за постоянно доступные. |
-| [Крафт и ресурсы](Age-of-Power-Crafting) | Навигация по официальным таблицам предметов, навыков и материалов. |
+| [Постоянные квесты](Age-of-Power-Quests) | Квестовые NPC, изображения и ориентиры, координаты, стоимость, цели, порядок выполнения и награды. |
+| [Архив квестов и событий](Age-of-Power-Quest-Archive) | Датированные квесты, события и изменения сервера. |
+| [Крафт и ресурсы](Age-of-Power-Crafting) | Навигация по таблицам предметов, навыков и материалов. |
 | [Доспехи](Age-of-Power-Crafting-Armor) | Ring Mail, Chain Mail, Plate Mail, кожа и особые доспехи. |
 | [Оружие и Bowcraft](Age-of-Power-Crafting-Weapons) | Обычное, золотое, магическое и стрелковое оружие. |
 | [Carpentry](Age-of-Power-Crafting-Carpentry) | Доски, мебель, контейнеры, щиты, посохи и фурнитура. |
 | [Tinkering](Age-of-Power-Crafting-Tinkering) | Таблица механика, инструменты и механические изделия. |
 | [Tailoring, Cooking и Alchemy](Age-of-Power-Crafting-Consumables) | Ткань, кожа, еда, зелья, камни и связанные реагенты. |
-| [Справочник ресурсов](Age-of-Power-Resources) | Названия материалов, официальные изображения доступных ресурсов и переходы к рецептам, где они используются. |
-
-## Как проверяется информация
-
-1. Основной источник — официальная документация и публикации на [aop-online.net](https://aop-online.net/).
-2. Точные названия предметов, NPC, команд и ресурсов сохраняются как в официальном источнике.
-3. Старые публикации получают дату источника. Датированное событие не помечается как действующий постоянный квест.
-4. Если официальный источник не приводит координаты, стоимость, команду или награду, поле помечается **«не опубликовано»**. Значение не угадывается.
-5. Сервер может изменить баланс без обновления старой статьи. При расхождении приоритет имеет текущее игровое меню/ответ сервера и более новая официальная публикация.
+| [Справочник ресурсов](Age-of-Power-Resources) | Названия материалов, изображения доступных ресурсов и переходы к рецептам, где они используются. |
 
 ## Важно о командах
 
 Команды Age of Power отправляются серверу как речь. Они не являются командами локальной консоли ClassicUO и не входят в [Runtime API Manual](Runtime-API-Manual). В Yoko-скрипте для них используется `UO.Say(...)`.
 
-## Официальные каталоги
-
-- [Общие вопросы](https://aop-online.net/general-issues/)
-- [Предметы и крафт](https://aop-online.net/items/)
-- [Постоянные квесты гильдии охотников](https://aop-online.net/quests/)
-- [Рубрика «Квесты»](https://aop-online.net/category/quests/)
-- [Обновления игрового мира](https://aop-online.net/category/patch-note/)
-
 См. также: [безопасность и правила серверов](Security-and-Server-Rules).
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

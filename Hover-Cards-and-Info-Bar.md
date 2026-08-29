@@ -1,5 +1,10 @@
 # Hover Cards и Info Bar
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ## Карточка при наведении
 
 World-hover карточка поддерживает:
@@ -45,7 +50,7 @@ World-hover карточка поддерживает:
 1. расширенный status/данные сервера;
 2. серверный OPL предмета;
 3. известные базовые данные клиента;
-4. `N/A`, если подтверждённых данных нет.
+4. `N/A`, если доступных данных нет.
 
 Скрытые серверные свойства, которые сервер не отправляет, получить невозможно. Клиент не должен подменять их догадкой.
 
@@ -59,5 +64,9 @@ Info Bar поддерживает 25 значений персонажа и бе
 - текст не должен заходить за разделитель;
 - при уменьшении ширины значения переносятся или складываются в дополнительные ряды.
 
-Диапазон Weapon Damage отображается после экипировки только при наличии подтверждённого источника. Если источник не найден, показывается `N/A` вместо нуля или многоточия.
+Диапазон Weapon Damage отображается после экипировки только при наличии доступных серверных или клиентских данных. Если диапазон определить нельзя, показывается `N/A` вместо нуля или многоточия.
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

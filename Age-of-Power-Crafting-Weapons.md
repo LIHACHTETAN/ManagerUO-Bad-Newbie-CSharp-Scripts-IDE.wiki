@@ -1,10 +1,15 @@
 # Age of Power — оружие и Bowcraft
 
-[Официальная галерея результатов крафта →](Age-of-Power-Crafting-Weapons-Gallery)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
+[галерея результатов крафта →](Age-of-Power-Crafting-Weapons-Gallery)
 
 ## Обычное оружие Blacksmithing
 
-Источник: [официальная таблица Weapons](https://aop-online.net/weapons/), обновлена 22.02.2018. Свойства и требования по статам на этой странице не опубликованы.
+Свойства и требования по статам на этой странице не указаны.
 
 | Изделие | Blacksmithy | Ресурсы |
 | --- | ---: | --- |
@@ -37,7 +42,7 @@
 | Haleberd | 39% | 20 iron ingots |
 | Cannon Ball | 40% | 10 iron ingots |
 
-Написания `Skining`, `Ballte` и `Haleberd` сохранены как в официальной таблице.
+Написания `Skining`, `Ballte` и `Haleberd` сохранены без исправлений.
 
 ### Улучшенное оружие
 
@@ -48,8 +53,6 @@
 | Katana of Spirit | 97% | 1 Sapphire Stone + 8 iron + 200 dull cupper + 200 shadow + 10 silver + 10 mythril ingots |
 
 ## Golden works
-
-Источник: [официальная таблица Golden works](https://aop-online.net/golden-works/), обновлена 22.02.2018.
 
 | Изделие | Blacksmithy | Ресурсы |
 | --- | ---: | --- |
@@ -63,8 +66,6 @@
 | 80 Gold Coins | 93% | 80 golden ingots |
 
 ## Bowcraft — луки
-
-Источник: [официальная таблица Bowcraft](https://aop-online.net/bowcraft-2/), обновлена 08.11.2024.
 
 | Лук | STR / DEX / INT | Урон | Скорость | Навык | Ресурсы |
 | --- | --- | --- | ---: | --- | --- |
@@ -95,19 +96,17 @@
 
 ## Blood Crossbow
 
-Официальные страницы [Unique equipment](https://aop-online.net/aopuniques/) и [Bowcraft](https://aop-online.net/bowcraft-2/) расходятся в описании цепочки, поэтому обе версии сохранены.
+Описания цепочки в Unique equipment и Bowcraft расходятся, поэтому обе версии сохранены.
 
-| Источник | Рецепт |
+| Раздел | Схема |
 | --- | --- |
 | Unique equipment | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 Heavy Yew Crossbows; recipe scroll — награда за Mutant Cultist. |
 | Unique equipment | Poison upgrade: 2 Blood Crossbows + 50 essence of poisonous blood. Fire upgrade: 2 Blood Crossbows + 50 essence of boiling blood. |
 | Bowcraft table | 2 Blood Crossbows → Poison/Fire Charge level 2; затем соответствующий Charge + 25 essence → Poison/Fire Crossbow. |
 
-Skill и причина несовпадения двух официальных схем не опубликованы; проверьте текущий craft menu.
+Skill не указан; две схемы расходятся, поэтому проверьте текущий craft menu.
 
 ## Arcane weapon chain
-
-Источник: [официальная публикация от 06.05.2025](https://aop-online.net/alchemy_weapon/).
 
 | Результат | Ресурсы |
 | --- | --- |
@@ -115,12 +114,17 @@ Skill и причина несовпадения двух официальных
 | Force | 2 одинаковых Might weapon + 2 essence of fireproof |
 | Power | 2 одинаковых Force weapon + 3 essence of fireproof |
 | Vanquishing | 2 одинаковых Power weapon + 4 essence of fireproof |
-| Arcane | Vanquishing weapon + ресурсы, показываемые double-click; точный публичный список не опубликован |
+| Arcane | Vanquishing weapon + ресурсы, показываемые double-click; точный публичный список не указан |
 
-Оружие должно иметь одинаковые type, tier и lifetime. Поддержанные типы в публикации: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. Lifetime Arcane — 7 дней; skill не опубликован.
+Оружие должно иметь одинаковые type, tier и lifetime. Поддержанные типы: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. Lifetime Arcane — 7 дней; skill не указан.
 
 ## Не крафтовые уникальные предметы
 
-Страница [Unique equipment](https://aop-online.net/aopuniques/) перечисляет `Cold Bow`, `Venomstrike`, `Orc’s Blade` и `Secret Wizard’s Hat` как добычу, а не обычный рецепт. `Elven Glefa` и `Dragon bone bow` требуют instruction scroll, но полный публичный рецепт отсутствует. Они не помечены здесь как свободно крафтовые.
+Страница Unique equipment перечисляет `Cold Bow`, `Venomstrike`, `Orc’s Blade` и `Secret Wizard’s Hat` как добычу, а не обычный рецепт. `Elven Glefa` и `Dragon bone bow` требуют instruction scroll, но полный публичный рецепт отсутствует. Они не помечены здесь как свободно крафтовые.
 
 См. также: [крафт](Age-of-Power-Crafting), [Carpentry](Age-of-Power-Crafting-Carpentry), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

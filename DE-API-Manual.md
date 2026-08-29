@@ -1,6 +1,9 @@
 # API Manual und Inspector — Deutsch
 
-[Handbuch](Manual-DE) · [Vollständige Runtime API](Runtime-API-Manual) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko](DE-Yoko) · [AutoLoad](DE-AutoLoad) · [Build & Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Runtime ist die einzige Quelle
 
@@ -69,4 +72,7 @@ Diese Kontrolle verhindert veraltete Einträge, nicht registrierte Befehle, fals
 
 Prüfen Sie, ob die Full-Edition verwendet wird, ob alle Yoko-/Theia-Dateien neben `ClassicUO.exe` vorhanden sind und ob keine alten IDE-Dateien darüberkopiert wurden. Eine leere linke Navigation bedeutet meist, dass die Oberfläche geöffnet wurde, aber der Runtime-Katalog nicht geladen wurde. Details stehen unter [Fehlerbehebung](DE-Troubleshooting).
 
-[Zurück: AutoLoad](DE-AutoLoad) · [Weiter: Build & Tests](DE-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

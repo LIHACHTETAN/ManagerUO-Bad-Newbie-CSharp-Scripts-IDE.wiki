@@ -1,6 +1,9 @@
 # API Manual と Inspector
 
-[概要](Manual-JA) · [完全な Runtime API](Runtime-API-Manual) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 唯一の情報源
 
@@ -75,4 +78,7 @@ Invalid Yoko Script examples: 0
 
 画面枠は開くのに navigation が空なら、frontend が Runtime catalog を取得できていない可能性があります。フル `client`、完全な Yoko payload、古い IDE フォルダーを上書きしていないことを確認し、フルクライアントを再起動してください。詳しくは[トラブルシューティング](JA-Troubleshooting#api-manual-が空)を参照してください。
 
-[戻る：AutoLoad](JA-AutoLoad) · [次へ：ビルドとテスト](JA-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,9 @@
 # Налаштування Bad Newbie
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання і тести](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 Відкрийте **Options → Bad Newbie**. Зміни застосовуються кнопкою **Apply** і зберігаються у відповідній частині профілю персонажа або глобальних налаштувань.
 
@@ -48,4 +51,7 @@ Weapon Damage бере лише підтверджені дані в таком�
 
 Є правила AutoLoot, AutoBuy, AutoSell і додаткові параметри, серед яких Auto Open Doors, click automove та стандартні UO hotkeys. Auto Open Doors діє на конкретний serial дверей перед кроком і обмежує повторення для тих самих дверей приблизно 500 мс. Прапорці Experimental зберігаються через **Apply**.
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання і тести](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,9 @@
 # Yoko Runtime 및 IDE
 
-[개요](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [AutoLoad](KO-AutoLoad) · [API Manual](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 Yoko Runtime은 Yoko BASIC 스크립트를 실행하고 `UO.*` 호출을 ClassicUO의 실제 기능에 연결합니다. 내장 IDE는 **Eclipse Theia**와 Monaco editor를 사용합니다.
 
@@ -80,4 +83,7 @@ API 호출의 실제 반환값을 보려면 결과를 변수에 저장하고 다
 
 Runtime은 격리된 worker, 준비된 source cache, 협력적 yielding 및 게임 스레드로 전달하는 작업량 제한을 사용합니다. 그래도 긴 반복문에는 `UO.Wait(...)`를 사용하고 대기 없는 active loop를 만들지 마십시오.
 
-[이전: Bad Newbie](KO-Bad-Newbie) · [다음: AutoLoad](KO-AutoLoad)
+<!-- LOCALIZED-NAVIGATION:START -->
+**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
+**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

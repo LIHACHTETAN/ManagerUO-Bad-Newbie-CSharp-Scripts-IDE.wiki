@@ -1,6 +1,9 @@
 # Складання й тестування
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Вимоги для складання
 
@@ -67,4 +70,7 @@ npm run build
 
 Автоматичні тести не замінюють візуальний запуск на справжньому сервері. Окремо перевіряйте рендеринг ігрових даних, серверні gump, специфічні пакети шарда й функції, чиї дані надсилає сервер.
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
+**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

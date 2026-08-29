@@ -1,0 +1,130 @@
+# Age of Power — 武器と Bowcraft
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
+[クラフト成果物ギャラリー →](JA-Age-of-Power-Crafting-Weapons-Gallery)
+
+## 通常の Blacksmithing 武器
+
+特性とステータス要件は不明です。
+
+| アイテム | Blacksmithy | リソース |
+| --- | ---: | --- |
+| Dagger | 11% | 3 iron ingots |
+| Skining Knife | 26% | 3 iron ingots |
+| Cutlass | 22% | 8 iron ingots |
+| Kryss | 31% | 8 iron ingots |
+| Katana | 43% | 8 iron ingots |
+| Scimitar | 37% | 10 iron ingots |
+| Broad Sword | 22% | 10 iron ingots |
+| Long Sword | 35% | 12 iron ingots |
+| Viking Sword | 43% | 14 iron ingots |
+| Mace | 19% | 6 iron ingots |
+| Maul | 34% | 10 iron ingots |
+| War Mace | 40% | 14 iron ingots |
+| War Hammer | 16% | 16 iron ingots |
+| Hammer Pick | 45% | 18 iron ingots |
+| Short Spear | 42% | 6 iron ingots |
+| War Fork | 31% | 12 iron ingots |
+| Spear | 24% | 12 iron ingots |
+| Pitchfork | 24% | 10 iron ingots |
+| Double Axe | 30% | 12 iron ingots |
+| Battle Axe | 45% | 14 iron ingots |
+| Large Ballte Axe | 35% | 14 iron ingots |
+| Axe | 45% | 14 iron ingots |
+| Two-Handed Axe | 45% | 16 iron ingots |
+| Executioner’s Axe | 45% | 16 iron ingots |
+| War Axe | 38% | 16 iron ingots |
+| Bardiche | 45% | 18 iron ingots |
+| Haleberd | 39% | 20 iron ingots |
+| Cannon Ball | 40% | 10 iron ingots |
+
+ここで使う表記: `Skining`、`Ballte`、`Haleberd`。
+
+### 強化武器
+
+| アイテム | Blacksmithy | リソース |
+| --- | ---: | --- |
+| Enhanced long sword | 96% | 12 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
+| Enhanced large battle axe | 96% | 14 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
+| Katana of Spirit | 97% | 1 Sapphire Stone + 8 iron + 200 dull cupper + 200 shadow + 10 silver + 10 mythril ingots |
+
+## Golden 製作品
+
+| アイテム | Blacksmithy | リソース |
+| --- | ---: | --- |
+| Golden Kryss | 89% | 8 golden ingots |
+| Golden Viking Sword | 89% | 14 golden ingots |
+| Golden War Mace | 89% | 14 golden ingots |
+| Golden Double Axe | 89% | 12 golden ingots |
+| 10 Gold Coins | 92% | 10 golden ingots |
+| 20 Gold Coins | 92% | 20 golden ingots |
+| 40 Gold Coins | 93% | 40 golden ingots |
+| 80 Gold Coins | 93% | 80 golden ingots |
+
+## Bowcraft — 弓
+
+| 弓 | STR / DEX / INT | ダメージ | 速度 | スキル | リソース |
+| --- | --- | --- | ---: | --- | --- |
+| Newbybow | 20 / 40 / 20 | 5–20 | 17 | Bowcraft 30% | 6 normal logs |
+| Hunterbow | 70 / 60 / 50 | 10–25 | 17 | Bowcraft 55% | 8 normal + 1 pitch logs |
+| Rangerbow | 80 / 80 / 66 | 10–25 | 20 | Bowcraft 60% | 6 normal + 4 flexible logs + 1 bowstring |
+| Armybow | 80 / 100 / 70 | 8–28 | 22 | Bowcraft 70% | 6 normal + 4 flexible + 4 olive logs + 1 bowstring |
+| Warbow | 85 / 110 / 70 | 8–30 | 27 | Bowcraft 74% | 6 normal + 4 flexible + 6 orcish logs + 1 bowstring |
+| Longbow | 90 / 120 / 70 | 12–45 | 15 | Bowcraft 80% | 6 normal + 6 flexible + 6 limber logs + 1 bowstring |
+| Masterbow | 90 / 140 / 80 | 10–35 | 30 | Bowcraft 90% | 8 normal + 6 fragrant + 6 redwood logs + 1 bowstring |
+| Crusaderbow | 95 / 150 / 80 | 10–40 | 30 | Bowcraft 95% | 10 normal + 6 dracaena + 6 elven logs + 1 bowstring |
+| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 gods + 8 gnome logs + 1 bowstring |
+| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 gods logs + 1 bowstring |
+| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 gods + 12 dracaena logs + 1 bowstring |
+
+## Bowcraft — クロスボウ
+
+| クロスボウ | STR / DEX / INT | ダメージ | 速度 | スキル | リソース |
+| --- | --- | --- | ---: | --- | --- |
+| Newbie Crossbow | 20 / 40 / 40 | 6–20 | 12 | Bowcraft 45% | 22 normal logs + 5 iron ingots |
+| Light Crossbow | 80 / 140 / 80 | 10–35 | 15 | Bowcraft 78%, Tinkering 66% | 1 iron wire + 1 iron gears + 12 normal + 6 burnt logs |
+| Hunting Crossbow | 90 / 150 / 80 | 10–35 | 17 | Bowcraft 84%, Tinkering 65% | 1 silver wire + 1 iron wire + 1 agapite gears + 12 normal + 8 sonorous logs |
+| Army Crossbow | 100 / 160 / 80 | 10–35 | 20 | Bowcraft 88%, Tinkering 70% | 1 iron wire + 2 silver wires + 1 mythril gears + 12 normal + 10 sulfuric logs |
+| Heavy Crossbow | 100 / 140 / 80 | 10–45 | 17 | Bowcraft 92.5%, Tinkering 80% | 1 iron wire + 1 gold wire + 1 iron gears + 8 sparkling + 18 fragrant logs |
+| Heavy Siege Crossbow | 100 / 160 / 80 | 15–48 | 18 | Bowcraft 97.5%, Tinkering 85% | 1 iron wire + 2 gold wires + 2 agapite gears + 18 normal + 10 glacial logs |
+| Heavy Yew Crossbow | 100 / 180 / 80 | 35–50 | 20 | Bowcraft 99.9%, Tinkering 90% | 1 iron wire + 1 Holy wire + 2 mythril gears + 18 normal + 12 fumed logs |
+| Improved Heavy Yew | 100 / 180 / 80 | 30–45 + bonus NPC damage | 20 | Bowcraft 99.9%, Tinkering 97.5% | 5 Heavy Yew + 5 Army + 5 Hunting Crossbows + 20 pitch logs |
+
+## Blood Crossbow の作製
+
+固有装備と Bowcraft では、作製チェーンが互いに矛盾しています。
+
+| セクション | 手順 |
+| --- | --- |
+| 固有装備 | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 Heavy Yew Crossbows。recipe scroll — Mutant Cultist の報酬。 |
+| 固有装備 | Poison 強化: 2 Blood Crossbows + 50 essence of poisonous blood。Fire 強化: 2 Blood Crossbows + 50 essence of boiling blood。 |
+| Bowcraft 表 | 2 Blood Crossbows → Poison/Fire Charge level 2。次に対応する Charge + 25 essence → Poison/Fire Crossbow。 |
+
+スキル要件は不明です。二つの手順が矛盾するため、現在のクラフトメニューを参照してください。
+
+## Arcane 武器チェーン
+
+| 結果 | リソース |
+| --- | --- |
+| Might | 同一の Ruin 武器 2 個 + 1 essence of fireproof |
+| Force | 同一の Might 武器 2 個 + 2 essence of fireproof |
+| Power | 同一の Force 武器 2 個 + 3 essence of fireproof |
+| Vanquishing | 同一の Power 武器 2 個 + 4 essence of fireproof |
+| Arcane | Vanquishing 武器 + ダブルクリックで表示されるリソース。正確な一覧は不明 |
+
+武器は種類、tier、lifetime が同一でなければなりません。対応する種類: `Viking Sword`、`Broad sword`、`Scimitar`、`Kryss`、`Pithfork`、`Spear`、`Bardiche`、`Halberd`。Arcane の lifetime は 7 日です。スキル要件は不明です。
+
+## クラフトできない固有アイテム
+
+`Cold Bow`、`Venomstrike`、`Orc’s Blade`、`Secret Wizard’s Hat` は通常レシピではなく loot です。`Elven Glefa` と `Dragon bone bow` には instruction scroll が必要ですが、完全なレシピは不明です。
+
+関連項目: [クラフト](JA-Age-of-Power-Crafting)、[Carpentry](JA-Age-of-Power-Crafting-Carpentry)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

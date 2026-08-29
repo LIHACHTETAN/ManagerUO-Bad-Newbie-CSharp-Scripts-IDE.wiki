@@ -1,8 +1,13 @@
 # Age of Power — Tinkering
 
-> Источник: [официальная таблица Tinkering](https://aop-online.net/tinkering/), обновлена 05.11.2024. Пустой skill в исходной таблице обозначен **«не опубликовано»**.
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
-[Официальная галерея результатов крафта →](Age-of-Power-Crafting-Tinkering-Gallery)
+> Пустой skill в исходной таблице обозначен **«не указано»**.
+
+[галерея результатов крафта →](Age-of-Power-Crafting-Tinkering-Gallery)
 
 ## Parts и механизмы
 
@@ -33,12 +38,12 @@
 | Silver Earrings | 73% | 6 silver ingots |
 | Silver Ring | 74% | 3 silver ingots |
 | Silver Bracelet | 75% | 6 silver ingots |
-| Golden Necklace, 2 вида | Не опубликовано | 4 golden ingots |
-| Golden Earrings | Не опубликовано | 6 golden ingots |
-| Golden Ring | Не опубликовано | 3 golden ingots |
-| Golden Bracelet | Не опубликовано | 6 golden ingots |
+| Golden Necklace, 2 вида | Не указано | 4 golden ingots |
+| Golden Earrings | Не указано | 6 golden ingots |
+| Golden Ring | Не указано | 3 golden ingots |
+| Golden Bracelet | Не указано | 6 golden ingots |
 | Reflection Bracelet | 99% | 15 golden + 15 valorite + 15 verite ingots + Volcanic Ash |
-| Improved Bracelet | 99% в таблице; 99.8% в patch note | 5 bracelets + 15 golden + 15 holy ingots |
+| Improved Bracelet | 99% / 99.8% — указаны оба значения | 5 bracelets + 15 golden + 15 holy ingots |
 
 ## Кольца регенерации
 
@@ -61,7 +66,7 @@
 | +2 Ring | 6 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightsade + Eye of Newt | ±2 |
 | +2 Bracelet | 8 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightshade + Eye of Newt | ±2 |
 
-Для +2 Ability/Legerity Bracelet официальный источник указывает `50 Bloodmoss` вместо Nightshade.
+Для +2 Ability/Legerity Bracelet указано `50 Bloodmoss` вместо Nightshade.
 
 ## Carpentry tools
 
@@ -74,7 +79,7 @@
 | Dovetail Saw | 20% | 4 |
 | Dowetail Saw | 24% | 4 |
 
-Оба написания saw присутствуют в официальной таблице как разные строки.
+Оба написания saw сохранены как разные строки.
 
 ## Инструменты
 
@@ -115,7 +120,7 @@
 | --- | ---: | --- |
 | Brass Box | 55% | 14 iron ingots |
 | Metal Chest | 65% | 18 iron ingots |
-| Silver Chest | 75% | 18 iron ingots — именно так в источнике |
+| Silver Chest | 75% | 18 iron ingots — именно так указано |
 | Empty Bottle | 55% | 4 iron ingots |
 | Empty Vessel | 65% | 2 Merkite + 1 Silver ingot |
 | Empty Vial | 58% | 3 iron ingots |
@@ -163,7 +168,7 @@
 
 ## Wyrm Bone Armor
 
-В официальной таблице колонка называется `Tinkering & Alchemy`, и для каждой части указано `95%`; источник не уточняет, обязательны ли оба навыка.
+Колонка называется `Tinkering & Alchemy`, и для каждой части указано `95%`; не уточнено, обязательны ли оба навыка.
 
 | Часть | Black Rock ingots | Wyrm bone | Wyrm heart | Mythril + Verite + Valorite ingots |
 | --- | ---: | ---: | ---: | --- |
@@ -179,8 +184,13 @@
 | --- | ---: | --- |
 | Anvil | 60% | 150 iron ingots |
 | Small Forge | 70% | 200 iron ingots |
-| Large Forge | Не опубликовано | 250 iron ingots |
-| Fireplace | Не опубликовано | 200 iron ingots |
+| Large Forge | Не указано | 250 iron ingots |
+| Fireplace | Не указано | 200 iron ingots |
 | Oven | 80% | 200 iron ingots |
 
 См. также: [крафт](Age-of-Power-Crafting), [доспехи](Age-of-Power-Crafting-Armor), [Carpentry](Age-of-Power-Crafting-Carpentry), [ресурсы](Age-of-Power-Resources).
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

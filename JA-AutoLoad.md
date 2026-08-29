@@ -1,6 +1,9 @@
 # AutoLoad、マクロ、スクリプト保存
 
-[概要](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [API Manual](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## ディレクトリ規則
 
@@ -82,4 +85,7 @@ Yoko Auto Load と Yoko Example は共通 Runtime のキューから起動され
 - Yoko Example が通常のマクロプロファイルへ保存される；
 - 新規 IDE ファイルは `Autoload\Scripts`、既存ファイルは元の場所へ保存される。
 
-[戻る：Yoko](JA-Yoko) · [次へ：API Manual](JA-API-Manual)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

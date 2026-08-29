@@ -1,6 +1,9 @@
 # Installation
 
-[English guide](Manual-EU) · [Bad Newbie](EU-Bad-Newbie) · [Yoko](EU-Yoko) · [AutoLoad](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
+**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Requirements
 
@@ -57,4 +60,7 @@ See [Yoko Runtime and IDE](EU-Yoko) and [AutoLoad and macros](EU-AutoLoad).
 
 Back up your own profiles, AutoLoad files, `Autoload\Scripts` and custom `Fonts` before replacing the client. Extract the new package into a clean directory and copy back only personal data. Do not overlay old executables, IDE extensions or generated dependencies onto the new payload, because mixed files can restore old defects.
 
-[English guide](Manual-EU) · [Bad Newbie](EU-Bad-Newbie) · [Yoko](EU-Yoko) · [AutoLoad](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
+**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

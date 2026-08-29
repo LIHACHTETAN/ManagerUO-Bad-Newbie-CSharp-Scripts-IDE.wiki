@@ -1,16 +1,19 @@
 # ClassicUO — English Guide
 
-[Languages](Languages) · [Detailed Russian Wiki](Home)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
+**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Detailed English topics
 
 - [Installation](EU-Installation)
 - [Bad Newbie settings](EU-Bad-Newbie)
-- [Age of Power overview](Age-of-Power)
-- [Server console commands](Age-of-Power-Console-Commands)
-- [Quests](Age-of-Power-Quests)
-- [Crafting](Age-of-Power-Crafting)
-- [Resources](Age-of-Power-Resources)
+- [Age of Power overview](EU-Age-of-Power)
+- [Server console commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
 - [Yoko Injection Runtime and IDE](EU-Yoko)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual and Inspector](EU-API-Manual)
@@ -140,3 +143,8 @@ The API audit reports zero missing entries, zero unregistered entries, zero inva
 - Missing NPC cast indicator: check the NPC/Monster switch, non-zero length, visibility range, and whether the server sends a detectable action.
 
 Before using automation, verify the rules of your game server. Never publish account credentials, private profiles, logs, or copyrighted game data.
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
+**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

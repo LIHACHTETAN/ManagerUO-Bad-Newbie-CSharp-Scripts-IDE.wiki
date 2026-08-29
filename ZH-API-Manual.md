@@ -1,6 +1,9 @@
 # API Manual 與 Inspector
 
-[總覽](Manual-ZH) · [完整 Runtime API](Runtime-API-Manual) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko](ZH-Yoko) · [AutoLoad](ZH-AutoLoad) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 唯一可信來源
 
@@ -75,4 +78,7 @@ Invalid Yoko Script examples: 0
 
 如果框架已開啟但左側沒有項目，通常是 frontend 未取得 Runtime catalog。請確認使用完整 `client`、Yoko payload 完整、沒有覆蓋舊 IDE 目錄，然後重新啟動完整客戶端。完整流程見[疑難排解](ZH-Troubleshooting#api-manual-空白)。
 
-[上一頁：AutoLoad](ZH-AutoLoad) · [下一頁：建置與測試](ZH-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

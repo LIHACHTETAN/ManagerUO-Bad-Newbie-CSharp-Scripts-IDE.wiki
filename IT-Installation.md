@@ -1,6 +1,9 @@
 # Installazione — Italiano
 
-[Manuale](Manual-IT) · [Bad Newbie](IT-Bad-Newbie) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [API Manual](IT-API-Manual) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Requisiti
 
@@ -77,3 +80,8 @@ Estrarre la nuova distribuzione in una cartella vuota e copiare soltanto i propr
 - L’edizione Without Yoko non mostra la pagina Yoko né macro Yoko.
 
 [Avanti: Bad Newbie](IT-Bad-Newbie)
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

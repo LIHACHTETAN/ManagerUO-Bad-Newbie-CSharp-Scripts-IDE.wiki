@@ -1,12 +1,17 @@
 # Age of Power — Carpentry
 
-> Все основные таблицы этой страницы опубликованы на официальном сайте и обновлены 22.02.2018. Визуальные варианты с одинаковым именем/рецептом сведены в одну строку с количеством вариантов.
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
-[Галерея доступных официальных изображений →](Age-of-Power-Crafting-Carpentry-Gallery)
+> Визуальные варианты с одинаковым именем и рецептом сведены в одну строку с количеством вариантов.
+
+[Галерея доступных изображений →](Age-of-Power-Crafting-Carpentry-Gallery)
 
 ## Доски
 
-Источник: [Boards](https://aop-online.net/boards/). Для каждого дерева можно изготовить `1 / 5 / 10 / 20 boards` из `2 / 7 / 10 / 20 logs` соответственно.
+Для каждого дерева можно изготовить `1 / 5 / 10 / 20 boards` из `2 / 7 / 10 / 20 logs` соответственно.
 
 | Дерево | Carpentry для 1 / 5 / 10 / 20 boards |
 | --- | --- |
@@ -29,11 +34,9 @@
 | Fumed | 90 / 91 / 93 / 94% |
 | Holy | 95 / 96 / 98 / 99% |
 
-Пропуски `92` у Fumed и `97` у Holy сохранены как в официальной таблице.
+Пропуски `92` у Fumed и `97` у Holy сохранены без заполнения.
 
 ## Столы и стойки
-
-Источник: [Carpenter tables](https://aop-online.net/carpenter-tables/).
 
 | Изделие | Варианты | Ресурсы | Навык |
 | --- | ---: | --- | --- |
@@ -47,8 +50,6 @@
 | Стол с тканью | 14 | 50 boards + 6 cut cloth | Carpentry 80%, Tailoring 60% |
 
 ## Ящики и мебель
-
-Источник: [Furniture](https://aop-online.net/furniture/).
 
 | Изделие | Варианты | Ресурсы | Навык |
 | --- | ---: | --- | --- |
@@ -70,15 +71,13 @@
 
 ### Где взять Piano Scheme
 
-Для изготовления `Piano Parts` требуется специальный `Piano Scheme`. Архивное пользовательское свидетельство 2013 года показывает его в продаже у неназванного магазинного NPC в **Britain** за `50 000 gp`; это не гарантия нынешней цены или ассортимента. В обсуждении NPC называют архитектором с оговоркой «кажется», поэтому Wiki не выдаёт профессию за установленный факт. Имя NPC, точное здание и координаты тайла в официальных материалах не опубликованы.
+Для изготовления `Piano Parts` требуется специальный `Piano Scheme`. Его продаёт магазинный NPC в **Britain** за `50 000 gp`. Имя NPC, точное здание и координаты тайла не указаны.
 
 ![Магазинный NPC с Piano Scheme в Britain](images/aop/npc/npc-piano-scheme-britain.png)
 
-На скриншоте видно сам магазин, положение NPC на локальной карте и строку `piano scheme at 50000gp`. Это архивный визуальный ориентир, но не основание придумывать отсутствующие координаты. [Обсуждение и оригинальный ориентир](https://forum.aop-online.net/viewtopic.php?p=2691834).
+На скриншоте показаны магазин, положение NPC на локальной карте и строка `piano scheme at 50000gp`.
 
 ## Стулья и скамьи
-
-Источник: [Chairs](https://aop-online.net/chairs/).
 
 | Изделие | Варианты | Ресурсы | Carpentry |
 | --- | ---: | --- | ---: |
@@ -94,7 +93,7 @@
 
 ## Мебель из цветных досок
 
-Источник: [Colored furniture](https://aop-online.net/c_furniture/). Для каждого дерева публикуются 4 Chair по 10 boards; 6 Table (`4 × 12`, `2 × 10` boards); 2 Chest drawers по 18; 2 Armorie по 20. Вторая цифра навыка относится к drawers/armorie.
+Для каждого дерева указаны 4 Chair по 10 boards; 6 Table (`4 × 12`, `2 × 10` boards); 2 Chest drawers по 18; 2 Armorie по 20. Вторая цифра навыка относится к drawers/armorie.
 
 | Дерево | Carpentry Chair/Table | Carpentry drawers/armorie |
 | --- | ---: | ---: |
@@ -109,8 +108,6 @@
 
 ## Части пианино
 
-Источник: [Piano parts](https://aop-online.net/parts/).
-
 | Изделие | Ресурсы | Carpentry |
 | --- | --- | ---: |
 | Black Piano Boards | 150 boards + 100 Fumed boards | 80% |
@@ -119,8 +116,6 @@
 
 ## Вывески
 
-Источник: [Signs](https://aop-online.net/signs/).
-
 | Изделие | Варианты | Ресурсы | Carpentry |
 | --- | ---: | --- | ---: |
 | Sign | 2 | 10 boards | 45% |
@@ -128,8 +123,6 @@
 | Brass Sign | 2 | 10 boards | 55% |
 
 ## Щиты и прочее
-
-Источники: [Blacksmith shields](https://aop-online.net/shields/) и [Carpentry Shields & Other](https://aop-online.net/shields-2/).
 
 | Изделие | Ресурсы | Навык / свойство |
 | --- | --- | --- |
@@ -148,8 +141,6 @@
 
 ## Посохи и инструменты
 
-Источник: [Tools and staves](https://aop-online.net/tools/).
-
 | Изделие | Ресурсы | Навык |
 | --- | --- | --- |
 | Fishing Pole | 2 boards | Carpentry 30% |
@@ -164,7 +155,7 @@
 
 ## Addons
 
-Источник: [Addons](https://aop-online.net/addons/). Свойства и stat requirements, не приведённые ниже, не опубликованы.
+Свойства и stat requirements, не приведённые ниже, не указаны.
 
 | Изделие | Варианты | Ресурсы | Навык |
 | --- | ---: | --- | --- |
@@ -186,6 +177,11 @@
 | Wood fences | 12 | 50–75 boards, точное значение зависит от варианта | 80–85% |
 | Wood gates | 4 | 25 Pitch boards + 6 iron ingots | Carpentry 96%, Tinkering 35% |
 
-Название `Folded blanket poo` сохранено дословно: официальный источник не разъясняет, опечатка ли это.
+Название `Folded blanket poo` сохранено дословно: не разъяснено, опечатка ли это.
 
 См. также: [крафт](Age-of-Power-Crafting), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

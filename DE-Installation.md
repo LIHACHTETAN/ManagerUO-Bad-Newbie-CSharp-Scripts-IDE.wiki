@@ -1,6 +1,9 @@
 # Installation — Deutsch
 
-[Handbuch](Manual-DE) · [Bad Newbie](DE-Bad-Newbie) · [Yoko](DE-Yoko) · [AutoLoad](DE-AutoLoad) · [API Manual](DE-API-Manual) · [Build & Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Voraussetzungen
 
@@ -79,3 +82,8 @@ Entpacken Sie eine neue Ausgabe in einen leeren Ordner und übernehmen Sie nur I
 - Die Without-Yoko-Edition zeigt keine Yoko-Seite und keine Yoko-Makros.
 
 [Weiter: Bad Newbie](DE-Bad-Newbie)
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

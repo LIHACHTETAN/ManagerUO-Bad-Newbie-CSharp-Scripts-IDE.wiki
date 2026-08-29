@@ -1,6 +1,9 @@
 # Bad Newbie — Italiano
 
-[Manuale](Manual-IT) · [Installazione](IT-Installation) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [API Manual](IT-API-Manual) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 La pagina **Options → Bad Newbie** raccoglie impostazioni aggiuntive per interfaccia, mondo, movimento, hover e automazione. Premendo **Apply**, i valori vengono applicati e salvati nell’ambito globale o nel profilo del personaggio previsto.
 
@@ -69,4 +72,7 @@ Sono disponibili AutoLoot, AutoBuy e AutoSell con regole per graphic, hue, quant
 
 Le checkbox Experimental devono restare selezionate dopo **Apply**. FPS globale, Auto Open Doors, click automove e gestione delle hotkey UO standard hanno regole di salvataggio dedicate. Auto Open Doors usa il serial concreto della porta prima del passo e limita le richieste ripetute per la stessa porta.
 
-[Indietro: Installazione](IT-Installation) · [Avanti: Yoko](IT-Yoko)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

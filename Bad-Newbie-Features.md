@@ -1,5 +1,10 @@
 # Bad Newbie: обзор возможностей
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ![Bad Newbie — настройки интерфейса](images/bad-newbie-settings-ukrainian.png)
 
 Раздел **Options → Bad Newbie** объединяет расширенные настройки интерфейса, отображения мира, движения и автоматизации. Изменения применяются через **Apply** и сохраняются в профиль.
@@ -32,7 +37,7 @@
 
 ## Info Bar
 
-Поддерживаются 25 игровых параметров персонажа. Ячейки измеряются по содержимому, отделяются разделителями и переносятся при уменьшении ширины. Для оружия показывается только подтверждённый диапазон урона; при отсутствии данных используется `N/A`, а не выдуманное значение.
+Поддерживаются 25 игровых параметров персонажа. Ячейки измеряются по содержимому, отделяются разделителями и переносятся при уменьшении ширины. Для оружия показывается доступный диапазон урона; при отсутствии данных используется `N/A`, а не выдуманное значение.
 
 ## Автоматизация предметов
 
@@ -52,3 +57,8 @@
 - [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar)
 - [Индикаторы каста и движение](Cast-Indicators-and-Movement)
 - [Настройки и профили](Settings-and-Profiles)
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,9 @@
 # API Manual e Inspector — Italiano
 
-[Manuale](Manual-IT) · [Runtime API completo](Runtime-API-Manual) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Il Runtime è l’unica fonte
 
@@ -69,4 +72,7 @@ Il controllo impedisce voci obsolete, comandi non registrati, overload errati ed
 
 Controllare di usare l’edizione completa, che tutti i file Yoko/Theia siano accanto a `ClassicUO.exe` e che nessun vecchio file IDE sia stato copiato sopra. Una navigazione sinistra vuota indica spesso che il frontend si è aperto ma il catalogo Runtime non è stato caricato. Vedere [Risoluzione problemi](IT-Troubleshooting).
 
-[Indietro: AutoLoad](IT-AutoLoad) · [Avanti: Build e test](IT-Build-and-Testing)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
+**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

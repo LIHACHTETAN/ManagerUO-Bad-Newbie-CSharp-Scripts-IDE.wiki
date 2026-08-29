@@ -1,6 +1,9 @@
 # ソースからのビルドとテスト
 
-[概要](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [API Manual](JA-API-Manual) · [トラブルシューティング](JA-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## 開発環境
 
@@ -76,4 +79,7 @@ ZIP 作成後は、新しい一時フォルダーへ展開し、staging tree と
 
 自動テストは実サーバー試験の代用ではありません。server gump、shard 固有 packet extension、ゲームデータ互換性、フォント、hover、Info Bar、キャスト表示、移動を手動確認してください。
 
-[戻る：API Manual](JA-API-Manual) · [次へ：トラブルシューティング](JA-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
+**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

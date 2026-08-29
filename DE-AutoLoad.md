@@ -1,6 +1,9 @@
 # AutoLoad und Makros — Deutsch
 
-[Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko](DE-Yoko) · [API Manual](DE-API-Manual) · [Build & Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 ## Ordnerstruktur
 
@@ -79,4 +82,7 @@ Vermeiden Sie aktive Endlosschleifen, große synchrone Suchen in jeder Iteration
 - Yoko Example liegt im Charakterprofil neben den normalen Makrobindungen.
 - Sichern Sie eigene Skripte und Profile vor dem Austausch des Clients.
 
-[Zurück: Yoko](DE-Yoko) · [Weiter: API Manual](DE-API-Manual)
+<!-- LOCALIZED-NAVIGATION:START -->
+**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
+**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

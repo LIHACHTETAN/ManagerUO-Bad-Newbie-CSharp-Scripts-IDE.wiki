@@ -1,6 +1,9 @@
 # Yoko Runtime 與 IDE
 
-[總覽](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [AutoLoad](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
 
 Yoko Runtime 執行 Yoko BASIC 腳本，並把 `UO.*` 呼叫連接到 ClassicUO 的實際功能。內建 IDE 使用 **Eclipse Theia** 與 Monaco 編輯器。
 
@@ -80,4 +83,7 @@ END SUB
 
 Runtime 使用隔離工作內容、準備好的來源快取、協作式 yielding 與受限制的遊戲執行緒工作量。腳本仍必須在重複迴圈中使用 `UO.Wait(...)`，不可用無等待的 active loop 長時間佔用執行緒。
 
-[上一頁：Bad Newbie](ZH-Bad-Newbie) · [下一頁：AutoLoad](ZH-AutoLoad)
+<!-- LOCALIZED-NAVIGATION:START -->
+**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
+**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

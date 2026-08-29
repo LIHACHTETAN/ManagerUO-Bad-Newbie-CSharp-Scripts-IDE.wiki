@@ -1,6 +1,11 @@
 # Age of Power — ресурсы
 
-> Эта страница — индекс материалов из подтверждённых официальных рецептов. Способ добычи указан только там, где его публикует [официальная страница реагентов](https://aop-online.net/reagenty/) или соответствующий patch note. Шанс и количество выпадения не угадываются.
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
+> Это индекс материалов из указанных рецептов. Способ добычи указан только там, где он известен. Шанс и количество выпадения не угадываются.
 
 ## Металлы и ingots
 
@@ -10,7 +15,7 @@
 | Цветные металлы | Rusty, Old Copper/Cooper, Dull Copper/Cooper, Shadow, Merkite, Copper/Cooper, Bronze, Silver, Golden, Rose, Agapite, Blood Rock, Verite, Valorite, Mythril/Mythrill, Black Rock | Ring/Chain/Plate, enhanced weapons, jewelry, resist elixirs, bone armor |
 | Редкий металл | Holy | Holy Wire, Magic Key, stat jewelry, особые рецепты |
 
-Официальные страницы используют несколько написаний `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; в рецептах сохранён вариант конкретного источника. Полные количества: [доспехи](Age-of-Power-Crafting-Armor), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering).
+Используются несколько написаний `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; в рецептах сохранён указанный вариант. Полные количества: [доспехи](Age-of-Power-Crafting-Armor), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering).
 
 ### Вид стандартных ingots
 
@@ -35,7 +40,7 @@
 | Base | Normal, Pitch, Flexible, Olive, Burnt |
 | Middle | Orcish, Limber, Sonorous, Sulfuric, Redwood, Fragrant |
 | High | Sparkling, Dracaena, Elven, Glacial, Gnome, Fumed, Holy |
-| Дополнительное название Bowcraft | logs «богов» — название сохранено как в официальной таблице |
+| Дополнительное название Bowcraft | logs «богов» — название сохранено без исправления |
 
 Каждые boards создаются из соответствующих logs. Точные выходы, skill и мебель находятся в [Carpentry](Age-of-Power-Crafting-Carpentry); луки — в [оружии и Bowcraft](Age-of-Power-Crafting-Weapons).
 
@@ -49,17 +54,17 @@
 
 ## Кожа, ткань и останки
 
-| Ресурс | Подтверждённое применение / примечание |
+| Ресурс | Применение / примечание |
 | --- | --- |
-| cut up lealters / ordinary leather | Простая leather/studded armor, footwear, bags; написание `lealters` сохранено из источника |
+| cut up lealters / ordinary leather | Простая leather/studded armor, footwear, bags; написание `lealters` сохранено без исправления |
 | Ophidian leather | Mage leather armor: poison + energy protection |
 | Basilisk leather | Mage leather armor: poison + energy protection |
 | Cyclopedian leather | Mage leather armor: fire + cold protection |
 | Draconian leather | Mage leather armor: fire + cold protection |
 | Nightmare leather | High-tier mage leather armor |
-| Wyrm leather | Kilt, female studded, boots; patch требует также ordinary leather, но количества/skill не публикует |
+| Wyrm leather | Kilt, female studded, boots; patch требует также ordinary leather, но количества/skill не указывает |
 | cut cloth | Одежда, bedding, banners, rugs, cushioned furniture |
-| hides | Wooden throne и trophies в официальных Carpentry таблицах |
+| hides | Wooden throne и trophies в Carpentry |
 | Daemon bones | Daemon Bone Armor |
 | Wyrm bone + Wyrm heart | Wyrm Bone Armor; Wyrm heart также используется в Shrink |
 
@@ -73,9 +78,7 @@
 
 ## Обычные алхимические реагенты
 
-Источник: [Reagents](https://aop-online.net/reagenty/), обновлён 22.02.2018.
-
-| Реагент | Опубликованный способ получения | Основное применение |
+| Реагент | Указанный способ получения | Основное применение |
 | --- | --- | --- |
 | Black Pearl | Fishing | Refresh |
 | Blood Moss | Skinning corpses | Agility; Bandana Agility; stat jewelry |
@@ -86,9 +89,9 @@
 | Spider Silk | Skinning spiders | Nightsight |
 | Sulfurous Ash | Mining | Explosion |
 
-### Официальные изображения обычных реагентов
+### Изображения обычных реагентов
 
-Ниже используются локальные копии изображений с официальной страницы [Reagents](https://aop-online.net/reagenty/). Изображение показывает именно ресурс, указанный в той же строке.
+Каждое изображение соответствует ресурсу в той же строке.
 
 | Изображение | Ресурс |
 | --- | --- |
@@ -103,7 +106,7 @@
 
 ## Уникальные реагенты
 
-| Реагент | Опубликованный способ получения | Применение |
+| Реагент | Указанный способ получения | Применение |
 | --- | --- | --- |
 | Blackmoor | Skinning corpses | Mana regeneration ring |
 | Bloodspawn | Fire Wyrm | Draconian Staff |
@@ -111,12 +114,12 @@
 | Fertile Dirt | Terathan Queen в Tarantula | Move regeneration ring |
 | Serpent Scales | Basilisk | Staff Basilisk |
 | Volcanic Ash | Lord of Abyss | Harmful Staff, Reflection Bracelet |
-| Obsidian | Магические NPC «на орнах» — формулировка источника | Unicorn Staff |
+| Obsidian | Магические NPC «на орнах» — формулировка сохранена дословно | Unicorn Staff |
 | Dead Wood | Магические NPC «на орнах» и Drevodriada | Life regeneration ring |
 
-Количество и шанс выпадения этих реагентов официальный источник не публикует.
+Количество и шанс выпадения этих реагентов не указаны.
 
-### Официальные изображения уникальных реагентов
+### Изображения уникальных реагентов
 
 | Изображение | Ресурс |
 | --- | --- |
@@ -140,9 +143,7 @@
 | Stone of Valor | Компонент Nightmare robe |
 | Sapphire Stone | Компонент Katana of Spirit |
 
-### Официальные изображения Alchemy stones
-
-Локальные копии взяты с официальной страницы [Alchemy](https://aop-online.net/alchemy/).
+### Изображения Alchemy stones
 
 | Изображение | Ресурс |
 | --- | --- |
@@ -162,9 +163,7 @@
 
 Точные рецепты находятся в [Tinkering](Age-of-Power-Crafting-Tinkering).
 
-### Официальные изображения механических компонентов
-
-Локальные копии взяты из соответствующих строк официальной таблицы [Tinkering](https://aop-online.net/tinkering/).
+### Изображения механических компонентов
 
 | Изображение | Компонент |
 | --- | --- |
@@ -185,34 +184,24 @@
 
 ## Квестовые и редкие компоненты
 
-| Ресурс | Подтверждённое назначение |
+| Ресурс | Назначение |
 | --- | --- |
 | essence of fireproof | Arcane weapon chain; также награда/обмен у Benedict согласно quest page |
 | essence of poisonous blood | Poison Blood Crossbow upgrade |
 | essence of boiling blood | Fire Blood Crossbow upgrade |
-| Green Band | Elven Armor и Bandana Agility; официальный текст о добыче обрывается |
-| Scroll / instruction scroll | Dwarven/Elven armor и некоторые unique weapons; конкретный источник зависит от рецепта |
+| Green Band | Elven Armor и Bandana Agility; текст о добыче обрывается |
+| Scroll / instruction scroll | Dwarven/Elven armor и некоторые unique weapons; конкретное место получения зависит от рецепта |
 | skull | Standard Shield / Standard Skull Carpentry |
 | Piano Parts, Black Piano Boards, Big Piano Board, Black Piano Legs | Piano |
 
-## Неопубликованные значения
+## Неуказанные значения
 
-- Способы добычи большинства ingots, logs и colored leather не описаны в использованных официальных таблицах.
-- Для Wyrm leather не опубликованы количества, skill и свойства.
-- Для редких реагентов не опубликованы drop rate и среднее количество.
+- Способы добычи большинства ingots, logs и colored leather не описаны в использованных таблицах.
+- Для Wyrm leather не указаны количества, skill и свойства.
+- Для редких реагентов не указаны drop rate и среднее количество.
 - Финальные материалы Arcane weapon после Vanquishing показываются в игре, но не перечислены публично.
 
-## Для каких ресурсов отдельные официальные изображения не опубликованы
-
-В использованных официальных таблицах не найдено отдельного однозначно подписанного изображения для следующих групп. Поэтому Wiki не подставляет похожую картинку другого предмета:
-
-- уникальные металлы Age of Power, для которых выше нет отдельного изображения;
-- цветные и уникальные logs/boards;
-- cut leather, colored leather, Wyrm leather, Wyrm bone и Wyrm heart;
-- исходные gemstones: Emeralds, Rubies и Star Sapphires (изображения итоговых Alchemy stones приведены выше);
-- Bowstring;
-- essence of fireproof, essence of poisonous blood и essence of boiling blood;
-- Green Band;
-- Piano Parts и связанные детали пианино.
-
-См. также: [крафт](Age-of-Power-Crafting), [доспехи](Age-of-Power-Crafting-Armor), [оружие](Age-of-Power-Crafting-Weapons), [Carpentry](Age-of-Power-Crafting-Carpentry), [Tinkering](Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](Age-of-Power-Crafting-Consumables).
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,5 +1,10 @@
 # Индикаторы каста и движение
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ## Группы индикаторов
 
 Настройки разделены на три источника:
@@ -41,9 +46,13 @@
 1. сначала проверяет прямой и минимальный путь;
 2. при блокировке рассматривает боковые, перпендикулярные и диагональные варианты;
 3. при необходимости допускает шаг назад и полный обратный манёвр;
-4. выбирает кратчайший подтверждённый путь в пределах запаса;
+4. выбирает кратчайший проходимый путь в пределах запаса;
 5. перед каждым шагом повторно проверяет мир;
 6. пересчитывает путь, если препятствие или положение изменилось.
 
 Значение `5` — это не обязательный крюк на пять клеток, а верхний предел дополнительного поиска. Если достаточно одного шага, выбирается короткий вариант.
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->

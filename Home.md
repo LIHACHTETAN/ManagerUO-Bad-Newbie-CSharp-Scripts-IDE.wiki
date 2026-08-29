@@ -1,5 +1,10 @@
 # ClassicUO — Bad Newbie & Yoko Injection Edition
 
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
+
 ![ClassicUO Age of Power — Киев, воин и украинская символика](images/wiki-hero-kyiv-warrior.png)
 
 Добро пожаловать в Wiki неофициальной расширенной сборки **ClassicUO — Bad Newbie & Yoko Injection Edition** для Windows x64.
@@ -45,12 +50,20 @@
 3. Ознакомьтесь с [Bad Newbie](Bad-Newbie-Features) или [быстрым стартом Yoko](Scripting-Quick-Start).
 4. Перед автоматизацией проверьте [правила игрового сервера](Security-and-Server-Rules).
 
-## Документация
+## Полный справочник клиента
 
-- [Bad Newbie: обзор](Bad-Newbie-Features)
-- [Шрифты и цвета](Typography-and-Fonts)
-- [Карточки наведения и Info Bar](Hover-Cards-and-Info-Bar)
-- [Индикаторы каста и движение](Cast-Indicators-and-Movement)
+| Раздел | Содержание |
+| --- | --- |
+| [О проекте](About-the-Project) | Назначение сборки, компоненты и границы редакций. |
+| [Установка](Installation) | Распаковка, первый запуск, игровые данные и обновление. |
+| [Редакции и состав](Editions-and-Package-Layout) | Full и Bad Newbie Only, клиенты, проекты и дополнительные файлы. |
+| [Bad Newbie](Bad-Newbie-Features) | Все группы настроек расширенного клиента. |
+| [Шрифты и цвета](Typography-and-Fonts) | Папка Fonts, загрузка TTF/OTF, размеры, hue и исходный игровой цвет. |
+| [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar) | Названия, ID, свойства предметов, Weapon Damage, рамки и разделители. |
+| [Индикаторы каста и движение](Cast-Indicators-and-Movement) | Свой персонаж, другие игроки, NPC/монстры, положение надписи и обход препятствий. |
+| [Локализация](Localization) | Доступные языки и правила переключения интерфейса. |
+| [Настройки и профили](Settings-and-Profiles) | Глобальные и персонажные параметры, Apply, FPS и сохранение. |
+| [FAQ](FAQ) | Короткие ответы по клиенту, данным сервера и автоматизации. |
 
 ### Age of Power
 
@@ -64,13 +77,22 @@
 
 - [Yoko Injection Runtime](Yoko-Injection-Runtime)
 - [Yoko IDE](Yoko-IDE)
+- [Быстрый старт Yoko BASIC](Scripting-Quick-Start)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual и Inspector](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
+- [API по алфавиту](Runtime-API-Alphabetical-Index)
+- [Архитектура проекта](Project-Architecture)
 - [Сборка из исходников](Build-from-Source)
 - [Тестирование выпуска](Testing-and-Verification)
 - [Устранение неполадок](Troubleshooting)
+- [Безопасность и правила сервера](Security-and-Server-Rules)
 
 ## Выпуск
 
 Состав и основные изменения описаны на странице [Release Notes](Release-Notes).
+
+<!-- LOCALIZED-NAVIGATION:START -->
+**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
+**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+<!-- LOCALIZED-NAVIGATION:END -->
