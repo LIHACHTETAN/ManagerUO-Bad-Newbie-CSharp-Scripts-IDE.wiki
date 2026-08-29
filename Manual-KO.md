@@ -34,9 +34,9 @@
 - [스크립트 빠른 시작](KO-Yoko)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼 및 Inspector](KO-API-Manual)
-- [전체 Runtime API](KO-API-Manual)
-- [API 알파벳 색인](KO-API-Manual)
-- [Runtime API 감사](KO-API-Manual)
+- [전체 Runtime API](Runtime-API-Manual)
+- [API 알파벳 색인](Runtime-API-Alphabetical-Index)
+- [Runtime API 감사](Runtime-API-Audit)
 
 ## 개발 및 게시
 
@@ -184,6 +184,7 @@ API 감사 결과: 누락, 미등록, 잘못된 시그니처, 중복 및 잘못�
 - [Yoko Runtime 및 IDE](KO-Yoko)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
+- [전체 Runtime API](Runtime-API-Manual)
 - [빌드 및 테스트](KO-Build-and-Testing)
 - [문제 해결](KO-Troubleshooting)
 - [언어](Languages)

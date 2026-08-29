@@ -34,9 +34,9 @@
 - [スクリプトのクイックスタート](JA-Yoko)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアルと Inspector](JA-API-Manual)
-- [完全な Runtime API](JA-API-Manual)
-- [API アルファベット索引](JA-API-Manual)
-- [Runtime API 監査](JA-API-Manual)
+- [完全な Runtime API](Runtime-API-Manual)
+- [API アルファベット索引](Runtime-API-Alphabetical-Index)
+- [Runtime API 監査](Runtime-API-Audit)
 
 ## 開発と公開
 
@@ -184,6 +184,7 @@ API の監査結果：不足、未登録、無効シグネチャ、重複、無�
 - [Yoko Runtime と IDE](JA-Yoko)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
+- [完全な Runtime API](Runtime-API-Manual)
 - [ビルドとテスト](JA-Build-and-Testing)
 - [トラブルシューティング](JA-Troubleshooting)
 - [言語](Languages)

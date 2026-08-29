@@ -34,9 +34,9 @@
 - [Script quick start](EU-Yoko)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual and Inspector](EU-API-Manual)
-- [Full Runtime API](EU-API-Manual)
-- [Alphabetical API index](EU-API-Manual)
-- [Runtime API audit](EU-API-Manual)
+- [Full Runtime API](Runtime-API-Manual)
+- [Alphabetical API index](Runtime-API-Alphabetical-Index)
+- [Runtime API audit](Runtime-API-Audit)
 
 ## Development and publishing
 
@@ -199,6 +199,7 @@ Before using automation, verify the rules of your game server. Never publish acc
 - [Yoko Runtime and IDE](EU-Yoko)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
+- [Full Runtime API](Runtime-API-Manual)
 - [Build and testing](EU-Build-and-Testing)
 - [Troubleshooting](EU-Troubleshooting)
 - [Languages](Languages)

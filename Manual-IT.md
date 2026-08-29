@@ -34,9 +34,9 @@
 - [Avvio rapido degli script](IT-Yoko)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API e Inspector](IT-API-Manual)
-- [Runtime API completa](IT-API-Manual)
-- [Indice alfabetico API](IT-API-Manual)
-- [Audit Runtime API](IT-API-Manual)
+- [Runtime API completa](Runtime-API-Manual)
+- [Indice alfabetico API](Runtime-API-Alphabetical-Index)
+- [Audit Runtime API](Runtime-API-Audit)
 
 ## Sviluppo e pubblicazione
 
@@ -186,6 +186,7 @@ Prima di usare automazioni, verificare le regole del server. Non pubblicare cred
 - [Runtime e IDE Yoko](IT-Yoko)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
+- [Runtime API completa](Runtime-API-Manual)
 - [Compilazione e test](IT-Build-and-Testing)
 - [Risoluzione dei problemi](IT-Troubleshooting)
 - [Lingue](Languages)

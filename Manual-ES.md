@@ -34,9 +34,9 @@
 - [Inicio rápido de scripts](ES-Yoko)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API e Inspector](ES-API-Manual)
-- [Runtime API completa](ES-API-Manual)
-- [Índice alfabético de la API](ES-API-Manual)
-- [Auditoría de Runtime API](ES-API-Manual)
+- [Runtime API completa](Runtime-API-Manual)
+- [Índice alfabético de la API](Runtime-API-Alphabetical-Index)
+- [Auditoría de Runtime API](Runtime-API-Audit)
 
 ## Desarrollo y publicación
 
@@ -186,6 +186,7 @@ Revise las reglas de su servidor antes de automatizar. No publique credenciales,
 - [Runtime e IDE de Yoko](ES-Yoko)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
+- [Runtime API completa](Runtime-API-Manual)
 - [Compilación y pruebas](ES-Build-and-Testing)
 - [Solución de problemas](ES-Troubleshooting)
 - [Idiomas](Languages)

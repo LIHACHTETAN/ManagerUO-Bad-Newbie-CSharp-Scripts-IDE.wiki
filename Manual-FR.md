@@ -34,9 +34,9 @@
 - [Démarrage rapide des scripts](FR-Yoko)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API et Inspector](FR-API-Manual)
-- [API Runtime complète](FR-API-Manual)
-- [Index alphabétique de l’API](FR-API-Manual)
-- [Audit de l’API Runtime](FR-API-Manual)
+- [API Runtime complète](Runtime-API-Manual)
+- [Index alphabétique de l’API](Runtime-API-Alphabetical-Index)
+- [Audit de l’API Runtime](Runtime-API-Audit)
 
 ## Développement et publication
 
@@ -184,6 +184,7 @@ Vérifiez les règles de votre serveur avant toute automatisation. Ne publiez ja
 - [Runtime et IDE Yoko](FR-Yoko)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
+- [API Runtime complète](Runtime-API-Manual)
 - [Compilation et tests](FR-Build-and-Testing)
 - [Dépannage](FR-Troubleshooting)
 - [Langues](Languages)

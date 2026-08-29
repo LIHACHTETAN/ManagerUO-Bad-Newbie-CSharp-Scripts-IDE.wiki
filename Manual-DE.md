@@ -34,9 +34,9 @@
 - [Skript-Schnellstart](DE-Yoko)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch und Inspector](DE-API-Manual)
-- [Vollständige Runtime API](DE-API-Manual)
-- [Alphabetischer API-Index](DE-API-Manual)
-- [Runtime-API-Audit](DE-API-Manual)
+- [Vollständige Runtime API](Runtime-API-Manual)
+- [Alphabetischer API-Index](Runtime-API-Alphabetical-Index)
+- [Runtime-API-Audit](Runtime-API-Audit)
 
 ## Entwicklung und Veröffentlichung
 
@@ -186,6 +186,7 @@ Prüfen Sie vor der Automatisierung die Regeln Ihres Servers. Veröffentlichen S
 - [Yoko Runtime und IDE](DE-Yoko)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
+- [Vollständige Runtime API](Runtime-API-Manual)
 - [Build und Tests](DE-Build-and-Testing)
 - [Fehlerbehebung](DE-Troubleshooting)
 - [Sprachen](Languages)

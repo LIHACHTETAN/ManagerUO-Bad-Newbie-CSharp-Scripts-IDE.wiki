@@ -32,9 +32,9 @@
 - [Швидкий старт скриптів](UA-Yoko)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual та Inspector](UA-API-Manual)
-- [Повний Runtime API](UA-API-Manual)
-- [Алфавітний покажчик API](UA-API-Manual)
-- [Аудит Runtime API](UA-API-Manual)
+- [Повний Runtime API](Runtime-API-Manual)
+- [Алфавітний покажчик API](Runtime-API-Alphabetical-Index)
+- [Аудит Runtime API](Runtime-API-Audit)
 
 ## Розробка та публікація
 

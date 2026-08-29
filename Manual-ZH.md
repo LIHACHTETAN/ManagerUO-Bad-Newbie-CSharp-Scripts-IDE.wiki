@@ -34,9 +34,9 @@
 - [腳本快速開始](ZH-Yoko)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual 與 Inspector](ZH-API-Manual)
-- [完整 Runtime API](ZH-API-Manual)
-- [API 字母索引](ZH-API-Manual)
-- [Runtime API 稽核](ZH-API-Manual)
+- [完整 Runtime API](Runtime-API-Manual)
+- [API 字母索引](Runtime-API-Alphabetical-Index)
+- [Runtime API 稽核](Runtime-API-Audit)
 
 ## 開發與發布
 
@@ -184,6 +184,7 @@ API 稽核結果：遺漏、未註冊、無效簽章、重複項目與無效範�
 - [Yoko Runtime 與 IDE](ZH-Yoko)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
+- [完整 Runtime API](Runtime-API-Manual)
 - [建置與測試](ZH-Build-and-Testing)
 - [疑難排解](ZH-Troubleshooting)
 - [語言](Languages)
