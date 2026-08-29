@@ -21,6 +21,8 @@
 - [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — キーウ、戦士、ウクライナの象徴](images/wiki-hero-kyiv-warrior.png)
+
 ## 詳細ガイド
 
 - [インストールと初回起動](JA-Installation)

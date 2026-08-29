@@ -21,6 +21,8 @@
 - [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — 키이우, 전사, 우크라이나 상징](images/wiki-hero-kyiv-warrior.png)
+
 ## 상세 안내
 
 - [설치 및 첫 실행](KO-Installation)

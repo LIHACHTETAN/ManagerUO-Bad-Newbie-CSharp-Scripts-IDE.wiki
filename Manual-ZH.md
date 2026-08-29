@@ -21,6 +21,8 @@
 - [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — 基輔、戰士與烏克蘭象徵](images/wiki-hero-kyiv-warrior.png)
+
 ## 詳細指南
 
 - [安裝與第一次啟動](ZH-Installation)

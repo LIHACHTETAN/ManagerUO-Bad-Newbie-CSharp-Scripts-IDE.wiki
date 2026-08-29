@@ -21,6 +21,8 @@
 - [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — Kyiv, warrior and Ukrainian symbolism](images/wiki-hero-kyiv-warrior.png)
+
 ## Detailed English topics
 
 - [Installation](EU-Installation)

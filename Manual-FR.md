@@ -21,6 +21,8 @@
 - [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — Kyiv, guerrier et symboles ukrainiens](images/wiki-hero-kyiv-warrior.png)
+
 ## Rubriques détaillées en français
 
 - [Installation](FR-Installation)

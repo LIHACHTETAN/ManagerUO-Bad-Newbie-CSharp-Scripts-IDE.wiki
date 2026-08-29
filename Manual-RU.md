@@ -21,6 +21,8 @@
 - [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — Киев, воин и украинская символика](images/wiki-hero-kyiv-warrior.png)
+
 ## Клиент и состав сборки
 
 **ClassicUO — Bad Newbie & Yoko Injection Edition** — расширенная сборка ClassicUO для Windows x64. Она объединяет игровой клиент, настройки Bad Newbie, Yoko Injection Runtime, отдельное окно Yoko IDE на Eclipse Theia и API Manual, сформированный по фактической регистрации Runtime.

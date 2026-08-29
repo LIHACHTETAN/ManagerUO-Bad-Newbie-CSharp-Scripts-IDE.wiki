@@ -21,6 +21,8 @@
 - [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+![ClassicUO Age of Power — Київ, воїн і українська символіка](images/wiki-hero-kyiv-warrior.png)
+
 ## Докладні розділи українською
 
 - [Встановлення](UA-Installation)
