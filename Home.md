@@ -56,7 +56,6 @@
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual и Inspector](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
-- [Мир AoP: гильдии и битва за Киев](AoP-World-and-Guilds)
 - [Сборка из исходников](Build-from-Source)
 - [Тестирование выпуска](Testing-and-Verification)
 - [Устранение неполадок](Troubleshooting)
