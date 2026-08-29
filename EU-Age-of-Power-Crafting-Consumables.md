@@ -1,8 +1,24 @@
 # Age of Power — Tailoring, Alchemy, and Cooking
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 [crafting results gallery →](EU-Age-of-Power-Crafting-Consumables-Gallery)
@@ -127,6 +143,22 @@ The list also includes French/loaf bread from dough; quiche; pies with apple, pe
 See also: [crafting](EU-Age-of-Power-Crafting), [leather and armor](EU-Age-of-Power-Crafting-Armor), [Tinkering](EU-Age-of-Power-Crafting-Tinkering), [resources](EU-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

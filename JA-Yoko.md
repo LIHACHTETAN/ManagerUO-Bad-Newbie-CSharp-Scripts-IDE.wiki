@@ -1,8 +1,24 @@
 # Yoko Runtime と IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Yoko Runtime は Yoko BASIC スクリプトを実行し、`UO.*` 呼び出しを ClassicUO の実機能へ接続します。内蔵 IDE は **Eclipse Theia** と Monaco editor を使用します。
@@ -84,6 +100,22 @@ API 呼び出しの実際の戻り値を確認するには、結果を変数へ�
 Runtime は分離された worker、準備済み source cache、協調的 yielding、ゲームスレッドへ渡す処理量の制限を使用します。それでも、長い反復処理では `UO.Wait(...)` を使い、待機のない active loop を作らないでください。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

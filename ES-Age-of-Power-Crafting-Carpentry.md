@@ -1,8 +1,24 @@
 # Age of Power — Carpentry
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
-**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+**Navegación:**
+- [Guía](Manual-ES)
+- [Instalación](ES-Installation)
+- [Bad Newbie](ES-Bad-Newbie)
+- [Runtime e IDE de Yoko](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API](ES-API-Manual)
+- [Compilación y pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [Idiomas](Languages)
+
+**Age of Power:**
+- [Descripción](ES-Age-of-Power)
+- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
+- [Misiones](ES-Age-of-Power-Quests)
+- [Fabricación](ES-Age-of-Power-Crafting)
+- [Recursos](ES-Age-of-Power-Resources)
+- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Las variantes visuales con el mismo nombre y la misma receta se agrupan en una sola fila con el número de variantes.
@@ -182,6 +198,22 @@ Nombre del objeto: `Folded blanket poo`.
 Véase también: [fabricación](ES-Age-of-Power-Crafting), [armas](ES-Age-of-Power-Crafting-Weapons), [Tinkering](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
-**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+**Navegación:**
+- [Guía](Manual-ES)
+- [Instalación](ES-Installation)
+- [Bad Newbie](ES-Bad-Newbie)
+- [Runtime e IDE de Yoko](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API](ES-API-Manual)
+- [Compilación y pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [Idiomas](Languages)
+
+**Age of Power:**
+- [Descripción](ES-Age-of-Power)
+- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
+- [Misiones](ES-Age-of-Power-Quests)
+- [Fabricación](ES-Age-of-Power-Crafting)
+- [Recursos](ES-Age-of-Power-Resources)
+- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

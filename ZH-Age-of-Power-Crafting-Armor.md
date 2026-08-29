@@ -1,8 +1,24 @@
 # Age of Power — 護甲製作
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > 每一列所列的材料，表示每件裝備都需要該列指定數量的該種 ingots。
@@ -145,6 +161,22 @@ Golden–Black Rock 的 `118/133 ingots` 與配方總量不一致：Platemail+Sh
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[Tinkering 與骨甲](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

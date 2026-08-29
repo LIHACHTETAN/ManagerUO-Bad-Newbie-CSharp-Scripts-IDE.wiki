@@ -1,8 +1,24 @@
 # Age of Power — Waffengalerie
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Galerie der in Age of Power herstellbaren Gegenstände.
@@ -97,6 +113,22 @@
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

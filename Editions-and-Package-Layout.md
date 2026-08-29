@@ -1,8 +1,24 @@
 # Редакции и состав архива
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
-**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+**Навигация:**
+- [Руководство](Manual-RU)
+- [Установка](Installation)
+- [Bad Newbie](Bad-Newbie-Features)
+- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual](API-Manual-and-Inspector)
+- [Сборка и тестирование](Build-from-Source)
+- [Устранение неполадок](Troubleshooting)
+- [Языки](Languages)
+
+**Age of Power:**
+- [Обзор](Age-of-Power)
+- [Команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+- [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Финальный пакет содержит две редакции проекта и два готовых клиента.
@@ -44,6 +60,22 @@
 Не публикуйте содержимое профилей и журналов без проверки: там могут находиться имена персонажей, адрес сервера или другие личные данные.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
-**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+**Навигация:**
+- [Руководство](Manual-RU)
+- [Установка](Installation)
+- [Bad Newbie](Bad-Newbie-Features)
+- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual](API-Manual-and-Inspector)
+- [Сборка и тестирование](Build-from-Source)
+- [Устранение неполадок](Troubleshooting)
+- [Языки](Languages)
+
+**Age of Power:**
+- [Обзор](Age-of-Power)
+- [Команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+- [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

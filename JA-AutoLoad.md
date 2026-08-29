@@ -1,8 +1,24 @@
 # AutoLoad、マクロ、スクリプト保存
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## ディレクトリ規則
@@ -86,6 +102,22 @@ Yoko Auto Load と Yoko Example は共通 Runtime のキューから起動され
 - 新規 IDE ファイルは `Autoload\Scripts`、既存ファイルは元の場所へ保存される。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

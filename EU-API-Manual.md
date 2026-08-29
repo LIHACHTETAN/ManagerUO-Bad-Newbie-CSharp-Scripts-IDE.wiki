@@ -1,8 +1,24 @@
 # API Manual and Inspector
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Source of truth
@@ -34,6 +50,12 @@ Command identifiers, parameter names and source syntax are not translated.
 ## User code is separate
 
 User-defined `SUB` and `FUNCTION` from AutoLoad or `Autoload\Scripts` are not Runtime API. They appear in Outline, symbol navigation and static analysis for the selected document, but are not injected into the Runtime catalogue.
+
+## API command card modes
+
+Selecting a command first shows a compact card with its exact name, kind, short signature, and return value (or effect).
+
+**Expanded information** reveals every overload, parameter requirement, default and permitted values, constraints, dependencies, Runtime route, related elements, and a working Yoko Script example. Syntax and return remain visible in both views.
 
 ## Inspector, debugger and output
 
@@ -74,6 +96,22 @@ Invalid Yoko Script examples: 0
 This verifies catalogue parity; it does not replace server-side gameplay testing. If the navigation is empty, follow [Troubleshooting](EU-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

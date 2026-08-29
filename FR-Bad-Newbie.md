@@ -1,8 +1,24 @@
 # Réglages Bad Newbie
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Ouvrez **Options → Bad Newbie**. Les modifications sont appliquées avec **Apply** et enregistrées dans la zone appropriée du profil du personnage ou des réglages globaux.
@@ -52,6 +68,22 @@ Weapon Damage utilise uniquement des sources confirmées, dans cet ordre: status
 Bad Newbie contient aussi les règles AutoLoot, AutoBuy et AutoSell, ainsi que des options comme Auto Open Doors, click automove et la gestion des raccourcis UO standard. Auto Open Doors agit sur le serial concret d’une porte avant le pas et limite la répétition pour la même porte à environ 500 ms. Les cases Experimental sont conservées avec **Apply**.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

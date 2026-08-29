@@ -1,8 +1,24 @@
 # Age of Power — 防具クラフト
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > 行に素材名がある場合、各部位にその素材の指定数の ingots が必要です。
@@ -145,6 +161,22 @@ Golden–Black Rock の要約行には `118/133 ingots` とありますが、レ
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[Tinkering と骨防具](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

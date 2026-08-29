@@ -1,8 +1,24 @@
 # API Manual 및 Inspector
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## 유일한 정보 원본
@@ -33,6 +49,12 @@ Runtime registration → API Manual
 ## Runtime API에 포함되지 않는 항목
 
 사용자가 AutoLoad 또는 `Autoload\Scripts`에 선언한 `SUB`, `FUNCTION`, globals 및 constants는 Runtime API가 아닙니다. 이 symbols는 선택된 파일의 Outline, references, navigation 및 static analysis에 표시됩니다.
+
+## 명령 카드 보기
+
+명령을 선택하면 정확한 이름, 유형, 간단한 시그니처 및 반환값(또는 효과)을 담은 요약 카드가 먼저 표시됩니다.
+
+**확장 정보**를 열면 모든 overload, 매개변수 요구사항, 기본값, 제약, 종속성, Runtime 경로, 관련 요소 및 실행 가능한 Yoko Script 예제를 확인할 수 있습니다. 두 보기 모두 구문과 return을 유지합니다.
 
 ## API Inspector, debugger 및 반환값
 
@@ -79,6 +101,22 @@ Invalid Yoko Script examples: 0
 창은 열리지만 navigation이 비어 있으면 frontend가 Runtime catalog를 받지 못했을 가능성이 큽니다. 전체 `client`를 사용하고 Yoko payload가 완전하며 이전 IDE 폴더를 덮어쓰지 않았는지 확인한 뒤 전체 클라이언트를 다시 시작하십시오. 자세한 내용은 [문제 해결](KO-Troubleshooting#api-manual이-비어-있음)을 보십시오.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

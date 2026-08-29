@@ -1,8 +1,24 @@
 # API Manual e Inspector — Italiano
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
-**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+**Navigazione:**
+- [Guida](Manual-IT)
+- [Installazione](IT-Installation)
+- [Bad Newbie](IT-Bad-Newbie)
+- [Runtime e IDE Yoko](IT-Yoko)
+- [AutoLoad e macro](IT-AutoLoad)
+- [Manuale API](IT-API-Manual)
+- [Compilazione e test](IT-Build-and-Testing)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Lingue](Languages)
+
+**Age of Power:**
+- [Panoramica](IT-Age-of-Power)
+- [Comandi del server](IT-Age-of-Power-Console-Commands)
+- [Missioni](IT-Age-of-Power-Quests)
+- [Artigianato](IT-Age-of-Power-Crafting)
+- [Risorse](IT-Age-of-Power-Resources)
+- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Il Runtime è l’unica fonte
@@ -34,6 +50,12 @@ Nomi di comandi, identificatori e parametri non vengono tradotti.
 ## Le procedure utente non sono Runtime API
 
 Le `SUB` e `FUNCTION` personali da AutoLoad o `Autoload\Scripts` non vengono aggiunte al catalogo Runtime. Rimangono disponibili in Outline, navigazione dei simboli e analisi statica del file selezionato.
+
+## Modalità della scheda comando
+
+Selezionando un comando viene mostrata una scheda compatta con nome esatto, tipo, sintassi breve e valore restituito (o effetto).
+
+**Informazioni estese** mostra overload, parametri, valori predefiniti, vincoli, dipendenze, percorso Runtime, elementi correlati ed esempio Yoko Script valido. Sintassi e return restano visibili in entrambe le viste.
 
 ## API Inspector e debugger
 
@@ -73,6 +95,22 @@ Il controllo impedisce voci obsolete, comandi non registrati, overload errati ed
 Controllare di usare l’edizione completa, che tutti i file Yoko/Theia siano accanto a `ClassicUO.exe` e che nessun vecchio file IDE sia stato copiato sopra. Una navigazione sinistra vuota indica spesso che il frontend si è aperto ma il catalogo Runtime non è stato caricato. Vedere [Risoluzione problemi](IT-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
-**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+**Navigazione:**
+- [Guida](Manual-IT)
+- [Installazione](IT-Installation)
+- [Bad Newbie](IT-Bad-Newbie)
+- [Runtime e IDE Yoko](IT-Yoko)
+- [AutoLoad e macro](IT-AutoLoad)
+- [Manuale API](IT-API-Manual)
+- [Compilazione e test](IT-Build-and-Testing)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Lingue](Languages)
+
+**Age of Power:**
+- [Panoramica](IT-Age-of-Power)
+- [Comandi del server](IT-Age-of-Power-Console-Commands)
+- [Missioni](IT-Age-of-Power-Quests)
+- [Artigianato](IT-Age-of-Power-Crafting)
+- [Risorse](IT-Age-of-Power-Resources)
+- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

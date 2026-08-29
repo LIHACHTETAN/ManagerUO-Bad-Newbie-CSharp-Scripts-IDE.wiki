@@ -1,8 +1,24 @@
 # API Manual et Inspector
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Source de vérité
@@ -34,6 +50,12 @@ Les identifiants des commandes, paramètres et la syntaxe du code ne sont pas tr
 ## Code utilisateur séparé
 
 Les `SUB` et `FUNCTION` définies par l’utilisateur dans AutoLoad ou `Autoload\Scripts` ne font pas partie du Runtime API. Elles apparaissent dans Outline, la navigation des symboles et l’analyse statique du document sélectionné, mais pas dans le catalogue Runtime.
+
+## Modes de fiche de commande
+
+La sélection d’une commande affiche d’abord une fiche compacte avec son nom exact, son type, sa signature courte et sa valeur de retour (ou son effet).
+
+**Informations détaillées** dévoile toutes les surcharges, paramètres, valeurs par défaut, contraintes, dépendances, route Runtime, éléments liés et exemple Yoko Script. La syntaxe et le retour restent visibles dans les deux modes.
 
 ## Inspector, debugger et Output
 
@@ -74,6 +96,22 @@ Invalid Yoko Script examples: 0
 Cela vérifie la parité du catalogue, mais ne remplace pas un test de jeu côté serveur. Si la navigation est vide, consultez le [dépannage](FR-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

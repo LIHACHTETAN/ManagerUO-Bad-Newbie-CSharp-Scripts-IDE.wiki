@@ -1,8 +1,24 @@
 # ClassicUO — 日本語ガイド
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## 詳細ガイド
@@ -130,6 +146,22 @@ API の監査結果：不足、未登録、無効シグネチャ、重複、無�
 自動化を使用する前にサーバールールを確認してください。認証情報、個人プロファイル、ログ、保護されたゲームデータを公開しないでください。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

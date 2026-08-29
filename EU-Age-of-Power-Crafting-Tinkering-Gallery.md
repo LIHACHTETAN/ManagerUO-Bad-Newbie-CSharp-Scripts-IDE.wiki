@@ -1,8 +1,24 @@
 # Age of Power — Tinkering gallery
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Gallery of Age of Power crafting results. Ingredients are not presented as finished items.
@@ -200,6 +216,22 @@
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

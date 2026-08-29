@@ -1,8 +1,24 @@
 # Age of Power — 製作與資源
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## 完整目錄
@@ -15,6 +31,7 @@
 | 零件、鑰匙、珠寶、工具、金屬線、容器、骨甲與房屋 addons | [Tinkering](ZH-Age-of-Power-Crafting-Tinkering) · [圖庫](ZH-Age-of-Power-Crafting-Tinkering-Gallery) |
 | Tailoring、Alchemy、護甲藥劑與 Cooking | [Tailoring、Alchemy 與 Cooking](ZH-Age-of-Power-Crafting-Consumables) · [圖庫](ZH-Age-of-Power-Crafting-Consumables-Gallery) |
 | 基礎／獨特試劑及配方連結 | [資源](ZH-Age-of-Power-Resources) |
+| 物品目錄：資源、技能與工具 | [物品目錄：資源、技能與工具](ZH-Item-Guide-Age-of-Power) |
 
 ## 配方閱讀方式
 
@@ -56,6 +73,22 @@
 另請參閱：[Age of Power](ZH-Age-of-Power)、[任務](ZH-Age-of-Power-Quests)、[資源](ZH-Age-of-Power-Resources)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

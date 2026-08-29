@@ -1,13 +1,31 @@
 # Age of Power — Serverhandbuch
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Dieser Abschnitt behandelt den Spielserver **Age of Power** getrennt von der Dokumentation zu ClassicUO und Yoko Injection.
 
 ## Bereiche
+
+
 
 | Bereich | Inhalt |
 | --- | --- |
@@ -21,6 +39,7 @@ Dieser Abschnitt behandelt den Spielserver **Age of Power** getrennt von der Dok
 | [Tinkering](DE-Age-of-Power-Crafting-Tinkering) | Mechanische Teile, Werkzeuge und Erzeugnisse. |
 | [Tailoring, Cooking und Alchemy](DE-Age-of-Power-Crafting-Consumables) | Stoff, Leder, Nahrung, Tränke, Steine und zugehörige Reagenzien. |
 | [Ressourcenhandbuch](DE-Age-of-Power-Resources) | Materialnamen, Bilder vorhandener Ressourcen und Verweise auf passende Rezepte. |
+| Gegenstandskatalog: Ressourcen, Fähigkeiten und Werkzeuge | [Gegenstandskatalog: Ressourcen, Fähigkeiten und Werkzeuge](DE-Item-Guide-Age-of-Power) |
 
 ## Wichtiger Hinweis zu Befehlen
 
@@ -29,6 +48,22 @@ Age-of-Power-Befehle werden als Sprache an den Server gesendet. Sie sind keine l
 Siehe auch: [Deutsches Handbuch](Manual-DE).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

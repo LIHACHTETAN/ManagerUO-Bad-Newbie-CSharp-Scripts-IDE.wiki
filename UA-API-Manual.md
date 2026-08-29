@@ -1,8 +1,24 @@
 # API Manual та Inspector
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Джерело істини
@@ -34,6 +50,12 @@ Runtime registration → API Manual
 ## Користувацький код окремо
 
 Користувацькі `SUB` і `FUNCTION` з AutoLoad або `Autoload\Scripts` не є Runtime API. Вони відображаються в Outline, навігації символів і статичному аналізі вибраного документа, але не додаються до Runtime-каталогу.
+
+## Режими картки команди
+
+Після вибору команди спочатку показується компактна картка: точна назва, тип, короткий синтаксис і return (або ефект).
+
+**Розширена інформація** відкриває всі overload, вимоги до параметрів, значення за замовчуванням, допустимі значення, обмеження, залежності, маршрут Runtime, пов’язані елементи та робочий приклад Yoko Script. Синтаксис і return залишаються видимими в обох режимах.
 
 ## Inspector, debugger і Output
 
@@ -74,6 +96,22 @@ Invalid Yoko Script examples: 0
 Це підтверджує відповідність каталогу, але не замінює ігровий тест на сервері. Якщо навігація порожня, відкрийте [усунення проблем](UA-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

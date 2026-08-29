@@ -1,8 +1,24 @@
 # API Manual と Inspector
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## 唯一の情報源
@@ -33,6 +49,12 @@ Runtime registration → API Manual
 ## Runtime API に含まれないもの
 
 AutoLoad や `Autoload\Scripts` でユーザーが宣言した `SUB`、`FUNCTION`、globals、constants は Runtime API ではありません。これらは選択ファイルの Outline、references、navigation、static analysis に表示されます。
+
+## コマンドカードの表示
+
+コマンドを選択すると、正確な名前、種類、短いシグネチャ、戻り値（または効果）を含む概要カードが表示されます。
+
+**詳細情報**を開くと、全 overload、パラメータ、既定値、制約、依存関係、Runtime 経路、関連項目、実行可能な Yoko Script 例を確認できます。どちらの表示でも構文と return は残ります。
 
 ## API Inspector、debugger、戻り値
 
@@ -79,6 +101,22 @@ Invalid Yoko Script examples: 0
 画面枠は開くのに navigation が空なら、frontend が Runtime catalog を取得できていない可能性があります。フル `client`、完全な Yoko payload、古い IDE フォルダーを上書きしていないことを確認し、フルクライアントを再起動してください。詳しくは[トラブルシューティング](JA-Troubleshooting#api-manual-が空)を参照してください。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

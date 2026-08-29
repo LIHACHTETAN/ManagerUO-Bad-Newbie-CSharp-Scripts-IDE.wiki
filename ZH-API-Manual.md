@@ -1,8 +1,24 @@
 # API Manual 與 Inspector
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## 唯一可信來源
@@ -33,6 +49,12 @@ Runtime registration → API Manual
 ## 不屬於 Runtime API 的內容
 
 使用者在 AutoLoad 或 `Autoload\Scripts` 宣告的 `SUB`、`FUNCTION`、globals 與 constants 不是 Runtime API，因此不加入 API Manual。這些 symbols 會出現在目前檔案的 Outline、references、跳轉與靜態分析結果中。
+
+## 指令卡片模式
+
+選取指令時先顯示精簡卡片：精確名稱、類型、簡短簽名與回傳值（或效果）。
+
+**展開詳細資訊**會顯示所有 overload、參數要求、預設值、限制、相依性、Runtime 路徑、相關項目與可執行的 Yoko Script 範例。兩種模式都保留語法與 return。
 
 ## API Inspector、除錯器與回傳值
 
@@ -79,6 +101,22 @@ Invalid Yoko Script examples: 0
 如果框架已開啟但左側沒有項目，通常是 frontend 未取得 Runtime catalog。請確認使用完整 `client`、Yoko payload 完整、沒有覆蓋舊 IDE 目錄，然後重新啟動完整客戶端。完整流程見[疑難排解](ZH-Troubleshooting#api-manual-空白)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

@@ -1,10 +1,27 @@
 # Age of Power — 資源
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<a id="metals-and-ingots"></a>
 ## 金屬與 ingots
 
 | 類別 | 材料 | 用途 |
@@ -31,6 +48,7 @@
 
 這些圖片顯示各種 ingot 的標準外觀，不代表 Age of Power 的獨特金屬。
 
+<a id="wood-and-boards"></a>
 ## 木材與 boards
 
 | 階級 | 類型 |
@@ -50,6 +68,7 @@
 
 這些基礎圖片不代表 Age of Power 的有色或獨特木材類型。
 
+<a id="leather-cloth-and-remains"></a>
 ## 皮革、布料與遺骸
 
 | 資源 | 用途或備註 |
@@ -74,6 +93,7 @@
 
 這張圖片只代表普通 hides，不代表 Ophidian、Basilisk、Cyclopedian、Draconian、Nightmare 或 Wyrm leather。
 
+<a id="ordinary-alchemical-reagents"></a>
 ## 標準 Alchemy 試劑
 
 | 試劑 | 取得 | 主要用途 |
@@ -102,6 +122,7 @@
 | ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
+<a id="unique-reagents"></a>
 ## 獨特試劑
 
 | 試劑 | 取得 | 用途 |
@@ -128,6 +149,7 @@
 | ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
+<a id="gemstones-and-alchemy-stones"></a>
 ## Gemstones 與 Alchemy stones
 
 | 資源 | 配方或用途 |
@@ -147,6 +169,7 @@
 | ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
+<a id="mechanical-components"></a>
 ## 機械組件
 
 | 資源 | 製作或用途 |
@@ -199,6 +222,22 @@
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[護甲](ZH-Age-of-Power-Crafting-Armor)、[武器](ZH-Age-of-Power-Crafting-Weapons)、[Carpentry](ZH-Age-of-Power-Crafting-Carpentry)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[Tailoring/Alchemy/Cooking](ZH-Age-of-Power-Crafting-Consumables)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**導覽:** [指南](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko Runtime 與 IDE](ZH-Yoko) · [AutoLoad 與巨集](ZH-AutoLoad) · [API Manual](ZH-API-Manual) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting) · [語言](Languages)  
-**Age of Power:** [概覽](ZH-Age-of-Power) · [伺服器指令](ZH-Age-of-Power-Console-Commands) · [任務](ZH-Age-of-Power-Quests) · [製作](ZH-Age-of-Power-Crafting) · [資源](ZH-Age-of-Power-Resources)
+**導覽:**
+- [指南](Manual-ZH)
+- [安裝](ZH-Installation)
+- [Bad Newbie](ZH-Bad-Newbie)
+- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [AutoLoad 與巨集](ZH-AutoLoad)
+- [API Manual](ZH-API-Manual)
+- [建置與測試](ZH-Build-and-Testing)
+- [疑難排解](ZH-Troubleshooting)
+- [語言](Languages)
+
+**Age of Power:**
+- [概覽](ZH-Age-of-Power)
+- [伺服器指令](ZH-Age-of-Power-Console-Commands)
+- [任務](ZH-Age-of-Power-Quests)
+- [製作](ZH-Age-of-Power-Crafting)
+- [資源](ZH-Age-of-Power-Resources)
+- [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

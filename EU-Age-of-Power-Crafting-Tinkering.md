@@ -1,8 +1,24 @@
 # Age of Power — Tinkering
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > An empty skill field is shown as **unknown**.
@@ -191,6 +207,22 @@ The column is named `Tinkering & Alchemy`, and each piece lists `95%`; it is not
 See also: [crafting](EU-Age-of-Power-Crafting), [armor](EU-Age-of-Power-Crafting-Armor), [Carpentry](EU-Age-of-Power-Crafting-Carpentry), [resources](EU-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko Runtime and IDE](EU-Yoko) · [AutoLoad and macros](EU-AutoLoad) · [API Manual](EU-API-Manual) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)  
-**Age of Power:** [Overview](EU-Age-of-Power) · [Server commands](EU-Age-of-Power-Console-Commands) · [Quests](EU-Age-of-Power-Quests) · [Crafting](EU-Age-of-Power-Crafting) · [Resources](EU-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-EU)
+- [Installation](EU-Installation)
+- [Bad Newbie](EU-Bad-Newbie)
+- [Yoko Runtime and IDE](EU-Yoko)
+- [AutoLoad and macros](EU-AutoLoad)
+- [API Manual](EU-API-Manual)
+- [Build and testing](EU-Build-and-Testing)
+- [Troubleshooting](EU-Troubleshooting)
+- [Languages](Languages)
+
+**Age of Power:**
+- [Overview](EU-Age-of-Power)
+- [Server commands](EU-Age-of-Power-Console-Commands)
+- [Quests](EU-Age-of-Power-Quests)
+- [Crafting](EU-Age-of-Power-Crafting)
+- [Resources](EU-Age-of-Power-Resources)
+- [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

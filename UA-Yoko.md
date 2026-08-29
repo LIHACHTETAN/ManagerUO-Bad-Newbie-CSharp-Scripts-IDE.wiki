@@ -1,8 +1,24 @@
 # Yoko Injection Runtime та IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Yoko Runtime виконує скрипти Yoko BASIC і спрямовує зареєстровані виклики `UO.*` до ClassicUO. Вбудоване середовище розробки засноване на Eclipse Theia з редактором Monaco та мовним розширенням Yoko.
@@ -78,6 +94,22 @@ END SUB
 Нескінченний активний цикл без очікування може завантажити CPU й зробити клієнт нечутливим.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

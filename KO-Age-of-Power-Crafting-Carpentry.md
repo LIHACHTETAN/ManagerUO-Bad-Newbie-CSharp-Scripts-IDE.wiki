@@ -1,8 +1,24 @@
 # Age of Power — Carpentry 제작
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > 이름과 배합이 같은 외형은 한 행으로 합치고 형태 수를 표시합니다.
@@ -182,6 +198,22 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 함께 보기: [제작](KO-Age-of-Power-Crafting), [무기](KO-Age-of-Power-Crafting-Weapons), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

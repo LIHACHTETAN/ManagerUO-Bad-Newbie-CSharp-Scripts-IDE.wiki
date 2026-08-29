@@ -1,8 +1,24 @@
 # Age of Power — 퀘스트
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Hunter Guild 기본 사항
@@ -286,6 +302,22 @@ NPC 세 명 모두 Vesper 중앙 광장 서쪽 `2857, 808`에 있습니다.
 과거의 날짜 지정 이벤트는 [퀘스트 보관함](KO-Age-of-Power-Quest-Archive)에 있습니다. 함께 보기: [Age of Power](KO-Age-of-Power), [콘솔 명령어](KO-Age-of-Power-Console-Commands), [제작](KO-Age-of-Power-Crafting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

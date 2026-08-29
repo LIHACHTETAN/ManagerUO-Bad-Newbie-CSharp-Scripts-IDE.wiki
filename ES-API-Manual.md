@@ -1,8 +1,24 @@
 # API Manual e Inspector — Español
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
-**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+**Navegación:**
+- [Guía](Manual-ES)
+- [Instalación](ES-Installation)
+- [Bad Newbie](ES-Bad-Newbie)
+- [Runtime e IDE de Yoko](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API](ES-API-Manual)
+- [Compilación y pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [Idiomas](Languages)
+
+**Age of Power:**
+- [Descripción](ES-Age-of-Power)
+- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
+- [Misiones](ES-Age-of-Power-Quests)
+- [Fabricación](ES-Age-of-Power-Crafting)
+- [Recursos](ES-Age-of-Power-Resources)
+- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Runtime es la única fuente
@@ -34,6 +50,12 @@ Los nombres de comandos, identificadores y parámetros no se traducen.
 ## Los procedimientos del usuario no son Runtime API
 
 Las `SUB` y `FUNCTION` propias de AutoLoad o `Autoload\Scripts` no se añaden al catálogo Runtime. Permanecen visibles en Outline, navegación de símbolos y análisis estático del archivo seleccionado.
+
+## Modos de la ficha de comando
+
+Al seleccionar un comando se muestra primero una ficha compacta con nombre exacto, tipo, sintaxis breve y valor devuelto (o efecto).
+
+**Información ampliada** muestra todas las sobrecargas, parámetros, valores predeterminados, restricciones, dependencias, ruta Runtime, elementos relacionados y un ejemplo válido de Yoko Script. La sintaxis y el retorno permanecen visibles en ambos modos.
 
 ## API Inspector y depurador
 
@@ -73,6 +95,22 @@ La auditoría evita entradas obsoletas, comandos no registrados, overloads incor
 Compruebe que utiliza la edición completa, que todos los archivos Yoko/Theia están junto a `ClassicUO.exe` y que no se copiaron archivos IDE antiguos encima. Una navegación izquierda vacía suele indicar que se abrió el frontend, pero no se cargó el catálogo Runtime. Consulte [Solución de problemas](ES-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
-**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+**Navegación:**
+- [Guía](Manual-ES)
+- [Instalación](ES-Installation)
+- [Bad Newbie](ES-Bad-Newbie)
+- [Runtime e IDE de Yoko](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API](ES-API-Manual)
+- [Compilación y pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [Idiomas](Languages)
+
+**Age of Power:**
+- [Descripción](ES-Age-of-Power)
+- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
+- [Misiones](ES-Age-of-Power-Quests)
+- [Fabricación](ES-Age-of-Power-Crafting)
+- [Recursos](ES-Age-of-Power-Resources)
+- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

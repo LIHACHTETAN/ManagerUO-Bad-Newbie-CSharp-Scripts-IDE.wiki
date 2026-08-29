@@ -1,12 +1,29 @@
 # Age of Power — ресурсы
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
-**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+**Навигация:**
+- [Руководство](Manual-RU)
+- [Установка](Installation)
+- [Bad Newbie](Bad-Newbie-Features)
+- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual](API-Manual-and-Inspector)
+- [Сборка и тестирование](Build-from-Source)
+- [Устранение неполадок](Troubleshooting)
+- [Языки](Languages)
+
+**Age of Power:**
+- [Обзор](Age-of-Power)
+- [Команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+- [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Это индекс материалов из указанных рецептов. Способ добычи указан только там, где он известен. Шанс и количество выпадения не угадываются.
 
+<a id="metals-and-ingots"></a>
 ## Металлы и ingots
 
 | Семейство | Материалы | Где используются |
@@ -33,6 +50,7 @@
 
 Эти изображения показывают стандартный внешний вид соответствующих типов ingots. Для уникальных металлов Age of Power похожая картинка другого материала не подставляется.
 
+<a id="wood-and-boards"></a>
 ## Дерево и boards
 
 | Уровень | Типы |
@@ -52,6 +70,7 @@
 
 Для цветных и уникальных пород Age of Power эти базовые изображения не используются как подмена.
 
+<a id="leather-cloth-and-remains"></a>
 ## Кожа, ткань и останки
 
 | Ресурс | Применение / примечание |
@@ -76,6 +95,7 @@
 
 Это изображение относится только к обычным hides и не обозначает Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare или Wyrm leather.
 
+<a id="ordinary-alchemical-reagents"></a>
 ## Обычные алхимические реагенты
 
 | Реагент | Указанный способ получения | Основное применение |
@@ -104,6 +124,7 @@
 | ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
+<a id="unique-reagents"></a>
 ## Уникальные реагенты
 
 | Реагент | Указанный способ получения | Применение |
@@ -132,6 +153,7 @@
 | ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
+<a id="gemstones-and-alchemy-stones"></a>
 ## Gemstones и Alchemy stones
 
 | Ресурс | Рецепт / применение |
@@ -151,6 +173,7 @@
 | ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
+<a id="mechanical-components"></a>
 ## Механические компоненты
 
 | Ресурс | Как создаётся / где используется |
@@ -202,6 +225,22 @@
 - Финальные материалы Arcane weapon после Vanquishing показываются в игре, но не перечислены публично.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
-**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+**Навигация:**
+- [Руководство](Manual-RU)
+- [Установка](Installation)
+- [Bad Newbie](Bad-Newbie-Features)
+- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual](API-Manual-and-Inspector)
+- [Сборка и тестирование](Build-from-Source)
+- [Устранение неполадок](Troubleshooting)
+- [Языки](Languages)
+
+**Age of Power:**
+- [Обзор](Age-of-Power)
+- [Команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+- [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

@@ -1,8 +1,24 @@
 # Age of Power — Tailoring, Alchemy 및 Cooking
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 [제작 결과 갤러리 →](KO-Age-of-Power-Crafting-Consumables-Gallery)
@@ -127,6 +143,22 @@ dough로 만드는 French/loaf bread, quiche, apple·peach·Fruit Basket·ribs·
 함께 보기: [제작](KO-Age-of-Power-Crafting), [leather와 방어구](KO-Age-of-Power-Crafting-Armor), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

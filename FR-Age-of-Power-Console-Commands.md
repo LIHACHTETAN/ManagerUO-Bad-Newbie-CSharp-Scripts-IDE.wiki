@@ -1,8 +1,24 @@
 # Age of Power — commandes console des joueurs
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Fonctionnement de ces commandes
@@ -228,6 +244,22 @@ Ces commandes fonctionnent près de la guild stone.
 Voir aussi : [Age of Power](FR-Age-of-Power), [quêtes](FR-Age-of-Power-Quests), [artisanat et ressources](FR-Age-of-Power-Crafting), [guide en français](Manual-FR).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

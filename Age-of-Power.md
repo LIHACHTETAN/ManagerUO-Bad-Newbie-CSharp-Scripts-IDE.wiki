@@ -1,13 +1,31 @@
 # Age of Power — справочник сервера
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
-**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+**Навигация:**
+- [Руководство](Manual-RU)
+- [Установка](Installation)
+- [Bad Newbie](Bad-Newbie-Features)
+- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual](API-Manual-and-Inspector)
+- [Сборка и тестирование](Build-from-Source)
+- [Устранение неполадок](Troubleshooting)
+- [Языки](Languages)
+
+**Age of Power:**
+- [Обзор](Age-of-Power)
+- [Команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+- [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Здесь собрана игровая информация сервера **Age of Power**: команды, квесты, NPC, координаты, крафт, ресурсы и изображения предметов.
 
 ## Разделы
+
+
 
 | Раздел | Что находится внутри |
 | --- | --- |
@@ -21,6 +39,7 @@
 | [Tinkering](Age-of-Power-Crafting-Tinkering) | Таблица механика, инструменты и механические изделия. |
 | [Tailoring, Cooking и Alchemy](Age-of-Power-Crafting-Consumables) | Ткань, кожа, еда, зелья, камни и связанные реагенты. |
 | [Справочник ресурсов](Age-of-Power-Resources) | Названия материалов, изображения доступных ресурсов и переходы к рецептам, где они используются. |
+| Каталог предметов: ресурсы, навыки и инструменты | [Каталог предметов: ресурсы, навыки и инструменты](Item-Guide-Age-of-Power) |
 
 ## Важно о командах
 
@@ -29,6 +48,22 @@
 См. также: [безопасность и правила серверов](Security-and-Server-Rules).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:** [Руководство](Manual-RU) · [Установка](Installation) · [Bad Newbie](Bad-Newbie-Features) · [Yoko Runtime и IDE](Yoko-Injection-Runtime) · [AutoLoad и макросы](AutoLoad-and-Macros) · [API Manual](API-Manual-and-Inspector) · [Сборка и тестирование](Build-from-Source) · [Устранение неполадок](Troubleshooting) · [Языки](Languages)  
-**Age of Power:** [Обзор](Age-of-Power) · [Команды сервера](Age-of-Power-Console-Commands) · [Квесты](Age-of-Power-Quests) · [Крафт](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+**Навигация:**
+- [Руководство](Manual-RU)
+- [Установка](Installation)
+- [Bad Newbie](Bad-Newbie-Features)
+- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
+- [API Manual](API-Manual-and-Inspector)
+- [Сборка и тестирование](Build-from-Source)
+- [Устранение неполадок](Troubleshooting)
+- [Языки](Languages)
+
+**Age of Power:**
+- [Обзор](Age-of-Power)
+- [Команды сервера](Age-of-Power-Console-Commands)
+- [Квесты](Age-of-Power-Quests)
+- [Крафт](Age-of-Power-Crafting)
+- [Ресурсы](Age-of-Power-Resources)
+- [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

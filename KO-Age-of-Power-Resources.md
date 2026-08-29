@@ -1,10 +1,27 @@
 # Age of Power — 자원
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<a id="metals-and-ingots"></a>
 ## 금속과 ingots
 
 | 계열 | 재료 | 용도 |
@@ -31,6 +48,7 @@
 
 이 이미지는 각 ingot 유형의 일반 외형을 보여 줍니다. Age of Power 고유 금속을 나타내지는 않습니다.
 
+<a id="wood-and-boards"></a>
 ## 목재와 boards
 
 | 단계 | 유형 |
@@ -50,6 +68,7 @@
 
 이 기본 이미지는 Age of Power의 유색 또는 고유 목재 유형을 대신하지 않습니다.
 
+<a id="leather-cloth-and-remains"></a>
 ## 가죽, 천 및 잔해
 
 | 자원 | 용도 또는 참고 |
@@ -74,6 +93,7 @@
 
 이 이미지는 일반 hides만 나타내며 Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare 또는 Wyrm leather를 나타내지 않습니다.
 
+<a id="ordinary-alchemical-reagents"></a>
 ## 일반 Alchemy 시약
 
 | 시약 | 획득 | 주요 용도 |
@@ -102,6 +122,7 @@
 | ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
+<a id="unique-reagents"></a>
 ## 고유 시약
 
 | 시약 | 획득 | 용도 |
@@ -128,6 +149,7 @@
 | ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
+<a id="gemstones-and-alchemy-stones"></a>
 ## Gemstones 및 Alchemy stones
 
 | 자원 | 조리법 또는 용도 |
@@ -147,6 +169,7 @@
 | ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
+<a id="mechanical-components"></a>
 ## 기계 구성품
 
 | 자원 | 제작 또는 용도 |
@@ -199,6 +222,22 @@
 함께 보기: [제작](KO-Age-of-Power-Crafting), [방어구](KO-Age-of-Power-Crafting-Armor), [무기](KO-Age-of-Power-Crafting-Weapons), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](KO-Age-of-Power-Crafting-Consumables).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**탐색:** [안내서](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko Runtime 및 IDE](KO-Yoko) · [AutoLoad 및 매크로](KO-AutoLoad) · [API 매뉴얼](KO-API-Manual) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting) · [언어](Languages)  
-**Age of Power:** [개요](KO-Age-of-Power) · [서버 명령어](KO-Age-of-Power-Console-Commands) · [퀘스트](KO-Age-of-Power-Quests) · [제작](KO-Age-of-Power-Crafting) · [자원](KO-Age-of-Power-Resources)
+**탐색:**
+- [안내서](Manual-KO)
+- [설치](KO-Installation)
+- [Bad Newbie](KO-Bad-Newbie)
+- [Yoko Runtime 및 IDE](KO-Yoko)
+- [AutoLoad 및 매크로](KO-AutoLoad)
+- [API 매뉴얼](KO-API-Manual)
+- [빌드 및 테스트](KO-Build-and-Testing)
+- [문제 해결](KO-Troubleshooting)
+- [언어](Languages)
+
+**Age of Power:**
+- [개요](KO-Age-of-Power)
+- [서버 명령어](KO-Age-of-Power-Console-Commands)
+- [퀘스트](KO-Age-of-Power-Quests)
+- [제작](KO-Age-of-Power-Crafting)
+- [자원](KO-Age-of-Power-Resources)
+- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

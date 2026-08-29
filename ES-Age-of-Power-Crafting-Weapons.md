@@ -1,8 +1,24 @@
 # Age of Power — armas y Bowcraft
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
-**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+**Navegación:**
+- [Guía](Manual-ES)
+- [Instalación](ES-Installation)
+- [Bad Newbie](ES-Bad-Newbie)
+- [Runtime e IDE de Yoko](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API](ES-API-Manual)
+- [Compilación y pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [Idiomas](Languages)
+
+**Age of Power:**
+- [Descripción](ES-Age-of-Power)
+- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
+- [Misiones](ES-Age-of-Power-Quests)
+- [Fabricación](ES-Age-of-Power-Crafting)
+- [Recursos](ES-Age-of-Power-Resources)
+- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 [Galería de resultados de fabricación →](ES-Age-of-Power-Crafting-Weapons-Gallery)
@@ -125,6 +141,22 @@ Las armas deben tener idénticos el tipo, el nivel y la vida útil. Tipos compat
 Véase también: [fabricación](ES-Age-of-Power-Crafting), [Carpentry](ES-Age-of-Power-Crafting-Carpentry), [Tinkering](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:** [Guía](Manual-ES) · [Instalación](ES-Installation) · [Bad Newbie](ES-Bad-Newbie) · [Runtime e IDE de Yoko](ES-Yoko) · [AutoLoad y macros](ES-AutoLoad) · [Manual de API](ES-API-Manual) · [Compilación y pruebas](ES-Build-and-Testing) · [Solución de problemas](ES-Troubleshooting) · [Idiomas](Languages)  
-**Age of Power:** [Descripción](ES-Age-of-Power) · [Comandos del servidor](ES-Age-of-Power-Console-Commands) · [Misiones](ES-Age-of-Power-Quests) · [Fabricación](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
+**Navegación:**
+- [Guía](Manual-ES)
+- [Instalación](ES-Installation)
+- [Bad Newbie](ES-Bad-Newbie)
+- [Runtime e IDE de Yoko](ES-Yoko)
+- [AutoLoad y macros](ES-AutoLoad)
+- [Manual de API](ES-API-Manual)
+- [Compilación y pruebas](ES-Build-and-Testing)
+- [Solución de problemas](ES-Troubleshooting)
+- [Idiomas](Languages)
+
+**Age of Power:**
+- [Descripción](ES-Age-of-Power)
+- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
+- [Misiones](ES-Age-of-Power-Quests)
+- [Fabricación](ES-Age-of-Power-Crafting)
+- [Recursos](ES-Age-of-Power-Resources)
+- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

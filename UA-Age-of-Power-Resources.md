@@ -1,12 +1,29 @@
 # Age of Power — ресурси
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Тут зібрані матеріали рецептів, відомі способи добування та переходи до відповідних таблиць.
 
+<a id="metals-and-ingots"></a>
 ## Метали та ingots
 
 | Сімейство | Матеріали | Де використовуються |
@@ -33,6 +50,7 @@
 
 Зображення нижче стосуються лише зазначених стандартних типів ingots.
 
+<a id="wood-and-boards"></a>
 ## Дерево та boards
 
 | Рівень | Типи |
@@ -52,6 +70,7 @@
 
 Зображення Plain Log і Boards стосуються лише базових матеріалів, а не кольорових чи унікальних порід.
 
+<a id="leather-cloth-and-remains"></a>
 ## Шкіра, тканина та останки
 
 | Ресурс | Застосування/примітка |
@@ -76,6 +95,7 @@
 
 Це зображення відноситься тільки до звичайних hides і не позначає Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare або Wyrm leather.
 
+<a id="ordinary-alchemical-reagents"></a>
 ## Звичайні алхімічні реагенти
 
 | Реагент | Як отримати | Основне застосування |
@@ -103,6 +123,7 @@
 | ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
+<a id="unique-reagents"></a>
 ## Унікальні реагенти
 
 | Реагент | Як отримати | Застосування |
@@ -131,6 +152,7 @@
 | ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
+<a id="gemstones-and-alchemy-stones"></a>
 ## Gemstones та Alchemy stones
 
 | Ресурс | Рецепт / застосування |
@@ -150,6 +172,7 @@
 | ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
+<a id="mechanical-components"></a>
 ## Механічні компоненти
 
 | Ресурс | Як створюється / де використовується |
@@ -201,6 +224,22 @@
 - Фінальні матеріали Arcane weapon після Vanquishing відображаються у грі; повного переліку немає.
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

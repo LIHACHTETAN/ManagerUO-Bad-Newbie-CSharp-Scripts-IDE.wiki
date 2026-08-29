@@ -1,13 +1,31 @@
 # Age of Power — довідник сервера
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 Тут зібрана ігрова інформація сервера **Age of Power**: команди, квести, NPC, координати, крафт, ресурси та зображення предметів.
 
 ## Розділи
+
+
 
 | Розділ | Що знаходиться всередині |
 | --- | --- |
@@ -21,6 +39,7 @@
 | [Tinkering](UA-Age-of-Power-Crafting-Tinkering) | Рецепти механіка, інструменти та механічні вироби. |
 | [Tailoring, Cooking та Alchemy](UA-Age-of-Power-Crafting-Consumables) | Тканина, шкіра, їжа, зілля, каміння та пов'язані реагенти. |
 | [Довідник ресурсів](UA-Age-of-Power-Resources) | Назви матеріалів, зображення доступних ресурсів та переходи до рецептів, де вони використовуються. |
+| Каталог предметів: ресурси, навички та інструменти | [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power) |
 
 ## Важливо про команди
 
@@ -29,6 +48,22 @@
 Див. також: [безпека та правила серверів](Manual-UA).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

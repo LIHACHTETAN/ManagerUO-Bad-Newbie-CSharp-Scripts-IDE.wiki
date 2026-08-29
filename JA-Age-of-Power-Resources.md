@@ -1,10 +1,27 @@
 # Age of Power — リソース
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<a id="metals-and-ingots"></a>
 ## 金属と ingots
 
 | 分類 | 素材 | 用途 |
@@ -31,6 +48,7 @@
 
 これらの画像は各 ingot 種の標準的な外観です。Age of Power 固有の金属を表すものではありません。
 
+<a id="wood-and-boards"></a>
 ## 木材と boards
 
 | 等級 | 種類 |
@@ -50,6 +68,7 @@
 
 これらの基本画像は、色付きまたは固有の Age of Power 木材を代用するものではありません。
 
+<a id="leather-cloth-and-remains"></a>
 ## 革、布、遺骸
 
 | リソース | 用途または注記 |
@@ -74,6 +93,7 @@
 
 この画像は通常の hides のみを表し、Ophidian、Basilisk、Cyclopedian、Draconian、Nightmare、Wyrm leather ではありません。
 
+<a id="ordinary-alchemical-reagents"></a>
 ## 標準 Alchemy 試薬
 
 | 試薬 | 入手方法 | 主な用途 |
@@ -102,6 +122,7 @@
 | ![Spider Silk — Age of Power のリソース](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
 | ![Sulphurous Ash — Age of Power のリソース](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
+<a id="unique-reagents"></a>
 ## 固有試薬
 
 | 試薬 | 入手方法 | 用途 |
@@ -128,6 +149,7 @@
 | ![Obsidian — Age of Power のリソース](images/aop/resources/reagent-obsidian.png) | Obsidian |
 | ![Dead Wood — Age of Power のリソース](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
+<a id="gemstones-and-alchemy-stones"></a>
 ## 宝石と Alchemy stones
 
 | リソース | レシピまたは用途 |
@@ -147,6 +169,7 @@
 | ![Stone of Valor — Age of Power のリソース](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone — Age of Power のリソース](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
+<a id="mechanical-components"></a>
 ## 機械部品
 
 | リソース | 作製または用途 |
@@ -199,6 +222,22 @@
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[防具](JA-Age-of-Power-Crafting-Armor)、[武器](JA-Age-of-Power-Crafting-Weapons)、[Carpentry](JA-Age-of-Power-Crafting-Carpentry)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[Tailoring/Alchemy/Cooking](JA-Age-of-Power-Crafting-Consumables)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:** [ガイド](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko Runtime と IDE](JA-Yoko) · [AutoLoad とマクロ](JA-AutoLoad) · [API マニュアル](JA-API-Manual) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting) · [言語](Languages)  
-**Age of Power:** [概要](JA-Age-of-Power) · [サーバーコマンド](JA-Age-of-Power-Console-Commands) · [クエスト](JA-Age-of-Power-Quests) · [クラフト](JA-Age-of-Power-Crafting) · [リソース](JA-Age-of-Power-Resources)
+**ナビゲーション:**
+- [ガイド](Manual-JA)
+- [インストール](JA-Installation)
+- [Bad Newbie](JA-Bad-Newbie)
+- [Yoko Runtime と IDE](JA-Yoko)
+- [AutoLoad とマクロ](JA-AutoLoad)
+- [API マニュアル](JA-API-Manual)
+- [ビルドとテスト](JA-Build-and-Testing)
+- [トラブルシューティング](JA-Troubleshooting)
+- [言語](Languages)
+
+**Age of Power:**
+- [概要](JA-Age-of-Power)
+- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
+- [クエスト](JA-Age-of-Power-Quests)
+- [クラフト](JA-Age-of-Power-Crafting)
+- [リソース](JA-Age-of-Power-Resources)
+- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

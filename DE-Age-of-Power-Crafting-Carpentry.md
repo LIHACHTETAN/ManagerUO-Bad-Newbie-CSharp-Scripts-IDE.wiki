@@ -1,8 +1,24 @@
 # Age of Power — Carpentry
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Optische Varianten mit demselben Namen und Rezept stehen gemeinsam in einer Zeile mit Angabe der Variantenanzahl.
@@ -182,6 +198,22 @@ Der Gegenstand heißt `Folded blanket poo`; ob es sich um einen Tippfehler hande
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Waffen](DE-Age-of-Power-Crafting-Weapons), [Tinkering](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

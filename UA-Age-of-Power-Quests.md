@@ -1,8 +1,24 @@
 # Age of Power — квести
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Як працює гільдія мисливців
@@ -306,6 +322,22 @@
 Минулі датовані події зібрані в [архіві квестів](UA-Age-of-Power-Quest-Archive). Також: [Age of Power](UA-Age-of-Power), [консольні команди](UA-Age-of-Power-Console-Commands), [крафт](UA-Age-of-Power-Crafting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:** [Посібник](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko Runtime та IDE](UA-Yoko) · [AutoLoad та макроси](UA-AutoLoad) · [API Manual](UA-API-Manual) · [Складання й тестування](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)  
-**Age of Power:** [Огляд](UA-Age-of-Power) · [Команди сервера](UA-Age-of-Power-Console-Commands) · [Квести](UA-Age-of-Power-Quests) · [Крафт](UA-Age-of-Power-Crafting) · [Ресурси](UA-Age-of-Power-Resources)
+**Навігація:**
+- [Посібник](Manual-UA)
+- [Встановлення](UA-Installation)
+- [Bad Newbie](UA-Bad-Newbie)
+- [Yoko Runtime та IDE](UA-Yoko)
+- [AutoLoad та макроси](UA-AutoLoad)
+- [API Manual](UA-API-Manual)
+- [Складання й тестування](UA-Build-and-Testing)
+- [Усунення проблем](UA-Troubleshooting)
+- [Мови](Languages)
+
+**Age of Power:**
+- [Огляд](UA-Age-of-Power)
+- [Команди сервера](UA-Age-of-Power-Console-Commands)
+- [Квести](UA-Age-of-Power-Quests)
+- [Крафт](UA-Age-of-Power-Crafting)
+- [Ресурси](UA-Age-of-Power-Resources)
+- [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

@@ -1,8 +1,24 @@
 # API Manual und Inspector — Deutsch
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Runtime ist die einzige Quelle
@@ -34,6 +50,12 @@ Bezeichner, Kommando- und Parameternamen werden bei einer Übersetzung nicht ver
 ## Benutzerprozeduren sind kein Runtime API
 
 Eigene `SUB` und `FUNCTION` aus AutoLoad oder `Autoload\Scripts` werden nicht in den Runtime-Katalog aufgenommen. Sie erscheinen in Outline, Symbolnavigation und statischer Analyse der jeweiligen Datei.
+
+## Ansichten der Befehlskarte
+
+Bei Auswahl eines Befehls erscheint zuerst eine kompakte Karte mit Name, Typ, Kurzsignatur und Rückgabewert (oder Effekt).
+
+**Erweiterte Informationen** zeigt alle Overloads, Parameter, Standardwerte, Einschränkungen, Abhängigkeiten, Runtime-Route, verwandte Elemente und ein gültiges Yoko-Script-Beispiel. Syntax und Rückgabe bleiben in beiden Ansichten sichtbar.
 
 ## API Inspector und Debugger
 
@@ -73,6 +95,22 @@ Diese Kontrolle verhindert veraltete Einträge, nicht registrierte Befehle, fals
 Prüfen Sie, ob die Full-Edition verwendet wird, ob alle Yoko-/Theia-Dateien neben `ClassicUO.exe` vorhanden sind und ob keine alten IDE-Dateien darüberkopiert wurden. Eine leere linke Navigation bedeutet meist, dass die Oberfläche geöffnet wurde, aber der Runtime-Katalog nicht geladen wurde. Details stehen unter [Fehlerbehebung](DE-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Handbuch](Manual-DE) · [Installation](DE-Installation) · [Bad Newbie](DE-Bad-Newbie) · [Yoko Runtime und IDE](DE-Yoko) · [AutoLoad und Makros](DE-AutoLoad) · [API-Handbuch](DE-API-Manual) · [Build und Tests](DE-Build-and-Testing) · [Fehlerbehebung](DE-Troubleshooting) · [Sprachen](Languages)  
-**Age of Power:** [Übersicht](DE-Age-of-Power) · [Serverbefehle](DE-Age-of-Power-Console-Commands) · [Quests](DE-Age-of-Power-Quests) · [Handwerk](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
+**Navigation:**
+- [Handbuch](Manual-DE)
+- [Installation](DE-Installation)
+- [Bad Newbie](DE-Bad-Newbie)
+- [Yoko Runtime und IDE](DE-Yoko)
+- [AutoLoad und Makros](DE-AutoLoad)
+- [API-Handbuch](DE-API-Manual)
+- [Build und Tests](DE-Build-and-Testing)
+- [Fehlerbehebung](DE-Troubleshooting)
+- [Sprachen](Languages)
+
+**Age of Power:**
+- [Übersicht](DE-Age-of-Power)
+- [Serverbefehle](DE-Age-of-Power-Console-Commands)
+- [Quests](DE-Age-of-Power-Quests)
+- [Handwerk](DE-Age-of-Power-Crafting)
+- [Ressourcen](DE-Age-of-Power-Resources)
+- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

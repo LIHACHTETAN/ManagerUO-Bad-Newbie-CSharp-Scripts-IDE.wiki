@@ -1,10 +1,27 @@
 # Age of Power — ressources
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<a id="metals-and-ingots"></a>
 ## Métaux et ingots
 
 | Famille | Matériaux | Utilisation |
@@ -31,6 +48,7 @@ Les formes `Copper/Cooper`, `Coper` et `Mythril/Mythrill` apparaissent toutes da
 
 Ces images montrent l’apparence ordinaire des types d’ingots correspondants. Elles ne représentent pas les métaux uniques d’Age of Power.
 
+<a id="wood-and-boards"></a>
 ## Bois et boards
 
 | Niveau | Types |
@@ -50,6 +68,7 @@ Chaque type de boards est fabriqué avec les logs correspondants. Les rendements
 
 Ces images de base ne remplacent pas les types de bois colorés ou uniques d’Age of Power.
 
+<a id="leather-cloth-and-remains"></a>
 ## Cuir, tissu et restes
 
 | Ressource | Utilisation ou remarque |
@@ -74,6 +93,7 @@ Ces images de base ne remplacent pas les types de bois colorés ou uniques d’A
 
 Cette image représente uniquement les hides ordinaires, et non Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare ou Wyrm leather.
 
+<a id="ordinary-alchemical-reagents"></a>
 ## Réactifs ordinaires d’Alchemy
 
 | Réactif | Obtention | Utilisation principale |
@@ -102,6 +122,7 @@ Chaque image correspond à la ressource de la même ligne.
 | ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
+<a id="unique-reagents"></a>
 ## Réactifs uniques
 
 | Réactif | Obtention | Utilisation |
@@ -128,6 +149,7 @@ Chaque image correspond à la ressource de la même ligne.
 | ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
+<a id="gemstones-and-alchemy-stones"></a>
 ## Gemstones et Alchemy stones
 
 | Ressource | Recette ou utilisation |
@@ -147,6 +169,7 @@ Chaque image correspond à la ressource de la même ligne.
 | ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
+<a id="mechanical-components"></a>
 ## Composants mécaniques
 
 | Ressource | Fabrication ou utilisation |
@@ -199,6 +222,22 @@ Les recettes exactes figurent dans [Tinkering](FR-Age-of-Power-Crafting-Tinkerin
 Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [armures](FR-Age-of-Power-Crafting-Armor), [armes](FR-Age-of-Power-Crafting-Weapons), [Carpentry](FR-Age-of-Power-Crafting-Carpentry), [Tinkering](FR-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](FR-Age-of-Power-Crafting-Consumables).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:** [Guide](Manual-FR) · [Installation](FR-Installation) · [Bad Newbie](FR-Bad-Newbie) · [Runtime et IDE Yoko](FR-Yoko) · [AutoLoad et macros](FR-AutoLoad) · [Manuel API](FR-API-Manual) · [Compilation et tests](FR-Build-and-Testing) · [Dépannage](FR-Troubleshooting) · [Langues](Languages)  
-**Age of Power:** [Présentation](FR-Age-of-Power) · [Commandes du serveur](FR-Age-of-Power-Console-Commands) · [Quêtes](FR-Age-of-Power-Quests) · [Artisanat](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
+**Navigation:**
+- [Guide](Manual-FR)
+- [Installation](FR-Installation)
+- [Bad Newbie](FR-Bad-Newbie)
+- [Runtime et IDE Yoko](FR-Yoko)
+- [AutoLoad et macros](FR-AutoLoad)
+- [Manuel API](FR-API-Manual)
+- [Compilation et tests](FR-Build-and-Testing)
+- [Dépannage](FR-Troubleshooting)
+- [Langues](Languages)
+
+**Age of Power:**
+- [Présentation](FR-Age-of-Power)
+- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
+- [Quêtes](FR-Age-of-Power-Quests)
+- [Artisanat](FR-Age-of-Power-Crafting)
+- [Ressources](FR-Age-of-Power-Resources)
+- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

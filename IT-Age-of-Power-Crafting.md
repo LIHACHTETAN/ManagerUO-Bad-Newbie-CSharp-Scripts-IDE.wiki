@@ -1,8 +1,24 @@
 # Age of Power — crafting e risorse
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
-**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+**Navigazione:**
+- [Guida](Manual-IT)
+- [Installazione](IT-Installation)
+- [Bad Newbie](IT-Bad-Newbie)
+- [Runtime e IDE Yoko](IT-Yoko)
+- [AutoLoad e macro](IT-AutoLoad)
+- [Manuale API](IT-API-Manual)
+- [Compilazione e test](IT-Build-and-Testing)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Lingue](Languages)
+
+**Age of Power:**
+- [Panoramica](IT-Age-of-Power)
+- [Comandi del server](IT-Age-of-Power-Console-Commands)
+- [Missioni](IT-Age-of-Power-Quests)
+- [Artigianato](IT-Age-of-Power-Crafting)
+- [Risorse](IT-Age-of-Power-Resources)
+- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 ## Catalogo completo
@@ -15,6 +31,7 @@
 | Parti, chiavi, gioielli, attrezzi, fili metallici, contenitori, armature d'ossa, addon per la casa | [Tinkering](IT-Age-of-Power-Crafting-Tinkering) · [galleria](IT-Age-of-Power-Crafting-Tinkering-Gallery) |
 | Tailoring, Alchemy, elisir per armature e Cooking | [Tailoring, Alchemy e Cooking](IT-Age-of-Power-Crafting-Consumables) · [galleria](IT-Age-of-Power-Crafting-Consumables-Gallery) |
 | Reagenti comuni e unici e collegamenti alle ricette | [Risorse](IT-Age-of-Power-Resources) |
+| Catalogo oggetti: risorse, abilità e strumenti | [Catalogo oggetti: risorse, abilità e strumenti](IT-Item-Guide-Age-of-Power) |
 
 ## Come leggere le ricette
 
@@ -56,6 +73,22 @@ Dopo aver avviato manualmente una ricetta valida, sono disponibili questi comand
 Vedi anche: [Age of Power](IT-Age-of-Power), [quest](IT-Age-of-Power-Quests), [risorse](IT-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
-**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+**Navigazione:**
+- [Guida](Manual-IT)
+- [Installazione](IT-Installation)
+- [Bad Newbie](IT-Bad-Newbie)
+- [Runtime e IDE Yoko](IT-Yoko)
+- [AutoLoad e macro](IT-AutoLoad)
+- [Manuale API](IT-API-Manual)
+- [Compilazione e test](IT-Build-and-Testing)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Lingue](Languages)
+
+**Age of Power:**
+- [Panoramica](IT-Age-of-Power)
+- [Comandi del server](IT-Age-of-Power-Console-Commands)
+- [Missioni](IT-Age-of-Power-Quests)
+- [Artigianato](IT-Age-of-Power-Crafting)
+- [Risorse](IT-Age-of-Power-Resources)
+- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->

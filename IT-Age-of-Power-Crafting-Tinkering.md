@@ -1,8 +1,24 @@
 # Age of Power — guida a Tinkering
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
-**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+**Navigazione:**
+- [Guida](Manual-IT)
+- [Installazione](IT-Installation)
+- [Bad Newbie](IT-Bad-Newbie)
+- [Runtime e IDE Yoko](IT-Yoko)
+- [AutoLoad e macro](IT-AutoLoad)
+- [Manuale API](IT-API-Manual)
+- [Compilazione e test](IT-Build-and-Testing)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Lingue](Languages)
+
+**Age of Power:**
+- [Panoramica](IT-Age-of-Power)
+- [Comandi del server](IT-Age-of-Power-Console-Commands)
+- [Missioni](IT-Age-of-Power-Quests)
+- [Artigianato](IT-Age-of-Power-Crafting)
+- [Risorse](IT-Age-of-Power-Resources)
+- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
 > Un campo vuoto per l'abilità viene indicato come **sconosciuto**.
@@ -191,6 +207,22 @@ La colonna si chiama `Tinkering & Alchemy` e ogni pezzo riporta `95%`; non è in
 Vedi anche: [crafting](IT-Age-of-Power-Crafting), [armature](IT-Age-of-Power-Crafting-Armor), [Carpentry](IT-Age-of-Power-Crafting-Carpentry), [risorse](IT-Age-of-Power-Resources).
 
 <!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:** [Guida](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Runtime e IDE Yoko](IT-Yoko) · [AutoLoad e macro](IT-AutoLoad) · [Manuale API](IT-API-Manual) · [Compilazione e test](IT-Build-and-Testing) · [Risoluzione dei problemi](IT-Troubleshooting) · [Lingue](Languages)  
-**Age of Power:** [Panoramica](IT-Age-of-Power) · [Comandi del server](IT-Age-of-Power-Console-Commands) · [Missioni](IT-Age-of-Power-Quests) · [Artigianato](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
+**Navigazione:**
+- [Guida](Manual-IT)
+- [Installazione](IT-Installation)
+- [Bad Newbie](IT-Bad-Newbie)
+- [Runtime e IDE Yoko](IT-Yoko)
+- [AutoLoad e macro](IT-AutoLoad)
+- [Manuale API](IT-API-Manual)
+- [Compilazione e test](IT-Build-and-Testing)
+- [Risoluzione dei problemi](IT-Troubleshooting)
+- [Lingue](Languages)
+
+**Age of Power:**
+- [Panoramica](IT-Age-of-Power)
+- [Comandi del server](IT-Age-of-Power-Console-Commands)
+- [Missioni](IT-Age-of-Power-Quests)
+- [Artigianato](IT-Age-of-Power-Crafting)
+- [Risorse](IT-Age-of-Power-Resources)
+- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
