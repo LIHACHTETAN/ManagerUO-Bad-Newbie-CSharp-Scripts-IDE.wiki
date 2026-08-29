@@ -22,6 +22,13 @@
 - [Быстрый старт](Scripting-Quick-Start)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual и Inspector](API-Manual-and-Inspector)
+- [Полный Runtime API](Runtime-API-Manual)
+- [API по алфавиту](Runtime-API-Alphabetical-Index)
+- [Аудит Runtime API](Runtime-API-Audit)
+
+### Мир AoP
+
+- [Гильдии и битва за Киев](AoP-World-and-Guilds)
 
 ### Разработка
 

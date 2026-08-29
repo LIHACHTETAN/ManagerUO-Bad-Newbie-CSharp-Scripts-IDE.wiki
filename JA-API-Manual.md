@@ -1,6 +1,6 @@
 # API Manual と Inspector
 
-[概要](Manual-JA) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)
+[概要](Manual-JA) · [完全な Runtime API](Runtime-API-Manual) · [インストール](JA-Installation) · [Bad Newbie](JA-Bad-Newbie) · [Yoko](JA-Yoko) · [AutoLoad](JA-AutoLoad) · [ビルドとテスト](JA-Build-and-Testing) · [トラブルシューティング](JA-Troubleshooting)
 
 ## 唯一の情報源
 

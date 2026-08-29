@@ -9,7 +9,7 @@ GitHub Wiki — отдельный Git-репозиторий с окончан�
 1. Откройте вкладку **Wiki** своего репозитория.
 2. Создайте первую страницу с именем `Home`.
 3. Клонируйте Wiki-репозиторий или добавляйте страницы по одной.
-4. Скопируйте все `.md` из этого комплекта.
+4. Скопируйте все `.md` и папку `images` из этого комплекта.
 5. Убедитесь, что `_Sidebar.md` и `_Footer.md` находятся в корне Wiki.
 
 ## Через Git
@@ -19,6 +19,8 @@ GitHub Wiki — отдельный Git-репозиторий с окончан�
 ```powershell
 git clone https://github.com/OWNER/REPOSITORY.wiki.git
 Copy-Item .\ClassicUO-GitHub-Wiki\*.md .\REPOSITORY.wiki\
+New-Item -ItemType Directory -Path .\REPOSITORY.wiki\images -Force | Out-Null
+Copy-Item .\ClassicUO-GitHub-Wiki\images\* .\REPOSITORY.wiki\images\ -Recurse -Force
 cd .\REPOSITORY.wiki
 git add .
 git commit -m "Add ClassicUO documentation"

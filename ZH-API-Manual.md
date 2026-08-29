@@ -1,6 +1,6 @@
 # API Manual 與 Inspector
 
-[總覽](Manual-ZH) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko](ZH-Yoko) · [AutoLoad](ZH-AutoLoad) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
+[總覽](Manual-ZH) · [完整 Runtime API](Runtime-API-Manual) · [安裝](ZH-Installation) · [Bad Newbie](ZH-Bad-Newbie) · [Yoko](ZH-Yoko) · [AutoLoad](ZH-AutoLoad) · [建置與測試](ZH-Build-and-Testing) · [疑難排解](ZH-Troubleshooting)
 
 ## 唯一可信來源
 

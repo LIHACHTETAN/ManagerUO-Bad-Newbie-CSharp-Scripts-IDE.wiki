@@ -2,7 +2,7 @@
 
 ## Самый правильный способ
 
-GitHub Wiki хранится в отдельном репозитории `OWNER/REPOSITORY.wiki.git`. При загрузке через Git порядок копирования не влияет на результат: все `.md` можно добавить одним commit. Но первая страница `Home.md` должна уже существовать, чтобы GitHub создал Wiki-репозиторий.
+GitHub Wiki хранится в отдельном репозитории `OWNER/REPOSITORY.wiki.git`. При загрузке через Git порядок копирования не влияет на результат: все `.md` и папку `images` можно добавить одним commit. Но первая страница `Home.md` должна уже существовать, чтобы GitHub создал Wiki-репозиторий.
 
 Для репозитория `LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection` уже подготовлен файл `UPLOAD_TO_GITHUB_WIKI.cmd`. После создания первой страницы `Home` достаточно запустить его двойным нажатием.
 
@@ -45,6 +45,10 @@ GitHub Wiki хранится в отдельном репозитории `OWNER
 23. `Release-Notes.md`
 24. `Publishing-the-Wiki.md`
 25. `Upload-Order.md`
+26. `AoP-World-and-Guilds.md`
+27. `Runtime-API-Manual.md`, `Runtime-API-Alphabetical-Index.md`, `Runtime-API-Audit.md` и все `Runtime-API-??-*.md`
+
+После страниц загрузите папку `images` целиком, сохраняя её имя и имена файлов.
 
 ### 3. Загрузить языковые страницы
 
@@ -87,6 +91,8 @@ GitHub Wiki хранится в отдельном репозитории `OWNER
 ```powershell
 git clone https://github.com/OWNER/REPOSITORY.wiki.git
 Copy-Item .\ClassicUO-GitHub-Wiki\*.md .\REPOSITORY.wiki\
+New-Item -ItemType Directory -Path .\REPOSITORY.wiki\images -Force | Out-Null
+Copy-Item .\ClassicUO-GitHub-Wiki\images\* .\REPOSITORY.wiki\images\ -Recurse -Force
 cd .\REPOSITORY.wiki
 git add .
 git commit -m "Add ClassicUO Wiki"
@@ -104,4 +110,4 @@ git push
 - игровые данные Ultima Online;
 - личные профили, пароли, настройки и журналы.
 
-ZIP и его SHA-256 следует прикладывать к GitHub Release или хранить отдельно, а в Wiki загружаются только `.md`.
+ZIP и его SHA-256 следует прикладывать к GitHub Release или хранить отдельно, а в Wiki загружаются `.md` и папка `images`.

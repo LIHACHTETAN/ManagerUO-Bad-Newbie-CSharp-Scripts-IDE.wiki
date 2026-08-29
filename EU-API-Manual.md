@@ -1,6 +1,6 @@
 # API Manual and Inspector
 
-[English guide](Manual-EU) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko](EU-Yoko) · [AutoLoad](EU-AutoLoad) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)
+[English guide](Manual-EU) · [Full Runtime API](Runtime-API-Manual) · [Installation](EU-Installation) · [Bad Newbie](EU-Bad-Newbie) · [Yoko](EU-Yoko) · [AutoLoad](EU-AutoLoad) · [Build and testing](EU-Build-and-Testing) · [Troubleshooting](EU-Troubleshooting) · [Languages](Languages)
 
 ## Source of truth
 

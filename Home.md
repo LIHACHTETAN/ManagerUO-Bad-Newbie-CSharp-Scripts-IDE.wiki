@@ -1,5 +1,7 @@
 # ClassicUO — Bad Newbie & Yoko Injection Edition
 
+![ClassicUO Age of Power — Киев, воин и украинская символика](images/wiki-hero-kyiv-warrior.png)
+
 Добро пожаловать в Wiki неофициальной расширенной сборки **ClassicUO — Bad Newbie & Yoko Injection Edition** для Windows x64.
 
 ## Язык Wiki
@@ -53,6 +55,8 @@
 - [Yoko IDE](Yoko-IDE)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual и Inspector](API-Manual-and-Inspector)
+- [Полный Runtime API](Runtime-API-Manual)
+- [Мир AoP: гильдии и битва за Киев](AoP-World-and-Guilds)
 - [Сборка из исходников](Build-from-Source)
 - [Тестирование выпуска](Testing-and-Verification)
 - [Устранение неполадок](Troubleshooting)

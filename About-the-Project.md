@@ -1,5 +1,7 @@
 # О проекте
 
+![ClassicUO в украинском тёмно-золотом стиле](images/classicuo-overview-ukrainian.png)
+
 **ClassicUO — Bad Newbie & Yoko Injection Edition** — неофициальная расширенная редакция ClassicUO для пользователей, которым нужны глубокая настройка интерфейса и встроенная среда автоматизации Yoko.
 
 ## Цели сборки

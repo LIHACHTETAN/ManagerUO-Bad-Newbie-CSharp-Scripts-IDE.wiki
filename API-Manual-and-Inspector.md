@@ -1,5 +1,9 @@
 # API Manual и Inspector
 
+![Runtime API Manual](images/api-manual-ukrainian.png)
+
+Открыть данные, сформированные из текущей регистрации Runtime: [полный Runtime API](Runtime-API-Manual) · [алфавитный указатель](Runtime-API-Alphabetical-Index) · [отчёт аудита](Runtime-API-Audit).
+
 ## Единственный источник истины
 
 Manual строится по правилу:

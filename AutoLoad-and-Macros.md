@@ -1,5 +1,7 @@
 # AutoLoad и макросы
 
+![AutoLoad и макросы Yoko](images/autoload-macros-ukrainian.png)
+
 ## Структура каталога
 
 ```text

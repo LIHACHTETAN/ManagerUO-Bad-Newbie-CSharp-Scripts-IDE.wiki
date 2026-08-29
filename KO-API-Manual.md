@@ -1,6 +1,6 @@
 # API Manual 및 Inspector
 
-[개요](Manual-KO) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko](KO-Yoko) · [AutoLoad](KO-AutoLoad) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting)
+[개요](Manual-KO) · [전체 Runtime API](Runtime-API-Manual) · [설치](KO-Installation) · [Bad Newbie](KO-Bad-Newbie) · [Yoko](KO-Yoko) · [AutoLoad](KO-AutoLoad) · [빌드 및 테스트](KO-Build-and-Testing) · [문제 해결](KO-Troubleshooting)
 
 ## 유일한 정보 원본
 

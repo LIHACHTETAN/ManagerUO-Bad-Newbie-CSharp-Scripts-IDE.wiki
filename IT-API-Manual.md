@@ -1,6 +1,6 @@
 # API Manual e Inspector — Italiano
 
-[Manuale](Manual-IT) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
+[Manuale](Manual-IT) · [Runtime API completo](Runtime-API-Manual) · [Installazione](IT-Installation) · [Bad Newbie](IT-Bad-Newbie) · [Yoko](IT-Yoko) · [AutoLoad](IT-AutoLoad) · [Build e test](IT-Build-and-Testing) · [Risoluzione problemi](IT-Troubleshooting)
 
 ## Il Runtime è l’unica fonte
 

@@ -1,6 +1,6 @@
 # API Manual та Inspector
 
-[Українське керівництво](Manual-UA) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [Складання і тести](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
+[Українське керівництво](Manual-UA) · [Повний Runtime API](Runtime-API-Manual) · [Встановлення](UA-Installation) · [Bad Newbie](UA-Bad-Newbie) · [Yoko](UA-Yoko) · [AutoLoad](UA-AutoLoad) · [Складання і тести](UA-Build-and-Testing) · [Усунення проблем](UA-Troubleshooting) · [Мови](Languages)
 
 ## Джерело істини
 
