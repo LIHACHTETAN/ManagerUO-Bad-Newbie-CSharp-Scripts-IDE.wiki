@@ -22,6 +22,14 @@
 - [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<!-- V51-API-NOTICE:START -->
+## API Manual 51.0.1
+
+La referencia actual contiene 1103 símbolos y los 1037 nombres de comandos disponibles, con varios ejemplos por comando. El cliente lee los archivos editables de la carpeta externa `API Manual`; vuelva a abrir el manual en Theia para cargar los cambios. Las fichas detalladas compartidas están en ruso y parcialmente en inglés. Los identificadores no se traducen.
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
+<!-- V51-API-NOTICE:END -->
+
 ## Runtime es la única fuente
 
 El contenido se genera en esta dirección:

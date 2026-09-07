@@ -1,605 +1,72 @@
 # Runtime API — Файлы
 
-**Категория Runtime:** Файли · **Элементов:** 12
+**Версия 51.0.1 · Символов: 13**
 
-Содержимое этой страницы сгенерировано из фактической регистрации InjectionScript Runtime. Пользовательские `SUB` и `FUNCTION` сюда не включаются.
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
-[← Торговля и продавцы](Runtime-API-35-Trade-and-Vendors) · [Оглавление API](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Фильтры поиска →](Runtime-API-37-Search-Filters)
-
-## Команды раздела
-
-- [`File`](#api-file) — `Function`
-- [`GetProfile`](#api-getprofile) — `Function`
-- [`UO.ChangeProfile`](#api-uo-changeprofile) — `Function`
-- [`UO.ExtChangeProfile`](#api-uo-extchangeprofile) — `Function`
-- [`UO.GetProfile`](#api-uo-getprofile) — `Function`
-- [`UO.LoadHotkeys`](#api-uo-loadhotkeys) — `Command`
-- [`UO.ProfileName`](#api-uo-profilename) — `Function`
-- [`UO.ProfileShardName`](#api-uo-profileshardname) — `Function`
-- [`UO.ReqProfile`](#api-uo-reqprofile) — `Command`
-- [`UO.ResetProfile`](#api-uo-resetprofile) — `Command`
-- [`UO.SaveConfig`](#api-uo-saveconfig) — `Command`
-- [`UO.SaveHotkeys`](#api-uo-savehotkeys) — `Command`
+Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
 
 <a id="api-file"></a>
-### `File`
+### [File](API-File)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Variant`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-File(fileName: Variant) -> Variant
-```
-
-**Описание**
-
-File — function, зареєстрований поточним runtime InjectionScript. Параметри: fileName: Variant. Повертає: Variant. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApi.File; ARGUMENT CONTRACT -&gt; position 1 fileName; consumed by the registered native delegate in its declared positional order as Variant; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApi.File(fileName: InjectionValue).
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `fileName` | `Variant` | да | — | value compatible with the declared Variant type; see the command description and runtime-use route | ARGUMENT CONTRACT -&gt; position 1 fileName; consumed by the registered native delegate in its declared positional order as Variant |
-
-**Пример Yoko Script**
-
-```vb
-VAR value = File('script.sc')
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApi.File`
-- `ARGUMENT CONTRACT -> position 1 fileName; consumed by the registered native delegate in its declared positional order as Variant`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApi.File(fileName: InjectionValue)`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Создаёт объект доступа к файлу, но не открывает его автоматически. Доступные методы: Open(), Create(), Close(), WriteLn(value), ReadNumber(). Open открывает чтение; Create открывает запись с начала и НЕ обрезает существующий более длинный файл. WriteLn записывает строку, ReadNumber читает строку как десятичный Integer, иначе даёт 0. Полный контракт — в разделе файловых объектов.
 
 <a id="api-getprofile"></a>
-### `GetProfile`
+### [GetProfile](API-GetProfile)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
+Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
 
-**Точные зарегистрированные сигнатуры**
+<a id="api-memorystream"></a>
+### [MemoryStream](API-MemoryStream)
 
-```text
-GetProfile(serial: Variant) -> String
-```
-
-**Описание**
-
-GetProfile — function, зареєстрований поточним runtime InjectionScript. Параметри: serial: Variant. Повертає: String. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.NativeSubrutineDefinition.Call; ARGUMENT CONTRACT -&gt; position 1 serial; consumed by the registered native delegate in its declared positional order as Variant; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO.GetProfile(serial: InjectionValue).
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `serial` | `Variant` | да | — | self \| backpack \| lasttarget \| saved object name \| 0x40000001 \| decimal serial | ARGUMENT CONTRACT -&gt; position 1 serial; consumed by the registered native delegate in its declared positional order as Variant |
-
-**Пример Yoko Script**
-
-```vb
-VAR text = UO.GetProfile(self)
-IF Len(text) > 0 THEN
-    UO.Print(text)
-ELSE
-    UO.Print('No text returned')
-END IF
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.NativeSubrutineDefinition.Call`
-- `ARGUMENT CONTRACT -> position 1 serial; consumed by the registered native delegate in its declared positional order as Variant`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO.GetProfile(serial: InjectionValue)`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.GetProfile(serial: Int32)`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile(serial: Int32)`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile(serial: Int32)`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Создаёт пустой двоичный поток в памяти. Методы: Clear(), Length(), Position(), Rewind(), ReadByte(), ToArray(), SaveToFile(path). ReadByte возвращает -1 в конце. Поток можно передать в HTTP_Get; отдельного метода WriteByte в данной реализации нет.
 
 <a id="api-uo-changeprofile"></a>
-### `UO.ChangeProfile`
+### [UO.ChangeProfile](API-UO-ChangeProfile)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Variant`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.ChangeProfile(Name: Variant) -> Variant
-```
-
-**Описание**
-
-UO.ChangeProfile — function, зареєстрований поточним runtime InjectionScript. Параметри: Name: Variant. Повертає: Variant. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass30_0.&lt;RegisterStealthCompatibility&gt;b__0; DISPATCH -&gt; InjectionApiUO.ExecuteStealthCompatibility["ChangeProfile"]; ARGUMENT -&gt; position 1 Name; read by Text.
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `Name` | `Variant` | да | — | value compatible with the declared Variant type; see the command description and runtime-use route | ARGUMENT -&gt; position 1 Name; read by Text |
-
-**Пример Yoko Script**
-
-```vb
-VAR value = UO.ChangeProfile('savedObject')
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass30_0.<RegisterStealthCompatibility>b__0`
-- `DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility["ChangeProfile"]`
-- `ARGUMENT -> position 1 Name; read by Text`
-- `BRIDGE CONTRACT -> IApiBridge.Error`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.Error(message: String)`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error(message: String)`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error(message: String)`
-- `BRIDGE CONTRACT -> IApiBridge.ProfileName`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.ProfileName: String`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName: String`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.get_ProfileName()`
-- `RESULT -> new InjectionValue(0)`
-- `RESULT -> new InjectionValue(-4)`
-- `BRANCH LOGIC -> if (string.Equals(Text(0), bridge.ProfileName, StringComparison.OrdinalIgnoreCase)) return new InjectionValue(0); bridge.Error("UO." + name + ": profile switching is unavailable while the character is connected; requested " + Text(0)); return new InjectionValue(-4);`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Switches the **disconnected** Yoko/ClassicUO profile selection to another existing character profile on the current server. Character metadata saved with the profile is used to configure the next login/reconnect. The current profile is saved and unloaded before the new selection is accepted.
 
 <a id="api-uo-extchangeprofile"></a>
-### `UO.ExtChangeProfile`
+### [UO.ExtChangeProfile](API-UO-ExtChangeProfile)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Variant`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.ExtChangeProfile(ProfileName: Variant) -> Variant
-UO.ExtChangeProfile(ProfileName: Variant, ShardName: Variant) -> Variant
-UO.ExtChangeProfile(ProfileName: Variant, ShardName: Variant, CharName: Variant) -> Variant
-```
-
-**Описание**
-
-UO.ExtChangeProfile — function, зареєстрований поточним runtime InjectionScript. Параметри: ProfileName: Variant, ShardName: Variant, CharName: Variant. Повертає: Variant. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass30_0.&lt;RegisterStealthCompatibility&gt;b__0; DISPATCH -&gt; InjectionApiUO.ExecuteStealthCompatibility["ExtChangeProfile"]; ARGUMENT -&gt; position 1 ProfileName; read by Text.
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `ProfileName` | `Variant` | да | — | value compatible with the declared Variant type; see the command description and runtime-use route | ARGUMENT -&gt; position 1 ProfileName; read by Text |
-| `ShardName` | `Variant` | нет | — | value compatible with the declared Variant type; see the command description and runtime-use route | IGNORED ARGUMENT -&gt; position 2 ShardName; accepted by this overload but not consumed by its current runtime branch |
-| `CharName` | `Variant` | нет | — | value compatible with the declared Variant type; see the command description and runtime-use route | IGNORED ARGUMENT -&gt; position 3 CharName; accepted by this overload but not consumed by its current runtime branch |
-
-**Пример Yoko Script**
-
-```vb
-VAR value = UO.ExtChangeProfile('script.sc', 'savedObject', 'savedObject')
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass30_0.<RegisterStealthCompatibility>b__0`
-- `DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility["ExtChangeProfile"]`
-- `ARGUMENT -> position 1 ProfileName; read by Text`
-- `BRIDGE CONTRACT -> IApiBridge.Error`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.Error(message: String)`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error(message: String)`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Error(message: String)`
-- `BRIDGE CONTRACT -> IApiBridge.ProfileName`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.ProfileName: String`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName: String`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.get_ProfileName()`
-- `RESULT -> new InjectionValue(0)`
-- `RESULT -> new InjectionValue(-4)`
-- `BRANCH LOGIC -> if (string.Equals(Text(0), bridge.ProfileName, StringComparison.OrdinalIgnoreCase)) return new InjectionValue(0); bridge.Error("UO." + name + ": profile switching is unavailable while the character is connected; requested " + Text(0)); return new InjectionValue(-4);`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-- `IGNORED ARGUMENT -> position 2 ShardName; accepted by this overload but not consumed by its current runtime branch`
-- `IGNORED ARGUMENT -> position 3 CharName; accepted by this overload but not consumed by its current runtime branch`
-
-</details>
-
----
+Extended profile selection for a disconnected client. The command validates that the target profile exists beneath the selected server-name folder, saves/unloads the current profile, stores the selected shard in ClassicUO settings and supplies the target character to the real login character-selection flow.
 
 <a id="api-uo-getprofile"></a>
-### `UO.GetProfile`
+### [UO.GetProfile](API-UO-GetProfile)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.GetProfile(serial: Variant) -> String
-```
-
-**Описание**
-
-GetProfile — function, зареєстрований поточним runtime InjectionScript. Параметри: serial: Variant. Повертає: String. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.NativeSubrutineDefinition.Call; ARGUMENT CONTRACT -&gt; position 1 serial; consumed by the registered native delegate in its declared positional order as Variant; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO.GetProfile(serial: InjectionValue).
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `serial` | `Variant` | да | — | self \| backpack \| lasttarget \| saved object name \| 0x40000001 \| decimal serial | ARGUMENT CONTRACT -&gt; position 1 serial; consumed by the registered native delegate in its declared positional order as Variant |
-
-**Пример Yoko Script**
-
-```vb
-VAR text = UO.GetProfile(self)
-IF Len(text) > 0 THEN
-    UO.Print(text)
-ELSE
-    UO.Print('No text returned')
-END IF
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO.GetProfile`
-- `ARGUMENT CONTRACT -> position 1 serial; consumed by the registered native delegate in its declared positional order as Variant`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO.GetProfile(serial: InjectionValue)`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.GetProfile(serial: Int32)`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile(serial: Int32)`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile(serial: Int32)`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-loadhotkeys"></a>
-### `UO.LoadHotkeys`
+### [UO.LoadHotkeys](API-UO-LoadHotkeys)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.LoadHotkeys()
-```
-
-**Описание**
-
-UO.LoadHotkeys — command, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: Unit. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass48_0.&lt;RegisterLegacyManualAliases&gt;b__1; DISPATCH -&gt; InjectionApiUO.ExecuteLegacyManualAlias["LoadHotkeys"]; DATA -&gt; ClassicUO client bridge and Yoko persistent runtime state.
-
-
-**Пример Yoko Script**
-
-```vb
-UO.LoadHotkeys()
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass48_0.<RegisterLegacyManualAliases>b__1`
-- `DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias["LoadHotkeys"]`
-- `DATA -> ClassicUO client bridge and Yoko persistent runtime state`
-- `RESULT -> Unit/void; inspect the documented client effect`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Reloads the macro/hotkey definitions for the **current profile** from `macros.xml`. Because profile storage is server-scoped, the file is read from the active server-name profile folder for the current character.
 
 <a id="api-uo-profilename"></a>
-### `UO.ProfileName`
+### [UO.ProfileName](API-UO-ProfileName)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Variant`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.ProfileName() -> Variant
-```
-
-**Описание**
-
-UO.ProfileName — function, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: Variant. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass30_0.&lt;RegisterStealthCompatibility&gt;b__0; DISPATCH -&gt; InjectionApiUO.ExecuteStealthCompatibility["ProfileName"]; BRIDGE CONTRACT -&gt; IApiBridge.ProfileName.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = UO.ProfileName()
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass30_0.<RegisterStealthCompatibility>b__0`
-- `DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility["ProfileName"]`
-- `BRIDGE CONTRACT -> IApiBridge.ProfileName`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.ProfileName: String`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName: String`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.get_ProfileName()`
-- `RESULT -> new InjectionValue(bridge.ProfileName)`
-- `BRANCH LOGIC -> return new InjectionValue(bridge.ProfileName);`
-- `DATA -> ClassicUO World.Player / World.Items / World.Mobiles live state received from the server`
-
-</details>
-
----
+Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-profileshardname"></a>
-### `UO.ProfileShardName`
+### [UO.ProfileShardName](API-UO-ProfileShardName)
 
-- **Тип:** `Function`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Variant`
-- **Результат:** Typed value produced by the registered runtime implementation.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.ProfileShardName() -> Variant
-```
-
-**Описание**
-
-UO.ProfileShardName — function, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: Variant. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass30_0.&lt;RegisterStealthCompatibility&gt;b__0; DISPATCH -&gt; InjectionApiUO.ExecuteStealthCompatibility["ProfileShardName"]; BRIDGE CONTRACT -&gt; IApiBridge.ShardName.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = UO.ProfileShardName()
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass30_0.<RegisterStealthCompatibility>b__0`
-- `DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility["ProfileShardName"]`
-- `BRIDGE CONTRACT -> IApiBridge.ShardName`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.ShardName: String`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName: String`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.get_ShardName()`
-- `RESULT -> new InjectionValue(bridge.ShardName)`
-- `BRANCH LOGIC -> return new InjectionValue(bridge.ShardName);`
-- `DATA -> ClassicUO World.Player / World.Items / World.Mobiles live state received from the server`
-
-</details>
-
----
+Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-reqprofile"></a>
-### `UO.ReqProfile`
+### [UO.ReqProfile](API-UO-ReqProfile)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.ReqProfile()
-UO.ReqProfile(mobile: Variant)
-```
-
-**Описание**
-
-UO.ReqProfile — command, зареєстрований поточним runtime InjectionScript. Параметри: mobile: Variant. Повертає: Unit. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass48_0.&lt;RegisterLegacyManualAliases&gt;b__1; DISPATCH -&gt; InjectionApiUO.ExecuteLegacyManualAlias["ReqProfile"]; DATA -&gt; ClassicUO client bridge and Yoko persistent runtime state.
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `mobile` | `Variant` | нет | — | self \| backpack \| lasttarget \| saved object name \| 0x40000001 \| decimal serial | ARGUMENT -&gt; position 1 mobile: consumed by the ReqProfile branch |
-
-**Пример Yoko Script**
-
-```vb
-UO.ReqProfile(self)
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass48_0.<RegisterLegacyManualAliases>b__1`
-- `DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias["ReqProfile"]`
-- `DATA -> ClassicUO client bridge and Yoko persistent runtime state`
-- `RESULT -> Unit/void; inspect the documented client effect`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-- `ARGUMENT -> position 1 mobile: consumed by the ReqProfile branch`
-
-</details>
-
----
+Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-resetprofile"></a>
-### `UO.ResetProfile`
+### [UO.ResetProfile](API-UO-ResetProfile)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.ResetProfile()
-```
-
-**Описание**
-
-UO.ResetProfile — command, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: Unit. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass48_0.&lt;RegisterLegacyManualAliases&gt;b__1; DISPATCH -&gt; InjectionApiUO.ExecuteLegacyManualAlias["ResetProfile"]; DATA -&gt; ClassicUO client bridge and Yoko persistent runtime state.
-
-
-**Пример Yoko Script**
-
-```vb
-UO.ResetProfile()
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass48_0.<RegisterLegacyManualAliases>b__1`
-- `DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias["ResetProfile"]`
-- `DATA -> ClassicUO client bridge and Yoko persistent runtime state`
-- `RESULT -> Unit/void; inspect the documented client effect`
-- `DATA -> InjectionScript runtime state and the persistent Yoko character/profile store`
-
-</details>
-
----
+Resets the **currently loaded ClassicUO/Yoko character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
 
 <a id="api-uo-saveconfig"></a>
-### `UO.SaveConfig`
+### [UO.SaveConfig](API-UO-SaveConfig)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.SaveConfig()
-```
-
-**Описание**
-
-UO.SaveConfig — command, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: Unit. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO.SaveConfig; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO.SaveConfig(); BRIDGE CONTRACT -&gt; InjectionScript.Runtime.IApiBridge.SaveConfig().
-
-
-**Пример Yoko Script**
-
-```vb
-UO.SaveConfig()
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO.SaveConfig`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO.SaveConfig()`
-- `BRIDGE CONTRACT -> InjectionScript.Runtime.IApiBridge.SaveConfig()`
-- `CLASSICUO -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig()`
-- `CALL -> ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig()`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Сохраняет текущую конфигурацию.
 
 <a id="api-uo-savehotkeys"></a>
-### `UO.SaveHotkeys`
+### [UO.SaveHotkeys](API-UO-SaveHotkeys)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.SaveHotkeys()
-```
-
-**Описание**
-
-UO.SaveHotkeys — command, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: Unit. Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass48_0.&lt;RegisterLegacyManualAliases&gt;b__1; DISPATCH -&gt; InjectionApiUO.ExecuteLegacyManualAlias["SaveHotkeys"]; DATA -&gt; ClassicUO client bridge and Yoko persistent runtime state.
-
-
-**Пример Yoko Script**
-
-```vb
-UO.SaveHotkeys()
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass48_0.<RegisterLegacyManualAliases>b__1`
-- `DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias["SaveHotkeys"]`
-- `DATA -> ClassicUO client bridge and Yoko persistent runtime state`
-- `RESULT -> Unit/void; inspect the documented client effect`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
-
+Writes the current macro list to the active profile's `macros.xml`. The file is stored under the current server-name/character profile directory.

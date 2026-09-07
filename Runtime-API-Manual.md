@@ -1,110 +1,75 @@
-# Полный Runtime API Manual
+# Полный Runtime API Manual — 51.0.1
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+Справочник сверен с регистрацией и исходниками выпущенной сборки **ClassicUO 51.0.1**. Каждая команда имеет отдельную страницу с параметрами и несколькими примерами.
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-![API Manual — украинский тёмно-золотой стиль](images/api-manual-ukrainian.png)
+| Что подсчитано | Количество |
+| --- | ---: |
+| Уникальные символы, включая команды, значения, слои и именованные объекты | 1103 |
+| Имена вызываемых команд | 1037 |
+| Типизированные регистрации команд | 1614 |
+| Сочетания имени команды и числа аргументов | 1520 |
+| Зарегистрированные runtime-значения | 310 |
+| Константы слоёв | 42 |
+| Именованные объекты | 9 |
 
-Это полный справочник API, сформированный непосредственно из зарегистрированного InjectionScript Runtime. Старые JSON-справочники и пользовательские процедуры не используются как источник команд.
+Числа не складываются напрямую: одно имя может быть одновременно функцией и значением. 1614 включает типизированные перегрузки одного имени с одинаковым числом аргументов.
 
-- **Зарегистрировано элементов:** 1088
-- **Точных зарегистрированных сигнатур:** 1690
-- **Элементов с перегрузками:** 398
-- **Максимум перегрузок у одного элемента:** 7
-- **Категорий:** 42
-- **Язык описаний в Runtime-снимке:** `uk-UA`
-- **Правило:** `Runtime registration → API Manual`
+## Быстрые примеры
 
-[Алфавитный указатель всех команд](Runtime-API-Alphabetical-Index) · [Отчёт аудита](Runtime-API-Audit) · [Как устроены Manual и Inspector](API-Manual-and-Inspector)
+- [Info](API-UO-Info), [InfoGump](API-UO-InfoGump), [InfoGumps](API-UO-InfoGumps), [Hide](API-UO-Hide).
+- [Ожидание серверного target](API-UO-WaitForTarget), [автоматическая цель](API-UO-WaitTargetObject), [выбор пользователем](API-UO-ClientRequestObjectTarget).
+- [Move: проверка состояния](API-UO-Move), [MoveXY](API-UO-MoveXY), [NewMoveXY](API-UO-NewMoveXY), [MoveXYZ](API-UO-MoveXYZ).
+- [FindAnyType](API-UO-FindAnyType), [FindByNotoriety](API-UO-FindByNotoriety), [AttackNearest](API-UO-AttackNearest).
 
-## Разделы
+## Тематические разделы
 
-| Раздел | Runtime category | Элементов |
-| --- | --- | ---: |
-| [Бой и способности](Runtime-API-01-Combat-and-Abilities) | Бій і здібності | 7 |
-| [Использование предметов](Runtime-API-02-Item-Use) | Використання предметів | 3 |
-| [Расстояние и направление](Runtime-API-03-Distance-and-Direction) | Відстань і напрямок | 4 |
-| [Гампы и меню](Runtime-API-04-Gumps-and-Menus) | Ґампи й меню | 55 |
-| [Сохранённые объекты](Runtime-API-05-Stored-Objects) | Запам'ятовані об'єкти | 3 |
-| [Способности оружия](Runtime-API-06-Weapon-Abilities) | Здібності зброї | 11 |
-| [Идентификация](Runtime-API-07-Identification) | Ідентифікація | 14 |
-| [Именованные параметры](Runtime-API-08-Named-Parameters) | Іменовані параметри | 70 |
-| [Управление клиентом](Runtime-API-09-Client-Control) | Керування клієнтом | 7 |
-| [Управление скриптом](Runtime-API-10-Script-Control) | Керування скриптом | 1 |
-| [Команды каста](Runtime-API-11-Casting-Commands) | Команди касту | 5 |
-| [Команды движения](Runtime-API-12-Movement-Commands) | Команди руху | 40 |
-| [Контейнеры](Runtime-API-13-Containers) | Контейнери | 8 |
-| [Координаты](Runtime-API-14-Coordinates) | Координати | 11 |
-| [Линия видимости](Runtime-API-15-Line-of-Sight) | Лінія видимості | 2 |
-| [Логические константы](Runtime-API-16-Boolean-Constants) | Логічні константи | 2 |
-| [Речь в игровом мире](Runtime-API-17-World-Speech) | Мовлення в ігровому світі | 3 |
-| [Навыки](Runtime-API-18-Skills) | Навички | 13 |
-| [Настройки движения](Runtime-API-19-Movement-Settings) | Налаштування руху | 6 |
-| [Операции экипировки](Runtime-API-20-Equipment-Operations) | Операції екіпірування | 27 |
-| [Сопротивления](Runtime-API-21-Resistances) | Опори | 40 |
-| [Перемещение предметов](Runtime-API-22-Item-Movement) | Переміщення предметів | 6 |
-| [Сообщения клиента](Runtime-API-23-Client-Messages) | Повідомлення клієнта | 29 |
-| [Постоянное состояние](Runtime-API-24-Persistent-State) | Постійний стан | 280 |
-| [Поиск маршрута](Runtime-API-25-Pathfinding) | Пошук маршруту | 8 |
-| [Поиск персонажей](Runtime-API-26-Mobile-Search) | Пошук персонажів | 1 |
-| [Поиск предметов](Runtime-API-27-Item-Search) | Пошук предметів | 16 |
-| [Флаги состояния](Runtime-API-28-State-Flags) | Прапорці стану | 26 |
-| [Предметы](Runtime-API-29-Items) | Предмети | 23 |
-| [Прицел и цели](Runtime-API-30-Targeting) | Приціл і цілі | 25 |
-| [Репутация и отношения](Runtime-API-31-Notoriety-and-Relations) | Репутація та відносини | 4 |
-| [Мир и клиент](Runtime-API-32-World-and-Client) | Світ і клієнт | 13 |
-| [Списки и глобальные значения](Runtime-API-33-Lists-and-Globals) | Списки й глобальні значення | 12 |
-| [Тайлы и статика](Runtime-API-34-Tiles-and-Statics) | Тайли й статика | 36 |
-| [Торговля и продавцы](Runtime-API-35-Trade-and-Vendors) | Торгівля й продавці | 20 |
-| [Файлы](Runtime-API-36-Files) | Файли | 12 |
-| [Фильтры поиска](Runtime-API-37-Search-Filters) | Фільтри пошуку | 16 |
-| [Характеристики персонажа](Runtime-API-38-Character-Stats) | Характеристики персонажа | 85 |
-| [Время и ожидание](Runtime-API-39-Time-and-Waiting) | Час і очікування | 38 |
-| [Чтение журнала](Runtime-API-40-Journal-Reading) | Читання журналу | 42 |
-| [Слои и экипировка](Runtime-API-41-Layers-and-Equipment) | Шари й екіпірування | 44 |
-| [Yoko BASIC](Runtime-API-42-Yoko-BASIC) | Yoko BASIC | 20 |
+| Раздел | Символов |
+| --- | ---: |
+| [Бой и способности](Runtime-API-01-Combat-and-Abilities) | 8 |
+| [Использование предметов](Runtime-API-02-Item-Use) | 3 |
+| [Расстояние и направление](Runtime-API-03-Distance-and-Direction) | 4 |
+| [Гампы и меню](Runtime-API-04-Gumps-and-Menus) | 55 |
+| [Сохранённые объекты](Runtime-API-05-Stored-Objects) | 5 |
+| [Способности оружия](Runtime-API-06-Weapon-Abilities) | 11 |
+| [Идентификация](Runtime-API-07-Identification) | 16 |
+| [Именованные параметры](Runtime-API-08-Named-Parameters) | 70 |
+| [Управление клиентом](Runtime-API-09-Client-Control) | 8 |
+| [Управление скриптом](Runtime-API-10-Script-Control) | 1 |
+| [Команды каста](Runtime-API-11-Casting-Commands) | 5 |
+| [Команды движения](Runtime-API-12-Movement-Commands) | 40 |
+| [Контейнеры](Runtime-API-13-Containers) | 8 |
+| [Координаты](Runtime-API-14-Coordinates) | 11 |
+| [Линия видимости](Runtime-API-15-Line-of-Sight) | 2 |
+| [Логические константы](Runtime-API-16-Boolean-Constants) | 2 |
+| [Речь в игровом мире](Runtime-API-17-World-Speech) | 3 |
+| [Навыки](Runtime-API-18-Skills) | 13 |
+| [Настройки движения](Runtime-API-19-Movement-Settings) | 6 |
+| [Операции экипировки](Runtime-API-20-Equipment-Operations) | 27 |
+| [Сопротивления](Runtime-API-21-Resistances) | 40 |
+| [Перемещение предметов](Runtime-API-22-Item-Movement) | 6 |
+| [Сообщения клиента](Runtime-API-23-Client-Messages) | 29 |
+| [Постоянное состояние](Runtime-API-24-Persistent-State) | 278 |
+| [Поиск маршрута](Runtime-API-25-Pathfinding) | 8 |
+| [Поиск персонажей](Runtime-API-26-Mobile-Search) | 2 |
+| [Поиск предметов](Runtime-API-27-Item-Search) | 17 |
+| [Флаги состояния](Runtime-API-28-State-Flags) | 26 |
+| [Предметы](Runtime-API-29-Items) | 23 |
+| [Прицел и цели](Runtime-API-30-Targeting) | 26 |
+| [Репутация и отношения](Runtime-API-31-Notoriety-and-Relations) | 4 |
+| [Мир и клиент](Runtime-API-32-World-and-Client) | 13 |
+| [Списки и глобальные значения](Runtime-API-33-Lists-and-Globals) | 12 |
+| [Тайлы и статика](Runtime-API-34-Tiles-and-Statics) | 36 |
+| [Торговля и продавцы](Runtime-API-35-Trade-and-Vendors) | 20 |
+| [Файлы](Runtime-API-36-Files) | 13 |
+| [Фильтры поиска](Runtime-API-37-Search-Filters) | 16 |
+| [Характеристики персонажа](Runtime-API-38-Character-Stats) | 85 |
+| [Время и ожидание](Runtime-API-39-Time-and-Waiting) | 39 |
+| [Чтение журнала](Runtime-API-40-Journal-Reading) | 48 |
+| [Слои и экипировка](Runtime-API-41-Layers-and-Equipment) | 44 |
+| [Yoko BASIC](Runtime-API-42-Yoko-BASIC) | 20 |
 
-## Как читать запись
+## Границы справочника
 
-Для каждого элемента показаны все зарегистрированные перегрузки, тип результата, обязательность параметров, допустимые значения, пример Yoko Script, точка регистрации и раскрываемый технический маршрут до реализации Runtime/ClassicUO.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+Пользовательские SUB/FUNCTION из AutoLoad не являются встроенными командами. Для фактического серверного эффекта нужны подходящие объекты, подключение и поддержка сервером. Проверка синтаксиса не заменяет игровое испытание каждого сценария. Подробные карточки написаны по-русски и частично по-английски; названия команд и сигнатуры одинаковы для всех языков интерфейса.

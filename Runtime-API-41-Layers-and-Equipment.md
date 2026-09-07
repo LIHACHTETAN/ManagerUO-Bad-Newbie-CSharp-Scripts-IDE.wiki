@@ -1,1838 +1,227 @@
 # Runtime API — Слои и экипировка
 
-**Категория Runtime:** Шари й екіпірування · **Элементов:** 44
+**Версия 51.0.1 · Символов: 44**
 
-Содержимое этой страницы сгенерировано из фактической регистрации InjectionScript Runtime. Пользовательские `SUB` и `FUNCTION` сюда не включаются.
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
-[← Чтение журнала](Runtime-API-40-Journal-Reading) · [Оглавление API](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Yoko BASIC →](Runtime-API-42-Yoko-BASIC)
-
-## Команды раздела
-
-- [`Arms`](#api-arms) — `Constant`
-- [`BackpackLayer`](#api-backpacklayer) — `Constant`
-- [`Bank`](#api-bank) — `Constant`
-- [`Beard`](#api-beard) — `Constant`
-- [`Bpack`](#api-bpack) — `Constant`
-- [`Brace`](#api-brace) — `Constant`
-- [`Bracelet`](#api-bracelet) — `Constant`
-- [`Cloak`](#api-cloak) — `Constant`
-- [`Ear`](#api-ear) — `Constant`
-- [`Earrings`](#api-earrings) — `Constant`
-- [`Face`](#api-face) — `Constant`
-- [`Gloves`](#api-gloves) — `Constant`
-- [`Hair`](#api-hair) — `Constant`
-- [`Hat`](#api-hat) — `Constant`
-- [`Helmet`](#api-helmet) — `Constant`
-- [`Invalid`](#api-invalid) — `Constant`
-- [`LeftHand`](#api-lefthand) — `Constant`
-- [`Legs`](#api-legs) — `Constant`
-- [`Lhand`](#api-lhand) — `Constant`
-- [`Mount`](#api-mount) — `Constant`
-- [`Neck`](#api-neck) — `Constant`
-- [`Necklace`](#api-necklace) — `Constant`
-- [`NRstk`](#api-nrstk) — `Constant`
-- [`OneHanded`](#api-onehanded) — `Constant`
-- [`Pants`](#api-pants) — `Constant`
-- [`Rhand`](#api-rhand) — `Constant`
-- [`RightHand`](#api-righthand) — `Constant`
-- [`Ring`](#api-ring) — `Constant`
-- [`Robe`](#api-robe) — `Constant`
-- [`Rstk`](#api-rstk) — `Constant`
-- [`Sell`](#api-sell) — `Constant`
-- [`Shirt`](#api-shirt) — `Constant`
-- [`Shoes`](#api-shoes) — `Constant`
-- [`ShopBuy`](#api-shopbuy) — `Constant`
-- [`ShopBuyRestock`](#api-shopbuyrestock) — `Constant`
-- [`ShopSell`](#api-shopsell) — `Constant`
-- [`Skirt`](#api-skirt) — `Constant`
-- [`Talisman`](#api-talisman) — `Constant`
-- [`Torso`](#api-torso) — `Constant`
-- [`Tunic`](#api-tunic) — `Constant`
-- [`TwoHanded`](#api-twohanded) — `Constant`
-- [`UO.Mount`](#api-uo-mount) — `Command`
-- [`UO.Sell`](#api-uo-sell) — `Command`
-- [`Waist`](#api-waist) — `Constant`
+Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
 
 <a id="api-arms"></a>
-### `Arms`
+### [Arms](API-Arms)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Arms -> String
-```
-
-**Описание**
-
-Arms — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x13 (19). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript runtime state and the persistent Yoko character/profile store.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Arms
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript runtime state and the persistent Yoko character/profile store`
-
-</details>
-
----
+Константа слоя экипировки: 19 (0x13). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-backpacklayer"></a>
-### `BackpackLayer`
+### [BackpackLayer](API-BackpackLayer)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-BackpackLayer -> String
-```
-
-**Описание**
-
-BackpackLayer — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x15 (21). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = BackpackLayer
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 21 (0x15). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-bank"></a>
-### `Bank`
+### [Bank](API-Bank)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Bank -> String
-```
-
-**Описание**
-
-Bank — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1D (29). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Bank
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 29 (0x1D). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-beard"></a>
-### `Beard`
+### [Beard](API-Beard)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Beard -> String
-```
-
-**Описание**
-
-Beard — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x10 (16). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Beard
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 16 (0x10). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-bpack"></a>
-### `Bpack`
+### [Bpack](API-Bpack)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Bpack -> String
-```
-
-**Описание**
-
-Bpack — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x15 (21). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Bpack
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 21 (0x15). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-brace"></a>
-### `Brace`
+### [Brace](API-Brace)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Brace -> String
-```
-
-**Описание**
-
-Brace — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0E (14). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Brace
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 14 (0x0E). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-bracelet"></a>
-### `Bracelet`
+### [Bracelet](API-Bracelet)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Bracelet -> String
-```
-
-**Описание**
-
-Bracelet — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0E (14). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Bracelet
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 14 (0x0E). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-cloak"></a>
-### `Cloak`
+### [Cloak](API-Cloak)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Cloak -> String
-```
-
-**Описание**
-
-Cloak — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x14 (20). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Cloak
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 20 (0x14). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-ear"></a>
-### `Ear`
+### [Ear](API-Ear)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Ear -> String
-```
-
-**Описание**
-
-Ear — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x12 (18). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Ear
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 18 (0x12). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-earrings"></a>
-### `Earrings`
+### [Earrings](API-Earrings)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Earrings -> String
-```
-
-**Описание**
-
-Earrings — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x12 (18). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Earrings
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 18 (0x12). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-face"></a>
-### `Face`
+### [Face](API-Face)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Face -> String
-```
-
-**Описание**
-
-Face — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0F (15). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Face
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 15 (0x0F). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-gloves"></a>
-### `Gloves`
+### [Gloves](API-Gloves)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Gloves -> String
-```
-
-**Описание**
-
-Gloves — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x07 (7). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Gloves
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 7 (0x07). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-hair"></a>
-### `Hair`
+### [Hair](API-Hair)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Hair -> String
-```
-
-**Описание**
-
-Hair — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0B (11). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Hair
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 11 (0x0B). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-hat"></a>
-### `Hat`
+### [Hat](API-Hat)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Hat -> String
-```
-
-**Описание**
-
-Hat — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x06 (6). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Hat
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 6 (0x06). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-helmet"></a>
-### `Helmet`
+### [Helmet](API-Helmet)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Helmet -> String
-```
-
-**Описание**
-
-Helmet — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x06 (6). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Helmet
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 6 (0x06). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-invalid"></a>
-### `Invalid`
+### [Invalid](API-Invalid)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Invalid -> String
-```
-
-**Описание**
-
-Invalid — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x00 (0). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Invalid
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 0 (0x00). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-lefthand"></a>
-### `LeftHand`
+### [LeftHand](API-LeftHand)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-LeftHand -> String
-```
-
-**Описание**
-
-LeftHand — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x02 (2). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = LeftHand
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 2 (0x02). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-legs"></a>
-### `Legs`
+### [Legs](API-Legs)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Legs -> String
-```
-
-**Описание**
-
-Legs — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x18 (24). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Legs
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 24 (0x18). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-lhand"></a>
-### `Lhand`
+### [Lhand](API-Lhand)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Lhand -> String
-```
-
-**Описание**
-
-Lhand — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x02 (2). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Lhand
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 2 (0x02). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-mount"></a>
-### `Mount`
+### [Mount](API-Mount)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Mount -> String
-```
-
-**Описание**
-
-Mount — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x19 (25). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-UO.Mount(1)
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 25 (0x19). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-neck"></a>
-### `Neck`
+### [Neck](API-Neck)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Neck -> String
-```
-
-**Описание**
-
-Neck — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0A (10). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Neck
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 10 (0x0A). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-necklace"></a>
-### `Necklace`
+### [Necklace](API-Necklace)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Necklace -> String
-```
-
-**Описание**
-
-Necklace — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0A (10). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Necklace
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 10 (0x0A). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-nrstk"></a>
-### `NRstk`
+### [NRstk](API-NRstk)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-NRstk -> String
-```
-
-**Описание**
-
-NRstk — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1B (27). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = NRstk
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 27 (0x1B). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-onehanded"></a>
-### `OneHanded`
+### [OneHanded](API-OneHanded)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-OneHanded -> String
-```
-
-**Описание**
-
-OneHanded — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x01 (1). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = OneHanded
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 1 (0x01). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-pants"></a>
-### `Pants`
+### [Pants](API-Pants)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Pants -> String
-```
-
-**Описание**
-
-Pants — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x04 (4). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Pants
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 4 (0x04). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-rhand"></a>
-### `Rhand`
+### [Rhand](API-Rhand)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Rhand -> String
-```
-
-**Описание**
-
-Rhand — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x01 (1). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Rhand
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 1 (0x01). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-righthand"></a>
-### `RightHand`
+### [RightHand](API-RightHand)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-RightHand -> String
-```
-
-**Описание**
-
-RightHand — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x01 (1). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = RightHand
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 1 (0x01). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-ring"></a>
-### `Ring`
+### [Ring](API-Ring)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Ring -> String
-```
-
-**Описание**
-
-Ring — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x08 (8). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Ring
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 8 (0x08). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-robe"></a>
-### `Robe`
+### [Robe](API-Robe)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Robe -> String
-```
-
-**Описание**
-
-Robe — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x16 (22). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Robe
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 22 (0x16). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-rstk"></a>
-### `Rstk`
+### [Rstk](API-Rstk)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Rstk -> String
-```
-
-**Описание**
-
-Rstk — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1A (26). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Rstk
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 26 (0x1A). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-sell"></a>
-### `Sell`
+### [Sell](API-Sell)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Sell -> String
-```
-
-**Описание**
-
-Sell — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1C (28). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-UO.Sell(0x0F43, -1, 1)
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 28 (0x1C). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-shirt"></a>
-### `Shirt`
+### [Shirt](API-Shirt)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Shirt -> String
-```
-
-**Описание**
-
-Shirt — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x05 (5). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Shirt
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 5 (0x05). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-shoes"></a>
-### `Shoes`
+### [Shoes](API-Shoes)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Shoes -> String
-```
-
-**Описание**
-
-Shoes — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x03 (3). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Shoes
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 3 (0x03). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-shopbuy"></a>
-### `ShopBuy`
+### [ShopBuy](API-ShopBuy)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-ShopBuy -> String
-```
-
-**Описание**
-
-ShopBuy — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1B (27). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; ClassicUO World.Player / World.Items / World.Mobiles live state received from the server.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = ShopBuy
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> ClassicUO World.Player / World.Items / World.Mobiles live state received from the server`
-
-</details>
-
----
+Константа слоя экипировки: 27 (0x1B). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-shopbuyrestock"></a>
-### `ShopBuyRestock`
+### [ShopBuyRestock](API-ShopBuyRestock)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-ShopBuyRestock -> String
-```
-
-**Описание**
-
-ShopBuyRestock — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1A (26). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = ShopBuyRestock
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 26 (0x1A). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-shopsell"></a>
-### `ShopSell`
+### [ShopSell](API-ShopSell)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-ShopSell -> String
-```
-
-**Описание**
-
-ShopSell — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1C (28). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = ShopSell
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 28 (0x1C). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-skirt"></a>
-### `Skirt`
+### [Skirt](API-Skirt)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Skirt -> String
-```
-
-**Описание**
-
-Skirt — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x17 (23). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Skirt
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 23 (0x17). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-talisman"></a>
-### `Talisman`
+### [Talisman](API-Talisman)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Talisman -> String
-```
-
-**Описание**
-
-Talisman — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x09 (9). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Talisman
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 9 (0x09). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-torso"></a>
-### `Torso`
+### [Torso](API-Torso)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Torso -> String
-```
-
-**Описание**
-
-Torso — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0D (13). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Torso
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 13 (0x0D). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-tunic"></a>
-### `Tunic`
+### [Tunic](API-Tunic)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Tunic -> String
-```
-
-**Описание**
-
-Tunic — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x11 (17). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Tunic
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 17 (0x11). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-twohanded"></a>
-### `TwoHanded`
+### [TwoHanded](API-TwoHanded)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-TwoHanded -> String
-```
-
-**Описание**
-
-TwoHanded — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x02 (2). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = TwoHanded
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
+Константа слоя экипировки: 2 (0x02). Передаётся в команды работы со слоями; сама не экипирует предмет.
 
 <a id="api-uo-mount"></a>
-### `UO.Mount`
+### [UO.Mount](API-UO-Mount)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.Mount()
-UO.Mount(mount: Variant)
-```
-
-**Описание**
-
-Mount — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x19 (25). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `mount` | `Variant` | нет | — | value compatible with the declared Variant type; see the command description and runtime-use route | ARGUMENT -&gt; position 1 mount: consumed by the Mount branch |
-
-**Пример Yoko Script**
-
-```vb
-UO.Mount(1)
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass48_0.<RegisterLegacyManualAliases>b__1`
-- `DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias["Mount"]`
-- `DATA -> ClassicUO client bridge and Yoko persistent runtime state`
-- `RESULT -> Unit/void; inspect the documented client effect`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-- `ARGUMENT -> position 1 mount: consumed by the Mount branch`
-
-</details>
-
----
+Предлагает сесть на лошадь, указав "седло", сделаное командой Dismount.
 
 <a id="api-uo-sell"></a>
-### `UO.Sell`
+### [UO.Sell](API-UO-Sell)
 
-- **Тип:** `Command`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `Unit`
-- **Результат:** No value; the command performs its registered action.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-UO.Sell(type: Variant)
-UO.Sell(type: Variant, color: Variant)
-UO.Sell(type: Variant, color: Variant, quantity: Variant)
-```
-
-**Описание**
-
-Sell — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x1C (28). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-**Параметры**
-
-| Имя | Тип | Обязателен во всех перегрузках | По умолчанию | Допустимые значения | Назначение в Runtime |
-| --- | --- | --- | --- | --- | --- |
-| `type` | `Variant` | да | — | 0x0000..0xFFFF \| decimal graphic \| -1/0xFFFF wildcard where supported | ARGUMENT -&gt; position 1 type: consumed by the Sell branch |
-| `color` | `Variant` | нет | — | -1 (any) \| 0x0000..0xFFFF \| decimal hue | ARGUMENT -&gt; position 2 color: consumed by the Sell branch |
-| `quantity` | `Variant` | нет | — | non-negative integer; 0 has command-specific meaning documented in its description | ARGUMENT -&gt; position 3 quantity: consumed by the Sell branch |
-
-**Пример Yoko Script**
-
-```vb
-UO.Sell(0x0F43, -1, 1)
-UO.Print('Command completed.')
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass48_0.<RegisterLegacyManualAliases>b__1`
-- `DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias["Sell"]`
-- `DATA -> ClassicUO client bridge and Yoko persistent runtime state`
-- `RESULT -> Unit/void; inspect the documented client effect`
-- `ARGUMENT -> position 1 type: consumed by the Sell branch`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-- `ARGUMENT -> position 2 color: consumed by the Sell branch`
-- `ARGUMENT -> position 3 quantity: consumed by the Sell branch`
-
-</details>
-
----
+К имени вендора vendorname дописывает ключевое слово продажи из файла injection.xml (обычно это sell) и произносит эту фразу, после чего продаёт в меню продажи, которое покажет вендор, вещи согласно списку listname.
 
 <a id="api-waist"></a>
-### `Waist`
+### [Waist](API-Waist)
 
-- **Тип:** `Constant`
-- **Namespace:** `Yoko.Runtime`
-- **Возвращает:** `String`
-- **Результат:** Current live value returned by the runtime getter.
-- **Регистрация:** `InjectionScript runtime`
-
-**Точные зарегистрированные сигнатуры**
-
-```text
-Waist -> String
-```
-
-**Описание**
-
-Waist — constant, зареєстрований поточним runtime InjectionScript. Параметри: none. Повертає: String. Value: 0x0C (12). Маршрут runtime: REGISTERED -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; SCRIPT API -&gt; InjectionScript.Runtime.InjectionApiUO+&lt;&gt;c__DisplayClass155_0.&lt;AddLayerValue&gt;b__0; DATA -&gt; InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method.
-
-
-**Пример Yoko Script**
-
-```vb
-VAR value = Waist
-UO.Print('Value: ' + CStr(value))
-```
-
-<details>
-<summary>Технический маршрут Runtime, вызовы и ссылки</summary>
-
-**Runtime route / dependencies**
-
-- `REGISTERED -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `SCRIPT API -> InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass155_0.<AddLayerValue>b__0`
-- `DATA -> InjectionScript interpreter arguments, globals, runtime state, and the registered implementation method`
-
-</details>
-
----
-
+Константа слоя экипировки: 12 (0x0C). Передаётся в команды работы со слоями; сама не экипирует предмет.

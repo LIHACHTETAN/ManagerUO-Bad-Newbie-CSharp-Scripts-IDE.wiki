@@ -22,6 +22,14 @@
 - [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<!-- V51-API-NOTICE:START -->
+## API Manual 51.0.1
+
+현재 참조 문서에는 1103개 기호와 호출 가능한 모든 1037개 명령 이름이 있으며, 각 명령에 여러 예제가 있습니다. 클라이언트는 외부 `API Manual` 폴더의 편집 가능한 파일을 읽습니다. 수정 후에는 Theia에서 매뉴얼을 다시 여세요. 공통 상세 페이지는 러시아어와 일부 영어로 작성되며, 명령 식별자는 번역되지 않습니다.
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
+<!-- V51-API-NOTICE:END -->
+
 ## 유일한 정보 원본
 
 API 문서는 다음 방향으로 만들어집니다.

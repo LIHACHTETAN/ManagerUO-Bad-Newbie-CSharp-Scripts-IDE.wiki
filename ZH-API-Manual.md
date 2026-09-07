@@ -22,6 +22,14 @@
 - [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<!-- V51-API-NOTICE:START -->
+## API Manual 51.0.1
+
+目前的參考手冊包含 1103 個符號及全部 1037 個可呼叫的命令名稱，每個命令都有多個範例。客戶端從外部 `API Manual` 資料夾讀取可編輯的檔案；修改後請在 Theia 中重新開啟手冊。共用的詳細說明以俄文及部分英文撰寫，命令識別名稱不會隨介面語言改變。
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
+<!-- V51-API-NOTICE:END -->
+
 ## 唯一可信來源
 
 API 文件依下列方向建立：

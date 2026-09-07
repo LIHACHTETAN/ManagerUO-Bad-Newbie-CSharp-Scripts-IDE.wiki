@@ -1,0 +1,87 @@
+# UO.moveTurnCost
+
+**ClassicUO / Yoko Injection 51.0.1**
+
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
+
+The getter returns the stored non-negative cost; the setter clamps negative input to 0. Scripted A* adds this cost whenever a candidate route changes direction after the first step, preferring straighter routes as the value grows.
+
+## Синтаксис
+
+```text
+UO.moveTurnCost() -> Any
+UO.moveTurnCost(value:Any) -> Any
+```
+
+Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+
+## Параметры
+
+| Имя | Назначение |
+| --- | --- |
+| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+
+Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+
+## Допустимые значения
+
+`value` — Non-negative Integer; 0 disables extra turn cost. Default=14.
+
+## Пропущенные аргументы
+
+Getter arity 0 returns current extra turn cost; setter arity 1 changes it. Default is 14; 0 disables the extra turn penalty.
+
+## Ограничения
+
+Turn cost changes route preference, not server movement speed. Excessively high values can prefer a longer but straighter route.
+
+## Примеры
+
+Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+
+### 1. Прямой вызов
+
+```vb
+VAR result = UO.moveTurnCost()
+UO.Print(CStr(result))
+```
+
+### 2. Расширенная перегрузка: 1 аргументов
+
+```vb
+VAR arg1 = 1 # value
+VAR result = UO.moveTurnCost(arg1)
+UO.Print(CStr(result))
+```
+
+### 3. Явные аргументы и сохранение результата
+
+```vb
+VAR result = UO.moveTurnCost()
+UO.Print(CStr(result))
+```
+
+### 4. Получение результата внутри процедуры
+
+```vb
+SUB ReadResult()
+    VAR result = UO.moveTurnCost()
+    UO.Print(CStr(result))
+END SUB
+ReadResult()
+```
+
+<details>
+<summary>Реализация и проверка контракта 51.0.1</summary>
+
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+
+Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+
+```csharp
+if (arguments.Length > 0) state.MoveTurnCost = Math.Max(0, Arg(0)); return new InjectionValue(state.MoveTurnCost);
+```
+
+[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+
+</details>

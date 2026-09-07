@@ -22,6 +22,14 @@
 - [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
+<!-- V51-API-NOTICE:START -->
+## API Manual 51.0.1
+
+現在のリファレンスには1103個のシンボルと、呼び出し可能な1037個すべてのコマンド名が含まれ、各コマンドに複数の例があります。クライアントは外部の `API Manual` フォルダーから編集可能なファイルを読み込みます。変更後はTheiaでマニュアルを開き直してください。共通の詳細ページはロシア語と一部英語で、コマンド識別子は翻訳されません。
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
+<!-- V51-API-NOTICE:END -->
+
 ## 唯一の情報源
 
 API 文書は次の方向で生成されます：

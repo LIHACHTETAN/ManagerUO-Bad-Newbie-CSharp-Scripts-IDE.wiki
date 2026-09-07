@@ -1,5 +1,7 @@
 # ClassicUO Wiki
 
+[API 51.0.1: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
+
 ## Швидкий старт
 
 - [Головна](Home)

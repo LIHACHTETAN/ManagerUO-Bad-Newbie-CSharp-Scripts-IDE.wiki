@@ -1,5 +1,7 @@
 # ClassicUO — Українське керівництво
 
+[API 51.0.1: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
+
 <!-- LOCALIZED-NAVIGATION:START -->
 ## Швидкий старт
 

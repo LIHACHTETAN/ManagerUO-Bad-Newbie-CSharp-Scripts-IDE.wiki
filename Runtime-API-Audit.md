@@ -1,59 +1,48 @@
-# Runtime API — отчёт аудита
+# Runtime API — отчёт сверки 51.0.1
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+Проверено 7 сентября 2026 года. Источник — регистрация, извлечённая из собранного InjectionScript runtime проекта ClassicUO 51.0.1, и исходники клиентского bridge той же поставки. Сверка относится к этой версии; название команды само по себе не использовалось как доказательство её поведения.
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Оглавление](Runtime-API-Manual) · [Все карточки](Runtime-API-Alphabetical-Index) · [Практические правила](Runtime-API-Usage)
 
-Проверка относится к фактическому Runtime-снимку, из которого создана эта Wiki. Старые справочники не участвуют в сравнении.
+| Проверка | Результат |
+| --- | ---: |
+| Уникальные символы / отдельные карточки | 1103 / 1103 |
+| Имена вызываемых команд | 1037 |
+| Типизированные регистрации, повторно сверенные с собранным runtime | 1614 |
+| Сочетания имени и числа аргументов | 1520 |
+| Значения / константы слоёв / именованные объекты | 310 / 42 / 9 |
+| Отдельные примеры, проверенные загрузчиком runtime | 3780 |
+| Минимум примеров для каждой вызываемой команды | 3 |
+| Ошибки загрузки/разбора примеров | 0 |
+| Пропущенные или лишние карточки | 0 |
+| Несовпадения сигнатур с собранным runtime | 0 |
+| Сохранённые якоря прежних тематических страниц | 1088 |
+| Проверенные внутренние ссылки в API-разделе | 8183 |
+| Ошибки ссылок и недопустимые управляющие символы | 0 |
 
-```text
-Registered Runtime API: 1088
-API Manual entries: 1088
-Missing from Manual: 0
-Not registered in Runtime: 0
-Invalid signatures: 0
-Duplicate entries: 0
-Invalid Yoko Script examples: 0
-```
+Предыдущая Wiki содержала 1088 символов. Добавлены все 15 отсутствовавших имён: `GetJournal`, `GetJournalColor`, `GetJournalSerial`, `GetPing`, `MemoryStream`, `UO.AttackNearest`, `UO.FindAnyType`, `UO.FindByNotoriety`, `UO.GetJournal`, `UO.GetJournalColor`, `UO.GetJournalSerial`, `UO.GetPing`, `UO.WaitTarget`, `ground`, `my`. Старые имена не исчезли из runtime. Показатель 1690 старой Wiki не перенесён как число текущих перегрузок: теперь отдельно считаются типизированные регистрации, арности и свойства.
 
-Дополнительная проверка генератора: элементов **1088**, сигнатур **1690**, элементов с перегрузками **398**, максимум перегрузок **7**, пустых сигнатур **0**, дубликатов full name **0**, тематических страниц **42**.
+## Исправленные смысловые расхождения
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+- Info() показывает окно после выбора; Info(serial) выводит текст в журнал. InfoGump/InfoGumps различают инспектор одного окна и список окон, корректно трактуют ID со старшим битом.
+- Move() только читает движение; координаты принимают MoveXY/NewMoveXY/MoveXYZ. Указаны реальные лимиты, callback, тайм-ауты и отдельная область действия ручных ползунков обхода.
+- У target разделены очередь ответа, ожидание прицела и локальный выбор пользователя. Уточнены Target() без аргумента, TargetToObject, ClientTargetResponse и тайм-ауты Cast/UseSkill.
+- FindAnyType перебирает загруженных персонажей, а не предметы. ArrayContains возвращает число, GetMultis — массив serial. Исправлены примеры, которые представляли число как массив.
+- Mid с двумя/тремя аргументами имеет разные начала индексации. Timer/UO.Timer/Now имеют разные единицы. ASC с одним/двумя аргументами выполняет разные операции; BasicXor логический, messagebox немодальный.
+- PMove не использует третий z; SetMulPath/SetShowZ не подключены к переключению данных/отрисовке. Устаревшие патчи и ShutdownWindows описаны с их фактическим поведением.
+- Удалены неподтверждённые обещания внешнего Stealth (мигание Alarm, сторонние папки/типы данных, 100-мс опрос WaitForTarget). Параметры файловых объектов описаны по их регистрации и коду.
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Воспроизводимость
+
+- [Реестр runtime 51.0.1](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection/wiki-data/runtime-api-51.0.1.json)
+- [Все проверенные примеры](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection/wiki-data/examples-51.0.1.json)
+- [Результат проверки примеров](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection/wiki-data/example-validation-51.0.1.json)
+- [Машиночитаемый аудит и SHA-256 исходников](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection/wiki-data/audit-51.0.1.json)
+
+Нативные регистрации сравниваются по имени, именам/типам параметров и возвращаемому типу. Для каждого блока вызывается `InjectionRuntime.Load`; текст Wiki дополнительно сравнивается с проверенными блоками. Игровые действия при этой проверке не выполняются.
+
+## Границы результата
+
+Несколько примеров на странице показывают разные формы применения: прямой вызов, доступные перегрузки, обработку результата, условия или собственную процедуру. Для наиболее используемых команд добавлены отдельные практические сценарии. Демонстрационные serial, координаты, графика и пути требуют замены на подходящие значения. Наличие корректного синтаксиса не гарантирует успешное действие на любом сервере.
+
+Сверка реестра подтверждает полноту имён и сигнатур. Проверка загрузчиком подтверждает допустимость кода для языка. Серверные эффекты, доступность объектов и все сочетания входных данных не проверялись автоматически в живом игровом мире; ограничения прямо указаны в карточках.
