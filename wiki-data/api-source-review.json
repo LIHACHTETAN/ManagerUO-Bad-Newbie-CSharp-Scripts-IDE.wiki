@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 93,
-  "pending": 946,
+  "reviewed": 97,
+  "pending": 942,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -5030,26 +5030,41 @@
     {
       "name": "UO.GumpAutoCheckBox",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GumpAutoCheckBox/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GumpAutoCheckBox/"
+      ],
+      "finding": "Registers one-shot control values, matches exact type and ID across existing and received/rebuilt server layouts. Fields precede automatic button replies. Previously only modified the selected/last existing window.",
+      "tests": "YokoCommandEndToEndTests GumpAuto/WaitGump cases; YokoIdeRuntimeProbe incoming-layout fixture"
     },
     {
       "name": "UO.GumpAutoRadiobutton",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GumpAutoRadiobutton/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GumpAutoRadiobutton/"
+      ],
+      "finding": "Registers one-shot control values, matches exact type and ID across existing and received/rebuilt server layouts. Fields precede automatic button replies. Previously only modified the selected/last existing window.",
+      "tests": "YokoCommandEndToEndTests GumpAuto/WaitGump cases; YokoIdeRuntimeProbe incoming-layout fixture"
     },
     {
       "name": "UO.GumpAutoTextEntry",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GumpAutoTextEntry/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GumpAutoTextEntry/"
+      ],
+      "finding": "Registers one-shot control values, matches exact type and ID across existing and received/rebuilt server layouts. Fields precede automatic button replies. Previously only modified the selected/last existing window.",
+      "tests": "YokoCommandEndToEndTests GumpAuto/WaitGump cases; YokoIdeRuntimeProbe incoming-layout fixture"
     },
     {
       "name": "UO.GumpExists",
@@ -7604,10 +7619,15 @@
     {
       "name": "UO.WaitGump",
       "overloads": 18,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/WaitGump/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/WaitGump/"
+      ],
+      "finding": "Searches existing Activate buttons and queues missing button IDs without blocking; ordered multi-button forms extend the native single-button contract. Previously blocked for 30 seconds and sent an unchecked ID to any new window. Cancellation and TerminateAll clear owned/pending work.",
+      "tests": "YokoCommandEndToEndTests GumpAuto/WaitGump cases; YokoIdeRuntimeProbe incoming-layout fixture"
     },
     {
       "name": "UO.WaitGumpCheck",

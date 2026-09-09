@@ -1319,8 +1319,8 @@
         "BRIDGE CONTRACT -> IApiBridge.GetGumpTextLines",
         "CALL -> InjectionApiUO.StringArray",
         "RESULT -> new InjectionValue(Array.Empty<InjectionValue>())",
-        "RESULT -> new InjectionValue(new[] { new InjectionValue(serial), new InjectionValue(id), StringArray(bridge.GetGumpTextLines(index)), StringArray(bridge.GetGumpButtonsDescription(index)), StringArray(bridge.GetGumpFullLines(index)) })",
-        "BRANCH LOGIC -> { int index = Arg(0); int serial = bridge.GetGumpSerial(index); int id = bridge.GetGumpId(index); if (state.IgnoredGumpIds.Contains(id) || state.IgnoredGumpSerials.Contains(serial)) return new InjectionValue(Array.Empty<InjectionValue>()); return new InjectionValue(new[] { new InjectionValue(serial), new InjectionValue(id), StringArray(bridge.GetGumpTextLines(index)), StringArray(bridge.GetGumpButtonsDescription(i..."
+        "RESULT -> new InjectionValue(new[] { new InjectionValue(snapshot.Serial), new InjectionValue(snapshot.Id), StringArray(snapshot.Text), StringArray(snapshot.Buttons), StringArray(snapshot.Controls) })",
+        "BRANCH LOGIC -> { int index = Arg(0); GumpSnapshot snapshot; if (bridge is IApiGumpAccess reader) snapshot = reader.ReadGump(index); else { int id = bridge.GetGumpId(index); snapshot = id == 0 ? null : new GumpSnapshot(bridge.GetGumpSerial(index), id, bridge.GetGumpTextLines(index), bridge.GetGumpButtonsDescription(index), bridge.GetGumpFullLines(index)); } if (snapshot == null || state.IgnoredGumpIds.Contains(snapshot.Id) || sta..."
       ]
     },
     {
@@ -6399,7 +6399,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6424,7 +6424,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6454,7 +6454,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6489,7 +6489,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6529,7 +6529,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6574,7 +6574,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6624,7 +6624,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6679,7 +6679,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6739,7 +6739,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -8312,7 +8312,7 @@
         "ARGUMENT -> position 1 GumpIndex; read by Arg",
         "BRIDGE CONTRACT -> IApiBridge.CloseSimpleGump",
         "RESULT -> InjectionValue.Unit",
-        "BRANCH LOGIC -> bridge.CloseSimpleGump(Arg(0)); return InjectionValue.Unit;"
+        "BRANCH LOGIC -> if (bridge is IApiGumpAccess gumpAccess) gumpAccess.CloseGumpAtIndex(Arg(0)); else bridge.CloseSimpleGump(Arg(0)); return InjectionValue.Unit;"
       ]
     },
     {
@@ -9896,7 +9896,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9925,7 +9925,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9959,7 +9959,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9998,7 +9998,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10042,7 +10042,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10091,7 +10091,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10145,7 +10145,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10204,7 +10204,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10268,7 +10268,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10337,7 +10337,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10411,7 +10411,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10490,7 +10490,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10574,7 +10574,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10663,7 +10663,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10757,7 +10757,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10856,7 +10856,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10960,7 +10960,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11069,7 +11069,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11183,7 +11183,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11302,7 +11302,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11426,7 +11426,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11555,7 +11555,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11689,7 +11689,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11828,7 +11828,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11972,7 +11972,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12121,7 +12121,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12275,7 +12275,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12434,7 +12434,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12598,7 +12598,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12767,7 +12767,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12941,7 +12941,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13019,7 +13019,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13048,7 +13048,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13082,7 +13082,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13121,7 +13121,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13165,7 +13165,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13214,7 +13214,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13268,7 +13268,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13327,7 +13327,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13391,7 +13391,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13460,7 +13460,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13534,7 +13534,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13613,7 +13613,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13697,7 +13697,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13786,7 +13786,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13880,7 +13880,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13979,7 +13979,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14083,7 +14083,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14192,7 +14192,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14306,7 +14306,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14425,7 +14425,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14549,7 +14549,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14678,7 +14678,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14812,7 +14812,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14951,7 +14951,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15095,7 +15095,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15244,7 +15244,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15398,7 +15398,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15557,7 +15557,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15721,7 +15721,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15890,7 +15890,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -16064,7 +16064,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -16441,7 +16441,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16457,7 +16457,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16477,7 +16477,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16501,7 +16501,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16529,7 +16529,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16561,7 +16561,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16597,7 +16597,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
       "dependencies": []
     },
     {
@@ -16735,7 +16735,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
       "dependencies": []
     },
     {
@@ -16755,7 +16755,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
       "dependencies": []
     },
     {
@@ -16779,7 +16779,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
       "dependencies": []
     },
     {
@@ -16807,7 +16807,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
       "dependencies": []
     },
     {
@@ -16839,7 +16839,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
       "dependencies": []
     },
     {
@@ -16875,7 +16875,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
       "dependencies": []
     },
     {
@@ -18743,8 +18743,8 @@
         "BRIDGE CONTRACT -> IApiBridge.GetGumpTextLines",
         "CALL -> InjectionApiUO.StringArray",
         "RESULT -> new InjectionValue(Array.Empty<InjectionValue>())",
-        "RESULT -> new InjectionValue(new[] { new InjectionValue(serial), new InjectionValue(id), StringArray(bridge.GetGumpTextLines(index)), StringArray(bridge.GetGumpButtonsDescription(index)), StringArray(bridge.GetGumpFullLines(index)) })",
-        "BRANCH LOGIC -> { int index = Arg(0); int serial = bridge.GetGumpSerial(index); int id = bridge.GetGumpId(index); if (state.IgnoredGumpIds.Contains(id) || state.IgnoredGumpSerials.Contains(serial)) return new InjectionValue(Array.Empty<InjectionValue>()); return new InjectionValue(new[] { new InjectionValue(serial), new InjectionValue(id), StringArray(bridge.GetGumpTextLines(index)), StringArray(bridge.GetGumpButtonsDescription(i..."
+        "RESULT -> new InjectionValue(new[] { new InjectionValue(snapshot.Serial), new InjectionValue(snapshot.Id), StringArray(snapshot.Text), StringArray(snapshot.Buttons), StringArray(snapshot.Controls) })",
+        "BRANCH LOGIC -> { int index = Arg(0); GumpSnapshot snapshot; if (bridge is IApiGumpAccess reader) snapshot = reader.ReadGump(index); else { int id = bridge.GetGumpId(index); snapshot = id == 0 ? null : new GumpSnapshot(bridge.GetGumpSerial(index), id, bridge.GetGumpTextLines(index), bridge.GetGumpButtonsDescription(index), bridge.GetGumpFullLines(index)); } if (snapshot == null || state.IgnoredGumpIds.Contains(snapshot.Id) || sta..."
       ]
     },
     {
@@ -19467,7 +19467,7 @@
       "name": "UO.GetMobiles",
       "parameters": [],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19479,7 +19479,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19495,7 +19495,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19515,7 +19515,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19539,7 +19539,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19567,7 +19567,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19599,7 +19599,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19635,7 +19635,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -19675,7 +19675,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
       "dependencies": []
     },
     {
@@ -21755,7 +21755,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
       "dependencies": []
     },
     {
@@ -21771,7 +21771,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
       "dependencies": []
     },
     {
@@ -21791,7 +21791,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
       "dependencies": []
     },
     {
@@ -21815,7 +21815,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
       "dependencies": []
     },
     {
@@ -21843,7 +21843,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
       "dependencies": []
     },
     {
@@ -21875,7 +21875,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
       "dependencies": []
     },
     {
@@ -26751,8 +26751,8 @@
         "ARGUMENT -> position 1 GumpIndex; read by Arg",
         "ARGUMENT -> position 2 Value; read by Arg",
         "BRIDGE CONTRACT -> IApiBridge.ActivateGumpButton",
-        "RESULT -> bridge.ActivateGumpButton(Arg(0), Arg(1)) != 0 ? InjectionValue.True : InjectionValue.False",
-        "BRANCH LOGIC -> return bridge.ActivateGumpButton(Arg(0), Arg(1)) != 0 ? InjectionValue.True : InjectionValue.False;"
+        "RESULT -> (bridge is IApiGumpAccess buttons ? buttons.ActivateGumpButtonAtIndex(Arg(0), Arg(1)) : bridge.ActivateGumpButton(Arg(0), Arg(1))) != 0 ? InjectionValue.True : InjectionValue.False",
+        "BRANCH LOGIC -> return (bridge is IApiGumpAccess buttons ? buttons.ActivateGumpButtonAtIndex(Arg(0), Arg(1)) : bridge.ActivateGumpButton(Arg(0), Arg(1))) != 0 ? InjectionValue.True : InjectionValue.False;"
       ]
     },
     {
@@ -26778,9 +26778,9 @@
         "ARGUMENT -> position 1 GumpIndex; read by Arg",
         "ARGUMENT -> position 2 CBID; read by Arg",
         "ARGUMENT -> position 3 Value; read by Text",
-        "BRIDGE CONTRACT -> IApiBridge.TrySetGumpValue",
-        "RESULT -> bridge.TrySetGumpValue(Arg(0), \"checkbox\", Arg(1), Text(2)) != 0 ? InjectionValue.True : InjectionValue.False",
-        "BRANCH LOGIC -> return bridge.TrySetGumpValue(Arg(0), \"checkbox\", Arg(1), Text(2)) != 0 ? InjectionValue.True : InjectionValue.False;"
+        "CALL -> InjectionApiUO.SetIndexedGumpValue",
+        "RESULT -> SetIndexedGumpValue(Arg(0), \"checkbox\", Arg(1), Text(2))",
+        "BRANCH LOGIC -> return SetIndexedGumpValue(Arg(0), \"checkbox\", Arg(1), Text(2));"
       ]
     },
     {
@@ -26806,9 +26806,9 @@
         "ARGUMENT -> position 1 GumpIndex; read by Arg",
         "ARGUMENT -> position 2 RadiobuttonID; read by Arg",
         "ARGUMENT -> position 3 Value; read by Text",
-        "BRIDGE CONTRACT -> IApiBridge.TrySetGumpValue",
-        "RESULT -> bridge.TrySetGumpValue(Arg(0), \"radio\", Arg(1), Text(2)) != 0 ? InjectionValue.True : InjectionValue.False",
-        "BRANCH LOGIC -> return bridge.TrySetGumpValue(Arg(0), \"radio\", Arg(1), Text(2)) != 0 ? InjectionValue.True : InjectionValue.False;"
+        "CALL -> InjectionApiUO.SetIndexedGumpValue",
+        "RESULT -> SetIndexedGumpValue(Arg(0), \"radio\", Arg(1), Text(2))",
+        "BRANCH LOGIC -> return SetIndexedGumpValue(Arg(0), \"radio\", Arg(1), Text(2));"
       ]
     },
     {
@@ -26834,9 +26834,9 @@
         "ARGUMENT -> position 1 GumpIndex; read by Arg",
         "ARGUMENT -> position 2 TextEntryID; read by Arg",
         "ARGUMENT -> position 3 Value; read by Text",
-        "BRIDGE CONTRACT -> IApiBridge.TrySetGumpValue",
-        "RESULT -> bridge.TrySetGumpValue(Arg(0), \"textentry\", Arg(1), Text(2)) != 0 ? InjectionValue.True : InjectionValue.False",
-        "BRANCH LOGIC -> return bridge.TrySetGumpValue(Arg(0), \"textentry\", Arg(1), Text(2)) != 0 ? InjectionValue.True : InjectionValue.False;"
+        "CALL -> InjectionApiUO.SetIndexedGumpValue",
+        "RESULT -> SetIndexedGumpValue(Arg(0), \"textentry\", Arg(1), Text(2))",
+        "BRANCH LOGIC -> return SetIndexedGumpValue(Arg(0), \"textentry\", Arg(1), Text(2));"
       ]
     },
     {
@@ -31384,9 +31384,9 @@
         "SCRIPT API -> InjectionApiUO.CompactWaitGump",
         "ARGUMENT -> position 1 trigger1; consumed by the compact runtime route",
         "ARGUMENT -> position 2 trigger2; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31412,9 +31412,9 @@
         "ARGUMENT -> position 1 trigger1; consumed by the compact runtime route",
         "ARGUMENT -> position 2 trigger2; consumed by the compact runtime route",
         "ARGUMENT -> position 3 trigger3; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31445,9 +31445,9 @@
         "ARGUMENT -> position 2 trigger2; consumed by the compact runtime route",
         "ARGUMENT -> position 3 trigger3; consumed by the compact runtime route",
         "ARGUMENT -> position 4 trigger4; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31483,9 +31483,9 @@
         "ARGUMENT -> position 3 trigger3; consumed by the compact runtime route",
         "ARGUMENT -> position 4 trigger4; consumed by the compact runtime route",
         "ARGUMENT -> position 5 trigger5; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31526,9 +31526,9 @@
         "ARGUMENT -> position 4 trigger4; consumed by the compact runtime route",
         "ARGUMENT -> position 5 trigger5; consumed by the compact runtime route",
         "ARGUMENT -> position 6 trigger6; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31574,9 +31574,9 @@
         "ARGUMENT -> position 5 trigger5; consumed by the compact runtime route",
         "ARGUMENT -> position 6 trigger6; consumed by the compact runtime route",
         "ARGUMENT -> position 7 trigger7; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31627,9 +31627,9 @@
         "ARGUMENT -> position 6 trigger6; consumed by the compact runtime route",
         "ARGUMENT -> position 7 trigger7; consumed by the compact runtime route",
         "ARGUMENT -> position 8 trigger8; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31685,9 +31685,9 @@
         "ARGUMENT -> position 7 trigger7; consumed by the compact runtime route",
         "ARGUMENT -> position 8 trigger8; consumed by the compact runtime route",
         "ARGUMENT -> position 9 trigger9; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31748,9 +31748,9 @@
         "ARGUMENT -> position 8 trigger8; consumed by the compact runtime route",
         "ARGUMENT -> position 9 trigger9; consumed by the compact runtime route",
         "ARGUMENT -> position 10 trigger10; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31816,9 +31816,9 @@
         "ARGUMENT -> position 9 trigger9; consumed by the compact runtime route",
         "ARGUMENT -> position 10 trigger10; consumed by the compact runtime route",
         "ARGUMENT -> position 11 trigger11; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31889,9 +31889,9 @@
         "ARGUMENT -> position 10 trigger10; consumed by the compact runtime route",
         "ARGUMENT -> position 11 trigger11; consumed by the compact runtime route",
         "ARGUMENT -> position 12 trigger12; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -31967,9 +31967,9 @@
         "ARGUMENT -> position 11 trigger11; consumed by the compact runtime route",
         "ARGUMENT -> position 12 trigger12; consumed by the compact runtime route",
         "ARGUMENT -> position 13 trigger13; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -32050,9 +32050,9 @@
         "ARGUMENT -> position 12 trigger12; consumed by the compact runtime route",
         "ARGUMENT -> position 13 trigger13; consumed by the compact runtime route",
         "ARGUMENT -> position 14 trigger14; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -32138,9 +32138,9 @@
         "ARGUMENT -> position 13 trigger13; consumed by the compact runtime route",
         "ARGUMENT -> position 14 trigger14; consumed by the compact runtime route",
         "ARGUMENT -> position 15 trigger15; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {
@@ -32231,9 +32231,9 @@
         "ARGUMENT -> position 14 trigger14; consumed by the compact runtime route",
         "ARGUMENT -> position 15 trigger15; consumed by the compact runtime route",
         "ARGUMENT -> position 16 trigger16; consumed by the compact runtime route",
-        "BRIDGE CONTRACT -> IApiBridge.WaitGumpSelect",
-        "RESULT -> Unit after every requested gump/button transition succeeds; sequence stops on first timeout",
-        "BRANCH LOGIC -> triggers execute in argument order; a failed transition prevents later button clicks"
+        "BRIDGE CONTRACT -> IApiGumpAutomation.QueueGumpButtons; older bridges use IApiBridge.WaitGumpSelect",
+        "RESULT -> Unit after registering the button sequence, not confirmation of server processing",
+        "BRANCH LOGIC -> existing matching buttons are used first; missing buttons wait for incoming layouts without blocking"
       ]
     },
     {

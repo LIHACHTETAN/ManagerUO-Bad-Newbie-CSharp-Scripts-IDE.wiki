@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 5989 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
+Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 6088 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 538.
+Карточек: 545.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -86,6 +86,7 @@
 - [GetFrozen](API-GetFrozen)
 - [GetGold](API-GetGold)
 - [GetGraphic](API-GetGraphic)
+- [GetGump](API-GetGump)
 - [GetGumpButtonsDescription](API-GetGumpButtonsDescription)
 - [GetGumpCount](API-GetGumpCount)
 - [GetGumpFullLines](API-GetGumpFullLines)
@@ -328,6 +329,7 @@
 - [UO.GetFrozen](API-UO-GetFrozen)
 - [UO.GetGold](API-UO-GetGold)
 - [UO.GetGraphic](API-UO-GetGraphic)
+- [UO.GetGump](API-UO-GetGump)
 - [UO.GetGumpButtonsDescription](API-UO-GetGumpButtonsDescription)
 - [UO.GetGumpCount](API-UO-GetGumpCount)
 - [UO.GetGumpFullLines](API-UO-GetGumpFullLines)
@@ -413,6 +415,9 @@
 - [UO.GetY](API-UO-GetY)
 - [UO.GetZ](API-UO-GetZ)
 - [UO.Gold](API-UO-Gold)
+- [UO.GumpAutoCheckBox](API-UO-GumpAutoCheckBox)
+- [UO.GumpAutoRadiobutton](API-UO-GumpAutoRadiobutton)
+- [UO.GumpAutoTextEntry](API-UO-GumpAutoTextEntry)
 - [UO.GumpExists](API-UO-GumpExists)
 - [UO.Hidden](API-UO-Hidden)
 - [UO.Hide](API-UO-Hide)
@@ -443,6 +448,7 @@
 - [UO.JournalColor](API-UO-JournalColor)
 - [UO.JournalSerial](API-UO-JournalSerial)
 - [UO.JournalTimer](API-UO-JournalTimer)
+- [UO.LastGump](API-UO-LastGump)
 - [UO.LastJournalMessage](API-UO-LastJournalMessage)
 - [UO.LastMessage](API-UO-LastMessage)
 - [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor)
@@ -532,6 +538,7 @@
 - [UO.TicksTarget](API-UO-TicksTarget)
 - [UO.WaitForClientTargetResponse](API-UO-WaitForClientTargetResponse)
 - [UO.WaitForTarget](API-UO-WaitForTarget)
+- [UO.WaitGump](API-UO-WaitGump)
 - [UO.Waiting](API-UO-Waiting)
 - [UO.WaitingForJournalText](API-UO-WaitingForJournalText)
 - [UO.WaitJournalLine](API-UO-WaitJournalLine)

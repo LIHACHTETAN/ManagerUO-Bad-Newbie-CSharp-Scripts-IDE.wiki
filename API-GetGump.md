@@ -1,12 +1,14 @@
 # GetGump
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает одно поле выбранного серверного гампа. Позволяет явно задать селектор окна.
+
+## Точный синтаксис
 
 ```text
 GetGump(gumpId:Integer, identifier:String) -> Any
@@ -15,72 +17,74 @@ GetGump(identifier:String) -> Any
 GetGump(identifier:String, key:Integer) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetGump](API-UO-GetGump). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `identifier` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `key` | Named runtime value (Integer); use the exact registered/saved name expected by GetGump. |
-| `gumpId` | Numeric identifier (Integer). Use the ID domain documented by this command; 0 is a sentinel only when Behavior/Notes explicitly says so. |
+- `gumpId` — Необязательный первый Integer в формах (gumpId,identifier) и (gumpId,identifier,key). Integer или числовая строка: сначала ищется точное совпадение GumpID/serial, затем индекс с 0. -1 — выбранный этим скриптом гамп, а если его нет — последний в текущем списке. Другие отрицательные Integer сохраняют 32-битный ID. Это селектор, в отличие от строгого GumpIndex в NumGump*.
+- `identifier` — String без учёта регистра. Все поддерживаемые значения и типы результатов перечислены в разделе «Возвращает». Неизвестное имя возвращает пустую строку.
+- `key` — Необязательный Integer, по умолчанию -1. Индекс с 0 для button/text/object/command; это не ID контроля. Отрицательный индекс и выход за границу дают 0 для button или пустую строку для текстовых полей. Остальные identifier не используют key.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Тип результата зависит от identifier. Integer: buttonlen — число обычных кнопок; button — ButtonID по индексу key; textlen — число доступных текстовых элементов; injid — текущий индекс окна; replyed — 0 (история ответов не хранится); inclient — 1 для найденного живого окна, 0 при отсутствии; objectcount — число живых контролов, включая вложенные. String: serial и gumpid — hex-строки 0xXXXXXXXX; text — текст элемента по индексу key; object — имя типа контрола; command — описание контрола (тип, page, ID, координаты, размеры и поддерживаемые поля). При отсутствии окна числовые identifier дают 0, строковые — пустую строку. injid=0 также является допустимым первым индексом: сам по себе 0 не доказывает отсутствие окна. Это не Array и не Pascal TGumpInfo.
+
+## Поведение
+
+- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
+- SelectGump/InfoGump задают выбранное окно только в текущем runtime. Если выбранное окно закрыто, используется последний элемент текущего списка, который не обязательно является самым новым по времени.
+- textlen/text относятся к доступным текстовым контролам, а не исходному пулу строк серверного пакета. object/command относятся ко всему дереву живых контролов. Индексы разных списков нельзя смешивать.
+- Каждый вызов читает текущее состояние отдельно. Для согласованных serial, GumpID и списков используйте GetGumpInfo.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать ID выбранного окна
 
 ```vb
-VAR result = GetGump('example')
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 3 аргументов
-
-```vb
-VAR arg1 = 0 # gumpId
-VAR arg2 = 'example' # identifier
-VAR arg3 = 3 # key
-VAR result = GetGump(arg1, arg2, arg3)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 2 аргументов
-
-```vb
-VAR result = GetGump('example', 2)
-UO.Print(CStr(result))
-```
-
-### 4. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 'example' # identifier
-VAR result = GetGump(arg1)
-UO.Print(CStr(result))
-```
-
-### 5. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 'example' # identifier
-    VAR result = GetGump(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR id = UO.GetGump('gumpid')
+    VAR serial = UO.GetGump('serial')
+    UO.Print(id + ' / ' + serial)
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
+- gumpid и serial возвращают строки, уже оформленные в hex; дополнительный Hex не нужен. Пустые строки означают отсутствие окна при чтении.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### Пример 2. Перечислить ButtonID
 
-</details>
+```vb
+SUB Main()
+    VAR count = UO.GetGump('buttonlen')
+    VAR i = 0
+    WHILE i < count
+        VAR button = UO.GetGump('button',i)
+        UO.Print(STR(button))
+        i = i + 1
+    WEND
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- buttonlen — количество кнопок; i — индекс строки от 0 до count-1. button — ID для ответа, не графика и не индекс. При изменении окон перечитайте список.
+
+### Пример 3. Прочитать текст после выбора
+
+```vb
+SUB Main()
+    UO.SelectGump(0x12345678)
+    IF UO.GetGump('inclient') THEN
+        VAR count = UO.GetGump('textlen')
+        IF count > 0 THEN
+            UO.Print(UO.GetGump('text',0))
+        END IF
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- 0x12345678 — пример GumpID/serial, замените ID нужной формы. text с key=0 читает первый доступный текстовый контроль; это другой список, чем button.
+- SelectGump сообщает об отсутствии указанного окна, но не блокирует последующее чтение: при необходимости отдельно проверяйте возвращённый gumpid.
