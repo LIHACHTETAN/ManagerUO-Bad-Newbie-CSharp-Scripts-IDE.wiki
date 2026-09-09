@@ -6283,8 +6283,8 @@
       "sources": [
         "https://stealth.od.ua/api/newMoveXY/"
       ],
-      "finding": "Arrival success/failure is Integer 1/0 in Yoko. Unlike the current Stealth documentation, Yoko uses Optimized to select heuristic/lookahead behavior, anchors target Z to starting character Z with default tolerance 255, and accepts a named callback plus bounded movement options. Callback observes changed local positions, not a promise of each server-confirmed step. No NewMoveXYZ registration exists; explicit height uses MoveXYZ.",
-      "tests": "PathArrayTests; YokoInjectionCompatibilityTests; path ownership/world probes"
+      "finding": "Arrival success/failure is Integer 1/0 in Yoko. Unlike the current Stealth documentation, Yoko uses Optimized to select heuristic/lookahead behavior, anchors target Z to starting character Z with default tolerance 255, and accepts a named callback plus bounded movement options. Callback observes changed local positions, not a promise of each server-confirmed step. Corrected the concrete callback bridge to preserve Integer X/Y/Z instead of strings, allowing arithmetic and numeric comparisons. Initial native FindPath is synchronous on the game thread, unlike sliced GetPathArray queries. No NewMoveXYZ registration exists; explicit height uses MoveXYZ.",
+      "tests": "PathArrayTests; YokoInjectionCompatibilityTests; YokoMovementCallbackTests (7 cases); TypedSubrutineCallsTests; 22 executed manual calculation checks; path ownership/world probes"
     },
     {
       "name": "UO.Notoriety",
