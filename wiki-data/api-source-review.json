@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 238,
-  "pending": 801,
+  "reviewed": 244,
+  "pending": 795,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -6277,22 +6277,40 @@
     {
       "name": "UO.LastStatus",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/LastStatus/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LastStatus/",
+        "https://forums.polserver.com/viewtopic.php?t=5153"
+      ],
+      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "tests": "YokoLastStatusTests: 13 passing cases covering requests, received packet, shared runtimes, truncated basic payloads, unknown/destroyed entity, high-bit serial, movement/removal snapshots, next response and Clear. Snapshot baseline failed 2/13 before fix."
     },
     {
       "name": "UO.LastStatusX",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/LastStatus/",
+        "https://forums.polserver.com/viewtopic.php?t=5153"
+      ],
+      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "tests": "YokoLastStatusTests: 13 passing cases covering requests, received packet, shared runtimes, truncated basic payloads, unknown/destroyed entity, high-bit serial, movement/removal snapshots, next response and Clear. Snapshot baseline failed 2/13 before fix."
     },
     {
       "name": "UO.LastStatusY",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/LastStatus/",
+        "https://forums.polserver.com/viewtopic.php?t=5153"
+      ],
+      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "tests": "YokoLastStatusTests: 13 passing cases covering requests, received packet, shared runtimes, truncated basic payloads, unknown/destroyed entity, high-bit serial, movement/removal snapshots, next response and Clear. Snapshot baseline failed 2/13 before fix."
     },
     {
       "name": "UO.LastStepQUsedDoor",
@@ -6305,22 +6323,40 @@
     {
       "name": "UO.LastTarget",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/LastTarget/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LastTarget/",
+        "https://forums.polserver.com/viewtopic.php?t=5153"
+      ],
+      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup."
     },
     {
       "name": "UO.LastTargetX",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/LastTarget/",
+        "https://forums.polserver.com/viewtopic.php?t=5153"
+      ],
+      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup."
     },
     {
       "name": "UO.LastTargetY",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/LastTarget/",
+        "https://forums.polserver.com/viewtopic.php?t=5153"
+      ],
+      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup."
     },
     {
       "name": "UO.LastTile",

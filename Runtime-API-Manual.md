@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 597.
+Карточек: 604.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -206,6 +206,7 @@
 - [IsParalysed](API-IsParalysed)
 - [IsParalyzed](API-IsParalyzed)
 - [IsPoisoned](API-IsPoisoned)
+- [laststatus](API-laststatus)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -496,7 +497,13 @@
 - [UO.LastGump](API-UO-LastGump)
 - [UO.LastJournalMessage](API-UO-LastJournalMessage)
 - [UO.LastMessage](API-UO-LastMessage)
+- [UO.LastStatus](API-UO-LastStatus)
+- [UO.LastStatusX](API-UO-LastStatusX)
+- [UO.LastStatusY](API-UO-LastStatusY)
 - [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor)
+- [UO.LastTarget](API-UO-LastTarget)
+- [UO.LastTargetX](API-UO-LastTargetX)
+- [UO.LastTargetY](API-UO-LastTargetY)
 - [UO.Life](API-UO-Life)
 - [UO.LineCount](API-UO-LineCount)
 - [UO.LineID](API-UO-LineID)
