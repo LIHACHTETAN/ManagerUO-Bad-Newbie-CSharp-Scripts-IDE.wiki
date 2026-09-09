@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 328,
-  "pending": 711,
+  "reviewed": 356,
+  "pending": 683,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -300,14 +300,28 @@
     {
       "name": "Followers",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "FollowersMax",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "Frozen",
@@ -636,14 +650,28 @@
     {
       "name": "GetFollowers",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetFollowersMax",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetFoundedText",
@@ -1102,8 +1130,14 @@
     {
       "name": "GetLuck",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Luck/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads current server luck points from own status type >= 4, UInt16 widened to nonnegative Integer through 65535. Not a probability, random value, resistance or loot guarantee. The primary Luck Integer meaning agrees; no local bonus or drop-chance calculation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetMana",
@@ -1202,8 +1236,14 @@
     {
       "name": "GetMaxWeight",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/MaxWeight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads the WeightMax cache. Own status type >= 5 takes the server UInt16 value, even 0. Earlier extended status computes it once: protocol >= 5.0.0a uses 7 * (STR >> 1) + 40, otherwise STR * 4 + 25, stored as UInt16 with wrapping modulo 65536. Odd STR=101 gives 390 versus 429. The getter does not recalculate after an independent STR change. The primary generic 5.0+ formula is refined to the actual threshold and integer operation order. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetMenuItems",
@@ -1349,14 +1389,28 @@
     {
       "name": "GetPetsCurrent",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetPetsMax",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetPhysicalResist",
@@ -1950,8 +2004,14 @@
     {
       "name": "GetWeight",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Weight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads server-reported total weight in stones, UInt16 widened to Integer; no inventory traversal or item count. Body/equipment/nested bags included according to shard rules, not locally recalculated. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "GetWord",
@@ -2256,10 +2316,16 @@
     {
       "name": "Luck",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Luck/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Luck/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads current server luck points from own status type >= 4, UInt16 widened to nonnegative Integer through 65535. Not a probability, random value, resistance or loot guarantee. The primary Luck Integer meaning agrees; no local bonus or drop-chance calculation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "Mana",
@@ -2344,10 +2410,16 @@
     {
       "name": "MaxWeight",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxWeight/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/MaxWeight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads the WeightMax cache. Own status type >= 5 takes the server UInt16 value, even 0. Earlier extended status computes it once: protocol >= 5.0.0a uses 7 * (STR >> 1) + 40, otherwise STR * 4 + 25, stored as UInt16 with wrapping modulo 65536. Odd STR=101 gives 390 versus 429. The getter does not recalculate after an independent STR change. The primary generic 5.0+ formula is refined to the actual threshold and integer operation order. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "MemoryStream",
@@ -2420,18 +2492,32 @@
     {
       "name": "PetsCurrent",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PetsCurrent/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "PetsMax",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PetsMax/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "PhysicalResist",
@@ -2915,8 +3001,8 @@
         "https://stealth.od.ua/api/Armor/",
         "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
-      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.Attack",
@@ -3462,8 +3548,8 @@
         "https://stealth.od.ua/api/ColdResist/",
         "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
-      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.ColorPrint",
@@ -3820,8 +3906,8 @@
         "https://stealth.od.ua/api/EnergyResist/",
         "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
-      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.Equip",
@@ -4095,8 +4181,8 @@
         "https://stealth.od.ua/api/FireResist/",
         "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
-      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.FixTalk",
@@ -4122,14 +4208,28 @@
     {
       "name": "UO.Followers",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.FollowersMax",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.FontColor",
@@ -4503,14 +4603,28 @@
     {
       "name": "UO.GetFollowers",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetFollowersMax",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetFoundedText",
@@ -4953,8 +5067,14 @@
     {
       "name": "UO.GetLuck",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Luck/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads current server luck points from own status type >= 4, UInt16 widened to nonnegative Integer through 65535. Not a probability, random value, resistance or loot guarantee. The primary Luck Integer meaning agrees; no local bonus or drop-chance calculation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetMana",
@@ -5052,8 +5172,14 @@
     {
       "name": "UO.GetMaxWeight",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/MaxWeight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads the WeightMax cache. Own status type >= 5 takes the server UInt16 value, even 0. Earlier extended status computes it once: protocol >= 5.0.0a uses 7 * (STR >> 1) + 40, otherwise STR * 4 + 25, stored as UInt16 with wrapping modulo 65536. Odd STR=101 gives 390 versus 429. The getter does not recalculate after an independent STR change. The primary generic 5.0+ formula is refined to the actual threshold and integer operation order. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetMenuItems",
@@ -5216,14 +5342,28 @@
     {
       "name": "UO.GetPetsCurrent",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetPetsMax",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetPhysicalResist",
@@ -5810,8 +5950,14 @@
     {
       "name": "UO.GetWeight",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Weight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads server-reported total weight in stones, UInt16 widened to Integer; no inventory traversal or item count. Body/equipment/nested bags included according to shard rules, not locally recalculated. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "UO.GetWord",
@@ -6989,10 +7135,16 @@
     {
       "name": "UO.Luck",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Luck/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Luck/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads current server luck points from own status type >= 4, UInt16 widened to nonnegative Integer through 65535. Not a probability, random value, resistance or loot guarantee. The primary Luck Integer meaning agrees; no local bonus or drop-chance calculation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.MakeFakeItem",
@@ -7095,10 +7247,16 @@
     {
       "name": "UO.MaxWeight",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxWeight/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/MaxWeight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads the WeightMax cache. Own status type >= 5 takes the server UInt16 value, even 0. Earlier extended status computes it once: protocol >= 5.0.0a uses 7 * (STR >> 1) + 40, otherwise STR * 4 + 25, stored as UInt16 with wrapping modulo 65536. Odd STR=101 gives 390 versus 429. The getter does not recalculate after an independent STR change. The primary generic 5.0+ formula is refined to the actual threshold and integer operation order. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.MenuHookPresent",
@@ -7516,18 +7674,32 @@
     {
       "name": "UO.PetsCurrent",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PetsCurrent/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/PetsCurrent/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads occupied follower control slots from own status type>=3. Verified packet byte matches Player.Followers, not world-mobile enumeration. A creature may consume multiple slots; owner/taming/summon eligibility is server-defined. Clarifies loose pet-count wording in current primary page using server encoding and historical official slot documentation. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.PetsMax",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PetsMax/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/PetsMax/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs",
+        "https://stealth.od.ua/forum/viewtopic.php?p=6278"
+      ],
+      "finding": "Reads total permitted control slots from own status type >= 3, not free capacity. Current can exceed maximum; no clamp in the getter. The capacity helper subtracts current from maximum and rejects insufficient capacity or a zero limit. No pet IDs or creature action. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.PhysicalResist",
@@ -7592,8 +7764,8 @@
         "https://stealth.od.ua/api/PoisonResist/",
         "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
-      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.PredictedDirection",
@@ -9107,10 +9279,16 @@
     {
       "name": "UO.Weight",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Weight/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Weight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads server-reported total weight in stones, UInt16 widened to Integer; no inventory traversal or item count. Body/equipment/nested bags included according to shard rules, not locally recalculated. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission. Generated compatibility return metadata now explicitly declares Integer for the reviewed resistance/counter branches. Previously nine UO functions appeared as Any/Variant despite always returning Integer. Gold retains its intentional mixed Integer/Decimal metadata. No argument shapes or dispatch behavior changed.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately. YokoApiSymbolIndexTests: ten added signature cases reproduced nine failures and one pre-existing Integer pass. Corrected metadata passed the combined 58 signature/resistance/counter tests. Inventory comparison confirms 1628 unchanged name/parameter shapes and exactly nine Any-to-Integer changes."
     },
     {
       "name": "UO.WorldNum",
@@ -9155,10 +9333,16 @@
     {
       "name": "Weight",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Weight/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Weight/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Reads server-reported total weight in stones, UInt16 widened to Integer; no inventory traversal or item count. Body/equipment/nested bags included according to shard rules, not locally recalculated. Own live Player only; missing/destroyed Player yields 0. Exact no-argument aliases, functions and intrinsics verified without packets. Compact packets preserve counters; a new Player starts at zero. Ten authored translations explain units, all supported forms, numbers versus Boolean, full helper parameters/results, three scripts and real Register/Invoke/CharacterStatus/Clear stages. CanCarry/CanAddFollower use extra <= maximum - current to avoid addition overflow. Helpers check the local cache and do not grant server permission.",
+      "tests": "YokoStatusCounterTests: seven packet/formula/boundary tests and one manual-helper test passed. All 28 aliases, functions and intrinsics checked with UInt16/Byte maxima and compact-cache preservation. Complete CanCarry/LuckAtLeast/CanAddFollower definitions extracted from 308 root/locale cards: 17600 live/destroyed helper outcomes for zero limits, overcapacity, negative/large inputs and thresholds. Main/gameplay was not executed. Existing OwnStatusLifetime tests cover missing/destroyed read guards. The last full client suite of 1474 tests passed before these eight new counter tests. This batch preserves runtime dispatch behavior; generated return metadata is corrected separately."
     },
     {
       "name": "WorldNum",
