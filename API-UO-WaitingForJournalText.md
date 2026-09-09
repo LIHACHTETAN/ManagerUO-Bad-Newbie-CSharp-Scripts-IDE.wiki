@@ -1,6 +1,6 @@
 # UO.WaitingForJournalText
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
@@ -93,7 +93,7 @@ RunAction()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO.WaitingForJournalText`
 

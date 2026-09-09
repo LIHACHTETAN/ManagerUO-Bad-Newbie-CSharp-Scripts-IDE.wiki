@@ -1,69 +1,83 @@
 # UO.ContainerOf
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Контейнеры](Runtime-API-13-Containers)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает непосредственного родителя предмета.
+
+## Точный синтаксис
 
 ```text
 UO.ContainerOf(name:Any) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `name` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `name` — Serial/ID конкретного объекта: Integer, десятичная/hex-строка или установленный алиас self, backpack, lasttarget, lastobject либо имя AddObject. Это не graphic/type.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+String вида "0x40001234" — serial контейнера/персонажа-владельца. Для предмета на земле это "0x00000000" либо "0xFFFFFFFF". Для неизвестного имени/объекта или Mobile — "0x00000000". Это не graphic контейнера, не ID самого предмета и не корневой владелец вложенной сумки.
 
-`name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
+
+- Читается поле Container локального предмета, без рекурсивного обхода и обращения к серверу. Проверяйте Exists до интерпретации нулевого результата. Ground использует два допустимых представления.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Узнать контейнер предмета
 
 ```vb
-VAR result = UO.ContainerOf('example')
-UO.Print(CStr(result))
+SUB Main()
+    VAR item = UO.FindType(0x0EED, -1, 'backpack')
+    IF item <> '' THEN
+        VAR parent = UO.ContainerOf(item)
+        UO.Print(CStr(parent))
+    END IF
+END SUB
 ```
 
-### 2. Обработка пустого текста
+**Разбор параметров и выполнения:**
+
+- item — serial найденной стопки. type=0x0EED передаётся только FindType.
+- parent обозначает непосредственный рюкзак, не персонажа, в котором находится рюкзак.
+
+### Пример 2. Узнать владельца рюкзака
 
 ```vb
-VAR arg1 = 'example' # name
-VAR result = UO.ContainerOf(arg1)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR bag = UO.GetSerial('backpack')
+    IF UO.Exists(bag) THEN
+        UO.Print(CStr(UO.ContainerOf(bag)))
+    END IF
+END SUB
 ```
 
-### 3. Поиск текста в результате
+**Разбор параметров и выполнения:**
+
+- Аргументом является сам рюкзак.
+- Родителем экипированного рюкзака будет serial персонажа.
+
+### Пример 3. Проверить предмет на земле
 
 ```vb
-VAR arg1 = 'example' # name
-VAR result = UO.ContainerOf(arg1)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR items = UO.GetContent('ground')
+    IF GetArrayLength(items) > 0 THEN
+        VAR item = items[0]
+        IF UO.Exists(item) THEN
+            UO.Print(CStr(UO.ContainerOf(item)))
+        END IF
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.ContainerOf`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- GetContent("ground") даёт ID предметов вне контейнеров.
+- Оба представления земли допустимы. Одного нулевого родителя без Exists недостаточно для вывода о положении предмета.

@@ -1,66 +1,78 @@
 # GetGumpCount
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Считает открытые серверные гампы.
+
+## Точный синтаксис
 
 ```text
 GetGumpCount() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-Связанное полное имя: [UO.GetGumpCount](API-UO-GetGumpCount). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer, неотрицательное количество недиспозированных окон с ServerSerial != 0. 0 означает отсутствие таких окон. Это не последний индекс: при N окнах индексы списка 0..N−1.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Окна IDE, настроек и другие внутренние окна без серверного ID не увеличивают счётчик.
+- Значение — снимок; другой серверный пакет может изменить список после чтения.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Вывести количество
 
 ```vb
-VAR result = GetGumpCount()
-UO.Print(CStr(result))
+SUB Main()
+    UO.Print(STR(UO.GetGumpCount()))
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- Аргументов нет.
+- Возвращается количество, не GumpID.
+
+### Пример 2. Открыть инспектор только при наличии окна
 
 ```vb
-VAR result = GetGumpCount()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    IF UO.GetGumpCount() > 0 THEN
+        UO.InfoGump()
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- Условие проверяет ненулевой счётчик.
+- InfoGump затем выбирает последнее/выбранное окно.
+
+### Пример 3. Ограниченно ожидать появления окна
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = GetGumpCount()
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    VAR attempts = 0
+    WHILE UO.GetGumpCount() = 0 AND attempts < 20
+        WAIT(50)
+        attempts = attempts + 1
+    WEND
+    UO.Print(STR(UO.GetGumpCount()))
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Максимум 20 пауз по 50 мс.
+- Ненулевое число не доказывает, что появилось именно ожидаемое окно: для этого проверяйте его ID.

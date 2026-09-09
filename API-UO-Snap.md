@@ -1,6 +1,6 @@
 # UO.Snap
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
@@ -10,9 +10,9 @@
 
 ```text
 UO.Snap() -> Integer
+UO.Snap(file:Any, quality:Any, includeUI:Any) -> Integer
 UO.Snap(name:String) -> Integer
 UO.Snap(name:String, quality:Integer) -> Integer
-UO.Snap(file:Any, quality:Any, includeUI:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -85,7 +85,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_13`
 - `InjectionScript.Runtime.InjectionApiUO.Snap`

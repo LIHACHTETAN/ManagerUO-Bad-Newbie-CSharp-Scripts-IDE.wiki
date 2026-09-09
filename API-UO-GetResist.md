@@ -1,70 +1,80 @@
 # UO.GetResist
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает выбранное сопротивление собственного персонажа.
+
+## Точный синтаксис
 
 ```text
 UO.GetResist(resistance:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `resistance` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `resistance` — Обязательный селектор: число 0=physical, 1=fire, 2=cold, 3=poison, 4=energy; либо строка physical/phys/armor, fire, cold, poison, energy. Регистр и крайние пробелы строки игнорируются. Строка "1" не равна числу 1 и даёт 0.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer — выбранное поле сопротивления персонажа. Неизвестное имя, число вне 0..4 или отсутствие персонажа дают 0. Реальное сопротивление также может быть нулевым; команда не возвращает отдельного признака ошибки. Physical читает PhysicalResistance, как Armor().
 
-`resistance` — Resistance selector name: physical, fire, cold, poison, or energy (case-insensitive).
+## Поведение
+
+- Читаются уже полученные локальные данные. Запрос не открывает status и не заставляет сервер прислать обновление. После смерти, перехода карты или удаления объекта значения могут измениться между двумя вызовами.
+- Это функции чтения: присваивание результата переменной сохраняет снимок. Оно не изменяет характеристику персонажа. Имена нечувствительны к регистру; используйте именно показанную форму с нужным числом аргументов.
+- У этой команды нет параметра serial: сопротивления другого персонажа так не запрашиваются.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Сопротивление огню по имени
 
 ```vb
-VAR result = UO.GetResist(1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR fire = UO.GetResist('fire')
+    IF fire < 50 THEN
+        UO.Print('Fire resistance below 50')
+    END IF
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- resistance="fire" выбирает FireResistance.
+- 50 — пример порога скрипта, а не предел сервера.
+
+### Пример 2. Физическое сопротивление по числовому селектору
 
 ```vb
-VAR arg1 = 1 # resistance
-VAR result = UO.GetResist(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    VAR physical = UO.GetResist(0)
+    UO.Print('Physical resistance: ' + STR(physical))
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- Число 0 — physical, а не self/serial и не запрос любого сопротивления.
+- Результат совпадает с собственным полем Armor при неизменном состоянии.
+
+### Пример 3. Сравнить два разных сопротивления
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 1 # resistance
-    VAR result = UO.GetResist(arg1)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    VAR cold = UO.GetResist(2)
+    VAR poison = UO.GetResist('poison')
+    IF cold < poison THEN
+        UO.Print('Cold resistance is lower than poison resistance')
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetResistance`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- 2 — число для cold; строка poison выбирает поле PoisonResistance.
+- Параметры показаны двумя разными допустимыми формами. Результат poison не является признаком отравления.

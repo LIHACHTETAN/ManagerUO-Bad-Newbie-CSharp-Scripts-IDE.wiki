@@ -1,6 +1,6 @@
 # Runtime API — Торговля и продавцы
 
-**Версия 51.0.1 · Символов: 20**
+**Версия · Символов: 20**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

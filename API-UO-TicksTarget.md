@@ -1,56 +1,81 @@
 # UO.TicksTarget
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
 
-Возвращает сохранённое значение UO.Timer на момент подготовки target в соответствующих командах. Единица — десятая доля секунды; не является ID прицела.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает отметку времени последней подготовки цели через WaitTargetObject/WaitTargetTile и их вызывающие оболочки.
+
+## Точный синтаксис
 
 ```text
 UO.TicksTarget() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
+
+## Параметры
+
+Параметров нет.
+
+## Возвращает
+
+Integer — значение UO.Timer в момент подготовки, в десятых долях секунды от запуска runtime. До первой такой подготовки — 0. Это отметка, не длительность ожидания, не миллисекунды и не ID цели.
+
+## Поведение
+
+- Непосредственные TargetToObject/TargetToTile/TargetToXYZ не подготавливают очередь и эту отметку не обновляют.
+- Некоторые команды поиска ставят ответ напрямую через bridge; TicksTarget не является универсальным временем любого изменения target.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Запомнить момент подготовки
 
 ```vb
-VAR result = UO.TicksTarget()
-UO.Print(CStr(result))
+SUB Main()
+    UO.WaitTargetSelf()
+    VAR stamp = UO.TicksTarget()
+    UO.Print(STR(stamp))
+    UO.CancelWaitTarget()
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- Аргументов нет; WaitTargetSelf обновляет отметку.
+- stamp измеряется десятыми долями секунды.
+
+### Пример 2. Вычислить прошедшее время
 
 ```vb
-VAR result = UO.TicksTarget()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    UO.WaitTargetObject('self')
+    WAIT(250)
+    VAR elapsed = UO.Timer() - UO.TicksTarget()
+    UO.Print('Tenths: ' + STR(elapsed))
+    UO.CancelWaitTarget()
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- WAIT=250 миллисекунд.
+- Из-за дискретности отметки elapsed обычно 2 или 3, а не 250.
+
+### Пример 3. Убедиться в одинаковом времени для числового serial
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = UO.TicksTarget()
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    VAR selfId = UO.Hex2Int(UO.GetSerial('self'))
+    UO.WaitTargetObject(selfId)
+    UO.Print(STR(UO.TicksTarget()))
+    UO.CancelWaitTarget()
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.TicksTarget`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- selfId — Integer serial своего персонажа.
+- Числовая форма обновляет отметку, как строковая; параметров у TicksTarget нет.

@@ -1,6 +1,6 @@
 # UO.AddUserStatic
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
 
@@ -76,7 +76,7 @@ ReadResult()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_14`
@@ -98,7 +98,7 @@ ReadResult()
                         }
                         graphic = arguments[0].Kind == InjectionValueKind.String
                             ? graphic
-                            : NumberConversions.ToInt(arguments[0]);
+ : NumberConversions.ToInt(arguments[0]);
                         return new InjectionValue(AddUserStatic(graphic, bridge.GetX(bridge.Self), bridge.GetY(bridge.Self),
                             bridge.GetZ(bridge.Self), 0, map));
                     }

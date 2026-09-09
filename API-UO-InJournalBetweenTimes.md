@@ -1,6 +1,6 @@
 # UO.InJournalBetweenTimes
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
@@ -10,10 +10,10 @@ Converts the absolute `Now()` timestamps to the current journal time window and 
 
 ```text
 UO.InJournalBetweenTimes(pattern:String, startTime:Integer) -> Integer
-UO.InJournalBetweenTimes(text:Any, startTime:Any) -> Any
 UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer) -> Integer
-UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any) -> Any
 UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer, limit:Integer) -> Integer
+UO.InJournalBetweenTimes(text:Any, startTime:Any) -> Any
+UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any) -> Any
 UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any, maxLinesOrIgnoreCase:Any) -> Any
 ```
 
@@ -91,7 +91,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.InJournalBetweenTimes`

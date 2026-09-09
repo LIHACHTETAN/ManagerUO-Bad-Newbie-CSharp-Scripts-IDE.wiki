@@ -1,6 +1,6 @@
 # UO.GetStatus
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Характеристики персонажа](Runtime-API-38-Character-Stats)
 
@@ -58,7 +58,7 @@ RunAction()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO.GetStatus`
 

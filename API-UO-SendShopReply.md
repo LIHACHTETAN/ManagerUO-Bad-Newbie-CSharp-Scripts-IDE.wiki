@@ -1,6 +1,6 @@
 # UO.SendShopReply
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Торговля и продавцы](Runtime-API-35-Trade-and-Vendors)
 
@@ -53,7 +53,7 @@ RunAction()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO.SendShopReply`
 

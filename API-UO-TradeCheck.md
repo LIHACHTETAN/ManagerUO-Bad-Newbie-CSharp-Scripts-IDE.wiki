@@ -1,6 +1,6 @@
 # UO.TradeCheck
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Торговля и продавцы](Runtime-API-35-Trade-and-Vendors)
 
@@ -9,8 +9,8 @@
 ## Синтаксис
 
 ```text
-UO.TradeCheck(windowIndex:Any) -> Integer
 UO.TradeCheck(TradeNum:Any, Num:Any) -> Any
+UO.TradeCheck(windowIndex:Any) -> Integer
 UO.TradeCheck(windowIndex:Any, checkbox:Any, stateValue:Any) -> Integer
 ```
 
@@ -80,7 +80,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.TradeCheck`

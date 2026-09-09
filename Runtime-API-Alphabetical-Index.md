@@ -1,1111 +1,1113 @@
 # Runtime API — алфавитный указатель
 
-**51.0.1: 1103 уникальных символа, 1037 имён вызываемых команд.**
+1105 символов, 1039 имён вызываемых команд.
 
 [Оглавление](Runtime-API-Manual) · [Практические правила](Runtime-API-Usage) · [Аудит](Runtime-API-Audit)
 
-Поиск на странице: Ctrl+F. Префикс UO. является частью имени; поддерживаемые короткие имена перечислены отдельно.
+Поиск на странице: Ctrl+F. Имена команд сохраняются на английском. Поддерживаемые короткие имена перечислены отдельно.
 
-- [above](API-above) — Именованные параметры
-- [Abs](API-Abs) — Постоянное состояние
-- [Alive](API-Alive) — Флаги состояния
-- [all](API-all) — Именованные параметры
-- [Armor](API-Armor) — Характеристики персонажа
-- [Arms](API-Arms) — Слои и экипировка
-- [ArrayContains](API-ArrayContains) — Yoko BASIC
-- [ASC](API-ASC) — Постоянное состояние
-- [Atn](API-Atn) — Постоянное состояние
-- [backpack](API-backpack) — Именованные параметры
-- [BackpackLayer](API-BackpackLayer) — Слои и экипировка
-- [Bank](API-Bank) — Слои и экипировка
-- [BasicMod](API-BasicMod) — Yoko BASIC
-- [BasicXor](API-BasicXor) — Yoko BASIC
-- [Beard](API-Beard) — Слои и экипировка
-- [below](API-below) — Именованные параметры
-- [Bpack](API-Bpack) — Слои и экипировка
-- [Brace](API-Brace) — Слои и экипировка
-- [Bracelet](API-Bracelet) — Слои и экипировка
-- [CBool](API-CBool) — Постоянное состояние
-- [CDbl](API-CDbl) — Постоянное состояние
-- [CharacterTitle](API-CharacterTitle) — Идентификация
-- [CharName](API-CharName) — Идентификация
-- [CharTitle](API-CharTitle) — Идентификация
-- [Chr](API-Chr) — Постоянное состояние
-- [CInt](API-CInt) — Постоянное состояние
-- [CLng](API-CLng) — Постоянное состояние
-- [Cloak](API-Cloak) — Слои и экипировка
-- [ColdResist](API-ColdResist) — Сопротивления
-- [Connected](API-Connected) — Именованные параметры
-- [contains](API-contains) — Постоянное состояние
-- [Cos](API-Cos) — Постоянное состояние
-- [CSng](API-CSng) — Постоянное состояние
-- [CStr](API-CStr) — Постоянное состояние
-- [Dead](API-Dead) — Флаги состояния
-- [Dex](API-Dex) — Характеристики персонажа
-- [Dexterity](API-Dexterity) — Характеристики персонажа
-- [Dir](API-Dir) — Именованные параметры
-- [Direction](API-Direction) — Именованные параметры
-- [Ear](API-Ear) — Слои и экипировка
-- [Earrings](API-Earrings) — Слои и экипировка
-- [east](API-east) — Именованные параметры
-- [EnergyResist](API-EnergyResist) — Сопротивления
-- [Exp](API-Exp) — Постоянное состояние
-- [Face](API-Face) — Слои и экипировка
-- [false](API-false) — Логические константы
-- [far](API-far) — Именованные параметры
-- [File](API-File) — Файлы
-- [finditem](API-finditem) — Именованные параметры
-- [FireResist](API-FireResist) — Сопротивления
-- [Fix](API-Fix) — Постоянное состояние
-- [Flying](API-Flying) — Постоянное состояние
-- [Followers](API-Followers) — Именованные параметры
-- [FollowersMax](API-FollowersMax) — Именованные параметры
-- [Frozen](API-Frozen) — Постоянное состояние
-- [GetAbilityID](API-GetAbilityID) — Способности оружия
-- [GetAbilityName](API-GetAbilityName) — Способности оружия
-- [GetActiveAbility](API-GetActiveAbility) — Способности оружия
-- [GetAlive](API-GetAlive) — Флаги состояния
-- [GetAltName](API-GetAltName) — Постоянное состояние
-- [GetArmor](API-GetArmor) — Характеристики персонажа
-- [GetArrayLength](API-GetArrayLength) — Yoko BASIC
-- [GetARStatus](API-GetARStatus) — Характеристики персонажа
-- [GetAutoBuyDelay](API-GetAutoBuyDelay) — Постоянное состояние
-- [GetAutoSellDelay](API-GetAutoSellDelay) — Постоянное состояние
-- [GetBuffBarInfo](API-GetBuffBarInfo) — Постоянное состояние
-- [GetCharsListForShard](API-GetCharsListForShard) — Характеристики персонажа
-- [GetCliloc](API-GetCliloc) — Постоянное состояние
-- [GetClilocByID](API-GetClilocByID) — Постоянное состояние
-- [GetColdResist](API-GetColdResist) — Сопротивления
-- [GetColor](API-GetColor) — Постоянное состояние
-- [GetContent](API-GetContent) — Постоянное состояние
-- [GetContextMenu](API-GetContextMenu) — Сообщения клиента
-- [GetDead](API-GetDead) — Флаги состояния
-- [GetDex](API-GetDex) — Постоянное состояние
-- [GetDexterity](API-GetDexterity) — Характеристики персонажа
-- [GetDir](API-GetDir) — Постоянное состояние
-- [GetDirection](API-GetDirection) — Команды движения
-- [GetDistance](API-GetDistance) — Расстояние и направление
-- [GetEasyUO](API-GetEasyUO) — Постоянное состояние
-- [GetEnergyResist](API-GetEnergyResist) — Сопротивления
-- [GetEquipment](API-GetEquipment) — Операции экипировки
-- [GetFindedList](API-GetFindedList) — Поиск предметов
-- [GetFireResist](API-GetFireResist) — Сопротивления
-- [GetFlags](API-GetFlags) — Постоянное состояние
-- [GetFlying](API-GetFlying) — Постоянное состояние
-- [GetFollowers](API-GetFollowers) — Именованные параметры
-- [GetFollowersMax](API-GetFollowersMax) — Именованные параметры
-- [GetFoundedText](API-GetFoundedText) — Сообщения клиента
-- [GetFoundedTextColor](API-GetFoundedTextColor) — Сообщения клиента
-- [GetFoundedTextID](API-GetFoundedTextID) — Сообщения клиента
-- [GetFoundedTextIndex](API-GetFoundedTextIndex) — Сообщения клиента
-- [GetFoundedTextSerial](API-GetFoundedTextSerial) — Сообщения клиента
-- [GetFoundedTextTimer](API-GetFoundedTextTimer) — Сообщения клиента
-- [GetFoundItems](API-GetFoundItems) — Предметы
-- [GetFrozen](API-GetFrozen) — Постоянное состояние
-- [GetGlobal](API-GetGlobal) — Списки и глобальные значения
-- [GetGold](API-GetGold) — Именованные параметры
-- [GetGraphic](API-GetGraphic) — Постоянное состояние
-- [GetGump](API-GetGump) — Гампы и меню
-- [GetGumpButtonsDescription](API-GetGumpButtonsDescription) — Гампы и меню
-- [GetGumpCount](API-GetGumpCount) — Гампы и меню
-- [GetGumpFullLines](API-GetGumpFullLines) — Гампы и меню
-- [GetGumpID](API-GetGumpID) — Гампы и меню
-- [GetGumpInfo](API-GetGumpInfo) — Гампы и меню
-- [GetGumpsCount](API-GetGumpsCount) — Гампы и меню
-- [GetGumpSerial](API-GetGumpSerial) — Гампы и меню
-- [GetGumpShortLines](API-GetGumpShortLines) — Гампы и меню
-- [GetGumpTextLines](API-GetGumpTextLines) — Чтение журнала
-- [GetHidden](API-GetHidden) — Флаги состояния
-- [GetHP](API-GetHP) — Характеристики персонажа
-- [GetIgnoreList](API-GetIgnoreList) — Фильтры поиска
-- [GetInfo](API-GetInfo) — Постоянное состояние
-- [GetInt](API-GetInt) — Постоянное состояние
-- [GetIntelligence](API-GetIntelligence) — Характеристики персонажа
-- [GetJournal](API-GetJournal) — Чтение журнала
-- [GetJournalColor](API-GetJournalColor) — Чтение журнала
-- [GetJournalSerial](API-GetJournalSerial) — Чтение журнала
-- [GetLandscapeTile](API-GetLandscapeTile) — Тайлы и статика
-- [GetLandTileAt](API-GetLandTileAt) — Тайлы и статика
-- [GetLandTileData](API-GetLandTileData) — Тайлы и статика
-- [GetLandTilesArray](API-GetLandTilesArray) — Yoko BASIC
-- [GetLandTilesArrayEx](API-GetLandTilesArrayEx) — Yoko BASIC
-- [GetLastMenuItems](API-GetLastMenuItems) — Гампы и меню
-- [GetLayer](API-GetLayer) — Операции экипировки
-- [GetLayerCount](API-GetLayerCount) — Операции экипировки
-- [GetLife](API-GetLife) — Характеристики персонажа
-- [GetLocked](API-GetLocked) — Постоянное состояние
-- [GetLuck](API-GetLuck) — Характеристики персонажа
-- [GetMana](API-GetMana) — Характеристики персонажа
-- [GetMapCell](API-GetMapCell) — Постоянное состояние
-- [GetMaxHP](API-GetMaxHP) — Характеристики персонажа
-- [GetMaxLife](API-GetMaxLife) — Характеристики персонажа
-- [GetMaxMana](API-GetMaxMana) — Характеристики персонажа
-- [GetMaxStam](API-GetMaxStam) — Характеристики персонажа
-- [GetMaxStamina](API-GetMaxStamina) — Характеристики персонажа
-- [GetMaxWeight](API-GetMaxWeight) — Характеристики персонажа
-- [GetMenuItems](API-GetMenuItems) — Гампы и меню
-- [GetMenuItemsEx](API-GetMenuItemsEx) — Гампы и меню
-- [GetMobile](API-GetMobile) — Постоянное состояние
-- [GetMobiles](API-GetMobiles) — Постоянное состояние
-- [GetMultiAllParts](API-GetMultiAllParts) — Мир и клиент
-- [GetMultiPartsAtPosition](API-GetMultiPartsAtPosition) — Мир и клиент
-- [GetMultis](API-GetMultis) — Мир и клиент
-- [GetName](API-GetName) — Постоянное состояние
-- [GetNextStepZ](API-GetNextStepZ) — Команды движения
-- [GetNotoriety](API-GetNotoriety) — Репутация и отношения
-- [GetParalisa](API-GetParalisa) — Постоянное состояние
-- [GetParalysed](API-GetParalysed) — Постоянное состояние
-- [GetParalyzed](API-GetParalyzed) — Постоянное состояние
-- [GetParent](API-GetParent) — Постоянное состояние
-- [GetPathArray](API-GetPathArray) — Yoko BASIC
-- [GetPathArray3D](API-GetPathArray3D) — Yoko BASIC
-- [GetPauseScriptOnDisconnectStatus](API-GetPauseScriptOnDisconnectStatus) — Характеристики персонажа
-- [GetPetsCurrent](API-GetPetsCurrent) — Именованные параметры
-- [GetPetsMax](API-GetPetsMax) — Именованные параметры
-- [GetPhysicalResist](API-GetPhysicalResist) — Сопротивления
-- [GetPing](API-GetPing) — Время и ожидание
-- [GetPlayerStatusText](API-GetPlayerStatusText) — Операции экипировки
-- [GetPoisoned](API-GetPoisoned) — Флаги состояния
-- [GetPoisonResist](API-GetPoisonResist) — Сопротивления
-- [GetPrice](API-GetPrice) — Постоянное состояние
-- [GetProfile](API-GetProfile) — Файлы
-- [GetQuantity](API-GetQuantity) — Постоянное состояние
-- [GetQuestArrow](API-GetQuestArrow) — Постоянное состояние
-- [GetRace](API-GetRace) — Идентификация
-- [GetResist](API-GetResist) — Постоянное состояние
-- [GetResistCold](API-GetResistCold) — Сопротивления
-- [GetResistEnergy](API-GetResistEnergy) — Сопротивления
-- [GetResistFire](API-GetResistFire) — Сопротивления
-- [GetResistPhysical](API-GetResistPhysical) — Сопротивления
-- [GetResistPoison](API-GetResistPoison) — Сопротивления
-- [GetRun](API-GetRun) — Постоянное состояние
-- [GetRunMountTimer](API-GetRunMountTimer) — Время и ожидание
-- [GetRunUnMountTimer](API-GetRunUnMountTimer) — Время и ожидание
-- [GetScriptName](API-GetScriptName) — Время и ожидание
-- [GetScriptPath](API-GetScriptPath) — Поиск маршрута
-- [GetScriptsCount](API-GetScriptsCount) — Время и ожидание
-- [GetScriptsList](API-GetScriptsList) — Время и ожидание
-- [GetScriptState](API-GetScriptState) — Время и ожидание
-- [GetSerial](API-GetSerial) — Предметы
-- [GetSex](API-GetSex) — Идентификация
-- [GetShopList](API-GetShopList) — Торговля и продавцы
-- [GetSkillCap](API-GetSkillCap) — Навыки
-- [GetSkillCurrentValue](API-GetSkillCurrentValue) — Навыки
-- [GetSkillLockState](API-GetSkillLockState) — Навыки
-- [GetSkillValue](API-GetSkillValue) — Навыки
-- [GetStam](API-GetStam) — Характеристики персонажа
-- [GetStamina](API-GetStamina) — Характеристики персонажа
-- [GetStaticArt](API-GetStaticArt) — Тайлы и статика
-- [GetStaticTileAt](API-GetStaticTileAt) — Тайлы и статика
-- [GetStaticTileData](API-GetStaticTileData) — Тайлы и статика
-- [GetStaticTiles](API-GetStaticTiles) — Тайлы и статика
-- [GetStaticTilesArray](API-GetStaticTilesArray) — Yoko BASIC
-- [GetStaticTilesArrayEx](API-GetStaticTilesArrayEx) — Yoko BASIC
-- [GetStatLockState](API-GetStatLockState) — Постоянное состояние
-- [GetStatus](API-GetStatus) — Характеристики персонажа
-- [GetStr](API-GetStr) — Постоянное состояние
-- [GetStrength](API-GetStrength) — Характеристики персонажа
-- [GetSurfaceZ](API-GetSurfaceZ) — Постоянное состояние
-- [GetTileFlags](API-GetTileFlags) — Тайлы и статика
-- [GetTileHeight](API-GetTileHeight) — Тайлы и статика
-- [GetTileLayer](API-GetTileLayer) — Операции экипировки
-- [GetTileName](API-GetTileName) — Тайлы и статика
-- [GetTileXYM](API-GetTileXYM) — Тайлы и статика
-- [GetTitle](API-GetTitle) — Постоянное состояние
-- [GetTooltip](API-GetTooltip) — Постоянное состояние
-- [GetTooltipRec](API-GetTooltipRec) — Постоянное состояние
-- [GetTradeContainer](API-GetTradeContainer) — Торговля и продавцы
-- [GetTradeOpponent](API-GetTradeOpponent) — Торговля и продавцы
-- [GetTradeOpponentName](API-GetTradeOpponentName) — Торговля и продавцы
-- [GetType](API-GetType) — Предметы
-- [GetUserCodepage](API-GetUserCodepage) — Постоянное состояние
-- [GetUserStatic](API-GetUserStatic) — Тайлы и статика
-- [GetUserStatics](API-GetUserStatics) — Тайлы и статика
-- [GetWalkMountTimer](API-GetWalkMountTimer) — Команды движения
-- [GetWalkUnmountTimer](API-GetWalkUnmountTimer) — Команды движения
-- [GetWeaponAbilities](API-GetWeaponAbilities) — Способности оружия
-- [GetWeight](API-GetWeight) — Характеристики персонажа
-- [GetWord](API-GetWord) — Постоянное состояние
-- [GetWordCount](API-GetWordCount) — Предметы
-- [GetWorldCell](API-GetWorldCell) — Мир и клиент
-- [GetWorldItems](API-GetWorldItems) — Мир и клиент
-- [GetWorldNum](API-GetWorldNum) — Именованные параметры
-- [GetWorldTilesArray](API-GetWorldTilesArray) — Yoko BASIC
-- [GetX](API-GetX) — Координаты
-- [GetY](API-GetY) — Координаты
-- [GetYellowBar](API-GetYellowBar) — Координаты
-- [GetZ](API-GetZ) — Координаты
-- [Gloves](API-Gloves) — Слои и экипировка
-- [Gold](API-Gold) — Именованные параметры
-- [ground](API-ground) — Сохранённые объекты
-- [Hair](API-Hair) — Слои и экипировка
-- [Hat](API-Hat) — Слои и экипировка
-- [Helmet](API-Helmet) — Слои и экипировка
-- [Hex](API-Hex) — Постоянное состояние
-- [Hidden](API-Hidden) — Флаги состояния
-- [HP](API-HP) — Характеристики персонажа
-- [human](API-human) — Именованные параметры
-- [InStr](API-InStr) — Постоянное состояние
-- [InStrRev](API-InStrRev) — Постоянное состояние
-- [Int](API-Int) — Постоянное состояние
-- [Intelligence](API-Intelligence) — Характеристики персонажа
-- [Invalid](API-Invalid) — Слои и экипировка
-- [IsAlive](API-IsAlive) — Флаги состояния
-- [IsDead](API-IsDead) — Флаги состояния
-- [IsFlying](API-IsFlying) — Постоянное состояние
-- [IsFrozen](API-IsFrozen) — Постоянное состояние
-- [IsHidden](API-IsHidden) — Флаги состояния
-- [IsMoving](API-IsMoving) — Именованные параметры
-- [IsNumeric](API-IsNumeric) — Постоянное состояние
-- [IsOnline](API-IsOnline) — Именованные параметры
-- [IsParalysed](API-IsParalysed) — Постоянное состояние
-- [IsParalyzed](API-IsParalyzed) — Постоянное состояние
-- [IsPoisoned](API-IsPoisoned) — Флаги состояния
-- [lastattack](API-lastattack) — Бой и способности
-- [lastcorpse](API-lastcorpse) — Именованные параметры
-- [laststatus](API-laststatus) — Именованные параметры
-- [lasttarget](API-lasttarget) — Именованные параметры
-- [LCase](API-LCase) — Постоянное состояние
-- [left](API-left) — Постоянное состояние
-- [LeftHand](API-LeftHand) — Слои и экипировка
-- [Legs](API-Legs) — Слои и экипировка
-- [len](API-len) — Постоянное состояние
-- [Lhand](API-Lhand) — Слои и экипировка
-- [Life](API-Life) — Характеристики персонажа
-- [Log](API-Log) — Постоянное состояние
-- [LTrim](API-LTrim) — Постоянное состояние
-- [Luck](API-Luck) — Характеристики персонажа
-- [Mana](API-Mana) — Характеристики персонажа
-- [MaxHP](API-MaxHP) — Характеристики персонажа
-- [MaxLife](API-MaxLife) — Характеристики персонажа
-- [MaxMana](API-MaxMana) — Характеристики персонажа
-- [MaxStam](API-MaxStam) — Характеристики персонажа
-- [MaxStamina](API-MaxStamina) — Характеристики персонажа
-- [MaxWeight](API-MaxWeight) — Характеристики персонажа
-- [medium](API-medium) — Именованные параметры
-- [MemoryStream](API-MemoryStream) — Файлы
-- [message](API-message) — Чтение журнала
-- [messagebox](API-messagebox) — Сообщения клиента
-- [mid](API-mid) — Постоянное состояние
-- [mob](API-mob) — Именованные параметры
-- [Mount](API-Mount) — Слои и экипировка
-- [Moving](API-Moving) — Именованные параметры
-- [my](API-my) — Сохранённые объекты
-- [Name](API-Name) — Именованные параметры
-- [near](API-near) — Именованные параметры
-- [Neck](API-Neck) — Слои и экипировка
-- [Necklace](API-Necklace) — Слои и экипировка
-- [north](API-north) — Именованные параметры
-- [Notoriety](API-Notoriety) — Репутация и отношения
-- [Now](API-Now) — Постоянное состояние
-- [npc](API-npc) — Именованные параметры
-- [NRstk](API-NRstk) — Слои и экипировка
-- [OneHanded](API-OneHanded) — Слои и экипировка
-- [Online](API-Online) — Именованные параметры
-- [Pants](API-Pants) — Слои и экипировка
-- [Paralysed](API-Paralysed) — Постоянное состояние
-- [Paralyzed](API-Paralyzed) — Постоянное состояние
-- [PetsCurrent](API-PetsCurrent) — Именованные параметры
-- [PetsMax](API-PetsMax) — Именованные параметры
-- [PhysicalResist](API-PhysicalResist) — Сопротивления
-- [Poisoned](API-Poisoned) — Флаги состояния
-- [PoisonResist](API-PoisonResist) — Сопротивления
-- [Race](API-Race) — Идентификация
-- [remain](API-remain) — Постоянное состояние
-- [Replace](API-Replace) — Постоянное состояние
-- [ResistCold](API-ResistCold) — Сопротивления
-- [ResistEnergy](API-ResistEnergy) — Сопротивления
-- [ResistFire](API-ResistFire) — Сопротивления
-- [ResistPhysical](API-ResistPhysical) — Сопротивления
-- [ResistPoison](API-ResistPoison) — Сопротивления
-- [RGB](API-RGB) — Постоянное состояние
-- [Rhand](API-Rhand) — Слои и экипировка
-- [right](API-right) — Постоянное состояние
-- [RightHand](API-RightHand) — Слои и экипировка
-- [Ring](API-Ring) — Слои и экипировка
-- [Rnd](API-Rnd) — Постоянное состояние
-- [Robe](API-Robe) — Слои и экипировка
-- [Round](API-Round) — Постоянное состояние
-- [Rstk](API-Rstk) — Слои и экипировка
-- [RTrim](API-RTrim) — Постоянное состояние
-- [self](API-self) — Именованные параметры
-- [Sell](API-Sell) — Слои и экипировка
-- [Sex](API-Sex) — Идентификация
-- [Sgn](API-Sgn) — Постоянное состояние
-- [Shirt](API-Shirt) — Слои и экипировка
-- [Shoes](API-Shoes) — Слои и экипировка
-- [ShopBuy](API-ShopBuy) — Слои и экипировка
-- [ShopBuyRestock](API-ShopBuyRestock) — Слои и экипировка
-- [ShopSell](API-ShopSell) — Слои и экипировка
-- [Sin](API-Sin) — Постоянное состояние
-- [Skirt](API-Skirt) — Слои и экипировка
-- [sleep](API-sleep) — Постоянное состояние
-- [south](API-south) — Именованные параметры
-- [Space](API-Space) — Постоянное состояние
-- [Sqr](API-Sqr) — Постоянное состояние
-- [Stam](API-Stam) — Характеристики персонажа
-- [Stamina](API-Stamina) — Характеристики персонажа
-- [Str](API-Str) — Постоянное состояние
-- [StrComp](API-StrComp) — Постоянное состояние
-- [Strength](API-Strength) — Характеристики персонажа
-- [String](API-String) — Постоянное состояние
-- [Talisman](API-Talisman) — Слои и экипировка
-- [Tan](API-Tan) — Постоянное состояние
-- [Timer](API-Timer) — Время и ожидание
-- [Torso](API-Torso) — Слои и экипировка
-- [Trim](API-Trim) — Постоянное состояние
-- [true](API-true) — Логические константы
-- [Tunic](API-Tunic) — Слои и экипировка
-- [TwoHanded](API-TwoHanded) — Слои и экипировка
-- [UCase](API-UCase) — Постоянное состояние
-- [UO.ActivateHandle](API-UO-ActivateHandle) — Мир и клиент
-- [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore) — Фильтры поиска
-- [UO.AddDir](API-UO-AddDir) — Постоянное состояние
-- [UO.AddFigure](API-UO-AddFigure) — Постоянное состояние
-- [UO.AddFindList](API-UO-AddFindList) — Поиск предметов
-- [UO.AddGate](API-UO-AddGate) — Постоянное состояние
-- [UO.AddGumpIgnoreByID](API-UO-AddGumpIgnoreByID) — Фильтры поиска
-- [UO.AddGumpIgnoreBySerial](API-UO-AddGumpIgnoreBySerial) — Фильтры поиска
-- [UO.AddIgnoreList](API-UO-AddIgnoreList) — Фильтры поиска
-- [UO.AddJournalIgnore](API-UO-AddJournalIgnore) — Фильтры поиска
-- [UO.AddObject](API-UO-AddObject) — Сохранённые объекты
-- [UO.AddRecall](API-UO-AddRecall) — Время и ожидание
-- [UO.AddStep](API-UO-AddStep) — Команды движения
-- [UO.AddToJournal](API-UO-AddToJournal) — Чтение журнала
-- [UO.AddToSystemJournal](API-UO-AddToSystemJournal) — Чтение журнала
-- [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx) — Чтение журнала
-- [UO.AddType](API-UO-AddType) — Предметы
-- [UO.AddUserStatic](API-UO-AddUserStatic) — Тайлы и статика
-- [UO.Alarm](API-UO-Alarm) — Постоянное состояние
-- [UO.Alive](API-UO-Alive) — Флаги состояния
-- [UO.AlwaysRun](API-UO-AlwaysRun) — Постоянное состояние
-- [UO.ApiNameExists](API-UO-ApiNameExists) — Постоянное состояние
-- [UO.ApiParameterExists](API-UO-ApiParameterExists) — Постоянное состояние
-- [UO.ApiSignatureExists](API-UO-ApiSignatureExists) — Постоянное состояние
-- [UO.Arm](API-UO-Arm) — Постоянное состояние
-- [UO.Armor](API-UO-Armor) — Характеристики персонажа
-- [UO.Attack](API-UO-Attack) — Бой и способности
-- [UO.AttackNearest](API-UO-AttackNearest) — Бой и способности
-- [UO.AutoBuy](API-UO-AutoBuy) — Постоянное состояние
-- [UO.AutoBuyEx](API-UO-AutoBuyEx) — Постоянное состояние
-- [UO.AutoMenu](API-UO-AutoMenu) — Гампы и меню
-- [UO.AutoSell](API-UO-AutoSell) — Постоянное состояние
-- [UO.Backpack](API-UO-Backpack) — Именованные параметры
-- [UO.BandageSelf](API-UO-BandageSelf) — Постоянное состояние
-- [UO.BookClearText](API-UO-BookClearText) — Сообщения клиента
-- [UO.BookGetPageText](API-UO-BookGetPageText) — Сообщения клиента
-- [UO.BookSetHeader](API-UO-BookSetHeader) — Постоянное состояние
-- [UO.BookSetPageText](API-UO-BookSetPageText) — Сообщения клиента
-- [UO.BookSetText](API-UO-BookSetText) — Сообщения клиента
-- [UO.Bow](API-UO-Bow) — Постоянное состояние
-- [UO.BoxHack](API-UO-BoxHack) — Постоянное состояние
-- [UO.Buy](API-UO-Buy) — Постоянное состояние
-- [UO.CalcDir](API-UO-CalcDir) — Расстояние и направление
-- [UO.CallSub](API-UO-CallSub) — Время и ожидание
-- [UO.CancelAllMenuHooks](API-UO-CancelAllMenuHooks) — Гампы и меню
-- [UO.CancelGump](API-UO-CancelGump) — Гампы и меню
-- [UO.CancelMenu](API-UO-CancelMenu) — Гампы и меню
-- [UO.CancelMove](API-UO-CancelMove) — Команды движения
-- [UO.CancelTarget](API-UO-CancelTarget) — Прицел и цели
-- [UO.CancelTrade](API-UO-CancelTrade) — Торговля и продавцы
-- [UO.CancelWaitTarget](API-UO-CancelWaitTarget) — Прицел и цели
-- [UO.CanChangeName](API-UO-CanChangeName) — Постоянное состояние
-- [UO.Cast](API-UO-Cast) — Команды каста
-- [UO.CastAbility](API-UO-CastAbility) — Команды каста
-- [UO.CastToObject](API-UO-CastToObject) — Команды каста
-- [UO.ChangeJournalLength](API-UO-ChangeJournalLength) — Чтение журнала
-- [UO.ChangeProfile](API-UO-ChangeProfile) — Файлы
-- [UO.CharacterTitle](API-UO-CharacterTitle) — Идентификация
-- [UO.CharName](API-UO-CharName) — Идентификация
-- [UO.CharPrint](API-UO-CharPrint) — Характеристики персонажа
-- [UO.CharTitle](API-UO-CharTitle) — Идентификация
-- [UO.CheckLag](API-UO-CheckLag) — Постоянное состояние
-- [UO.CheckLOS](API-UO-CheckLOS) — Постоянное состояние
-- [UO.CircleTrans](API-UO-CircleTrans) — Постоянное состояние
-- [UO.ClearBadLocationList](API-UO-ClearBadLocationList) — Списки и глобальные значения
-- [UO.ClearBadObjectList](API-UO-ClearBadObjectList) — Списки и глобальные значения
-- [UO.ClearChatUserIgnore](API-UO-ClearChatUserIgnore) — Фильтры поиска
-- [UO.ClearContextMenu](API-UO-ClearContextMenu) — Сообщения клиента
-- [UO.ClearFigures](API-UO-ClearFigures) — Постоянное состояние
-- [UO.ClearFindList](API-UO-ClearFindList) — Поиск предметов
-- [UO.ClearGumpsIgnore](API-UO-ClearGumpsIgnore) — Фильтры поиска
-- [UO.ClearIgnoreList](API-UO-ClearIgnoreList) — Фильтры поиска
-- [UO.ClearInfoWindow](API-UO-ClearInfoWindow) — Постоянное состояние
-- [UO.ClearJournal](API-UO-ClearJournal) — Чтение журнала
-- [UO.ClearJournalIgnore](API-UO-ClearJournalIgnore) — Фильтры поиска
-- [UO.ClearShopList](API-UO-ClearShopList) — Торговля и продавцы
-- [UO.ClearSystemJournal](API-UO-ClearSystemJournal) — Чтение журнала
-- [UO.ClearUserStatics](API-UO-ClearUserStatics) — Тайлы и статика
-- [UO.Click](API-UO-Click) — Управление клиентом
-- [UO.ClickOnObject](API-UO-ClickOnObject) — Управление клиентом
-- [UO.ClientHide](API-UO-ClientHide) — Управление клиентом
-- [UO.ClientMarkChar](API-UO-ClientMarkChar) — Характеристики персонажа
-- [UO.ClientPrint](API-UO-ClientPrint) — Чтение журнала
-- [UO.ClientPrintEx](API-UO-ClientPrintEx) — Сообщения клиента
-- [UO.ClientRequestObjectTarget](API-UO-ClientRequestObjectTarget) — Прицел и цели
-- [UO.ClientRequestTileTarget](API-UO-ClientRequestTileTarget) — Прицел и цели
-- [UO.ClientTargetResponse](API-UO-ClientTargetResponse) — Прицел и цели
-- [UO.ClientTargetResponsePresent](API-UO-ClientTargetResponsePresent) — Прицел и цели
-- [UO.CloseClientGump](API-UO-CloseClientGump) — Гампы и меню
-- [UO.CloseClientUIWindow](API-UO-CloseClientUIWindow) — Линия видимости
-- [UO.CloseHandle](API-UO-CloseHandle) — Линия видимости
-- [UO.CloseMenu](API-UO-CloseMenu) — Гампы и меню
-- [UO.CloseSimpleGump](API-UO-CloseSimpleGump) — Гампы и меню
-- [UO.CloseUO](API-UO-CloseUO) — Постоянное состояние
-- [UO.ColdResist](API-UO-ColdResist) — Сопротивления
-- [UO.ColorPrint](API-UO-ColorPrint) — Чтение журнала
-- [UO.ConColor](API-UO-ConColor) — Постоянное состояние
-- [UO.ConfirmTrade](API-UO-ConfirmTrade) — Торговля и продавцы
-- [UO.Connect](API-UO-Connect) — Постоянное состояние
-- [UO.Connected](API-UO-Connected) — Именованные параметры
-- [UO.ConnectedTime](API-UO-ConnectedTime) — Время и ожидание
-- [UO.ConsoleEntryReply](API-UO-ConsoleEntryReply) — Постоянное состояние
-- [UO.ConsoleEntryUnicodeReply](API-UO-ConsoleEntryUnicodeReply) — Постоянное состояние
-- [UO.ConsolePrint](API-UO-ConsolePrint) — Чтение журнала
-- [UO.ContainerOf](API-UO-ContainerOf) — Контейнеры
-- [UO.ContainerOff](API-UO-ContainerOff) — Контейнеры
-- [UO.ConvertIntegerToFlags](API-UO-ConvertIntegerToFlags) — Постоянное состояние
-- [UO.Count](API-UO-Count) — Предметы
-- [UO.CountEx](API-UO-CountEx) — Предметы
-- [UO.CountGround](API-UO-CountGround) — Предметы
-- [UO.Date](API-UO-Date) — Время и ожидание
-- [UO.Dead](API-UO-Dead) — Флаги состояния
-- [UO.DeleteFindList](API-UO-DeleteFindList) — Поиск предметов
-- [UO.DeleteIgnoreList](API-UO-DeleteIgnoreList) — Фильтры поиска
-- [UO.DeleteJournal](API-UO-DeleteJournal) — Чтение журнала
-- [UO.DeleteObject](API-UO-DeleteObject) — Предметы
-- [UO.Dex](API-UO-Dex) — Характеристики персонажа
-- [UO.Dexterity](API-UO-Dexterity) — Характеристики персонажа
-- [UO.Dir](API-UO-Dir) — Именованные параметры
-- [UO.Direction](API-UO-Direction) — Именованные параметры
-- [UO.Disarm](API-UO-Disarm) — Постоянное состояние
-- [UO.Disconnect](API-UO-Disconnect) — Постоянное состояние
-- [UO.DisconnectedTime](API-UO-DisconnectedTime) — Время и ожидание
-- [UO.Dismount](API-UO-Dismount) — Постоянное состояние
-- [UO.Dist](API-UO-Dist) — Постоянное состояние
-- [UO.Drag](API-UO-Drag) — Постоянное состояние
-- [UO.DragItem](API-UO-DragItem) — Предметы
-- [UO.Dress](API-UO-Dress) — Операции экипировки
-- [UO.DressSavedSet](API-UO-DressSavedSet) — Операции экипировки
-- [UO.DressSpeed](API-UO-DressSpeed) — Операции экипировки
-- [UO.Drop](API-UO-Drop) — Перемещение предметов
-- [UO.DropCheckCoord](API-UO-DropCheckCoord) — Перемещение предметов
-- [UO.DropDelay](API-UO-DropDelay) — Перемещение предметов
-- [UO.DropHere](API-UO-DropHere) — Перемещение предметов
-- [UO.DropItem](API-UO-DropItem) — Перемещение предметов
-- [UO.Dump](API-UO-Dump) — Постоянное состояние
-- [UO.Dye](API-UO-Dye) — Постоянное состояние
-- [UO.EasyObject](API-UO-EasyObject) — Сохранённые объекты
-- [UO.EmoteAction](API-UO-EmoteAction) — Постоянное состояние
-- [UO.EmptyContainer](API-UO-EmptyContainer) — Контейнеры
-- [UO.EnergyResist](API-UO-EnergyResist) — Сопротивления
-- [UO.Equip](API-UO-Equip) — Операции экипировки
-- [UO.EquipDressSet](API-UO-EquipDressSet) — Операции экипировки
-- [UO.EquipItems](API-UO-EquipItems) — Операции экипировки
-- [UO.EquipLastWeapon](API-UO-EquipLastWeapon) — Операции экипировки
-- [UO.EquipT](API-UO-EquipT) — Операции экипировки
-- [UO.EUO2ID](API-UO-EUO2ID) — Постоянное состояние
-- [UO.EUO2Inj](API-UO-EUO2Inj) — Постоянное состояние
-- [UO.EUO2Type](API-UO-EUO2Type) — Предметы
-- [UO.Exec](API-UO-Exec) — Время и ожидание
-- [UO.Exists](API-UO-Exists) — Постоянное состояние
-- [UO.ExtChangeProfile](API-UO-ExtChangeProfile) — Файлы
-- [UO.ExtendedInfo](API-UO-ExtendedInfo) — Постоянное состояние
-- [UO.FillInfoWindow](API-UO-FillInfoWindow) — Постоянное состояние
-- [UO.FillNewWindow](API-UO-FillNewWindow) — Постоянное состояние
-- [UO.FilterSpeech](API-UO-FilterSpeech) — Постоянное состояние
-- [UO.FilterWeather](API-UO-FilterWeather) — Постоянное состояние
-- [UO.FindAnyType](API-UO-FindAnyType) — Поиск предметов
-- [UO.FindAtCoord](API-UO-FindAtCoord) — Поиск предметов
-- [UO.FindByNotoriety](API-UO-FindByNotoriety) — Поиск персонажей
-- [UO.FindCount](API-UO-FindCount) — Поиск предметов
-- [UO.FindDistance](API-UO-FindDistance) — Расстояние и направление
-- [UO.FindFullQuantity](API-UO-FindFullQuantity) — Поиск предметов
-- [UO.FindItem](API-UO-FindItem) — Именованные параметры
-- [UO.FindList](API-UO-FindList) — Поиск предметов
-- [UO.FindMan](API-UO-FindMan) — Поиск предметов
-- [UO.FindMobile](API-UO-FindMobile) — Поиск персонажей
-- [UO.FindNotoriety](API-UO-FindNotoriety) — Поиск предметов
-- [UO.FindQuantity](API-UO-FindQuantity) — Поиск предметов
-- [UO.FindType](API-UO-FindType) — Поиск предметов
-- [UO.FindTypeEx](API-UO-FindTypeEx) — Поиск предметов
-- [UO.FindTypesArrayEx](API-UO-FindTypesArrayEx) — Yoko BASIC
-- [UO.FindVertical](API-UO-FindVertical) — Поиск предметов
-- [UO.FireResist](API-UO-FireResist) — Сопротивления
-- [UO.FixTalk](API-UO-FixTalk) — Постоянное состояние
-- [UO.FixWalk](API-UO-FixWalk) — Команды движения
-- [UO.Flying](API-UO-Flying) — Постоянное состояние
-- [UO.Followers](API-UO-Followers) — Именованные параметры
-- [UO.FollowersMax](API-UO-FollowersMax) — Именованные параметры
-- [UO.FontColor](API-UO-FontColor) — Постоянное состояние
-- [UO.Forget](API-UO-Forget) — Постоянное состояние
-- [UO.FoundedParamId](API-UO-FoundedParamId) — Постоянное состояние
-- [UO.Frozen](API-UO-Frozen) — Постоянное состояние
-- [UO.FunRunning](API-UO-FunRunning) — Постоянное состояние
-- [UO.GameServerIPString](API-UO-GameServerIPString) — Постоянное состояние
-- [UO.Gate](API-UO-Gate) — Постоянное состояние
-- [UO.GetAbilityID](API-UO-GetAbilityID) — Способности оружия
-- [UO.GetAbilityName](API-UO-GetAbilityName) — Способности оружия
-- [UO.GetActiveAbility](API-UO-GetActiveAbility) — Способности оружия
-- [UO.GetAlive](API-UO-GetAlive) — Флаги состояния
-- [UO.GetAltName](API-UO-GetAltName) — Постоянное состояние
-- [UO.GetArmor](API-UO-GetArmor) — Характеристики персонажа
-- [UO.GetArrayLength](API-UO-GetArrayLength) — Yoko BASIC
-- [UO.GetARStatus](API-UO-GetARStatus) — Характеристики персонажа
-- [UO.GetAutoBuyDelay](API-UO-GetAutoBuyDelay) — Постоянное состояние
-- [UO.GetAutoSellDelay](API-UO-GetAutoSellDelay) — Постоянное состояние
-- [UO.GetBuffBarInfo](API-UO-GetBuffBarInfo) — Постоянное состояние
-- [UO.GetCharsListForShard](API-UO-GetCharsListForShard) — Характеристики персонажа
-- [UO.GetCliloc](API-UO-GetCliloc) — Постоянное состояние
-- [UO.GetClilocByID](API-UO-GetClilocByID) — Постоянное состояние
-- [UO.GetColdResist](API-UO-GetColdResist) — Сопротивления
-- [UO.GetColor](API-UO-GetColor) — Постоянное состояние
-- [UO.GetContent](API-UO-GetContent) — Постоянное состояние
-- [UO.GetContextMenu](API-UO-GetContextMenu) — Сообщения клиента
-- [UO.GetDead](API-UO-GetDead) — Флаги состояния
-- [UO.GetDex](API-UO-GetDex) — Постоянное состояние
-- [UO.GetDexterity](API-UO-GetDexterity) — Характеристики персонажа
-- [UO.GetDir](API-UO-GetDir) — Постоянное состояние
-- [UO.GetDirection](API-UO-GetDirection) — Команды движения
-- [UO.GetDistance](API-UO-GetDistance) — Расстояние и направление
-- [UO.GetEasyUO](API-UO-GetEasyUO) — Постоянное состояние
-- [UO.GetEnergyResist](API-UO-GetEnergyResist) — Сопротивления
-- [UO.GetEquipment](API-UO-GetEquipment) — Операции экипировки
-- [UO.GetFindedList](API-UO-GetFindedList) — Поиск предметов
-- [UO.GetFireResist](API-UO-GetFireResist) — Сопротивления
-- [UO.GetFlags](API-UO-GetFlags) — Постоянное состояние
-- [UO.GetFlying](API-UO-GetFlying) — Постоянное состояние
-- [UO.GetFollowers](API-UO-GetFollowers) — Именованные параметры
-- [UO.GetFollowersMax](API-UO-GetFollowersMax) — Именованные параметры
-- [UO.GetFoundedText](API-UO-GetFoundedText) — Сообщения клиента
-- [UO.GetFoundedTextColor](API-UO-GetFoundedTextColor) — Сообщения клиента
-- [UO.GetFoundedTextID](API-UO-GetFoundedTextID) — Сообщения клиента
-- [UO.GetFoundedTextIndex](API-UO-GetFoundedTextIndex) — Сообщения клиента
-- [UO.GetFoundedTextSerial](API-UO-GetFoundedTextSerial) — Сообщения клиента
-- [UO.GetFoundedTextTimer](API-UO-GetFoundedTextTimer) — Сообщения клиента
-- [UO.GetFoundItems](API-UO-GetFoundItems) — Предметы
-- [UO.GetFrozen](API-UO-GetFrozen) — Постоянное состояние
-- [UO.GetGlobal](API-UO-GetGlobal) — Списки и глобальные значения
-- [UO.GetGold](API-UO-GetGold) — Именованные параметры
-- [UO.GetGraphic](API-UO-GetGraphic) — Постоянное состояние
-- [UO.GetGump](API-UO-GetGump) — Гампы и меню
-- [UO.GetGumpButtonsDescription](API-UO-GetGumpButtonsDescription) — Гампы и меню
-- [UO.GetGumpCount](API-UO-GetGumpCount) — Гампы и меню
-- [UO.GetGumpFullLines](API-UO-GetGumpFullLines) — Гампы и меню
-- [UO.GetGumpID](API-UO-GetGumpID) — Гампы и меню
-- [UO.GetGumpInfo](API-UO-GetGumpInfo) — Гампы и меню
-- [UO.GetGumpsCount](API-UO-GetGumpsCount) — Гампы и меню
-- [UO.GetGumpSerial](API-UO-GetGumpSerial) — Гампы и меню
-- [UO.GetGumpShortLines](API-UO-GetGumpShortLines) — Гампы и меню
-- [UO.GetGumpTextLines](API-UO-GetGumpTextLines) — Чтение журнала
-- [UO.GetHidden](API-UO-GetHidden) — Флаги состояния
-- [UO.GetHP](API-UO-GetHP) — Характеристики персонажа
-- [UO.GetIgnoreList](API-UO-GetIgnoreList) — Фильтры поиска
-- [UO.GetInfo](API-UO-GetInfo) — Постоянное состояние
-- [UO.GetInt](API-UO-GetInt) — Постоянное состояние
-- [UO.GetIntelligence](API-UO-GetIntelligence) — Характеристики персонажа
-- [UO.GetJournal](API-UO-GetJournal) — Чтение журнала
-- [UO.GetJournalColor](API-UO-GetJournalColor) — Чтение журнала
-- [UO.GetJournalSerial](API-UO-GetJournalSerial) — Чтение журнала
-- [UO.GetLandscapeTile](API-UO-GetLandscapeTile) — Тайлы и статика
-- [UO.GetLandTileAt](API-UO-GetLandTileAt) — Тайлы и статика
-- [UO.GetLandTileData](API-UO-GetLandTileData) — Тайлы и статика
-- [UO.GetLandTilesArray](API-UO-GetLandTilesArray) — Yoko BASIC
-- [UO.GetLandTilesArrayEx](API-UO-GetLandTilesArrayEx) — Yoko BASIC
-- [UO.GetLastMenuItems](API-UO-GetLastMenuItems) — Гампы и меню
-- [UO.GetLayer](API-UO-GetLayer) — Операции экипировки
-- [UO.GetLayerCount](API-UO-GetLayerCount) — Операции экипировки
-- [UO.GetLife](API-UO-GetLife) — Характеристики персонажа
-- [UO.GetLocked](API-UO-GetLocked) — Постоянное состояние
-- [UO.GetLuck](API-UO-GetLuck) — Характеристики персонажа
-- [UO.GetMana](API-UO-GetMana) — Характеристики персонажа
-- [UO.GetMapCell](API-UO-GetMapCell) — Постоянное состояние
-- [UO.GetMaxHP](API-UO-GetMaxHP) — Характеристики персонажа
-- [UO.GetMaxLife](API-UO-GetMaxLife) — Характеристики персонажа
-- [UO.GetMaxMana](API-UO-GetMaxMana) — Характеристики персонажа
-- [UO.GetMaxStam](API-UO-GetMaxStam) — Характеристики персонажа
-- [UO.GetMaxStamina](API-UO-GetMaxStamina) — Характеристики персонажа
-- [UO.GetMaxWeight](API-UO-GetMaxWeight) — Характеристики персонажа
-- [UO.GetMenuItems](API-UO-GetMenuItems) — Гампы и меню
-- [UO.GetMenuItemsEx](API-UO-GetMenuItemsEx) — Гампы и меню
-- [UO.GetMobile](API-UO-GetMobile) — Постоянное состояние
-- [UO.GetMobiles](API-UO-GetMobiles) — Постоянное состояние
-- [UO.GetMultiAllParts](API-UO-GetMultiAllParts) — Мир и клиент
-- [UO.GetMultiPartsAtPosition](API-UO-GetMultiPartsAtPosition) — Мир и клиент
-- [UO.GetMultis](API-UO-GetMultis) — Мир и клиент
-- [UO.GetName](API-UO-GetName) — Постоянное состояние
-- [UO.GetNextStepZ](API-UO-GetNextStepZ) — Команды движения
-- [UO.GetNotoriety](API-UO-GetNotoriety) — Репутация и отношения
-- [UO.GetParalisa](API-UO-GetParalisa) — Постоянное состояние
-- [UO.GetParalysed](API-UO-GetParalysed) — Постоянное состояние
-- [UO.GetParalyzed](API-UO-GetParalyzed) — Постоянное состояние
-- [UO.GetParent](API-UO-GetParent) — Постоянное состояние
-- [UO.GetPathArray](API-UO-GetPathArray) — Yoko BASIC
-- [UO.GetPathArray3D](API-UO-GetPathArray3D) — Yoko BASIC
-- [UO.GetPauseScriptOnDisconnectStatus](API-UO-GetPauseScriptOnDisconnectStatus) — Характеристики персонажа
-- [UO.GetPetsCurrent](API-UO-GetPetsCurrent) — Именованные параметры
-- [UO.GetPetsMax](API-UO-GetPetsMax) — Именованные параметры
-- [UO.GetPhysicalResist](API-UO-GetPhysicalResist) — Сопротивления
-- [UO.GetPing](API-UO-GetPing) — Время и ожидание
-- [UO.GetPlayerStatusText](API-UO-GetPlayerStatusText) — Операции экипировки
-- [UO.GetPoisoned](API-UO-GetPoisoned) — Флаги состояния
-- [UO.GetPoisonResist](API-UO-GetPoisonResist) — Сопротивления
-- [UO.GetPrice](API-UO-GetPrice) — Постоянное состояние
-- [UO.GetProfile](API-UO-GetProfile) — Файлы
-- [UO.GetQuantity](API-UO-GetQuantity) — Постоянное состояние
-- [UO.GetQuestArrow](API-UO-GetQuestArrow) — Постоянное состояние
-- [UO.GetRace](API-UO-GetRace) — Идентификация
-- [UO.GetResist](API-UO-GetResist) — Постоянное состояние
-- [UO.GetResistCold](API-UO-GetResistCold) — Сопротивления
-- [UO.GetResistEnergy](API-UO-GetResistEnergy) — Сопротивления
-- [UO.GetResistFire](API-UO-GetResistFire) — Сопротивления
-- [UO.GetResistPhysical](API-UO-GetResistPhysical) — Сопротивления
-- [UO.GetResistPoison](API-UO-GetResistPoison) — Сопротивления
-- [UO.GetRun](API-UO-GetRun) — Постоянное состояние
-- [UO.GetRunMountTimer](API-UO-GetRunMountTimer) — Время и ожидание
-- [UO.GetRunUnMountTimer](API-UO-GetRunUnMountTimer) — Время и ожидание
-- [UO.GetScriptName](API-UO-GetScriptName) — Время и ожидание
-- [UO.GetScriptPath](API-UO-GetScriptPath) — Поиск маршрута
-- [UO.GetScriptsCount](API-UO-GetScriptsCount) — Время и ожидание
-- [UO.GetScriptsList](API-UO-GetScriptsList) — Время и ожидание
-- [UO.GetScriptState](API-UO-GetScriptState) — Время и ожидание
-- [UO.GetSerial](API-UO-GetSerial) — Предметы
-- [UO.GetSex](API-UO-GetSex) — Идентификация
-- [UO.GetShopList](API-UO-GetShopList) — Торговля и продавцы
-- [UO.GetSkillCap](API-UO-GetSkillCap) — Навыки
-- [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue) — Навыки
-- [UO.GetSkillLockState](API-UO-GetSkillLockState) — Навыки
-- [UO.GetSkillValue](API-UO-GetSkillValue) — Навыки
-- [UO.GetStam](API-UO-GetStam) — Характеристики персонажа
-- [UO.GetStamina](API-UO-GetStamina) — Характеристики персонажа
-- [UO.GetStaticArt](API-UO-GetStaticArt) — Тайлы и статика
-- [UO.GetStaticTileAt](API-UO-GetStaticTileAt) — Тайлы и статика
-- [UO.GetStaticTileData](API-UO-GetStaticTileData) — Тайлы и статика
-- [UO.GetStaticTiles](API-UO-GetStaticTiles) — Тайлы и статика
-- [UO.GetStaticTilesArray](API-UO-GetStaticTilesArray) — Yoko BASIC
-- [UO.GetStaticTilesArrayEx](API-UO-GetStaticTilesArrayEx) — Yoko BASIC
-- [UO.GetStatLockState](API-UO-GetStatLockState) — Постоянное состояние
-- [UO.GetStatus](API-UO-GetStatus) — Характеристики персонажа
-- [UO.GetStr](API-UO-GetStr) — Постоянное состояние
-- [UO.GetStrength](API-UO-GetStrength) — Характеристики персонажа
-- [UO.GetSurfaceZ](API-UO-GetSurfaceZ) — Постоянное состояние
-- [UO.GetTileFlags](API-UO-GetTileFlags) — Тайлы и статика
-- [UO.GetTileHeight](API-UO-GetTileHeight) — Тайлы и статика
-- [UO.GetTileLayer](API-UO-GetTileLayer) — Операции экипировки
-- [UO.GetTileName](API-UO-GetTileName) — Тайлы и статика
-- [UO.GetTileXYM](API-UO-GetTileXYM) — Тайлы и статика
-- [UO.GetTitle](API-UO-GetTitle) — Постоянное состояние
-- [UO.GetTooltip](API-UO-GetTooltip) — Постоянное состояние
-- [UO.GetTooltipRec](API-UO-GetTooltipRec) — Постоянное состояние
-- [UO.GetTradeContainer](API-UO-GetTradeContainer) — Торговля и продавцы
-- [UO.GetTradeOpponent](API-UO-GetTradeOpponent) — Торговля и продавцы
-- [UO.GetTradeOpponentName](API-UO-GetTradeOpponentName) — Торговля и продавцы
-- [UO.GetType](API-UO-GetType) — Предметы
-- [UO.GetUserCodepage](API-UO-GetUserCodepage) — Постоянное состояние
-- [UO.GetUserStatic](API-UO-GetUserStatic) — Тайлы и статика
-- [UO.GetUserStatics](API-UO-GetUserStatics) — Тайлы и статика
-- [UO.GetWalkMountTimer](API-UO-GetWalkMountTimer) — Команды движения
-- [UO.GetWalkUnmountTimer](API-UO-GetWalkUnmountTimer) — Команды движения
-- [UO.GetWeaponAbilities](API-UO-GetWeaponAbilities) — Способности оружия
-- [UO.GetWeight](API-UO-GetWeight) — Характеристики персонажа
-- [UO.GetWord](API-UO-GetWord) — Постоянное состояние
-- [UO.GetWordCount](API-UO-GetWordCount) — Предметы
-- [UO.GetWorldCell](API-UO-GetWorldCell) — Мир и клиент
-- [UO.GetWorldItems](API-UO-GetWorldItems) — Мир и клиент
-- [UO.GetWorldNum](API-UO-GetWorldNum) — Именованные параметры
-- [UO.GetWorldTilesArray](API-UO-GetWorldTilesArray) — Yoko BASIC
-- [UO.GetX](API-UO-GetX) — Координаты
-- [UO.GetY](API-UO-GetY) — Координаты
-- [UO.GetYellowBar](API-UO-GetYellowBar) — Координаты
-- [UO.GetZ](API-UO-GetZ) — Координаты
-- [UO.GListClear](API-UO-GListClear) — Списки и глобальные значения
-- [UO.GListGet](API-UO-GListGet) — Списки и глобальные значения
-- [UO.GListPosName](API-UO-GListPosName) — Списки и глобальные значения
-- [UO.GListPosValue](API-UO-GListPosValue) — Списки и глобальные значения
-- [UO.GListSet](API-UO-GListSet) — Списки и глобальные значения
-- [UO.GListSize](API-UO-GListSize) — Списки и глобальные значения
-- [UO.GlobalChatActiveChannel](API-UO-GlobalChatActiveChannel) — Чтение журнала
-- [UO.GlobalChatChannelsList](API-UO-GlobalChatChannelsList) — Чтение журнала
-- [UO.GlobalChatJoinChannel](API-UO-GlobalChatJoinChannel) — Чтение журнала
-- [UO.GlobalChatLeaveChannel](API-UO-GlobalChatLeaveChannel) — Чтение журнала
-- [UO.GlobalChatSendMsg](API-UO-GlobalChatSendMsg) — Чтение журнала
-- [UO.Gold](API-UO-Gold) — Именованные параметры
-- [UO.Grab](API-UO-Grab) — Перемещение предметов
-- [UO.Ground](API-UO-Ground) — Постоянное состояние
-- [UO.GumpAutoCheckBox](API-UO-GumpAutoCheckBox) — Гампы и меню
-- [UO.GumpAutoRadiobutton](API-UO-GumpAutoRadiobutton) — Гампы и меню
-- [UO.GumpAutoTextEntry](API-UO-GumpAutoTextEntry) — Сообщения клиента
-- [UO.GumpExists](API-UO-GumpExists) — Гампы и меню
-- [UO.GumpObject](API-UO-GumpObject) — Гампы и меню
-- [UO.Help](API-UO-Help) — Постоянное состояние
-- [UO.HelpRequest](API-UO-HelpRequest) — Постоянное состояние
-- [UO.Hex2Int](API-UO-Hex2Int) — Постоянное состояние
-- [UO.Hidden](API-UO-Hidden) — Флаги состояния
-- [UO.Hide](API-UO-Hide) — Управление клиентом
-- [UO.HighJournal](API-UO-HighJournal) — Чтение журнала
-- [UO.HP](API-UO-HP) — Характеристики персонажа
-- [UO.HTTP_Body](API-UO-HTTP_Body) — Постоянное состояние
-- [UO.HTTP_Get](API-UO-HTTP_Get) — Постоянное состояние
-- [UO.HTTP_Header](API-UO-HTTP_Header) — Постоянное состояние
-- [UO.HTTP_Post](API-UO-HTTP_Post) — Постоянное состояние
-- [UO.Ignore](API-UO-Ignore) — Фильтры поиска
-- [UO.IgnoreOff](API-UO-IgnoreOff) — Фильтры поиска
-- [UO.IgnoreReset](API-UO-IgnoreReset) — Фильтры поиска
-- [UO.Info](API-UO-Info) — Идентификация
-- [UO.InfoColor](API-UO-InfoColor) — Идентификация
-- [UO.InfoFindList](API-UO-InfoFindList) — Поиск предметов
-- [UO.InfoGump](API-UO-InfoGump) — Гампы и меню
-- [UO.InfoGumps](API-UO-InfoGumps) — Гампы и меню
-- [UO.InfoTile](API-UO-InfoTile) — Тайлы и статика
-- [UO.Inj2EUO](API-UO-Inj2EUO) — Постоянное состояние
-- [UO.InJournal](API-UO-InJournal) — Чтение журнала
-- [UO.InJournalBetweenTimes](API-UO-InJournalBetweenTimes) — Чтение журнала
-- [UO.InParty](API-UO-InParty) — Постоянное состояние
-- [UO.Int](API-UO-Int) — Постоянное состояние
-- [UO.Int2Hex](API-UO-Int2Hex) — Постоянное состояние
-- [UO.Intelligence](API-UO-Intelligence) — Характеристики персонажа
-- [UO.InviteToParty](API-UO-InviteToParty) — Постоянное состояние
-- [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility) — Команды каста
-- [UO.IsAlive](API-UO-IsAlive) — Флаги состояния
-- [UO.IsContainer](API-UO-IsContainer) — Контейнеры
-- [UO.IsDead](API-UO-IsDead) — Флаги состояния
-- [UO.IsFemale](API-UO-IsFemale) — Постоянное состояние
-- [UO.IsFlying](API-UO-IsFlying) — Постоянное состояние
-- [UO.IsFrozen](API-UO-IsFrozen) — Постоянное состояние
-- [UO.IsGump](API-UO-IsGump) — Гампы и меню
-- [UO.IsGumpCanBeClosed](API-UO-IsGumpCanBeClosed) — Гампы и меню
-- [UO.IsHidden](API-UO-IsHidden) — Флаги состояния
-- [UO.IsHouse](API-UO-IsHouse) — Постоянное состояние
-- [UO.IsMineTile](API-UO-IsMineTile) — Тайлы и статика
-- [UO.IsMovable](API-UO-IsMovable) — Постоянное состояние
-- [UO.IsMoving](API-UO-IsMoving) — Именованные параметры
-- [UO.IsNpc](API-UO-IsNpc) — Характеристики персонажа
-- [UO.IsObjectExists](API-UO-IsObjectExists) — Предметы
-- [UO.IsOnline](API-UO-IsOnline) — Именованные параметры
-- [UO.IsParalysed](API-UO-IsParalysed) — Постоянное состояние
-- [UO.IsParalyzed](API-UO-IsParalyzed) — Постоянное состояние
-- [UO.IsPoisoned](API-UO-IsPoisoned) — Флаги состояния
-- [UO.IsRunning](API-UO-IsRunning) — Постоянное состояние
-- [UO.IsTrade](API-UO-IsTrade) — Торговля и продавцы
-- [UO.IsTreeTile](API-UO-IsTreeTile) — Тайлы и статика
-- [UO.IsWaitTargetActive](API-UO-IsWaitTargetActive) — Прицел и цели
-- [UO.IsWarMode](API-UO-IsWarMode) — Бой и способности
-- [UO.IsWaterTile](API-UO-IsWaterTile) — Тайлы и статика
-- [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable) — Мир и клиент
-- [UO.IsYellowHits](API-UO-IsYellowHits) — Постоянное состояние
-- [UO.Journal](API-UO-Journal) — Чтение журнала
-- [UO.JournalColor](API-UO-JournalColor) — Чтение журнала
-- [UO.JournalSerial](API-UO-JournalSerial) — Чтение журнала
-- [UO.JournalTimer](API-UO-JournalTimer) — Чтение журнала
-- [UO.KeyPress](API-UO-KeyPress) — Постоянное состояние
-- [UO.LastAttack](API-UO-LastAttack) — Бой и способности
-- [UO.LastContainer](API-UO-LastContainer) — Контейнеры
-- [UO.LastGump](API-UO-LastGump) — Гампы и меню
-- [UO.LastJournalMessage](API-UO-LastJournalMessage) — Чтение журнала
-- [UO.LastMessage](API-UO-LastMessage) — Чтение журнала
-- [UO.LastObject](API-UO-LastObject) — Предметы
-- [UO.LastStatus](API-UO-LastStatus) — Именованные параметры
-- [UO.LastStatusX](API-UO-LastStatusX) — Характеристики персонажа
-- [UO.LastStatusY](API-UO-LastStatusY) — Характеристики персонажа
-- [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor) — Команды движения
-- [UO.LastTarget](API-UO-LastTarget) — Именованные параметры
-- [UO.LastTargetX](API-UO-LastTargetX) — Координаты
-- [UO.LastTargetY](API-UO-LastTargetY) — Координаты
-- [UO.LastTile](API-UO-LastTile) — Тайлы и статика
-- [UO.Launch](API-UO-Launch) — Постоянное состояние
-- [UO.LClick](API-UO-LClick) — Управление клиентом
-- [UO.LDblClick](API-UO-LDblClick) — Управление клиентом
-- [UO.Life](API-UO-Life) — Характеристики персонажа
-- [UO.Light](API-UO-Light) — Постоянное состояние
-- [UO.LineCount](API-UO-LineCount) — Предметы
-- [UO.LineID](API-UO-LineID) — Постоянное состояние
-- [UO.LineIndex](API-UO-LineIndex) — Постоянное состояние
-- [UO.LineMsgType](API-UO-LineMsgType) — Предметы
-- [UO.LineName](API-UO-LineName) — Постоянное состояние
-- [UO.LineTextColor](API-UO-LineTextColor) — Чтение журнала
-- [UO.LineTextFont](API-UO-LineTextFont) — Чтение журнала
-- [UO.LineTime](API-UO-LineTime) — Время и ожидание
-- [UO.LineType](API-UO-LineType) — Предметы
-- [UO.LoadHotkeys](API-UO-LoadHotkeys) — Файлы
-- [UO.LOSOptions](API-UO-LOSOptions) — Постоянное состояние
-- [UO.LowJournal](API-UO-LowJournal) — Чтение журнала
-- [UO.Luck](API-UO-Luck) — Характеристики персонажа
-- [UO.MakeFakeItem](API-UO-MakeFakeItem) — Предметы
-- [UO.Mana](API-UO-Mana) — Характеристики персонажа
-- [UO.MassMove](API-UO-MassMove) — Команды движения
-- [UO.MassPriceMove](API-UO-MassPriceMove) — Команды движения
-- [UO.MaxHP](API-UO-MaxHP) — Характеристики персонажа
-- [UO.MaxLife](API-UO-MaxLife) — Характеристики персонажа
-- [UO.MaxMana](API-UO-MaxMana) — Характеристики персонажа
-- [UO.MaxStam](API-UO-MaxStam) — Характеристики персонажа
-- [UO.MaxStamina](API-UO-MaxStamina) — Характеристики персонажа
-- [UO.MaxWeight](API-UO-MaxWeight) — Характеристики персонажа
-- [UO.MenuHookPresent](API-UO-MenuHookPresent) — Гампы и меню
-- [UO.MenuPresent](API-UO-MenuPresent) — Гампы и меню
-- [UO.MFGI](API-UO-MFGI) — Постоянное состояние
-- [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed) — Постоянное состояние
-- [UO.Morph](API-UO-Morph) — Постоянное состояние
-- [UO.Mount](API-UO-Mount) — Слои и экипировка
-- [UO.Move](API-UO-Move) — Команды движения
-- [UO.moveBetweenTwoCorners](API-UO-moveBetweenTwoCorners) — Команды движения
-- [UO.MoveBoat](API-UO-MoveBoat) — Команды движения
-- [UO.moveCheckStamina](API-UO-moveCheckStamina) — Настройки движения
-- [UO.moveExitOnDisconnect](API-UO-moveExitOnDisconnect) — Команды движения
-- [UO.moveHeuristicMult](API-UO-moveHeuristicMult) — Команды движения
-- [UO.MoveItem](API-UO-MoveItem) — Команды движения
-- [UO.MoveItems](API-UO-MoveItems) — Команды движения
-- [UO.MoveOff](API-UO-MoveOff) — Команды движения
-- [UO.MoveOn](API-UO-MoveOn) — Команды движения
-- [UO.moveOpenDoor](API-UO-moveOpenDoor) — Настройки движения
-- [UO.MoverStop](API-UO-MoverStop) — Команды движения
-- [UO.moveThroughCorner](API-UO-moveThroughCorner) — Настройки движения
-- [UO.moveThroughNPC](API-UO-moveThroughNPC) — Настройки движения
-- [UO.moveTurnCost](API-UO-moveTurnCost) — Команды движения
-- [UO.MoveXY](API-UO-MoveXY) — Команды движения
-- [UO.MoveXYZ](API-UO-MoveXYZ) — Команды движения
-- [UO.Moving](API-UO-Moving) — Именованные параметры
-- [UO.Msg](API-UO-Msg) — Постоянное состояние
-- [UO.Name](API-UO-Name) — Именованные параметры
-- [UO.NewMoveXY](API-UO-NewMoveXY) — Поиск маршрута
-- [UO.Notoriety](API-UO-Notoriety) — Репутация и отношения
-- [UO.NumGumpButton](API-UO-NumGumpButton) — Гампы и меню
-- [UO.NumGumpCheckBox](API-UO-NumGumpCheckBox) — Гампы и меню
-- [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton) — Гампы и меню
-- [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry) — Сообщения клиента
-- [UO.ObjAtLayer](API-UO-ObjAtLayer) — Операции экипировки
-- [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx) — Операции экипировки
-- [UO.Online](API-UO-Online) — Именованные параметры
-- [UO.OpenContainer](API-UO-OpenContainer) — Контейнеры
-- [UO.OpenDoor](API-UO-OpenDoor) — Постоянное состояние
-- [UO.OpenIDE](API-UO-OpenIDE) — Время и ожидание
-- [UO.Paralysed](API-UO-Paralysed) — Постоянное состояние
-- [UO.Paralyzed](API-UO-Paralyzed) — Постоянное состояние
-- [UO.PartyAcceptInvite](API-UO-PartyAcceptInvite) — Постоянное состояние
-- [UO.PartyCanLootMe](API-UO-PartyCanLootMe) — Постоянное состояние
-- [UO.PartyDeclineInvite](API-UO-PartyDeclineInvite) — Постоянное состояние
-- [UO.PartyLeave](API-UO-PartyLeave) — Постоянное состояние
-- [UO.PartyMembersList](API-UO-PartyMembersList) — Списки и глобальные значения
-- [UO.PartyPrivateMessageTo](API-UO-PartyPrivateMessageTo) — Чтение журнала
-- [UO.PartySay](API-UO-PartySay) — Речь в игровом мире
-- [UO.PauseResumeScript](API-UO-PauseResumeScript) — Время и ожидание
-- [UO.PetsCurrent](API-UO-PetsCurrent) — Именованные параметры
-- [UO.PetsMax](API-UO-PetsMax) — Именованные параметры
-- [UO.PhysicalResist](API-UO-PhysicalResist) — Сопротивления
-- [UO.Picking](API-UO-Picking) — Постоянное состояние
-- [UO.PlayWav](API-UO-PlayWav) — Постоянное состояние
-- [UO.PMove](API-UO-PMove) — Команды движения
-- [UO.Poison](API-UO-Poison) — Флаги состояния
-- [UO.Poisoned](API-UO-Poisoned) — Флаги состояния
-- [UO.PoisonResist](API-UO-PoisonResist) — Сопротивления
-- [UO.PredictedDirection](API-UO-PredictedDirection) — Команды движения
-- [UO.PredictedX](API-UO-PredictedX) — Постоянное состояние
-- [UO.PredictedY](API-UO-PredictedY) — Постоянное состояние
-- [UO.PredictedZ](API-UO-PredictedZ) — Постоянное состояние
-- [UO.Press](API-UO-Press) — Постоянное состояние
-- [UO.Print](API-UO-Print) — Чтение журнала
-- [UO.PrivateGetTile](API-UO-PrivateGetTile) — Тайлы и статика
-- [UO.ProfileName](API-UO-ProfileName) — Файлы
-- [UO.ProfileShardName](API-UO-ProfileShardName) — Файлы
-- [UO.ProxyIP](API-UO-ProxyIP) — Постоянное состояние
-- [UO.ProxyPort](API-UO-ProxyPort) — Постоянное состояние
-- [UO.QuestRequest](API-UO-QuestRequest) — Постоянное состояние
-- [UO.Race](API-UO-Race) — Идентификация
-- [UO.Random](API-UO-Random) — Постоянное состояние
-- [UO.RClick](API-UO-RClick) — Управление клиентом
-- [UO.RDblClick](API-UO-RDblClick) — Управление клиентом
-- [UO.ReadStaticsXY](API-UO-ReadStaticsXY) — Тайлы и статика
-- [UO.Recall](API-UO-Recall) — Время и ожидание
-- [UO.ReceiveObjectName](API-UO-ReceiveObjectName) — Предметы
-- [UO.RemoveEarrings](API-UO-RemoveEarrings) — Команды движения
-- [UO.RemoveFigure](API-UO-RemoveFigure) — Команды движения
-- [UO.RemoveFromParty](API-UO-RemoveFromParty) — Команды движения
-- [UO.RemoveHat](API-UO-RemoveHat) — Команды движения
-- [UO.RemoveNeckless](API-UO-RemoveNeckless) — Команды движения
-- [UO.RemoveRing](API-UO-RemoveRing) — Команды движения
-- [UO.RemoveUserStatic](API-UO-RemoveUserStatic) — Команды движения
-- [UO.Rename](API-UO-Rename) — Постоянное состояние
-- [UO.RenameMobile](API-UO-RenameMobile) — Постоянное состояние
-- [UO.ReqProfile](API-UO-ReqProfile) — Файлы
-- [UO.RequestContextMenu](API-UO-RequestContextMenu) — Сообщения клиента
-- [UO.RequestStats](API-UO-RequestStats) — Постоянное состояние
-- [UO.ReqVirtuesGump](API-UO-ReqVirtuesGump) — Гампы и меню
-- [UO.Resend](API-UO-Resend) — Постоянное состояние
-- [UO.ResetProfile](API-UO-ResetProfile) — Файлы
-- [UO.ResistCold](API-UO-ResistCold) — Сопротивления
-- [UO.ResistEnergy](API-UO-ResistEnergy) — Сопротивления
-- [UO.ResistFire](API-UO-ResistFire) — Сопротивления
-- [UO.ResistPhysical](API-UO-ResistPhysical) — Сопротивления
-- [UO.ResistPoison](API-UO-ResistPoison) — Сопротивления
-- [UO.Salute](API-UO-Salute) — Постоянное состояние
-- [UO.SaveConfig](API-UO-SaveConfig) — Файлы
-- [UO.SaveHotkeys](API-UO-SaveHotkeys) — Файлы
-- [UO.Say](API-UO-Say) — Речь в игровом мире
-- [UO.SayU](API-UO-SayU) — Чтение журнала
-- [UO.ScanInt](API-UO-ScanInt) — Постоянное состояние
-- [UO.SelectGump](API-UO-SelectGump) — Гампы и меню
-- [UO.SelectIgnoreList](API-UO-SelectIgnoreList) — Фильтры поиска
-- [UO.Self](API-UO-Self) — Именованные параметры
-- [UO.Sell](API-UO-Sell) — Слои и экипировка
-- [UO.SendGumpSelect](API-UO-SendGumpSelect) — Гампы и меню
-- [UO.SendShopReply](API-UO-SendShopReply) — Торговля и продавцы
-- [UO.ServerPrint](API-UO-ServerPrint) — Чтение журнала
-- [UO.Set](API-UO-Set) — Постоянное состояние
-- [UO.SetARExtParams](API-UO-SetARExtParams) — Постоянное состояние
-- [UO.SetArm](API-UO-SetArm) — Постоянное состояние
-- [UO.SetARStatus](API-UO-SetARStatus) — Характеристики персонажа
-- [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay) — Постоянное состояние
-- [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay) — Постоянное состояние
-- [UO.SetBadLocation](API-UO-SetBadLocation) — Постоянное состояние
-- [UO.SetBadObject](API-UO-SetBadObject) — Предметы
-- [UO.SetCatchBag](API-UO-SetCatchBag) — Постоянное состояние
-- [UO.SetContextMenuHook](API-UO-SetContextMenuHook) — Сообщения клиента
-- [UO.SetDefault](API-UO-SetDefault) — Постоянное состояние
-- [UO.SetDress](API-UO-SetDress) — Операции экипировки
-- [UO.SetDressSpeed](API-UO-SetDressSpeed) — Операции экипировки
-- [UO.SetEasyUO](API-UO-SetEasyUO) — Постоянное состояние
-- [UO.SetEvent](API-UO-SetEvent) — Постоянное состояние
-- [UO.SetEventProc](API-UO-SetEventProc) — Постоянное состояние
-- [UO.SetGlobal](API-UO-SetGlobal) — Списки и глобальные значения
-- [UO.SetGump](API-UO-SetGump) — Гампы и меню
-- [UO.SetJournalLine](API-UO-SetJournalLine) — Чтение журнала
-- [UO.SetMulPath](API-UO-SetMulPath) — Поиск маршрута
-- [UO.SetPauseScriptOnDisconnectStatus](API-UO-SetPauseScriptOnDisconnectStatus) — Характеристики персонажа
-- [UO.SetRec](API-UO-SetRec) — Постоянное состояние
-- [UO.SetReceivingContainer](API-UO-SetReceivingContainer) — Контейнеры
-- [UO.SetRunMountTimer](API-UO-SetRunMountTimer) — Время и ожидание
-- [UO.SetRunUnmountTimer](API-UO-SetRunUnmountTimer) — Время и ожидание
-- [UO.SetScriptName](API-UO-SetScriptName) — Время и ожидание
-- [UO.SetSeason](API-UO-SetSeason) — Постоянное состояние
-- [UO.SetShowZ](API-UO-SetShowZ) — Постоянное состояние
-- [UO.SetSilentMode](API-UO-SetSilentMode) — Постоянное состояние
-- [UO.SetSkillLockState](API-UO-SetSkillLockState) — Навыки
-- [UO.SetStatLockState](API-UO-SetStatLockState) — Постоянное состояние
-- [UO.SetStatState](API-UO-SetStatState) — Постоянное состояние
-- [UO.SetWalkMountTimer](API-UO-SetWalkMountTimer) — Настройки движения
-- [UO.SetWalkUnmountTimer](API-UO-SetWalkUnmountTimer) — Настройки движения
-- [UO.SetWarMode](API-UO-SetWarMode) — Бой и способности
-- [UO.Sex](API-UO-Sex) — Идентификация
-- [UO.ShardName](API-UO-ShardName) — Постоянное состояние
-- [UO.ShardPath](API-UO-ShardPath) — Поиск маршрута
-- [UO.Shop](API-UO-Shop) — Торговля и продавцы
-- [UO.ShowJournal](API-UO-ShowJournal) — Чтение журнала
-- [UO.ShutdownWindows](API-UO-ShutdownWindows) — Постоянное состояние
-- [UO.SkillLockState](API-UO-SkillLockState) — Навыки
-- [UO.SkillVal](API-UO-SkillVal) — Навыки
-- [UO.Snap](API-UO-Snap) — Постоянное состояние
-- [UO.Snoop](API-UO-Snoop) — Постоянное состояние
-- [UO.Sound](API-UO-Sound) — Постоянное состояние
-- [UO.Specmove](API-UO-Specmove) — Команды движения
-- [UO.Stam](API-UO-Stam) — Характеристики персонажа
-- [UO.Stamina](API-UO-Stamina) — Характеристики персонажа
-- [UO.StartScript](API-UO-StartScript) — Время и ожидание
-- [UO.StealthCnt](API-UO-StealthCnt) — Постоянное состояние
-- [UO.StealthInfo](API-UO-StealthInfo) — Постоянное состояние
-- [UO.StealthPath](API-UO-StealthPath) — Поиск маршрута
-- [UO.StealthProfilePath](API-UO-StealthProfilePath) — Поиск маршрута
-- [UO.Step](API-UO-Step) — Команды движения
-- [UO.StepQ](API-UO-StepQ) — Команды движения
-- [UO.StopAllScripts](API-UO-StopAllScripts) — Время и ожидание
-- [UO.StopBoat](API-UO-StopBoat) — Команды движения
-- [UO.StopScript](API-UO-StopScript) — Время и ожидание
-- [UO.Str](API-UO-Str) — Постоянное состояние
-- [UO.Strength](API-UO-Strength) — Характеристики персонажа
-- [UO.SubExists](API-UO-SubExists) — Время и ожидание
-- [UO.Target](API-UO-Target) — Прицел и цели
-- [UO.TargetByResource](API-UO-TargetByResource) — Прицел и цели
-- [UO.TargetID](API-UO-TargetID) — Прицел и цели
-- [UO.Targeting](API-UO-Targeting) — Прицел и цели
-- [UO.TargetPresent](API-UO-TargetPresent) — Прицел и цели
-- [UO.TargetToObject](API-UO-TargetToObject) — Прицел и цели
-- [UO.TargetToTile](API-UO-TargetToTile) — Прицел и цели
-- [UO.TargetToXYZ](API-UO-TargetToXYZ) — Прицел и цели
-- [UO.Terminate](API-UO-Terminate) — Время и ожидание
-- [UO.TextClear](API-UO-TextClear) — Сообщения клиента
-- [UO.TextClose](API-UO-TextClose) — Сообщения клиента
-- [UO.TextOpen](API-UO-TextOpen) — Сообщения клиента
-- [UO.TextPrint](API-UO-TextPrint) — Чтение журнала
-- [UO.TicksAnim](API-UO-TicksAnim) — Постоянное состояние
-- [UO.TicksDead](API-UO-TicksDead) — Флаги состояния
-- [UO.TicksSkill](API-UO-TicksSkill) — Навыки
-- [UO.TicksSpell](API-UO-TicksSpell) — Команды каста
-- [UO.TicksTarget](API-UO-TicksTarget) — Прицел и цели
-- [UO.TicksUse](API-UO-TicksUse) — Постоянное состояние
-- [UO.Time](API-UO-Time) — Время и ожидание
-- [UO.Timer](API-UO-Timer) — Время и ожидание
-- [UO.ToggleFly](API-UO-ToggleFly) — Постоянное состояние
-- [UO.Track](API-UO-Track) — Поиск маршрута
-- [UO.TradeCheck](API-UO-TradeCheck) — Торговля и продавцы
-- [UO.TradeContainer](API-UO-TradeContainer) — Торговля и продавцы
-- [UO.TradeCount](API-UO-TradeCount) — Торговля и продавцы
-- [UO.TradeName](API-UO-TradeName) — Торговля и продавцы
-- [UO.TradeOpponent](API-UO-TradeOpponent) — Торговля и продавцы
-- [UO.Undress](API-UO-Undress) — Операции экипировки
-- [UO.Unequip](API-UO-Unequip) — Операции экипировки
-- [UO.UnequipItems](API-UO-UnequipItems) — Операции экипировки
-- [UO.UnsetArm](API-UO-UnsetArm) — Постоянное состояние
-- [UO.UnsetCatchBag](API-UO-UnsetCatchBag) — Постоянное состояние
-- [UO.UnsetDress](API-UO-UnsetDress) — Операции экипировки
-- [UO.UnsetReceivingContainer](API-UO-UnsetReceivingContainer) — Контейнеры
-- [UO.UOAMessage](API-UO-UOAMessage) — Чтение журнала
-- [UO.UOSay](API-UO-UOSay) — Речь в игровом мире
-- [UO.UOSayColor](API-UO-UOSayColor) — Чтение журнала
-- [UO.UpdateFigure](API-UO-UpdateFigure) — Время и ожидание
-- [UO.UpdateObject](API-UO-UpdateObject) — Управление скриптом
-- [UO.UseAbility](API-UO-UseAbility) — Способности оружия
-- [UO.UseFromGround](API-UO-UseFromGround) — Постоянное состояние
-- [UO.UseItemOnMobile](API-UO-UseItemOnMobile) — Использование предметов
-- [UO.UseObject](API-UO-UseObject) — Использование предметов
-- [UO.UseOtherPaperdollScroll](API-UO-UseOtherPaperdollScroll) — Постоянное состояние
-- [UO.UsePrimaryAbility](API-UO-UsePrimaryAbility) — Способности оружия
-- [UO.UseProxy](API-UO-UseProxy) — Постоянное состояние
-- [UO.UseRec](API-UO-UseRec) — Постоянное состояние
-- [UO.UserObject](API-UO-UserObject) — Сохранённые объекты
-- [UO.UserStaticExists](API-UO-UserStaticExists) — Тайлы и статика
-- [UO.UseSecondaryAbility](API-UO-UseSecondaryAbility) — Способности оружия
-- [UO.UseSelfPaperdollScroll](API-UO-UseSelfPaperdollScroll) — Постоянное состояние
-- [UO.UseSkill](API-UO-UseSkill) — Навыки
-- [UO.UseType](API-UO-UseType) — Использование предметов
-- [UO.UseVirtue](API-UO-UseVirtue) — Постоянное состояние
-- [UO.UseWorldObject](API-UO-UseWorldObject) — Мир и клиент
-- [UO.VendorMenu](API-UO-VendorMenu) — Торговля и продавцы
-- [UO.Version](API-UO-Version) — Постоянное состояние
-- [UO.Wait](API-UO-Wait) — Время и ожидание
-- [UO.WaitForClientTargetResponse](API-UO-WaitForClientTargetResponse) — Прицел и цели
-- [UO.WaitForTarget](API-UO-WaitForTarget) — Прицел и цели
-- [UO.WaitGump](API-UO-WaitGump) — Гампы и меню
-- [UO.WaitGumpCheck](API-UO-WaitGumpCheck) — Гампы и меню
-- [UO.WaitGumpEntry](API-UO-WaitGumpEntry) — Гампы и меню
-- [UO.Waiting](API-UO-Waiting) — Время и ожидание
-- [UO.WaitingForJournalText](API-UO-WaitingForJournalText) — Чтение журнала
-- [UO.WaitingForMenu](API-UO-WaitingForMenu) — Гампы и меню
-- [UO.WaitingMenu](API-UO-WaitingMenu) — Гампы и меню
-- [UO.WaitJournalLine](API-UO-WaitJournalLine) — Чтение журнала
-- [UO.WaitJournalLineSystem](API-UO-WaitJournalLineSystem) — Чтение журнала
-- [UO.WaitMenu](API-UO-WaitMenu) — Гампы и меню
-- [UO.WaitTarget](API-UO-WaitTarget) — Прицел и цели
-- [UO.WaitTargetGround](API-UO-WaitTargetGround) — Прицел и цели
-- [UO.WaitTargetLast](API-UO-WaitTargetLast) — Прицел и цели
-- [UO.WaitTargetObject](API-UO-WaitTargetObject) — Прицел и цели
-- [UO.WaitTargetObjectType](API-UO-WaitTargetObjectType) — Прицел и цели
-- [UO.WaitTargetSelf](API-UO-WaitTargetSelf) — Прицел и цели
-- [UO.WaitTargetTile](API-UO-WaitTargetTile) — Прицел и цели
-- [UO.WaitTargetType](API-UO-WaitTargetType) — Прицел и цели
-- [UO.WaitTargetXYZ](API-UO-WaitTargetXYZ) — Координаты
-- [UO.WaitTextEntry](API-UO-WaitTextEntry) — Сообщения клиента
-- [UO.WarMode](API-UO-WarMode) — Бой и способности
-- [UO.WarTargetID](API-UO-WarTargetID) — Бой и способности
-- [UO.WearItem](API-UO-WearItem) — Операции экипировки
-- [UO.Weight](API-UO-Weight) — Характеристики персонажа
-- [UO.WorldNum](API-UO-WorldNum) — Именованные параметры
-- [UO.X](API-UO-X) — Именованные параметры
-- [UO.Y](API-UO-Y) — Именованные параметры
-- [UO.Z](API-UO-Z) — Именованные параметры
-- [val](API-val) — Постоянное состояние
-- [Waist](API-Waist) — Слои и экипировка
-- [wait](API-wait) — Время и ожидание
-- [Weight](API-Weight) — Характеристики персонажа
-- [west](API-west) — Именованные параметры
-- [WorldNum](API-WorldNum) — Именованные параметры
-- [X](API-X) — Именованные параметры
-- [Y](API-Y) — Именованные параметры
-- [Z](API-Z) — Именованные параметры
+- [above](API-above)
+- [Abs](API-Abs)
+- [Alive](API-Alive)
+- [all](API-all)
+- [Armor](API-Armor)
+- [Arms](API-Arms)
+- [ArrayContains](API-ArrayContains)
+- [ASC](API-ASC)
+- [Atn](API-Atn)
+- [backpack](API-backpack)
+- [BackpackLayer](API-BackpackLayer)
+- [Bank](API-Bank)
+- [BasicMod](API-BasicMod)
+- [BasicXor](API-BasicXor)
+- [Beard](API-Beard)
+- [below](API-below)
+- [Bpack](API-Bpack)
+- [Brace](API-Brace)
+- [Bracelet](API-Bracelet)
+- [CBool](API-CBool)
+- [CDbl](API-CDbl)
+- [CharacterTitle](API-CharacterTitle)
+- [CharName](API-CharName)
+- [CharTitle](API-CharTitle)
+- [Chr](API-Chr)
+- [CInt](API-CInt)
+- [CLng](API-CLng)
+- [Cloak](API-Cloak)
+- [ColdResist](API-ColdResist)
+- [Connected](API-Connected)
+- [contains](API-contains)
+- [Cos](API-Cos)
+- [CSng](API-CSng)
+- [CStr](API-CStr)
+- [Dead](API-Dead)
+- [Dex](API-Dex)
+- [Dexterity](API-Dexterity)
+- [Dir](API-Dir)
+- [Direction](API-Direction)
+- [Ear](API-Ear)
+- [Earrings](API-Earrings)
+- [east](API-east)
+- [EnergyResist](API-EnergyResist)
+- [Exp](API-Exp)
+- [Face](API-Face)
+- [false](API-false)
+- [far](API-far)
+- [File](API-File)
+- [finditem](API-finditem)
+- [FireResist](API-FireResist)
+- [Fix](API-Fix)
+- [Flying](API-Flying)
+- [Followers](API-Followers)
+- [FollowersMax](API-FollowersMax)
+- [Frozen](API-Frozen)
+- [GetAbilityID](API-GetAbilityID)
+- [GetAbilityName](API-GetAbilityName)
+- [GetActiveAbility](API-GetActiveAbility)
+- [GetAlive](API-GetAlive)
+- [GetAltName](API-GetAltName)
+- [GetArmor](API-GetArmor)
+- [GetArrayLength](API-GetArrayLength)
+- [GetARStatus](API-GetARStatus)
+- [GetAutoBuyDelay](API-GetAutoBuyDelay)
+- [GetAutoSellDelay](API-GetAutoSellDelay)
+- [GetBuffBarInfo](API-GetBuffBarInfo)
+- [GetCharsListForShard](API-GetCharsListForShard)
+- [GetCliloc](API-GetCliloc)
+- [GetClilocByID](API-GetClilocByID)
+- [GetColdResist](API-GetColdResist)
+- [GetColor](API-GetColor)
+- [GetContent](API-GetContent)
+- [GetContextMenu](API-GetContextMenu)
+- [GetDead](API-GetDead)
+- [GetDex](API-GetDex)
+- [GetDexterity](API-GetDexterity)
+- [GetDir](API-GetDir)
+- [GetDirection](API-GetDirection)
+- [GetDistance](API-GetDistance)
+- [GetEasyUO](API-GetEasyUO)
+- [GetEnergyResist](API-GetEnergyResist)
+- [GetEquipment](API-GetEquipment)
+- [GetFindedList](API-GetFindedList)
+- [GetFireResist](API-GetFireResist)
+- [GetFlags](API-GetFlags)
+- [GetFlying](API-GetFlying)
+- [GetFollowers](API-GetFollowers)
+- [GetFollowersMax](API-GetFollowersMax)
+- [GetFoundedText](API-GetFoundedText)
+- [GetFoundedTextColor](API-GetFoundedTextColor)
+- [GetFoundedTextID](API-GetFoundedTextID)
+- [GetFoundedTextIndex](API-GetFoundedTextIndex)
+- [GetFoundedTextSerial](API-GetFoundedTextSerial)
+- [GetFoundedTextTimer](API-GetFoundedTextTimer)
+- [GetFoundItems](API-GetFoundItems)
+- [GetFrozen](API-GetFrozen)
+- [GetGlobal](API-GetGlobal)
+- [GetGold](API-GetGold)
+- [GetGraphic](API-GetGraphic)
+- [GetGump](API-GetGump)
+- [GetGumpButtonsDescription](API-GetGumpButtonsDescription)
+- [GetGumpCount](API-GetGumpCount)
+- [GetGumpFullLines](API-GetGumpFullLines)
+- [GetGumpID](API-GetGumpID)
+- [GetGumpInfo](API-GetGumpInfo)
+- [GetGumpsCount](API-GetGumpsCount)
+- [GetGumpSerial](API-GetGumpSerial)
+- [GetGumpShortLines](API-GetGumpShortLines)
+- [GetGumpTextLines](API-GetGumpTextLines)
+- [GetHidden](API-GetHidden)
+- [GetHP](API-GetHP)
+- [GetIgnoreList](API-GetIgnoreList)
+- [GetInfo](API-GetInfo)
+- [GetInt](API-GetInt)
+- [GetIntelligence](API-GetIntelligence)
+- [GetJournal](API-GetJournal)
+- [GetJournalColor](API-GetJournalColor)
+- [GetJournalSerial](API-GetJournalSerial)
+- [GetLandscapeTile](API-GetLandscapeTile)
+- [GetLandTileAt](API-GetLandTileAt)
+- [GetLandTileData](API-GetLandTileData)
+- [GetLandTilesArray](API-GetLandTilesArray)
+- [GetLandTilesArrayEx](API-GetLandTilesArrayEx)
+- [GetLastMenuItems](API-GetLastMenuItems)
+- [GetLayer](API-GetLayer)
+- [GetLayerCount](API-GetLayerCount)
+- [GetLife](API-GetLife)
+- [GetLocked](API-GetLocked)
+- [GetLuck](API-GetLuck)
+- [GetMana](API-GetMana)
+- [GetMapCell](API-GetMapCell)
+- [GetMaxHP](API-GetMaxHP)
+- [GetMaxLife](API-GetMaxLife)
+- [GetMaxMana](API-GetMaxMana)
+- [GetMaxStam](API-GetMaxStam)
+- [GetMaxStamina](API-GetMaxStamina)
+- [GetMaxWeight](API-GetMaxWeight)
+- [GetMenuItems](API-GetMenuItems)
+- [GetMenuItemsEx](API-GetMenuItemsEx)
+- [GetMobile](API-GetMobile)
+- [GetMobiles](API-GetMobiles)
+- [GetMultiAllParts](API-GetMultiAllParts)
+- [GetMultiPartsAtPosition](API-GetMultiPartsAtPosition)
+- [GetMultis](API-GetMultis)
+- [GetName](API-GetName)
+- [GetNextStepZ](API-GetNextStepZ)
+- [GetNotoriety](API-GetNotoriety)
+- [GetParalisa](API-GetParalisa)
+- [GetParalysed](API-GetParalysed)
+- [GetParalyzed](API-GetParalyzed)
+- [GetParent](API-GetParent)
+- [GetPathArray](API-GetPathArray)
+- [GetPathArray3D](API-GetPathArray3D)
+- [GetPauseScriptOnDisconnectStatus](API-GetPauseScriptOnDisconnectStatus)
+- [GetPetsCurrent](API-GetPetsCurrent)
+- [GetPetsMax](API-GetPetsMax)
+- [GetPhysicalResist](API-GetPhysicalResist)
+- [GetPing](API-GetPing)
+- [GetPlayerStatusText](API-GetPlayerStatusText)
+- [GetPoisoned](API-GetPoisoned)
+- [GetPoisonResist](API-GetPoisonResist)
+- [GetPrice](API-GetPrice)
+- [GetProfile](API-GetProfile)
+- [GetQuantity](API-GetQuantity)
+- [GetQuestArrow](API-GetQuestArrow)
+- [GetRace](API-GetRace)
+- [GetResist](API-GetResist)
+- [GetResistCold](API-GetResistCold)
+- [GetResistEnergy](API-GetResistEnergy)
+- [GetResistFire](API-GetResistFire)
+- [GetResistPhysical](API-GetResistPhysical)
+- [GetResistPoison](API-GetResistPoison)
+- [GetRun](API-GetRun)
+- [GetRunMountTimer](API-GetRunMountTimer)
+- [GetRunUnMountTimer](API-GetRunUnMountTimer)
+- [GetScriptName](API-GetScriptName)
+- [GetScriptPath](API-GetScriptPath)
+- [GetScriptsCount](API-GetScriptsCount)
+- [GetScriptsList](API-GetScriptsList)
+- [GetScriptState](API-GetScriptState)
+- [GetSerial](API-GetSerial)
+- [GetSex](API-GetSex)
+- [GetShopList](API-GetShopList)
+- [GetSkillCap](API-GetSkillCap)
+- [GetSkillCurrentValue](API-GetSkillCurrentValue)
+- [GetSkillLockState](API-GetSkillLockState)
+- [GetSkillValue](API-GetSkillValue)
+- [GetStam](API-GetStam)
+- [GetStamina](API-GetStamina)
+- [GetStaticArt](API-GetStaticArt)
+- [GetStaticTileAt](API-GetStaticTileAt)
+- [GetStaticTileData](API-GetStaticTileData)
+- [GetStaticTiles](API-GetStaticTiles)
+- [GetStaticTilesArray](API-GetStaticTilesArray)
+- [GetStaticTilesArrayEx](API-GetStaticTilesArrayEx)
+- [GetStatLockState](API-GetStatLockState)
+- [GetStatus](API-GetStatus)
+- [GetStr](API-GetStr)
+- [GetStrength](API-GetStrength)
+- [GetSurfaceZ](API-GetSurfaceZ)
+- [GetTileFlags](API-GetTileFlags)
+- [GetTileHeight](API-GetTileHeight)
+- [GetTileLayer](API-GetTileLayer)
+- [GetTileName](API-GetTileName)
+- [GetTileXYM](API-GetTileXYM)
+- [GetTitle](API-GetTitle)
+- [GetTooltip](API-GetTooltip)
+- [GetTooltipRec](API-GetTooltipRec)
+- [GetTradeContainer](API-GetTradeContainer)
+- [GetTradeOpponent](API-GetTradeOpponent)
+- [GetTradeOpponentName](API-GetTradeOpponentName)
+- [GetType](API-GetType)
+- [GetUserCodepage](API-GetUserCodepage)
+- [GetUserStatic](API-GetUserStatic)
+- [GetUserStatics](API-GetUserStatics)
+- [GetWalkMountTimer](API-GetWalkMountTimer)
+- [GetWalkUnmountTimer](API-GetWalkUnmountTimer)
+- [GetWeaponAbilities](API-GetWeaponAbilities)
+- [GetWeight](API-GetWeight)
+- [GetWord](API-GetWord)
+- [GetWordCount](API-GetWordCount)
+- [GetWorldCell](API-GetWorldCell)
+- [GetWorldItems](API-GetWorldItems)
+- [GetWorldNum](API-GetWorldNum)
+- [GetWorldTilesArray](API-GetWorldTilesArray)
+- [GetX](API-GetX)
+- [GetY](API-GetY)
+- [GetYellowBar](API-GetYellowBar)
+- [GetZ](API-GetZ)
+- [Gloves](API-Gloves)
+- [Gold](API-Gold)
+- [ground](API-ground)
+- [Hair](API-Hair)
+- [Hat](API-Hat)
+- [Helmet](API-Helmet)
+- [Hex](API-Hex)
+- [Hidden](API-Hidden)
+- [HP](API-HP)
+- [human](API-human)
+- [InStr](API-InStr)
+- [InStrRev](API-InStrRev)
+- [Int](API-Int)
+- [Intelligence](API-Intelligence)
+- [Invalid](API-Invalid)
+- [IsAlive](API-IsAlive)
+- [IsDead](API-IsDead)
+- [IsFlying](API-IsFlying)
+- [IsFrozen](API-IsFrozen)
+- [IsHidden](API-IsHidden)
+- [IsMoving](API-IsMoving)
+- [IsNumeric](API-IsNumeric)
+- [IsOnline](API-IsOnline)
+- [IsParalysed](API-IsParalysed)
+- [IsParalyzed](API-IsParalyzed)
+- [IsPoisoned](API-IsPoisoned)
+- [lastattack](API-lastattack)
+- [lastcorpse](API-lastcorpse)
+- [laststatus](API-laststatus)
+- [lasttarget](API-lasttarget)
+- [LCase](API-LCase)
+- [left](API-left)
+- [LeftHand](API-LeftHand)
+- [Legs](API-Legs)
+- [len](API-len)
+- [Lhand](API-Lhand)
+- [Life](API-Life)
+- [Log](API-Log)
+- [LTrim](API-LTrim)
+- [Luck](API-Luck)
+- [Mana](API-Mana)
+- [MaxHP](API-MaxHP)
+- [MaxLife](API-MaxLife)
+- [MaxMana](API-MaxMana)
+- [MaxStam](API-MaxStam)
+- [MaxStamina](API-MaxStamina)
+- [MaxWeight](API-MaxWeight)
+- [medium](API-medium)
+- [MemoryStream](API-MemoryStream)
+- [message](API-message)
+- [messagebox](API-messagebox)
+- [mid](API-mid)
+- [mob](API-mob)
+- [Mount](API-Mount)
+- [Moving](API-Moving)
+- [my](API-my)
+- [Name](API-Name)
+- [near](API-near)
+- [Neck](API-Neck)
+- [Necklace](API-Necklace)
+- [north](API-north)
+- [Notoriety](API-Notoriety)
+- [Now](API-Now)
+- [npc](API-npc)
+- [NRstk](API-NRstk)
+- [OneHanded](API-OneHanded)
+- [Online](API-Online)
+- [Pants](API-Pants)
+- [Paralysed](API-Paralysed)
+- [Paralyzed](API-Paralyzed)
+- [PetsCurrent](API-PetsCurrent)
+- [PetsMax](API-PetsMax)
+- [PhysicalResist](API-PhysicalResist)
+- [Poisoned](API-Poisoned)
+- [PoisonResist](API-PoisonResist)
+- [Race](API-Race)
+- [remain](API-remain)
+- [Replace](API-Replace)
+- [ResistCold](API-ResistCold)
+- [ResistEnergy](API-ResistEnergy)
+- [ResistFire](API-ResistFire)
+- [ResistPhysical](API-ResistPhysical)
+- [ResistPoison](API-ResistPoison)
+- [RGB](API-RGB)
+- [Rhand](API-Rhand)
+- [right](API-right)
+- [RightHand](API-RightHand)
+- [Ring](API-Ring)
+- [Rnd](API-Rnd)
+- [Robe](API-Robe)
+- [Round](API-Round)
+- [Rstk](API-Rstk)
+- [RTrim](API-RTrim)
+- [self](API-self)
+- [Sell](API-Sell)
+- [Sex](API-Sex)
+- [Sgn](API-Sgn)
+- [Shirt](API-Shirt)
+- [Shoes](API-Shoes)
+- [ShopBuy](API-ShopBuy)
+- [ShopBuyRestock](API-ShopBuyRestock)
+- [ShopSell](API-ShopSell)
+- [Sin](API-Sin)
+- [Skirt](API-Skirt)
+- [sleep](API-sleep)
+- [south](API-south)
+- [Space](API-Space)
+- [Sqr](API-Sqr)
+- [Stam](API-Stam)
+- [Stamina](API-Stamina)
+- [Str](API-Str)
+- [StrComp](API-StrComp)
+- [Strength](API-Strength)
+- [String](API-String)
+- [Talisman](API-Talisman)
+- [Tan](API-Tan)
+- [Timer](API-Timer)
+- [Torso](API-Torso)
+- [Trim](API-Trim)
+- [true](API-true)
+- [Tunic](API-Tunic)
+- [TwoHanded](API-TwoHanded)
+- [UCase](API-UCase)
+- [UO.ActivateHandle](API-UO-ActivateHandle)
+- [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore)
+- [UO.AddDir](API-UO-AddDir)
+- [UO.AddFigure](API-UO-AddFigure)
+- [UO.AddFindList](API-UO-AddFindList)
+- [UO.AddGate](API-UO-AddGate)
+- [UO.AddGumpIgnoreByID](API-UO-AddGumpIgnoreByID)
+- [UO.AddGumpIgnoreBySerial](API-UO-AddGumpIgnoreBySerial)
+- [UO.AddIgnoreList](API-UO-AddIgnoreList)
+- [UO.AddJournalIgnore](API-UO-AddJournalIgnore)
+- [UO.AddObject](API-UO-AddObject)
+- [UO.AddRecall](API-UO-AddRecall)
+- [UO.AddStep](API-UO-AddStep)
+- [UO.AddToJournal](API-UO-AddToJournal)
+- [UO.AddToSystemJournal](API-UO-AddToSystemJournal)
+- [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx)
+- [UO.AddType](API-UO-AddType)
+- [UO.AddUserStatic](API-UO-AddUserStatic)
+- [UO.Alarm](API-UO-Alarm)
+- [UO.Alive](API-UO-Alive)
+- [UO.AllPrice](API-UO-AllPrice)
+- [UO.AlwaysRun](API-UO-AlwaysRun)
+- [UO.ApiNameExists](API-UO-ApiNameExists)
+- [UO.ApiParameterExists](API-UO-ApiParameterExists)
+- [UO.ApiSignatureExists](API-UO-ApiSignatureExists)
+- [UO.Arm](API-UO-Arm)
+- [UO.Armor](API-UO-Armor)
+- [UO.Attack](API-UO-Attack)
+- [UO.AttackNearest](API-UO-AttackNearest)
+- [UO.AutoBuy](API-UO-AutoBuy)
+- [UO.AutoBuyEx](API-UO-AutoBuyEx)
+- [UO.AutoMenu](API-UO-AutoMenu)
+- [UO.AutoSell](API-UO-AutoSell)
+- [UO.Backpack](API-UO-Backpack)
+- [UO.BandageSelf](API-UO-BandageSelf)
+- [UO.BookClearText](API-UO-BookClearText)
+- [UO.BookGetPageText](API-UO-BookGetPageText)
+- [UO.BookSetHeader](API-UO-BookSetHeader)
+- [UO.BookSetPageText](API-UO-BookSetPageText)
+- [UO.BookSetText](API-UO-BookSetText)
+- [UO.Bow](API-UO-Bow)
+- [UO.BoxHack](API-UO-BoxHack)
+- [UO.Buy](API-UO-Buy)
+- [UO.CalcDir](API-UO-CalcDir)
+- [UO.CallSub](API-UO-CallSub)
+- [UO.CancelAllMenuHooks](API-UO-CancelAllMenuHooks)
+- [UO.CancelGump](API-UO-CancelGump)
+- [UO.CancelMenu](API-UO-CancelMenu)
+- [UO.CancelMove](API-UO-CancelMove)
+- [UO.CancelTarget](API-UO-CancelTarget)
+- [UO.CancelTrade](API-UO-CancelTrade)
+- [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
+- [UO.CanChangeName](API-UO-CanChangeName)
+- [UO.Cast](API-UO-Cast)
+- [UO.CastAbility](API-UO-CastAbility)
+- [UO.CastToObject](API-UO-CastToObject)
+- [UO.ChangeJournalLength](API-UO-ChangeJournalLength)
+- [UO.ChangeProfile](API-UO-ChangeProfile)
+- [UO.CharacterTitle](API-UO-CharacterTitle)
+- [UO.CharName](API-UO-CharName)
+- [UO.CharPrint](API-UO-CharPrint)
+- [UO.CharTitle](API-UO-CharTitle)
+- [UO.CheckLag](API-UO-CheckLag)
+- [UO.CheckLOS](API-UO-CheckLOS)
+- [UO.CircleTrans](API-UO-CircleTrans)
+- [UO.ClearBadLocationList](API-UO-ClearBadLocationList)
+- [UO.ClearBadObjectList](API-UO-ClearBadObjectList)
+- [UO.ClearChatUserIgnore](API-UO-ClearChatUserIgnore)
+- [UO.ClearContextMenu](API-UO-ClearContextMenu)
+- [UO.ClearFigures](API-UO-ClearFigures)
+- [UO.ClearFindList](API-UO-ClearFindList)
+- [UO.ClearGumpsIgnore](API-UO-ClearGumpsIgnore)
+- [UO.ClearIgnoreList](API-UO-ClearIgnoreList)
+- [UO.ClearInfoWindow](API-UO-ClearInfoWindow)
+- [UO.ClearJournal](API-UO-ClearJournal)
+- [UO.ClearJournalIgnore](API-UO-ClearJournalIgnore)
+- [UO.ClearShopList](API-UO-ClearShopList)
+- [UO.ClearSystemJournal](API-UO-ClearSystemJournal)
+- [UO.ClearUserStatics](API-UO-ClearUserStatics)
+- [UO.Click](API-UO-Click)
+- [UO.ClickOnObject](API-UO-ClickOnObject)
+- [UO.ClientHide](API-UO-ClientHide)
+- [UO.ClientMarkChar](API-UO-ClientMarkChar)
+- [UO.ClientPrint](API-UO-ClientPrint)
+- [UO.ClientPrintEx](API-UO-ClientPrintEx)
+- [UO.ClientRequestObjectTarget](API-UO-ClientRequestObjectTarget)
+- [UO.ClientRequestTileTarget](API-UO-ClientRequestTileTarget)
+- [UO.ClientTargetResponse](API-UO-ClientTargetResponse)
+- [UO.ClientTargetResponsePresent](API-UO-ClientTargetResponsePresent)
+- [UO.CloseClientGump](API-UO-CloseClientGump)
+- [UO.CloseClientUIWindow](API-UO-CloseClientUIWindow)
+- [UO.CloseHandle](API-UO-CloseHandle)
+- [UO.CloseMenu](API-UO-CloseMenu)
+- [UO.CloseSimpleGump](API-UO-CloseSimpleGump)
+- [UO.CloseUO](API-UO-CloseUO)
+- [UO.ColdResist](API-UO-ColdResist)
+- [UO.ColorPrint](API-UO-ColorPrint)
+- [UO.ConColor](API-UO-ConColor)
+- [UO.ConfirmTrade](API-UO-ConfirmTrade)
+- [UO.Connect](API-UO-Connect)
+- [UO.Connected](API-UO-Connected)
+- [UO.ConnectedTime](API-UO-ConnectedTime)
+- [UO.ConsoleEntryReply](API-UO-ConsoleEntryReply)
+- [UO.ConsoleEntryUnicodeReply](API-UO-ConsoleEntryUnicodeReply)
+- [UO.ConsolePrint](API-UO-ConsolePrint)
+- [UO.ContainerOf](API-UO-ContainerOf)
+- [UO.ContainerOff](API-UO-ContainerOff)
+- [UO.ConvertIntegerToFlags](API-UO-ConvertIntegerToFlags)
+- [UO.Count](API-UO-Count)
+- [UO.CountEx](API-UO-CountEx)
+- [UO.CountGround](API-UO-CountGround)
+- [UO.Date](API-UO-Date)
+- [UO.Dead](API-UO-Dead)
+- [UO.DeleteFindList](API-UO-DeleteFindList)
+- [UO.DeleteIgnoreList](API-UO-DeleteIgnoreList)
+- [UO.DeleteJournal](API-UO-DeleteJournal)
+- [UO.DeleteObject](API-UO-DeleteObject)
+- [UO.Dex](API-UO-Dex)
+- [UO.Dexterity](API-UO-Dexterity)
+- [UO.Dir](API-UO-Dir)
+- [UO.Direction](API-UO-Direction)
+- [UO.Disarm](API-UO-Disarm)
+- [UO.Disconnect](API-UO-Disconnect)
+- [UO.DisconnectedTime](API-UO-DisconnectedTime)
+- [UO.Dismount](API-UO-Dismount)
+- [UO.Dist](API-UO-Dist)
+- [UO.Drag](API-UO-Drag)
+- [UO.DragItem](API-UO-DragItem)
+- [UO.Dress](API-UO-Dress)
+- [UO.DressSavedSet](API-UO-DressSavedSet)
+- [UO.DressSpeed](API-UO-DressSpeed)
+- [UO.Drop](API-UO-Drop)
+- [UO.DropCheckCoord](API-UO-DropCheckCoord)
+- [UO.DropDelay](API-UO-DropDelay)
+- [UO.DropHere](API-UO-DropHere)
+- [UO.DropItem](API-UO-DropItem)
+- [UO.Dump](API-UO-Dump)
+- [UO.Dye](API-UO-Dye)
+- [UO.EasyObject](API-UO-EasyObject)
+- [UO.EmoteAction](API-UO-EmoteAction)
+- [UO.EmptyContainer](API-UO-EmptyContainer)
+- [UO.EnergyResist](API-UO-EnergyResist)
+- [UO.Equip](API-UO-Equip)
+- [UO.EquipDressSet](API-UO-EquipDressSet)
+- [UO.EquipItems](API-UO-EquipItems)
+- [UO.EquipLastWeapon](API-UO-EquipLastWeapon)
+- [UO.EquipT](API-UO-EquipT)
+- [UO.EUO2ID](API-UO-EUO2ID)
+- [UO.EUO2Inj](API-UO-EUO2Inj)
+- [UO.EUO2Type](API-UO-EUO2Type)
+- [UO.Exec](API-UO-Exec)
+- [UO.Exists](API-UO-Exists)
+- [UO.ExtChangeProfile](API-UO-ExtChangeProfile)
+- [UO.ExtendedInfo](API-UO-ExtendedInfo)
+- [UO.FillInfoWindow](API-UO-FillInfoWindow)
+- [UO.FillNewWindow](API-UO-FillNewWindow)
+- [UO.FilterSpeech](API-UO-FilterSpeech)
+- [UO.FilterWeather](API-UO-FilterWeather)
+- [UO.FindAnyType](API-UO-FindAnyType)
+- [UO.FindAtCoord](API-UO-FindAtCoord)
+- [UO.FindByNotoriety](API-UO-FindByNotoriety)
+- [UO.FindCount](API-UO-FindCount)
+- [UO.FindDistance](API-UO-FindDistance)
+- [UO.FindFullQuantity](API-UO-FindFullQuantity)
+- [UO.FindItem](API-UO-FindItem)
+- [UO.FindList](API-UO-FindList)
+- [UO.FindMan](API-UO-FindMan)
+- [UO.FindMobile](API-UO-FindMobile)
+- [UO.FindNotoriety](API-UO-FindNotoriety)
+- [UO.FindQuantity](API-UO-FindQuantity)
+- [UO.FindType](API-UO-FindType)
+- [UO.FindTypeEx](API-UO-FindTypeEx)
+- [UO.FindTypesArrayEx](API-UO-FindTypesArrayEx)
+- [UO.FindVertical](API-UO-FindVertical)
+- [UO.FireResist](API-UO-FireResist)
+- [UO.FixTalk](API-UO-FixTalk)
+- [UO.FixWalk](API-UO-FixWalk)
+- [UO.Flying](API-UO-Flying)
+- [UO.Followers](API-UO-Followers)
+- [UO.FollowersMax](API-UO-FollowersMax)
+- [UO.FontColor](API-UO-FontColor)
+- [UO.Forget](API-UO-Forget)
+- [UO.FoundedParamId](API-UO-FoundedParamId)
+- [UO.Frozen](API-UO-Frozen)
+- [UO.FunRunning](API-UO-FunRunning)
+- [UO.GameServerIPString](API-UO-GameServerIPString)
+- [UO.Gate](API-UO-Gate)
+- [UO.GetAbilityID](API-UO-GetAbilityID)
+- [UO.GetAbilityName](API-UO-GetAbilityName)
+- [UO.GetActiveAbility](API-UO-GetActiveAbility)
+- [UO.GetAlive](API-UO-GetAlive)
+- [UO.GetAltName](API-UO-GetAltName)
+- [UO.GetArmor](API-UO-GetArmor)
+- [UO.GetArrayLength](API-UO-GetArrayLength)
+- [UO.GetARStatus](API-UO-GetARStatus)
+- [UO.GetAutoBuyDelay](API-UO-GetAutoBuyDelay)
+- [UO.GetAutoSellDelay](API-UO-GetAutoSellDelay)
+- [UO.GetBuffBarInfo](API-UO-GetBuffBarInfo)
+- [UO.GetCharsListForShard](API-UO-GetCharsListForShard)
+- [UO.GetCliloc](API-UO-GetCliloc)
+- [UO.GetClilocByID](API-UO-GetClilocByID)
+- [UO.GetColdResist](API-UO-GetColdResist)
+- [UO.GetColor](API-UO-GetColor)
+- [UO.GetContent](API-UO-GetContent)
+- [UO.GetContextMenu](API-UO-GetContextMenu)
+- [UO.GetDead](API-UO-GetDead)
+- [UO.GetDex](API-UO-GetDex)
+- [UO.GetDexterity](API-UO-GetDexterity)
+- [UO.GetDir](API-UO-GetDir)
+- [UO.GetDirection](API-UO-GetDirection)
+- [UO.GetDistance](API-UO-GetDistance)
+- [UO.GetEasyUO](API-UO-GetEasyUO)
+- [UO.GetEnergyResist](API-UO-GetEnergyResist)
+- [UO.GetEquipment](API-UO-GetEquipment)
+- [UO.GetFindedList](API-UO-GetFindedList)
+- [UO.GetFireResist](API-UO-GetFireResist)
+- [UO.GetFlags](API-UO-GetFlags)
+- [UO.GetFlying](API-UO-GetFlying)
+- [UO.GetFollowers](API-UO-GetFollowers)
+- [UO.GetFollowersMax](API-UO-GetFollowersMax)
+- [UO.GetFoundedText](API-UO-GetFoundedText)
+- [UO.GetFoundedTextColor](API-UO-GetFoundedTextColor)
+- [UO.GetFoundedTextID](API-UO-GetFoundedTextID)
+- [UO.GetFoundedTextIndex](API-UO-GetFoundedTextIndex)
+- [UO.GetFoundedTextSerial](API-UO-GetFoundedTextSerial)
+- [UO.GetFoundedTextTimer](API-UO-GetFoundedTextTimer)
+- [UO.GetFoundItems](API-UO-GetFoundItems)
+- [UO.GetFrozen](API-UO-GetFrozen)
+- [UO.GetGlobal](API-UO-GetGlobal)
+- [UO.GetGold](API-UO-GetGold)
+- [UO.GetGraphic](API-UO-GetGraphic)
+- [UO.GetGump](API-UO-GetGump)
+- [UO.GetGumpButtonsDescription](API-UO-GetGumpButtonsDescription)
+- [UO.GetGumpCount](API-UO-GetGumpCount)
+- [UO.GetGumpFullLines](API-UO-GetGumpFullLines)
+- [UO.GetGumpID](API-UO-GetGumpID)
+- [UO.GetGumpInfo](API-UO-GetGumpInfo)
+- [UO.GetGumpsCount](API-UO-GetGumpsCount)
+- [UO.GetGumpSerial](API-UO-GetGumpSerial)
+- [UO.GetGumpShortLines](API-UO-GetGumpShortLines)
+- [UO.GetGumpTextLines](API-UO-GetGumpTextLines)
+- [UO.GetHidden](API-UO-GetHidden)
+- [UO.GetHP](API-UO-GetHP)
+- [UO.GetIgnoreList](API-UO-GetIgnoreList)
+- [UO.GetInfo](API-UO-GetInfo)
+- [UO.GetInt](API-UO-GetInt)
+- [UO.GetIntelligence](API-UO-GetIntelligence)
+- [UO.GetJournal](API-UO-GetJournal)
+- [UO.GetJournalColor](API-UO-GetJournalColor)
+- [UO.GetJournalSerial](API-UO-GetJournalSerial)
+- [UO.GetLandscapeTile](API-UO-GetLandscapeTile)
+- [UO.GetLandTileAt](API-UO-GetLandTileAt)
+- [UO.GetLandTileData](API-UO-GetLandTileData)
+- [UO.GetLandTilesArray](API-UO-GetLandTilesArray)
+- [UO.GetLandTilesArrayEx](API-UO-GetLandTilesArrayEx)
+- [UO.GetLastMenuItems](API-UO-GetLastMenuItems)
+- [UO.GetLayer](API-UO-GetLayer)
+- [UO.GetLayerCount](API-UO-GetLayerCount)
+- [UO.GetLife](API-UO-GetLife)
+- [UO.GetLocked](API-UO-GetLocked)
+- [UO.GetLuck](API-UO-GetLuck)
+- [UO.GetMana](API-UO-GetMana)
+- [UO.GetMapCell](API-UO-GetMapCell)
+- [UO.GetMaxHP](API-UO-GetMaxHP)
+- [UO.GetMaxLife](API-UO-GetMaxLife)
+- [UO.GetMaxMana](API-UO-GetMaxMana)
+- [UO.GetMaxStam](API-UO-GetMaxStam)
+- [UO.GetMaxStamina](API-UO-GetMaxStamina)
+- [UO.GetMaxWeight](API-UO-GetMaxWeight)
+- [UO.GetMenuItems](API-UO-GetMenuItems)
+- [UO.GetMenuItemsEx](API-UO-GetMenuItemsEx)
+- [UO.GetMobile](API-UO-GetMobile)
+- [UO.GetMobiles](API-UO-GetMobiles)
+- [UO.GetMultiAllParts](API-UO-GetMultiAllParts)
+- [UO.GetMultiPartsAtPosition](API-UO-GetMultiPartsAtPosition)
+- [UO.GetMultis](API-UO-GetMultis)
+- [UO.GetName](API-UO-GetName)
+- [UO.GetNextStepZ](API-UO-GetNextStepZ)
+- [UO.GetNotoriety](API-UO-GetNotoriety)
+- [UO.GetParalisa](API-UO-GetParalisa)
+- [UO.GetParalysed](API-UO-GetParalysed)
+- [UO.GetParalyzed](API-UO-GetParalyzed)
+- [UO.GetParent](API-UO-GetParent)
+- [UO.GetPathArray](API-UO-GetPathArray)
+- [UO.GetPathArray3D](API-UO-GetPathArray3D)
+- [UO.GetPauseScriptOnDisconnectStatus](API-UO-GetPauseScriptOnDisconnectStatus)
+- [UO.GetPetsCurrent](API-UO-GetPetsCurrent)
+- [UO.GetPetsMax](API-UO-GetPetsMax)
+- [UO.GetPhysicalResist](API-UO-GetPhysicalResist)
+- [UO.GetPing](API-UO-GetPing)
+- [UO.GetPlayerStatusText](API-UO-GetPlayerStatusText)
+- [UO.GetPoisoned](API-UO-GetPoisoned)
+- [UO.GetPoisonResist](API-UO-GetPoisonResist)
+- [UO.GetPrice](API-UO-GetPrice)
+- [UO.GetProfile](API-UO-GetProfile)
+- [UO.GetQuantity](API-UO-GetQuantity)
+- [UO.GetQuestArrow](API-UO-GetQuestArrow)
+- [UO.GetRace](API-UO-GetRace)
+- [UO.GetResist](API-UO-GetResist)
+- [UO.GetResistCold](API-UO-GetResistCold)
+- [UO.GetResistEnergy](API-UO-GetResistEnergy)
+- [UO.GetResistFire](API-UO-GetResistFire)
+- [UO.GetResistPhysical](API-UO-GetResistPhysical)
+- [UO.GetResistPoison](API-UO-GetResistPoison)
+- [UO.GetRun](API-UO-GetRun)
+- [UO.GetRunMountTimer](API-UO-GetRunMountTimer)
+- [UO.GetRunUnMountTimer](API-UO-GetRunUnMountTimer)
+- [UO.GetScriptName](API-UO-GetScriptName)
+- [UO.GetScriptPath](API-UO-GetScriptPath)
+- [UO.GetScriptsCount](API-UO-GetScriptsCount)
+- [UO.GetScriptsList](API-UO-GetScriptsList)
+- [UO.GetScriptState](API-UO-GetScriptState)
+- [UO.GetSerial](API-UO-GetSerial)
+- [UO.GetSex](API-UO-GetSex)
+- [UO.GetShopList](API-UO-GetShopList)
+- [UO.GetSkillCap](API-UO-GetSkillCap)
+- [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue)
+- [UO.GetSkillLockState](API-UO-GetSkillLockState)
+- [UO.GetSkillValue](API-UO-GetSkillValue)
+- [UO.GetStam](API-UO-GetStam)
+- [UO.GetStamina](API-UO-GetStamina)
+- [UO.GetStaticArt](API-UO-GetStaticArt)
+- [UO.GetStaticTileAt](API-UO-GetStaticTileAt)
+- [UO.GetStaticTileData](API-UO-GetStaticTileData)
+- [UO.GetStaticTiles](API-UO-GetStaticTiles)
+- [UO.GetStaticTilesArray](API-UO-GetStaticTilesArray)
+- [UO.GetStaticTilesArrayEx](API-UO-GetStaticTilesArrayEx)
+- [UO.GetStatLockState](API-UO-GetStatLockState)
+- [UO.GetStatus](API-UO-GetStatus)
+- [UO.GetStr](API-UO-GetStr)
+- [UO.GetStrength](API-UO-GetStrength)
+- [UO.GetSurfaceZ](API-UO-GetSurfaceZ)
+- [UO.GetTileFlags](API-UO-GetTileFlags)
+- [UO.GetTileHeight](API-UO-GetTileHeight)
+- [UO.GetTileLayer](API-UO-GetTileLayer)
+- [UO.GetTileName](API-UO-GetTileName)
+- [UO.GetTileXYM](API-UO-GetTileXYM)
+- [UO.GetTitle](API-UO-GetTitle)
+- [UO.GetTooltip](API-UO-GetTooltip)
+- [UO.GetTooltipRec](API-UO-GetTooltipRec)
+- [UO.GetTradeContainer](API-UO-GetTradeContainer)
+- [UO.GetTradeOpponent](API-UO-GetTradeOpponent)
+- [UO.GetTradeOpponentName](API-UO-GetTradeOpponentName)
+- [UO.GetType](API-UO-GetType)
+- [UO.GetUserCodepage](API-UO-GetUserCodepage)
+- [UO.GetUserStatic](API-UO-GetUserStatic)
+- [UO.GetUserStatics](API-UO-GetUserStatics)
+- [UO.GetWalkMountTimer](API-UO-GetWalkMountTimer)
+- [UO.GetWalkUnmountTimer](API-UO-GetWalkUnmountTimer)
+- [UO.GetWeaponAbilities](API-UO-GetWeaponAbilities)
+- [UO.GetWeight](API-UO-GetWeight)
+- [UO.GetWord](API-UO-GetWord)
+- [UO.GetWordCount](API-UO-GetWordCount)
+- [UO.GetWorldCell](API-UO-GetWorldCell)
+- [UO.GetWorldItems](API-UO-GetWorldItems)
+- [UO.GetWorldNum](API-UO-GetWorldNum)
+- [UO.GetWorldTilesArray](API-UO-GetWorldTilesArray)
+- [UO.GetX](API-UO-GetX)
+- [UO.GetY](API-UO-GetY)
+- [UO.GetYellowBar](API-UO-GetYellowBar)
+- [UO.GetZ](API-UO-GetZ)
+- [UO.GListClear](API-UO-GListClear)
+- [UO.GListGet](API-UO-GListGet)
+- [UO.GListPosName](API-UO-GListPosName)
+- [UO.GListPosValue](API-UO-GListPosValue)
+- [UO.GListSet](API-UO-GListSet)
+- [UO.GListSize](API-UO-GListSize)
+- [UO.GlobalChatActiveChannel](API-UO-GlobalChatActiveChannel)
+- [UO.GlobalChatChannelsList](API-UO-GlobalChatChannelsList)
+- [UO.GlobalChatJoinChannel](API-UO-GlobalChatJoinChannel)
+- [UO.GlobalChatLeaveChannel](API-UO-GlobalChatLeaveChannel)
+- [UO.GlobalChatSendMsg](API-UO-GlobalChatSendMsg)
+- [UO.Gold](API-UO-Gold)
+- [UO.Grab](API-UO-Grab)
+- [UO.Ground](API-UO-Ground)
+- [UO.GumpAutoCheckBox](API-UO-GumpAutoCheckBox)
+- [UO.GumpAutoRadiobutton](API-UO-GumpAutoRadiobutton)
+- [UO.GumpAutoTextEntry](API-UO-GumpAutoTextEntry)
+- [UO.GumpExists](API-UO-GumpExists)
+- [UO.GumpObject](API-UO-GumpObject)
+- [UO.Help](API-UO-Help)
+- [UO.HelpRequest](API-UO-HelpRequest)
+- [UO.Hex2Int](API-UO-Hex2Int)
+- [UO.Hidden](API-UO-Hidden)
+- [UO.Hide](API-UO-Hide)
+- [UO.HighJournal](API-UO-HighJournal)
+- [UO.HP](API-UO-HP)
+- [UO.HTTP_Body](API-UO-HTTP_Body)
+- [UO.HTTP_Get](API-UO-HTTP_Get)
+- [UO.HTTP_Header](API-UO-HTTP_Header)
+- [UO.HTTP_Post](API-UO-HTTP_Post)
+- [UO.Ignore](API-UO-Ignore)
+- [UO.IgnoreOff](API-UO-IgnoreOff)
+- [UO.IgnoreReset](API-UO-IgnoreReset)
+- [UO.Info](API-UO-Info)
+- [UO.InfoColor](API-UO-InfoColor)
+- [UO.InfoFindList](API-UO-InfoFindList)
+- [UO.InfoGump](API-UO-InfoGump)
+- [UO.InfoGumps](API-UO-InfoGumps)
+- [UO.InfoTile](API-UO-InfoTile)
+- [UO.Inj2EUO](API-UO-Inj2EUO)
+- [UO.InJournal](API-UO-InJournal)
+- [UO.InJournalBetweenTimes](API-UO-InJournalBetweenTimes)
+- [UO.InParty](API-UO-InParty)
+- [UO.Int](API-UO-Int)
+- [UO.Int2Hex](API-UO-Int2Hex)
+- [UO.Intelligence](API-UO-Intelligence)
+- [UO.InviteToParty](API-UO-InviteToParty)
+- [UO.IsActiveSpellAbility](API-UO-IsActiveSpellAbility)
+- [UO.IsAlive](API-UO-IsAlive)
+- [UO.IsContainer](API-UO-IsContainer)
+- [UO.IsDead](API-UO-IsDead)
+- [UO.IsFemale](API-UO-IsFemale)
+- [UO.IsFlying](API-UO-IsFlying)
+- [UO.IsFrozen](API-UO-IsFrozen)
+- [UO.IsGump](API-UO-IsGump)
+- [UO.IsGumpCanBeClosed](API-UO-IsGumpCanBeClosed)
+- [UO.IsHidden](API-UO-IsHidden)
+- [UO.IsHouse](API-UO-IsHouse)
+- [UO.IsMineTile](API-UO-IsMineTile)
+- [UO.IsMovable](API-UO-IsMovable)
+- [UO.IsMoving](API-UO-IsMoving)
+- [UO.IsNpc](API-UO-IsNpc)
+- [UO.IsObjectExists](API-UO-IsObjectExists)
+- [UO.IsOnline](API-UO-IsOnline)
+- [UO.IsParalysed](API-UO-IsParalysed)
+- [UO.IsParalyzed](API-UO-IsParalyzed)
+- [UO.IsPoisoned](API-UO-IsPoisoned)
+- [UO.IsRunning](API-UO-IsRunning)
+- [UO.IsTrade](API-UO-IsTrade)
+- [UO.IsTreeTile](API-UO-IsTreeTile)
+- [UO.IsWaitTargetActive](API-UO-IsWaitTargetActive)
+- [UO.IsWarMode](API-UO-IsWarMode)
+- [UO.IsWaterTile](API-UO-IsWaterTile)
+- [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable)
+- [UO.IsYellowHits](API-UO-IsYellowHits)
+- [UO.Journal](API-UO-Journal)
+- [UO.JournalColor](API-UO-JournalColor)
+- [UO.JournalSerial](API-UO-JournalSerial)
+- [UO.JournalTimer](API-UO-JournalTimer)
+- [UO.KeyPress](API-UO-KeyPress)
+- [UO.LastAttack](API-UO-LastAttack)
+- [UO.LastContainer](API-UO-LastContainer)
+- [UO.LastGump](API-UO-LastGump)
+- [UO.LastJournalMessage](API-UO-LastJournalMessage)
+- [UO.LastMessage](API-UO-LastMessage)
+- [UO.LastObject](API-UO-LastObject)
+- [UO.LastStatus](API-UO-LastStatus)
+- [UO.LastStatusX](API-UO-LastStatusX)
+- [UO.LastStatusY](API-UO-LastStatusY)
+- [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor)
+- [UO.LastTarget](API-UO-LastTarget)
+- [UO.LastTargetX](API-UO-LastTargetX)
+- [UO.LastTargetY](API-UO-LastTargetY)
+- [UO.LastTile](API-UO-LastTile)
+- [UO.Launch](API-UO-Launch)
+- [UO.LClick](API-UO-LClick)
+- [UO.LDblClick](API-UO-LDblClick)
+- [UO.Life](API-UO-Life)
+- [UO.Light](API-UO-Light)
+- [UO.LineCount](API-UO-LineCount)
+- [UO.LineID](API-UO-LineID)
+- [UO.LineIndex](API-UO-LineIndex)
+- [UO.LineMsgType](API-UO-LineMsgType)
+- [UO.LineName](API-UO-LineName)
+- [UO.LineTextColor](API-UO-LineTextColor)
+- [UO.LineTextFont](API-UO-LineTextFont)
+- [UO.LineTime](API-UO-LineTime)
+- [UO.LineType](API-UO-LineType)
+- [UO.LoadHotkeys](API-UO-LoadHotkeys)
+- [UO.LOSOptions](API-UO-LOSOptions)
+- [UO.LowJournal](API-UO-LowJournal)
+- [UO.Luck](API-UO-Luck)
+- [UO.MakeFakeItem](API-UO-MakeFakeItem)
+- [UO.Mana](API-UO-Mana)
+- [UO.MassMove](API-UO-MassMove)
+- [UO.MassPriceMove](API-UO-MassPriceMove)
+- [UO.MaxHP](API-UO-MaxHP)
+- [UO.MaxLife](API-UO-MaxLife)
+- [UO.MaxMana](API-UO-MaxMana)
+- [UO.MaxStam](API-UO-MaxStam)
+- [UO.MaxStamina](API-UO-MaxStamina)
+- [UO.MaxWeight](API-UO-MaxWeight)
+- [UO.MenuHookPresent](API-UO-MenuHookPresent)
+- [UO.MenuPresent](API-UO-MenuPresent)
+- [UO.MFGI](API-UO-MFGI)
+- [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed)
+- [UO.Morph](API-UO-Morph)
+- [UO.Mount](API-UO-Mount)
+- [UO.Move](API-UO-Move)
+- [UO.moveBetweenTwoCorners](API-UO-moveBetweenTwoCorners)
+- [UO.MoveBoat](API-UO-MoveBoat)
+- [UO.moveCheckStamina](API-UO-moveCheckStamina)
+- [UO.moveExitOnDisconnect](API-UO-moveExitOnDisconnect)
+- [UO.moveHeuristicMult](API-UO-moveHeuristicMult)
+- [UO.MoveItem](API-UO-MoveItem)
+- [UO.MoveItems](API-UO-MoveItems)
+- [UO.MoveOff](API-UO-MoveOff)
+- [UO.MoveOn](API-UO-MoveOn)
+- [UO.moveOpenDoor](API-UO-moveOpenDoor)
+- [UO.MoverStop](API-UO-MoverStop)
+- [UO.moveThroughCorner](API-UO-moveThroughCorner)
+- [UO.moveThroughNPC](API-UO-moveThroughNPC)
+- [UO.moveTurnCost](API-UO-moveTurnCost)
+- [UO.MoveXY](API-UO-MoveXY)
+- [UO.MoveXYZ](API-UO-MoveXYZ)
+- [UO.Moving](API-UO-Moving)
+- [UO.Msg](API-UO-Msg)
+- [UO.Name](API-UO-Name)
+- [UO.NewMoveXY](API-UO-NewMoveXY)
+- [UO.Notoriety](API-UO-Notoriety)
+- [UO.NumGumpButton](API-UO-NumGumpButton)
+- [UO.NumGumpCheckBox](API-UO-NumGumpCheckBox)
+- [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton)
+- [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry)
+- [UO.ObjAtLayer](API-UO-ObjAtLayer)
+- [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
+- [UO.Online](API-UO-Online)
+- [UO.OpenContainer](API-UO-OpenContainer)
+- [UO.OpenDoor](API-UO-OpenDoor)
+- [UO.OpenIDE](API-UO-OpenIDE)
+- [UO.Paralysed](API-UO-Paralysed)
+- [UO.Paralyzed](API-UO-Paralyzed)
+- [UO.PartyAcceptInvite](API-UO-PartyAcceptInvite)
+- [UO.PartyCanLootMe](API-UO-PartyCanLootMe)
+- [UO.PartyDeclineInvite](API-UO-PartyDeclineInvite)
+- [UO.PartyLeave](API-UO-PartyLeave)
+- [UO.PartyMembersList](API-UO-PartyMembersList)
+- [UO.PartyPrivateMessageTo](API-UO-PartyPrivateMessageTo)
+- [UO.PartySay](API-UO-PartySay)
+- [UO.PauseResumeScript](API-UO-PauseResumeScript)
+- [UO.PetsCurrent](API-UO-PetsCurrent)
+- [UO.PetsMax](API-UO-PetsMax)
+- [UO.PhysicalResist](API-UO-PhysicalResist)
+- [UO.Picking](API-UO-Picking)
+- [UO.PlayWav](API-UO-PlayWav)
+- [UO.PMove](API-UO-PMove)
+- [UO.Poison](API-UO-Poison)
+- [UO.Poisoned](API-UO-Poisoned)
+- [UO.PoisonResist](API-UO-PoisonResist)
+- [UO.PredictedDirection](API-UO-PredictedDirection)
+- [UO.PredictedX](API-UO-PredictedX)
+- [UO.PredictedY](API-UO-PredictedY)
+- [UO.PredictedZ](API-UO-PredictedZ)
+- [UO.Press](API-UO-Press)
+- [UO.Print](API-UO-Print)
+- [UO.PrivateGetTile](API-UO-PrivateGetTile)
+- [UO.ProfileName](API-UO-ProfileName)
+- [UO.ProfileShardName](API-UO-ProfileShardName)
+- [UO.ProxyIP](API-UO-ProxyIP)
+- [UO.ProxyPort](API-UO-ProxyPort)
+- [UO.QuestRequest](API-UO-QuestRequest)
+- [UO.Race](API-UO-Race)
+- [UO.Random](API-UO-Random)
+- [UO.RClick](API-UO-RClick)
+- [UO.RDblClick](API-UO-RDblClick)
+- [UO.ReadStaticsXY](API-UO-ReadStaticsXY)
+- [UO.Recall](API-UO-Recall)
+- [UO.ReceiveObjectName](API-UO-ReceiveObjectName)
+- [UO.RemoveEarrings](API-UO-RemoveEarrings)
+- [UO.RemoveFigure](API-UO-RemoveFigure)
+- [UO.RemoveFromParty](API-UO-RemoveFromParty)
+- [UO.RemoveHat](API-UO-RemoveHat)
+- [UO.RemoveNeckless](API-UO-RemoveNeckless)
+- [UO.RemoveRing](API-UO-RemoveRing)
+- [UO.RemoveUserStatic](API-UO-RemoveUserStatic)
+- [UO.Rename](API-UO-Rename)
+- [UO.RenameMobile](API-UO-RenameMobile)
+- [UO.ReqProfile](API-UO-ReqProfile)
+- [UO.RequestContextMenu](API-UO-RequestContextMenu)
+- [UO.RequestStats](API-UO-RequestStats)
+- [UO.ReqVirtuesGump](API-UO-ReqVirtuesGump)
+- [UO.Resend](API-UO-Resend)
+- [UO.ResetProfile](API-UO-ResetProfile)
+- [UO.ResistCold](API-UO-ResistCold)
+- [UO.ResistEnergy](API-UO-ResistEnergy)
+- [UO.ResistFire](API-UO-ResistFire)
+- [UO.ResistPhysical](API-UO-ResistPhysical)
+- [UO.ResistPoison](API-UO-ResistPoison)
+- [UO.Salute](API-UO-Salute)
+- [UO.SaveConfig](API-UO-SaveConfig)
+- [UO.SaveHotkeys](API-UO-SaveHotkeys)
+- [UO.Say](API-UO-Say)
+- [UO.SayU](API-UO-SayU)
+- [UO.ScanInt](API-UO-ScanInt)
+- [UO.SelectGump](API-UO-SelectGump)
+- [UO.SelectIgnoreList](API-UO-SelectIgnoreList)
+- [UO.Self](API-UO-Self)
+- [UO.Sell](API-UO-Sell)
+- [UO.SendGumpSelect](API-UO-SendGumpSelect)
+- [UO.SendShopReply](API-UO-SendShopReply)
+- [UO.ServerPrint](API-UO-ServerPrint)
+- [UO.Set](API-UO-Set)
+- [UO.SetARExtParams](API-UO-SetARExtParams)
+- [UO.SetArm](API-UO-SetArm)
+- [UO.SetARStatus](API-UO-SetARStatus)
+- [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay)
+- [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay)
+- [UO.SetBadLocation](API-UO-SetBadLocation)
+- [UO.SetBadObject](API-UO-SetBadObject)
+- [UO.SetCatchBag](API-UO-SetCatchBag)
+- [UO.SetContextMenuHook](API-UO-SetContextMenuHook)
+- [UO.SetDefault](API-UO-SetDefault)
+- [UO.SetDress](API-UO-SetDress)
+- [UO.SetDressSpeed](API-UO-SetDressSpeed)
+- [UO.SetEasyUO](API-UO-SetEasyUO)
+- [UO.SetEvent](API-UO-SetEvent)
+- [UO.SetEventProc](API-UO-SetEventProc)
+- [UO.SetGlobal](API-UO-SetGlobal)
+- [UO.SetGump](API-UO-SetGump)
+- [UO.SetJournalLine](API-UO-SetJournalLine)
+- [UO.SetMulPath](API-UO-SetMulPath)
+- [UO.SetPauseScriptOnDisconnectStatus](API-UO-SetPauseScriptOnDisconnectStatus)
+- [UO.SetRec](API-UO-SetRec)
+- [UO.SetReceivingContainer](API-UO-SetReceivingContainer)
+- [UO.SetRunMountTimer](API-UO-SetRunMountTimer)
+- [UO.SetRunUnmountTimer](API-UO-SetRunUnmountTimer)
+- [UO.SetScriptName](API-UO-SetScriptName)
+- [UO.SetSeason](API-UO-SetSeason)
+- [UO.SetShowZ](API-UO-SetShowZ)
+- [UO.SetSilentMode](API-UO-SetSilentMode)
+- [UO.SetSkillLockState](API-UO-SetSkillLockState)
+- [UO.SetStatLockState](API-UO-SetStatLockState)
+- [UO.SetStatState](API-UO-SetStatState)
+- [UO.SetWalkMountTimer](API-UO-SetWalkMountTimer)
+- [UO.SetWalkUnmountTimer](API-UO-SetWalkUnmountTimer)
+- [UO.SetWarMode](API-UO-SetWarMode)
+- [UO.Sex](API-UO-Sex)
+- [UO.ShardName](API-UO-ShardName)
+- [UO.ShardPath](API-UO-ShardPath)
+- [UO.Shop](API-UO-Shop)
+- [UO.ShowJournal](API-UO-ShowJournal)
+- [UO.ShutdownWindows](API-UO-ShutdownWindows)
+- [UO.SkillLockState](API-UO-SkillLockState)
+- [UO.SkillVal](API-UO-SkillVal)
+- [UO.Snap](API-UO-Snap)
+- [UO.Snoop](API-UO-Snoop)
+- [UO.Sound](API-UO-Sound)
+- [UO.Specmove](API-UO-Specmove)
+- [UO.Stam](API-UO-Stam)
+- [UO.Stamina](API-UO-Stamina)
+- [UO.StartScript](API-UO-StartScript)
+- [UO.StealthCnt](API-UO-StealthCnt)
+- [UO.StealthInfo](API-UO-StealthInfo)
+- [UO.StealthPath](API-UO-StealthPath)
+- [UO.StealthProfilePath](API-UO-StealthProfilePath)
+- [UO.Step](API-UO-Step)
+- [UO.StepQ](API-UO-StepQ)
+- [UO.StopAllScripts](API-UO-StopAllScripts)
+- [UO.StopBoat](API-UO-StopBoat)
+- [UO.StopScript](API-UO-StopScript)
+- [UO.Str](API-UO-Str)
+- [UO.Strength](API-UO-Strength)
+- [UO.SubExists](API-UO-SubExists)
+- [UO.Target](API-UO-Target)
+- [UO.TargetByResource](API-UO-TargetByResource)
+- [UO.TargetID](API-UO-TargetID)
+- [UO.Targeting](API-UO-Targeting)
+- [UO.TargetPresent](API-UO-TargetPresent)
+- [UO.TargetToObject](API-UO-TargetToObject)
+- [UO.TargetToTile](API-UO-TargetToTile)
+- [UO.TargetToXYZ](API-UO-TargetToXYZ)
+- [UO.Terminate](API-UO-Terminate)
+- [UO.TerminateAll](API-UO-TerminateAll)
+- [UO.TextClear](API-UO-TextClear)
+- [UO.TextClose](API-UO-TextClose)
+- [UO.TextOpen](API-UO-TextOpen)
+- [UO.TextPrint](API-UO-TextPrint)
+- [UO.TicksAnim](API-UO-TicksAnim)
+- [UO.TicksDead](API-UO-TicksDead)
+- [UO.TicksSkill](API-UO-TicksSkill)
+- [UO.TicksSpell](API-UO-TicksSpell)
+- [UO.TicksTarget](API-UO-TicksTarget)
+- [UO.TicksUse](API-UO-TicksUse)
+- [UO.Time](API-UO-Time)
+- [UO.Timer](API-UO-Timer)
+- [UO.ToggleFly](API-UO-ToggleFly)
+- [UO.Track](API-UO-Track)
+- [UO.TradeCheck](API-UO-TradeCheck)
+- [UO.TradeContainer](API-UO-TradeContainer)
+- [UO.TradeCount](API-UO-TradeCount)
+- [UO.TradeName](API-UO-TradeName)
+- [UO.TradeOpponent](API-UO-TradeOpponent)
+- [UO.Undress](API-UO-Undress)
+- [UO.Unequip](API-UO-Unequip)
+- [UO.UnequipItems](API-UO-UnequipItems)
+- [UO.UnsetArm](API-UO-UnsetArm)
+- [UO.UnsetCatchBag](API-UO-UnsetCatchBag)
+- [UO.UnsetDress](API-UO-UnsetDress)
+- [UO.UnsetReceivingContainer](API-UO-UnsetReceivingContainer)
+- [UO.UOAMessage](API-UO-UOAMessage)
+- [UO.UOSay](API-UO-UOSay)
+- [UO.UOSayColor](API-UO-UOSayColor)
+- [UO.UpdateFigure](API-UO-UpdateFigure)
+- [UO.UpdateObject](API-UO-UpdateObject)
+- [UO.UseAbility](API-UO-UseAbility)
+- [UO.UseFromGround](API-UO-UseFromGround)
+- [UO.UseItemOnMobile](API-UO-UseItemOnMobile)
+- [UO.UseObject](API-UO-UseObject)
+- [UO.UseOtherPaperdollScroll](API-UO-UseOtherPaperdollScroll)
+- [UO.UsePrimaryAbility](API-UO-UsePrimaryAbility)
+- [UO.UseProxy](API-UO-UseProxy)
+- [UO.UseRec](API-UO-UseRec)
+- [UO.UserObject](API-UO-UserObject)
+- [UO.UserStaticExists](API-UO-UserStaticExists)
+- [UO.UseSecondaryAbility](API-UO-UseSecondaryAbility)
+- [UO.UseSelfPaperdollScroll](API-UO-UseSelfPaperdollScroll)
+- [UO.UseSkill](API-UO-UseSkill)
+- [UO.UseType](API-UO-UseType)
+- [UO.UseVirtue](API-UO-UseVirtue)
+- [UO.UseWorldObject](API-UO-UseWorldObject)
+- [UO.VendorMenu](API-UO-VendorMenu)
+- [UO.Version](API-UO-Version)
+- [UO.Wait](API-UO-Wait)
+- [UO.WaitForClientTargetResponse](API-UO-WaitForClientTargetResponse)
+- [UO.WaitForTarget](API-UO-WaitForTarget)
+- [UO.WaitGump](API-UO-WaitGump)
+- [UO.WaitGumpCheck](API-UO-WaitGumpCheck)
+- [UO.WaitGumpEntry](API-UO-WaitGumpEntry)
+- [UO.Waiting](API-UO-Waiting)
+- [UO.WaitingForJournalText](API-UO-WaitingForJournalText)
+- [UO.WaitingForMenu](API-UO-WaitingForMenu)
+- [UO.WaitingMenu](API-UO-WaitingMenu)
+- [UO.WaitJournalLine](API-UO-WaitJournalLine)
+- [UO.WaitJournalLineSystem](API-UO-WaitJournalLineSystem)
+- [UO.WaitMenu](API-UO-WaitMenu)
+- [UO.WaitTarget](API-UO-WaitTarget)
+- [UO.WaitTargetGround](API-UO-WaitTargetGround)
+- [UO.WaitTargetLast](API-UO-WaitTargetLast)
+- [UO.WaitTargetObject](API-UO-WaitTargetObject)
+- [UO.WaitTargetObjectType](API-UO-WaitTargetObjectType)
+- [UO.WaitTargetSelf](API-UO-WaitTargetSelf)
+- [UO.WaitTargetTile](API-UO-WaitTargetTile)
+- [UO.WaitTargetType](API-UO-WaitTargetType)
+- [UO.WaitTargetXYZ](API-UO-WaitTargetXYZ)
+- [UO.WaitTextEntry](API-UO-WaitTextEntry)
+- [UO.WarMode](API-UO-WarMode)
+- [UO.WarTargetID](API-UO-WarTargetID)
+- [UO.WearItem](API-UO-WearItem)
+- [UO.Weight](API-UO-Weight)
+- [UO.WorldNum](API-UO-WorldNum)
+- [UO.X](API-UO-X)
+- [UO.Y](API-UO-Y)
+- [UO.Z](API-UO-Z)
+- [val](API-val)
+- [Waist](API-Waist)
+- [wait](API-wait)
+- [Weight](API-Weight)
+- [west](API-west)
+- [WorldNum](API-WorldNum)
+- [X](API-X)
+- [Y](API-Y)
+- [Z](API-Z)

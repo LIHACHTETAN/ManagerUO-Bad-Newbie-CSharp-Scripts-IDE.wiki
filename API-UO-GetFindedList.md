@@ -1,81 +1,90 @@
 # UO.GetFindedList
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск предметов](Runtime-API-27-Item-Search)
 
-Returns the found-list data directly as a Yoko Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Создаёт копию списка ID последнего обычного поиска.
+
+## Точный синтаксис
 
 ```text
 UO.GetFindedList(UserList:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `UserList` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `UserList` — Обязательный аргумент совместимости. В текущей реализации не заполняется и не изменяется: список возвращается результатом команды. Можно передать 0. Для формы без аргументов используйте GetFoundItems.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Array<Integer> — отдельный массив serial/ID в порядке последнего поиска. Пустой Array, если совпадений не было. Не содержит graphic, hue или Amount. Изменение возвращённого массива не редактирует сохранённый список поиска.
 
-`UserList` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
+
+- Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера.
+- Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
+- Данные принадлежат последнему обычному поиску этого скрипта. FindType с 1–5 аргументами, FindTypeEx, Count/CountEx/CountGround заменяют результаты. Расширенные фильтрованные команды персонажей не обязаны менять этот снимок.
+- Новый поиск без совпадений обнуляет FindItem, FindCount и FindFullQuantity и очищает GetFoundItems. Чтение результата само по себе новый поиск не запускает.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Получить размер списка
 
 ```vb
-DIM sampleArray(2)
-sampleArray[0] = 1
-sampleArray[1] = 2
-VAR result = UO.GetFindedList(sampleArray)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-DIM sampleArray(2)
-sampleArray[0] = 1
-sampleArray[1] = 2
-VAR arg1 = sampleArray # UserList
-VAR result = UO.GetFindedList(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    DIM sampleArray(2)
-    sampleArray[0] = 1
-    sampleArray[1] = 2
-    VAR arg1 = sampleArray # UserList
-    VAR result = UO.GetFindedList(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR found = UO.FindType(0x0EED, -1, 'backpack')
+    VAR items = UO.GetFindedList(0)
+    UO.Print(STR(GetArrayLength(items)))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Предварительно выполнен обычный FindType для золота в рюкзаке. UserList=0 — не выходной параметр.
+- Длина — число записей/ID. Это не сумма Amount в стопках. Пустой список даёт 0.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Обойти все найденные ID
 
-```csharp
-return new InjectionValue(bridge.GetFoundItems().Select(serial => new InjectionValue(serial)).ToArray());
+```vb
+SUB Main()
+    VAR found = UO.FindType(0x0EED, -1, 'backpack')
+    VAR items = UO.GetFindedList(0)
+    VAR i = 0
+    WHILE i < GetArrayLength(items)
+        UO.Print('0x' + Hex(items[i]))
+        i = i + 1
+    WEND
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Предварительно выполнен обычный FindType для золота в рюкзаке. UserList=0 — не выходной параметр.
+- items[i] — числовой serial. Hex используется только для вывода. Цикл не обращается за последним индексом.
+
+### Пример 3. Проверить первую запись перед чтением
+
+```vb
+SUB Main()
+    VAR found = UO.FindType(0x0EED, -1, 'backpack')
+    VAR items = UO.GetFindedList(0)
+    IF GetArrayLength(items) > 0 THEN
+        VAR first = items[0]
+        IF UO.Exists(first) THEN
+            UO.Print(UO.GetName(first))
+        END IF
+    ELSE
+        UO.Print('Empty list')
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Предварительно выполнен обычный FindType для золота в рюкзаке. UserList=0 — не выходной параметр.
+- Проверяются две разные вещи: запись в снимке и существование объекта сейчас. Порядок без явной сортировки не означает близость.

@@ -23,7 +23,7 @@
 <!-- LOCALIZED-NAVIGATION:END -->
 
 <!-- V51-API-NOTICE:START -->
-## API Manual 51.0.1
+## API Manual
 
 La referencia actual contiene 1103 símbolos y los 1037 nombres de comandos disponibles, con varios ejemplos por comando. El cliente lee los archivos editables de la carpeta externa `API Manual`; vuelva a abrir el manual en Theia para cargar los cambios. Las fichas detalladas compartidas están en ruso y parcialmente en inglés. Los identificadores no se traducen.
 

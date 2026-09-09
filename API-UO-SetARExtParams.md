@@ -1,6 +1,6 @@
 # UO.SetARExtParams
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
@@ -15,10 +15,10 @@ The command does **not** enable automatic reconnect by itself. Use the normal Au
 ## Синтаксис
 
 ```text
-UO.SetARExtParams() -> Any
-UO.SetARExtParams(ShardName:Any) -> Any
-UO.SetARExtParams(ShardName:Any, CharName:Any) -> Any
-UO.SetARExtParams(ShardName:Any, CharName:Any, UseAtEveryConnect:Any) -> Any
+UO.SetARExtParams() -> Unit
+UO.SetARExtParams(ShardName:Any) -> Unit
+UO.SetARExtParams(ShardName:Any, CharName:Any) -> Unit
+UO.SetARExtParams(ShardName:Any, CharName:Any, UseAtEveryConnect:Any) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -98,7 +98,7 @@ ReadResult()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 
@@ -110,10 +110,10 @@ ReadResult()
                     string requestedCharacter = arguments.Length > 1 ? Text(1) : string.Empty;
                     state.AutoReconnectShard = string.IsNullOrWhiteSpace(requestedShard)
                         ? bridge.ShardName
-                        : requestedShard;
+ : requestedShard;
                     state.AutoReconnectCharacter = string.IsNullOrWhiteSpace(requestedCharacter)
                         ? bridge.GetName(bridge.Self) ?? string.Empty
-                        : requestedCharacter;
+ : requestedCharacter;
                     int useAtEveryConnect = arguments.Length > 2 ? Arg(2) : 0;
                     bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect);
                     return InjectionValue.Unit;

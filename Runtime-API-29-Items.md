@@ -1,6 +1,6 @@
 # Runtime API — Предметы
 
-**Версия 51.0.1 · Символов: 23**
+**Версия · Символов: 23**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

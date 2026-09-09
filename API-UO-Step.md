@@ -1,86 +1,87 @@
 # UO.Step
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
 
-Queues the movement request and waits for the ACK/DENY associated with that exact sequence, returning the runtime movement result code.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Запрашивает одиночный шаг/поворот и, если был отправлен шаг, ждёт подтверждение сервера.
+
+## Точный синтаксис
 
 ```text
 UO.Step(Direction:Any, Running:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Direction` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Running` | Boolean movement flag. TRUE requests running steps where the client/server allow it. |
+- `Direction` — Направление 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW. Реализация применяет побитовое &7; используйте 0..7 для ясности.
+- `Running` — TRUE/1 — запрос бега, FALSE/0 — шаг. Серверные задержки движения сохраняются; это не множитель скорости.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer: 7 — подтверждён шаг либо выполнен только поворот; 5 — сервер отклонил шаг; 4 — истекло ожидание подтверждения (до 10000 мс); 3 — шаг заблокирован клиентом; 2 — очередь переполнена; 0 — общий отказ, отключение или недостаточная выносливость. Это не true/false: например, ненулевой код 5 означает отказ.
 
-`Direction` — 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW; string aliases only where Behavior lists them.
-- `Running` — TRUE/FALSE or 1/0.
+## Поведение
 
-## Ограничения
-
-Server ACK/DENY and client walker state determine the final result code; another worker's ACK cannot satisfy the exact-sequence wait.
+- Одна команда может сначала повернуть персонажа; это не обязательно перемещение на следующую клетку.
+- Учитываются moveCheckStamina, moveExitOnDisconnect и moveOpenDoor. Серверный запрет и локальное препятствие различаются.
+- Не повторяйте команду в цикле без анализа результата и WAIT: очередь движения и скорость сервера ограничены.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Шаг на восток
 
 ```vb
-VAR result = UO.Step(1, 1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 1 # Direction
-VAR arg2 = 1 # Running
-VAR result = UO.Step(arg1, arg2)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Direction
-    VAR arg2 = 1 # Running
-    VAR result = UO.Step(arg1, arg2)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.Step(2, FALSE)
+    IF result == 7 THEN
+        UO.Print('Step accepted or turn completed')
+    ELSE
+        UO.Print('Movement status: ' + STR(result))
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Direction=2 — E, Running=FALSE — шаг.
+- Проверяется точный код 7; для подтверждения перемещения сравните X/Y до и после.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Отличить поворот от перемещения
 
-```csharp
-if (state.MoveExitOnDisconnect != 0 && bridge.IsOnline() == 0)
-                        return new InjectionValue(0);
-                    if (state.MoveCheckStamina > 0 && bridge.Stamina < state.MoveCheckStamina)
-                        return new InjectionValue(0);
-                    if (state.MoveOpenDoor != 0)
-                        bridge.OpenDoor();
-                    return new InjectionValue(bridge.Step(Arg(0) & 7, Arg(1) != 0));
+```vb
+SUB Main()
+    VAR x = UO.GetX()
+    VAR y = UO.GetY()
+    VAR result = UO.Step(0, FALSE)
+    IF UO.GetX() == x AND UO.GetY() == y THEN
+        UO.Print('Position unchanged; status=' + STR(result))
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Direction=0 — N. Координаты считываются до и после вызова.
+- Неизменная позиция возможна при повороте или отказе, поэтому result нужен отдельно.
+
+### Пример 3. Обработать серверный отказ при беге
+
+```vb
+SUB Main()
+    VAR result = UO.Step(4, TRUE)
+    IF result == 5 THEN
+        UO.Print('Server denied the step')
+        WAIT(250)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Direction=4 — S, Running=TRUE.
+- Код 5 — отказ сервера. WAIT=250 мс задаёт паузу скрипта и не гарантирует, что следующая попытка будет успешной.

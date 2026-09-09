@@ -1,6 +1,6 @@
 # UO.UseObject
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Использование предметов](Runtime-API-02-Item-Use)
 
@@ -9,7 +9,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 ## Синтаксис
 
 ```text
-UO.UseObject(ObjID:Any) -> Any
+UO.UseObject(ObjID:Any) -> Unit
 UO.UseObject(id:Integer) -> Unit
 UO.UseObject(id:String) -> Unit
 ```
@@ -56,7 +56,7 @@ RunAction()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.UseObject`

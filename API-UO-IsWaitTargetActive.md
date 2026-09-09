@@ -1,66 +1,81 @@
 # UO.IsWaitTargetActive
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
 
-Возвращает True , если ловушка таргета сейчас взведена, то есть предыдущий вызов WaitTargetObject , WaitTargetSelf , WaitTargetLast , WaitTargetTile , WaitTargetXYZ , WaitTargetType или WaitTargetGround поставил в очередь ответ на таргет, который ещё не сработал.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Проверяет, остались ли подготовленные ответы в очереди target.
+
+## Точный синтаксис
 
 ```text
 UO.IsWaitTargetActive() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer 1 — есть неотменённая отложенная цель объекта, тайла или отмена следующего прицела; 0 — очередь пуста. Это не наличие открытого курсора; для курсора используйте TargetPresent/Targeting.
+
+## Поведение
+
+- Читается очередь всего клиента. Если одновременно работают несколько процедур, учитываются ответы каждой из них.
+- Ноль означает только отсутствие ожидающего ответа. Он не подтверждает успешное применение навыка или заклинания на сервере.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить подготовку
 
 ```vb
-VAR result = UO.IsWaitTargetActive()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.IsWaitTargetActive()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.IsWaitTargetActive()
-    UO.Print(CStr(result))
+SUB Main()
+    UO.WaitTargetSelf()
+    UO.Print(STR(UO.IsWaitTargetActive()))
+    UO.CancelWaitTarget()
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- После WaitTargetSelf и до серверного target ожидается 1.
+- CancelWaitTarget убирает очередь; следующая проверка даст 0.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Ограниченно дождаться расходования ответа
 
-```csharp
-return new InjectionValue(IsTargeting());
+```vb
+SUB Main()
+    VAR attempts = 0
+    WHILE UO.IsWaitTargetActive() AND attempts < 20
+        WAIT(50)
+        attempts = attempts + 1
+    WEND
+    IF UO.IsWaitTargetActive() THEN
+        UO.CancelWaitTarget()
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Параметров у проверки нет. WAIT=50 мс, максимум 20 ожиданий.
+- При оставшемся ответе он отменяется. Проверку результата серверного действия добавляйте отдельно.
+
+### Пример 3. Показать разницу между очередью и прицелом
+
+```vb
+SUB Main()
+    UO.Print('Queued: ' + STR(UO.IsWaitTargetActive()))
+    UO.Print('Cursor: ' + STR(UO.TargetPresent()))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Первая строка показывает отложенные ответы, вторая — состояние прицела.
+- Возможна очередь без курсора и курсор без очереди; эти значения не взаимозаменяемы.

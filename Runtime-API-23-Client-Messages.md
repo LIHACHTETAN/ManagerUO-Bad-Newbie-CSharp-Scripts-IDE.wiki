@@ -1,6 +1,6 @@
 # Runtime API — Сообщения клиента
 
-**Версия 51.0.1 · Символов: 29**
+**Версия · Символов: 29**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

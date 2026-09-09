@@ -1,74 +1,96 @@
 # GetLandTileData
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает расширенную справочную запись земли из tiledata.
+
+## Точный синтаксис
 
 ```text
 GetLandTileData(Tile:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetLandTileData](API-UO-GetLandTileData). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Tile` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `Tile` — Graphic/type записи, не serial и не индекс внутри клетки. Таблица земли выбрана самим именем команды.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Array из 7 полей для допустимого graphic. Все поля Integer, кроме name (String):
 
-`Tile` — Decimal or 0x-prefixed graphic/body/tile ID; -1/0xFFFF is wildcard only where Behavior explicitly allows it.
+- `[0] graphic` — graphic/type записи.
+- `[1] flags` — младшие 32 бита флагов.
+- `[2] name` — название из tiledata (String).
+- `[3] texId` — ID текстуры земли.
+- `[4] wet` — 1 если установлен wet, иначе 0.
+- `[5] impassable` — 1 если impassable, иначе 0.
+- `[6] noDiagonal` — 1 если noDiagonal, иначе 0.
+
+Для недопустимого graphic справочные свойства отсутствуют: возвращается короткий массив `[переданный graphic, 0, ""]`. Проверяйте полную длину перед чтением свойств. Это не Pascal record и не список объектов.
+
+## Поведение
+
+- Команда читает tiledata и не требует предмета с этим graphic в мире. Флаги описывают ресурс; результат не заменяет полноценную проверку маршрута.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать имя записи
 
 ```vb
-VAR result = GetLandTileData(1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 1 # Tile
-VAR result = GetLandTileData(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Tile
-    VAR result = GetLandTileData(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR data = UO.GetLandTileData(0x0003)
+    IF GetArrayLength(data) = 7 THEN
+        UO.Print(data[2])
+    ELSE
+        UO.Print('Tiledata entry is unavailable')
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
+- Tile — числовой graphic выбранной таблицы.
+- data[2] содержит имя. Проверка длины отделяет полноценную запись от короткой записи недопустимого graphic.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Проверить отдельный логический флаг
 
-```csharp
-return BuildTileData(0, Arg(0));
+```vb
+SUB Main()
+    VAR data = UO.GetLandTileData(0x0003)
+    IF GetArrayLength(data) = 7 THEN
+        IF data[5] THEN
+            UO.Print('Impassable flag is set')
+        ELSE
+            UO.Print('Impassable flag is not set')
+        END IF
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- data[5] — отдельное поле impassable: 1=true, 0=false.
+- Эта проверка не учитывает другие объекты в клетке или способности персонажа.
+
+### Пример 3. Вывести graphic и общую маску флагов
+
+```vb
+SUB Main()
+    VAR data = UO.GetLandTileData(0x0003)
+    IF GetArrayLength(data) = 7 THEN
+        UO.Print('Graphic: ' + CStr(data[0]))
+        UO.Print('Flags: ' + CStr(data[1]))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- data[0] повторяет переданный graphic, data[1] — общая маска флагов.
+- Маска может содержать одновременно несколько битов; её численное значение не является serial.

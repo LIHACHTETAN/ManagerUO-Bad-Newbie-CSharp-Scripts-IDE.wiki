@@ -1,113 +1,81 @@
 # UO.Drop
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Перемещение предметов](Runtime-API-22-Item-Movement)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Выполняет полный перенос указанного предмета, по умолчанию на землю под персонажем.
+
+## Точный синтаксис
 
 ```text
+UO.Drop(ObjID:Any, Count:Any, X:Any, Y:Any, Z:Any) -> Any
 UO.Drop(object:Any) -> Integer
 UO.Drop(object:Any, count:Any) -> Integer
 UO.Drop(object:Any, count:Any, destination:Any) -> Integer
-UO.Drop(ObjID:Any, Count:Any, X:Any, Y:Any, Z:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `object` | Object/mobile/item serial or a supported Yoko object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant/ObjectRef overloads. |
-| `count` | Integer control/count/index value (Integer); exact zero/sentinel meaning is documented by Behavior/Notes. |
-| `destination` | Container/object destination. Use backpack/ground/self/saved object name or a valid hexadecimal/decimal serial where that overload permits it. |
-| `ObjID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Count` | Quantity/count. 0 may mean all/default only where explicitly supported. |
-| `X` | World/tile X coordinate. |
-| `Y` | World/tile Y coordinate. |
-| `Z` | World/tile Z coordinate. |
+- `object / ObjID` — Serial конкретного предмета/персонажа: число, hex/десятичная строка, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus либо сохранённое имя AddObject. Это не type. Объект должен быть загружен; перед действием проверяйте Exists.
+- `count / Count` — Количество единиц внутри одного стека. 0 или отрицательное значение означает весь стек; положительное ограничивается доступным количеством. Это НЕ число стопок, которое ограничивает MassMove. В короткой форме без count равен 0.
+- `destination` — Только в форме с тремя аргументами: Serial контейнера или установленное имя AddObject; backpack/self/my выбирают рюкзак, receiving/catchbag — SetCatchBag, а без него рюкзак. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus допустимы, когда разрешаются в нужный контейнер. ground или 0 явно выбирает землю; -1 — прежний селектор рюкзака. Неизвестное или неустановленное имя вызывает ошибку до захвата предмета. Без аргумента назначения используется рюкзак.
+- `X` — Только в форме с пятью аргументами: мировая X назначения на земле.
+- `Y` — Мировая Y для пятиаргументной формы.
+- `Z` — Мировая высота для пятиаргументной формы.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Пропущенные аргументы
+Integer 1 — запрос полного переноса принят клиентом; 0 — не удалось. Пятиаргументная совместимая форма имеет метадату Any, но фактически также возвращает Integer 1/0. Это не сброс ранее взятого DragItem: для него используйте DropItem.
 
-Legacy Drop(object[, count[, destination]]) defaults count to the full/command default amount and destination to ground when omitted; the 5-argument compatibility form requires explicit ground coordinates.
+## Поведение
+
+- Зарегистрированы формы с 1, 2, 3 и 5 аргументами. Формы с четырьмя аргументами нет.
+- Drop(item) переносит весь стек на землю под собой; Drop(item,count) задаёт единицы; Drop(item,count,destination) позволяет контейнер.
+- Drop(item,count,X,Y,Z) всегда означает землю. Для контейнера с координатами гампа используйте MoveItem.
+- Действуют ограничения подъёма, DropCheckCoord и проверки сервера. Команда не ждёт отдельного подтверждения доставки.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Весь стек под ноги
 
 ```vb
-VAR result = UO.Drop(self)
-UO.Print(CStr(result))
+SUB Main()
+    VAR ok = UO.Drop('loot')
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 5 аргументов
+**Разбор параметров и выполнения:**
+
+- object=loot через AddObject, count=0 по умолчанию.
+- Назначение — текущая точка персонажа на земле.
+
+### Пример 2. Пять единиц в рюкзак
 
 ```vb
-VAR arg1 = 1 # ObjID
-VAR arg2 = 2 # Count
-VAR arg3 = UO.GetX() # X
-VAR arg4 = UO.GetY() # Y
-VAR arg5 = UO.GetZ() # Z
-VAR result = UO.Drop(arg1, arg2, arg3, arg4, arg5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR ok = UO.Drop('loot', 5, 'backpack')
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+**Разбор параметров и выполнения:**
+
+- count=5 единиц одной стопки; destination=backpack.
+- Третий аргумент здесь контейнер, не X.
+
+### Пример 3. Явная точка на земле
 
 ```vb
-VAR result = UO.Drop(self, 2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR ok = UO.Drop(0x40001234, 0, 1445, 1690, 0)
+END SUB
 ```
 
-### 4. Перегрузка: 3 аргументов
+**Разбор параметров и выполнения:**
 
-```vb
-VAR result = UO.Drop(self, 2, 3)
-UO.Print(CStr(result))
-```
-
-### 5. Условие по полученному числу
-
-```vb
-VAR arg1 = self # object
-VAR result = UO.Drop(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
-```
-
-### 6. Результат через собственную функцию
-
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = self # object
-    VAR result = UO.Drop(arg1)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
-```
-
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(MoveItemChecked(Arg(0), Arg(1), 0, Arg(2), Arg(3), Arg(4)) ? 1 : 0);
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- ObjID замените своим serial; Count=0 весь стек; X/Y/Z=1445/1690/0.
+- Для этой формы третье значение — X. Предварительный Drag не нужен.

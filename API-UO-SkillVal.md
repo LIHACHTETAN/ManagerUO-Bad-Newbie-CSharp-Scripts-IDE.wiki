@@ -1,6 +1,6 @@
 # UO.SkillVal
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Навыки](Runtime-API-18-Skills)
 
@@ -9,8 +9,8 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 ## Синтаксис
 
 ```text
-UO.SkillVal(skillName:String) -> Integer
 UO.SkillVal(skill:Any, variant:Any) -> Integer
+UO.SkillVal(skillName:String) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -73,7 +73,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_12`
 - `InjectionScript.Runtime.InjectionApiUO.SkillVal`

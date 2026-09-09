@@ -1,12 +1,14 @@
 # GetQuantity
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Возвращает размер стека (количество) объекта с ObjID .
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает количество единиц в одном стеке предмета.
+
+## Точный синтаксис
 
 ```text
 GetQuantity(ObjID:Any) -> Any
@@ -14,64 +16,73 @@ GetQuantity(id:Integer) -> Integer
 GetQuantity(id:String) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetQuantity](API-UO-GetQuantity). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `ObjID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `id / ObjID` — Serial/ID объекта, а не graphic/type. Число, hex-строка, стандартное имя self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse или имя AddObject. Алиас должен быть установлен; существование проверяется Exists. В зарегистрированной форме без аргументов используется self. Для этой команды id обязателен.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer — поле Amount конкретного предмета. Стек из 1000 единиц обычно возвращает 1000; одиночный предмет — 1. Для неизвестного serial и для персонажа возвращается 0. Это не число дочерних предметов сундука и не лимит items команды MassMove.
+
+## Поведение
+
+- Читаются последние данные, уже известные клиенту; запрос обновления серверу не отправляется.
+- Неизвестный объект и ещё не полученное свойство могут иметь нулевое/пустое значение. Проверяйте Exists и условия конкретного действия.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Посмотреть размер найденной стопки
 
 ```vb
-VAR result = GetQuantity('self')
-UO.Print(CStr(result))
+SUB Main()
+    VAR gold = UO.FindType(0x0EED, -1, 'backpack')
+    IF gold <> '' THEN
+        VAR amount = UO.GetQuantity(gold)
+        UO.Print('Units in this stack: ' + STR(amount))
+    END IF
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- FindType ищет type золота любого цвета в рюкзаке.
+- gold содержит один serial, поэтому amount относится только к одной найденной стопке.
+
+### Пример 2. Проверить минимальное количество
 
 ```vb
-VAR arg1 = 'self' # id
-VAR result = GetQuantity(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    VAR sample = UO.GetSerial('lastobject')
+    IF UO.Exists(sample) THEN
+        IF UO.GetQuantity(sample) >= 50 THEN
+            UO.Print('At least 50 units in this item')
+        END IF
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- id=sample — последний использованный предмет.
+- 50 означает единицы в данном стеке. Здесь не подсчитываются 50 отдельных items.
+
+### Пример 3. Отличить количество стопок от единиц
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'self' # id
-    VAR result = GetQuantity(arg1)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    VAR item = UO.FindType(0x0EED, -1, 'backpack')
+    VAR stacks = UO.FindCount()
+    IF item <> '' THEN
+        VAR units = UO.GetQuantity(item)
+        UO.Print('Matching items: ' + STR(stacks))
+        UO.Print('Units in selected item: ' + STR(units))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.GetQuantity(Arg(0)));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- FindCount относится к результатам последнего поиска; GetQuantity — к одному serial.
+- Числа могут сильно различаться. MassMove quantity ограничивает целые items, включая стопки.

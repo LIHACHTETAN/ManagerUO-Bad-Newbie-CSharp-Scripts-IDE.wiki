@@ -1,6 +1,6 @@
 # UO.IsActiveSpellAbility
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды каста](Runtime-API-11-Casting-Commands)
 
@@ -57,7 +57,7 @@ ReadResult()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 
@@ -67,7 +67,7 @@ ReadResult()
 {
                     int? spellId = arguments[0].Kind == InjectionValueKind.String
                         ? ConvertSpellName(Text(0).Replace('_', ' '))
-                        : (int?)Arg(0);
+ : (int?)Arg(0);
                     return new InjectionValue(spellId.HasValue ? bridge.IsActiveSpell(spellId.Value) : 0);
                 }
 ```

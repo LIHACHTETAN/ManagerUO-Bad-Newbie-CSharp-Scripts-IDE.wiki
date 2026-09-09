@@ -1,87 +1,79 @@
 # UO.moveCheckStamina
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Настройки движения](Runtime-API-19-Movement-Settings)
 
-The getter returns the current non-negative threshold; the setter clamps negative input to 0. MoveXY/newMoveXY/MoveXYZ check it before starting and while waiting for Pathfinder completion. If stamina is below a positive threshold, the movement request returns failure/stops instead of continuing to send steps.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Минимальная выносливость для команд движения.
+
+## Точный синтаксис
 
 ```text
 UO.moveCheckStamina() -> Any
 UO.moveCheckStamina(value:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `value` — Необязательное новое значение. Целое >=0; отрицательное становится 0. Ноль выключает проверку порога.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer — текущее сохранённое значение. Без аргумента только читает; с аргументом возвращает значение после применения правил выше. Это настройка, не результат движения.
 
-`value` — Non-negative Integer stamina threshold; 0 disables the check. Default=1.
+## Поведение
 
-## Пропущенные аргументы
-
-Getter arity 0 returns current threshold; setter arity 1 changes it. Default is 1; 0 disables the stamina guard.
-
-## Ограничения
-
-Current v50 Yoko behavior is fail/stop below the threshold, not an internal wait-until-regenerated loop. A script that wants to wait for stamina should do so explicitly before retrying movement.
+- Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
+- Возврат исходного значения показан для обычного завершения. После аварийной остановки следующие строки восстановления не выполняются.
+- По умолчанию 1. Значение 0 отключает эту локальную проверку; положительное задаёт минимальную выносливость. Ниже порога запуск отклоняется или движение останавливается, а не ждёт восстановления выносливости.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать настройку
 
 ```vb
-VAR result = UO.moveCheckStamina()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 1 аргументов
-
-```vb
-VAR arg1 = 1 # value
-VAR result = UO.moveCheckStamina(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.moveCheckStamina()
-UO.Print(CStr(result))
-```
-
-### 4. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.moveCheckStamina()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR value = UO.moveCheckStamina()
+    UO.Print(STR(value))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Аргументов нет, состояние не меняется.
+- value — числовое значение этой настройки.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Установить явное значение
 
-```csharp
-if (arguments.Length > 0) state.MoveCheckStamina = Math.Max(0, Arg(0)); return new InjectionValue(state.MoveCheckStamina);
+```vb
+SUB Main()
+    VAR applied = UO.moveCheckStamina(15)
+    UO.Print('Applied: ' + STR(applied))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- value=15. Целое >=0; отрицательное становится 0. Ноль выключает проверку порога.
+- applied показывает сохранённое значение, а не успешное достижение цели.
+
+### Пример 3. Применить на один участок скрипта
+
+```vb
+SUB Main()
+    VAR previous = UO.moveCheckStamina()
+    UO.moveCheckStamina(15)
+    VAR ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), TRUE, 0, FALSE, 0, 3000)
+    UO.moveCheckStamina(previous)
+    UO.Print(STR(ok))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- previous хранит исходную настройку; NewMoveXY ограничен 3000 мс.
+- Последняя команда восстанавливает настройку после обычного возврата движения.

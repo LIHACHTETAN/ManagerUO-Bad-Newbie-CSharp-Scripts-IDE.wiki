@@ -1,87 +1,78 @@
 # UO.moveTurnCost
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
 
-The getter returns the stored non-negative cost; the setter clamps negative input to 0. Scripted A* adds this cost whenever a candidate route changes direction after the first step, preferring straighter routes as the value grows.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Дополнительная стоимость изменения направления при поиске пути.
+
+## Точный синтаксис
 
 ```text
 UO.moveTurnCost() -> Any
 UO.moveTurnCost(value:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `value` — Необязательное новое значение. Целое >=0, отрицательное становится 0. Это вес маршрута, не миллисекунды: прямой шаг стоит 10, диагональный 14, а это добавка за поворот.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer — текущее сохранённое значение. Без аргумента только читает; с аргументом возвращает значение после применения правил выше. Это настройка, не результат движения.
 
-`value` — Non-negative Integer; 0 disables extra turn cost. Default=14.
+## Поведение
 
-## Пропущенные аргументы
-
-Getter arity 0 returns current extra turn cost; setter arity 1 changes it. Default is 14; 0 disables the extra turn penalty.
-
-## Ограничения
-
-Turn cost changes route preference, not server movement speed. Excessively high values can prefer a longer but straighter route.
+- Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
+- Возврат исходного значения показан для обычного завершения. После аварийной остановки следующие строки восстановления не выполняются.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать настройку
 
 ```vb
-VAR result = UO.moveTurnCost()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 1 аргументов
-
-```vb
-VAR arg1 = 1 # value
-VAR result = UO.moveTurnCost(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.moveTurnCost()
-UO.Print(CStr(result))
-```
-
-### 4. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.moveTurnCost()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR value = UO.moveTurnCost()
+    UO.Print(STR(value))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Аргументов нет, состояние не меняется.
+- value — числовое значение этой настройки.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Установить явное значение
 
-```csharp
-if (arguments.Length > 0) state.MoveTurnCost = Math.Max(0, Arg(0)); return new InjectionValue(state.MoveTurnCost);
+```vb
+SUB Main()
+    VAR applied = UO.moveTurnCost(14)
+    UO.Print('Applied: ' + STR(applied))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- value=14. Целое >=0, отрицательное становится 0. Это вес маршрута, не миллисекунды: прямой шаг стоит 10, диагональный 14, а это добавка за поворот.
+- applied показывает сохранённое значение, а не успешное достижение цели.
+
+### Пример 3. Применить на один участок скрипта
+
+```vb
+SUB Main()
+    VAR previous = UO.moveTurnCost()
+    UO.moveTurnCost(14)
+    VAR ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), TRUE, 0, FALSE, 0, 3000)
+    UO.moveTurnCost(previous)
+    UO.Print(STR(ok))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- previous хранит исходную настройку; NewMoveXY ограничен 3000 мс.
+- Последняя команда восстанавливает настройку после обычного возврата движения.

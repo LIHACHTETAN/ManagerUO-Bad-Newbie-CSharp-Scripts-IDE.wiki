@@ -1,75 +1,82 @@
 # UO.CountEx
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Предметы](Runtime-API-29-Items)
 
-Ищет предметы с типом ObjType и цветом Color в указанном контейнере Container (только верхний уровень, без подконтейнеров) и возвращает общее количество с учётом стеков ( FindFullQuantity ).
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Выполняет поиск и суммирует единицы найденных предметов.
+
+## Точный синтаксис
 
 ```text
 UO.CountEx(ObjType:Any, Color:Any, Container:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ObjType` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Color` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
-| `Container` | Container serial or a runtime container sentinel such as backpack/ground, according to the command contract. |
+- `type / ObjType` — Graphic/type предмета (например 0x0EED), не serial. -1 или 0xFFFF — любой type.
+- `color / Color` — Hue предмета; -1 или 0xFFFF — любой цвет. В Count(type) и CountGround(type) по умолчанию -1.
+- `container / Container` — В Count(type,color,container): my/-1 или 0 — все предметы, корневой владелец которых self (включая экипировку и вложенные сумки); backpack/serial — содержимое указанного контейнера рекурсивно; ground/1 — предметы и Mobile в мире. CountEx имеет другую схему: -1 — земля; конкретный serial — только прямое содержимое. Передавайте действительный serial, чтобы избежать неявного нуля неизвестного алиаса.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer — сумма max(1, Amount) найденных предметов; каждый Mobile добавляет 1. 0 без совпадений. Это число единиц, не число стопок. Одновременно обновляются FindItem, FindCount, FindFullQuantity и GetFoundItems.
+
+## Поведение
+
+- Count с одним или двумя аргументами ищет принадлежащие self предметы, включая экипировку и вложенные сумки. CountGround всегда ищет землю, включая подходящие Mobile, но исключая self.
+- Count(type,color,serial) обходит вложенные сумки, CountEx(type,color,serial) — только прямое содержимое. Ограничения FindDistance/FindVertical применяются к земле; Ignore применяется к найденным объектам.
+- Результат зависит от уже полученного содержимого контейнеров. Автоматического открытия и серверного запроса полного инвентаря нет.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Посчитать единицы золота
 
 ```vb
-VAR result = UO.CountEx(1, -1, backpack)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 1 # ObjType
-VAR arg2 = -1 # Color
-VAR arg3 = backpack # Container
-VAR result = UO.CountEx(arg1, arg2, arg3)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # ObjType
-    VAR arg2 = -1 # Color
-    VAR arg3 = backpack # Container
-    VAR result = UO.CountEx(arg1, arg2, arg3)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR units = UO.CountEx(0x0EED, -1, 'backpack')
+    UO.Print('Units: ' + STR(units))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- type=0x0EED, color=-1. Область — рюкзак; учитывайте различие рекурсивности Count/CountEx.
+- Одна стопка из 1000 даст units=1000, не 1.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Показать единицы и число объектов отдельно
 
-```csharp
-bridge.FindType(Arg(0), Arg(1), StealthContainer(2), -1, false);
-                    return new InjectionValue(bridge.FindFullQuantity());
+```vb
+SUB Main()
+    VAR units = UO.CountEx(0x0EED, -1, 'backpack')
+    VAR items = UO.FindCount()
+    UO.Print(STR(items) + ' items, ' + STR(units) + ' units')
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- FindCount читается сразу после Count, до другого поиска.
+- Две стопки по 50 дают 2 items и 100 units.
+
+### Пример 3. Продолжать только при достаточном количестве
+
+```vb
+SUB Main()
+    VAR units = UO.CountEx(0x0EED, -1, 'backpack')
+    IF units >= 100 THEN
+        UO.Print('Enough units known to the client')
+    ELSE
+        UO.Print('Not enough known units')
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- 100 — порог единиц в этом примере.
+- Это проверка снимка данных, не резервирование предметов. Между проверкой и переносом количество может измениться.

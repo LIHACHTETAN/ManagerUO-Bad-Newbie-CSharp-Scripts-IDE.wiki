@@ -1,68 +1,91 @@
 # UO.WaitForClientTargetResponse
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
 
-Ожидает завершения последнего локального выбора пользователем: 1 — callback получен, 0 — тайм-аут. Параметр в миллисекундах, шаг опроса не более 25 мс. Отмена тоже завершает запрос, поэтому проверяйте массив ClientTargetResponse().
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Ждёт завершения локального выбора ClientRequestObjectTarget/ClientRequestTileTarget.
+
+## Точный синтаксис
 
 ```text
 UO.WaitForClientTargetResponse(MaxWaitTimeMS:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `MaxWaitTimeMS` | Время в миллисекундах, если в описании команды не указана другая единица. Проверяйте отдельно значение 0. |
+- `MaxWaitTimeMS` — Максимальное время в миллисекундах. 0 и отрицательные значения дают одну проверку, без бесконечного ожидания.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer 1 — ответ уже получен, в том числе отмена; 0 — истёк тайм-аут. При 1 всё равно проверяйте длину ClientTargetResponse. При 0 сам курсор не закрывается автоматически.
+
+## Поведение
+
+- Ожидание проходит в потоке скрипта с интервалом до 25 мс и прерывается остановкой скрипта.
+- Без предыдущего ClientRequest* новый выбор не начинается.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Выбрать предмет или персонажа
 
 ```vb
-VAR result = UO.WaitForClientTargetResponse(1000)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 1000 # MaxWaitTimeMS
-VAR result = UO.WaitForClientTargetResponse(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1000 # MaxWaitTimeMS
-    VAR result = UO.WaitForClientTargetResponse(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    UO.ClientRequestObjectTarget()
+    IF UO.WaitForClientTargetResponse(5000) THEN
+        VAR result = UO.ClientTargetResponse()
+        IF GetArrayLength(result) = 5 THEN
+            UO.Print('Serial: ' + UO.Int2Hex(result[0]))
+        ELSE
+            UO.Print('Selection cancelled')
+        END IF
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- 5000 — тайм-аут ожидания клика в миллисекундах. Новый запрос сбрасывает предыдущий результат.
+- Массив из пяти полей означает выбранный объект. result[0] — serial, а не type.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Прочитать координаты выбранного тайла
 
-```csharp
-return new InjectionValue(bridge.WaitForClientTargetResponse(Arg(0)));
+```vb
+SUB Main()
+    UO.ClientRequestTileTarget()
+    IF UO.WaitForClientTargetResponse(5000) THEN
+        VAR result = UO.ClientTargetResponse()
+        IF GetArrayLength(result) = 5 THEN
+            UO.Print('Type: ' + UO.Int2Hex(result[1]))
+            UO.Print(STR(result[2]) + ',' + STR(result[3]) + ',' + STR(result[4]))
+        END IF
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- result[1] — graphic, result[2]/[3]/[4] — X/Y/Z. У тайла мира serial result[0] равен 0.
+- Тип, координаты и serial — отдельные поля. Индекса статического слоя в этом массиве нет.
+
+### Пример 3. Отмена является ответом, но не объектом
+
+```vb
+SUB Main()
+    UO.ClientRequestObjectTarget()
+    UO.CancelTarget()
+    IF UO.ClientTargetResponsePresent() THEN
+        VAR result = UO.ClientTargetResponse()
+        UO.Print('Fields: ' + STR(GetArrayLength(result)))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- CancelTarget отменяет локальный выбор; callback возвращает пустой результат.
+- ClientTargetResponsePresent даёт 1, но длина массива равна 0. Не обращайтесь к result[0] без проверки длины.

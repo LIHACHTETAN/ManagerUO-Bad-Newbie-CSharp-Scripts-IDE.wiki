@@ -1,12 +1,14 @@
 # UO.GetWorldItems
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Мир и клиент](Runtime-API-32-World-and-Client)
 
-Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает массив ID предметов мира либо выбранного контейнера.
+
+## Точный синтаксис
 
 ```text
 UO.GetWorldItems() -> Any
@@ -18,113 +20,73 @@ UO.GetWorldItems(type:Any, color:Any, distance:Any, container:Any, nearest:Any) 
 UO.GetWorldItems(type:Any, color:Any, distance:Any, container:Any, nearest:Any, maxZ:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `type` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
-| `color` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
-| `distance` | Distance/radius in tiles. Explicit distance overrides the shared FindDistance state for overloads that provide it. |
-| `container` | Container serial or a runtime container sentinel such as backpack/ground, according to the command contract. |
-| `nearest` | Boolean ordering flag. TRUE selects/orders nearest matches first; FALSE preserves the runtime search order. |
-| `maxZ` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `type` — Первый аргумент фильтрованной формы: graphic/type, -1 или 0xFFFF — любой. Это не serial. Без всех аргументов используется отдельная форма без фильтрации.
+- `color` — Hue; по умолчанию -1, любой цвет. 0xFFFF также допускает любой hue.
+- `distance` — Радиус в клетках по X/Y. Отрицательное значение или отсутствие используют FindDistance; 0 означает ту же клетку. Для контейнера проверяется расстояние до контейнера, не его внутренние X/Y.
+- `container` — По умолчанию земля. ground, числовые 0/1 и их строки — земля. backpack, my и числовой -1 — прямое содержимое рюкзака. Serial/hex-строка/алиас контейнера — его прямое содержимое; self выбирает предметы, чей родитель персонаж. Неизвестное имя и отсутствующий рюкзак дают пустой массив, не землю.
+- `nearest` — По умолчанию FALSE. TRUE сортирует по расстоянию, затем по числовому serial. Для одного контейнера расстояние у всех результатов одинаково.
+- `maxZ` — Допустимая разница высот относительно self. Отрицательное значение или отсутствие используют FindVertical; 0 требует ту же высоту. В контейнере берётся высота самого контейнера.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Array<Integer> — serial/ID предметов, не type, координаты или Amount. Пустой Array без совпадений. GetWorldItems() возвращает все загруженные предметы вне контейнеров без Ignore/дальности/высоты; GetWorldItems(type,...) использует перечисленные фильтры и Ignore. NPC/игроки не включаются ни в одну форму.
 
-Only loaded/current world and container items are available. Nearest ordering is based on the player position when enabled.
+## Поведение
+
+- Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера.
+- Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
+- Снимок FindItem/FindCount/GetFoundItems не меняется. Команда не открывает контейнер и не обходит вложенные сумки.
+- Для отключения ограничений недостаточно -1: это выбор текущей настройки, а не бесконечного радиуса. Укажите нужное неотрицательное distance/maxZ либо используйте форму без аргументов для всех загруженных предметов земли.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Посчитать все загруженные предметы земли
 
 ```vb
-VAR result = UO.GetWorldItems()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 6 аргументов
-
-```vb
-VAR arg1 = 0x0EED # type
-VAR arg2 = -1 # color
-VAR arg3 = 5 # distance
-VAR arg4 = backpack # container
-VAR arg5 = 1 # nearest
-VAR arg6 = 6 # maxZ
-VAR result = UO.GetWorldItems(arg1, arg2, arg3, arg4, arg5, arg6)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 1 аргументов
-
-```vb
-VAR result = UO.GetWorldItems(0x0EED)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.GetWorldItems(0x0EED, -1)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.GetWorldItems(0x0EED, -1, 5)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.GetWorldItems(0x0EED, -1, 5, backpack)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.GetWorldItems(0x0EED, -1, 5, backpack, 1)
-UO.Print(CStr(result))
-```
-
-### 8. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.GetWorldItems()
-UO.Print(CStr(result))
-```
-
-### 9. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.GetWorldItems()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR items = UO.GetWorldItems()
+    UO.Print(STR(GetArrayLength(items)))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__341_2`
+- Параметров нет: специальная форма без фильтров.
+- Результат не означает все предметы карты или сервера. Ignore здесь не применяется.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Найти ближайшую стопку нужного типа и цвета
 
-```csharp
-return new InjectionValue(bridge.GetWorldItems().Select(serial => new InjectionValue(serial)).ToArray());
+```vb
+SUB Main()
+    VAR items = UO.GetWorldItems(0x0EED, -1, 5, 'ground', TRUE, 3)
+    IF GetArrayLength(items) > 0 THEN
+        VAR item = items[0]
+        IF UO.Exists(item) THEN
+            UO.Print('Nearest ID: 0x' + Hex(item))
+        END IF
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- type=0x0EED — золото, color=-1 — любой; distance=5, container=ground, nearest=TRUE, maxZ=3.
+- Первая запись — ближайший подходящий неигнорируемый предмет; расстояние не проверяет стены или доступность переноса.
+
+### Пример 3. Посчитать прямое содержимое рюкзака
+
+```vb
+SUB Main()
+    VAR items = UO.GetWorldItems(-1, -1, 20, 'my', FALSE, 255)
+    UO.Print(STR(GetArrayLength(items)))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Любые type/color; my выбирает рюкзак. Расстояние 20 и перепад Z 255 относятся к контейнеру. FALSE сохраняет исходный порядок.
+- Считаются прямые items, не единицы в стопках и не содержимое вложенных сумок. Без рюкзака возвращается пустой Array.

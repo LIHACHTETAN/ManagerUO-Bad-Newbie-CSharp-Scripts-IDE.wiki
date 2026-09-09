@@ -1,6 +1,6 @@
 # Runtime API — Координаты
 
-**Версия 51.0.1 · Символов: 11**
+**Версия · Символов: 11**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

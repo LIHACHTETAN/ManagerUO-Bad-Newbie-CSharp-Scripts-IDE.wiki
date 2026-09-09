@@ -1,70 +1,87 @@
 # GetLandscapeTile
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает землю одной клетки текущей карты.
+
+## Точный синтаксис
 
 ```text
 GetLandscapeTile(x:Any, y:Any, map:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetLandscapeTile](API-UO-GetLandscapeTile). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `x` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `y` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `map` | Facet/map index. Standard values are 0=Felucca, 1=Trammel, 2=Ilshenar, 3=Malas, 4=Tokuno, 5=Ter Mur where supported by the shard/client data. |
+- `x` — X клетки текущей загруженной карты; мировая координата, не позиция внутри гампа.
+- `y` — Y клетки текущей загруженной карты; мировая координата, не позиция внутри гампа.
+- `map` — Номер карты. Если этот аргумент отсутствует в выбранной форме, используется текущая карта. Реальный клиент читает тайлы только текущей загруженной карты.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array из трёх Integer: `[0] graphic` — type земли; `[1] z` — мировая высота земли; `[2] flags` — младшие 32 бита tiledata-флагов. Если карта/клетка недоступна или земли нет, возвращается пустой массив `[]`. Это плоская запись, а не список из трёх тайлов.
+
+## Поведение
+
+- Данные относятся к текущей загруженной карте. Другая карта или недоступная клетка дают пустой массив. Прямые запросы тайлов могут дополнительно сообщать о несовпадении карты; GetWorldCell и GetWorldTilesArray сразу возвращают пустой массив без такого сообщения.
+- Индексы массивов начинаются с 0. Перед чтением поля проверяйте GetArrayLength. Z означает высоту в мире; layer — свойство экипировки из tiledata, а index — порядковый номер записи клетки.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Показать землю под персонажем
 
 ```vb
-VAR result = GetLandscapeTile(UO.GetX(), UO.GetY(), 3)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = UO.GetX() # x
-VAR arg2 = UO.GetY() # y
-VAR arg3 = 3 # map
-VAR result = GetLandscapeTile(arg1, arg2, arg3)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = UO.GetX() # x
-    VAR arg2 = UO.GetY() # y
-    VAR arg3 = 3 # map
-    VAR result = GetLandscapeTile(arg1, arg2, arg3)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
+    IF GetArrayLength(land) >= 3 THEN
+        UO.Print('Graphic: ' + CStr(land[0]))
+        UO.Print('Ground Z: ' + CStr(land[1]))
+    ELSE
+        UO.Print('Land is unavailable')
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
+- x/y берутся из позиции персонажа; map=WorldNum() выбирает текущую карту.
+- Наличие трёх полей проверяется до индексации; land[0] — graphic, land[1] — Z.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### Пример 2. Сравнить высоту соседней клетки
 
-</details>
+```vb
+SUB Main()
+    VAR land = UO.GetLandscapeTile(UO.GetX() + 1, UO.GetY(), UO.WorldNum())
+    IF GetArrayLength(land) >= 3 THEN
+        VAR deltaZ = land[1] - UO.GetZ()
+        UO.Print('Ground height difference: ' + CStr(deltaZ))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- x+1 — соседняя клетка, y и map сохраняются.
+- deltaZ сравнивает землю и персонажа. Это не проверка проходимости: мосты и статики учитываются отдельно.
+
+### Пример 3. Прочитать название найденной земли
+
+```vb
+SUB Main()
+    VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
+    IF GetArrayLength(land) >= 3 THEN
+        VAR name = UO.GetTileName(0, land[0])
+        UO.Print(name)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- group=0 выбирает землю; land[0] — graphic.
+- GetTileName возвращает текст, тогда как GetLandscapeTile возвращает массив.

@@ -1,72 +1,99 @@
 # UO.GetTooltipRec
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-If structured OPL data is not cached, requests it and waits up to approximately **120 ms** without blocking the UI thread.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает структурированные свойства: cliloc ID и параметры каждой записи OPL.
+
+## Точный синтаксис
 
 ```text
 UO.GetTooltipRec(ObjID:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ObjID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `ObjID` — Обязательный serial/ID объекта, не type и не cliloc. Допускается Integer, десятичная/hex-строка, self, backpack, lasttarget, finditem или имя AddObject. 0 означает отсутствие объекта.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Array<Array> — отдельный снимок строк свойств. Каждая строка равна [clilocID:Integer, parameters:Array<String>]. rows[i][0] — номер локализованного сообщения, rows[i][1] — массив параметров. GetArrayLength(rows) — число свойств; GetArrayLength(parameters) — число параметров одного свойства. Пустой массив при ObjID=0 или отсутствии полученных записей. Это не список ID предметов и не готовый текст.
 
-This is a Yoko array adaptation of the historical structured tooltip record.
+## Поведение
+
+- Данные TClilocRec из внешнего справочника представлены средствами BASIC: массивом строк. Count соответствует GetArrayLength(rows), Items[i].ClilocID — rows[i][0], Items[i].Params — rows[i][1].
+- Запись из кэша возвращается сразу. При отсутствии OPL запрашиваются свойства с ожиданием до 120 мс; отмена процедуры прерывает ожидание. Известная пустая OPL не вызывает ожидание.
+- Начальные служебные табуляции пропускаются как в ClilocLoader. Пустые внутренние параметры сохраняют позиции; #число сохраняется строкой для последующей локализации. Неизвестные параметры дают пустой массив.
+- Изменение возвращённого массива не меняет кэш клиента. Для текста используйте GetTooltip/GetCliloc; для перевода одной строки — GetClilocByID(clilocID, parameters).
+- Первичный справочник: https://stealth.od.ua/api/GetTooltipRec/ .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Посмотреть номера всех свойств
 
 ```vb
-VAR result = UO.GetTooltipRec(1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 1 # ObjID
-VAR result = UO.GetTooltipRec(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # ObjID
-    VAR result = UO.GetTooltipRec(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR rows = UO.GetTooltipRec('lasttarget')
+    VAR i = 0
+    WHILE i < GetArrayLength(rows)
+        VAR row = rows[i]
+        UO.Print('Cliloc: ' + STR(row[0]))
+        i = i + 1
+    WEND
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- ObjID=lasttarget — объект. rows содержит свойства, i — индекс от 0. row[0] является cliloc, а не serial.
+- Цикл не выполняется для пустого массива. Каждая запись обрабатывается один раз.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Перевести каждую запись с её параметрами
 
-```csharp
-return new InjectionValue(bridge.GetTooltipClilocs(Arg(0)).Select(cliloc => new InjectionValue(cliloc)).ToArray());
+```vb
+SUB Main()
+    VAR rows = UO.GetTooltipRec('lasttarget')
+    VAR i = 0
+    WHILE i < GetArrayLength(rows)
+        VAR row = rows[i]
+        VAR text = UO.GetClilocByID(row[0], row[1])
+        UO.Print(text)
+        i = i + 1
+    WEND
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- GetClilocByID получает clilocID=row[0] и массив подстановок=row[1].
+- Параметры сохраняют порядок. Не передавайте весь row вместо массива параметров.
+
+### Пример 3. Получить числовой параметр известного свойства
+
+```vb
+SUB Main()
+    VAR rows = UO.GetTooltipRec('lasttarget')
+    VAR wanted = 1060401
+    VAR i = 0
+    WHILE i < GetArrayLength(rows)
+        VAR row = rows[i]
+        VAR args = row[1]
+        IF row[0] = wanted AND GetArrayLength(args) > 0 THEN
+            IF IsNumeric(args[0]) THEN
+                UO.Print('Value: ' + STR(Val(args[0])))
+            END IF
+        END IF
+        i = i + 1
+    WEND
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- wanted — пример ID свойства; замените нужным cliloc. args[0] — первый параметр, исходно String.
+- Перед Val проверяются число параметров и числовой формат. Параметр может быть текстом или ссылкой #cliloc.

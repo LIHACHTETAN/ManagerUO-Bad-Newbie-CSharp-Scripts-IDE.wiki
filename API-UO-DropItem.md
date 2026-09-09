@@ -1,77 +1,84 @@
 # UO.DropItem
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Перемещение предметов](Runtime-API-22-Item-Movement)
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Сбрасывает предмет, ранее успешно взятый Drag/DragItem в том же runtime.
+
+## Точный синтаксис
 
 ```text
 UO.DropItem(MoveIntoID:Any, X:Any, Y:Any, Z:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `MoveIntoID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `X` | World/tile X coordinate. |
-| `Y` | World/tile Y coordinate. |
-| `Z` | World/tile Z coordinate. |
+- `MoveIntoID` — Serial назначения, backpack либо установленное имя AddObject. Число 0 означает землю. Используйте backpack, а не self: этот низкоуровневый аргумент разрешает self в serial персонажа.
+- `X` — Для контейнера — место внутри гампа (-1/65535 автоматически); для земли — мировая X.
+- `Y` — Для контейнера — место внутри гампа (-1/65535 автоматически); для земли — мировая Y.
+- `Z` — Высота сброса; в контейнере обычно 0, на земле фактическая Z точки.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer 1 — сброс отправлен и курсор отмечен Dropped; 0 — не было успешного DragItem, курсор изменился/недоступен или назначение недопустимо. Метадата Any совместимости не меняет этот результат. Это не количество и не serial.
+
+## Поведение
+
+- Требуются все четыре аргумента. Этот вариант не берёт предмет заново; Drop и MoveItem выполняют полный перенос по serial.
+- Проверяется, что удерживается именно предмет, запомненный этим runtime. Чужой либо вручную взятый предмет не должен сбрасываться случайно.
+- После отправки память захвата очищается. Установленный GrabDelay добавляет паузу в потоке скрипта. Серверный отказ возможен после возврата.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Автоматическое место в рюкзаке
 
 ```vb
-VAR result = UO.DropItem(1, UO.GetX(), UO.GetY(), UO.GetZ())
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 1 # MoveIntoID
-VAR arg2 = UO.GetX() # X
-VAR arg3 = UO.GetY() # Y
-VAR arg4 = UO.GetZ() # Z
-VAR result = UO.DropItem(arg1, arg2, arg3, arg4)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # MoveIntoID
-    VAR arg2 = UO.GetX() # X
-    VAR arg3 = UO.GetY() # Y
-    VAR arg4 = UO.GetZ() # Z
-    VAR result = UO.DropItem(arg1, arg2, arg3, arg4)
-    UO.Print(CStr(result))
+SUB Main()
+    IF UO.DragItem('loot', 0) THEN
+        VAR ok = UO.DropItem('backpack', -1, -1, 0)
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- MoveIntoID=backpack, X/Y=-1, Z=0.
+- Проверяется успешный захват до сброса.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Место внутри сундука
 
-```csharp
-return new InjectionValue(bridge.DropDraggedItem(Arg(0), Arg(1), Arg(2), Arg(3)));
+```vb
+SUB Main()
+    IF UO.Drag('loot', 10) THEN
+        VAR ok = UO.DropItem('chest', 60, 70, 0)
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- chest задан через AddObject. X=60/Y=70 — координаты в его гампе.
+- amount=10 относится к Drag, у DropItem собственного количества нет.
+
+### Пример 3. Положить на землю под персонажем
+
+```vb
+SUB Main()
+    VAR x = UO.GetX()
+    VAR y = UO.GetY()
+    VAR z = UO.GetZ()
+    IF UO.DragItem('loot', 0) THEN
+        VAR ok = UO.DropItem(0, x, y, z)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- MoveIntoID=0 явно выбирает землю.
+- X/Y/Z — точка мира, а не координаты контейнера.

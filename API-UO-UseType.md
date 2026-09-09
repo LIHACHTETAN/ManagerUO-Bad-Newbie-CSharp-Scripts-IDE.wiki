@@ -1,6 +1,6 @@
 # UO.UseType
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Использование предметов](Runtime-API-02-Item-Use)
 
@@ -9,17 +9,17 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 ## Синтаксис
 
 ```text
-UO.UseType(type:Integer) -> Integer
-UO.UseType(type:String) -> Integer
 UO.UseType(ObjType:Any, Color:Any) -> Any
-UO.UseType(type:Integer, color:Integer) -> Integer
-UO.UseType(type:Integer, color:String) -> Integer
-UO.UseType(type:String, color:Integer) -> Integer
-UO.UseType(type:String, color:String) -> Integer
 UO.UseType(type:Any, color:Any, container:Any) -> Integer
 UO.UseType(type:Any, color:Any, container:Any, distance:Any) -> Integer
 UO.UseType(type:Any, color:Any, container:Any, distance:Any, nearest:Any) -> Integer
 UO.UseType(type:Any, color:Any, container:Any, distance:Any, nearest:Any, maxZ:Any) -> Integer
+UO.UseType(type:Integer) -> Integer
+UO.UseType(type:Integer, color:Integer) -> Integer
+UO.UseType(type:Integer, color:String) -> Integer
+UO.UseType(type:String) -> Integer
+UO.UseType(type:String, color:Integer) -> Integer
+UO.UseType(type:String, color:String) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -121,7 +121,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_18`

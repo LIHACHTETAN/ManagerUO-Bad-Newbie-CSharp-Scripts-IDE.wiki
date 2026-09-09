@@ -1,80 +1,77 @@
 # UO.LastStepQUsedDoor
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
 
-When `moveOpenDoor` is enabled, `StepQ` now probes the actual ClassicUO door in the step direction and updates this state automatically before queuing the step. If no represented door is found, the normal OpenDoor fallback is still attempted but the automatic recognized-door flag remains `0`.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает либо вручную изменяет отметку попытки открытия двери последней командой StepQ.
+
+## Точный синтаксис
 
 ```text
 UO.LastStepQUsedDoor() -> Any
 UO.LastStepQUsedDoor(value:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `value` — Необязательное целое. С аргументом сохраняется ровно это число; без аргумента выполняется чтение.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Integer — сохранённая отметка. Обычный StepQ сбрасывает её в 0 и при включённом moveOpenDoor записывает результат TryOpenDoorForStep: 1 при обнаруженной попытке, 0 иначе. Ручная форма допускает и другие числа. Это не serial двери и не подтверждение её открытия.
 
-The automatic value represents a door recognized by ClassicUO's world object model. A shard-specific/fallback open-door action with no represented door object cannot be positively identified.
+## Поведение
+
+- Проверка не читает состояние двери с сервера. Резервный вызов OpenDoor не меняет нулевую отметку.
+- При раннем отказе StepQ из-за соединения/выносливости сброс ещё не выполняется, поэтому может остаться предыдущее значение.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать отметку
 
 ```vb
-VAR result = UO.LastStepQUsedDoor()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 1 аргументов
-
-```vb
-VAR arg1 = 1 # value
-VAR result = UO.LastStepQUsedDoor(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.LastStepQUsedDoor()
-UO.Print(CStr(result))
-```
-
-### 4. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.LastStepQUsedDoor()
-    UO.Print(CStr(result))
+SUB Main()
+    UO.Print(STR(UO.LastStepQUsedDoor()))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Без аргументов читается сохранённое число.
+- Не используйте его как ID для UseObject.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Сбросить перед попыткой шага
 
-```csharp
-if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
-                    return new InjectionValue(state.LastStepUsedDoor);
+```vb
+SUB Main()
+    UO.LastStepQUsedDoor(0)
+    VAR status = UO.StepQ(2, FALSE)
+    UO.Print(STR(UO.LastStepQUsedDoor()))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- value=0 очищает прежнюю отметку. direction=2 — E; run=FALSE.
+- Результат StepQ и отметка двери имеют разные значения.
+
+### Пример 3. Сохранить и восстановить отметку
+
+```vb
+SUB Main()
+    VAR previous = UO.LastStepQUsedDoor()
+    UO.LastStepQUsedDoor(0)
+    UO.Print(STR(UO.LastStepQUsedDoor()))
+    UO.LastStepQUsedDoor(previous)
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- previous — сохранённое значение.
+- Ручное восстановление не выполняет никаких действий с дверью.

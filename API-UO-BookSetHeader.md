@@ -1,6 +1,6 @@
 # UO.BookSetHeader
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
@@ -9,7 +9,7 @@ Finds the currently open `ModernBookGump`, verifies that it is editable, updates
 ## Синтаксис
 
 ```text
-UO.BookSetHeader(Title:Any, Author:Any) -> Any
+UO.BookSetHeader(Title:Any, Author:Any) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -67,7 +67,7 @@ ReadResult()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 

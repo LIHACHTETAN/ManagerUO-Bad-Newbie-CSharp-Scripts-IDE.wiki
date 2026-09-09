@@ -1,12 +1,14 @@
 # UO.GetMobiles
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Enumerates loaded World.Mobiles only; ordinary Item objects are excluded. Optional filters and nearest ordering are applied by the shared Search Core.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает ID загруженных персонажей, NPC и монстров по фильтрам.
+
+## Точный синтаксис
 
 ```text
 UO.GetMobiles() -> Any
@@ -20,130 +22,79 @@ UO.GetMobiles(distance:Any, notoriety:Any, body:Any, maxZ:Any, nearest:Any, incl
 UO.GetMobiles(distance:Any, notoriety:Any, body:Any, maxZ:Any, nearest:Any, includeSelf:Any, aliveOnly:Any, visibleOnly:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `distance` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety` | Actual ClassicUO Mobile.Notoriety value or supported mask/string form; it is not inferred from hue/name/body. |
-| `body` | Item/mobile/tile type (graphic/body ID). -1/0xFFFF may mean wildcard only for commands that document it. |
-| `maxZ` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `nearest` | Boolean ordering flag. TRUE selects/orders nearest matches first; FALSE preserves the runtime search order. |
-| `includeSelf` | Boolean. TRUE allows the player mobile to be included; FALSE excludes self. |
-| `aliveOnly` | Логический флаг: 0 — выключено, 1 — включено. Значение при пропуске зависит от перегрузки. |
-| `visibleOnly` | Логический флаг: 0 — выключено, 1 — включено. Значение при пропуске зависит от перегрузки. |
+- `distance` — Радиус в клетках. По умолчанию/при отрицательном значении берётся FindDistance, 0 — только та же клетка.
+- `notoriety` — Число, массив чисел или строка с разделителем |, например "3|4|5". -1/0xFFFF, пустая маска или any означают отсутствие ограничения. Маска только из ошибочного текста не совпадает ни с чем. Используется значение notoriety: 1 innocent, 2 ally, 3 gray, 4 criminal, 5 enemy, 6 murderer, 7 invulnerable; 0 — неизвестное состояние.
+- `body` — Число, массив чисел или строка с разделителем |, например "3|4|5". -1/0xFFFF, пустая маска или any означают отсутствие ограничения. Маска только из ошибочного текста не совпадает ни с чем. Это graphic/body персонажа, например 0x0190 или 0x0191, не serial.
+- `maxZ` — Максимальная абсолютная разность Z с self. По умолчанию/при отрицательном значении FindVertical; 0 требует одинаковую высоту.
+- `nearest` — TRUE сортирует по расстоянию, затем по serial. По умолчанию FALSE.
+- `includeSelf` — TRUE разрешает своего персонажа при выполнении остальных фильтров. По умолчанию FALSE.
+- `aliveOnly` — TRUE исключает тех, для кого IsDead возвращает 1. По умолчанию FALSE. Это не сравнение HP с нулём.
+- `visibleOnly` — TRUE требует IsVisible=1 по текущему состоянию клиента. По умолчанию FALSE. Это не проверка прямой видимости через стены CheckLOS.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Array<Integer> — serial/ID Mobile, а не их body, имя или запись GetMobile. Нет совпадений — пустой Array. Даже форма без аргументов применяет FindDistance, FindVertical и Ignore и исключает self; это отличается от GetWorldItems() без аргументов.
 
-Only currently loaded mobiles can be returned. Objects outside the loaded ClassicUO world are unavailable to this call.
+## Поведение
+
+- Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера.
+- Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
+- Команда не меняет снимок FindItem/FindCount/GetFoundItems. Игнорируемые serial исключаются во всех формах. Сортировка включается только nearest=TRUE.
+- Фильтры работают с данными клиента; отсутствие ID может означать выход из загруженной области, а не отсутствие персонажа на сервере.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Список с текущими настройками поиска
 
 ```vb
-VAR result = UO.GetMobiles()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 8 аргументов
-
-```vb
-VAR arg1 = 5 # distance
-VAR arg2 = -1 # notoriety
-VAR arg3 = 0x0EED # body
-VAR arg4 = 4 # maxZ
-VAR arg5 = 1 # nearest
-VAR arg6 = 6 # includeSelf
-VAR arg7 = 7 # aliveOnly
-VAR arg8 = 8 # visibleOnly
-VAR result = UO.GetMobiles(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 1 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5, -1)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5, -1, 0x0EED)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5, -1, 0x0EED, 4)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5, -1, 0x0EED, 4, 1)
-UO.Print(CStr(result))
-```
-
-### 8. Перегрузка: 6 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5, -1, 0x0EED, 4, 1, 6)
-UO.Print(CStr(result))
-```
-
-### 9. Перегрузка: 7 аргументов
-
-```vb
-VAR result = UO.GetMobiles(5, -1, 0x0EED, 4, 1, 6, 7)
-UO.Print(CStr(result))
-```
-
-### 10. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.GetMobiles()
-UO.Print(CStr(result))
-```
-
-### 11. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.GetMobiles()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR mobiles = UO.GetMobiles()
+    UO.Print(STR(GetArrayLength(mobiles)))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__341_1`
+- Параметров нет: используются FindDistance/FindVertical, без self.
+- Количество — число подходящих Mobile. Вещи и тайлы не включаются.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Ближайший живой видимый противник
 
-```csharp
-return new InjectionValue(bridge.GetMobiles().Select(serial => new InjectionValue(serial)).ToArray());
+```vb
+SUB Main()
+    VAR mobiles = UO.GetMobiles(12, '3|4|5|6', -1, 10, TRUE, FALSE, TRUE, TRUE)
+    IF GetArrayLength(mobiles) > 0 THEN
+        VAR target = mobiles[0]
+        IF UO.Exists(target) THEN
+            UO.Print(UO.GetName(target))
+        END IF
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- distance=12; notoriety=3/4/5/6; любой body; перепад Z<=10; nearest=TRUE; self исключён; aliveOnly и visibleOnly включены.
+- target — serial ближайшего совпадения. Пример не атакует и не делает вывод о проходимости пути.
+
+### Пример 3. Люди двух body с включением себя
+
+```vb
+SUB Main()
+    VAR mobiles = UO.GetMobiles(20, -1, '0x0190|0x0191', 20, FALSE, TRUE)
+    VAR i = 0
+    WHILE i < GetArrayLength(mobiles)
+        UO.Print('ID: 0x' + Hex(mobiles[i]))
+        i = i + 1
+    WEND
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- distance=20, любая notoriety, body=0x0190/0x0191, maxZ=20; сортировка выключена; includeSelf=TRUE.
+- Неуказанные aliveOnly/visibleOnly равны FALSE. Это проверка body, которая не отличает настоящего игрока от NPC с тем же body.

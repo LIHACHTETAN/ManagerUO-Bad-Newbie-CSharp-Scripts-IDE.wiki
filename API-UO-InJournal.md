@@ -1,6 +1,6 @@
 # UO.InJournal
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
@@ -10,13 +10,13 @@ Searches the current Injection journal from newest toward older retained lines, 
 
 ```text
 UO.InJournal(Str:Any) -> Any
-UO.InJournal(pattern:String) -> Integer
-UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any, caseSensitive:Any) -> Integer
+UO.InJournal(pattern:String) -> Integer
+UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -125,7 +125,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_23`

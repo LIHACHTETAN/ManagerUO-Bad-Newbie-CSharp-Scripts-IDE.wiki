@@ -1,6 +1,6 @@
 # Runtime API — Сопротивления
 
-**Версия 51.0.1 · Символов: 40**
+**Версия · Символов: 40**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

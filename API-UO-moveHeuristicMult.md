@@ -1,87 +1,78 @@
 # UO.moveHeuristicMult
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
 
-The getter returns the configured non-negative weight; the setter clamps negative input to 0. MoveTo applies max(1,value). Optimized=TRUE uses that weight in the A* remaining-distance cost; Optimized=FALSE forces an effective value of 1 for that request.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Множитель эвристики Pathfinder в процентах.
+
+## Точный синтаксис
 
 ```text
 UO.moveHeuristicMult() -> Any
 UO.moveHeuristicMult(value:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `value` — Необязательное новое значение. Целое >=0 сохраняется; перед поиском минимум 1. Значение 100 соответствует обычной оценке; >100 может предпочесть более быстрый поиск без гарантии минимальной стоимости. При Optimized=FALSE используется 1.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer — текущее сохранённое значение. Без аргумента только читает; с аргументом возвращает значение после применения правил выше. Это настройка, не результат движения.
 
-`value` — Non-negative Integer; default=93, effective minimum=1. Used only as the configured heuristic weight when Optimized=TRUE.
+## Поведение
 
-## Пропущенные аргументы
-
-Getter arity 0 returns current configured weight; setter arity 1 changes it. Default is 93; effective movement minimum is 1.
-
-## Ограничения
-
-A weighted heuristic trades search thoroughness for goal-directed speed. The goal is still finalized only when it is the cheapest queued candidate, but heuristic weights above the admissible scale can intentionally trade global shortest-path optimality for faster goal-directed planning; use smaller weights when shortest detours matter more than planning speed.
+- Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
+- Возврат исходного значения показан для обычного завершения. После аварийной остановки следующие строки восстановления не выполняются.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать настройку
 
 ```vb
-VAR result = UO.moveHeuristicMult()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 1 аргументов
-
-```vb
-VAR arg1 = 1 # value
-VAR result = UO.moveHeuristicMult(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.moveHeuristicMult()
-UO.Print(CStr(result))
-```
-
-### 4. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.moveHeuristicMult()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR value = UO.moveHeuristicMult()
+    UO.Print(STR(value))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Аргументов нет, состояние не меняется.
+- value — числовое значение этой настройки.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Установить явное значение
 
-```csharp
-if (arguments.Length > 0) state.MoveHeuristicMultiplier = Math.Max(0, Arg(0)); return new InjectionValue(state.MoveHeuristicMultiplier);
+```vb
+SUB Main()
+    VAR applied = UO.moveHeuristicMult(100)
+    UO.Print('Applied: ' + STR(applied))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- value=100. Целое >=0 сохраняется; перед поиском минимум 1. Значение 100 соответствует обычной оценке; >100 может предпочесть более быстрый поиск без гарантии минимальной стоимости. При Optimized=FALSE используется 1.
+- applied показывает сохранённое значение, а не успешное достижение цели.
+
+### Пример 3. Применить на один участок скрипта
+
+```vb
+SUB Main()
+    VAR previous = UO.moveHeuristicMult()
+    UO.moveHeuristicMult(100)
+    VAR ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), TRUE, 0, FALSE, 0, 3000)
+    UO.moveHeuristicMult(previous)
+    UO.Print(STR(ok))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- previous хранит исходную настройку; NewMoveXY ограничен 3000 мс.
+- Последняя команда восстанавливает настройку после обычного возврата движения.

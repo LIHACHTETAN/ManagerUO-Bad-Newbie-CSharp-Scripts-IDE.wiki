@@ -1,6 +1,6 @@
 # UO.Grab
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Перемещение предметов](Runtime-API-22-Item-Movement)
 
@@ -10,13 +10,13 @@
 
 ```text
 UO.Grab() -> Integer
-UO.Grab(id:Any) -> Integer
 UO.Grab(Count:Any, ObjID:Any) -> Any
+UO.Grab(amount:Any, item:Any, container:Any) -> Integer
+UO.Grab(amount:Any, item:Any, container:Any, timeout:Any) -> Integer
 UO.Grab(amount:Integer, id:Integer) -> Integer
 UO.Grab(amount:Integer, id:String) -> Integer
 UO.Grab(amount:String, id:String) -> Integer
-UO.Grab(amount:Any, item:Any, container:Any) -> Integer
-UO.Grab(amount:Any, item:Any, container:Any, timeout:Any) -> Integer
+UO.Grab(id:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -100,7 +100,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_20`

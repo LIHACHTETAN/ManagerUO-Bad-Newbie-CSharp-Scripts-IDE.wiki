@@ -1,6 +1,6 @@
 # Runtime API — Прицел и цели
 
-**Версия 51.0.1 · Символов: 26**
+**Версия · Символов: 26**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

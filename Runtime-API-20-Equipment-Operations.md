@@ -1,6 +1,6 @@
 # Runtime API — Операции экипировки
 
-**Версия 51.0.1 · Символов: 27**
+**Версия · Символов: 27**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

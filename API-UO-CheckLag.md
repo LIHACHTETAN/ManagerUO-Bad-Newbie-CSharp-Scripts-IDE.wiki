@@ -1,6 +1,6 @@
 # UO.CheckLag
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
@@ -10,8 +10,8 @@ Sends a tokenized 0x73 ping packet and waits for the matching server echo up to 
 
 ```text
 UO.CheckLag() -> Integer
-UO.CheckLag(timeoutMS:Any) -> Any
 UO.CheckLag(timeout:Any, retries:Any) -> Integer
+UO.CheckLag(timeoutMS:Any) -> Any
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -79,7 +79,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.CheckLag`

@@ -1,6 +1,6 @@
 # Runtime API — Постоянное состояние
 
-**Версия 51.0.1 · Символов: 278**
+**Версия · Символов: 278**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
@@ -1284,7 +1284,7 @@ Registers a repeating handler through the same live-state event engine as `UO.Se
 <a id="api-uo-setshowz"></a>
 ### [UO.SetShowZ](API-UO-SetShowZ)
 
-Сохраняет локальный флаг showZ (0/1). В 51.0.1 этот флаг не подключён к отрисовке: команда сама не включает отображение высоты. Не следует описывать её как действующий переключатель UI.
+Сохраняет локальный флаг showZ (0/1). В  этот флаг не подключён к отрисовке: команда сама не включает отображение высоты. Не следует описывать её как действующий переключатель UI.
 
 <a id="api-uo-setsilentmode"></a>
 ### [UO.SetSilentMode](API-UO-SetSilentMode)

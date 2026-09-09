@@ -1,67 +1,81 @@
 # UO.FindItem
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Именованные параметры](Runtime-API-08-Named-Parameters)
 
-Возвращает ID последнего объекта, найденного через FindType , FindTypeEx или FindTypesArrayEx .
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает serial первого результата последнего обычного поиска.
+
+## Точный синтаксис
 
 ```text
 UO.FindItem() -> Any
-UO.FindItem -> Integer (чтение без скобок)
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — serial/ID первого найденного объекта, 0 при отсутствии результата. Это числовой serial, тогда как FindType возвращает hex-строку или пустую строку. Не возвращает type.
+
+## Поведение
+
+- Данные принадлежат последнему обычному поиску этого скрипта. FindType с 1–5 аргументами, FindTypeEx, Count/CountEx/CountGround заменяют результаты. Расширенные фильтрованные команды персонажей не обязаны менять этот снимок.
+- Новый поиск без совпадений обнуляет FindItem, FindCount и FindFullQuantity и очищает GetFoundItems. Чтение результата само по себе новый поиск не запускает.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Измерить результат поиска золота
 
 ```vb
-VAR result = UO.FindItem()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.FindItem()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.FindItem()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR found = UO.FindType(0x0EED, -1, 'backpack')
+    VAR value = UO.FindItem()
+    UO.Print(STR(value))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- type=0x0EED — золото; color=-1 — любой hue; backpack — только прямое содержимое рюкзака в этой форме FindType.
+- Integer — serial/ID первого найденного объекта, 0 при отсутствии результата. Это числовой serial, тогда как FindType возвращает hex-строку или пустую строку. Не возвращает type.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Сравнить предметы и единицы
 
-```csharp
-return new InjectionValue(bridge.FindItem);
+```vb
+SUB Main()
+    VAR found = UO.FindType(0x0EED, -1, 'backpack')
+    UO.Print('Items: ' + STR(UO.FindCount()))
+    UO.Print('First stack: ' + STR(UO.FindQuantity()))
+    UO.Print('All units: ' + STR(UO.FindFullQuantity()))
+    UO.Print('First ID: 0x' + Hex(UO.FindItem()))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Все четыре чтения относятся к одному поиску, пока между ними не вызван другой поиск.
+- Например, две стопки по 50: Items=2, First stack=50, All units=100; First ID содержит уникальный ID одной стопки.
+
+### Пример 3. Сохранить результат до следующего поиска
+
+```vb
+SUB Main()
+    VAR found = UO.FindType(0x0EED, -1, 'backpack')
+    VAR saved = UO.FindItem()
+    found = UO.FindType(0x0F7A, -1, 'backpack')
+    UO.Print('Saved: ' + STR(saved))
+    UO.Print('Current: ' + STR(UO.FindItem()))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Первый type — золото, второй 0x0F7A — отдельный тип реагента. Новая команда меняет общий снимок.
+- saved остаётся числом из первого поиска. Второе чтение относится к реагенту даже при отсутствии совпадений.

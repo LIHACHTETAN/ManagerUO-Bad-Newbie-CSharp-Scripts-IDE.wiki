@@ -1,6 +1,6 @@
 # UO.SetJournalLine
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
@@ -9,8 +9,8 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 ## Синтаксис
 
 ```text
+UO.SetJournalLine(StringIndex:Any, Text:Any) -> Unit
 UO.SetJournalLine(index:Integer) -> Unit
-UO.SetJournalLine(StringIndex:Any, Text:Any) -> Any
 UO.SetJournalLine(index:Integer, text:String) -> Unit
 ```
 
@@ -66,7 +66,7 @@ RunAction()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.SetJournalLine`

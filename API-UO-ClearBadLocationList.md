@@ -1,66 +1,76 @@
 # UO.ClearBadLocationList
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Списки и глобальные значения](Runtime-API-33-Lists-and-Globals)
 
-Очищает список непроходимых точек, используемый pathfinder’ом.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Удаляет все пары, сохранённые SetBadLocation.
+
+## Точный синтаксис
 
 ```text
-UO.ClearBadLocationList() -> Any
+UO.ClearBadLocationList() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число шагов.
+
+## Поведение
+
+- Не меняет карту, персонажей или препятствия на сервере. Очищается только прикладной список runtime.
+- Уже полученный массив пути и снимок запретов идущего маршрута не изменяются. Для нового результата повторите запрос пути или запустите движение заново. Список SetBadObject очищается отдельно.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Очистить список
 
 ```vb
-VAR result = UO.ClearBadLocationList()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.ClearBadLocationList()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.ClearBadLocationList()
-    UO.Print(CStr(result))
+SUB Main()
+    UO.ClearBadLocationList()
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Параметров нет.
+- Возвращаемого значения нет.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Начать новый набор запретов
 
-```csharp
-state.BadLocations.Clear(); return InjectionValue.Unit;
+```vb
+SUB Main()
+    UO.ClearBadLocationList()
+    UO.SetBadLocation(1445, 1690)
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Сначала удаляются прежние пары, затем добавляется новая.
+- Это не физическое препятствие и не изменение клиентской карты.
+
+### Пример 3. Повторить расчёт после очистки
+
+```vb
+SUB Main()
+    UO.ClearBadLocationList()
+    VAR path = UO.GetPathArray(UO.GetX() + 4, UO.GetY(), TRUE, 0)
+    IF GetArrayLength(path) == 0 THEN
+        UO.Print("No complete path under current constraints")
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Цель — четыре клетки восточнее, Optimized=TRUE, Accuracy=0.
+- Пустой массив после очистки может объясняться обычным препятствием или лимитом поиска.

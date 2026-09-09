@@ -1,6 +1,6 @@
 # Runtime API — Настройки движения
 
-**Версия 51.0.1 · Символов: 6**
+**Версия · Символов: 6**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

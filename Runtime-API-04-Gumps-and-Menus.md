@@ -1,6 +1,6 @@
 # Runtime API — Гампы и меню
 
-**Версия 51.0.1 · Символов: 55**
+**Версия · Символов: 55**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

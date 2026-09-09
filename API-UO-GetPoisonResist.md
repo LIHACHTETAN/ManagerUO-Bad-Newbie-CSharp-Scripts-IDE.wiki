@@ -1,65 +1,80 @@
 # UO.GetPoisonResist
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сопротивления](Runtime-API-21-Resistances)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает сопротивление яду из модели клиента.
+
+## Точный синтаксис
 
 ```text
 UO.GetPoisonResist() -> Integer
-UO.GetPoisonResist -> Integer (чтение без скобок)
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — поле PoisonResistance собственного персонажа. Это сопротивление, а не признак текущего отравления; для состояния используйте Poisoned.
+
+## Поведение
+
+- Читаются уже полученные локальные данные. Запрос не открывает status и не заставляет сервер прислать обновление. После смерти, перехода карты или удаления объекта значения могут измениться между двумя вызовами.
+- Это функции чтения: присваивание результата переменной сохраняет снимок. Оно не изменяет характеристику персонажа. Имена нечувствительны к регистру; используйте именно показанную форму с нужным числом аргументов.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Вывести текущее значение своего персонажа
 
 ```vb
-VAR result = UO.GetPoisonResist()
-UO.Print(CStr(result))
+SUB Main()
+    VAR value = UO.GetPoisonResist()
+    UO.Print('GetPoisonResist: ' + STR(value))
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- Вызов без аргументов относится к self. Сопротивление яду сохраняется в value.
+- STR преобразует число для вывода и не меняет смысл результата.
+
+### Пример 2. Использовать значение в прикладной проверке
 
 ```vb
-VAR result = UO.GetPoisonResist()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    VAR value = UO.GetPoisonResist()
+    IF value < 50 THEN
+        UO.Print('Known poison resistance is below 50')
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- Значение читается один раз без аргументов. Сопротивление яду используется в показанном расчёте или условии.
+- Числовые пороги — пример условий скрипта, а не новые пределы клиента. Поле сохраняет серверные единицы и ограничения, описанные выше.
+
+### Пример 3. Наблюдать изменение за одну секунду
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = UO.GetPoisonResist()
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    VAR before = UO.GetPoisonResist()
+    WAIT(1000)
+    VAR after = UO.GetPoisonResist()
+    IF before <> after THEN
+        UO.Print('Before: ' + STR(before) + '; after: ' + STR(after))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass40_0.<RegisterCharacterGetterAliases>b__19`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Оба вызова без аргумента читают своё текущее значение. WAIT(1000) даёт паузу в миллисекундах между снимками.
+- Сравнивается изменение: сопротивление яду. Пример ничего не изменяет в мире и не ждёт бесконечно. События внутри этой секунды могут быть пропущены.

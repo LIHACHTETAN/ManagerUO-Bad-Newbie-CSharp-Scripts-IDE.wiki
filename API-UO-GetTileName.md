@@ -1,73 +1,87 @@
 # UO.GetTileName
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает название graphic из записи tiledata.
+
+## Точный синтаксис
 
 ```text
 UO.GetTileName(group:Any, tileId:Any) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `group` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `tileId` | Graphic/body/tile ID. Use decimal or 0x-prefixed hexadecimal; wildcard -1/0xFFFF is valid only for overloads whose Behavior explicitly supports wildcard matching. |
+- `group` — 0 — таблица земли (land); 1 — таблица статических graphic. Реализация считает любое ненулевое group второй таблицей; используйте 0 или 1.
+- `tileId` — Graphic/type записи в tiledata, обычно целое 0…65535. Это не serial предмета и не индекс статики внутри клетки.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+String — название из игровых файлов tiledata. Пустая строка означает пустое имя или недопустимый tileId. Название берётся из ресурсов игры и не переводится автоматически на язык интерфейса IDE. Это не имя конкретного предмета от сервера.
 
-`group` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `tileId` — Decimal or 0x-prefixed graphic/body/tile ID; -1/0xFFFF is wildcard only where Behavior explicitly allows it.
+## Поведение
+
+- Эта команда читает справочную запись graphic; координаты мира не нужны. group=0 и group=1 выбирают разные таблицы даже при одинаковом tileId.
+- Свойство читается из данных graphic, а не из текущего состояния конкретного предмета.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать свойство известного static graphic
 
 ```vb
-VAR result = UO.GetTileName(1, 2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR value = UO.GetTileName(1, 0x0CCA)
+    IF value <> '' THEN
+        UO.Print(value)
+    ELSE
+        UO.Print('No tiledata name')
+    END IF
+END SUB
 ```
 
-### 2. Обработка пустого текста
+**Разбор параметров и выполнения:**
+
+- group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
+- value содержит результат, описанный в разделе «Возвращает»; его смысл не совпадает с serial.
+
+### Пример 2. Прочитать свойство graphic найденного предмета
 
 ```vb
-VAR arg1 = 1 # group
-VAR arg2 = 2 # tileId
-VAR result = UO.GetTileName(arg1, arg2)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR item = UO.FindType(0x0EED, -1, 'backpack')
+    IF item <> '' THEN
+        VAR graphic = UO.GetType(item)
+        VAR value = UO.GetTileName(1, graphic)
+        UO.Print(CStr(value))
+    END IF
+END SUB
 ```
 
-### 3. Поиск текста в результате
+**Разбор параметров и выполнения:**
+
+- FindType возвращает serial. GetType превращает его в числовой graphic.
+- group=1 используется для предметов; в tileId передаётся graphic, не item.
+
+### Пример 3. Прочитать свойство земли под персонажем
 
 ```vb
-VAR arg1 = 1 # group
-VAR arg2 = 2 # tileId
-VAR result = UO.GetTileName(arg1, arg2)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
+    IF GetArrayLength(land) >= 3 THEN
+        VAR graphic = land[0]
+        VAR value = UO.GetTileName(0, graphic)
+        UO.Print(CStr(value))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetTileName`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Первые два аргумента GetLandscapeTile — текущие мировые X/Y; третий — текущая карта.
+- land[0] содержит graphic земли. group=0 выбирает land tiledata. Для GetTileLayer/GetTileHeight земля даёт 0.

@@ -1,12 +1,14 @@
 # UO.StepQ
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
 
-Queues one movement request through PlayerMobile.Walker and returns the real walk sequence/request identifier without waiting for acknowledgement.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Запрашивает один шаг через очередь; дополнительная форма может ждать освобождения очереди и подтверждения.
+
+## Точный синтаксис
 
 ```text
 UO.StepQ(direction:Any, run:Any) -> Integer
@@ -15,102 +17,77 @@ UO.StepQ(direction:Any, run:Any, timeout:Any, queue:Any) -> Integer
 UO.StepQ(direction:Any, run:Any, timeout:Any, queue:Any, waitForAck:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `direction` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `run` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `timeout` | Время в миллисекундах, если в описании команды не указана другая единица. Проверяйте отдельно значение 0. |
-| `queue` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `waitForAck` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `direction` — Направление 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW. Реализация применяет побитовое &7; используйте 0..7 для ясности.
+- `run` — TRUE/1 — запрос бега, FALSE/0 — шаг. Серверные задержки движения сохраняются; это не множитель скорости.
+- `timeout` — Необязательный срок ожидания очереди в мс. 0/отрицательное не ждёт освобождения; при waitForAck=TRUE и timeout=0 подтверждение ожидается до 10000 мс. При положительном значении ожидание подтверждения получает отдельный такой же срок.
+- `queue` — Необязательный флаг, по умолчанию TRUE. FALSE передаёт forcePacket при запросе шага; не отменяет серверные ограничения и не очищает накопленную очередь.
+- `waitForAck` — FALSE/отсутствие — вернуть результат постановки сразу. TRUE — для отправленного шага ждать подтверждения/отказа.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer без waitForAck: 0..255 — sequence отправленного запроса, включая допустимый 0; 256 — только поворот; -2 — препятствие на клиенте; -1 — общий отказ/полная очередь/отключение/выносливость. С waitForAck=TRUE: 7 — подтверждение, 5 — отказ сервера, 4 — тайм-аут; -1/-2/256 сохраняют предыдущий смысл. Число 7 в форме без ожидания — sequence, а не подтверждение. Проверка IF result недостаточна.
 
-`Direction` — 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW; string aliases only where Behavior lists them.
-- `Running` — TRUE/FALSE or 1/0.
+## Поведение
 
-## Ограничения
-
-The returned sequence is tied to the real Walker request. Do not assume success until a later ACK or Step result confirms it.
+- Одна команда может сначала повернуть персонажа; это не обязательно перемещение на следующую клетку.
+- Учитываются moveCheckStamina, moveExitOnDisconnect и moveOpenDoor. Серверный запрет и локальное препятствие различаются.
+- Не повторяйте команду в цикле без анализа результата и WAIT: очередь движения и скорость сервера ограничены.
+- Без ожидания команда не подтверждает изменение позиции. LastStepQUsedDoor показывает попытку открытия двери, не результат шага.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Получить sequence без ожидания
 
 ```vb
-VAR result = UO.StepQ(1, 2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR sequence = UO.StepQ(2, FALSE)
+    IF sequence >= 0 AND sequence <= 255 THEN
+        UO.Print('Queued sequence: ' + STR(sequence))
+    ELSE
+        UO.Print('Queue status: ' + STR(sequence))
+    END IF
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 5 аргументов
+**Разбор параметров и выполнения:**
+
+- direction=2 — E, run=FALSE. Два аргумента означают обычную постановку без ожидания подтверждения.
+- sequence=0 является допустимым успехом постановки; sequence=256 означает поворот.
+
+### Пример 2. Дождаться подтверждения
 
 ```vb
-VAR arg1 = 1 # direction
-VAR arg2 = 2 # run
-VAR arg3 = 1000 # timeout
-VAR arg4 = 4 # queue
-VAR arg5 = 5 # waitForAck
-VAR result = UO.StepQ(arg1, arg2, arg3, arg4, arg5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR status = UO.StepQ(4, TRUE, 1500, TRUE, TRUE)
+    IF status == 7 THEN
+        UO.Print('Server confirmed')
+    ELSE
+        UO.Print('Step status: ' + STR(status))
+    END IF
+END SUB
 ```
 
-### 3. Перегрузка: 3 аргументов
+**Разбор параметров и выполнения:**
+
+- direction=4 — S, run=TRUE, timeout=1500 мс. queue=TRUE, waitForAck=TRUE.
+- Ожидание места и затем подтверждения может занять до двух интервалов по 1500 мс. 256 требует отдельного учёта поворота.
+
+### Пример 3. Отдельно обработать локальную стену
 
 ```vb
-VAR result = UO.StepQ(1, 2, 1000)
-UO.Print(CStr(result))
+SUB Main()
+    VAR status = UO.StepQ(6, FALSE, 0, FALSE, FALSE)
+    IF status == -2 THEN
+        UO.Print('Local obstacle; calculate another route')
+    END IF
+END SUB
 ```
 
-### 4. Перегрузка: 4 аргументов
+**Разбор параметров и выполнения:**
 
-```vb
-VAR result = UO.StepQ(1, 2, 1000, 4)
-UO.Print(CStr(result))
-```
-
-### 5. Условие по полученному числу
-
-```vb
-VAR arg1 = 1 # direction
-VAR arg2 = 2 # run
-VAR result = UO.StepQ(arg1, arg2)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
-```
-
-### 6. Результат через собственную функцию
-
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = 1 # direction
-    VAR arg2 = 2 # run
-    VAR result = UO.StepQ(arg1, arg2)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
-```
-
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_31`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(CompactStepQ(arguments));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- direction=6 — W, run=FALSE; timeout=0 не ждёт очередь; queue=FALSE запрашивает forcePacket, waitForAck=FALSE.
+- ForcePacket не даёт права пройти через стену. При -2 рассчитывайте другой маршрут вместо повторной отправки в ту же клетку.

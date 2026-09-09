@@ -1,6 +1,6 @@
 # UO.UseSkill
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Навыки](Runtime-API-18-Skills)
 
@@ -10,13 +10,13 @@
 
 ```text
 UO.UseSkill(SkillName:Any) -> Any
-UO.UseSkill(skillName:String) -> Integer
-UO.UseSkill(skillName:Any, target:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, waitTarget:Any) -> Integer
+UO.UseSkill(skillName:Any, target:Any) -> Integer
+UO.UseSkill(skillName:String) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -121,7 +121,7 @@ UO.Print(CStr(answer))
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_24`

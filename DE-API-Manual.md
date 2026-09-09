@@ -23,7 +23,7 @@
 <!-- LOCALIZED-NAVIGATION:END -->
 
 <!-- V51-API-NOTICE:START -->
-## API Manual 51.0.1
+## API Manual
 
 Die aktuelle Referenz enthält 1103 Symbole und alle 1037 aufrufbaren Befehlsnamen mit mehreren Beispielen pro Befehl. Der Client liest bearbeitbare Dateien aus dem externen Ordner `API Manual`; öffnen Sie das Handbuch in Theia erneut, um Änderungen zu laden. Die gemeinsamen Detailseiten sind auf Russisch und teilweise auf Englisch. Befehlsnamen werden nicht übersetzt.
 

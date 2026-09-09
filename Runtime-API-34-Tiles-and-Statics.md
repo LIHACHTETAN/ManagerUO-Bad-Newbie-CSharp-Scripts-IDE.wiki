@@ -1,6 +1,6 @@
 # Runtime API — Тайлы и статика
 
-**Версия 51.0.1 · Символов: 36**
+**Версия · Символов: 36**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

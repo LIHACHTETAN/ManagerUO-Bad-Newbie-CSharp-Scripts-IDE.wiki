@@ -1,6 +1,6 @@
 # Runtime API — Характеристики персонажа
 
-**Версия 51.0.1 · Символов: 85**
+**Версия · Символов: 85**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

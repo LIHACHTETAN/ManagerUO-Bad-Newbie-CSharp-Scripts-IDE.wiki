@@ -1,12 +1,14 @@
 # GetGraphic
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Возвращает параметр обьекта (по умолчанию - персонажа игрока) - тип обьекта
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает graphic предмета или body персонажа и возвращает его в шестнадцатеричном тексте.
+
+## Точный синтаксис
 
 ```text
 GetGraphic() -> String
@@ -14,66 +16,67 @@ GetGraphic(id:Integer) -> String
 GetGraphic(id:String) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetGraphic](API-UO-GetGraphic). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `id` — Serial конкретного объекта либо разрешаемый алиас, например "self", "backpack", "lasttarget" или имя, сохранённое AddObject. Graphic/type сюда не передаётся. В форме без аргументов используется self.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+String вида "0x0EED" — графический type/body объекта. Это не уникальный ID/serial. Для неизвестного объекта bridge возвращает graphic 0, который форматируется как "0x0000". Команда не возвращает true/false.
 
-`id` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
+
+- Команда читает локальные данные клиента. Она не посылает target и не меняет объект на сервере.
+- Число 0 может быть допустимым значением данных. Отсутствие объекта проверяйте Exists(serial), а не только значением его свойства.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить type найденного предмета
 
 ```vb
-VAR result = GetGraphic()
-UO.Print(CStr(result))
+SUB Main()
+    VAR item = UO.FindType(0x0EED, -1, 'backpack')
+    IF item <> '' THEN
+        VAR graphic = UO.GetGraphic(item)
+        UO.Print('Graphic: ' + graphic)
+    END IF
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 1 аргументов
+**Разбор параметров и выполнения:**
+
+- FindType получает type золота и возвращает serial.
+- GetGraphic(serial) возвращает текст "0x0EED"; переменные item и graphic имеют разный смысл.
+
+### Пример 2. Прочитать body своего персонажа
 
 ```vb
-VAR arg1 = 'self' # id
-VAR result = GetGraphic(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR body = UO.GetGraphic()
+    UO.Print('Body graphic: ' + body)
+END SUB
 ```
 
-### 3. Обработка пустого текста
+**Разбор параметров и выполнения:**
+
+- Форма без аргумента использует self.
+- body — код внешнего вида персонажа, а не его serial.
+
+### Пример 3. Передать прочитанный graphic в новый поиск
 
 ```vb
-VAR result = GetGraphic()
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR graphic = UO.GetGraphic('lastobject')
+    VAR sameType = UO.FindType(graphic, -1, 'backpack')
+    IF sameType <> '' THEN
+        UO.Print('Matching serial: ' + sameType)
+    END IF
+END SUB
 ```
 
-### 4. Поиск текста в результате
+**Разбор параметров и выполнения:**
 
-```vb
-VAR result = GetGraphic()
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
-```
-
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
-
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- lastobject — образец; graphic — строка hex, которую FindType принимает как type.
+- -1 допускает любой цвет, backpack задаёт область поиска. sameType снова является serial.

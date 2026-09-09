@@ -1,6 +1,6 @@
 # Runtime API — Время и ожидание
 
-**Версия 51.0.1 · Символов: 39**
+**Версия · Символов: 39**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

@@ -1,52 +1,84 @@
 # MemoryStream
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Файлы](Runtime-API-36-Files)
 
-Создаёт пустой двоичный поток в памяти. Методы: Clear(), Length(), Position(), Rewind(), ReadByte(), ToArray(), SaveToFile(path). ReadByte возвращает -1 в конце. Поток можно передать в HTTP_Get; отдельного метода WriteByte в данной реализации нет.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Создаёт пустой двоичный поток в памяти для совместимых команд, например HTTP_Get(URL,stream).
+
+## Точный синтаксис
 
 ```text
 MemoryStream() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
+
+## Параметры
+
+Параметров нет.
+
+## Возвращает
+
+Object MemoryStream, не Array и не строка. Его методы: Length()/Position() возвращают Integer размер/позицию в байтах; ReadByte() — 0..255 либо -1 в конце; ToArray() — Array Integer-байтов. Clear(), Rewind(), SaveToFile(fileName) возвращают Unit.
+
+## Поведение
+
+- Параметров конструктора нет. Clear обнуляет длину и позицию; Rewind ставит позицию на 0; ReadByte продвигает её на один байт при успехе.
+- ToArray создаёт копию всех байтов независимо от позиции чтения. SaveToFile(fileName) полностью записывает эти байты в указанный файл, заменяя прежнее содержимое. Родительская папка должна существовать.
+- Два отдельных MemoryStream() — разные объекты даже с одинаковыми байтами. Присваивание второй переменной сохраняет ссылку на тот же объект.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить пустой поток
 
 ```vb
-VAR result = MemoryStream()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = MemoryStream()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = MemoryStream()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR stream = MemoryStream()
+    UO.Print(STR(stream.Length()))
+    UO.Print(STR(stream.ReadByte()))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApi.MemoryStream`
+- Аргументов нет; новый поток пуст.
+- Length() даёт 0, ReadByte() даёт -1. -1 не является допустимым байтом.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### Пример 2. Получить двоичные данные по HTTP
 
-</details>
+```vb
+SUB Main()
+    VAR stream = MemoryStream()
+    UO.HTTP_Get('https://example.com/', stream)
+    VAR bytes = stream.ToArray()
+    UO.Print('Downloaded bytes: ' + STR(GetArrayLength(bytes)))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- HTTP_Get получает URL и объект stream. Используйте собственный нужный URL; при запуске этот пример обращается в сеть.
+- ToArray возвращает копию байтов, не декодированный текст. Размер 0 сам по себе не подтверждает успешный HTTP-ответ; учитывайте контракт HTTP_Get.
+
+### Пример 3. Перечитать первый байт и затем очистить
+
+```vb
+SUB Main()
+    VAR stream = MemoryStream()
+    UO.HTTP_Get('https://example.com/', stream)
+    IF stream.Length() > 0 THEN
+        VAR first = stream.ReadByte()
+        stream.Rewind()
+        UO.Print(STR(first = stream.ReadByte()))
+    END IF
+    stream.Clear()
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- После HTTP_Get проверяется наличие байтов перед чтением. Rewind возвращает позицию на начало.
+- Два чтения первого байта совпадают; Clear в конце удаляет все данные потока. Сам объект остаётся пригодным для следующего запроса.

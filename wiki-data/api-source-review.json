@@ -1,0 +1,7432 @@
+{
+  "schemaVersion": 1,
+  "commands": 1039,
+  "reviewed": 16,
+  "pending": 1023,
+  "complete": false,
+  "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
+  "entries": [
+    {
+      "name": "Abs",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Alive",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Armor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Armor/"
+      ]
+    },
+    {
+      "name": "ArrayContains",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ASC",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Atn",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "BasicMod",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "BasicXor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CBool",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CDbl",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CharacterTitle",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CharName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CharName/"
+      ]
+    },
+    {
+      "name": "CharTitle",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CharTitle/"
+      ]
+    },
+    {
+      "name": "Chr",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CInt",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CLng",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ColdResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ColdResist/"
+      ]
+    },
+    {
+      "name": "Connected",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Connected/"
+      ]
+    },
+    {
+      "name": "contains",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Cos",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CSng",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "CStr",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Dead",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Dead/"
+      ]
+    },
+    {
+      "name": "Dex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Dex/"
+      ]
+    },
+    {
+      "name": "Dexterity",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Dir",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Direction",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "EnergyResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EnergyResist/"
+      ]
+    },
+    {
+      "name": "Exp",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "File",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "FireResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FireResist/"
+      ]
+    },
+    {
+      "name": "Fix",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Flying",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Followers",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "FollowersMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Frozen",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetAbilityID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetAbilityName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetActiveAbility",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetActiveAbility/"
+      ]
+    },
+    {
+      "name": "GetAlive",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetAltName",
+      "overloads": 1,
+      "status": "reviewed-adaptation",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetAltName/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetAltName/"
+      ],
+      "finding": "String alias of the client's Mobile.Title. Empty for an unknown title or a non-mobile; does not initiate a click.",
+      "tests": "YokoInjectionCompatibilityTests",
+      "forwardedTo": "UO.GetAltName"
+    },
+    {
+      "name": "GetArmor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetArrayLength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetARStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetARStatus/"
+      ]
+    },
+    {
+      "name": "GetAutoBuyDelay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetAutoBuyDelay/"
+      ]
+    },
+    {
+      "name": "GetAutoSellDelay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetAutoSellDelay/"
+      ]
+    },
+    {
+      "name": "GetBuffBarInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetBuffBarInfo/"
+      ]
+    },
+    {
+      "name": "GetCharsListForShard",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetCharsListForShard/"
+      ]
+    },
+    {
+      "name": "GetCliloc",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetCliloc/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetCliloc/"
+      ],
+      "finding": "Same text and bridge route as GetTooltip. Cliloc message IDs are not returned by this command.",
+      "tests": "Stealth_Tooltip_And_Cliloc_Commands_Return_Client_Data_And_Forward_Parameters",
+      "forwardedTo": "UO.GetCliloc"
+    },
+    {
+      "name": "GetClilocByID",
+      "overloads": 1,
+      "status": "reviewed-adaptation",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetClilocByID/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetClilocByID/"
+      ],
+      "finding": "Localized String with substitutions. BASIC registration requires both arguments and accepts an array or one scalar. Missing local cliloc emits ClilocLoader diagnostic text; unavailable loader returns empty.",
+      "tests": "Stealth_Tooltip_And_Cliloc_Commands_Return_Client_Data_And_Forward_Parameters",
+      "forwardedTo": "UO.GetClilocByID"
+    },
+    {
+      "name": "GetColdResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetColor",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetColor/"
+      ]
+    },
+    {
+      "name": "GetContent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetContent/"
+      ]
+    },
+    {
+      "name": "GetContextMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetContextMenu/"
+      ]
+    },
+    {
+      "name": "GetDead",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetDex",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetDex/"
+      ]
+    },
+    {
+      "name": "GetDexterity",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetDir",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetDirection",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetDirection/"
+      ]
+    },
+    {
+      "name": "GetDistance",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetDistance/"
+      ]
+    },
+    {
+      "name": "GetEasyUO",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetEasyUO/"
+      ]
+    },
+    {
+      "name": "GetEnergyResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetEquipment",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetEquipment/"
+      ]
+    },
+    {
+      "name": "GetFindedList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetFindedList/"
+      ]
+    },
+    {
+      "name": "GetFireResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFlags",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFlying",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFollowers",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFollowersMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundedText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundedTextColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundedTextID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundedTextIndex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundedTextSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundedTextTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetFoundItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetFoundItems/"
+      ]
+    },
+    {
+      "name": "GetFrozen",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetGlobal",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGlobal/"
+      ]
+    },
+    {
+      "name": "GetGold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetGraphic",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetGump",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetGumpButtonsDescription",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpButtonsDescription/"
+      ]
+    },
+    {
+      "name": "GetGumpCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetGumpFullLines",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpFullLines/"
+      ]
+    },
+    {
+      "name": "GetGumpID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpID/"
+      ]
+    },
+    {
+      "name": "GetGumpInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpInfo/"
+      ]
+    },
+    {
+      "name": "GetGumpsCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpsCount/"
+      ]
+    },
+    {
+      "name": "GetGumpSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpSerial/"
+      ]
+    },
+    {
+      "name": "GetGumpShortLines",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpShortLines/"
+      ]
+    },
+    {
+      "name": "GetGumpTextLines",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpTextLines/"
+      ]
+    },
+    {
+      "name": "GetHidden",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetHP",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetHP/"
+      ]
+    },
+    {
+      "name": "GetIgnoreList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetIgnoreList/"
+      ]
+    },
+    {
+      "name": "GetInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetInt",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetInt/"
+      ]
+    },
+    {
+      "name": "GetIntelligence",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetJournalColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetJournalSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetLandscapeTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetLandTileAt",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetLandTileData",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLandTileData/"
+      ]
+    },
+    {
+      "name": "GetLandTilesArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLandTilesArray/"
+      ]
+    },
+    {
+      "name": "GetLandTilesArrayEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLandTilesArrayEx/"
+      ]
+    },
+    {
+      "name": "GetLastMenuItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLastMenuItems/"
+      ]
+    },
+    {
+      "name": "GetLayer",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLayer/"
+      ]
+    },
+    {
+      "name": "GetLayerCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLayerCount/"
+      ]
+    },
+    {
+      "name": "GetLife",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetLocked",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetLuck",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetMana",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMana/"
+      ]
+    },
+    {
+      "name": "GetMapCell",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMapCell/"
+      ]
+    },
+    {
+      "name": "GetMaxHP",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMaxHP/"
+      ]
+    },
+    {
+      "name": "GetMaxLife",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetMaxMana",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMaxMana/"
+      ]
+    },
+    {
+      "name": "GetMaxStam",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMaxStam/"
+      ]
+    },
+    {
+      "name": "GetMaxStamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetMaxWeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetMenuItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMenuItems/"
+      ]
+    },
+    {
+      "name": "GetMenuItemsEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMenuItemsEx/"
+      ]
+    },
+    {
+      "name": "GetMobile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMobile/"
+      ]
+    },
+    {
+      "name": "GetMobiles",
+      "overloads": 9,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMobiles/"
+      ]
+    },
+    {
+      "name": "GetMultiAllParts",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMultiAllParts/"
+      ]
+    },
+    {
+      "name": "GetMultiPartsAtPosition",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMultiPartsAtPosition/"
+      ]
+    },
+    {
+      "name": "GetMultis",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMultis/"
+      ]
+    },
+    {
+      "name": "GetName",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetName/"
+      ]
+    },
+    {
+      "name": "GetNextStepZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetNextStepZ/"
+      ]
+    },
+    {
+      "name": "GetNotoriety",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetNotoriety/"
+      ]
+    },
+    {
+      "name": "GetParalisa",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetParalysed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetParalyzed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetParent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetParent/"
+      ]
+    },
+    {
+      "name": "GetPathArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPathArray/"
+      ]
+    },
+    {
+      "name": "GetPathArray3D",
+      "overloads": 7,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPathArray3D/"
+      ]
+    },
+    {
+      "name": "GetPauseScriptOnDisconnectStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPauseScriptOnDisconnectStatus/"
+      ]
+    },
+    {
+      "name": "GetPetsCurrent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetPetsMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetPhysicalResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetPing",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetPlayerStatusText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPlayerStatusText/"
+      ]
+    },
+    {
+      "name": "GetPoisoned",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetPoisonResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetPrice",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPrice/"
+      ]
+    },
+    {
+      "name": "GetProfile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetQuantity",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetQuantity/"
+      ]
+    },
+    {
+      "name": "GetQuestArrow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetQuestArrow/"
+      ]
+    },
+    {
+      "name": "GetRace",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetResistCold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetResistEnergy",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetResistFire",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetResistPhysical",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetResistPoison",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetRun",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetRunMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetRunMountTimer/"
+      ]
+    },
+    {
+      "name": "GetRunUnMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetRunUnMountTimer/"
+      ]
+    },
+    {
+      "name": "GetScriptName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptName/"
+      ]
+    },
+    {
+      "name": "GetScriptPath",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptPath/"
+      ]
+    },
+    {
+      "name": "GetScriptsCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptsCount/"
+      ]
+    },
+    {
+      "name": "GetScriptsList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptsList/"
+      ]
+    },
+    {
+      "name": "GetScriptState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptState/"
+      ]
+    },
+    {
+      "name": "GetSerial",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetSex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetShopList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetShopList/"
+      ]
+    },
+    {
+      "name": "GetSkillCap",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillCap/"
+      ]
+    },
+    {
+      "name": "GetSkillCurrentValue",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillCurrentValue/"
+      ]
+    },
+    {
+      "name": "GetSkillLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillLockState/"
+      ]
+    },
+    {
+      "name": "GetSkillValue",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillValue/"
+      ]
+    },
+    {
+      "name": "GetStam",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStam/"
+      ]
+    },
+    {
+      "name": "GetStamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetStaticArt",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticArt/"
+      ]
+    },
+    {
+      "name": "GetStaticTileAt",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetStaticTileData",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticTileData/"
+      ]
+    },
+    {
+      "name": "GetStaticTiles",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetStaticTilesArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticTilesArray/"
+      ]
+    },
+    {
+      "name": "GetStaticTilesArrayEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticTilesArrayEx/"
+      ]
+    },
+    {
+      "name": "GetStatLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStatLockState/"
+      ]
+    },
+    {
+      "name": "GetStatus",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetStr",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStr/"
+      ]
+    },
+    {
+      "name": "GetStrength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetSurfaceZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSurfaceZ/"
+      ]
+    },
+    {
+      "name": "GetTileFlags",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTileFlags/"
+      ]
+    },
+    {
+      "name": "GetTileHeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetTileLayer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetTileName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetTileXYM",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetTitle",
+      "overloads": 1,
+      "status": "reviewed-adaptation",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTitle/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetTitle/"
+      ],
+      "finding": "String from Mobile.Title; no title stored for Items. Empty title is valid and does not establish object absence.",
+      "tests": "YokoInjectionCompatibilityTests",
+      "forwardedTo": "UO.GetTitle"
+    },
+    {
+      "name": "GetTooltip",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTooltip/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetTooltip/"
+      ],
+      "finding": "Concatenated OPL name and data; requests unavailable data and waits up to 200 ms. Empty on no response.",
+      "tests": "Stealth_Tooltip_And_Cliloc_Commands_Return_Client_Data_And_Forward_Parameters",
+      "forwardedTo": "UO.GetTooltip"
+    },
+    {
+      "name": "GetTooltipRec",
+      "overloads": 1,
+      "status": "corrected",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTooltipRec/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetTooltipRec/"
+      ],
+      "finding": "Previously lost all property parameters by returning only cliloc integers. Now returns BASIC rows [clilocID, parameters[]], retaining the structured data. Count is GetArrayLength(rows).",
+      "tests": "Tooltip_Records_Preserve_Cliloc_Parameters_And_Return_Independent_Snapshots",
+      "forwardedTo": "UO.GetTooltipRec"
+    },
+    {
+      "name": "GetTradeContainer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTradeContainer/"
+      ]
+    },
+    {
+      "name": "GetTradeOpponent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTradeOpponent/"
+      ]
+    },
+    {
+      "name": "GetTradeOpponentName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTradeOpponentName/"
+      ]
+    },
+    {
+      "name": "GetType",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetType/"
+      ]
+    },
+    {
+      "name": "GetUserCodepage",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetUserStatic",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetUserStatics",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWalkMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetWalkMountTimer/"
+      ]
+    },
+    {
+      "name": "GetWalkUnmountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetWalkUnmountTimer/"
+      ]
+    },
+    {
+      "name": "GetWeaponAbilities",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWord",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWordCount",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWorldCell",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWorldItems",
+      "overloads": 7,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetWorldItems/"
+      ]
+    },
+    {
+      "name": "GetWorldNum",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetWorldTilesArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetX",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetX/"
+      ]
+    },
+    {
+      "name": "GetY",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetY/"
+      ]
+    },
+    {
+      "name": "GetYellowBar",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "GetZ",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetZ/"
+      ]
+    },
+    {
+      "name": "Gold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Gold/"
+      ]
+    },
+    {
+      "name": "Hex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Hidden",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Hidden/"
+      ]
+    },
+    {
+      "name": "HP",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "InStr",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "InStrRev",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Int",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Int/"
+      ]
+    },
+    {
+      "name": "Intelligence",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsAlive",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsDead",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ]
+    },
+    {
+      "name": "IsFlying",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsFrozen",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsHidden",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsHidden/"
+      ]
+    },
+    {
+      "name": "IsMoving",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsNumeric",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsOnline",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsParalysed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "IsParalyzed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ]
+    },
+    {
+      "name": "IsPoisoned",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsPoisoned/"
+      ]
+    },
+    {
+      "name": "LCase",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "left",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "len",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Life",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Life/"
+      ]
+    },
+    {
+      "name": "Log",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "LTrim",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Luck",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Luck/"
+      ]
+    },
+    {
+      "name": "Mana",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Mana/"
+      ]
+    },
+    {
+      "name": "MaxHP",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "MaxLife",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxLife/"
+      ]
+    },
+    {
+      "name": "MaxMana",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxMana/"
+      ]
+    },
+    {
+      "name": "MaxStam",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxStam/"
+      ]
+    },
+    {
+      "name": "MaxStamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "MaxWeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxWeight/"
+      ]
+    },
+    {
+      "name": "MemoryStream",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "message",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "messagebox",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "mid",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Moving",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Name",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Notoriety",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Now",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Online",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Paralysed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Paralyzed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Paralyzed/"
+      ]
+    },
+    {
+      "name": "PetsCurrent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PetsCurrent/"
+      ]
+    },
+    {
+      "name": "PetsMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PetsMax/"
+      ]
+    },
+    {
+      "name": "PhysicalResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Poisoned",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Poisoned/"
+      ]
+    },
+    {
+      "name": "PoisonResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PoisonResist/"
+      ]
+    },
+    {
+      "name": "Race",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Race/"
+      ]
+    },
+    {
+      "name": "remain",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Replace",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ResistCold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ResistEnergy",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ResistFire",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ResistPhysical",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "ResistPoison",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "RGB",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "right",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Rnd",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Round",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "RTrim",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Sex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Sex/"
+      ]
+    },
+    {
+      "name": "Sgn",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Sin",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "sleep",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Space",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Sqr",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Stam",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Stam/"
+      ]
+    },
+    {
+      "name": "Stamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Str",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Str/"
+      ]
+    },
+    {
+      "name": "StrComp",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Strength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "String",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Tan",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Timer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Trim",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UCase",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ActivateHandle",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddChatUserIgnore",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddChatUserIgnore/"
+      ]
+    },
+    {
+      "name": "UO.AddDir",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddFigure",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddFigure/"
+      ]
+    },
+    {
+      "name": "UO.AddFindList",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddGate",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddGumpIgnoreByID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddGumpIgnoreByID/"
+      ]
+    },
+    {
+      "name": "UO.AddGumpIgnoreBySerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddGumpIgnoreBySerial/"
+      ]
+    },
+    {
+      "name": "UO.AddIgnoreList",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddJournalIgnore",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddJournalIgnore/"
+      ]
+    },
+    {
+      "name": "UO.AddObject",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddRecall",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddStep",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddToJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddToJournal/"
+      ]
+    },
+    {
+      "name": "UO.AddToSystemJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddToSystemJournal/"
+      ]
+    },
+    {
+      "name": "UO.AddToSystemJournalEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddToSystemJournalEx/"
+      ]
+    },
+    {
+      "name": "UO.AddType",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AddUserStatic",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AddUserStatic/"
+      ]
+    },
+    {
+      "name": "UO.Alarm",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Alarm/"
+      ]
+    },
+    {
+      "name": "UO.Alive",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AllPrice",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AlwaysRun",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ApiNameExists",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ApiParameterExists",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ApiSignatureExists",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Arm",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Armor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Armor/"
+      ]
+    },
+    {
+      "name": "UO.Attack",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Attack/"
+      ]
+    },
+    {
+      "name": "UO.AttackNearest",
+      "overloads": 9,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.AutoBuy",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AutoBuy/"
+      ]
+    },
+    {
+      "name": "UO.AutoBuyEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AutoBuyEx/"
+      ]
+    },
+    {
+      "name": "UO.AutoMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AutoMenu/"
+      ]
+    },
+    {
+      "name": "UO.AutoSell",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/AutoSell/"
+      ]
+    },
+    {
+      "name": "UO.Backpack",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Backpack/"
+      ]
+    },
+    {
+      "name": "UO.BandageSelf",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/BandageSelf/"
+      ]
+    },
+    {
+      "name": "UO.BookClearText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/BookClearText/"
+      ]
+    },
+    {
+      "name": "UO.BookGetPageText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/BookGetPageText/"
+      ]
+    },
+    {
+      "name": "UO.BookSetHeader",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/BookSetHeader/"
+      ]
+    },
+    {
+      "name": "UO.BookSetPageText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/BookSetPageText/"
+      ]
+    },
+    {
+      "name": "UO.BookSetText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/BookSetText/"
+      ]
+    },
+    {
+      "name": "UO.Bow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Bow/"
+      ]
+    },
+    {
+      "name": "UO.BoxHack",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Buy",
+      "overloads": 5,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CalcDir",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CalcDir/"
+      ]
+    },
+    {
+      "name": "UO.CallSub",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CancelAllMenuHooks",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CancelAllMenuHooks/"
+      ]
+    },
+    {
+      "name": "UO.CancelGump",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CancelMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CancelMenu/"
+      ]
+    },
+    {
+      "name": "UO.CancelMove",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CancelTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CancelTarget/"
+      ]
+    },
+    {
+      "name": "UO.CancelTrade",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CancelTrade/"
+      ]
+    },
+    {
+      "name": "UO.CancelWaitTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CancelWaitTarget/"
+      ]
+    },
+    {
+      "name": "UO.CanChangeName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Cast",
+      "overloads": 8,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Cast/"
+      ]
+    },
+    {
+      "name": "UO.CastAbility",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CastToObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CastToObject/"
+      ]
+    },
+    {
+      "name": "UO.ChangeJournalLength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ChangeProfile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ChangeProfile/"
+      ]
+    },
+    {
+      "name": "UO.CharacterTitle",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CharName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CharName/"
+      ]
+    },
+    {
+      "name": "UO.CharPrint",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CharTitle",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CharTitle/"
+      ]
+    },
+    {
+      "name": "UO.CheckLag",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CheckLag/"
+      ]
+    },
+    {
+      "name": "UO.CheckLOS",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CheckLOS/"
+      ]
+    },
+    {
+      "name": "UO.CircleTrans",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ClearBadLocationList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearBadLocationList/"
+      ]
+    },
+    {
+      "name": "UO.ClearBadObjectList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearBadObjectList/"
+      ]
+    },
+    {
+      "name": "UO.ClearChatUserIgnore",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearChatUserIgnore/"
+      ]
+    },
+    {
+      "name": "UO.ClearContextMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearContextMenu/"
+      ]
+    },
+    {
+      "name": "UO.ClearFigures",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearFigures/"
+      ]
+    },
+    {
+      "name": "UO.ClearFindList",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ClearGumpsIgnore",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearGumpsIgnore/"
+      ]
+    },
+    {
+      "name": "UO.ClearIgnoreList",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ClearInfoWindow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearInfoWindow/"
+      ]
+    },
+    {
+      "name": "UO.ClearJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearJournal/"
+      ]
+    },
+    {
+      "name": "UO.ClearJournalIgnore",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearJournalIgnore/"
+      ]
+    },
+    {
+      "name": "UO.ClearShopList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearShopList/"
+      ]
+    },
+    {
+      "name": "UO.ClearSystemJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearSystemJournal/"
+      ]
+    },
+    {
+      "name": "UO.ClearUserStatics",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClearUserStatics/"
+      ]
+    },
+    {
+      "name": "UO.Click",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ClickOnObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClickOnObject/"
+      ]
+    },
+    {
+      "name": "UO.ClientHide",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientHide/"
+      ]
+    },
+    {
+      "name": "UO.ClientMarkChar",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ClientPrint",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientPrint/"
+      ]
+    },
+    {
+      "name": "UO.ClientPrintEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientPrintEx/"
+      ]
+    },
+    {
+      "name": "UO.ClientRequestObjectTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientRequestObjectTarget/"
+      ]
+    },
+    {
+      "name": "UO.ClientRequestTileTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientRequestTileTarget/"
+      ]
+    },
+    {
+      "name": "UO.ClientTargetResponse",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientTargetResponse/"
+      ]
+    },
+    {
+      "name": "UO.ClientTargetResponsePresent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ClientTargetResponsePresent/"
+      ]
+    },
+    {
+      "name": "UO.CloseClientGump",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CloseClientGump/"
+      ]
+    },
+    {
+      "name": "UO.CloseClientUIWindow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CloseClientUIWindow/"
+      ]
+    },
+    {
+      "name": "UO.CloseHandle",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.CloseMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CloseMenu/"
+      ]
+    },
+    {
+      "name": "UO.CloseSimpleGump",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CloseSimpleGump/"
+      ]
+    },
+    {
+      "name": "UO.CloseUO",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ColdResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ColdResist/"
+      ]
+    },
+    {
+      "name": "UO.ColorPrint",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ConColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ConfirmTrade",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ConfirmTrade/"
+      ]
+    },
+    {
+      "name": "UO.Connect",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Connect/"
+      ]
+    },
+    {
+      "name": "UO.Connected",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Connected/"
+      ]
+    },
+    {
+      "name": "UO.ConnectedTime",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ConnectedTime/"
+      ]
+    },
+    {
+      "name": "UO.ConsoleEntryReply",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ConsoleEntryReply/"
+      ]
+    },
+    {
+      "name": "UO.ConsoleEntryUnicodeReply",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ConsoleEntryUnicodeReply/"
+      ]
+    },
+    {
+      "name": "UO.ConsolePrint",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ContainerOf",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ContainerOff",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ConvertIntegerToFlags",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ConvertIntegerToFlags/"
+      ]
+    },
+    {
+      "name": "UO.Count",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Count/"
+      ]
+    },
+    {
+      "name": "UO.CountEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CountEx/"
+      ]
+    },
+    {
+      "name": "UO.CountGround",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/CountGround/"
+      ]
+    },
+    {
+      "name": "UO.Date",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Dead",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Dead/"
+      ]
+    },
+    {
+      "name": "UO.DeleteFindList",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.DeleteIgnoreList",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.DeleteJournal",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.DeleteObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Dex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Dex/"
+      ]
+    },
+    {
+      "name": "UO.Dexterity",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Dir",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Direction",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Disarm",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Disarm/"
+      ]
+    },
+    {
+      "name": "UO.Disconnect",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Disconnect/"
+      ]
+    },
+    {
+      "name": "UO.DisconnectedTime",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DisconnectedTime/"
+      ]
+    },
+    {
+      "name": "UO.Dismount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Dist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Dist/"
+      ]
+    },
+    {
+      "name": "UO.Drag",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.DragItem",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DragItem/"
+      ]
+    },
+    {
+      "name": "UO.Dress",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.DressSavedSet",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DressSavedSet/"
+      ]
+    },
+    {
+      "name": "UO.DressSpeed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DressSpeed/"
+      ]
+    },
+    {
+      "name": "UO.Drop",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Drop/"
+      ]
+    },
+    {
+      "name": "UO.DropCheckCoord",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DropCheckCoord/"
+      ]
+    },
+    {
+      "name": "UO.DropDelay",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DropDelay/"
+      ]
+    },
+    {
+      "name": "UO.DropHere",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DropHere/"
+      ]
+    },
+    {
+      "name": "UO.DropItem",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/DropItem/"
+      ]
+    },
+    {
+      "name": "UO.Dump",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Dye",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.EasyObject",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.EmoteAction",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.EmptyContainer",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EmptyContainer/"
+      ]
+    },
+    {
+      "name": "UO.EnergyResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EnergyResist/"
+      ]
+    },
+    {
+      "name": "UO.Equip",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Equip/"
+      ]
+    },
+    {
+      "name": "UO.EquipDressSet",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EquipDressSet/"
+      ]
+    },
+    {
+      "name": "UO.EquipItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EquipItems/"
+      ]
+    },
+    {
+      "name": "UO.EquipLastWeapon",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EquipLastWeapon/"
+      ]
+    },
+    {
+      "name": "UO.EquipT",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Equipt/"
+      ]
+    },
+    {
+      "name": "UO.EUO2ID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EUO2ID/"
+      ]
+    },
+    {
+      "name": "UO.EUO2Inj",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.EUO2Type",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/EUO2Type/"
+      ]
+    },
+    {
+      "name": "UO.Exec",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Exists",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ExtChangeProfile",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ExtChangeProfile/"
+      ]
+    },
+    {
+      "name": "UO.ExtendedInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ExtendedInfo/"
+      ]
+    },
+    {
+      "name": "UO.FillInfoWindow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FillInfoWindow/"
+      ]
+    },
+    {
+      "name": "UO.FillNewWindow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FillNewWindow/"
+      ]
+    },
+    {
+      "name": "UO.FilterSpeech",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FilterWeather",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FindAnyType",
+      "overloads": 31,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FindAtCoord",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindAtCoord/"
+      ]
+    },
+    {
+      "name": "UO.FindByNotoriety",
+      "overloads": 31,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FindCount",
+      "overloads": 2,
+      "status": "reviewed-project-extension",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindCount/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FindCount/"
+      ],
+      "finding": "No arguments count distinct objects. The user-requested ID overload reads that item's current Amount and leaves search results unchanged.",
+      "tests": "YokoInjectionFindTypeWorldTests"
+    },
+    {
+      "name": "UO.FindDistance",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindDistance/"
+      ]
+    },
+    {
+      "name": "UO.FindFullQuantity",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindFullQuantity/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FindFullQuantity/"
+      ],
+      "finding": "Sum of units in the latest search snapshot; objects with no stack add one. Distinct from the number of objects.",
+      "tests": "YokoInjectionFindTypeWorldTests"
+    },
+    {
+      "name": "UO.FindItem",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindItem/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FindItem/"
+      ],
+      "finding": "Numeric serial selected by the latest search, or 0; same object selected by FindType. Latest found refers to the latest search, not a requirement to reverse local enumeration.",
+      "tests": "YokoInjectionFindTypeWorldTests"
+    },
+    {
+      "name": "UO.FindList",
+      "overloads": 7,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FindMan",
+      "overloads": 8,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FindMobile",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FindNotoriety",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindNotoriety/"
+      ]
+    },
+    {
+      "name": "UO.FindQuantity",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindQuantity/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FindQuantity/"
+      ],
+      "finding": "Current quantity of the object selected by FindItem; 0 when absent, 1 for a known mobile. Does not sum other stacks.",
+      "tests": "YokoInjectionFindTypeWorldTests"
+    },
+    {
+      "name": "UO.FindType",
+      "overloads": 14,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindType/"
+      ]
+    },
+    {
+      "name": "UO.FindTypeEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindTypeEx/"
+      ]
+    },
+    {
+      "name": "UO.FindTypesArrayEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindTypesArrayEx/"
+      ]
+    },
+    {
+      "name": "UO.FindVertical",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FindVertical/"
+      ]
+    },
+    {
+      "name": "UO.FireResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FireResist/"
+      ]
+    },
+    {
+      "name": "UO.FixTalk",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FixWalk",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Flying",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Followers",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FollowersMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FontColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Forget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FoundedParamId",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/FoundedParamId/"
+      ]
+    },
+    {
+      "name": "UO.Frozen",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.FunRunning",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GameServerIPString",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GameServerIPString/"
+      ]
+    },
+    {
+      "name": "UO.Gate",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetAbilityID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetAbilityName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetActiveAbility",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetActiveAbility/"
+      ]
+    },
+    {
+      "name": "UO.GetAlive",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetAltName",
+      "overloads": 1,
+      "status": "reviewed-adaptation",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetAltName/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetAltName/"
+      ],
+      "finding": "String alias of the client's Mobile.Title. Empty for an unknown title or a non-mobile; does not initiate a click.",
+      "tests": "YokoInjectionCompatibilityTests"
+    },
+    {
+      "name": "UO.GetArmor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetArrayLength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetARStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetARStatus/"
+      ]
+    },
+    {
+      "name": "UO.GetAutoBuyDelay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetAutoBuyDelay/"
+      ]
+    },
+    {
+      "name": "UO.GetAutoSellDelay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetAutoSellDelay/"
+      ]
+    },
+    {
+      "name": "UO.GetBuffBarInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetBuffBarInfo/"
+      ]
+    },
+    {
+      "name": "UO.GetCharsListForShard",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetCharsListForShard/"
+      ]
+    },
+    {
+      "name": "UO.GetCliloc",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetCliloc/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetCliloc/"
+      ],
+      "finding": "Same text and bridge route as GetTooltip. Cliloc message IDs are not returned by this command.",
+      "tests": "Stealth_Tooltip_And_Cliloc_Commands_Return_Client_Data_And_Forward_Parameters"
+    },
+    {
+      "name": "UO.GetClilocByID",
+      "overloads": 1,
+      "status": "reviewed-adaptation",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetClilocByID/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetClilocByID/"
+      ],
+      "finding": "Localized String with substitutions. BASIC registration requires both arguments and accepts an array or one scalar. Missing local cliloc emits ClilocLoader diagnostic text; unavailable loader returns empty.",
+      "tests": "Stealth_Tooltip_And_Cliloc_Commands_Return_Client_Data_And_Forward_Parameters"
+    },
+    {
+      "name": "UO.GetColdResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetColor",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetColor/"
+      ]
+    },
+    {
+      "name": "UO.GetContent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetContent/"
+      ]
+    },
+    {
+      "name": "UO.GetContextMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetContextMenu/"
+      ]
+    },
+    {
+      "name": "UO.GetDead",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetDex",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetDex/"
+      ]
+    },
+    {
+      "name": "UO.GetDexterity",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetDir",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetDirection",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetDirection/"
+      ]
+    },
+    {
+      "name": "UO.GetDistance",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetDistance/"
+      ]
+    },
+    {
+      "name": "UO.GetEasyUO",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetEasyUO/"
+      ]
+    },
+    {
+      "name": "UO.GetEnergyResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetEquipment",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetEquipment/"
+      ]
+    },
+    {
+      "name": "UO.GetFindedList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetFindedList/"
+      ]
+    },
+    {
+      "name": "UO.GetFireResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFlags",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFlying",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFollowers",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFollowersMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundedText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundedTextColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundedTextID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundedTextIndex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundedTextSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundedTextTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetFoundItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetFoundItems/"
+      ]
+    },
+    {
+      "name": "UO.GetFrozen",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetGlobal",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGlobal/"
+      ]
+    },
+    {
+      "name": "UO.GetGold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetGraphic",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetGump",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetGumpButtonsDescription",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpButtonsDescription/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetGumpFullLines",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpFullLines/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpID/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpInfo/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpsCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpsCount/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpSerial/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpShortLines",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpShortLines/"
+      ]
+    },
+    {
+      "name": "UO.GetGumpTextLines",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetGumpTextLines/"
+      ]
+    },
+    {
+      "name": "UO.GetHidden",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetHP",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetHP/"
+      ]
+    },
+    {
+      "name": "UO.GetIgnoreList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetIgnoreList/"
+      ]
+    },
+    {
+      "name": "UO.GetInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetInt",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetInt/"
+      ]
+    },
+    {
+      "name": "UO.GetIntelligence",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetJournalColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetJournalSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetLandscapeTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetLandTileAt",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetLandTileData",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLandTileData/"
+      ]
+    },
+    {
+      "name": "UO.GetLandTilesArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLandTilesArray/"
+      ]
+    },
+    {
+      "name": "UO.GetLandTilesArrayEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLandTilesArrayEx/"
+      ]
+    },
+    {
+      "name": "UO.GetLastMenuItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLastMenuItems/"
+      ]
+    },
+    {
+      "name": "UO.GetLayer",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLayer/"
+      ]
+    },
+    {
+      "name": "UO.GetLayerCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetLayerCount/"
+      ]
+    },
+    {
+      "name": "UO.GetLife",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetLocked",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetLuck",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetMana",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMana/"
+      ]
+    },
+    {
+      "name": "UO.GetMapCell",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMapCell/"
+      ]
+    },
+    {
+      "name": "UO.GetMaxHP",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMaxHP/"
+      ]
+    },
+    {
+      "name": "UO.GetMaxLife",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetMaxMana",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMaxMana/"
+      ]
+    },
+    {
+      "name": "UO.GetMaxStam",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMaxStam/"
+      ]
+    },
+    {
+      "name": "UO.GetMaxStamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetMaxWeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetMenuItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMenuItems/"
+      ]
+    },
+    {
+      "name": "UO.GetMenuItemsEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMenuItemsEx/"
+      ]
+    },
+    {
+      "name": "UO.GetMobile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMobile/"
+      ]
+    },
+    {
+      "name": "UO.GetMobiles",
+      "overloads": 9,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMobiles/"
+      ]
+    },
+    {
+      "name": "UO.GetMultiAllParts",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMultiAllParts/"
+      ]
+    },
+    {
+      "name": "UO.GetMultiPartsAtPosition",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMultiPartsAtPosition/"
+      ]
+    },
+    {
+      "name": "UO.GetMultis",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetMultis/"
+      ]
+    },
+    {
+      "name": "UO.GetName",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetName/"
+      ]
+    },
+    {
+      "name": "UO.GetNextStepZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetNextStepZ/"
+      ]
+    },
+    {
+      "name": "UO.GetNotoriety",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetNotoriety/"
+      ]
+    },
+    {
+      "name": "UO.GetParalisa",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetParalysed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetParalyzed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetParent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetParent/"
+      ]
+    },
+    {
+      "name": "UO.GetPathArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPathArray/"
+      ]
+    },
+    {
+      "name": "UO.GetPathArray3D",
+      "overloads": 7,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPathArray3D/"
+      ]
+    },
+    {
+      "name": "UO.GetPauseScriptOnDisconnectStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPauseScriptOnDisconnectStatus/"
+      ]
+    },
+    {
+      "name": "UO.GetPetsCurrent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetPetsMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetPhysicalResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetPing",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetPlayerStatusText",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPlayerStatusText/"
+      ]
+    },
+    {
+      "name": "UO.GetPoisoned",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetPoisonResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetPrice",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetPrice/"
+      ]
+    },
+    {
+      "name": "UO.GetProfile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetQuantity",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetQuantity/"
+      ]
+    },
+    {
+      "name": "UO.GetQuestArrow",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetQuestArrow/"
+      ]
+    },
+    {
+      "name": "UO.GetRace",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetResistCold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetResistEnergy",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetResistFire",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetResistPhysical",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetResistPoison",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetRun",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetRunMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetRunMountTimer/"
+      ]
+    },
+    {
+      "name": "UO.GetRunUnMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetRunUnMountTimer/"
+      ]
+    },
+    {
+      "name": "UO.GetScriptName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptName/"
+      ]
+    },
+    {
+      "name": "UO.GetScriptPath",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptPath/"
+      ]
+    },
+    {
+      "name": "UO.GetScriptsCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptsCount/"
+      ]
+    },
+    {
+      "name": "UO.GetScriptsList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptsList/"
+      ]
+    },
+    {
+      "name": "UO.GetScriptState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetScriptState/"
+      ]
+    },
+    {
+      "name": "UO.GetSerial",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetSex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetShopList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetShopList/"
+      ]
+    },
+    {
+      "name": "UO.GetSkillCap",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillCap/"
+      ]
+    },
+    {
+      "name": "UO.GetSkillCurrentValue",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillCurrentValue/"
+      ]
+    },
+    {
+      "name": "UO.GetSkillLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillLockState/"
+      ]
+    },
+    {
+      "name": "UO.GetSkillValue",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSkillValue/"
+      ]
+    },
+    {
+      "name": "UO.GetStam",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStam/"
+      ]
+    },
+    {
+      "name": "UO.GetStamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetStaticArt",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticArt/"
+      ]
+    },
+    {
+      "name": "UO.GetStaticTileAt",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetStaticTileData",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticTileData/"
+      ]
+    },
+    {
+      "name": "UO.GetStaticTiles",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetStaticTilesArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticTilesArray/"
+      ]
+    },
+    {
+      "name": "UO.GetStaticTilesArrayEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStaticTilesArrayEx/"
+      ]
+    },
+    {
+      "name": "UO.GetStatLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStatLockState/"
+      ]
+    },
+    {
+      "name": "UO.GetStatus",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetStr",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetStr/"
+      ]
+    },
+    {
+      "name": "UO.GetStrength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetSurfaceZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetSurfaceZ/"
+      ]
+    },
+    {
+      "name": "UO.GetTileFlags",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTileFlags/"
+      ]
+    },
+    {
+      "name": "UO.GetTileHeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetTileLayer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetTileName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetTileXYM",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetTitle",
+      "overloads": 1,
+      "status": "reviewed-adaptation",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTitle/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetTitle/"
+      ],
+      "finding": "String from Mobile.Title; no title stored for Items. Empty title is valid and does not establish object absence.",
+      "tests": "YokoInjectionCompatibilityTests"
+    },
+    {
+      "name": "UO.GetTooltip",
+      "overloads": 1,
+      "status": "reviewed",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTooltip/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetTooltip/"
+      ],
+      "finding": "Concatenated OPL name and data; requests unavailable data and waits up to 200 ms. Empty on no response.",
+      "tests": "Stealth_Tooltip_And_Cliloc_Commands_Return_Client_Data_And_Forward_Parameters"
+    },
+    {
+      "name": "UO.GetTooltipRec",
+      "overloads": 1,
+      "status": "corrected",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTooltipRec/"
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetTooltipRec/"
+      ],
+      "finding": "Previously lost all property parameters by returning only cliloc integers. Now returns BASIC rows [clilocID, parameters[]], retaining the structured data. Count is GetArrayLength(rows).",
+      "tests": "Tooltip_Records_Preserve_Cliloc_Parameters_And_Return_Independent_Snapshots"
+    },
+    {
+      "name": "UO.GetTradeContainer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTradeContainer/"
+      ]
+    },
+    {
+      "name": "UO.GetTradeOpponent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTradeOpponent/"
+      ]
+    },
+    {
+      "name": "UO.GetTradeOpponentName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetTradeOpponentName/"
+      ]
+    },
+    {
+      "name": "UO.GetType",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetType/"
+      ]
+    },
+    {
+      "name": "UO.GetUserCodepage",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetUserStatic",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetUserStatics",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWalkMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetWalkMountTimer/"
+      ]
+    },
+    {
+      "name": "UO.GetWalkUnmountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetWalkUnmountTimer/"
+      ]
+    },
+    {
+      "name": "UO.GetWeaponAbilities",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWord",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWordCount",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWorldCell",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWorldItems",
+      "overloads": 7,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetWorldItems/"
+      ]
+    },
+    {
+      "name": "UO.GetWorldNum",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetWorldTilesArray",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetX",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetX/"
+      ]
+    },
+    {
+      "name": "UO.GetY",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetY/"
+      ]
+    },
+    {
+      "name": "UO.GetYellowBar",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GetZ",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GetZ/"
+      ]
+    },
+    {
+      "name": "UO.GListClear",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GListGet",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GListPosName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GListPosValue",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GListSet",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GListSize",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GlobalChatActiveChannel",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GlobalChatActiveChannel/"
+      ]
+    },
+    {
+      "name": "UO.GlobalChatChannelsList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GlobalChatChannelsList/"
+      ]
+    },
+    {
+      "name": "UO.GlobalChatJoinChannel",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GlobalChatJoinChannel/"
+      ]
+    },
+    {
+      "name": "UO.GlobalChatLeaveChannel",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GlobalChatLeaveChannel/"
+      ]
+    },
+    {
+      "name": "UO.GlobalChatSendMsg",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GlobalChatSendMsg/"
+      ]
+    },
+    {
+      "name": "UO.Gold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Gold/"
+      ]
+    },
+    {
+      "name": "UO.Grab",
+      "overloads": 8,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Grab/"
+      ]
+    },
+    {
+      "name": "UO.Ground",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Ground/"
+      ]
+    },
+    {
+      "name": "UO.GumpAutoCheckBox",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GumpAutoCheckBox/"
+      ]
+    },
+    {
+      "name": "UO.GumpAutoRadiobutton",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GumpAutoRadiobutton/"
+      ]
+    },
+    {
+      "name": "UO.GumpAutoTextEntry",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/GumpAutoTextEntry/"
+      ]
+    },
+    {
+      "name": "UO.GumpExists",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.GumpObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Help",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.HelpRequest",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/HelpRequest/"
+      ]
+    },
+    {
+      "name": "UO.Hex2Int",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Hidden",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Hidden/"
+      ]
+    },
+    {
+      "name": "UO.Hide",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.HighJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/HighJournal/"
+      ]
+    },
+    {
+      "name": "UO.HP",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.HTTP_Body",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/HTTP_Body/"
+      ]
+    },
+    {
+      "name": "UO.HTTP_Get",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/HTTP_Get/"
+      ]
+    },
+    {
+      "name": "UO.HTTP_Header",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/HTTP_Header/"
+      ]
+    },
+    {
+      "name": "UO.HTTP_Post",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/HTTP_Post/"
+      ]
+    },
+    {
+      "name": "UO.Ignore",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Ignore/"
+      ]
+    },
+    {
+      "name": "UO.IgnoreOff",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IgnoreOff/"
+      ]
+    },
+    {
+      "name": "UO.IgnoreReset",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IgnoreReset/"
+      ]
+    },
+    {
+      "name": "UO.Info",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InfoColor",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InfoFindList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InfoGump",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InfoGumps",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InfoTile",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Inj2EUO",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InJournal",
+      "overloads": 8,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/InJournal/"
+      ]
+    },
+    {
+      "name": "UO.InJournalBetweenTimes",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/InJournalBetweenTimes/"
+      ]
+    },
+    {
+      "name": "UO.InParty",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/InParty/"
+      ]
+    },
+    {
+      "name": "UO.Int",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Int/"
+      ]
+    },
+    {
+      "name": "UO.Int2Hex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Intelligence",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.InviteToParty",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/InviteToParty/"
+      ]
+    },
+    {
+      "name": "UO.IsActiveSpellAbility",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsActiveSpellAbility/"
+      ]
+    },
+    {
+      "name": "UO.IsAlive",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsContainer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsContainer/"
+      ]
+    },
+    {
+      "name": "UO.IsDead",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ]
+    },
+    {
+      "name": "UO.IsFemale",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsFemale/"
+      ]
+    },
+    {
+      "name": "UO.IsFlying",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsFrozen",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsGump",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsGump/"
+      ]
+    },
+    {
+      "name": "UO.IsGumpCanBeClosed",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsGumpCanBeClosed/"
+      ]
+    },
+    {
+      "name": "UO.IsHidden",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsHidden/"
+      ]
+    },
+    {
+      "name": "UO.IsHouse",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsHouse/"
+      ]
+    },
+    {
+      "name": "UO.IsMineTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsMovable",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsMovable/"
+      ]
+    },
+    {
+      "name": "UO.IsMoving",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsNpc",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsNPC/"
+      ]
+    },
+    {
+      "name": "UO.IsObjectExists",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsObjectExists/"
+      ]
+    },
+    {
+      "name": "UO.IsOnline",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsParalysed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsParalyzed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ]
+    },
+    {
+      "name": "UO.IsPoisoned",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsPoisoned/"
+      ]
+    },
+    {
+      "name": "UO.IsRunning",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsRunning/"
+      ]
+    },
+    {
+      "name": "UO.IsTrade",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsTrade/"
+      ]
+    },
+    {
+      "name": "UO.IsTreeTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsWaitTargetActive",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsWaitTargetActive/"
+      ]
+    },
+    {
+      "name": "UO.IsWarMode",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsWarMode/"
+      ]
+    },
+    {
+      "name": "UO.IsWaterTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.IsWorldCellPassable",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsWorldCellPassable/"
+      ]
+    },
+    {
+      "name": "UO.IsYellowHits",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/IsYellowHits/"
+      ]
+    },
+    {
+      "name": "UO.Journal",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Journal/"
+      ]
+    },
+    {
+      "name": "UO.JournalColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.JournalSerial",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.JournalTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.KeyPress",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastAttack",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastAttack/"
+      ]
+    },
+    {
+      "name": "UO.LastContainer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastContainer/"
+      ]
+    },
+    {
+      "name": "UO.LastGump",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastJournalMessage",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastJournalMessage/"
+      ]
+    },
+    {
+      "name": "UO.LastMessage",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastObject/"
+      ]
+    },
+    {
+      "name": "UO.LastStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastStatus/"
+      ]
+    },
+    {
+      "name": "UO.LastStatusX",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastStatusY",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastStepQUsedDoor",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastStepQUsedDoor/"
+      ]
+    },
+    {
+      "name": "UO.LastTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LastTarget/"
+      ]
+    },
+    {
+      "name": "UO.LastTargetX",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastTargetY",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LastTile",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Launch",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LClick",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LDblClick",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Life",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Life/"
+      ]
+    },
+    {
+      "name": "UO.Light",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LineCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineCount/"
+      ]
+    },
+    {
+      "name": "UO.LineID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineID/"
+      ]
+    },
+    {
+      "name": "UO.LineIndex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineIndex/"
+      ]
+    },
+    {
+      "name": "UO.LineMsgType",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineMsgType/"
+      ]
+    },
+    {
+      "name": "UO.LineName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineName/"
+      ]
+    },
+    {
+      "name": "UO.LineTextColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineTextColor/"
+      ]
+    },
+    {
+      "name": "UO.LineTextFont",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineTextFont/"
+      ]
+    },
+    {
+      "name": "UO.LineTime",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineTime/"
+      ]
+    },
+    {
+      "name": "UO.LineType",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LineType/"
+      ]
+    },
+    {
+      "name": "UO.LoadHotkeys",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.LOSOptions",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LOSOptions/"
+      ]
+    },
+    {
+      "name": "UO.LowJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/LowJournal/"
+      ]
+    },
+    {
+      "name": "UO.Luck",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Luck/"
+      ]
+    },
+    {
+      "name": "UO.MakeFakeItem",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Mana",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Mana/"
+      ]
+    },
+    {
+      "name": "UO.MassMove",
+      "overloads": 6,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.MassPriceMove",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.MaxHP",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.MaxLife",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxLife/"
+      ]
+    },
+    {
+      "name": "UO.MaxMana",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxMana/"
+      ]
+    },
+    {
+      "name": "UO.MaxStam",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxStam/"
+      ]
+    },
+    {
+      "name": "UO.MaxStamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.MaxWeight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MaxWeight/"
+      ]
+    },
+    {
+      "name": "UO.MenuHookPresent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MenuHookPresent/"
+      ]
+    },
+    {
+      "name": "UO.MenuPresent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MenuPresent/"
+      ]
+    },
+    {
+      "name": "UO.MFGI",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.MobileCanBeRenamed",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MobileCanBeRenamed/"
+      ]
+    },
+    {
+      "name": "UO.Morph",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Mount",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Move",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.moveBetweenTwoCorners",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveBetweenTwoCorners/"
+      ]
+    },
+    {
+      "name": "UO.MoveBoat",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MoveBoat/"
+      ]
+    },
+    {
+      "name": "UO.moveCheckStamina",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveCheckStamina/"
+      ]
+    },
+    {
+      "name": "UO.moveExitOnDisconnect",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveExitOnDisconnect/"
+      ]
+    },
+    {
+      "name": "UO.moveHeuristicMult",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveHeuristicMult/"
+      ]
+    },
+    {
+      "name": "UO.MoveItem",
+      "overloads": 8,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MoveItem/"
+      ]
+    },
+    {
+      "name": "UO.MoveItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MoveItems/"
+      ]
+    },
+    {
+      "name": "UO.MoveOff",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.MoveOn",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.moveOpenDoor",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveOpenDoor/"
+      ]
+    },
+    {
+      "name": "UO.MoverStop",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MoverStop/"
+      ]
+    },
+    {
+      "name": "UO.moveThroughCorner",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveThroughCorner/"
+      ]
+    },
+    {
+      "name": "UO.moveThroughNPC",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveThroughNPC/"
+      ]
+    },
+    {
+      "name": "UO.moveTurnCost",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/moveTurnCost/"
+      ]
+    },
+    {
+      "name": "UO.MoveXY",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MoveXY/"
+      ]
+    },
+    {
+      "name": "UO.MoveXYZ",
+      "overloads": 5,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/MoveXYZ/"
+      ]
+    },
+    {
+      "name": "UO.Moving",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Msg",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Name",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.NewMoveXY",
+      "overloads": 9,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/newMoveXY/"
+      ]
+    },
+    {
+      "name": "UO.Notoriety",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.NumGumpButton",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/NumGumpButton/"
+      ]
+    },
+    {
+      "name": "UO.NumGumpCheckBox",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/NumGumpCheckBox/"
+      ]
+    },
+    {
+      "name": "UO.NumGumpRadiobutton",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/NumGumpRadiobutton/"
+      ]
+    },
+    {
+      "name": "UO.NumGumpTextEntry",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/NumGumpTextEntry/"
+      ]
+    },
+    {
+      "name": "UO.ObjAtLayer",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ObjAtLayer/"
+      ]
+    },
+    {
+      "name": "UO.ObjAtLayerEx",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ObjAtLayerEx/"
+      ]
+    },
+    {
+      "name": "UO.Online",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.OpenContainer",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.OpenDoor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/OpenDoor/"
+      ]
+    },
+    {
+      "name": "UO.OpenIDE",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Paralysed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Paralyzed",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Paralyzed/"
+      ]
+    },
+    {
+      "name": "UO.PartyAcceptInvite",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartyAcceptInvite/"
+      ]
+    },
+    {
+      "name": "UO.PartyCanLootMe",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartyCanLootMe/"
+      ]
+    },
+    {
+      "name": "UO.PartyDeclineInvite",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartyDeclineInvite/"
+      ]
+    },
+    {
+      "name": "UO.PartyLeave",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartyLeave/"
+      ]
+    },
+    {
+      "name": "UO.PartyMembersList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartyMembersList/"
+      ]
+    },
+    {
+      "name": "UO.PartyPrivateMessageTo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartyPrivateMessageTo/"
+      ]
+    },
+    {
+      "name": "UO.PartySay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PartySay/"
+      ]
+    },
+    {
+      "name": "UO.PauseResumeScript",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PauseResumeScript/"
+      ]
+    },
+    {
+      "name": "UO.PetsCurrent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PetsCurrent/"
+      ]
+    },
+    {
+      "name": "UO.PetsMax",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PetsMax/"
+      ]
+    },
+    {
+      "name": "UO.PhysicalResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Picking",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.PlayWav",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PlayWav/"
+      ]
+    },
+    {
+      "name": "UO.PMove",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Poison",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Poisoned",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Poisoned/"
+      ]
+    },
+    {
+      "name": "UO.PoisonResist",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PoisonResist/"
+      ]
+    },
+    {
+      "name": "UO.PredictedDirection",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PredictedDirection/"
+      ]
+    },
+    {
+      "name": "UO.PredictedX",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PredictedX/"
+      ]
+    },
+    {
+      "name": "UO.PredictedY",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PredictedY/"
+      ]
+    },
+    {
+      "name": "UO.PredictedZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/PredictedZ/"
+      ]
+    },
+    {
+      "name": "UO.Press",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Print",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.PrivateGetTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ProfileName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ProfileName/"
+      ]
+    },
+    {
+      "name": "UO.ProfileShardName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ProfileShardName/"
+      ]
+    },
+    {
+      "name": "UO.ProxyIP",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ProxyIP/"
+      ]
+    },
+    {
+      "name": "UO.ProxyPort",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ProxyPort/"
+      ]
+    },
+    {
+      "name": "UO.QuestRequest",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/QuestRequest/"
+      ]
+    },
+    {
+      "name": "UO.Race",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Race/"
+      ]
+    },
+    {
+      "name": "UO.Random",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RClick",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RDblClick",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ReadStaticsXY",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ReadStaticsXY/"
+      ]
+    },
+    {
+      "name": "UO.Recall",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ReceiveObjectName",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RemoveEarrings",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RemoveFigure",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/RemoveFigure/"
+      ]
+    },
+    {
+      "name": "UO.RemoveFromParty",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/RemoveFromParty/"
+      ]
+    },
+    {
+      "name": "UO.RemoveHat",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RemoveNeckless",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RemoveRing",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RemoveUserStatic",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/RemoveUserStatic/"
+      ]
+    },
+    {
+      "name": "UO.Rename",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RenameMobile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/RenameMobile/"
+      ]
+    },
+    {
+      "name": "UO.ReqProfile",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.RequestContextMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/RequestContextMenu/"
+      ]
+    },
+    {
+      "name": "UO.RequestStats",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/RequestStats/"
+      ]
+    },
+    {
+      "name": "UO.ReqVirtuesGump",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ReqVirtuesGump/"
+      ]
+    },
+    {
+      "name": "UO.Resend",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ResetProfile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ResistCold",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ResistEnergy",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ResistFire",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ResistPhysical",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ResistPoison",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Salute",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Salute/"
+      ]
+    },
+    {
+      "name": "UO.SaveConfig",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SaveHotkeys",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Say",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SayU",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ScanInt",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SelectGump",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SelectIgnoreList",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Self",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Self/"
+      ]
+    },
+    {
+      "name": "UO.Sell",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SendGumpSelect",
+      "overloads": 5,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SendShopReply",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ServerPrint",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Set",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetARExtParams",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetARExtParams/"
+      ]
+    },
+    {
+      "name": "UO.SetArm",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetARStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetARStatus/"
+      ]
+    },
+    {
+      "name": "UO.SetAutoBuyDelay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetAutoBuyDelay/"
+      ]
+    },
+    {
+      "name": "UO.SetAutoSellDelay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetAutoSellDelay/"
+      ]
+    },
+    {
+      "name": "UO.SetBadLocation",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetBadLocation/"
+      ]
+    },
+    {
+      "name": "UO.SetBadObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetBadObject/"
+      ]
+    },
+    {
+      "name": "UO.SetCatchBag",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetCatchBag/"
+      ]
+    },
+    {
+      "name": "UO.SetContextMenuHook",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetContextMenuHook/"
+      ]
+    },
+    {
+      "name": "UO.SetDefault",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetDress",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetDress/"
+      ]
+    },
+    {
+      "name": "UO.SetDressSpeed",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetEasyUO",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetEasyUO/"
+      ]
+    },
+    {
+      "name": "UO.SetEvent",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetEventProc",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetEventProc/"
+      ]
+    },
+    {
+      "name": "UO.SetGlobal",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetGlobal/"
+      ]
+    },
+    {
+      "name": "UO.SetGump",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetJournalLine",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetJournalLine/"
+      ]
+    },
+    {
+      "name": "UO.SetMulPath",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetPauseScriptOnDisconnectStatus",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetPauseScriptOnDisconnectStatus/"
+      ]
+    },
+    {
+      "name": "UO.SetRec",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetReceivingContainer",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetRunMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetRunMountTimer/"
+      ]
+    },
+    {
+      "name": "UO.SetRunUnmountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetRunUnmountTimer/"
+      ]
+    },
+    {
+      "name": "UO.SetScriptName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetScriptName/"
+      ]
+    },
+    {
+      "name": "UO.SetSeason",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetShowZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SetSilentMode",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetSilentMode/"
+      ]
+    },
+    {
+      "name": "UO.SetSkillLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetSkillLockState/"
+      ]
+    },
+    {
+      "name": "UO.SetStatLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetStatLockState/"
+      ]
+    },
+    {
+      "name": "UO.SetStatState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetStatState/"
+      ]
+    },
+    {
+      "name": "UO.SetWalkMountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetWalkMountTimer/"
+      ]
+    },
+    {
+      "name": "UO.SetWalkUnmountTimer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetWalkUnmountTimer/"
+      ]
+    },
+    {
+      "name": "UO.SetWarMode",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SetWarMode/"
+      ]
+    },
+    {
+      "name": "UO.Sex",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Sex/"
+      ]
+    },
+    {
+      "name": "UO.ShardName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ShardName/"
+      ]
+    },
+    {
+      "name": "UO.ShardPath",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ShardPath/"
+      ]
+    },
+    {
+      "name": "UO.Shop",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ShowJournal",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ShutdownWindows",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SkillLockState",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/SkillLockState/"
+      ]
+    },
+    {
+      "name": "UO.SkillVal",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Snap",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Snoop",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Sound",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Specmove",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Stam",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Stam/"
+      ]
+    },
+    {
+      "name": "UO.Stamina",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.StartScript",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StartScript/"
+      ]
+    },
+    {
+      "name": "UO.StealthCnt",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.StealthInfo",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StealthInfo/"
+      ]
+    },
+    {
+      "name": "UO.StealthPath",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StealthPath/"
+      ]
+    },
+    {
+      "name": "UO.StealthProfilePath",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StealthProfilePath/"
+      ]
+    },
+    {
+      "name": "UO.Step",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Step/"
+      ]
+    },
+    {
+      "name": "UO.StepQ",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StepQ/"
+      ]
+    },
+    {
+      "name": "UO.StopAllScripts",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StopAllScripts/"
+      ]
+    },
+    {
+      "name": "UO.StopBoat",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StopBoat/"
+      ]
+    },
+    {
+      "name": "UO.StopScript",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/StopScript/"
+      ]
+    },
+    {
+      "name": "UO.Str",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Str/"
+      ]
+    },
+    {
+      "name": "UO.Strength",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.SubExists",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Target",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TargetByResource",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TargetByResource/"
+      ]
+    },
+    {
+      "name": "UO.TargetID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TargetID/"
+      ]
+    },
+    {
+      "name": "UO.Targeting",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TargetPresent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TargetPresent/"
+      ]
+    },
+    {
+      "name": "UO.TargetToObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TargetToObject/"
+      ]
+    },
+    {
+      "name": "UO.TargetToTile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TargetToTile/"
+      ]
+    },
+    {
+      "name": "UO.TargetToXYZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TargetToXYZ/"
+      ]
+    },
+    {
+      "name": "UO.Terminate",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TerminateAll",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TextClear",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TextClose",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TextOpen",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TextPrint",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TicksAnim",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TicksDead",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TicksSkill",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TicksSpell",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TicksTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TicksUse",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Time",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Timer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.ToggleFly",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/ToggleFly/"
+      ]
+    },
+    {
+      "name": "UO.Track",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TradeCheck",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TradeCheck/"
+      ]
+    },
+    {
+      "name": "UO.TradeContainer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TradeCount",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/TradeCount/"
+      ]
+    },
+    {
+      "name": "UO.TradeName",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.TradeOpponent",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Undress",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Undress/"
+      ]
+    },
+    {
+      "name": "UO.Unequip",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Unequip/"
+      ]
+    },
+    {
+      "name": "UO.UnequipItems",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UnequipItems/"
+      ]
+    },
+    {
+      "name": "UO.UnsetArm",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UnsetCatchBag",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UnsetCatchBag/"
+      ]
+    },
+    {
+      "name": "UO.UnsetDress",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UnsetReceivingContainer",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UOAMessage",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UOSay",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UOSay/"
+      ]
+    },
+    {
+      "name": "UO.UOSayColor",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UOSayColor/"
+      ]
+    },
+    {
+      "name": "UO.UpdateFigure",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UpdateFigure/"
+      ]
+    },
+    {
+      "name": "UO.UpdateObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UseAbility",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UseFromGround",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseFromGround/"
+      ]
+    },
+    {
+      "name": "UO.UseItemOnMobile",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseItemOnMobile/"
+      ]
+    },
+    {
+      "name": "UO.UseObject",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseObject/"
+      ]
+    },
+    {
+      "name": "UO.UseOtherPaperdollScroll",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseOtherPaperdollScroll/"
+      ]
+    },
+    {
+      "name": "UO.UsePrimaryAbility",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UsePrimaryAbility/"
+      ]
+    },
+    {
+      "name": "UO.UseProxy",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseProxy/"
+      ]
+    },
+    {
+      "name": "UO.UseRec",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UserObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UserStaticExists",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.UseSecondaryAbility",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseSecondaryAbility/"
+      ]
+    },
+    {
+      "name": "UO.UseSelfPaperdollScroll",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseSelfPaperdollScroll/"
+      ]
+    },
+    {
+      "name": "UO.UseSkill",
+      "overloads": 8,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseSkill/"
+      ]
+    },
+    {
+      "name": "UO.UseType",
+      "overloads": 11,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseType/"
+      ]
+    },
+    {
+      "name": "UO.UseVirtue",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/UseVirtue/"
+      ]
+    },
+    {
+      "name": "UO.UseWorldObject",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.VendorMenu",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Version",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Wait",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Wait/"
+      ]
+    },
+    {
+      "name": "UO.WaitForClientTargetResponse",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitForClientTargetResponse/"
+      ]
+    },
+    {
+      "name": "UO.WaitForTarget",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitForTarget/"
+      ]
+    },
+    {
+      "name": "UO.WaitGump",
+      "overloads": 18,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitGump/"
+      ]
+    },
+    {
+      "name": "UO.WaitGumpCheck",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitGumpEntry",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Waiting",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitingForJournalText",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitingForMenu",
+      "overloads": 5,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitingMenu",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitJournalLine",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitJournalLine/"
+      ]
+    },
+    {
+      "name": "UO.WaitJournalLineSystem",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitJournalLineSystem/"
+      ]
+    },
+    {
+      "name": "UO.WaitMenu",
+      "overloads": 4,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitMenu/"
+      ]
+    },
+    {
+      "name": "UO.WaitTarget",
+      "overloads": 7,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitTargetGround",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetGround/"
+      ]
+    },
+    {
+      "name": "UO.WaitTargetLast",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetLast/"
+      ]
+    },
+    {
+      "name": "UO.WaitTargetObject",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetObject/"
+      ]
+    },
+    {
+      "name": "UO.WaitTargetObjectType",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WaitTargetSelf",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetSelf/"
+      ]
+    },
+    {
+      "name": "UO.WaitTargetTile",
+      "overloads": 3,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetTile/"
+      ]
+    },
+    {
+      "name": "UO.WaitTargetType",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetType/"
+      ]
+    },
+    {
+      "name": "UO.WaitTargetXYZ",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTargetXYZ/"
+      ]
+    },
+    {
+      "name": "UO.WaitTextEntry",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WaitTextEntry/"
+      ]
+    },
+    {
+      "name": "UO.WarMode",
+      "overloads": 2,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.WarTargetID",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WarTargetID/"
+      ]
+    },
+    {
+      "name": "UO.WearItem",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WearItem/"
+      ]
+    },
+    {
+      "name": "UO.Weight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Weight/"
+      ]
+    },
+    {
+      "name": "UO.WorldNum",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WorldNum/"
+      ]
+    },
+    {
+      "name": "UO.X",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Y",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "UO.Z",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "val",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "wait",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Wait/"
+      ]
+    },
+    {
+      "name": "Weight",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/Weight/"
+      ]
+    },
+    {
+      "name": "WorldNum",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": [
+        "https://stealth.od.ua/api/WorldNum/"
+      ]
+    },
+    {
+      "name": "X",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Y",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    },
+    {
+      "name": "Z",
+      "overloads": 1,
+      "status": "pending",
+      "candidateSources": []
+    }
+  ]
+}

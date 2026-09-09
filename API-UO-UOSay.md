@@ -1,6 +1,6 @@
 # UO.UOSay
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Речь в игровом мире](Runtime-API-17-World-Speech)
 
@@ -9,7 +9,7 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 ## Синтаксис
 
 ```text
-UO.UOSay(Text:Any) -> Any
+UO.UOSay(Text:Any) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -57,7 +57,7 @@ ReadResult()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 

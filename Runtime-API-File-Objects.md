@@ -1,4 +1,4 @@
-# Файлы и MemoryStream — объектные методы 51.0.1
+# Файлы и MemoryStream — объектные методы
 
 [File](API-File) · [MemoryStream](API-MemoryStream) · [Оглавление](Runtime-API-Manual)
 

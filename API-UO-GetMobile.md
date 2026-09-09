@@ -1,76 +1,83 @@
 # UO.GetMobile
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Возвращает детальные данные о мобайле с ID в виде записи TMobileData .
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Собирает компактную запись свойств по одному ID.
+
+## Точный синтаксис
 
 ```text
 UO.GetMobile(ID:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ID` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `ID` — Serial/ID конкретного объекта: Integer, десятичная/hex-строка или установленный алиас self, backpack, lasttarget, lastobject либо имя AddObject. Это не graphic/type.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array из 9 полей: [0] Integer serial, [1] String имя, [2] Integer X, [3] Integer Y, [4] Integer Z, [5] Integer HP, [6] Integer MaxHP, [7] Integer notoriety, [8] Integer направление 0..7. Для неизвестного ID массив тоже имеет 9 полей: переданный ID сохраняется, имя пустое, недоступные числовые свойства равны 0. Это не полный Pascal record TMobile.
+
+## Поведение
+
+- Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера.
+- Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
+- Наличие девяти полей не подтверждает существование персонажа; используйте Exists. Команда сама не проверяет, что ID принадлежит именно Mobile. Для предмета могут вернуться его имя/координаты и нулевые свойства персонажа.
+- HP/MaxHP другого персонажа зависят от присланной сервером шкалы. Z — высота, не слой экипировки.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать имя и здоровье своего персонажа
 
 ```vb
-VAR result = UO.GetMobile(self)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = self # ID
-VAR result = UO.GetMobile(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = self # ID
-    VAR result = UO.GetMobile(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR mobile = UO.GetMobile('self')
+    UO.Print(mobile[1] + ': ' + STR(mobile[5]) + '/' + STR(mobile[6]))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- ID=self. [1] — имя, [5]/[6] — текущие и максимальные HP, а не Mana.
+- Массив имеет фиксированные девять полей. Пустое имя и 0/0 возможны до входа в мир.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Прочитать координаты выбранного персонажа
 
-```csharp
-{
-                    int id = Arg(0);
-                    return new InjectionValue(new[]
-                    {
-                        new InjectionValue(id), new InjectionValue(bridge.GetName(id)), new InjectionValue(bridge.GetX(id)),
-                        new InjectionValue(bridge.GetY(id)), new InjectionValue(bridge.GetZ(id)), new InjectionValue(bridge.GetHP(id)),
-                        new InjectionValue(bridge.GetMaxHP(id)), new InjectionValue(bridge.GetNotoriety(id)), new InjectionValue(bridge.GetDir(id))
-                    });
-                }
+```vb
+SUB Main()
+    VAR target = UO.GetSerial('lasttarget')
+    IF UO.Exists(target) THEN
+        VAR mobile = UO.GetMobile(target)
+        UO.Print(STR(mobile[2]) + ',' + STR(mobile[3]) + ',' + STR(mobile[4]))
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- lasttarget должен указывать на персонажа. [2]/[3]/[4] — X/Y/Z мира.
+- Сначала проверяется наличие объекта. Если target — предмет в сумке, координаты относятся к его гампу.
+
+### Пример 3. Проверить состояние выбранного Mobile
+
+```vb
+SUB Main()
+    VAR target = UO.GetSerial('lasttarget')
+    IF UO.Exists(target) THEN
+        VAR mobile = UO.GetMobile(target)
+        UO.Print('Notoriety: ' + STR(mobile[7]))
+        UO.Print('Direction: ' + STR(mobile[8]))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- [7] — значение notoriety, [8] — направление 0..7. Ни одно поле не является type.
+- Команда читает известные данные, не направляет персонажа и не переключает боевой режим.

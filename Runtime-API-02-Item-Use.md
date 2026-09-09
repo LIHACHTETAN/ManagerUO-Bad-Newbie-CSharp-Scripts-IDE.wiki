@@ -1,6 +1,6 @@
 # Runtime API — Использование предметов
 
-**Версия 51.0.1 · Символов: 3**
+**Версия · Символов: 3**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

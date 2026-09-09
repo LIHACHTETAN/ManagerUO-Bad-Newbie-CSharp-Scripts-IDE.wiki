@@ -1,6 +1,6 @@
 # UO.UseItemOnMobile
 
-**ClassicUO / Yoko Injection 51.0.1**
+**ClassicUO / Yoko Injection**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Использование предметов](Runtime-API-02-Item-Use)
 
@@ -9,7 +9,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 ## Синтаксис
 
 ```text
-UO.UseItemOnMobile(ItemSerial:Any, TargetSerial:Any) -> Any
+UO.UseItemOnMobile(ItemSerial:Any, TargetSerial:Any) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -56,7 +56,7 @@ ReadResult()
 ```
 
 <details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+<summary>Реализация и проверка контракта </summary>
 
 - `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
 

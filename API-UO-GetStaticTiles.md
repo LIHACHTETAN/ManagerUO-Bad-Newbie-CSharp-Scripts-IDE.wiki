@@ -1,68 +1,87 @@
 # UO.GetStaticTiles
 
-**ClassicUO / Yoko Injection 51.0.1**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает записи над землёй в одной клетке текущей карты.
+
+## Точный синтаксис
 
 ```text
 UO.GetStaticTiles(x:Any, y:Any, map:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `x` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `y` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `map` | Facet/map index. Standard values are 0=Felucca, 1=Trammel, 2=Ilshenar, 3=Malas, 4=Tokuno, 5=Ter Mur where supported by the shard/client data. |
+- `x` — X клетки текущей загруженной карты; мировая координата, не позиция внутри гампа.
+- `y` — Y клетки текущей загруженной карты; мировая координата, не позиция внутри гампа.
+- `map` — Номер карты. Если этот аргумент отсутствует в выбранной форме, используется текущая карта. Реальный клиент читает тайлы только текущей загруженной карты.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array — плоская последовательность Integer-троек `[graphic0, z0, hue0, graphic1, z1, hue1, …]`. Число записей равно длине массива / 3. Для записи i graphic находится в `[i*3]`, Z в `[i*3+1]`, hue в `[i*3+2]`. Пустой массив означает отсутствие записей или недоступную карту/клетку. Serial и номер слоя здесь не возвращаются.
+
+## Поведение
+
+- Данные относятся к текущей загруженной карте. Другая карта или недоступная клетка дают пустой массив. Прямые запросы тайлов могут дополнительно сообщать о несовпадении карты; GetWorldCell и GetWorldTilesArray сразу возвращают пустой массив без такого сообщения.
+- Индексы массивов начинаются с 0. Перед чтением поля проверяйте GetArrayLength. Z означает высоту в мире; layer — свойство экипировки из tiledata, а index — порядковый номер записи клетки.
+- В текущем bridge перечисляются Static, Multi и мировые Item в цепочке клетки. Название команды не ограничивает результат исключительно записями statics.mul. Порядок цепочки не гарантирует сортировку по Z.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Посчитать записи клетки
 
 ```vb
-VAR result = UO.GetStaticTiles(UO.GetX(), UO.GetY(), 3)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = UO.GetX() # x
-VAR arg2 = UO.GetY() # y
-VAR arg3 = 3 # map
-VAR result = UO.GetStaticTiles(arg1, arg2, arg3)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = UO.GetX() # x
-    VAR arg2 = UO.GetY() # y
-    VAR arg3 = 3 # map
-    VAR result = UO.GetStaticTiles(arg1, arg2, arg3)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR tiles = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum())
+    VAR count = GetArrayLength(tiles) / 3
+    UO.Print('Tile records: ' + CStr(count))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта 51.0.1</summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetStaticTiles`
+- x/y/map выбирают текущую клетку.
+- Длина массива — число полей. Деление на 3 даёт число записей.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### Пример 2. Перебрать graphic и высоту всех записей
 
-</details>
+```vb
+SUB Main()
+    VAR tiles = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum())
+    VAR offset = 0
+    WHILE offset + 2 < GetArrayLength(tiles)
+        UO.Print('Type: ' + CStr(tiles[offset]) + ', Z: ' + CStr(tiles[offset + 1]))
+        offset = offset + 3
+    WEND
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- offset — индекс первого поля очередной тройки, увеличивается на 3.
+- Проверка offset+2 защищает чтение всей записи.
+
+### Пример 3. Прочитать hue первой записи
+
+```vb
+SUB Main()
+    VAR tiles = UO.GetStaticTiles(UO.GetX() + 1, UO.GetY(), UO.WorldNum())
+    IF GetArrayLength(tiles) >= 3 THEN
+        VAR hue = tiles[2]
+        UO.Print('First tile hue: ' + CStr(hue))
+    ELSE
+        UO.Print('No tile records')
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- x+1 выбирает соседнюю клетку.
+- tiles[2] — цвет первой записи; это не третий тайл.

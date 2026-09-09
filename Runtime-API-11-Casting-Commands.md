@@ -1,6 +1,6 @@
 # Runtime API — Команды каста
 
-**Версия 51.0.1 · Символов: 5**
+**Версия · Символов: 5**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
