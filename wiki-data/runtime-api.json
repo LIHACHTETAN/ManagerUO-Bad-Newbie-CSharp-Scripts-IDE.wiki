@@ -1242,7 +1242,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpButtonsDescription\"]",
@@ -1268,7 +1268,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpFullLines\"]",
@@ -1287,7 +1287,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpID\"]",
@@ -1305,7 +1305,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpInfo\"]",
@@ -1326,7 +1326,7 @@
     {
       "name": "GetGumpsCount",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpsCount\"]",
@@ -1343,7 +1343,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpSerial\"]",
@@ -1361,7 +1361,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpShortLines\"]",
@@ -1380,7 +1380,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpTextLines\"]",
@@ -4059,7 +4059,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetTooltipRec\"]",
@@ -18666,7 +18666,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpButtonsDescription\"]",
@@ -18692,7 +18692,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpFullLines\"]",
@@ -18711,7 +18711,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpID\"]",
@@ -18729,7 +18729,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpInfo\"]",
@@ -18750,7 +18750,7 @@
     {
       "name": "UO.GetGumpsCount",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpsCount\"]",
@@ -18767,7 +18767,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpSerial\"]",
@@ -18785,7 +18785,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpShortLines\"]",
@@ -18804,7 +18804,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetGumpTextLines\"]",
@@ -21483,7 +21483,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetTooltipRec\"]",
@@ -22408,9 +22408,9 @@
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GumpAutoCheckBox\"]",
         "ARGUMENT -> position 1 CheckBoxID; read by Arg",
         "ARGUMENT -> position 2 Value; read by Text",
-        "BRIDGE CONTRACT -> IApiBridge.SetGumpValue",
+        "CALL -> InjectionApiUO.QueueGumpControl",
         "RESULT -> InjectionValue.Unit",
-        "BRANCH LOGIC -> bridge.SetGumpValue(-1, \"checkbox\", Arg(0), Text(1)); return InjectionValue.Unit;"
+        "BRANCH LOGIC -> QueueGumpControl(\"checkbox\", Arg(0), Text(1)); return InjectionValue.Unit;"
       ]
     },
     {
@@ -22431,9 +22431,9 @@
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GumpAutoRadiobutton\"]",
         "ARGUMENT -> position 1 RadiobuttonID; read by Arg",
         "ARGUMENT -> position 2 Value; read by Text",
-        "BRIDGE CONTRACT -> IApiBridge.SetGumpValue",
+        "CALL -> InjectionApiUO.QueueGumpControl",
         "RESULT -> InjectionValue.Unit",
-        "BRANCH LOGIC -> bridge.SetGumpValue(-1, \"radio\", Arg(0), Text(1)); return InjectionValue.Unit;"
+        "BRANCH LOGIC -> QueueGumpControl(\"radio\", Arg(0), Text(1)); return InjectionValue.Unit;"
       ]
     },
     {
@@ -22454,9 +22454,9 @@
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GumpAutoTextEntry\"]",
         "ARGUMENT -> position 1 TextEntryID; read by Arg",
         "ARGUMENT -> position 2 Value; read by Text",
-        "BRIDGE CONTRACT -> IApiBridge.SetGumpValue",
+        "CALL -> InjectionApiUO.QueueGumpControl",
         "RESULT -> InjectionValue.Unit",
-        "BRANCH LOGIC -> bridge.SetGumpValue(-1, \"textentry\", Arg(0), Text(1)); return InjectionValue.Unit;"
+        "BRANCH LOGIC -> QueueGumpControl(\"textentry\", Arg(0), Text(1)); return InjectionValue.Unit;"
       ]
     },
     {
@@ -23531,7 +23531,7 @@
     {
       "name": "UO.IsGump",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"IsGump\"]",
@@ -23548,7 +23548,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"IsGumpCanBeClosed\"]",
@@ -26744,7 +26744,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"NumGumpButton\"]",
@@ -26771,7 +26771,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"NumGumpCheckBox\"]",
@@ -26799,7 +26799,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"NumGumpRadiobutton\"]",
@@ -26827,7 +26827,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"NumGumpTextEntry\"]",

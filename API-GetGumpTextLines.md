@@ -11,7 +11,7 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-GetGumpTextLines(GumpIndex:Any) -> Any
+GetGumpTextLines(GumpIndex:Any) -> Array
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

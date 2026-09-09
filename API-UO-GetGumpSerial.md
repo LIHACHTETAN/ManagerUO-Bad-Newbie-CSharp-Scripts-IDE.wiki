@@ -11,7 +11,7 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.GetGumpSerial(GumpIndex:Any) -> Any
+UO.GetGumpSerial(GumpIndex:Any) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

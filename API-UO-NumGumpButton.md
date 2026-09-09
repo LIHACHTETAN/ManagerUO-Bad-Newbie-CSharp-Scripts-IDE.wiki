@@ -11,7 +11,7 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.NumGumpButton(GumpIndex:Any, Value:Any) -> Any
+UO.NumGumpButton(GumpIndex:Any, Value:Any) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
