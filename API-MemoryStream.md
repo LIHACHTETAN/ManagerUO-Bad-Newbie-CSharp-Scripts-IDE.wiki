@@ -35,7 +35,18 @@ Object MemoryStream, не Array и не строка. Его методы: Lengt
 ### Пример 1. Проверить пустой поток
 
 ```vb
+# Проверить пустой поток
+#
+# Создаёт пустой двоичный поток в памяти для совместимых команд, например HTTP_Get(URL,stream).
+#
+# Object MemoryStream, не Array и не строка. Его методы: Length()/Position() возвращают Integer
+# размер/позицию в байтах; ReadByte() — 0..255 либо -1 в конце; ToArray() — Array
+# Integer-байтов. Clear(), Rewind(), SaveToFile(fileName) возвращают Unit.
+
 SUB Main()
+    # Аргументов нет; новый поток пуст.
+    # Length() даёт 0, ReadByte() даёт -1. -1 не является допустимым байтом.
+
     VAR stream = MemoryStream()
     UO.Print(STR(stream.Length()))
     UO.Print(STR(stream.ReadByte()))
@@ -50,7 +61,20 @@ END SUB
 ### Пример 2. Получить двоичные данные по HTTP
 
 ```vb
+# Получить двоичные данные по HTTP
+#
+# Создаёт пустой двоичный поток в памяти для совместимых команд, например HTTP_Get(URL,stream).
+#
+# Object MemoryStream, не Array и не строка. Его методы: Length()/Position() возвращают Integer
+# размер/позицию в байтах; ReadByte() — 0..255 либо -1 в конце; ToArray() — Array
+# Integer-байтов. Clear(), Rewind(), SaveToFile(fileName) возвращают Unit.
+
 SUB Main()
+    # HTTP_Get получает URL и объект stream. Используйте собственный нужный URL; при запуске этот
+    # пример обращается в сеть.
+    # ToArray возвращает копию байтов, не декодированный текст. Размер 0 сам по себе не подтверждает
+    # успешный HTTP-ответ; учитывайте контракт HTTP_Get.
+
     VAR stream = MemoryStream()
     UO.HTTP_Get('https://example.com/', stream)
     VAR bytes = stream.ToArray()
@@ -66,7 +90,19 @@ END SUB
 ### Пример 3. Перечитать первый байт и затем очистить
 
 ```vb
+# Перечитать первый байт и затем очистить
+#
+# Создаёт пустой двоичный поток в памяти для совместимых команд, например HTTP_Get(URL,stream).
+#
+# Object MemoryStream, не Array и не строка. Его методы: Length()/Position() возвращают Integer
+# размер/позицию в байтах; ReadByte() — 0..255 либо -1 в конце; ToArray() — Array
+# Integer-байтов. Clear(), Rewind(), SaveToFile(fileName) возвращают Unit.
+
 SUB Main()
+    # После HTTP_Get проверяется наличие байтов перед чтением. Rewind возвращает позицию на начало.
+    # Два чтения первого байта совпадают; Clear в конце удаляет все данные потока. Сам объект
+    # остаётся пригодным для следующего запроса.
+
     VAR stream = MemoryStream()
     UO.HTTP_Get('https://example.com/', stream)
     IF stream.Length() > 0 THEN

@@ -35,7 +35,18 @@ Integer — номер слоя экипировки graphic: например 1
 ### Пример 1. Прочитать свойство известного static graphic
 
 ```vb
+# Прочитать свойство известного static graphic
+#
+# Читает номер слоя экипировки из записи tiledata.
+#
+# Integer — номер слоя экипировки graphic: например 1=Rhand, 2=Lhand, 21=Backpack. Для земли,
+# отсутствующей записи или нулевого слоя возвращается 0. Это не порядок статики в клетке, не
+# этаж и не Z.
+
 SUB Main()
+    # group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
+    # value содержит результат, описанный в разделе «Возвращает»; его смысл не совпадает с serial.
+
     VAR value = UO.GetTileLayer(1, 0x0CCA)
     IF value = 1 THEN
         UO.Print('Right-hand graphic')
@@ -51,7 +62,18 @@ END SUB
 ### Пример 2. Прочитать свойство graphic найденного предмета
 
 ```vb
+# Прочитать свойство graphic найденного предмета
+#
+# Читает номер слоя экипировки из записи tiledata.
+#
+# Integer — номер слоя экипировки graphic: например 1=Rhand, 2=Lhand, 21=Backpack. Для земли,
+# отсутствующей записи или нулевого слоя возвращается 0. Это не порядок статики в клетке, не
+# этаж и не Z.
+
 SUB Main()
+    # FindType возвращает serial. GetType превращает его в числовой graphic.
+    # group=1 используется для предметов; в tileId передаётся graphic, не item.
+
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR graphic = UO.GetType(item)
@@ -69,7 +91,19 @@ END SUB
 ### Пример 3. Прочитать свойство земли под персонажем
 
 ```vb
+# Прочитать свойство земли под персонажем
+#
+# Читает номер слоя экипировки из записи tiledata.
+#
+# Integer — номер слоя экипировки graphic: например 1=Rhand, 2=Lhand, 21=Backpack. Для земли,
+# отсутствующей записи или нулевого слоя возвращается 0. Это не порядок статики в клетке, не
+# этаж и не Z.
+
 SUB Main()
+    # Первые два аргумента GetLandscapeTile — текущие мировые X/Y; третий — текущая карта.
+    # land[0] содержит graphic земли. group=0 выбирает land tiledata. Для GetTileLayer/GetTileHeight
+    # земля даёт 0.
+
     VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
     IF GetArrayLength(land) >= 3 THEN
         VAR graphic = land[0]

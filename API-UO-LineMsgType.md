@@ -35,7 +35,23 @@ Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 L
 ### Пример 1. Читать поле после поиска
 
 ```vb
+# Читать поле после поиска
+#
+# Возвращает тип сетевого сообщения выбранной записи журнала.
+#
+# Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8
+# Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255
+# Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних
+# примеров.
+
 SUB Main()
+    # notice — пример искомого текста. Getter вызывается без параметров только после успешного
+    # поиска.
+    # Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8
+    # Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255
+    # Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних
+    # примеров.
+
     IF UO.InJournal('notice') > 0 THEN
         VAR value = UO.LineMsgType()
         UO.Print('Message type: ' + STR(value))
@@ -51,7 +67,19 @@ END SUB
 ### Пример 2. Прочитать поле конкретной строки
 
 ```vb
+# Прочитать поле конкретной строки
+#
+# Возвращает тип сетевого сообщения выбранной записи журнала.
+#
+# Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8
+# Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255
+# Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних
+# примеров.
+
 SUB Main()
+    # Journal(0) выбирает новую запись. index и value читаются до Print.
+    # Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
+
     VAR text = UO.Journal(0)
     VAR index = UO.LineIndex()
     VAR value = UO.LineMsgType()
@@ -69,7 +97,20 @@ END SUB
 ### Пример 3. Сохранить поле перед следующим поиском
 
 ```vb
+# Сохранить поле перед следующим поиском
+#
+# Возвращает тип сетевого сообщения выбранной записи журнала.
+#
+# Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8
+# Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255
+# Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних
+# примеров.
+
 SUB Main()
+    # Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию
+    # нужного поля.
+    # Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.
+
     IF UO.InJournal('success') > 0 THEN
         VAR saved = UO.LineMsgType()
         VAR nextMatch = UO.InJournal('failed')

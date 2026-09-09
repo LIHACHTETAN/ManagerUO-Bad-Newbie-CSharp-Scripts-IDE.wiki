@@ -36,7 +36,19 @@ Array из 9 полей: [0] Integer serial, [1] String имя, [2] Integer X, [
 ### Пример 1. Прочитать имя и здоровье своего персонажа
 
 ```vb
+# Прочитать имя и здоровье своего персонажа
+#
+# Собирает компактную запись свойств по одному ID.
+#
+# Array из 9 полей: [0] Integer serial, [1] String имя, [2] Integer X, [3] Integer Y, [4]
+# Integer Z, [5] Integer HP, [6] Integer MaxHP, [7] Integer notoriety, [8] Integer направление
+# 0..7. Для неизвестного ID массив тоже имеет 9 полей: переданный ID сохраняется, имя пустое,
+# недоступные числовые свойства равны 0. Это не полный Pascal record TMobile.
+
 SUB Main()
+    # ID=self. [1] — имя, [5]/[6] — текущие и максимальные HP, а не Mana.
+    # Массив имеет фиксированные девять полей. Пустое имя и 0/0 возможны до входа в мир.
+
     VAR mobile = UO.GetMobile('self')
     UO.Print(mobile[1] + ': ' + STR(mobile[5]) + '/' + STR(mobile[6]))
 END SUB
@@ -50,7 +62,20 @@ END SUB
 ### Пример 2. Прочитать координаты выбранного персонажа
 
 ```vb
+# Прочитать координаты выбранного персонажа
+#
+# Собирает компактную запись свойств по одному ID.
+#
+# Array из 9 полей: [0] Integer serial, [1] String имя, [2] Integer X, [3] Integer Y, [4]
+# Integer Z, [5] Integer HP, [6] Integer MaxHP, [7] Integer notoriety, [8] Integer направление
+# 0..7. Для неизвестного ID массив тоже имеет 9 полей: переданный ID сохраняется, имя пустое,
+# недоступные числовые свойства равны 0. Это не полный Pascal record TMobile.
+
 SUB Main()
+    # lasttarget должен указывать на персонажа. [2]/[3]/[4] — X/Y/Z мира.
+    # Сначала проверяется наличие объекта. Если target — предмет в сумке, координаты относятся к его
+    # гампу.
+
     VAR target = UO.GetSerial('lasttarget')
     IF UO.Exists(target) THEN
         VAR mobile = UO.GetMobile(target)
@@ -67,7 +92,19 @@ END SUB
 ### Пример 3. Проверить состояние выбранного Mobile
 
 ```vb
+# Проверить состояние выбранного Mobile
+#
+# Собирает компактную запись свойств по одному ID.
+#
+# Array из 9 полей: [0] Integer serial, [1] String имя, [2] Integer X, [3] Integer Y, [4]
+# Integer Z, [5] Integer HP, [6] Integer MaxHP, [7] Integer notoriety, [8] Integer направление
+# 0..7. Для неизвестного ID массив тоже имеет 9 полей: переданный ID сохраняется, имя пустое,
+# недоступные числовые свойства равны 0. Это не полный Pascal record TMobile.
+
 SUB Main()
+    # [7] — значение notoriety, [8] — направление 0..7. Ни одно поле не является type.
+    # Команда читает известные данные, не направляет персонажа и не переключает боевой режим.
+
     VAR target = UO.GetSerial('lasttarget')
     IF UO.Exists(target) THEN
         VAR mobile = UO.GetMobile(target)

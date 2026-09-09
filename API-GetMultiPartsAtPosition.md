@@ -36,7 +36,20 @@ Array<Array<Integer>>. Каждая строка содержит 9 полей: 
 ### Пример 1. Посчитать компоненты
 
 ```vb
+# Посчитать компоненты
+#
+# Читает компоненты домов в указанной мировой клетке.
+#
+# Array<Array<Integer>>. Каждая строка содержит 9 полей: [0] graphic/type компоненты, [1] hue,
+# [2] мировой X, [3] мировой Y, [4] мировой Z, [5] multiOffsetX — смещение X от multi, [6]
+# multiOffsetY — смещение Y, [7] multiOffsetZ — смещение Z, [8] multiSerial — serial дома. Нет
+# компонент — пустой Array. Graphic не является ID; у отдельных статических компонент здесь нет
+# собственного serial.
+
 SUB Main()
+    # X/Y — текущая позиция персонажа.
+    # Длина — число компонент, не их высота и не число домов.
+
     VAR parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY())
     UO.Print(STR(GetArrayLength(parts)))
 END SUB
@@ -50,7 +63,20 @@ END SUB
 ### Пример 2. Прочитать graphic и положение первой компоненты
 
 ```vb
+# Прочитать graphic и положение первой компоненты
+#
+# Читает компоненты домов в указанной мировой клетке.
+#
+# Array<Array<Integer>>. Каждая строка содержит 9 полей: [0] graphic/type компоненты, [1] hue,
+# [2] мировой X, [3] мировой Y, [4] мировой Z, [5] multiOffsetX — смещение X от multi, [6]
+# multiOffsetY — смещение Y, [7] multiOffsetZ — смещение Z, [8] multiSerial — serial дома. Нет
+# компонент — пустой Array. Graphic не является ID; у отдельных статических компонент здесь нет
+# собственного serial.
+
 SUB Main()
+    # parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
+    # Индексы [5]/[6]/[7] вместо этого содержат относительные смещения.
+
     VAR parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY())
     IF GetArrayLength(parts) > 0 THEN
         VAR part = parts[0]
@@ -68,7 +94,20 @@ END SUB
 ### Пример 3. Обойти компоненты и вывести владельцев
 
 ```vb
+# Обойти компоненты и вывести владельцев
+#
+# Читает компоненты домов в указанной мировой клетке.
+#
+# Array<Array<Integer>>. Каждая строка содержит 9 полей: [0] graphic/type компоненты, [1] hue,
+# [2] мировой X, [3] мировой Y, [4] мировой Z, [5] multiOffsetX — смещение X от multi, [6]
+# multiOffsetY — смещение Y, [7] multiOffsetZ — смещение Z, [8] multiSerial — serial дома. Нет
+# компонент — пустой Array. Graphic не является ID; у отдельных статических компонент здесь нет
+# собственного serial.
+
 SUB Main()
+    # [8] — serial дома, [7] — смещение Z компоненты.
+    # Не передавайте part[0] в команду, ожидающую serial дома: это graphic отдельной компоненты.
+
     VAR parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY())
     VAR i = 0
     WHILE i < GetArrayLength(parts)

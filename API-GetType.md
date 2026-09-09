@@ -34,7 +34,18 @@ Integer — graphic/type предмета либо body персонажа, на
 ### Пример 1. Сравнить числовой type с константой
 
 ```vb
+# Сравнить числовой type с константой
+#
+# Читает числовой graphic предмета или body персонажа.
+#
+# Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота.
+# Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…";
+# строковую форму даёт GetGraphic.
+
 SUB Main()
+    # ObjID="lastobject" — алиас конкретного объекта.
+    # 0x0EED является числом graphic; сравнение не ищет объект с таким serial.
+
     VAR graphic = UO.GetType('lastobject')
     IF graphic = 0x0EED THEN
         UO.Print('Gold graphic')
@@ -50,7 +61,18 @@ END SUB
 ### Пример 2. Получить type собственного рюкзака
 
 ```vb
+# Получить type собственного рюкзака
+#
+# Читает числовой graphic предмета или body персонажа.
+#
+# Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота.
+# Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…";
+# строковую форму даёт GetGraphic.
+
 SUB Main()
+    # ObjID="backpack" — текущий рюкзак.
+    # CStr форматирует возвращённое число для вывода.
+
     VAR graphic = UO.GetType('backpack')
     UO.Print('Backpack type: ' + CStr(graphic))
 END SUB
@@ -64,7 +86,18 @@ END SUB
 ### Пример 3. Проверить существование объекта до чтения type
 
 ```vb
+# Проверить существование объекта до чтения type
+#
+# Читает числовой graphic предмета или body персонажа.
+#
+# Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота.
+# Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…";
+# строковую форму даёт GetGraphic.
+
 SUB Main()
+    # Пустая строка FindType проверяется до Exists.
+    # Exists возвращает логическое 1/0; GetType возвращает номер graphic.
+
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         IF UO.Exists(item) THEN

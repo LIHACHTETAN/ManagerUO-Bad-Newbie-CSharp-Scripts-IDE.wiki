@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 97,
-  "pending": 942,
+  "reviewed": 131,
+  "pending": 908,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -902,8 +902,14 @@
     {
       "name": "GetLocked",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "Reads Mobile.IsParalyzed, not item locking. Destroyed and non-mobile objects return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review",
+      "forwardedTo": "UO.GetLocked"
     },
     {
       "name": "GetLuck",
@@ -1218,8 +1224,14 @@
     {
       "name": "GetRun",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsRunning/"
+      ],
+      "finding": "Historical alias for Mobile.Direction Running bit; zero arguments choose self, one argument chooses object. Last flag can persist while stationary.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review",
+      "forwardedTo": "UO.GetRun"
     },
     {
       "name": "GetRunMountTimer",
@@ -1632,8 +1644,14 @@
     {
       "name": "GetYellowBar",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsYellowHits/"
+      ],
+      "finding": "Historical name for the same Mobile.IsYellowHits field; not health count or theme color.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review",
+      "forwardedTo": "UO.GetYellowBar"
     },
     {
       "name": "GetZ",
@@ -2532,8 +2550,13 @@
     {
       "name": "UO.CanChangeName",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/MobileCanBeRenamed/"
+      ],
+      "finding": "Historical name for the same loaded Mobile.IsRenamable field.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.Cast",
@@ -3277,8 +3300,13 @@
     {
       "name": "UO.Exists",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsObjectExists/"
+      ],
+      "finding": "World.Get returns a live locally loaded item/mobile or null. Does not query the server or prove remote existence.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.ExtChangeProfile",
@@ -3528,8 +3556,14 @@
     {
       "name": "UO.Frozen",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.FunRunning",
@@ -3898,8 +3932,14 @@
     {
       "name": "UO.GetFrozen",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.GetGlobal",
@@ -4189,8 +4229,13 @@
     {
       "name": "UO.GetLocked",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "Reads Mobile.IsParalyzed, not item locking. Destroyed and non-mobile objects return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.GetLuck",
@@ -4339,20 +4384,38 @@
     {
       "name": "UO.GetParalisa",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.GetParalysed",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.GetParalyzed",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.GetParent",
@@ -4505,8 +4568,13 @@
     {
       "name": "UO.GetRun",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsRunning/"
+      ],
+      "finding": "Historical alias for Mobile.Direction Running bit; zero arguments choose self, one argument chooses object. Last flag can persist while stationary.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.GetRunMountTimer",
@@ -4916,8 +4984,13 @@
     {
       "name": "UO.GetYellowBar",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsYellowHits/"
+      ],
+      "finding": "Historical name for the same Mobile.IsYellowHits field; not health count or theme color.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.GetZ",
@@ -5260,10 +5333,15 @@
     {
       "name": "UO.InParty",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/InParty/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/InParty/"
+      ],
+      "finding": "This client uses Party.Leader !=0 rather than array length. Returns Integer 1/0, not member count.",
+      "tests": "bridge/PartyManager/dispatch source review"
     },
     {
       "name": "UO.Int",
@@ -5310,10 +5388,15 @@
     {
       "name": "UO.IsContainer",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsContainer/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsContainer/"
+      ],
+      "finding": "Reads the loaded item graphic tiledata Container flag, not UI openness or child count. Destroyed items return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsDead",
@@ -5326,10 +5409,15 @@
     {
       "name": "UO.IsFemale",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsFemale/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsFemale/"
+      ],
+      "finding": "Reads Mobile.IsFemale as Integer 1/0. Missing, destroyed and non-mobile objects return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsFlying",
@@ -5340,8 +5428,14 @@
     {
       "name": "UO.IsFrozen",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.IsGump",
@@ -5380,10 +5474,15 @@
     {
       "name": "UO.IsHouse",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsHouse/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsHouse/"
+      ],
+      "finding": "Reads Item.IsMulti, including ships and other multi structures, not just houses. Destroyed items return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsMineTile",
@@ -5394,10 +5493,15 @@
     {
       "name": "UO.IsMovable",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected-project-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/IsMovable/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsMovable/"
+      ],
+      "finding": "Matches local Classic UO pickup classification: known live non-multi item; ground item rejected only when tile weight >90 without Movable flag. In-container items skip ground locking. Distance and server access are separate; reference weight wording does not override actual GameActions.PickUp rules.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsMoving",
@@ -5408,18 +5512,28 @@
     {
       "name": "UO.IsNpc",
       "overloads": 4,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsNPC/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsNPC/"
+      ],
+      "finding": "Recognizes all loaded live mobiles, including self and other players; excludes items and destroyed objects. It does not classify player versus NPC.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsObjectExists",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed",
       "candidateSources": [
         "https://stealth.od.ua/api/IsObjectExists/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsObjectExists/"
+      ],
+      "finding": "Same bridge Exists predicate as UO.Exists; returns Integer 1/0, rejects destroyed cache entries.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsOnline",
@@ -5430,16 +5544,28 @@
     {
       "name": "UO.IsParalysed",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.IsParalyzed",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/IsParalyzed/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.IsPoisoned",
@@ -5452,18 +5578,28 @@
     {
       "name": "UO.IsRunning",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/IsRunning/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsRunning/"
+      ],
+      "finding": "Reads the latest Mobile.Direction Running bit; it is not an active path, velocity or remaining step count. Destroyed mobiles return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsTrade",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed",
       "candidateSources": [
         "https://stealth.od.ua/api/IsTrade/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsTrade/"
+      ],
+      "finding": "True when at least one non-disposed TradingGump exists. Not vendor buy/sell UI or proof of confirmed trade.",
+      "tests": "Object_And_Trade_Predicates_Use_Actual_Client_State; client bridge source review"
     },
     {
       "name": "UO.IsTreeTile",
@@ -5482,10 +5618,15 @@
     {
       "name": "UO.IsWarMode",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsWarMode/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsWarMode/"
+      ],
+      "finding": "Reads Mobile.InWarMode, not attack target or server attack outcome. Destroyed/mobile-missing entries return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.IsWaterTile",
@@ -5504,10 +5645,15 @@
     {
       "name": "UO.IsYellowHits",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/IsYellowHits/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsYellowHits/"
+      ],
+      "finding": "Reads Mobile.IsYellowHits as Integer 1/0; no assumption all servers encode invulnerability this way. Destroyed/mobile-missing entries return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.Journal",
@@ -5952,10 +6098,15 @@
     {
       "name": "UO.MobileCanBeRenamed",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/MobileCanBeRenamed/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/MobileCanBeRenamed/"
+      ],
+      "finding": "Reads Mobile.IsRenamable; does not rename or guarantee a later server response. Destroyed entries return 0.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.Morph",
@@ -6094,10 +6245,15 @@
     {
       "name": "UO.MoveXYZ",
       "overloads": 5,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MoveXYZ/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/MoveXYZ/"
+      ],
+      "finding": "Both contracts require horizontal and vertical accuracy for arrival. Yoko returns Integer 1/0, accepts 6..10 arguments (optional timeout/maxSteps/avoidMobiles/openDoors), and has no StepCallback overload. Cancellation aborts the procedure. Timeout begins after route acceptance; do not advertise a hard whole-call deadline. Source checked against CompactMoveXYZ and MoveToCanonical.",
+      "tests": "PathArrayTests; YokoInjectionCompatibilityTests; path ownership/world probes"
     },
     {
       "name": "UO.Moving",
@@ -6120,10 +6276,15 @@
     {
       "name": "UO.NewMoveXY",
       "overloads": 9,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/newMoveXY/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/newMoveXY/"
+      ],
+      "finding": "Arrival success/failure is Integer 1/0 in Yoko. Unlike the current Stealth documentation, Yoko uses Optimized to select heuristic/lookahead behavior, anchors target Z to starting character Z with default tolerance 255, and accepts a named callback plus bounded movement options. Callback observes changed local positions, not a promise of each server-confirmed step. No NewMoveXYZ registration exists; explicit height uses MoveXYZ.",
+      "tests": "PathArrayTests; YokoInjectionCompatibilityTests; path ownership/world probes"
     },
     {
       "name": "UO.Notoriety",
@@ -6186,18 +6347,28 @@
     {
       "name": "UO.ObjAtLayer",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/ObjAtLayer/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/ObjAtLayer/"
+      ],
+      "finding": "Numeric form returns Integer serial; native named-layer string form returns hex String or Integer 0. Numeric layers are validated 1..29 before enum conversion; 257 cannot wrap to layer 1. Unknown named layer raises a script error.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.ObjAtLayerEx",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/ObjAtLayerEx/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/ObjAtLayerEx/"
+      ],
+      "finding": "Numeric layer and mobile serial return Integer item serial or 0. Invalid layers cannot wrap. Dead cache entries cannot supply equipment; does not open/refresh equipment.",
+      "tests": "ObjectPredicates_*; bridge/dispatch source review"
     },
     {
       "name": "UO.Online",
@@ -6228,16 +6399,28 @@
     {
       "name": "UO.Paralysed",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.Paralyzed",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Paralyzed/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Paralyzed/",
+        "https://stealth.od.ua/api/IsParalyzed/"
+      ],
+      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
       "name": "UO.PartyAcceptInvite",

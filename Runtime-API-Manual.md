@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 6090 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
+Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 6669 примеров с учётом повторения кода в переводах. Проверены синтаксис и 21357 прямых вызовов: наличие функции и число аргументов. 42 вызова методов динамических объектов, строковые callback и игровые действия на сервере этой проверкой не выполнялись.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 545.
+Карточек: 566.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -109,6 +109,7 @@
 - [GetLandTileData](API-GetLandTileData)
 - [GetLayer](API-GetLayer)
 - [GetLife](API-GetLife)
+- [GetLocked](API-GetLocked)
 - [GetLuck](API-GetLuck)
 - [GetMana](API-GetMana)
 - [GetMaxHP](API-GetMaxHP)
@@ -144,6 +145,7 @@
 - [GetResistFire](API-GetResistFire)
 - [GetResistPhysical](API-GetResistPhysical)
 - [GetResistPoison](API-GetResistPoison)
+- [GetRun](API-GetRun)
 - [GetSerial](API-GetSerial)
 - [GetSex](API-GetSex)
 - [GetStam](API-GetStam)
@@ -170,6 +172,7 @@
 - [GetWorldTilesArray](API-GetWorldTilesArray)
 - [GetX](API-GetX)
 - [GetY](API-GetY)
+- [GetYellowBar](API-GetYellowBar)
 - [GetZ](API-GetZ)
 - [Gold](API-Gold)
 - [Hex](API-Hex)
@@ -251,6 +254,7 @@
 - [UO.Armor](API-UO-Armor)
 - [UO.CancelTarget](API-UO-CancelTarget)
 - [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
+- [UO.CanChangeName](API-UO-CanChangeName)
 - [UO.CharacterTitle](API-UO-CharacterTitle)
 - [UO.CharName](API-UO-CharName)
 - [UO.CharTitle](API-UO-CharTitle)
@@ -352,6 +356,7 @@
 - [UO.GetLandTileData](API-UO-GetLandTileData)
 - [UO.GetLayer](API-UO-GetLayer)
 - [UO.GetLife](API-UO-GetLife)
+- [UO.GetLocked](API-UO-GetLocked)
 - [UO.GetLuck](API-UO-GetLuck)
 - [UO.GetMana](API-UO-GetMana)
 - [UO.GetMaxHP](API-UO-GetMaxHP)
@@ -387,6 +392,7 @@
 - [UO.GetResistFire](API-UO-GetResistFire)
 - [UO.GetResistPhysical](API-UO-GetResistPhysical)
 - [UO.GetResistPoison](API-UO-GetResistPoison)
+- [UO.GetRun](API-UO-GetRun)
 - [UO.GetSerial](API-UO-GetSerial)
 - [UO.GetSex](API-UO-GetSex)
 - [UO.GetStam](API-UO-GetStam)
@@ -413,6 +419,7 @@
 - [UO.GetWorldTilesArray](API-UO-GetWorldTilesArray)
 - [UO.GetX](API-UO-GetX)
 - [UO.GetY](API-UO-GetY)
+- [UO.GetYellowBar](API-UO-GetYellowBar)
 - [UO.GetZ](API-UO-GetZ)
 - [UO.Gold](API-UO-Gold)
 - [UO.GumpAutoCheckBox](API-UO-GumpAutoCheckBox)
@@ -429,21 +436,32 @@
 - [UO.InfoTile](API-UO-InfoTile)
 - [UO.InJournal](API-UO-InJournal)
 - [UO.InJournalBetweenTimes](API-UO-InJournalBetweenTimes)
+- [UO.InParty](API-UO-InParty)
 - [UO.Int](API-UO-Int)
 - [UO.Intelligence](API-UO-Intelligence)
 - [UO.IsAlive](API-UO-IsAlive)
+- [UO.IsContainer](API-UO-IsContainer)
 - [UO.IsDead](API-UO-IsDead)
+- [UO.IsFemale](API-UO-IsFemale)
 - [UO.IsFlying](API-UO-IsFlying)
 - [UO.IsFrozen](API-UO-IsFrozen)
 - [UO.IsGump](API-UO-IsGump)
 - [UO.IsGumpCanBeClosed](API-UO-IsGumpCanBeClosed)
 - [UO.IsHidden](API-UO-IsHidden)
+- [UO.IsHouse](API-UO-IsHouse)
+- [UO.IsMovable](API-UO-IsMovable)
 - [UO.IsMoving](API-UO-IsMoving)
+- [UO.IsNpc](API-UO-IsNpc)
+- [UO.IsObjectExists](API-UO-IsObjectExists)
 - [UO.IsOnline](API-UO-IsOnline)
 - [UO.IsParalysed](API-UO-IsParalysed)
 - [UO.IsParalyzed](API-UO-IsParalyzed)
 - [UO.IsPoisoned](API-UO-IsPoisoned)
+- [UO.IsRunning](API-UO-IsRunning)
+- [UO.IsTrade](API-UO-IsTrade)
 - [UO.IsWaitTargetActive](API-UO-IsWaitTargetActive)
+- [UO.IsWarMode](API-UO-IsWarMode)
+- [UO.IsYellowHits](API-UO-IsYellowHits)
 - [UO.Journal](API-UO-Journal)
 - [UO.JournalColor](API-UO-JournalColor)
 - [UO.JournalSerial](API-UO-JournalSerial)
@@ -473,6 +491,7 @@
 - [UO.MaxStam](API-UO-MaxStam)
 - [UO.MaxStamina](API-UO-MaxStamina)
 - [UO.MaxWeight](API-UO-MaxWeight)
+- [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed)
 - [UO.Move](API-UO-Move)
 - [UO.moveBetweenTwoCorners](API-UO-moveBetweenTwoCorners)
 - [UO.moveCheckStamina](API-UO-moveCheckStamina)
@@ -496,6 +515,8 @@
 - [UO.NumGumpCheckBox](API-UO-NumGumpCheckBox)
 - [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton)
 - [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry)
+- [UO.ObjAtLayer](API-UO-ObjAtLayer)
+- [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
 - [UO.Online](API-UO-Online)
 - [UO.Paralysed](API-UO-Paralysed)
 - [UO.Paralyzed](API-UO-Paralyzed)

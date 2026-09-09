@@ -35,7 +35,18 @@ String — название из игровых файлов tiledata. Пуст�
 ### Пример 1. Прочитать свойство известного static graphic
 
 ```vb
+# Прочитать свойство известного static graphic
+#
+# Читает название graphic из записи tiledata.
+#
+# String — название из игровых файлов tiledata. Пустая строка означает пустое имя или
+# недопустимый tileId. Название берётся из ресурсов игры и не переводится автоматически на язык
+# интерфейса IDE. Это не имя конкретного предмета от сервера.
+
 SUB Main()
+    # group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
+    # value содержит результат, описанный в разделе «Возвращает»; его смысл не совпадает с serial.
+
     VAR value = UO.GetTileName(1, 0x0CCA)
     IF value <> '' THEN
         UO.Print(value)
@@ -53,7 +64,18 @@ END SUB
 ### Пример 2. Прочитать свойство graphic найденного предмета
 
 ```vb
+# Прочитать свойство graphic найденного предмета
+#
+# Читает название graphic из записи tiledata.
+#
+# String — название из игровых файлов tiledata. Пустая строка означает пустое имя или
+# недопустимый tileId. Название берётся из ресурсов игры и не переводится автоматически на язык
+# интерфейса IDE. Это не имя конкретного предмета от сервера.
+
 SUB Main()
+    # FindType возвращает serial. GetType превращает его в числовой graphic.
+    # group=1 используется для предметов; в tileId передаётся graphic, не item.
+
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR graphic = UO.GetType(item)
@@ -71,7 +93,19 @@ END SUB
 ### Пример 3. Прочитать свойство земли под персонажем
 
 ```vb
+# Прочитать свойство земли под персонажем
+#
+# Читает название graphic из записи tiledata.
+#
+# String — название из игровых файлов tiledata. Пустая строка означает пустое имя или
+# недопустимый tileId. Название берётся из ресурсов игры и не переводится автоматически на язык
+# интерфейса IDE. Это не имя конкретного предмета от сервера.
+
 SUB Main()
+    # Первые два аргумента GetLandscapeTile — текущие мировые X/Y; третий — текущая карта.
+    # land[0] содержит graphic земли. group=0 выбирает land tiledata. Для GetTileLayer/GetTileHeight
+    # земля даёт 0.
+
     VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
     IF GetArrayLength(land) >= 3 THEN
         VAR graphic = land[0]

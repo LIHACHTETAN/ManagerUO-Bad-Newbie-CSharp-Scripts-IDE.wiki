@@ -35,7 +35,19 @@ Integer — категория TextType клиента: 0 CLIENT, 1 SYSTEM, 2 OB
 ### Пример 1. Читать поле после поиска
 
 ```vb
+# Читать поле после поиска
+#
+# Возвращает категорию текста выбранной записи журнала.
+#
+# Integer — категория TextType клиента: 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALLY. Без выбора
+# 0. Это категория отображения, не serial, не graphic и не MessageType.
+
 SUB Main()
+    # notice — пример искомого текста. Getter вызывается без параметров только после успешного
+    # поиска.
+    # Integer — категория TextType клиента: 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALLY. Без выбора
+    # 0. Это категория отображения, не serial, не graphic и не MessageType.
+
     IF UO.InJournal('notice') > 0 THEN
         VAR value = UO.LineType()
         UO.Print('Text category: ' + STR(value))
@@ -51,7 +63,17 @@ END SUB
 ### Пример 2. Прочитать поле конкретной строки
 
 ```vb
+# Прочитать поле конкретной строки
+#
+# Возвращает категорию текста выбранной записи журнала.
+#
+# Integer — категория TextType клиента: 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALLY. Без выбора
+# 0. Это категория отображения, не serial, не graphic и не MessageType.
+
 SUB Main()
+    # Journal(0) выбирает новую запись. index и value читаются до Print.
+    # Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
+
     VAR text = UO.Journal(0)
     VAR index = UO.LineIndex()
     VAR value = UO.LineType()
@@ -69,7 +91,18 @@ END SUB
 ### Пример 3. Сохранить поле перед следующим поиском
 
 ```vb
+# Сохранить поле перед следующим поиском
+#
+# Возвращает категорию текста выбранной записи журнала.
+#
+# Integer — категория TextType клиента: 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALLY. Без выбора
+# 0. Это категория отображения, не serial, не graphic и не MessageType.
+
 SUB Main()
+    # Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию
+    # нужного поля.
+    # Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.
+
     IF UO.InJournal('success') > 0 THEN
         VAR saved = UO.LineType()
         VAR nextMatch = UO.InJournal('failed')

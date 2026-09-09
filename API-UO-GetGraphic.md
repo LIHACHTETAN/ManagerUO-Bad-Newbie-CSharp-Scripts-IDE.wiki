@@ -36,7 +36,18 @@ String вида "0x0EED" — графический type/body объекта. Э
 ### Пример 1. Проверить type найденного предмета
 
 ```vb
+# Проверить type найденного предмета
+#
+# Читает graphic предмета или body персонажа и возвращает его в шестнадцатеричном тексте.
+#
+# String вида "0x0EED" — графический type/body объекта. Это не уникальный ID/serial. Для
+# неизвестного объекта bridge возвращает graphic 0, который форматируется как "0x0000". Команда
+# не возвращает true/false.
+
 SUB Main()
+    # FindType получает type золота и возвращает serial.
+    # GetGraphic(serial) возвращает текст "0x0EED"; переменные item и graphic имеют разный смысл.
+
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR graphic = UO.GetGraphic(item)
@@ -53,7 +64,18 @@ END SUB
 ### Пример 2. Прочитать body своего персонажа
 
 ```vb
+# Прочитать body своего персонажа
+#
+# Читает graphic предмета или body персонажа и возвращает его в шестнадцатеричном тексте.
+#
+# String вида "0x0EED" — графический type/body объекта. Это не уникальный ID/serial. Для
+# неизвестного объекта bridge возвращает graphic 0, который форматируется как "0x0000". Команда
+# не возвращает true/false.
+
 SUB Main()
+    # Форма без аргумента использует self.
+    # body — код внешнего вида персонажа, а не его serial.
+
     VAR body = UO.GetGraphic()
     UO.Print('Body graphic: ' + body)
 END SUB
@@ -67,7 +89,18 @@ END SUB
 ### Пример 3. Передать прочитанный graphic в новый поиск
 
 ```vb
+# Передать прочитанный graphic в новый поиск
+#
+# Читает graphic предмета или body персонажа и возвращает его в шестнадцатеричном тексте.
+#
+# String вида "0x0EED" — графический type/body объекта. Это не уникальный ID/serial. Для
+# неизвестного объекта bridge возвращает graphic 0, который форматируется как "0x0000". Команда
+# не возвращает true/false.
+
 SUB Main()
+    # lastobject — образец; graphic — строка hex, которую FindType принимает как type.
+    # -1 допускает любой цвет, backpack задаёт область поиска. sameType снова является serial.
+
     VAR graphic = UO.GetGraphic('lastobject')
     VAR sameType = UO.FindType(graphic, -1, 'backpack')
     IF sameType <> '' THEN

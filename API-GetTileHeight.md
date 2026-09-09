@@ -35,7 +35,18 @@ Integer — высота графики в единицах Z из tiledata. Э�
 ### Пример 1. Прочитать свойство известного static graphic
 
 ```vb
+# Прочитать свойство известного static graphic
+#
+# Читает высоту graphic из записи tiledata.
+#
+# Integer — высота графики в единицах Z из tiledata. Это размер графики по высоте, а не мировая
+# координата её основания Z. Для земли, отсутствующей записи или нулевой высоты возвращается 0.
+# Высота сама по себе не доказывает проходимость.
+
 SUB Main()
+    # group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
+    # value содержит результат, описанный в разделе «Возвращает»; его смысл не совпадает с serial.
+
     VAR value = UO.GetTileHeight(1, 0x0CCA)
     UO.Print('Tiledata height: ' + CStr(value))
 END SUB
@@ -49,7 +60,18 @@ END SUB
 ### Пример 2. Прочитать свойство graphic найденного предмета
 
 ```vb
+# Прочитать свойство graphic найденного предмета
+#
+# Читает высоту graphic из записи tiledata.
+#
+# Integer — высота графики в единицах Z из tiledata. Это размер графики по высоте, а не мировая
+# координата её основания Z. Для земли, отсутствующей записи или нулевой высоты возвращается 0.
+# Высота сама по себе не доказывает проходимость.
+
 SUB Main()
+    # FindType возвращает serial. GetType превращает его в числовой graphic.
+    # group=1 используется для предметов; в tileId передаётся graphic, не item.
+
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR graphic = UO.GetType(item)
@@ -67,7 +89,19 @@ END SUB
 ### Пример 3. Прочитать свойство земли под персонажем
 
 ```vb
+# Прочитать свойство земли под персонажем
+#
+# Читает высоту graphic из записи tiledata.
+#
+# Integer — высота графики в единицах Z из tiledata. Это размер графики по высоте, а не мировая
+# координата её основания Z. Для земли, отсутствующей записи или нулевой высоты возвращается 0.
+# Высота сама по себе не доказывает проходимость.
+
 SUB Main()
+    # Первые два аргумента GetLandscapeTile — текущие мировые X/Y; третий — текущая карта.
+    # land[0] содержит graphic земли. group=0 выбирает land tiledata. Для GetTileLayer/GetTileHeight
+    # земля даёт 0.
+
     VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
     IF GetArrayLength(land) >= 3 THEN
         VAR graphic = land[0]

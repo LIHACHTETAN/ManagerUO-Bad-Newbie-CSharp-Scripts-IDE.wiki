@@ -38,7 +38,17 @@ Integer — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murder
 ### Пример 1. Вывести текущее значение своего персонажа
 
 ```vb
+# Вывести текущее значение своего персонажа
+#
+# Читает репутацию персонажа из модели клиента.
+#
+# Integer — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer,
+# 7=invulnerable. Это код состояния, а не hue, karma или fame. Неизвестный mobile даёт 0.
+
 SUB Main()
+    # Вызов без аргументов относится к self. Репутацию персонажа сохраняется в value.
+    # STR преобразует число для вывода и не меняет смысл результата.
+
     VAR value = UO.GetNotoriety()
     UO.Print('GetNotoriety: ' + STR(value))
 END SUB
@@ -52,7 +62,19 @@ END SUB
 ### Пример 2. Использовать значение в прикладной проверке
 
 ```vb
+# Использовать значение в прикладной проверке
+#
+# Читает репутацию персонажа из модели клиента.
+#
+# Integer — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer,
+# 7=invulnerable. Это код состояния, а не hue, karma или fame. Неизвестный mobile даёт 0.
+
 SUB Main()
+    # Значение читается один раз без аргументов. Репутацию персонажа используется в показанном
+    # расчёте или условии.
+    # Числовые пороги — пример условий скрипта, а не новые пределы клиента. Поле сохраняет серверные
+    # единицы и ограничения, описанные выше.
+
     VAR value = UO.GetNotoriety()
     IF value = 3 OR value = 4 THEN
         UO.Print('Gray or criminal notoriety')
@@ -68,7 +90,19 @@ END SUB
 ### Пример 3. Прочитать свойство выбранного объекта
 
 ```vb
+# Прочитать свойство выбранного объекта
+#
+# Читает репутацию персонажа из модели клиента.
+#
+# Integer — 0=unknown, 1=innocent, 2=ally, 3=gray, 4=criminal, 5=enemy, 6=murderer,
+# 7=invulnerable. Это код состояния, а не hue, karma или fame. Неизвестный mobile даёт 0.
+
 SUB Main()
+    # Единственный аргумент выбирает объект lasttarget; его serial должен быть известен клиенту.
+    # Graphic/type сюда не передаётся.
+    # Данные другого объекта могут быть неизвестны даже при положительном Exists. Для координат
+    # предмета в сумке получается позиция контейнера, а не точка мира.
+
     IF UO.Exists('lasttarget') THEN
         VAR targetValue = UO.GetNotoriety('lasttarget')
         UO.Print('Selected value: ' + STR(targetValue))
