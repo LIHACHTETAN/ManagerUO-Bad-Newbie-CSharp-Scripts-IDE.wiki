@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 356,
-  "pending": 683,
+  "reviewed": 360,
+  "pending": 679,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -7770,34 +7770,54 @@
     {
       "name": "UO.PredictedDirection",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PredictedDirection/"
-      ]
+      ],
+      "sources": [
+        "https://www.stealth.od.ua/api/PredictedDirection/"
+      ],
+      "finding": "Primary documentation describes position/direction after queued steps, not current coordinates. Reproduced and fixed four runtime branches that incorrectly read current position. Optional IPredictedMovementBridge preserves the existing IApiBridge ABI. Classic UO reads Mobile.GetEndPosition on the game thread: last queued Step, else current Player; missing/destroyed Player returns 0. Direction masks Running to 0..7; signed Z remains -128..127. O(1) peek without consuming queue, starting pathfinding, waiting for arrival or sending packets. Legacy external bridges without the new interface keep the documented current-position fallback. Compiled return metadata corrected to Integer. Authored all ten translations with no parameters, numeric versus Boolean distinction, world coordinates/direction mapping, uncertainty, non-atomic calls, three scripts, complete PredictionEquals(expected) helper and actual native read stages.",
+      "tests": "YokoPredictedMovementTests: four regression cases failed before fix and passed afterwards; legacy bridge fallback passed. Added all eight directions with Running, signed Z endpoints and coordinate boundaries. Complete helper extracted and executed from 44 root/locale cards with seven outcomes each: queued match/mismatch, large input, empty-queue match/mismatch, destroyed Player including expected=0. Seven prediction tests and 29 IDE result metadata cases passed together (36/36). No gameplay Main executed; packet capture empty. Broader suites are still required after the newly requested language changes."
     },
     {
       "name": "UO.PredictedX",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PredictedX/"
-      ]
+      ],
+      "sources": [
+        "https://www.stealth.od.ua/api/PredictedX/"
+      ],
+      "finding": "Primary documentation describes position/direction after queued steps, not current coordinates. Reproduced and fixed four runtime branches that incorrectly read current position. Optional IPredictedMovementBridge preserves the existing IApiBridge ABI. Classic UO reads Mobile.GetEndPosition on the game thread: last queued Step, else current Player; missing/destroyed Player returns 0. Direction masks Running to 0..7; signed Z remains -128..127. O(1) peek without consuming queue, starting pathfinding, waiting for arrival or sending packets. Legacy external bridges without the new interface keep the documented current-position fallback. Compiled return metadata corrected to Integer. Authored all ten translations with no parameters, numeric versus Boolean distinction, world coordinates/direction mapping, uncertainty, non-atomic calls, three scripts, complete PredictionEquals(expected) helper and actual native read stages.",
+      "tests": "YokoPredictedMovementTests: four regression cases failed before fix and passed afterwards; legacy bridge fallback passed. Added all eight directions with Running, signed Z endpoints and coordinate boundaries. Complete helper extracted and executed from 44 root/locale cards with seven outcomes each: queued match/mismatch, large input, empty-queue match/mismatch, destroyed Player including expected=0. Seven prediction tests and 29 IDE result metadata cases passed together (36/36). No gameplay Main executed; packet capture empty. Broader suites are still required after the newly requested language changes."
     },
     {
       "name": "UO.PredictedY",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PredictedY/"
-      ]
+      ],
+      "sources": [
+        "https://www.stealth.od.ua/api/PredictedY/"
+      ],
+      "finding": "Primary documentation describes position/direction after queued steps, not current coordinates. Reproduced and fixed four runtime branches that incorrectly read current position. Optional IPredictedMovementBridge preserves the existing IApiBridge ABI. Classic UO reads Mobile.GetEndPosition on the game thread: last queued Step, else current Player; missing/destroyed Player returns 0. Direction masks Running to 0..7; signed Z remains -128..127. O(1) peek without consuming queue, starting pathfinding, waiting for arrival or sending packets. Legacy external bridges without the new interface keep the documented current-position fallback. Compiled return metadata corrected to Integer. Authored all ten translations with no parameters, numeric versus Boolean distinction, world coordinates/direction mapping, uncertainty, non-atomic calls, three scripts, complete PredictionEquals(expected) helper and actual native read stages.",
+      "tests": "YokoPredictedMovementTests: four regression cases failed before fix and passed afterwards; legacy bridge fallback passed. Added all eight directions with Running, signed Z endpoints and coordinate boundaries. Complete helper extracted and executed from 44 root/locale cards with seven outcomes each: queued match/mismatch, large input, empty-queue match/mismatch, destroyed Player including expected=0. Seven prediction tests and 29 IDE result metadata cases passed together (36/36). No gameplay Main executed; packet capture empty. Broader suites are still required after the newly requested language changes."
     },
     {
       "name": "UO.PredictedZ",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PredictedZ/"
-      ]
+      ],
+      "sources": [
+        "https://www.stealth.od.ua/api/PredictedZ/"
+      ],
+      "finding": "Primary documentation describes position/direction after queued steps, not current coordinates. Reproduced and fixed four runtime branches that incorrectly read current position. Optional IPredictedMovementBridge preserves the existing IApiBridge ABI. Classic UO reads Mobile.GetEndPosition on the game thread: last queued Step, else current Player; missing/destroyed Player returns 0. Direction masks Running to 0..7; signed Z remains -128..127. O(1) peek without consuming queue, starting pathfinding, waiting for arrival or sending packets. Legacy external bridges without the new interface keep the documented current-position fallback. Compiled return metadata corrected to Integer. Authored all ten translations with no parameters, numeric versus Boolean distinction, world coordinates/direction mapping, uncertainty, non-atomic calls, three scripts, complete PredictionEquals(expected) helper and actual native read stages.",
+      "tests": "YokoPredictedMovementTests: four regression cases failed before fix and passed afterwards; legacy bridge fallback passed. Added all eight directions with Running, signed Z endpoints and coordinate boundaries. Complete helper extracted and executed from 44 root/locale cards with seven outcomes each: queued match/mismatch, large input, empty-queue match/mismatch, destroyed Player including expected=0. Seven prediction tests and 29 IDE result metadata cases passed together (36/36). No gameplay Main executed; packet capture empty. Broader suites are still required after the newly requested language changes."
     },
     {
       "name": "UO.Press",
