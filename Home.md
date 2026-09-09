@@ -1,5 +1,7 @@
 # ClassicUO — Українське керівництво
 
+Готується **V52.0.13**: [перевірені зміни API та приклади](V52-Runtime-API). Реліз і повний переклад довідника ще не завершені.
+
 [API 51.0.1: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
 
 <!-- LOCALIZED-NAVIGATION:START -->
