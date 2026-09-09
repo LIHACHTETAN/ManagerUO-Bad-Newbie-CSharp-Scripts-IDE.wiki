@@ -1,80 +1,93 @@
 # GetGumpInfo
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает согласованный снимок идентификаторов и элементов одного серверного гампа.
+
+## Точный синтаксис
 
 ```text
 GetGumpInfo(GumpIndex:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetGumpInfo](API-UO-GetGumpInfo). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `GumpIndex` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `GumpIndex` — Обязательный Integer — индекс активного серверного гампа, от 0 до GetGumpsCount()-1. Это не GumpID/serial. Отрицательное число и индекс вне списка недействительны. Открытие, закрытие и изменение порядка окон могут изменить индекс; перед действием проверяйте GetGumpID/GetGumpSerial.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array — ровно пять элементов: [0] Integer serial; [1] Integer GumpID; [2] Array<String> непустых текстов; [3] Array<String> описаний обычных кнопок; [4] Array<String> описаний всех живых элементов, включая вложенные. Недействительный/закрытый или игнорируемый этим скриптом гамп даёт пустой массив []. ID со старшим битом представлены отрицательным Integer. Пустой текстовый массив сам по себе не означает отсутствие окна.
+
+## Поведение
+
+- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
+- Весь снимок копируется в одном запросе игрового потока. Изменения/закрытие окна после возврата не изменяют сохранённый массив.
+- Это формат BASIC API проекта, а не Pascal TGumpInfo: именованные поля Pascal не поддерживаются. Элементы представлены строками описания текущих контролов, а не исходным пакетом разметки.
+- В описании контроля указаны тип, страница, ID, X/Y, размеры. Кнопки дополнительно содержат ButtonID, action, toPage и graphic; переключатели — ID, checked, inactive/active. Тексты могут содержать пробелы и знаки =; строку нельзя безусловно разбирать по пробелам.
+- AddGumpIgnoreByID/AddGumpIgnoreBySerial скрывают результат только этого чтения в текущем скрипте; ClearGumpsIgnore снимает эти фильтры. GetGumpsCount не уменьшается.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать оба ID
 
 ```vb
-VAR result = GetGumpInfo(0)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 0 # GumpIndex
-VAR result = GetGumpInfo(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 0 # GumpIndex
-    VAR result = GetGumpInfo(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR info = UO.GetGumpInfo(0)
+    IF GetArrayLength(info) = 5 THEN
+        UO.Print('Serial=' + Hex(info[0]))
+        UO.Print('GumpID=' + Hex(info[1]))
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
+- GumpIndex=0 — первый серверный гамп. Проверка длины защищает доступ к полям отсутствующего окна.
+- info[0] — serial, info[1] — GumpID; оба принадлежат одному снимку.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Перечислить реальные ButtonID
 
-```csharp
-{
-                    int index = Arg(0);
-                    int serial = bridge.GetGumpSerial(index);
-                    int id = bridge.GetGumpId(index);
-                    if (state.IgnoredGumpIds.Contains(id) || state.IgnoredGumpSerials.Contains(serial)) return new InjectionValue(Array.Empty<InjectionValue>());
-                    return new InjectionValue(new[]
-                    {
-                        new InjectionValue(serial), new InjectionValue(id), StringArray(bridge.GetGumpTextLines(index)),
-                        StringArray(bridge.GetGumpButtonsDescription(index)), StringArray(bridge.GetGumpFullLines(index))
-                    });
-                }
+```vb
+SUB Main()
+    VAR info = UO.GetGumpInfo(0)
+    IF GetArrayLength(info) = 5 THEN
+        VAR buttons = info[3]
+        VAR i = 0
+        WHILE i < GetArrayLength(buttons)
+            UO.Print(buttons[i])
+            i = i + 1
+        WEND
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- info[3] — массив описаний кнопок; поле ButtonID в строке задаёт ID для ответа. i — только индекс строки, не ButtonID.
+- Радиокнопки относятся к переключателям и присутствуют в info[4], а не в списке обычных кнопок.
+
+### Пример 3. Сохранить текст до закрытия
+
+```vb
+SUB Main()
+    VAR info = UO.GetGumpInfo(0)
+    IF GetArrayLength(info) = 5 THEN
+        VAR texts = info[2]
+        UO.CloseSimpleGump(0)
+        IF GetArrayLength(texts) > 0 THEN
+            UO.Print(texts[0])
+        END IF
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- info[2] — копия текстов. Закрытие допускается только для окна без запрета NoClose.
+- Закрытие не очищает сохранённые texts; пустой массив текстов допустим и у существующего окна.

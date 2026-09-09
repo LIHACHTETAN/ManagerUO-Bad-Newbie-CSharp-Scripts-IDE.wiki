@@ -5735,7 +5735,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddDir\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5777,7 +5777,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5803,7 +5803,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5822,7 +5822,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddGate\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5879,7 +5879,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5905,7 +5905,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5970,7 +5970,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddRecall\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -5987,7 +5987,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddStep\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -6078,7 +6078,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddType\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -6099,7 +6099,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddType\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -6219,7 +6219,7 @@
       "name": "UO.AllPrice",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AllPrice\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -6235,7 +6235,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AllPrice\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -6256,7 +6256,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AllPrice\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -6399,7 +6399,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6424,7 +6424,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6454,7 +6454,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6489,7 +6489,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6529,7 +6529,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6574,7 +6574,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6624,7 +6624,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6679,7 +6679,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6739,7 +6739,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6838,7 +6838,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AutoMenu\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7011,7 +7011,7 @@
       "name": "UO.BoxHack",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"BoxHack\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7027,7 +7027,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7048,7 +7048,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7074,7 +7074,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7105,7 +7105,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7141,7 +7141,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7214,7 +7214,7 @@
       "name": "UO.CancelGump",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelGump\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7230,7 +7230,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelGump\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7242,7 +7242,7 @@
       "name": "UO.CancelMenu",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelMenu\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7253,7 +7253,7 @@
       "name": "UO.CancelMove",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7632,7 +7632,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ChangeJournalLength\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7935,7 +7935,7 @@
       "name": "UO.ClearFindList",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7951,7 +7951,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7976,7 +7976,7 @@
       "name": "UO.ClearIgnoreList",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -7992,7 +7992,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8056,8 +8056,9 @@
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"ClearSystemJournal\"]",
         "BRIDGE CONTRACT -> IApiBridge.DeleteSystemJournal",
+        "CALL -> InjectionApiUO.SelectJournalEntry",
         "RESULT -> InjectionValue.Unit",
-        "BRANCH LOGIC -> bridge.DeleteSystemJournal(); foundedTextIndex = -1; foundedTextId = -1; return InjectionValue.Unit;"
+        "BRANCH LOGIC -> bridge.DeleteSystemJournal(); SelectJournalEntry(null); return InjectionValue.Unit;"
       ]
     },
     {
@@ -8318,7 +8319,7 @@
       "name": "UO.CloseUO",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CloseUO\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8650,7 +8651,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8671,7 +8672,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8697,7 +8698,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8716,7 +8717,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8737,7 +8738,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8763,7 +8764,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -8873,7 +8874,7 @@
       "name": "UO.Dismount",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dismount\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9076,7 +9077,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Drop\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9097,7 +9098,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Drop\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9123,7 +9124,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Drop\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9244,7 +9245,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DropHere\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9289,7 +9290,7 @@
       "name": "UO.Dump",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dump\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9305,7 +9306,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dump\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9322,7 +9323,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dye\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9343,7 +9344,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dye\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9361,7 +9362,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EasyObject\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9382,7 +9383,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EasyObject\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9400,7 +9401,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmoteAction\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9417,7 +9418,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmptyContainer\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9438,7 +9439,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmptyContainer\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9464,7 +9465,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmptyContainer\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9830,7 +9831,7 @@
       "name": "UO.FilterSpeech",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterSpeech\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9846,7 +9847,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterSpeech\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9858,7 +9859,7 @@
       "name": "UO.FilterWeather",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterWeather\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9874,7 +9875,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterWeather\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -9895,7 +9896,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9924,7 +9925,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9958,7 +9959,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9997,7 +9998,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10041,7 +10042,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10090,7 +10091,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10144,7 +10145,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10203,7 +10204,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10267,7 +10268,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10336,7 +10337,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10410,7 +10411,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10489,7 +10490,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10573,7 +10574,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10662,7 +10663,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10756,7 +10757,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10855,7 +10856,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10959,7 +10960,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11068,7 +11069,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11182,7 +11183,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11301,7 +11302,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11425,7 +11426,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11554,7 +11555,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11688,7 +11689,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11827,7 +11828,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11971,7 +11972,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12120,7 +12121,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12274,7 +12275,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12433,7 +12434,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12597,7 +12598,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12766,7 +12767,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12940,7 +12941,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13018,7 +13019,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13047,7 +13048,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13081,7 +13082,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13120,7 +13121,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13164,7 +13165,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13213,7 +13214,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13267,7 +13268,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13326,7 +13327,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13390,7 +13391,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13459,7 +13460,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13533,7 +13534,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13612,7 +13613,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13696,7 +13697,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13785,7 +13786,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13879,7 +13880,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13978,7 +13979,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14082,7 +14083,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14191,7 +14192,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14305,7 +14306,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14424,7 +14425,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14548,7 +14549,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14677,7 +14678,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14811,7 +14812,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14950,7 +14951,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15094,7 +15095,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15243,7 +15244,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15397,7 +15398,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15556,7 +15557,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15720,7 +15721,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15889,7 +15890,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -16063,7 +16064,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -16424,7 +16425,7 @@
       "name": "UO.FindMan",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FindMan\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -16440,7 +16441,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16456,7 +16457,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16476,7 +16477,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16500,7 +16501,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16528,7 +16529,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16560,7 +16561,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16596,7 +16597,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_3",
       "dependencies": []
     },
     {
@@ -16734,7 +16735,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
       "dependencies": []
     },
     {
@@ -16754,7 +16755,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
       "dependencies": []
     },
     {
@@ -16778,7 +16779,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
       "dependencies": []
     },
     {
@@ -16806,7 +16807,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
       "dependencies": []
     },
     {
@@ -16838,7 +16839,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
       "dependencies": []
     },
     {
@@ -16874,7 +16875,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_0",
       "dependencies": []
     },
     {
@@ -17699,7 +17700,7 @@
       "name": "UO.FixTalk",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FixTalk\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -17710,7 +17711,7 @@
       "name": "UO.FixWalk",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FixWalk\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -17759,7 +17760,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FontColor\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -17776,7 +17777,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Forget\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -17842,7 +17843,7 @@
       "name": "UO.Gate",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Gate\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -17858,7 +17859,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Gate\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -19466,7 +19467,7 @@
       "name": "UO.GetMobiles",
       "parameters": [],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19478,7 +19479,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19494,7 +19495,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19514,7 +19515,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19538,7 +19539,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19566,7 +19567,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19598,7 +19599,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19634,7 +19635,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -19674,7 +19675,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_1",
       "dependencies": []
     },
     {
@@ -21754,7 +21755,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
       "dependencies": []
     },
     {
@@ -21770,7 +21771,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
       "dependencies": []
     },
     {
@@ -21790,7 +21791,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
       "dependencies": []
     },
     {
@@ -21814,7 +21815,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
       "dependencies": []
     },
     {
@@ -21842,7 +21843,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
       "dependencies": []
     },
     {
@@ -21874,7 +21875,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__347_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__348_2",
       "dependencies": []
     },
     {
@@ -22495,7 +22496,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"GumpObject\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22507,7 +22508,7 @@
       "name": "UO.Help",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Help\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22776,7 +22777,7 @@
       "name": "UO.Info",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Info\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22792,7 +22793,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Info\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22804,7 +22805,7 @@
       "name": "UO.InfoColor",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoColor\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22820,7 +22821,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoColor\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22832,7 +22833,7 @@
       "name": "UO.InfoFindList",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoFindList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22881,7 +22882,7 @@
       "name": "UO.InfoTile",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoTile\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22897,7 +22898,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoTile\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -22918,7 +22919,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoTile\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24397,7 +24398,7 @@
       "name": "UO.Light",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Light\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24413,7 +24414,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Light\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24440,9 +24441,8 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineID\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalSerialInt",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalSerialInt(foundedTextIndex) : 0)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalSerialInt(foundedTextIndex) : 0);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.Serial ?? 0)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.Serial ?? 0);"
       ]
     },
     {
@@ -24452,8 +24452,9 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineIndex\"]",
-        "RESULT -> new InjectionValue(foundedTextIndex)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex);"
+        "CALL -> InjectionApiUO.GetFoundedTextIndex",
+        "RESULT -> new InjectionValue(GetFoundedTextIndex())",
+        "BRANCH LOGIC -> return new InjectionValue(GetFoundedTextIndex());"
       ]
     },
     {
@@ -24463,9 +24464,8 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineMsgType\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalMessageType",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalMessageType(foundedTextIndex) : 0)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalMessageType(foundedTextIndex) : 0);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.MessageType ?? 0)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.MessageType ?? 0);"
       ]
     },
     {
@@ -24475,9 +24475,8 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineName\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalName",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalName(foundedTextIndex) : string.Empty)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalName(foundedTextIndex) : string.Empty);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.Name ?? string.Empty)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.Name ?? string.Empty);"
       ]
     },
     {
@@ -24487,9 +24486,8 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineTextColor\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalColor",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? NumberConversions.ToInt(bridge.JournalColor(foundedTextIndex)) : 0)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? NumberConversions.ToInt(bridge.JournalColor(foundedTextIndex)) : 0);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.Color ?? 0)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.Color ?? 0);"
       ]
     },
     {
@@ -24499,9 +24497,8 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineTextFont\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalFont",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalFont(foundedTextIndex) : 0)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalFont(foundedTextIndex) : 0);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.Font ?? 0)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.Font ?? 0);"
       ]
     },
     {
@@ -24511,9 +24508,8 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineTime\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalTimestamp",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalTimestamp(foundedTextIndex) : 0d)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalTimestamp(foundedTextIndex) : 0d);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.Timestamp ?? 0d)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.Timestamp ?? 0d);"
       ]
     },
     {
@@ -24523,16 +24519,15 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"LineType\"]",
-        "BRIDGE CONTRACT -> IApiBridge.JournalTextType",
-        "RESULT -> new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalTextType(foundedTextIndex) : 0)",
-        "BRANCH LOGIC -> return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalTextType(foundedTextIndex) : 0);"
+        "RESULT -> new InjectionValue(selectedJournalEntry?.TextType ?? 0)",
+        "BRANCH LOGIC -> return new InjectionValue(selectedJournalEntry?.TextType ?? 0);"
       ]
     },
     {
       "name": "UO.LoadHotkeys",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"LoadHotkeys\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24602,7 +24597,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24623,7 +24618,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24649,7 +24644,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24680,7 +24675,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24716,7 +24711,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24757,7 +24752,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24786,7 +24781,7 @@
       "name": "UO.MassMove",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24802,7 +24797,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24823,7 +24818,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24849,7 +24844,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24880,7 +24875,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24924,7 +24919,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24942,7 +24937,7 @@
       "name": "UO.MassPriceMove",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -24970,7 +24965,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -25006,7 +25001,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -25055,7 +25050,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -25156,7 +25151,7 @@
       "name": "UO.MFGI",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MFGI\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -25209,7 +25204,7 @@
       "name": "UO.Mount",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Mount\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -25225,7 +25220,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Mount\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -26940,7 +26935,7 @@
       "name": "UO.OpenDoor",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"OpenDoor\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27243,7 +27238,7 @@
       "name": "UO.Poison",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Poison\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27259,7 +27254,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Poison\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27616,7 +27611,7 @@
       "name": "UO.Recall",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Recall\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27632,7 +27627,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Recall\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27672,7 +27667,7 @@
       "name": "UO.RemoveEarrings",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveEarrings\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27720,7 +27715,7 @@
       "name": "UO.RemoveHat",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveHat\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27731,7 +27726,7 @@
       "name": "UO.RemoveNeckless",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveNeckless\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27742,7 +27737,7 @@
       "name": "UO.RemoveRing",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveRing\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27781,7 +27776,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Rename\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27817,7 +27812,7 @@
       "name": "UO.ReqProfile",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ReqProfile\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27833,7 +27828,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ReqProfile\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27893,7 +27888,7 @@
       "name": "UO.Resend",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Resend\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27904,7 +27899,7 @@
       "name": "UO.ResetProfile",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ResetProfile\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27969,7 +27964,7 @@
       "name": "UO.SaveHotkeys",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SaveHotkeys\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -27997,7 +27992,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SayU\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28042,7 +28037,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SelectIgnoreList\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28071,7 +28066,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sell\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28092,7 +28087,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sell\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28118,7 +28113,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sell\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28492,7 +28487,7 @@
       "name": "UO.SetCatchBag",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetCatchBag\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28508,7 +28503,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetCatchBag\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28552,7 +28547,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetDefault\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -28902,7 +28897,7 @@
       "name": "UO.SetRec",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetRec\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29018,7 +29013,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetSeason\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29229,7 +29224,7 @@
       "name": "UO.Shop",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Shop\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29240,7 +29235,7 @@
       "name": "UO.ShowJournal",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ShowJournal\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29256,7 +29251,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ShutdownWindows\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29390,7 +29385,7 @@
       "name": "UO.Snoop",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Snoop\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29406,7 +29401,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Snoop\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29423,7 +29418,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sound\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29440,7 +29435,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Specmove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29461,7 +29456,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Specmove\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29781,7 +29776,7 @@
       "name": "UO.Target",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Target\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -29797,7 +29792,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Target\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -30331,7 +30326,7 @@
       "name": "UO.UnsetCatchBag",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"UnsetCatchBag\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -30366,7 +30361,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"UOAMessage\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -30615,7 +30610,7 @@
       "name": "UO.UseRec",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"UseRec\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -31234,7 +31229,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"VendorMenu\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -31255,7 +31250,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"VendorMenu\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -31268,7 +31263,7 @@
       "name": "UO.Version",
       "parameters": [],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Version\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -32254,7 +32249,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpCheck\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -32284,7 +32279,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpCheck\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -32324,7 +32319,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpCheck\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -32350,7 +32345,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpEntry\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -32380,7 +32375,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpEntry\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
@@ -32420,7 +32415,7 @@
         }
       ],
       "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass65_0.<RegisterLegacyManualAliases>b__1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpEntry\"]",
         "DATA -> ClassicUO client bridge and Yoko persistent runtime state",

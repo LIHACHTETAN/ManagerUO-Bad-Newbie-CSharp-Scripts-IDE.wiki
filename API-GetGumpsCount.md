@@ -1,68 +1,80 @@
 # GetGumpsCount
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает число активных серверных гампов.
+
+## Точный синтаксис
 
 ```text
 GetGumpsCount() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-Связанное полное имя: [UO.GetGumpsCount](API-UO-GetGumpsCount). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer >= 0 — количество окон, не индекс последнего окна. 0 — список пуст.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить наличие окон
 
 ```vb
-VAR result = GetGumpsCount()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = GetGumpsCount()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = GetGumpsCount()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR count = UO.GetGumpsCount()
+    IF count = 0 THEN
+        UO.Print('No server gumps')
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
+- Аргументов нет. count=0 означает отсутствие серверных окон в текущем списке.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Перечислить ID
 
-```csharp
-return new InjectionValue(bridge.GetGumpCount());
+```vb
+SUB Main()
+    VAR count = UO.GetGumpsCount()
+    VAR i = 0
+    WHILE i < count
+        UO.Print(Hex(UO.GetGumpID(i)))
+        i = i + 1
+    WEND
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- i — индекс с 0. Полученные ID идентифицируют типы окон, а не позиции в списке.
+- Если окна меняются во время обхода, список нужно перечитать; count не блокирует интерфейс.
+
+### Пример 3. Прочитать крайний элемент списка
+
+```vb
+SUB Main()
+    VAR count = UO.GetGumpsCount()
+    IF count > 0 THEN
+        VAR info = UO.GetGumpInfo(count - 1)
+        UO.Print(GetArrayLength(info))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- count-1 — последний индекс текущего списка, не гарантия самого нового окна. info пуст, если окно исчезло до чтения.

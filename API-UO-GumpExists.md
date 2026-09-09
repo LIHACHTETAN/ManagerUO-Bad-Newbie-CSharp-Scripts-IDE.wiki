@@ -1,78 +1,79 @@
 # UO.GumpExists
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Проверяет наличие серверного гампа по одному селектору или точной паре serial/GumpID.
+
+## Точный синтаксис
 
 ```text
 UO.GumpExists(firstId:Any, secondId:Any) -> Integer
 UO.GumpExists(id:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `firstId` | Numeric identifier (Variant). Use the ID domain documented by this command; 0 is a sentinel only when Behavior/Notes explicitly says so. |
-| `secondId` | Numeric identifier (Variant). Use the ID domain documented by this command; 0 is a sentinel only when Behavior/Notes explicitly says so. |
+- `id` — Одноаргументная форма: числовой serial, GumpID либо индекс с 0. -1 здесь не выбирает последний гамп.
+- `firstId` — Двухаргументная форма: числовой 32-битный serial, включая отрицательный Integer со старшим битом.
+- `secondId` — Двухаргументная форма: точный 32-битный GumpID. 0 — точное число, не wildcard. Только -1 переключает обратно на одноаргументную проверку firstId как serial/GumpID/индекса.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer — 1, если соответствующее окно существует сейчас; 0 иначе. Не возвращает индекс, serial или число совпадений.
+
+## Поведение
+
+- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
+- Проверка не выбирает окно и не резервирует его. Пара ID проверяется целиком; ID со старшим битом не отключает фильтр.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить известный ID
 
 ```vb
-VAR result = UO.GumpExists(self)
-UO.Print(CStr(result))
+SUB Main()
+    VAR exists = UO.GumpExists(0x87654321)
+    UO.Print(STR(exists))
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 2 аргументов
+**Разбор параметров и выполнения:**
+
+- 0x87654321 — искомый GumpID либо serial. Один аргумент не различает эти пространства ID.
+
+### Пример 2. Проверить точную пару
 
 ```vb
-VAR arg1 = 1 # firstId
-VAR arg2 = 2 # secondId
-VAR result = UO.GumpExists(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR exists = UO.GumpExists(0x87654321, 0x98765432)
+    IF exists THEN
+        UO.Print('Matching pair exists')
+    END IF
+END SUB
 ```
 
-### 3. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- Первое число — serial, второе — GumpID. Оба отрицательны в знаковом Integer, но сравнение сохраняет все 32 бита.
+
+### Пример 3. Проверить сохранённые идентификаторы
 
 ```vb
-VAR arg1 = self # id
-VAR result = UO.GumpExists(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    VAR info = UO.GetGumpInfo(0)
+    IF GetArrayLength(info) = 5 THEN
+        VAR exists = UO.GumpExists(info[0], info[1])
+        UO.Print(STR(exists))
+    END IF
+END SUB
 ```
 
-### 4. Результат через собственную функцию
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = self # id
-    VAR result = UO.GumpExists(arg1)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.GumpExists`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- info[0]/info[1] принадлежат одному снимку. exists=1 означает наличие пары сейчас; повторно открытое окно с той же парой не отличается от прежнего.

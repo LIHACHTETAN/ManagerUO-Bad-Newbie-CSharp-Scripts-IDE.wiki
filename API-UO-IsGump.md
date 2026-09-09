@@ -1,66 +1,76 @@
 # UO.IsGump
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Проверяет, есть ли хотя бы один активный серверный гамп.
+
+## Точный синтаксис
 
 ```text
 UO.IsGump() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — 1, если список непуст; 0, если пуст. Это признак наличия, не число окон.
+
+## Поведение
+
+- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Условное чтение
 
 ```vb
-VAR result = UO.IsGump()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.IsGump()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.IsGump()
-    UO.Print(CStr(result))
+SUB Main()
+    IF UO.IsGump() THEN
+        VAR info = UO.GetGumpInfo(0)
+        UO.Print(GetArrayLength(info))
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Аргументов нет. GetGumpInfo(0) читает первый элемент и может вернуть пустой массив, если окно уже закрыли.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Различить количество и наличие
 
-```csharp
-return new InjectionValue(bridge.GetGumpCount() > 0 ? 1 : 0);
+```vb
+SUB Main()
+    VAR present = UO.IsGump()
+    VAR count = UO.GetGumpsCount()
+    UO.Print(STR(present) + '/' + STR(count))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- При трёх стабильных окнах present=1, count=3.
+
+### Пример 3. Ограниченное ожидание
+
+```vb
+SUB Main()
+    VAR started = Now()
+    WHILE UO.IsGump() = 0 AND Now() - started < 3000
+        WAIT(50)
+    WEND
+    VAR present = UO.IsGump()
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Ожидание не дольше примерно 3000 мс, проверка каждые 50 мс. Финальный present показывает состояние после ожидания.

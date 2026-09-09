@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 5888 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
+Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 5989 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 513.
+Карточек: 538.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -86,7 +86,15 @@
 - [GetFrozen](API-GetFrozen)
 - [GetGold](API-GetGold)
 - [GetGraphic](API-GetGraphic)
+- [GetGumpButtonsDescription](API-GetGumpButtonsDescription)
 - [GetGumpCount](API-GetGumpCount)
+- [GetGumpFullLines](API-GetGumpFullLines)
+- [GetGumpID](API-GetGumpID)
+- [GetGumpInfo](API-GetGumpInfo)
+- [GetGumpsCount](API-GetGumpsCount)
+- [GetGumpSerial](API-GetGumpSerial)
+- [GetGumpShortLines](API-GetGumpShortLines)
+- [GetGumpTextLines](API-GetGumpTextLines)
 - [GetHidden](API-GetHidden)
 - [GetHP](API-GetHP)
 - [GetIgnoreList](API-GetIgnoreList)
@@ -253,6 +261,7 @@
 - [UO.ClientRequestTileTarget](API-UO-ClientRequestTileTarget)
 - [UO.ClientTargetResponse](API-UO-ClientTargetResponse)
 - [UO.ClientTargetResponsePresent](API-UO-ClientTargetResponsePresent)
+- [UO.CloseSimpleGump](API-UO-CloseSimpleGump)
 - [UO.ColdResist](API-UO-ColdResist)
 - [UO.Connected](API-UO-Connected)
 - [UO.ContainerOf](API-UO-ContainerOf)
@@ -319,7 +328,15 @@
 - [UO.GetFrozen](API-UO-GetFrozen)
 - [UO.GetGold](API-UO-GetGold)
 - [UO.GetGraphic](API-UO-GetGraphic)
+- [UO.GetGumpButtonsDescription](API-UO-GetGumpButtonsDescription)
 - [UO.GetGumpCount](API-UO-GetGumpCount)
+- [UO.GetGumpFullLines](API-UO-GetGumpFullLines)
+- [UO.GetGumpID](API-UO-GetGumpID)
+- [UO.GetGumpInfo](API-UO-GetGumpInfo)
+- [UO.GetGumpsCount](API-UO-GetGumpsCount)
+- [UO.GetGumpSerial](API-UO-GetGumpSerial)
+- [UO.GetGumpShortLines](API-UO-GetGumpShortLines)
+- [UO.GetGumpTextLines](API-UO-GetGumpTextLines)
 - [UO.GetHidden](API-UO-GetHidden)
 - [UO.GetHP](API-UO-GetHP)
 - [UO.GetIgnoreList](API-UO-GetIgnoreList)
@@ -396,6 +413,7 @@
 - [UO.GetY](API-UO-GetY)
 - [UO.GetZ](API-UO-GetZ)
 - [UO.Gold](API-UO-Gold)
+- [UO.GumpExists](API-UO-GumpExists)
 - [UO.Hidden](API-UO-Hidden)
 - [UO.Hide](API-UO-Hide)
 - [UO.HighJournal](API-UO-HighJournal)
@@ -412,6 +430,8 @@
 - [UO.IsDead](API-UO-IsDead)
 - [UO.IsFlying](API-UO-IsFlying)
 - [UO.IsFrozen](API-UO-IsFrozen)
+- [UO.IsGump](API-UO-IsGump)
+- [UO.IsGumpCanBeClosed](API-UO-IsGumpCanBeClosed)
 - [UO.IsHidden](API-UO-IsHidden)
 - [UO.IsMoving](API-UO-IsMoving)
 - [UO.IsOnline](API-UO-IsOnline)
@@ -466,6 +486,10 @@
 - [UO.Name](API-UO-Name)
 - [UO.NewMoveXY](API-UO-NewMoveXY)
 - [UO.Notoriety](API-UO-Notoriety)
+- [UO.NumGumpButton](API-UO-NumGumpButton)
+- [UO.NumGumpCheckBox](API-UO-NumGumpCheckBox)
+- [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton)
+- [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry)
 - [UO.Online](API-UO-Online)
 - [UO.Paralysed](API-UO-Paralysed)
 - [UO.Paralyzed](API-UO-Paralyzed)
@@ -483,6 +507,7 @@
 - [UO.ResistFire](API-UO-ResistFire)
 - [UO.ResistPhysical](API-UO-ResistPhysical)
 - [UO.ResistPoison](API-UO-ResistPoison)
+- [UO.SendGumpSelect](API-UO-SendGumpSelect)
 - [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay)
 - [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay)
 - [UO.SetBadLocation](API-UO-SetBadLocation)

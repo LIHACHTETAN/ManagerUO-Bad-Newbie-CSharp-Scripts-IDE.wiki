@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 68,
-  "pending": 971,
+  "reviewed": 93,
+  "pending": 946,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -631,72 +631,126 @@
     {
       "name": "GetGumpButtonsDescription",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpButtonsDescription/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpButtonsDescription/"
+      ],
+      "finding": "Array<String> of ordinary Button descriptions; radio controls are excluded. Invalid index returns []; SilentMode=0 also displays nonempty result.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpButtonsDescription"
     },
     {
       "name": "GetGumpCount",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpsCount/"
+      ],
+      "finding": "Native alias of the active server-window count; same current UI ordering as GetGumpsCount.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpCount"
     },
     {
       "name": "GetGumpFullLines",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpFullLines/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpFullLines/"
+      ],
+      "finding": "Array<String> of current live descendant control descriptions, excluding disposed controls. Not a serialized original layout packet; fields supported by each description are documented. SilentMode=0 also displays the result.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpFullLines"
     },
     {
       "name": "GetGumpID",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpID/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpID/"
+      ],
+      "finding": "32-bit gump type ID by strict zero-based index, zero for invalid index. BASIC Integer preserves high bits as signed negative values.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpID"
     },
     {
       "name": "GetGumpInfo",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpInfo/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpInfo/"
+      ],
+      "finding": "Atomic single-game-thread snapshot, [] if invalid or ignored. BASIC keeps the established five-field array [serial,id,texts,buttons,controlDescriptions], not Pascal named fields. Descriptions reflect live controls rather than a raw layout record; documented format adaptation.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpInfo"
     },
     {
       "name": "GetGumpsCount",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpsCount/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpsCount/"
+      ],
+      "finding": "Nonnegative count of active server windows. Local client windows are excluded. The project uses current UI order, not the chronological Stealth cache order; count-1 is a last index, not guaranteed newest.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpsCount"
     },
     {
       "name": "GetGumpSerial",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpSerial/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpSerial/"
+      ],
+      "finding": "32-bit serial by strict zero-based index, zero for invalid index. BASIC Integer preserves high bits as signed negative values. Serial uniqueness is server-dependent.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpSerial"
     },
     {
       "name": "GetGumpShortLines",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpShortLines/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpShortLines/"
+      ],
+      "finding": "Array<String> of text and button-like control descriptions, no raw Pascal out parameter. SilentMode=0 also displays the result. Uses current UI ordering.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpShortLines"
     },
     {
       "name": "GetGumpTextLines",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpTextLines/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpTextLines/"
+      ],
+      "finding": "Array<String> of rendered control texts, excluding blank/whitespace entries. This is the project live-control view, not the Stealth raw server text pool. No output window side effect.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe",
+      "forwardedTo": "UO.GetGumpTextLines"
     },
     {
       "name": "GetHidden",
@@ -2794,10 +2848,15 @@
     {
       "name": "UO.CloseSimpleGump",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/CloseSimpleGump/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/CloseSimpleGump/"
+      ],
+      "finding": "Fixed strict zero-based window selection, preserves NoClose and returns Unit. Only closes locally. Legacy CancelGump retains selected/ID selector behavior separately.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.CloseUO",
@@ -3871,72 +3930,117 @@
     {
       "name": "UO.GetGumpButtonsDescription",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpButtonsDescription/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpButtonsDescription/"
+      ],
+      "finding": "Array<String> of ordinary Button descriptions; radio controls are excluded. Invalid index returns []; SilentMode=0 also displays nonempty result.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpCount",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpsCount/"
+      ],
+      "finding": "Native alias of the active server-window count; same current UI ordering as GetGumpsCount.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpFullLines",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpFullLines/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpFullLines/"
+      ],
+      "finding": "Array<String> of current live descendant control descriptions, excluding disposed controls. Not a serialized original layout packet; fields supported by each description are documented. SilentMode=0 also displays the result.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpID",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpID/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpID/"
+      ],
+      "finding": "32-bit gump type ID by strict zero-based index, zero for invalid index. BASIC Integer preserves high bits as signed negative values.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpInfo",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpInfo/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpInfo/"
+      ],
+      "finding": "Atomic single-game-thread snapshot, [] if invalid or ignored. BASIC keeps the established five-field array [serial,id,texts,buttons,controlDescriptions], not Pascal named fields. Descriptions reflect live controls rather than a raw layout record; documented format adaptation.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpsCount",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpsCount/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpsCount/"
+      ],
+      "finding": "Nonnegative count of active server windows. Local client windows are excluded. The project uses current UI order, not the chronological Stealth cache order; count-1 is a last index, not guaranteed newest.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpSerial",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpSerial/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpSerial/"
+      ],
+      "finding": "32-bit serial by strict zero-based index, zero for invalid index. BASIC Integer preserves high bits as signed negative values. Serial uniqueness is server-dependent.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpShortLines",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpShortLines/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpShortLines/"
+      ],
+      "finding": "Array<String> of text and button-like control descriptions, no raw Pascal out parameter. SilentMode=0 also displays the result. Uses current UI ordering.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetGumpTextLines",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/GetGumpTextLines/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetGumpTextLines/"
+      ],
+      "finding": "Array<String> of rendered control texts, excluding blank/whitespace entries. This is the project live-control view, not the Stealth raw server text pool. No output window side effect.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.GetHidden",
@@ -5227,18 +5331,28 @@
     {
       "name": "UO.IsGump",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/IsGump/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsGump/"
+      ],
+      "finding": "Integer 1/0 for nonempty/empty active server-window list, not the window count.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.IsGumpCanBeClosed",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/IsGumpCanBeClosed/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsGumpCanBeClosed/"
+      ],
+      "finding": "Integer 1/0 from CanCloseWithRightClick at a strict index, zero if invalid; does not close or reply.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.IsHidden",
@@ -6005,34 +6119,54 @@
     {
       "name": "UO.NumGumpButton",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/NumGumpButton/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/NumGumpButton/"
+      ],
+      "finding": "Fixed strict zero-based window selection. Value is actual ButtonID, not control index. SwitchPage changes page locally; Activate replies. Returns Integer 1/0 for local success/missing window or button, not server confirmation.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.NumGumpCheckBox",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/NumGumpCheckBox/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/NumGumpCheckBox/"
+      ],
+      "finding": "Fixed strict window index and exact checkbox ID with no ordinal fallback. Returns 1/0 for exact state applied/control absent. Local state is sent on the later gump reply.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.NumGumpRadiobutton",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/NumGumpRadiobutton/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/NumGumpRadiobutton/"
+      ],
+      "finding": "Fixed strict window index and exact radio ID with no ordinal fallback. Selecting one clears its group peers. Returns 1/0 for local success/failure.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.NumGumpTextEntry",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/NumGumpTextEntry/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/NumGumpTextEntry/"
+      ],
+      "finding": "Fixed strict window index and exact text-entry ID with no ordinal fallback. Returns 1 only if the resulting field text exactly matches the request; normal input limits still apply.",
+      "tests": "YokoCommandEndToEndTests; Stealth_Gump_Api_Uses_The_Active_ClassicUo_Gumps; YokoIdeRuntimeProbe"
     },
     {
       "name": "UO.ObjAtLayer",

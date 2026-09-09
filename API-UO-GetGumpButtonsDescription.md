@@ -1,68 +1,85 @@
 # UO.GetGumpButtonsDescription
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает описания обычных кнопок серверного гампа.
+
+## Точный синтаксис
 
 ```text
 UO.GetGumpButtonsDescription(GumpIndex:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `GumpIndex` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `GumpIndex` — Обязательный Integer — индекс активного серверного гампа, от 0 до GetGumpsCount()-1. Это не GumpID/serial. Отрицательное число и индекс вне списка недействительны. Открытие, закрытие и изменение порядка окон могут изменить индекс; перед действием проверяйте GetGumpID/GetGumpSerial.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array<String> — описания обычных кнопок. [] — недействительный индекс или отсутствие подходящих элементов. Индекс строки начинается с 0; он не является ID контроля.
+
+## Поведение
+
+- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
+- Каждая строка содержит ButtonID, action, toPage и графику. Радиокнопки не являются обычными кнопками ответа.
+- При SilentMode=0 непустой результат также добавляется в текстовое окно и открывает его. SetSilentMode(1) оставляет только возврат массива.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать первую строку
 
 ```vb
-VAR result = UO.GetGumpButtonsDescription(0)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR arg1 = 0 # GumpIndex
-VAR result = UO.GetGumpButtonsDescription(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 0 # GumpIndex
-    VAR result = UO.GetGumpButtonsDescription(arg1)
-    UO.Print(CStr(result))
+SUB Main()
+    VAR lines = UO.GetGumpButtonsDescription(0)
+    IF GetArrayLength(lines) > 0 THEN
+        UO.Print(lines[0])
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- 0 — индекс окна. GetArrayLength проверяет наличие строки до обращения к lines[0].
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Обойти все строки без автоматического окна
 
-```csharp
-return GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)));
+```vb
+SUB Main()
+    UO.SetSilentMode(1)
+    VAR lines = UO.GetGumpButtonsDescription(0)
+    VAR i = 0
+    WHILE i < GetArrayLength(lines)
+        UO.Print(lines[i])
+        i = i + 1
+    WEND
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- SetSilentMode(1) отключает дополнительное текстовое окно. Явный Print в примере всё равно выводит строки.
+- i — индекс массива; ID нужной кнопки/переключателя берите из соответствующего описания.
+
+### Пример 3. Прочитать те же данные одним снимком
+
+```vb
+SUB Main()
+    VAR info = UO.GetGumpInfo(0)
+    IF GetArrayLength(info) = 5 THEN
+        VAR texts = info[2]
+        VAR buttons = info[3]
+        VAR controls = info[4]
+        UO.Print(STR(GetArrayLength(controls)))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- GetGumpInfo возвращает согласованные ID и три массива. Поле [4] содержит полные описания; [2] — тексты, [3] — кнопки.
