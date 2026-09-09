@@ -4066,9 +4066,9 @@
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetTooltipRec\"]",
         "ARGUMENT -> position 1 ObjID; read by Arg",
-        "BRIDGE CONTRACT -> IApiBridge.GetTooltipClilocs",
-        "RESULT -> new InjectionValue(bridge.GetTooltipClilocs(Arg(0)).Select(cliloc => new InjectionValue(cliloc)).ToArray())",
-        "BRANCH LOGIC -> return new InjectionValue(bridge.GetTooltipClilocs(Arg(0)).Select(cliloc => new InjectionValue(cliloc)).ToArray());"
+        "BRIDGE CONTRACT -> IApiBridge.GetTooltipRecords",
+        "RESULT -> new InjectionValue(bridge.GetTooltipRecords(Arg(0)).Select(entry => new InjectionValue(new[] { new InjectionValue(entry.ClilocID), new InjectionValue(entry.Parameters.Select(value => new InjectionValue(value)).ToArray()) })).ToArray())",
+        "BRANCH LOGIC -> return new InjectionValue(bridge.GetTooltipRecords(Arg(0)).Select(entry => new InjectionValue(new[] { new InjectionValue(entry.ClilocID), new InjectionValue(entry.Parameters.Select(value => new InjectionValue(value)).ToArray()) })).ToArray());"
       ]
     },
     {
@@ -21491,9 +21491,9 @@
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetTooltipRec\"]",
         "ARGUMENT -> position 1 ObjID; read by Arg",
-        "BRIDGE CONTRACT -> IApiBridge.GetTooltipClilocs",
-        "RESULT -> new InjectionValue(bridge.GetTooltipClilocs(Arg(0)).Select(cliloc => new InjectionValue(cliloc)).ToArray())",
-        "BRANCH LOGIC -> return new InjectionValue(bridge.GetTooltipClilocs(Arg(0)).Select(cliloc => new InjectionValue(cliloc)).ToArray());"
+        "BRIDGE CONTRACT -> IApiBridge.GetTooltipRecords",
+        "RESULT -> new InjectionValue(bridge.GetTooltipRecords(Arg(0)).Select(entry => new InjectionValue(new[] { new InjectionValue(entry.ClilocID), new InjectionValue(entry.Parameters.Select(value => new InjectionValue(value)).ToArray()) })).ToArray())",
+        "BRANCH LOGIC -> return new InjectionValue(bridge.GetTooltipRecords(Arg(0)).Select(entry => new InjectionValue(new[] { new InjectionValue(entry.ClilocID), new InjectionValue(entry.Parameters.Select(value => new InjectionValue(value)).ToArray()) })).ToArray());"
       ]
     },
     {

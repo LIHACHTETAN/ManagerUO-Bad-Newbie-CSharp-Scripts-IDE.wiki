@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 5729 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
+Текущий каталог: 1039 имён команд, 1627 типизированных регистраций и 1533 сочетания имени с числом аргументов. Внешняя библиотека содержит 5745 проверенных интерпретатором примеров с учётом повторения кода в переводах. Это проверка загрузки кода; все действия каждого примера на игровом сервере не воспроизводились.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 460.
+Карточек: 468.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -51,10 +51,13 @@
 - [Followers](API-Followers)
 - [FollowersMax](API-FollowersMax)
 - [Frozen](API-Frozen)
+- [GetActiveAbility](API-GetActiveAbility)
 - [GetAlive](API-GetAlive)
 - [GetAltName](API-GetAltName)
 - [GetArmor](API-GetArmor)
 - [GetArrayLength](API-GetArrayLength)
+- [GetAutoBuyDelay](API-GetAutoBuyDelay)
+- [GetAutoSellDelay](API-GetAutoSellDelay)
 - [GetCliloc](API-GetCliloc)
 - [GetClilocByID](API-GetClilocByID)
 - [GetColdResist](API-GetColdResist)
@@ -268,10 +271,13 @@
 - [UO.Followers](API-UO-Followers)
 - [UO.FollowersMax](API-UO-FollowersMax)
 - [UO.Frozen](API-UO-Frozen)
+- [UO.GetActiveAbility](API-UO-GetActiveAbility)
 - [UO.GetAlive](API-UO-GetAlive)
 - [UO.GetAltName](API-UO-GetAltName)
 - [UO.GetArmor](API-UO-GetArmor)
 - [UO.GetArrayLength](API-UO-GetArrayLength)
+- [UO.GetAutoBuyDelay](API-UO-GetAutoBuyDelay)
+- [UO.GetAutoSellDelay](API-UO-GetAutoSellDelay)
 - [UO.GetCliloc](API-UO-GetCliloc)
 - [UO.GetClilocByID](API-UO-GetClilocByID)
 - [UO.GetColdResist](API-UO-GetColdResist)
@@ -436,6 +442,8 @@
 - [UO.ResistFire](API-UO-ResistFire)
 - [UO.ResistPhysical](API-UO-ResistPhysical)
 - [UO.ResistPoison](API-UO-ResistPoison)
+- [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay)
+- [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay)
 - [UO.SetBadLocation](API-UO-SetBadLocation)
 - [UO.SetBadObject](API-UO-SetBadObject)
 - [UO.SetCatchBag](API-UO-SetCatchBag)

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 16,
-  "pending": 1023,
+  "reviewed": 24,
+  "pending": 1015,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -255,10 +255,16 @@
     {
       "name": "GetActiveAbility",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed",
       "candidateSources": [
         "https://stealth.od.ua/api/GetActiveAbility/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetActiveAbility/"
+      ],
+      "finding": "English active ability name as String, or the String 0 with none/no player. Reads the armed flag on primary then secondary ability; not the result of a combat hit.",
+      "tests": "YokoInjectionCompatibilityTests",
+      "forwardedTo": "UO.GetActiveAbility"
     },
     {
       "name": "GetAlive",
@@ -303,18 +309,30 @@
     {
       "name": "GetAutoBuyDelay",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetAutoBuyDelay/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetAutoBuyDelay/"
+      ],
+      "finding": "Integer milliseconds from the current shared profile, including valid zero. Removed stale per-script fallback that hid a zero set by another script or UI. Default 3 without profile.",
+      "tests": "Auto_Trade_Delay_Getter_Uses_Current_Profile_Value_Including_Zero",
+      "forwardedTo": "UO.GetAutoBuyDelay"
     },
     {
       "name": "GetAutoSellDelay",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetAutoSellDelay/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetAutoSellDelay/"
+      ],
+      "finding": "Integer milliseconds from the current shared profile, including valid zero. Removed stale per-script fallback that hid a zero set by another script or UI. Default 3 without profile.",
+      "tests": "Auto_Trade_Delay_Getter_Uses_Current_Profile_Value_Including_Zero",
+      "forwardedTo": "UO.GetAutoSellDelay"
     },
     {
       "name": "GetBuffBarInfo",
@@ -3405,10 +3423,15 @@
     {
       "name": "UO.GetActiveAbility",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed",
       "candidateSources": [
         "https://stealth.od.ua/api/GetActiveAbility/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetActiveAbility/"
+      ],
+      "finding": "English active ability name as String, or the String 0 with none/no player. Reads the armed flag on primary then secondary ability; not the result of a combat hit.",
+      "tests": "YokoInjectionCompatibilityTests"
     },
     {
       "name": "UO.GetAlive",
@@ -3452,18 +3475,28 @@
     {
       "name": "UO.GetAutoBuyDelay",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetAutoBuyDelay/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetAutoBuyDelay/"
+      ],
+      "finding": "Integer milliseconds from the current shared profile, including valid zero. Removed stale per-script fallback that hid a zero set by another script or UI. Default 3 without profile.",
+      "tests": "Auto_Trade_Delay_Getter_Uses_Current_Profile_Value_Including_Zero"
     },
     {
       "name": "UO.GetAutoSellDelay",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetAutoSellDelay/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetAutoSellDelay/"
+      ],
+      "finding": "Integer milliseconds from the current shared profile, including valid zero. Removed stale per-script fallback that hid a zero set by another script or UI. Default 3 without profile.",
+      "tests": "Auto_Trade_Delay_Getter_Uses_Current_Profile_Value_Including_Zero"
     },
     {
       "name": "UO.GetBuffBarInfo",
@@ -6329,18 +6362,28 @@
     {
       "name": "UO.SetAutoBuyDelay",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/SetAutoBuyDelay/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetAutoBuyDelay/"
+      ],
+      "finding": "Unit; profile setting clamped to 0..65535 milliseconds and saved. Delay schedules the next allowed automatic operation after a sent request. Previously scheduled deadline is not recalculated.",
+      "tests": "Auto_Trade_Delay_Getter_Uses_Current_Profile_Value_Including_Zero"
     },
     {
       "name": "UO.SetAutoSellDelay",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/SetAutoSellDelay/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetAutoSellDelay/"
+      ],
+      "finding": "Unit; profile setting clamped to 0..65535 milliseconds and saved. Delay schedules the next allowed automatic operation after a sent request. Previously scheduled deadline is not recalculated.",
+      "tests": "Auto_Trade_Delay_Getter_Uses_Current_Profile_Value_Including_Zero"
     },
     {
       "name": "UO.SetBadLocation",
