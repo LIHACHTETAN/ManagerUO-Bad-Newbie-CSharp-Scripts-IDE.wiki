@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 256,
-  "pending": 783,
+  "reviewed": 278,
+  "pending": 761,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -185,16 +185,28 @@
     {
       "name": "Dex",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Dex/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "Dexterity",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "Dir",
@@ -467,16 +479,28 @@
     {
       "name": "GetDex",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetDex/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "GetDexterity",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "GetDir",
@@ -858,16 +882,28 @@
     {
       "name": "GetInt",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetInt/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "GetIntelligence",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "GetJournal",
@@ -1623,16 +1659,28 @@
     {
       "name": "GetStr",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStr/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "GetStrength",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "GetSurfaceZ",
@@ -1937,8 +1985,14 @@
     {
       "name": "Intelligence",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "IsAlive",
@@ -2473,8 +2527,14 @@
     {
       "name": "Strength",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "String",
@@ -3404,16 +3464,28 @@
     {
       "name": "UO.Dex",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Dex/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.Dexterity",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.Dir",
@@ -4122,16 +4194,28 @@
     {
       "name": "UO.GetDex",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetDex/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.GetDexterity",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Dex/",
+        "https://stealth.od.ua/api/GetDex/"
+      ],
+      "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.GetDir",
@@ -4504,16 +4588,28 @@
     {
       "name": "UO.GetInt",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetInt/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.GetIntelligence",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.GetJournal",
@@ -5275,16 +5371,28 @@
     {
       "name": "UO.GetStr",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStr/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.GetStrength",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.GetSurfaceZ",
@@ -5879,10 +5987,16 @@
     {
       "name": "UO.Int",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Int/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.Int2Hex",
@@ -5893,8 +6007,14 @@
     {
       "name": "UO.Intelligence",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Int/",
+        "https://stealth.od.ua/api/GetInt/"
+      ],
+      "finding": "Intelligence current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.InviteToParty",
@@ -6386,8 +6506,8 @@
         "https://stealth.od.ua/api/LastTarget/",
         "https://forums.polserver.com/viewtopic.php?t=5153"
       ],
-      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
-      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup."
+      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior. World.Clear now calls TargetManager.ClearWorldState, which clears the active cursor/callback and raw replay packet as well as LastTargetInfo. Normal Reset retains repeat-last history. Native TargetLast refuses a missing historical packet or a non-server cursor. ClearWorldState additionally notifies an active client callback once with null after resetting cursor/history; an already completed callback is not invoked again. ClientTargetResponsePresent becomes 1 with an empty result on world teardown.",
+      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup. Target-history regression plus related status/tile/target suite:29 pass. The empty-history and client-callback cases reproduced unwanted packet sends before the guard. A regular reset/repeat test checks the new cursor ID and preserved payload; both preserveScripts modes verify World.Clear cleanup. The packet fixture is cumulative, and cleanup uses a separate normally initialized empty World seeded with its captured packet. Four teardown callback regressions: three real baseline failures and one existing completed-selection pass; all passed after cancellation notification was added. Both World.Clear preserve-script modes return an empty client response without waiting, and native callback cleanup emits no network packet."
     },
     {
       "name": "UO.LastTargetX",
@@ -6398,8 +6518,8 @@
         "https://stealth.od.ua/api/LastTarget/",
         "https://forums.polserver.com/viewtopic.php?t=5153"
       ],
-      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
-      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup."
+      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior. World.Clear now calls TargetManager.ClearWorldState, which clears the active cursor/callback and raw replay packet as well as LastTargetInfo. Normal Reset retains repeat-last history. Native TargetLast refuses a missing historical packet or a non-server cursor. ClearWorldState additionally notifies an active client callback once with null after resetting cursor/history; an already completed callback is not invoked again. ClientTargetResponsePresent becomes 1 with an empty result on world teardown.",
+      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup. Target-history regression plus related status/tile/target suite:29 pass. The empty-history and client-callback cases reproduced unwanted packet sends before the guard. A regular reset/repeat test checks the new cursor ID and preserved payload; both preserveScripts modes verify World.Clear cleanup. The packet fixture is cumulative, and cleanup uses a separate normally initialized empty World seeded with its captured packet. Four teardown callback regressions: three real baseline failures and one existing completed-selection pass; all passed after cancellation notification was added. Both World.Clear preserve-script modes return an empty client response without waiting, and native callback cleanup emits no network packet."
     },
     {
       "name": "UO.LastTargetY",
@@ -6410,8 +6530,8 @@
         "https://stealth.od.ua/api/LastTarget/",
         "https://forums.polserver.com/viewtopic.php?t=5153"
       ],
-      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
-      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup."
+      "finding": "LastTarget stores an object serial; land/static targets have serial zero. X/Y retain selection coordinates, including land/statics, rather than following a moving or removed object. Unknown explicit serials clear saved coordinates. World.Clear resets selection even if scripts survive. Entity packet X/Y sentinels remain separate and unchanged. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior. World.Clear now calls TargetManager.ClearWorldState, which clears the active cursor/callback and raw replay packet as well as LastTargetInfo. Normal Reset retains repeat-last history. Native TargetLast refuses a missing historical packet or a non-server cursor. ClearWorldState additionally notifies an active client callback once with null after resetting cursor/history; an already completed callback is not invoked again. ClientTargetResponsePresent becomes 1 with an empty result on world teardown.",
+      "tests": "YokoLastTargetSnapshotTests: 6 cases, baseline 5 failures/1 pass; green with related direct/wait-target and LastTile regressions (28 cases including LastStatus). Uses real target dispatch and verifies packet length, protocol sentinels, entity movement/removal, both static/land and world cleanup. Target-history regression plus related status/tile/target suite:29 pass. The empty-history and client-callback cases reproduced unwanted packet sends before the guard. A regular reset/repeat test checks the new cursor ID and preserved payload; both preserveScripts modes verify World.Clear cleanup. The packet fixture is cumulative, and cleanup uses a separate normally initialized empty World seeded with its captured packet. Four teardown callback regressions: three real baseline failures and one existing completed-selection pass; all passed after cancellation notification was added. Both World.Clear preserve-script modes return an empty client response without waiting, and native callback cleanup emits no network packet."
     },
     {
       "name": "UO.LastTile",
@@ -8035,16 +8155,28 @@
     {
       "name": "UO.Str",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Str/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.Strength",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Str/",
+        "https://stealth.od.ua/api/GetStr/"
+      ],
+      "finding": "Strength current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
+      "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
     },
     {
       "name": "UO.SubExists",
