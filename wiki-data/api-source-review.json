@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 278,
-  "pending": 761,
+  "reviewed": 282,
+  "pending": 757,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -700,8 +700,13 @@
     {
       "name": "GetGold",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Gold/"
+      ],
+      "finding": "Primary Gold returns the unsigned Cardinal status amount. Verified CharacterStatus stores UInt32 in Player.Gold. Fixed BASIC amount overflow without changing IApiBridge.Gold Int32 ABI: ReadGoldValue restores the unsigned bit pattern and returns Integer through Int32.MaxValue, otherwise Decimal(Double), exact for all UInt32 values. All four aliases, functions and intrinsics use this path. The legacy public C# Gold() method and bridge still carry Int32 bits; public BASIC queries expose a nonnegative numeric amount. Missing/destroyed Player yields Integer zero. Not an inventory/stack/bank enumeration, Boolean or approval to buy. Ten translations document exact no-argument forms, mixed numeric kind, large literal notation, unsafe forced Int32 conversion, full CanAfford helper and native stages.",
+      "tests": "YokoGoldAmountTests: five UInt32 boundary cases across four function/intrinsic aliases, with zero/destroyed Player and no packets. Baseline two large-amount failures, three passes; all five pass after widening. Full CanAfford examples extracted from44root/locale cards: each checked across four balances and seven prices, plus destroyed Player (1276 helper outcomes), no Main/gameplay execution. Combined gold/lifetime/external-manual26 tests pass; runtime404 and LSP54 pass. Manual verifier10526parsed examples,40974direct calls,286pure calculations,0errors. Gameplay examples are not generally executed."
     },
     {
       "name": "GetGraphic",
@@ -1063,7 +1068,7 @@
         "https://stealth.od.ua/api/GetMana/",
         "https://stealth.od.ua/api/Mana/"
       ],
-      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -1117,7 +1122,7 @@
         "https://stealth.od.ua/api/GetMaxMana/",
         "https://stealth.od.ua/api/MaxMana/"
       ],
-      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -1131,7 +1136,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -1143,7 +1148,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -1566,7 +1571,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -1578,7 +1583,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -1925,10 +1930,15 @@
     {
       "name": "Gold",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Gold/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Gold/"
+      ],
+      "finding": "Primary Gold returns the unsigned Cardinal status amount. Verified CharacterStatus stores UInt32 in Player.Gold. Fixed BASIC amount overflow without changing IApiBridge.Gold Int32 ABI: ReadGoldValue restores the unsigned bit pattern and returns Integer through Int32.MaxValue, otherwise Decimal(Double), exact for all UInt32 values. All four aliases, functions and intrinsics use this path. The legacy public C# Gold() method and bridge still carry Int32 bits; public BASIC queries expose a nonnegative numeric amount. Missing/destroyed Player yields Integer zero. Not an inventory/stack/bank enumeration, Boolean or approval to buy. Ten translations document exact no-argument forms, mixed numeric kind, large literal notation, unsafe forced Int32 conversion, full CanAfford helper and native stages.",
+      "tests": "YokoGoldAmountTests: five UInt32 boundary cases across four function/intrinsic aliases, with zero/destroyed Player and no packets. Baseline two large-amount failures, three passes; all five pass after widening. Full CanAfford examples extracted from44root/locale cards: each checked across four balances and seven prices, plus destroyed Player (1276 helper outcomes), no Main/gameplay execution. Combined gold/lifetime/external-manual26 tests pass; runtime404 and LSP54 pass. Manual verifier10526parsed examples,40974direct calls,286pure calculations,0errors. Gameplay examples are not generally executed."
     },
     {
       "name": "Hex",
@@ -2162,7 +2172,7 @@
         "https://stealth.od.ua/api/GetMana/",
         "https://stealth.od.ua/api/Mana/"
       ],
-      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -2202,7 +2212,7 @@
         "https://stealth.od.ua/api/GetMaxMana/",
         "https://stealth.od.ua/api/MaxMana/"
       ],
-      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -2216,7 +2226,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -2228,7 +2238,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -2495,7 +2505,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -2507,7 +2517,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -4415,8 +4425,13 @@
     {
       "name": "UO.GetGold",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Gold/"
+      ],
+      "finding": "Primary Gold returns the unsigned Cardinal status amount. Verified CharacterStatus stores UInt32 in Player.Gold. Fixed BASIC amount overflow without changing IApiBridge.Gold Int32 ABI: ReadGoldValue restores the unsigned bit pattern and returns Integer through Int32.MaxValue, otherwise Decimal(Double), exact for all UInt32 values. All four aliases, functions and intrinsics use this path. The legacy public C# Gold() method and bridge still carry Int32 bits; public BASIC queries expose a nonnegative numeric amount. Missing/destroyed Player yields Integer zero. Not an inventory/stack/bank enumeration, Boolean or approval to buy. Ten translations document exact no-argument forms, mixed numeric kind, large literal notation, unsafe forced Int32 conversion, full CanAfford helper and native stages.",
+      "tests": "YokoGoldAmountTests: five UInt32 boundary cases across four function/intrinsic aliases, with zero/destroyed Player and no packets. Baseline two large-amount failures, three passes; all five pass after widening. Full CanAfford examples extracted from44root/locale cards: each checked across four balances and seven prices, plus destroyed Player (1276 helper outcomes), no Main/gameplay execution. Combined gold/lifetime/external-manual26 tests pass; runtime404 and LSP54 pass. Manual verifier10526parsed examples,40974direct calls,286pure calculations,0errors. Gameplay examples are not generally executed."
     },
     {
       "name": "UO.GetGraphic",
@@ -4762,7 +4777,7 @@
         "https://stealth.od.ua/api/GetMana/",
         "https://stealth.od.ua/api/Mana/"
       ],
-      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -4815,7 +4830,7 @@
         "https://stealth.od.ua/api/GetMaxMana/",
         "https://stealth.od.ua/api/MaxMana/"
       ],
-      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -4829,7 +4844,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -4841,7 +4856,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -5280,7 +5295,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -5292,7 +5307,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -5708,10 +5723,15 @@
     {
       "name": "UO.Gold",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Gold/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Gold/"
+      ],
+      "finding": "Primary Gold returns the unsigned Cardinal status amount. Verified CharacterStatus stores UInt32 in Player.Gold. Fixed BASIC amount overflow without changing IApiBridge.Gold Int32 ABI: ReadGoldValue restores the unsigned bit pattern and returns Integer through Int32.MaxValue, otherwise Decimal(Double), exact for all UInt32 values. All four aliases, functions and intrinsics use this path. The legacy public C# Gold() method and bridge still carry Int32 bits; public BASIC queries expose a nonnegative numeric amount. Missing/destroyed Player yields Integer zero. Not an inventory/stack/bank enumeration, Boolean or approval to buy. Ten translations document exact no-argument forms, mixed numeric kind, large literal notation, unsafe forced Int32 conversion, full CanAfford helper and native stages.",
+      "tests": "YokoGoldAmountTests: five UInt32 boundary cases across four function/intrinsic aliases, with zero/destroyed Player and no packets. Baseline two large-amount failures, three passes; all five pass after widening. Full CanAfford examples extracted from44root/locale cards: each checked across four balances and seven prices, plus destroyed Player (1276 helper outcomes), no Main/gameplay execution. Combined gold/lifetime/external-manual26 tests pass; runtime404 and LSP54 pass. Manual verifier10526parsed examples,40974direct calls,286pure calculations,0errors. Gameplay examples are not generally executed."
     },
     {
       "name": "UO.Grab",
@@ -6746,7 +6766,7 @@
         "https://stealth.od.ua/api/GetMana/",
         "https://stealth.od.ua/api/Mana/"
       ],
-      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -6798,7 +6818,7 @@
         "https://stealth.od.ua/api/GetMaxMana/",
         "https://stealth.od.ua/api/MaxMana/"
       ],
-      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -6812,7 +6832,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -6824,7 +6844,7 @@
         "https://stealth.od.ua/api/GetMaxStam/",
         "https://stealth.od.ua/api/MaxStam/"
       ],
-      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -8059,7 +8079,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
@@ -8071,7 +8091,7 @@
         "https://stealth.od.ua/api/GetStam/",
         "https://stealth.od.ua/api/Stam/"
       ],
-      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values. Zero-argument own Mana/Stamina and their maxima now also reject destroyed Player through the game-thread CurrentPlayer read; object overloads already use World.Get. OwnStatusLifetime tests reproduced stale values, then passed for all affected function/intrinsic aliases without altering live values or sending packets.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {

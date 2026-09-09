@@ -17,7 +17,7 @@
       "name": "Alive",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -29,14 +29,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "Armor",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
@@ -163,21 +163,21 @@
       "name": "CharacterTitle",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__40",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
       "dependencies": []
     },
     {
       "name": "CharName",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
       "dependencies": []
     },
     {
       "name": "CharTitle",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__40",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
       "dependencies": []
     },
     {
@@ -220,14 +220,14 @@
       "name": "ColdResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
       "name": "Connected",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
       "dependencies": []
     },
     {
@@ -294,7 +294,7 @@
       "name": "Dead",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -306,7 +306,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -327,21 +327,21 @@
       "name": "Dir",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
       "name": "Direction",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
       "name": "EnergyResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
@@ -376,7 +376,7 @@
       "name": "FireResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
@@ -395,7 +395,7 @@
       "name": "Flying",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -407,28 +407,28 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "Followers",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "FollowersMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
       "name": "Frozen",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -440,7 +440,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -483,7 +483,7 @@
       "name": "GetAlive",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -495,7 +495,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -520,7 +520,7 @@
       "name": "GetArmor",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
@@ -642,7 +642,7 @@
       "name": "GetColdResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
@@ -705,7 +705,7 @@
       "name": "GetDead",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -717,7 +717,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -757,7 +757,7 @@
       "name": "GetDir",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
@@ -788,7 +788,7 @@
       "name": "GetDirection",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
@@ -927,7 +927,7 @@
       "name": "GetEnergyResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
@@ -976,7 +976,7 @@
       "name": "GetFireResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
@@ -995,7 +995,7 @@
       "name": "GetFlying",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -1007,21 +1007,21 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "GetFollowers",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "GetFollowersMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
@@ -1082,7 +1082,7 @@
       "name": "GetFrozen",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -1094,7 +1094,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -1135,8 +1135,8 @@
     {
       "name": "GetGold",
       "parameters": [],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
+      "returns": "Any",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.ReadGoldValue",
       "dependencies": []
     },
     {
@@ -1395,7 +1395,7 @@
       "name": "GetHidden",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -1407,7 +1407,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -1796,7 +1796,7 @@
       "name": "GetLuck",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
       "dependencies": []
     },
     {
@@ -2312,7 +2312,7 @@
       "name": "GetName",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
       "dependencies": []
     },
     {
@@ -2408,7 +2408,7 @@
       "name": "GetNotoriety",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
       "dependencies": []
     },
     {
@@ -2457,7 +2457,7 @@
       "name": "GetParalisa",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -2469,14 +2469,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "GetParalysed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -2488,14 +2488,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "GetParalyzed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -2507,7 +2507,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -3142,21 +3142,21 @@
       "name": "GetPetsCurrent",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "GetPetsMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
       "name": "GetPhysicalResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
@@ -3202,7 +3202,7 @@
       "name": "GetPoisoned",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -3214,14 +3214,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "GetPoisonResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
@@ -3318,7 +3318,7 @@
       "name": "GetRace",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__24",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
       "dependencies": []
     },
     {
@@ -3337,35 +3337,35 @@
       "name": "GetResistCold",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
       "name": "GetResistEnergy",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
       "name": "GetResistFire",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
       "name": "GetResistPhysical",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
       "name": "GetResistPoison",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
@@ -3512,7 +3512,7 @@
       "name": "GetSex",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__25",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__24",
       "dependencies": []
     },
     {
@@ -4461,7 +4461,7 @@
       "name": "GetWorldNum",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__26",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__25",
       "dependencies": []
     },
     {
@@ -4496,7 +4496,7 @@
       "name": "GetX",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__27",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__26",
       "dependencies": []
     },
     {
@@ -4546,7 +4546,7 @@
       "name": "GetY",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__28",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__27",
       "dependencies": []
     },
     {
@@ -4608,7 +4608,7 @@
       "name": "GetZ",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__28",
       "dependencies": []
     },
     {
@@ -4657,8 +4657,8 @@
     {
       "name": "Gold",
       "parameters": [],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
+      "returns": "Any",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.ReadGoldValue",
       "dependencies": []
     },
     {
@@ -4677,7 +4677,7 @@
       "name": "Hidden",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4689,7 +4689,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -4781,7 +4781,7 @@
       "name": "IsAlive",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4793,14 +4793,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsDead",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4812,14 +4812,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsFlying",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4831,14 +4831,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsFrozen",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4850,14 +4850,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsHidden",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4869,14 +4869,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsMoving",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__36",
       "dependencies": []
     },
     {
@@ -4895,14 +4895,14 @@
       "name": "IsOnline",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
       "dependencies": []
     },
     {
       "name": "IsParalysed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4914,14 +4914,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsParalyzed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4933,14 +4933,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "IsPoisoned",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -4952,7 +4952,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -5058,7 +5058,7 @@
       "name": "Luck",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
       "dependencies": []
     },
     {
@@ -5181,21 +5181,21 @@
       "name": "Moving",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__36",
       "dependencies": []
     },
     {
       "name": "Name",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
       "dependencies": []
     },
     {
       "name": "Notoriety",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
       "dependencies": []
     },
     {
@@ -5209,14 +5209,14 @@
       "name": "Online",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
       "dependencies": []
     },
     {
       "name": "Paralysed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -5228,14 +5228,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "Paralyzed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -5247,35 +5247,35 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "PetsCurrent",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "PetsMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
       "name": "PhysicalResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
       "name": "Poisoned",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -5287,21 +5287,21 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "PoisonResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
       "name": "Race",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__24",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
       "dependencies": []
     },
     {
@@ -5335,35 +5335,35 @@
       "name": "ResistCold",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
       "name": "ResistEnergy",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
       "name": "ResistFire",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
       "name": "ResistPhysical",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
       "name": "ResistPoison",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
@@ -5474,7 +5474,7 @@
       "name": "Sex",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__25",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__24",
       "dependencies": []
     },
     {
@@ -6203,7 +6203,7 @@
       "name": "UO.Alive",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -6215,7 +6215,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -6402,7 +6402,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6427,7 +6427,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6457,7 +6457,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6492,7 +6492,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6532,7 +6532,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6577,7 +6577,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6627,7 +6627,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6682,7 +6682,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -6742,7 +6742,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_4",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_4",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactAttackNearest",
         "ARGUMENT -> position 1 notoriety; consumed by the compact runtime route",
@@ -7665,7 +7665,7 @@
       "name": "UO.CharacterTitle",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__40",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
       "dependencies": []
     },
     {
@@ -8831,14 +8831,14 @@
       "name": "UO.Dir",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
       "name": "UO.Direction",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
@@ -9899,7 +9899,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9928,7 +9928,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -9962,7 +9962,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10001,7 +10001,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10045,7 +10045,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10094,7 +10094,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10148,7 +10148,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10207,7 +10207,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10271,7 +10271,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10340,7 +10340,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10414,7 +10414,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10493,7 +10493,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10577,7 +10577,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10666,7 +10666,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10760,7 +10760,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10859,7 +10859,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -10963,7 +10963,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11072,7 +11072,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11186,7 +11186,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11305,7 +11305,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11429,7 +11429,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11558,7 +11558,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11692,7 +11692,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11831,7 +11831,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -11975,7 +11975,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12124,7 +12124,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12278,7 +12278,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12437,7 +12437,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12601,7 +12601,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12770,7 +12770,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -12944,7 +12944,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_8",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_8",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindAnyType",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13022,7 +13022,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13051,7 +13051,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13085,7 +13085,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13124,7 +13124,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13168,7 +13168,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13217,7 +13217,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13271,7 +13271,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13330,7 +13330,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13394,7 +13394,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13463,7 +13463,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13537,7 +13537,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13616,7 +13616,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13700,7 +13700,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13789,7 +13789,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13883,7 +13883,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -13982,7 +13982,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14086,7 +14086,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14195,7 +14195,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14309,7 +14309,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14428,7 +14428,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14552,7 +14552,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14681,7 +14681,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14815,7 +14815,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -14954,7 +14954,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15098,7 +15098,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15247,7 +15247,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15401,7 +15401,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15560,7 +15560,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15724,7 +15724,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -15893,7 +15893,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -16067,7 +16067,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_6",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_6",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.FindFilteredMobileSerial",
         "ARGUMENT -> position 1 distance; consumed by the compact runtime route",
@@ -16444,7 +16444,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16460,7 +16460,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16480,7 +16480,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16504,7 +16504,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16532,7 +16532,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16564,7 +16564,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16600,7 +16600,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_3",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_3",
       "dependencies": []
     },
     {
@@ -16738,7 +16738,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_0",
       "dependencies": []
     },
     {
@@ -16758,7 +16758,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_0",
       "dependencies": []
     },
     {
@@ -16782,7 +16782,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_0",
       "dependencies": []
     },
     {
@@ -16810,7 +16810,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_0",
       "dependencies": []
     },
     {
@@ -16842,7 +16842,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_0",
       "dependencies": []
     },
     {
@@ -16878,7 +16878,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_0",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_0",
       "dependencies": []
     },
     {
@@ -17744,14 +17744,14 @@
       "name": "UO.Followers",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "UO.FollowersMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
@@ -17803,7 +17803,7 @@
       "name": "UO.Frozen",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -17815,7 +17815,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -17910,7 +17910,7 @@
       "name": "UO.GetAlive",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -17922,7 +17922,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -17947,7 +17947,7 @@
       "name": "UO.GetArmor",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
@@ -18069,7 +18069,7 @@
       "name": "UO.GetColdResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
@@ -18132,7 +18132,7 @@
       "name": "UO.GetDead",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -18144,7 +18144,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -18215,7 +18215,7 @@
       "name": "UO.GetDirection",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
       "dependencies": []
     },
     {
@@ -18354,7 +18354,7 @@
       "name": "UO.GetEnergyResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
@@ -18403,7 +18403,7 @@
       "name": "UO.GetFireResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
@@ -18422,7 +18422,7 @@
       "name": "UO.GetFlying",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -18434,21 +18434,21 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "UO.GetFollowers",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "UO.GetFollowersMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
@@ -18509,7 +18509,7 @@
       "name": "UO.GetFrozen",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -18521,7 +18521,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -18562,8 +18562,8 @@
     {
       "name": "UO.GetGold",
       "parameters": [],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
+      "returns": "Any",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.ReadGoldValue",
       "dependencies": []
     },
     {
@@ -18822,7 +18822,7 @@
       "name": "UO.GetHidden",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -18834,7 +18834,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -19223,7 +19223,7 @@
       "name": "UO.GetLuck",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
       "dependencies": []
     },
     {
@@ -19470,7 +19470,7 @@
       "name": "UO.GetMobiles",
       "parameters": [],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19482,7 +19482,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19498,7 +19498,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19518,7 +19518,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19542,7 +19542,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19570,7 +19570,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19602,7 +19602,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19638,7 +19638,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19678,7 +19678,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_1",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_1",
       "dependencies": []
     },
     {
@@ -19835,7 +19835,7 @@
       "name": "UO.GetNotoriety",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
       "dependencies": []
     },
     {
@@ -19884,7 +19884,7 @@
       "name": "UO.GetParalisa",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -19896,14 +19896,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "UO.GetParalysed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -19915,14 +19915,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "UO.GetParalyzed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -19934,7 +19934,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -20569,21 +20569,21 @@
       "name": "UO.GetPetsCurrent",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__21",
       "dependencies": []
     },
     {
       "name": "UO.GetPetsMax",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__22",
       "dependencies": []
     },
     {
       "name": "UO.GetPhysicalResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
@@ -20629,7 +20629,7 @@
       "name": "UO.GetPoisoned",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -20641,14 +20641,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "UO.GetPoisonResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
@@ -20745,7 +20745,7 @@
       "name": "UO.GetRace",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__24",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__23",
       "dependencies": []
     },
     {
@@ -20764,35 +20764,35 @@
       "name": "UO.GetResistCold",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
       "name": "UO.GetResistEnergy",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
       "name": "UO.GetResistFire",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
       "name": "UO.GetResistPhysical",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
       "name": "UO.GetResistPoison",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
@@ -20939,7 +20939,7 @@
       "name": "UO.GetSex",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__25",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__24",
       "dependencies": []
     },
     {
@@ -21761,7 +21761,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_2",
       "dependencies": []
     },
     {
@@ -21777,7 +21777,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_2",
       "dependencies": []
     },
     {
@@ -21797,7 +21797,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_2",
       "dependencies": []
     },
     {
@@ -21821,7 +21821,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_2",
       "dependencies": []
     },
     {
@@ -21849,7 +21849,7 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_2",
       "dependencies": []
     },
     {
@@ -21881,14 +21881,14 @@
         }
       ],
       "returns": "Any",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__350_2",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__351_2",
       "dependencies": []
     },
     {
       "name": "UO.GetWorldNum",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__26",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__25",
       "dependencies": []
     },
     {
@@ -22227,9 +22227,9 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"Gold\"]",
-        "BRIDGE CONTRACT -> IApiBridge.Gold",
-        "RESULT -> new InjectionValue(bridge.Gold)",
-        "BRANCH LOGIC -> return new InjectionValue(bridge.Gold);"
+        "CALL -> InjectionApiUO.ReadGoldValue",
+        "RESULT -> ReadGoldValue()",
+        "BRANCH LOGIC -> return ReadGoldValue();"
       ]
     },
     {
@@ -23430,7 +23430,7 @@
       "name": "UO.IsAlive",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23442,7 +23442,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -23467,7 +23467,7 @@
       "name": "UO.IsDead",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23512,7 +23512,7 @@
       "name": "UO.IsFlying",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23524,14 +23524,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "UO.IsFrozen",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23543,7 +23543,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -23580,7 +23580,7 @@
       "name": "UO.IsHidden",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23739,7 +23739,7 @@
       "name": "UO.IsParalysed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23751,14 +23751,14 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
       "name": "UO.IsParalyzed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -23784,7 +23784,7 @@
       "name": "UO.IsPoisoned",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -26172,7 +26172,7 @@
       "name": "UO.Moving",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__36",
       "dependencies": []
     },
     {
@@ -26191,7 +26191,7 @@
       "name": "UO.Name",
       "parameters": [],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__39",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
       "dependencies": []
     },
     {
@@ -26747,7 +26747,7 @@
       "name": "UO.Notoriety",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__30",
       "dependencies": []
     },
     {
@@ -26918,7 +26918,7 @@
       "name": "UO.Online",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__38",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__37",
       "dependencies": []
     },
     {
@@ -26983,7 +26983,7 @@
       "name": "UO.Paralysed",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
       "dependencies": []
     },
     {
@@ -26995,7 +26995,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -27020,7 +27020,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__42",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
       "dependencies": []
     },
     {
@@ -27176,7 +27176,7 @@
       "name": "UO.PhysicalResist",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
@@ -27928,35 +27928,35 @@
       "name": "UO.ResistCold",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
       "dependencies": []
     },
     {
       "name": "UO.ResistEnergy",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__20",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
       "dependencies": []
     },
     {
       "name": "UO.ResistFire",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__17",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
       "dependencies": []
     },
     {
       "name": "UO.ResistPhysical",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__16",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__15",
       "dependencies": []
     },
     {
       "name": "UO.ResistPoison",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__19",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__18",
       "dependencies": []
     },
     {
@@ -33410,21 +33410,21 @@
       "name": "UO.X",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__27",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__26",
       "dependencies": []
     },
     {
       "name": "UO.Y",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__28",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__27",
       "dependencies": []
     },
     {
       "name": "UO.Z",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__28",
       "dependencies": []
     },
     {
@@ -33462,28 +33462,28 @@
       "name": "WorldNum",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__26",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__25",
       "dependencies": []
     },
     {
       "name": "X",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__27",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__26",
       "dependencies": []
     },
     {
       "name": "Y",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__28",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__27",
       "dependencies": []
     },
     {
       "name": "Z",
       "parameters": [],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__29",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__28",
       "dependencies": []
     }
   ],
@@ -33694,7 +33694,7 @@
     },
     {
       "name": "GetGold",
-      "returns": "Integer"
+      "returns": "Any"
     },
     {
       "name": "GetHidden",
@@ -33858,7 +33858,7 @@
     },
     {
       "name": "Gold",
-      "returns": "Integer"
+      "returns": "Any"
     },
     {
       "name": "ground",
@@ -34350,7 +34350,7 @@
     },
     {
       "name": "UO.GetGold",
-      "returns": "Integer"
+      "returns": "Any"
     },
     {
       "name": "UO.GetHidden",
@@ -34510,7 +34510,7 @@
     },
     {
       "name": "UO.Gold",
-      "returns": "Integer"
+      "returns": "Any"
     },
     {
       "name": "UO.Hidden",
