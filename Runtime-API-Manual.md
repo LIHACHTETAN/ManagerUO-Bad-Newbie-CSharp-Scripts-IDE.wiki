@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 604.
+Карточек: 605.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -207,6 +207,7 @@
 - [IsParalyzed](API-IsParalyzed)
 - [IsPoisoned](API-IsPoisoned)
 - [laststatus](API-laststatus)
+- [lasttarget](API-lasttarget)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)

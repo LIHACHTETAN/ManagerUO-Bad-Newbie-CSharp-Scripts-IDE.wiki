@@ -1,16 +1,21 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 244,
-  "pending": 795,
+  "reviewed": 254,
+  "pending": 785,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
     {
       "name": "Abs",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.abs?view=net-10.0"
+      ],
+      "finding": "Absolute magnitude. Integer input keeps Integer except Int32.MinValue, which is promoted to Decimal 2147483648. Other inputs use BasicDouble before Math.Abs. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "Alive",
@@ -46,8 +51,13 @@
     {
       "name": "Atn",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.atan?view=net-10.0"
+      ],
+      "finding": "Principal arctangent in radians in [-pi/2,pi/2]; Decimal result. Not atan2 and does not determine all quadrants. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "BasicMod",
@@ -138,8 +148,13 @@
     {
       "name": "Cos",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.cos?view=net-10.0"
+      ],
+      "finding": "Cosine of radians; Decimal result, NaN for non-finite angles. Results depend on floating-point approximation. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "CSng",
@@ -204,8 +219,13 @@
     {
       "name": "Exp",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.exp?view=net-10.0"
+      ],
+      "finding": "Natural exponential, Decimal result; overflow positive infinity, negative infinity maps to zero, NaN stays NaN. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "File",
@@ -224,8 +244,13 @@
     {
       "name": "Fix",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.truncate?view=net-10.0"
+      ],
+      "finding": "Truncation towards zero followed by an Integer cast. Unlike Math.Truncate itself, the BASIC binding returns Integer. Documentation restricts the result to finite Int32 range. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "Flying",
@@ -2050,8 +2075,13 @@
     {
       "name": "Log",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.log?view=net-10.0"
+      ],
+      "finding": "Natural logarithm with one argument; Decimal result. Zero yields negative infinity, negative values NaN. No two-argument native BASIC overload; LogBase is an explicitly complete helper. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "LTrim",
@@ -2358,14 +2388,24 @@
     {
       "name": "Sgn",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.sign?view=net-10.0"
+      ],
+      "finding": "Integer -1/0/1 according to the converted number sign. These are three numeric outcomes, not a Boolean. NaN raises an arithmetic error. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "Sin",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.sin?view=net-10.0"
+      ],
+      "finding": "Sine of radians; Decimal result, NaN for non-finite angles. Degree conversion is a separately authored BASIC helper. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "sleep",
@@ -2382,8 +2422,13 @@
     {
       "name": "Sqr",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.sqrt?view=net-10.0"
+      ],
+      "finding": "Square root, Decimal result; negatives yield NaN, positive infinity stays infinity. Sqr is the BASIC binding name, not squaring. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "Stam",
@@ -2440,8 +2485,13 @@
     {
       "name": "Tan",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.math.tan?view=net-10.0"
+      ],
+      "finding": "Tangent of radians; Decimal result. Near pi/2 plus multiples of pi finite floating-point inputs can return very large finite values, not a guaranteed error or infinity. Compared the primary .NET contract with InjectionApi.Register, BasicDouble, BasicAbs and BasicSgn as applicable. Integer, Decimal and invariant floating-point strings are accepted; unparseable strings/other kinds map to zero through BasicDouble. No shard traffic, target, movement or delay. Runtime Decimal uses Double. All ten locales contain parameter, domain, return-kind and non-Boolean notes plus three full examples and a complete helper. No UO alias is invented.",
+      "tests": "RuntimeMathContractTests: 34 cases passed, including exact kinds, invariant string coercion, angles, Int32.MinValue Abs, sign, truncation, invalid-domain NaN, infinity and underflow. Full runtime 404/404 passed. API verifier executes 24 whitelisted scalar helper cases per root/locale (264 total), with all 286 pure calculations and 9696 parsed examples passing; gameplay examples are not executed."
     },
     {
       "name": "Timer",
