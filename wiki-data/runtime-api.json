@@ -2397,8 +2397,11 @@
         "ARGUMENT -> position 5 WorldNum; read by Arg",
         "ARGUMENT -> position 6 CurrZ; read by Arg",
         "BRIDGE CONTRACT -> IApiBridge.CheckWorldStep",
+        "BRIDGE CONTRACT -> IApiBridge.IsOnline",
+        "BRIDGE CONTRACT -> IApiBridge.WorldNumber",
+        "RESULT -> new InjectionValue(0)",
         "RESULT -> new InjectionValue(step.Length > 1 ? step[1] : Arg(5))",
-        "BRANCH LOGIC -> { int[] step = bridge.CheckWorldStep(Arg(0), Arg(1), Arg(5), Arg(2), Arg(3), Arg(4)); return new InjectionValue(step.Length > 1 ? step[1] : Arg(5)); }"
+        "BRANCH LOGIC -> { if (bridge.IsOnline() == 0 || Arg(4) != bridge.WorldNumber) return new InjectionValue(0); int[] step = bridge.CheckWorldStep(Arg(0), Arg(1), Arg(5), Arg(2), Arg(3), Arg(4)); return new InjectionValue(step.Length > 1 ? step[1] : Arg(5)); }"
       ]
     },
     {
@@ -3527,7 +3530,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Decimal",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillCap\"]",
@@ -3545,7 +3548,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Decimal",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillCurrentValue\"]",
@@ -3563,7 +3566,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillLockState\"]",
@@ -3581,7 +3584,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Decimal",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillValue\"]",
@@ -3823,7 +3826,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetStatLockState\"]",
@@ -19821,8 +19824,11 @@
         "ARGUMENT -> position 5 WorldNum; read by Arg",
         "ARGUMENT -> position 6 CurrZ; read by Arg",
         "BRIDGE CONTRACT -> IApiBridge.CheckWorldStep",
+        "BRIDGE CONTRACT -> IApiBridge.IsOnline",
+        "BRIDGE CONTRACT -> IApiBridge.WorldNumber",
+        "RESULT -> new InjectionValue(0)",
         "RESULT -> new InjectionValue(step.Length > 1 ? step[1] : Arg(5))",
-        "BRANCH LOGIC -> { int[] step = bridge.CheckWorldStep(Arg(0), Arg(1), Arg(5), Arg(2), Arg(3), Arg(4)); return new InjectionValue(step.Length > 1 ? step[1] : Arg(5)); }"
+        "BRANCH LOGIC -> { if (bridge.IsOnline() == 0 || Arg(4) != bridge.WorldNumber) return new InjectionValue(0); int[] step = bridge.CheckWorldStep(Arg(0), Arg(1), Arg(5), Arg(2), Arg(3), Arg(4)); return new InjectionValue(step.Length > 1 ? step[1] : Arg(5)); }"
       ]
     },
     {
@@ -20951,7 +20957,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Decimal",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillCap\"]",
@@ -20969,7 +20975,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Decimal",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillCurrentValue\"]",
@@ -20987,7 +20993,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillLockState\"]",
@@ -21005,7 +21011,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Decimal",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetSkillValue\"]",
@@ -21247,7 +21253,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetStatLockState\"]",
@@ -22552,6 +22558,18 @@
         {
           "name": "idText",
           "kind": "String"
+        }
+      ],
+      "returns": "Integer",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.Hidden",
+      "dependencies": []
+    },
+    {
+      "name": "UO.Hidden",
+      "parameters": [
+        {
+          "name": "id",
+          "kind": "Integer"
         }
       ],
       "returns": "Integer",

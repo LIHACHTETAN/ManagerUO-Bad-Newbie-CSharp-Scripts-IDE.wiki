@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 147,
-  "pending": 892,
+  "reviewed": 237,
+  "pending": 802,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -15,8 +15,13 @@
     {
       "name": "Alive",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ],
+      "finding": "Project predicate: positive existing serial and no dead state. Existing items also return 1. Missing/destroyed objects return 0. Exists and the state read are separate snapshots.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "Armor",
@@ -151,10 +156,16 @@
     {
       "name": "Dead",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/Dead/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/",
+        "https://stealth.od.ua/api/Dead/"
+      ],
+      "finding": "Integer 1/0 reflects Mobile.IsDead, not HP==0; absent/destroyed mobile returns 0. Both no-argument self and explicit object forms are project extensions of the separate Stealth names.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "Dex",
@@ -219,8 +230,11 @@
     {
       "name": "Flying",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [],
+      "finding": "Project state family reads Mobile.IsFlying: requires protocol >=7.0.0.0 and bit 0x04. Not derived from Z. Destroyed/missing mobiles return 0. Kept separate from the modern poison field.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "Followers",
@@ -269,8 +283,13 @@
     {
       "name": "GetAlive",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ],
+      "finding": "Project predicate: positive existing serial and no dead state. Existing items also return 1. Missing/destroyed objects return 0. Exists and the state read are separate snapshots.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "GetAltName",
@@ -282,8 +301,8 @@
       "sources": [
         "https://stealth.od.ua/api/GetAltName/"
       ],
-      "finding": "String alias of the client's Mobile.Title. Empty for an unknown title or a non-mobile; does not initiate a click.",
-      "tests": "YokoInjectionCompatibilityTests",
+      "finding": "String alias of the client's Mobile.Title. Empty for an unknown title or a non-mobile; does not initiate a click. Destroyed mobiles are now rejected before their dictionary entries are removed; GetAltName shares GetTitle.",
+      "tests": "YokoInjectionCompatibilityTests; CharacterQueries_TextRejectsDestroyedMobile",
       "forwardedTo": "UO.GetAltName"
     },
     {
@@ -411,8 +430,14 @@
     {
       "name": "GetDead",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/",
+        "https://stealth.od.ua/api/Dead/"
+      ],
+      "finding": "Integer 1/0 reflects Mobile.IsDead, not HP==0; absent/destroyed mobile returns 0. Both no-argument self and explicit object forms are project extensions of the separate Stealth names.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "GetDex",
@@ -431,16 +456,26 @@
     {
       "name": "GetDir",
       "overloads": 3,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetDirection/"
+      ],
+      "finding": "Returns Integer Direction & Direction.Mask for the selected mobile; unknown/destroyed mobile returns 0. Zero can also be a valid direction/status; not a Boolean. Run bit is excluded from direction.",
+      "tests": "CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; concrete bridge review"
     },
     {
       "name": "GetDirection",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetDirection/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetDirection/"
+      ],
+      "finding": "Returns Integer Direction & Direction.Mask for the selected mobile; unknown/destroyed mobile returns 0. Zero can also be a valid direction/status; not a Boolean. Run bit is excluded from direction.",
+      "tests": "CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; concrete bridge review"
     },
     {
       "name": "GetDistance",
@@ -495,8 +530,11 @@
     {
       "name": "GetFlying",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [],
+      "finding": "Project state family reads Mobile.IsFlying: requires protocol >=7.0.0.0 and bit 0x04. Not derived from Z. Destroyed/missing mobiles return 0. Kept separate from the modern poison field.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "GetFollowers",
@@ -755,16 +793,28 @@
     {
       "name": "GetHidden",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsHidden/",
+        "https://stealth.od.ua/api/Hidden/"
+      ],
+      "finding": "Integer 1/0 reads IsHidden. Fixed missing numeric overload of UO.Hidden and rejection of destroyed mobiles. Does not hide/reveal an object or test line of sight.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "GetHP",
       "overloads": 4,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetHP/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetIgnoreList",
@@ -914,8 +964,14 @@
     {
       "name": "GetLife",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetLocked",
@@ -938,10 +994,16 @@
     {
       "name": "GetMana",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMana/",
+        "https://stealth.od.ua/api/Mana/"
+      ],
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetMapCell",
@@ -960,38 +1022,68 @@
     {
       "name": "GetMaxHP",
       "overloads": 4,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMaxHP/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetMaxLife",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetMaxMana",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMaxMana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxMana/",
+        "https://stealth.od.ua/api/MaxMana/"
+      ],
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetMaxStam",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMaxStam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetMaxStamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetMaxWeight",
@@ -1080,10 +1172,15 @@
     {
       "name": "GetNotoriety",
       "overloads": 4,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetNotoriety/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetNotoriety/"
+      ],
+      "finding": "Returns Integer NotorietyFlag for the selected mobile; unknown/destroyed mobile returns 0. Zero can also be a valid direction/status; not a Boolean. Run bit is excluded from direction.",
+      "tests": "CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; concrete bridge review"
     },
     {
       "name": "GetParalisa",
@@ -1170,8 +1267,14 @@
     {
       "name": "GetPoisoned",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsPoisoned/",
+        "https://stealth.od.ua/api/Poisoned/"
+      ],
+      "finding": "Integer 1/0 reads protocol-dependent IsPoisoned. Fixed destroyed-mobile lookup. Legacy bit 0x04 versus the separate SA poison field is retained; strength/duration are not returned.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "GetPoisonResist",
@@ -1342,48 +1445,80 @@
     {
       "name": "GetSkillCap",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillCap/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillCap/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "GetSkillCurrentValue",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillCurrentValue/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillCurrentValue/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "GetSkillLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "GetSkillValue",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillValue/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillValue/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "GetStam",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetStamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "GetStaticArt",
@@ -1444,10 +1579,15 @@
     {
       "name": "GetStatLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStatLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStatLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "GetStatus",
@@ -1525,8 +1665,8 @@
       "sources": [
         "https://stealth.od.ua/api/GetTitle/"
       ],
-      "finding": "String from Mobile.Title; no title stored for Items. Empty title is valid and does not establish object absence.",
-      "tests": "YokoInjectionCompatibilityTests",
+      "finding": "String from Mobile.Title; no title stored for Items. Empty title is valid and does not establish object absence. Destroyed mobiles are now rejected before their dictionary entries are removed; GetAltName shares GetTitle.",
+      "tests": "YokoInjectionCompatibilityTests; CharacterQueries_TextRejectsDestroyedMobile",
       "forwardedTo": "UO.GetTitle"
     },
     {
@@ -1726,16 +1866,28 @@
     {
       "name": "Hidden",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/Hidden/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsHidden/",
+        "https://stealth.od.ua/api/Hidden/"
+      ],
+      "finding": "Integer 1/0 reads IsHidden. Fixed missing numeric overload of UO.Hidden and rejection of destroyed mobiles. Does not hide/reveal an object or test line of sight.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "HP",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "InStr",
@@ -1766,22 +1918,36 @@
     {
       "name": "IsAlive",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ],
+      "finding": "Project predicate: positive existing serial and no dead state. Existing items also return 1. Missing/destroyed objects return 0. Exists and the state read are separate snapshots.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "IsDead",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsDead/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/",
+        "https://stealth.od.ua/api/Dead/"
+      ],
+      "finding": "Integer 1/0 reflects Mobile.IsDead, not HP==0; absent/destroyed mobile returns 0. Both no-argument self and explicit object forms are project extensions of the separate Stealth names.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "IsFlying",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [],
+      "finding": "Project state family reads Mobile.IsFlying: requires protocol >=7.0.0.0 and bit 0x04. Not derived from Z. Destroyed/missing mobiles return 0. Kept separate from the modern poison field.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "IsFrozen",
@@ -1792,10 +1958,16 @@
     {
       "name": "IsHidden",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsHidden/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsHidden/",
+        "https://stealth.od.ua/api/Hidden/"
+      ],
+      "finding": "Integer 1/0 reads IsHidden. Fixed missing numeric overload of UO.Hidden and rejection of destroyed mobiles. Does not hide/reveal an object or test line of sight.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "IsMoving",
@@ -1832,10 +2004,16 @@
     {
       "name": "IsPoisoned",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsPoisoned/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsPoisoned/",
+        "https://stealth.od.ua/api/Poisoned/"
+      ],
+      "finding": "Integer 1/0 reads protocol-dependent IsPoisoned. Fixed destroyed-mobile lookup. Legacy bit 0x04 versus the separate SA poison field is retained; strength/duration are not returned.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "LCase",
@@ -1858,10 +2036,16 @@
     {
       "name": "Life",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Life/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "Log",
@@ -1886,46 +2070,82 @@
     {
       "name": "Mana",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Mana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMana/",
+        "https://stealth.od.ua/api/Mana/"
+      ],
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "MaxHP",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "MaxLife",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxLife/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "MaxMana",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxMana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxMana/",
+        "https://stealth.od.ua/api/MaxMana/"
+      ],
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "MaxStam",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxStam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "MaxStamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "MaxWeight",
@@ -2028,10 +2248,16 @@
     {
       "name": "Poisoned",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/Poisoned/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsPoisoned/",
+        "https://stealth.od.ua/api/Poisoned/"
+      ],
+      "finding": "Integer 1/0 reads protocol-dependent IsPoisoned. Fixed destroyed-mobile lookup. Legacy bit 0x04 versus the separate SA poison field is retained; strength/duration are not returned.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "PoisonResist",
@@ -2162,16 +2388,28 @@
     {
       "name": "Stam",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Stam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "Stamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "Str",
@@ -2360,8 +2598,13 @@
     {
       "name": "UO.Alive",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ],
+      "finding": "Project predicate: positive existing serial and no dead state. Existing items also return 1. Missing/destroyed objects return 0. Exists and the state read are separate snapshots.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.AllPrice",
@@ -3062,10 +3305,16 @@
     {
       "name": "UO.Dead",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/Dead/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/",
+        "https://stealth.od.ua/api/Dead/"
+      ],
+      "finding": "Integer 1/0 reflects Mobile.IsDead, not HP==0; absent/destroyed mobile returns 0. Both no-argument self and explicit object forms are project extensions of the separate Stealth names.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.DeleteFindList",
@@ -3561,8 +3810,11 @@
     {
       "name": "UO.Flying",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [],
+      "finding": "Project state family reads Mobile.IsFlying: requires protocol >=7.0.0.0 and bit 0x04. Not derived from Z. Destroyed/missing mobiles return 0. Kept separate from the modern poison field.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.Followers",
@@ -3661,8 +3913,13 @@
     {
       "name": "UO.GetAlive",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ],
+      "finding": "Project predicate: positive existing serial and no dead state. Existing items also return 1. Missing/destroyed objects return 0. Exists and the state read are separate snapshots.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.GetAltName",
@@ -3674,8 +3931,8 @@
       "sources": [
         "https://stealth.od.ua/api/GetAltName/"
       ],
-      "finding": "String alias of the client's Mobile.Title. Empty for an unknown title or a non-mobile; does not initiate a click.",
-      "tests": "YokoInjectionCompatibilityTests"
+      "finding": "String alias of the client's Mobile.Title. Empty for an unknown title or a non-mobile; does not initiate a click. Destroyed mobiles are now rejected before their dictionary entries are removed; GetAltName shares GetTitle.",
+      "tests": "YokoInjectionCompatibilityTests; CharacterQueries_TextRejectsDestroyedMobile"
     },
     {
       "name": "UO.GetArmor",
@@ -3798,8 +4055,14 @@
     {
       "name": "UO.GetDead",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/",
+        "https://stealth.od.ua/api/Dead/"
+      ],
+      "finding": "Integer 1/0 reflects Mobile.IsDead, not HP==0; absent/destroyed mobile returns 0. Both no-argument self and explicit object forms are project extensions of the separate Stealth names.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.GetDex",
@@ -3818,16 +4081,26 @@
     {
       "name": "UO.GetDir",
       "overloads": 3,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetDirection/"
+      ],
+      "finding": "Returns Integer Direction & Direction.Mask for the selected mobile; unknown/destroyed mobile returns 0. Zero can also be a valid direction/status; not a Boolean. Run bit is excluded from direction.",
+      "tests": "CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; concrete bridge review"
     },
     {
       "name": "UO.GetDirection",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetDirection/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetDirection/"
+      ],
+      "finding": "Returns Integer Direction & Direction.Mask for the selected mobile; unknown/destroyed mobile returns 0. Zero can also be a valid direction/status; not a Boolean. Run bit is excluded from direction.",
+      "tests": "CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; concrete bridge review"
     },
     {
       "name": "UO.GetDistance",
@@ -3882,8 +4155,11 @@
     {
       "name": "UO.GetFlying",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [],
+      "finding": "Project state family reads Mobile.IsFlying: requires protocol >=7.0.0.0 and bit 0x04. Not derived from Z. Destroyed/missing mobiles return 0. Kept separate from the modern poison field.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.GetFollowers",
@@ -4133,16 +4409,28 @@
     {
       "name": "UO.GetHidden",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsHidden/",
+        "https://stealth.od.ua/api/Hidden/"
+      ],
+      "finding": "Integer 1/0 reads IsHidden. Fixed missing numeric overload of UO.Hidden and rejection of destroyed mobiles. Does not hide/reveal an object or test line of sight.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.GetHP",
       "overloads": 4,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetHP/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetIgnoreList",
@@ -4286,8 +4574,14 @@
     {
       "name": "UO.GetLife",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetLocked",
@@ -4309,10 +4603,16 @@
     {
       "name": "UO.GetMana",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMana/",
+        "https://stealth.od.ua/api/Mana/"
+      ],
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetMapCell",
@@ -4330,38 +4630,68 @@
     {
       "name": "UO.GetMaxHP",
       "overloads": 4,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMaxHP/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetMaxLife",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetMaxMana",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMaxMana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxMana/",
+        "https://stealth.od.ua/api/MaxMana/"
+      ],
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetMaxStam",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMaxStam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetMaxStamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetMaxWeight",
@@ -4449,10 +4779,15 @@
     {
       "name": "UO.GetNotoriety",
       "overloads": 4,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetNotoriety/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetNotoriety/"
+      ],
+      "finding": "Returns Integer NotorietyFlag for the selected mobile; unknown/destroyed mobile returns 0. Zero can also be a valid direction/status; not a Boolean. Run bit is excluded from direction.",
+      "tests": "CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; concrete bridge review"
     },
     {
       "name": "UO.GetParalisa",
@@ -4557,8 +4892,14 @@
     {
       "name": "UO.GetPoisoned",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "corrected",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsPoisoned/",
+        "https://stealth.od.ua/api/Poisoned/"
+      ],
+      "finding": "Integer 1/0 reads protocol-dependent IsPoisoned. Fixed destroyed-mobile lookup. Legacy bit 0x04 versus the separate SA poison field is retained; strength/duration are not returned.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.GetPoisonResist",
@@ -4728,48 +5069,80 @@
     {
       "name": "UO.GetSkillCap",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillCap/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillCap/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.GetSkillCurrentValue",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillCurrentValue/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillCurrentValue/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.GetSkillLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.GetSkillValue",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSkillValue/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSkillValue/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.GetStam",
       "overloads": 2,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. The zero-argument form selects self; explicit serial/registered-name forms are supported. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetStamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.GetStaticArt",
@@ -4828,10 +5201,15 @@
     {
       "name": "UO.GetStatLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStatLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStatLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.GetStatus",
@@ -4908,8 +5286,8 @@
       "sources": [
         "https://stealth.od.ua/api/GetTitle/"
       ],
-      "finding": "String from Mobile.Title; no title stored for Items. Empty title is valid and does not establish object absence.",
-      "tests": "YokoInjectionCompatibilityTests"
+      "finding": "String from Mobile.Title; no title stored for Items. Empty title is valid and does not establish object absence. Destroyed mobiles are now rejected before their dictionary entries are removed; GetAltName shares GetTitle.",
+      "tests": "YokoInjectionCompatibilityTests; CharacterQueries_TextRejectsDestroyedMobile"
     },
     {
       "name": "UO.GetTooltip",
@@ -5261,11 +5639,17 @@
     },
     {
       "name": "UO.Hidden",
-      "overloads": 2,
-      "status": "pending",
+      "overloads": 3,
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/Hidden/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsHidden/",
+        "https://stealth.od.ua/api/Hidden/"
+      ],
+      "finding": "Integer 1/0 reads IsHidden. Fixed missing numeric overload of UO.Hidden and rejection of destroyed mobiles. Does not hide/reveal an object or test line of sight.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.Hide",
@@ -5289,8 +5673,14 @@
     {
       "name": "UO.HP",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.HTTP_Body",
@@ -5470,8 +5860,13 @@
     {
       "name": "UO.IsAlive",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/"
+      ],
+      "finding": "Project predicate: positive existing serial and no dead state. Existing items also return 1. Missing/destroyed objects return 0. Exists and the state read are separate snapshots.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.IsContainer",
@@ -5489,10 +5884,16 @@
     {
       "name": "UO.IsDead",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsDead/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsDead/",
+        "https://stealth.od.ua/api/Dead/"
+      ],
+      "finding": "Integer 1/0 reflects Mobile.IsDead, not HP==0; absent/destroyed mobile returns 0. Both no-argument self and explicit object forms are project extensions of the separate Stealth names.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.IsFemale",
@@ -5510,8 +5911,11 @@
     {
       "name": "UO.IsFlying",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [],
+      "finding": "Project state family reads Mobile.IsFlying: requires protocol >=7.0.0.0 and bit 0x04. Not derived from Z. Destroyed/missing mobiles return 0. Kept separate from the modern poison field.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.IsFrozen",
@@ -5554,10 +5958,16 @@
     {
       "name": "UO.IsHidden",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsHidden/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsHidden/",
+        "https://stealth.od.ua/api/Hidden/"
+      ],
+      "finding": "Integer 1/0 reads IsHidden. Fixed missing numeric overload of UO.Hidden and rejection of destroyed mobiles. Does not hide/reveal an object or test line of sight.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.IsHouse",
@@ -5658,10 +6068,16 @@
     {
       "name": "UO.IsPoisoned",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/IsPoisoned/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsPoisoned/",
+        "https://stealth.od.ua/api/Poisoned/"
+      ],
+      "finding": "Integer 1/0 reads protocol-dependent IsPoisoned. Fixed destroyed-mobile lookup. Legacy bit 0x04 versus the separate SA poison field is retained; strength/duration are not returned.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.IsRunning",
@@ -5928,10 +6344,16 @@
     {
       "name": "UO.Life",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Life/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetHP/",
+        "https://stealth.od.ua/api/Life/"
+      ],
+      "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.Light",
@@ -6100,10 +6522,16 @@
     {
       "name": "UO.Mana",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Mana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMana/",
+        "https://stealth.od.ua/api/Mana/"
+      ],
+      "finding": "Integer value of Mana, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.MassMove",
@@ -6120,38 +6548,68 @@
     {
       "name": "UO.MaxHP",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.MaxLife",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxLife/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxHP/",
+        "https://stealth.od.ua/api/MaxLife/"
+      ],
+      "finding": "Integer value of HitsMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.MaxMana",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxMana/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxMana/",
+        "https://stealth.od.ua/api/MaxMana/"
+      ],
+      "finding": "Integer value of ManaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.MaxStam",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/MaxStam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.MaxStamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetMaxStam/",
+        "https://stealth.od.ua/api/MaxStam/"
+      ],
+      "finding": "Integer value of StaminaMax, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.MaxWeight",
@@ -6625,10 +7083,16 @@
     {
       "name": "UO.Poisoned",
       "overloads": 2,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/Poisoned/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsPoisoned/",
+        "https://stealth.od.ua/api/Poisoned/"
+      ],
+      "finding": "Integer 1/0 reads protocol-dependent IsPoisoned. Fixed destroyed-mobile lookup. Legacy bit 0x04 versus the separate SA poison field is retained; strength/duration are not returned.",
+      "tests": "YokoCharacterQueryTests.CharacterQueries_StateAliasesSelectSelfOrExplicitObject; CharacterQueries_RejectDestroyedMobileBeforeDictionaryRemoval; CharacterQueries_FlightUsesModernFlagAndRejectsDestroyedMobile; static registration and bridge review"
     },
     {
       "name": "UO.PoisonResist",
@@ -7218,26 +7682,41 @@
     {
       "name": "UO.SetSkillLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/SetSkillLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetSkillLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.SetStatLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/SetStatLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetStatLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.SetStatState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/SetStatState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetStatLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.SetWalkMountTimer",
@@ -7308,10 +7787,15 @@
     {
       "name": "UO.SkillLockState",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/SkillLockState/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetSkillLockState/"
+      ],
+      "finding": "Matches base/effective/cap point meanings and 0/1/2 lock codes from the primary reference. Project supports both client-data names and strict decimal zero-based indices in skill selectors. Fixed-point tenths convert directly to Double; numeric index N cannot select N-1 or fall back to a name. Unknown skill reads value 0 or lock -1, including absent player. Stat index 0/1/2 means STR/DEX/INT; invalid stat reads -1, absent-player valid stat defaults to 0. Queries send no packets. Setters return Unit, send one packet and update the local lock; no server acknowledgement is inferred. Invalid indices/modes and absent player are ignored. Unlike the reference journal diagnostic for unknown skill names, this project silently ignores that case. Metadata uses Decimal for point getters and Integer for mode getters; SkillVal/BaseVal legacy scale is separate.",
+      "tests": "YokoSkillQueryTests: 23 cases, 9 fixed-point boundaries with direct equality, invalid numeric/name selectors, three modes, exact skill/stat packets, all four setter aliases, absent player, and compiled result metadata. Baseline red defects retained in release-52013-skills-before.log."
     },
     {
       "name": "UO.SkillVal",
@@ -7346,16 +7830,28 @@
     {
       "name": "UO.Stam",
       "overloads": 1,
-      "status": "pending",
+      "status": "project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Stam/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.Stamina",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/GetStam/",
+        "https://stealth.od.ua/api/Stam/"
+      ],
+      "finding": "Integer value of Stamina, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without network traffic. Unknown/destroyed mobile returns 0; the server may not provide other mobiles’ values.",
+      "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
     },
     {
       "name": "UO.StartScript",

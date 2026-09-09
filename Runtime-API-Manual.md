@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 582.
+Карточек: 596.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -153,6 +153,10 @@
 - [GetRun](API-GetRun)
 - [GetSerial](API-GetSerial)
 - [GetSex](API-GetSex)
+- [GetSkillCap](API-GetSkillCap)
+- [GetSkillCurrentValue](API-GetSkillCurrentValue)
+- [GetSkillLockState](API-GetSkillLockState)
+- [GetSkillValue](API-GetSkillValue)
 - [GetStam](API-GetStam)
 - [GetStamina](API-GetStamina)
 - [GetStaticTileAt](API-GetStaticTileAt)
@@ -160,6 +164,7 @@
 - [GetStaticTiles](API-GetStaticTiles)
 - [GetStaticTilesArray](API-GetStaticTilesArray)
 - [GetStaticTilesArrayEx](API-GetStaticTilesArrayEx)
+- [GetStatLockState](API-GetStatLockState)
 - [GetStr](API-GetStr)
 - [GetStrength](API-GetStrength)
 - [GetSurfaceZ](API-GetSurfaceZ)
@@ -408,6 +413,10 @@
 - [UO.GetRun](API-UO-GetRun)
 - [UO.GetSerial](API-UO-GetSerial)
 - [UO.GetSex](API-UO-GetSex)
+- [UO.GetSkillCap](API-UO-GetSkillCap)
+- [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue)
+- [UO.GetSkillLockState](API-UO-GetSkillLockState)
+- [UO.GetSkillValue](API-UO-GetSkillValue)
 - [UO.GetStam](API-UO-GetStam)
 - [UO.GetStamina](API-UO-GetStamina)
 - [UO.GetStaticTileAt](API-UO-GetStaticTileAt)
@@ -415,6 +424,7 @@
 - [UO.GetStaticTiles](API-UO-GetStaticTiles)
 - [UO.GetStaticTilesArray](API-UO-GetStaticTilesArray)
 - [UO.GetStaticTilesArrayEx](API-UO-GetStaticTilesArrayEx)
+- [UO.GetStatLockState](API-UO-GetStatLockState)
 - [UO.GetStr](API-UO-GetStr)
 - [UO.GetStrength](API-UO-GetStrength)
 - [UO.GetSurfaceZ](API-UO-GetSurfaceZ)
@@ -557,7 +567,11 @@
 - [UO.SetBadObject](API-UO-SetBadObject)
 - [UO.SetCatchBag](API-UO-SetCatchBag)
 - [UO.SetJournalLine](API-UO-SetJournalLine)
+- [UO.SetSkillLockState](API-UO-SetSkillLockState)
+- [UO.SetStatLockState](API-UO-SetStatLockState)
+- [UO.SetStatState](API-UO-SetStatState)
 - [UO.Sex](API-UO-Sex)
+- [UO.SkillLockState](API-UO-SkillLockState)
 - [UO.Stam](API-UO-Stam)
 - [UO.Stamina](API-UO-Stamina)
 - [UO.Step](API-UO-Step)
