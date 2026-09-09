@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 282,
-  "pending": 757,
+  "reviewed": 328,
+  "pending": 711,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -31,10 +31,16 @@
     {
       "name": "Armor",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Armor/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "ArrayContains",
@@ -126,10 +132,16 @@
     {
       "name": "ColdResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/ColdResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "Connected",
@@ -223,10 +235,16 @@
     {
       "name": "EnergyResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/EnergyResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "Exp",
@@ -248,10 +266,16 @@
     {
       "name": "FireResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/FireResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "Fix",
@@ -345,8 +369,14 @@
     {
       "name": "GetArmor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetArrayLength",
@@ -437,8 +467,14 @@
     {
       "name": "GetColdResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetColor",
@@ -545,8 +581,14 @@
     {
       "name": "GetEnergyResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetEquipment",
@@ -567,8 +609,14 @@
     {
       "name": "GetFireResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetFlags",
@@ -1313,8 +1361,14 @@
     {
       "name": "GetPhysicalResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetPing",
@@ -1345,8 +1399,14 @@
     {
       "name": "GetPoisonResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetPrice",
@@ -1387,38 +1447,78 @@
     {
       "name": "GetResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://stealth.od.ua/api/FireResist/",
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Project selector extension over the same signed own-status fields. Exactly one required resistance argument. Numeric0..4 select physical/fire/cold/poison/energy. Strings physical/phys/armor/fire/cold/poison/energy are trimmed/case-insensitive; numeric strings and AddObject aliases are not resolved and return0. Decimal truncates towardzero; Array/Unit convert0; Boolean1/0 maps fire/physical. Unknown selector gives Integer0 without field read. Missing/destroyed Player also0. No atomic five-field snapshot, status request, target or side effect. Ten translations document all branches and limitations; helper intentionally checks player/minimum but is not a general selector validator.",
+      "tests": "YokoResistanceTests24 selector cases cover all names/indices, signed extrema, zero, invalid/numeric strings, object aliases, Decimal, TRUE/FALSE, Array/Unit and destroyed Player with no packets. Complete selector helpers are extracted from22root/locale cards within506total, run against all5fields and unknown selector, 4thresholds and destroyedPlayer. Total25 resistance tests passed."
     },
     {
       "name": "GetResistCold",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetResistEnergy",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetResistFire",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetResistPhysical",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetResistPoison",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "GetRun",
@@ -2336,8 +2436,14 @@
     {
       "name": "PhysicalResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "Poisoned",
@@ -2356,10 +2462,16 @@
     {
       "name": "PoisonResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PoisonResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "Race",
@@ -2384,32 +2496,62 @@
     {
       "name": "ResistCold",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "ResistEnergy",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "ResistFire",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "ResistPhysical",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "ResistPoison",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "RGB",
@@ -2765,10 +2907,16 @@
     {
       "name": "UO.Armor",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Armor/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.Attack",
@@ -3306,10 +3454,16 @@
     {
       "name": "UO.ColdResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/ColdResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.ColorPrint",
@@ -3658,10 +3812,16 @@
     {
       "name": "UO.EnergyResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/EnergyResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.Equip",
@@ -3927,10 +4087,16 @@
     {
       "name": "UO.FireResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/FireResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.FixTalk",
@@ -4074,8 +4240,14 @@
     {
       "name": "UO.GetArmor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetArrayLength",
@@ -4162,8 +4334,14 @@
     {
       "name": "UO.GetColdResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetColor",
@@ -4270,8 +4448,14 @@
     {
       "name": "UO.GetEnergyResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetEquipment",
@@ -4292,8 +4476,14 @@
     {
       "name": "UO.GetFireResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetFlags",
@@ -5038,8 +5228,14 @@
     {
       "name": "UO.GetPhysicalResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetPing",
@@ -5070,8 +5266,14 @@
     {
       "name": "UO.GetPoisonResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetPrice",
@@ -5112,38 +5314,78 @@
     {
       "name": "UO.GetResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://stealth.od.ua/api/FireResist/",
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Project selector extension over the same signed own-status fields. Exactly one required resistance argument. Numeric0..4 select physical/fire/cold/poison/energy. Strings physical/phys/armor/fire/cold/poison/energy are trimmed/case-insensitive; numeric strings and AddObject aliases are not resolved and return0. Decimal truncates towardzero; Array/Unit convert0; Boolean1/0 maps fire/physical. Unknown selector gives Integer0 without field read. Missing/destroyed Player also0. No atomic five-field snapshot, status request, target or side effect. Ten translations document all branches and limitations; helper intentionally checks player/minimum but is not a general selector validator.",
+      "tests": "YokoResistanceTests24 selector cases cover all names/indices, signed extrema, zero, invalid/numeric strings, object aliases, Decimal, TRUE/FALSE, Array/Unit and destroyed Player with no packets. Complete selector helpers are extracted from22root/locale cards within506total, run against all5fields and unknown selector, 4thresholds and destroyedPlayer. Total25 resistance tests passed."
     },
     {
       "name": "UO.GetResistCold",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetResistEnergy",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetResistFire",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetResistPhysical",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetResistPoison",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.GetRun",
@@ -6478,9 +6720,10 @@
       ],
       "sources": [
         "https://stealth.od.ua/api/LastStatus/",
-        "https://forums.polserver.com/viewtopic.php?t=5153"
+        "https://forums.polserver.com/viewtopic.php?t=5153",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior. CharacterStatus now validates the complete required fixed body before any partial mutation: own status needs63bytes plus type-dependent4/18/3 fields; compact40 and other-mobile41 remain supported. Six truncation failures reproduced and fixed;15 status boundary tests and55 related regressions passed. Type6 optional trailer compatibility remains unchanged.",
       "tests": "YokoLastStatusTests: 13 passing cases covering requests, received packet, shared runtimes, truncated basic payloads, unknown/destroyed entity, high-bit serial, movement/removal snapshots, next response and Clear. Snapshot baseline failed 2/13 before fix."
     },
     {
@@ -6490,9 +6733,10 @@
       "candidateSources": [],
       "sources": [
         "https://stealth.od.ua/api/LastStatus/",
-        "https://forums.polserver.com/viewtopic.php?t=5153"
+        "https://forums.polserver.com/viewtopic.php?t=5153",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior. CharacterStatus now validates the complete required fixed body before any partial mutation: own status needs63bytes plus type-dependent4/18/3 fields; compact40 and other-mobile41 remain supported. Six truncation failures reproduced and fixed;15 status boundary tests and55 related regressions passed. Type6 optional trailer compatibility remains unchanged.",
       "tests": "YokoLastStatusTests: 13 passing cases covering requests, received packet, shared runtimes, truncated basic payloads, unknown/destroyed entity, high-bit serial, movement/removal snapshots, next response and Clear. Snapshot baseline failed 2/13 before fix."
     },
     {
@@ -6502,9 +6746,10 @@
       "candidateSources": [],
       "sources": [
         "https://stealth.od.ua/api/LastStatus/",
-        "https://forums.polserver.com/viewtopic.php?t=5153"
+        "https://forums.polserver.com/viewtopic.php?t=5153",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
       ],
-      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior.",
+      "finding": "LastStatus is the serial of an accepted 0x11 status subject, not the most recent outbound request. Shared World state resets on Clear. Unknown/destroyed subjects and truncated basic payloads do not replace it. X/Y retain Entity coordinates at packet reception; no live lookup after movement/removal. These may be container coordinates for items. Compared the primary Stealth serial contract and the original Yoko release announcement describing retained lasttarget/laststatus coordinates. The exact BASIC adaptation, serial bit preservation, zero conventions, self/ClientMarkChar behavior and lack of atomic multi-call snapshot are documented separately. All forms return Integer and take zero parameters. Ten locales include three scripts and complete helpers with internal source references. Optional snapshot bridge interfaces preserve older external-bridge behavior. CharacterStatus now validates the complete required fixed body before any partial mutation: own status needs63bytes plus type-dependent4/18/3 fields; compact40 and other-mobile41 remain supported. Six truncation failures reproduced and fixed;15 status boundary tests and55 related regressions passed. Type6 optional trailer compatibility remains unchanged.",
       "tests": "YokoLastStatusTests: 13 passing cases covering requests, received packet, shared runtimes, truncated basic payloads, unknown/destroyed entity, high-bit serial, movement/removal snapshots, next response and Clear. Snapshot baseline failed 2/13 before fix."
     },
     {
@@ -7287,8 +7532,14 @@
     {
       "name": "UO.PhysicalResist",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.Picking",
@@ -7333,10 +7584,16 @@
     {
       "name": "UO.PoisonResist",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/PoisonResist/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.PredictedDirection",
@@ -7581,32 +7838,62 @@
     {
       "name": "UO.ResistCold",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/ColdResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. ColdResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.ResistEnergy",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/EnergyResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. EnergyResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.ResistFire",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/FireResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. FireResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.ResistPhysical",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/Armor/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PhysicalResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.ResistPoison",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://stealth.od.ua/api/PoisonResist/",
+        "https://raw.githubusercontent.com/ServUO/ServUO/pub57/Server/Network/Packets.cs"
+      ],
+      "finding": "Compared primary Stealth resistance/status meaning with ServUO MobileStatus encoding and the actual CharacterStatus/PlayerMobile fields. PoisonResistance is signed Int16 widened to BASIC Integer; negative values are preserved, never clamped or converted to unsigned. Own live Player only, missing/destroyed Player zero, no network/status request or equipment calculation. Physical is server armor/status, not a locally computed damage percentage. Elemental fields are populated by status type>=4; there is no independent server-era gate. Older/compact packets retain previous elemental cache, new Player starts zero. Stealth elemental Word/era wording is not imposed on this signed client implementation. Get*/Resist* and bare/UO aliases have verified no-argument function/intrinsic forms. Ten translations describe returns, field availability, complete ResistanceAtLeast helper, three full examples and native reading stages.",
+      "tests": "YokoOwnStatusLifetimeTests cover every field alias and intrinsic, live negative values, missing/destroyed Player and no packets. YokoStatusPacketBoundaryTests: six baseline truncation failures reproduced; fixed body validation now preserves all prior fields/LastStatus, with compact/types1..6 compatibility and other-mobile forms (15 cases); related status suite55 passed. YokoResistanceTests:24 selector cases and506root/locale helper cards with4928 live/destroyed outcomes passed (25 tests total). Full example Main/gameplay is not executed."
     },
     {
       "name": "UO.Salute",
