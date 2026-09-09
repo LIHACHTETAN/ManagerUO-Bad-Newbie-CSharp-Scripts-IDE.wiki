@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 237,
-  "pending": 802,
+  "reviewed": 238,
+  "pending": 801,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -6141,10 +6141,15 @@
     {
       "name": "UO.IsWorldCellPassable",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/IsWorldCellPassable/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/IsWorldCellPassable/"
+      ],
+      "finding": "BASIC uses seven input arguments and returns [Integer passability,Integer destinationZ], adapting the Pascal Boolean/var output rather than mutating argument six. Only element zero is logical. Reads local loaded collision data, sends no packets and starts no route. Coordinates must be unsigned-word values inside current map dimensions, Z signed-byte, destination adjacent or identical. Invalid/destroyed/missing data returns [0,CurrZ]; valid identity returns [1,CurrZ] without collision. A far target is not a path query. World-step validation now precedes identity, subtraction and collision. Metadata is Array; GetNextStepZ separately remains Integer height. All seven internal function references and complete scalar helper are documented on ten locales.",
+      "tests": "YokoWorldStepQueryTests: 19 cases (initial valid-fixture baseline 10 failures/2 passes), including invalid identity, missing dimensions, true map bounds, distant destination, other facet, destroyed player and result metadata. MobileVisibilityProbe: 481 real-map/path checks including all eight open directions, raised wall, valid identity and unchanged movement state; 17 visibility checks and worker queries passed."
     },
     {
       "name": "UO.IsYellowHits",

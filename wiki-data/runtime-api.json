@@ -2386,7 +2386,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.NativeSubrutineDefinition.Call",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetNextStepZ\"]",
@@ -19813,7 +19813,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetNextStepZ\"]",
@@ -23932,7 +23932,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"IsWorldCellPassable\"]",

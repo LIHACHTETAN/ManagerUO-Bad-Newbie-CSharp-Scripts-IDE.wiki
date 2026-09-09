@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 596.
+Карточек: 597.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -487,6 +487,7 @@
 - [UO.IsTrade](API-UO-IsTrade)
 - [UO.IsWaitTargetActive](API-UO-IsWaitTargetActive)
 - [UO.IsWarMode](API-UO-IsWarMode)
+- [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable)
 - [UO.IsYellowHits](API-UO-IsYellowHits)
 - [UO.Journal](API-UO-Journal)
 - [UO.JournalColor](API-UO-JournalColor)
