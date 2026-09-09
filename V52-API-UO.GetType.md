@@ -1,0 +1,78 @@
+# UO.GetType
+
+ClassicUO 52.0.13 • Runtime API
+
+<!-- yoko-manual: 1 -->
+
+Читает числовой graphic предмета или body персонажа.
+
+## Точный синтаксис
+
+```text
+UO.GetType(ObjID:Any) -> Any
+```
+
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
+
+## Параметры
+
+- `ObjID` — Serial конкретного объекта либо разрешаемый алиас, например "self", "backpack", "lasttarget" или имя, сохранённое AddObject. Graphic/type сюда не передаётся. В форме без аргументов используется self.
+
+## Возвращает
+
+Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота. Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…"; строковую форму даёт GetGraphic.
+
+## Поведение
+
+- Команда читает локальные данные клиента. Она не посылает target и не меняет объект на сервере.
+- Число 0 может быть допустимым значением данных. Отсутствие объекта проверяйте Exists(serial), а не только значением его свойства.
+
+## Примеры
+
+### Пример 1. Сравнить числовой type с константой
+
+```vb
+SUB Main()
+    VAR graphic = UO.GetType('lastobject')
+    IF graphic = 0x0EED THEN
+        UO.Print('Gold graphic')
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- ObjID="lastobject" — алиас конкретного объекта.
+- 0x0EED является числом graphic; сравнение не ищет объект с таким serial.
+
+### Пример 2. Получить type собственного рюкзака
+
+```vb
+SUB Main()
+    VAR graphic = UO.GetType('backpack')
+    UO.Print('Backpack type: ' + CStr(graphic))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- ObjID="backpack" — текущий рюкзак.
+- CStr форматирует возвращённое число для вывода.
+
+### Пример 3. Проверить существование объекта до чтения type
+
+```vb
+SUB Main()
+    VAR item = UO.FindType(0x0EED, -1, 'backpack')
+    IF item <> '' THEN
+        IF UO.Exists(item) THEN
+            UO.Print('Type: ' + CStr(UO.GetType(item)))
+        END IF
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Пустая строка FindType проверяется до Exists.
+- Exists возвращает логическое 1/0; GetType возвращает номер graphic.
