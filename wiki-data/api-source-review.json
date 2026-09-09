@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 131,
-  "pending": 908,
+  "reviewed": 147,
+  "pending": 892,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -856,18 +856,30 @@
     {
       "name": "GetLandTilesArray",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetLandTilesArray/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetLandTilesArray/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Land rows are [graphic,X,Y,Z].",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetLandTilesArray"
     },
     {
       "name": "GetLandTilesArrayEx",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetLandTilesArrayEx/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetLandTilesArrayEx/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Land rows are [graphic,X,Y,Z].",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetLandTilesArrayEx"
     },
     {
       "name": "GetLastMenuItems",
@@ -888,10 +900,16 @@
     {
       "name": "GetLayerCount",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetLayerCount/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetLayerCount/"
+      ],
+      "finding": "Returns GetStaticTiles.Length / 3: record count, not an equipment layer, highest Z, or count of unique heights. The established Yoko bridge includes Static, Multi and Item records, wider than file-only statics; documented explicitly rather than silently removing existing results.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetLayerCount"
     },
     {
       "name": "GetLife",
@@ -928,10 +946,16 @@
     {
       "name": "GetMapCell",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMapCell/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMapCell/"
+      ],
+      "finding": "Returns an Array [land graphic, base Z, low 32 tile flags], preserving existing first two positions. This project adds flags to the Stealth Tile/Z record. Empty Array for unavailable or other-facet cells. Map chunk axes are now checked separately before indexing so out-of-map Y cannot alias a neighboring column.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetMapCell"
     },
     {
       "name": "GetMaxHP",
@@ -1042,10 +1066,16 @@
     {
       "name": "GetNextStepZ",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetNextStepZ/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetNextStepZ/"
+      ],
+      "finding": "Returns the Z component of CheckWorldStep, not its passability flag. Corrected offline and other-facet calls to return 0 before collision lookup. A candidate Z is not proof of passability; IsWorldCellPassable returns both fields. Use adjacent destination coordinates when checking a concrete step.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetNextStepZ"
     },
     {
       "name": "GetNotoriety",
@@ -1386,18 +1416,30 @@
     {
       "name": "GetStaticTilesArray",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStaticTilesArray/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStaticTilesArray/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Rows are [graphic,X,Y,Z,hue]. The established bridge includes Static/Multi/Item at loaded cells, a documented extension over file-only statics.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetStaticTilesArray"
     },
     {
       "name": "GetStaticTilesArrayEx",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStaticTilesArrayEx/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStaticTilesArrayEx/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Rows are [graphic,X,Y,Z,hue]. The established bridge includes Static/Multi/Item at loaded cells, a documented extension over file-only statics.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetStaticTilesArrayEx"
     },
     {
       "name": "GetStatLockState",
@@ -1430,10 +1472,16 @@
     {
       "name": "GetSurfaceZ",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSurfaceZ/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSurfaceZ/"
+      ],
+      "finding": "Reads Land.AverageZ from the currently loaded facet, not a static floor or equipment layer. Integer 0 is both a valid height and the missing-data result. Compared against the official average-land-surface contract and concrete bridge.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells",
+      "forwardedTo": "UO.GetSurfaceZ"
     },
     {
       "name": "GetTileFlags",
@@ -4183,18 +4231,28 @@
     {
       "name": "UO.GetLandTilesArray",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetLandTilesArray/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetLandTilesArray/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Land rows are [graphic,X,Y,Z].",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetLandTilesArrayEx",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetLandTilesArrayEx/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetLandTilesArrayEx/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Land rows are [graphic,X,Y,Z].",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetLastMenuItems",
@@ -4215,10 +4273,15 @@
     {
       "name": "UO.GetLayerCount",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetLayerCount/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetLayerCount/"
+      ],
+      "finding": "Returns GetStaticTiles.Length / 3: record count, not an equipment layer, highest Z, or count of unique heights. The established Yoko bridge includes Static, Multi and Item records, wider than file-only statics; documented explicitly rather than silently removing existing results.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetLife",
@@ -4254,10 +4317,15 @@
     {
       "name": "UO.GetMapCell",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetMapCell/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetMapCell/"
+      ],
+      "finding": "Returns an Array [land graphic, base Z, low 32 tile flags], preserving existing first two positions. This project adds flags to the Stealth Tile/Z record. Empty Array for unavailable or other-facet cells. Map chunk axes are now checked separately before indexing so out-of-map Y cannot alias a neighboring column.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetMaxHP",
@@ -4368,10 +4436,15 @@
     {
       "name": "UO.GetNextStepZ",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetNextStepZ/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetNextStepZ/"
+      ],
+      "finding": "Returns the Z component of CheckWorldStep, not its passability flag. Corrected offline and other-facet calls to return 0 before collision lookup. A candidate Z is not proof of passability; IsWorldCellPassable returns both fields. Use adjacent destination coordinates when checking a concrete step.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetNotoriety",
@@ -4729,18 +4802,28 @@
     {
       "name": "UO.GetStaticTilesArray",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStaticTilesArray/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStaticTilesArray/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Rows are [graphic,X,Y,Z,hue]. The established bridge includes Static/Multi/Item at loaded cells, a documented extension over file-only statics.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetStaticTilesArrayEx",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/GetStaticTilesArrayEx/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetStaticTilesArrayEx/"
+      ],
+      "finding": "Six-argument Yoko form returns a dynamic Array of records, not the Pascal legacy count plus output argument. Inclusive reversed corners are normalized. Corrected int overflow in area validation, bounded coordinates/map and sliced scans (32 cells, soft approximately 1 ms); cancellation is checked and a facet change discards partial results. Exact type matching; Ex accepts arrays/scalars and empty arrays match all, repeated types do not duplicate records. Rows are [graphic,X,Y,Z,hue]. The established bridge includes Static/Multi/Item at loaded cells, a documented extension over file-only statics.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetStatLockState",
@@ -4773,10 +4856,15 @@
     {
       "name": "UO.GetSurfaceZ",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/GetSurfaceZ/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/GetSurfaceZ/"
+      ],
+      "finding": "Reads Land.AverageZ from the currently loaded facet, not a static floor or equipment layer. Integer 0 is both a valid height and the missing-data result. Compared against the official average-land-surface contract and concrete bridge.",
+      "tests": "TileSearchTests (22 cases); initialized-client map bounds plus 468 path checks; 30 real worker path queries and 10 tile scans of 1024 cells"
     },
     {
       "name": "UO.GetTileFlags",

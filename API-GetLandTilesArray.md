@@ -1,85 +1,176 @@
 # GetLandTilesArray
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Yoko BASIC](Runtime-API-42-Yoko-BASIC)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Ищет тайлы земли по graphic/type в прямоугольнике.
+
+## Точный синтаксис
 
 ```text
 GetLandTilesArray(Xmin:Any, Ymin:Any, Xmax:Any, Ymax:Any, WorldNum:Any, TileType:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
-Связанное полное имя: [UO.GetLandTilesArray](API-UO-GetLandTilesArray). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Xmin` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Ymin` | World/client coordinate as Integer; Behavior identifies whether the coordinate is a world tile or client-space position. |
-| `Xmax` | World/client coordinate as Integer; Behavior identifies whether the coordinate is a world tile or client-space position. |
-| `Ymax` | World/client coordinate as Integer; Behavior identifies whether the coordinate is a world tile or client-space position. |
-| `WorldNum` | Map/facet identifier. Tile/static APIs are limited to the currently loaded ClassicUO map unless stated otherwise. |
-| `TileType` | Item/mobile/tile type (graphic/body ID). -1/0xFFFF may mean wildcard only for commands that document it. |
+- `Xmin` — Мировые координаты двух углов, включительно; 0..65535. Переставленные углы нормализуются. Область не более 1 000 000 клеток; недопустимые границы вызывают ошибку скрипта до чтения карты.
+- `Ymin` — Мировые координаты двух углов, включительно; 0..65535. Переставленные углы нормализуются. Область не более 1 000 000 клеток; недопустимые границы вызывают ошибку скрипта до чтения карты.
+- `Xmax` — Мировые координаты двух углов, включительно; 0..65535. Переставленные углы нормализуются. Область не более 1 000 000 клеток; недопустимые границы вызывают ошибку скрипта до чтения карты.
+- `Ymax` — Мировые координаты двух углов, включительно; 0..65535. Переставленные углы нормализуются. Область не более 1 000 000 клеток; недопустимые границы вызывают ошибку скрипта до чтения карты.
+- `WorldNum` — Карта/фасет 0..255; используйте UO.WorldNum(). Другая карта даёт пустой Array. Если карта меняется между порциями, частичный результат отбрасывается.
+- `TileType` — Один graphic/type тайла, обычно 0..65535; это не serial. 0 — точный graphic 0, -1 не означает любой type. Несовпадающий type даёт пустой результат.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array записей [graphic, X, Y, Z]; все поля Integer. graphic — type земли, Z — её основание. Нет совпадений: пустой Array. Количество — GetArrayLength(result), не сам результат. Индексы начинаются с 0. Это не Boolean, serial или Pascal record; седьмого выходного параметра нет.
+
+## Поведение
+
+- Читаются локальные данные. Поиск не меняет FindItem/FindCount и не выполняет движение, target или сетевую команду.
+- Порядок: X по возрастанию, внутри X — Y по возрастанию. Записи одной клетки сохраняют порядок bridge; это не сортировка по расстоянию или высоте.
+- Поиск обрабатывается порциями до 32 клеток с мягким бюджетом около 1 мс. Отмена проверяется между порциями. Сложная клетка или холодное чтение могут превысить бюджет. Большую область лучше делить; мир может меняться во время чтения.
+
+### Внутренние функции: от вызова до результата
+
+Реальные C#-этапы. Это пояснение реализации; вызываемые процедуры примеров полностью определены ниже.
+
+#### 1. ExecuteStealthCompatibility
+
+Принимает шесть аргументов. Обычная форма передаёт один type; Ex преобразует Array или скаляр в список type.
+
+Вызывает FindPortableTiles с флагом land/static; возвращает Array записей напрямую.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+
+#### 2. FindPortableTiles
+
+Проверяет координаты, карту и площадь в 64-битной арифметике. Нормализует углы и строит HashSet type.
+
+Сохраняет курсор X/Y, запрашивает ScanSlice через ExecutePathQuerySlice; между порциями Wait(0) проверяет отмену. Смена карты даёт пустой Array.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindPortableTiles`.
+
+#### 3. ScanSlice
+
+Обрабатывает до 32 клеток на игровом потоке, сохраняя положение курсора после каждой клетки.
+
+GetLandscapeTile даёт graphic/Z/flags, GetStaticTiles — тройки graphic/Z/hue. Выбирает совпадающие type и записывает поля результата. Возвращает управление между порциями.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ScanSlice`.
+
+#### 4. GetChunk2
+
+Принимает две координаты блока и флаг загрузки. Проверяет обе оси до линейного индекса.
+
+Возвращает Chunk или null; вне карты не подставляет соседний столбец. Переиспользует загруженные блоки, новые читает по необходимости.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Map/Map.cs`; функция `GetChunk2`.
+
+Читаются локальные данные. Поиск не меняет FindItem/FindCount и не выполняет движение, target или сетевую команду.
+
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Поиск рядом с персонажем
 
 ```vb
-VAR result = GetLandTilesArray(1, 2, 3, 4, 5, 6)
-UO.Print(CStr(result))
-```
+# Поиск рядом с персонажем
+#
+# Ищет тайлы земли по graphic/type в прямоугольнике.
+#
+# Array записей [graphic, X, Y, Z]; все поля Integer. graphic — type земли, Z — её основание.
+# Нет совпадений: пустой Array. Количество — GetArrayLength(result), не сам результат. Индексы
+# начинаются с 0. Это не Boolean, serial или Pascal record; седьмого выходного параметра нет.
 
-### 2. Явные аргументы и сохранение результата
+SUB Main()
+    # x/y — позиция self, map — текущая карта. Область 3×3 включает границы. В Ex передаются два
+    # type, в обычной форме один. Измените образцы под свои ресурсы; это graphic, не ID объекта.
 
-```vb
-VAR arg1 = 1 # Xmin
-VAR arg2 = 2 # Ymin
-VAR arg3 = 3 # Xmax
-VAR arg4 = 4 # Ymax
-VAR arg5 = 5 # WorldNum
-VAR arg6 = 6 # TileType
-VAR result = GetLandTilesArray(arg1, arg2, arg3, arg4, arg5, arg6)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Xmin
-    VAR arg2 = 2 # Ymin
-    VAR arg3 = 3 # Xmax
-    VAR arg4 = 4 # Ymax
-    VAR arg5 = 5 # WorldNum
-    VAR arg6 = 6 # TileType
-    VAR result = GetLandTilesArray(arg1, arg2, arg3, arg4, arg5, arg6)
-    UO.Print(CStr(result))
+    VAR x = UO.GetX()
+    VAR y = UO.GetY()
+    VAR map = UO.WorldNum()
+    VAR rows = UO.GetLandTilesArray(x, y, x + 2, y + 2, map, 0x0003)
+    UO.Print("Records: " + CStr(GetArrayLength(rows)))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
+- x/y — позиция self, map — текущая карта. Область 3×3 включает границы. В Ex передаются два type, в обычной форме один. Измените образцы под свои ресурсы; это graphic, не ID объекта.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Переставленные углы и вывод всех полей
 
-```csharp
-return FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, false);
+```vb
+# Переставленные углы и вывод всех полей
+#
+# Ищет тайлы земли по graphic/type в прямоугольнике.
+#
+# Array записей [graphic, X, Y, Z]; все поля Integer. graphic — type земли, Z — её основание.
+# Нет совпадений: пустой Array. Количество — GetArrayLength(result), не сам результат. Индексы
+# начинаются с 0. Это не Boolean, serial или Pascal record; седьмого выходного параметра нет.
+
+SUB Main()
+    # Область 2×2 передана от большего угла к меньшему. Алгоритм сам нормализует границы. row — одна
+    # запись; PrintTile объявлена целиком и только форматирует числа, ничего не перемещая. graphic —
+    # type, x/y — координаты, z — высота, hue — цвет. Для земли передан условный hue=0: в записи
+    # земли нет поля цвета.
+
+    VAR x = UO.GetX()
+    VAR y = UO.GetY()
+    VAR map = UO.WorldNum()
+    VAR rows = UO.GetLandTilesArray(x + 1, y + 1, x, y, map, 0x0003)
+    VAR i = 0
+    WHILE i < GetArrayLength(rows)
+        VAR row = rows[i]
+        PrintTile(row[0], row[1], row[2], row[3], 0)
+        i = i + 1
+    WEND
+END SUB
+
+SUB PrintTile(graphic, x, y, z, hue)
+    UO.Print("Type=" + CStr(graphic) + " X=" + CStr(x) + " Y=" + CStr(y))
+    UO.Print("Z=" + CStr(z) + " hue=" + CStr(hue))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Область 2×2 передана от большего угла к меньшему. Алгоритм сам нормализует границы. row — одна запись; PrintTile объявлена целиком и только форматирует числа, ничего не перемещая. graphic — type, x/y — координаты, z — высота, hue — цвет. Для земли передан условный hue=0: в записи земли нет поля цвета.
+
+### Пример 3. Повторный опрос с ограничением попыток
+
+```vb
+# Повторный опрос с ограничением попыток
+#
+# Ищет тайлы земли по graphic/type в прямоугольнике.
+#
+# Array записей [graphic, X, Y, Z]; все поля Integer. graphic — type земли, Z — её основание.
+# Нет совпадений: пустой Array. Количество — GetArrayLength(result), не сам результат. Индексы
+# начинаются с 0. Это не Boolean, serial или Pascal record; седьмого выходного параметра нет.
+
+SUB Main()
+    # Не более трёх поисков одной клетки; между попытками WAIT(250). Каждый вызов создаёт новый
+    # результат. Нулевая длина означает отсутствие совпадений сейчас, а не постоянное отсутствие
+    # объекта на сервере.
+
+    VAR x = UO.GetX()
+    VAR y = UO.GetY()
+    VAR map = UO.WorldNum()
+    VAR attempt = 0
+    WHILE attempt < 3
+        VAR rows = UO.GetLandTilesArray(x, y, x, y, map, 0x0003)
+        UO.Print("Records: " + CStr(GetArrayLength(rows)))
+        attempt = attempt + 1
+        WAIT(250)
+    WEND
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Не более трёх поисков одной клетки; между попытками WAIT(250). Каждый вызов создаёт новый результат. Нулевая длина означает отсутствие совпадений сейчас, а не постоянное отсутствие объекта на сервере.
