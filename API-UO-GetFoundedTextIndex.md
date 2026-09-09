@@ -1,64 +1,84 @@
 # UO.GetFoundedTextIndex
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сообщения клиента](Runtime-API-23-Client-Messages)
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает текущий индекс выбранной записи, если она ещё хранится в журнале.
+
+## Точный синтаксис
 
 ```text
 UO.GetFoundedTextIndex() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — текущий индекс от 0 (самая новая строка). -1 означает, что выбора нет либо выбранная запись уже удалена/вытеснена. Это не результат InJournal: из индекса не нужно вычитать 1.
+
+## Поведение
+
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Индекс пересчитывается по идентичности записи. Новые сообщения увеличивают его. Старый сохранённый индекс не является постоянным ID; для текста безопаснее GetFoundedText.
+- Первичный справочник: https://stealth.od.ua/api/LineIndex/ ; порядок индексов адаптирован к Yoko: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Индекс найденной записи
 
 ```vb
-VAR result = UO.GetFoundedTextIndex()
-UO.Print(CStr(result))
+SUB Main()
+    IF UO.InJournal('notice') > 0 THEN
+        VAR index = UO.GetFoundedTextIndex()
+        VAR text = UO.GetFoundedText()
+        UO.Print(STR(index) + ': ' + text)
+    END IF
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- Getter без аргументов читает выбор текущего скрипта. 0 — новая строка, -1 — нет строки в текущем буфере.
+- Текст берётся из сохранённой записи, чтобы новые сообщения не подменили его.
+
+### Пример 2. Проверить прямое чтение
 
 ```vb
-VAR result = UO.GetFoundedTextIndex()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    VAR text = UO.Journal(0)
+    IF UO.GetFoundedTextIndex() >= 0 THEN
+        UO.Print(text)
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- Journal(0) выбирает последнюю запись; проверка исключает пустой журнал.
+- Пустой text допускается у действующей записи.
+
+### Пример 3. Обновить индекс после ожидания
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = UO.GetFoundedTextIndex()
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    IF UO.InJournal('needle') > 0 THEN
+        VAR before = UO.GetFoundedTextIndex()
+        UO.Wait(100)
+        VAR after = UO.GetFoundedTextIndex()
+        UO.Print(STR(before) + ' -> ' + STR(after))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Ожидание 100 мс позволяет прийти новым сообщениям. after заново находит ту же запись.
+- after может увеличиться или стать -1 при удалении; GetFoundedText всё ещё содержит сохранённый текст.

@@ -1,12 +1,14 @@
 # UO.InJournal
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Searches the current Injection journal from newest toward older retained lines, respecting the journal cursor set by the runtime. By default substring matching is **case-sensitive**. On success the runtime stores the matched journal line and the zero-based matched alternative ID for `GetFoundedText*`, `FoundedParamId` and `Line*` accessors.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Ищет сообщение в локальном журнале и сохраняет найденную запись с её полями.
+
+## Точный синтаксис
 
 ```text
 UO.InJournal(Str:Any) -> Any
@@ -19,124 +21,114 @@ UO.InJournal(pattern:String) -> Integer
 UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `pattern` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `Str` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `maxLinesOrIgnoreCase` | optional `Integer`. `-1` means unlimited **case-insensitive** search. A value `>= 0` limits the number of examined lines and keeps matching case-sensitive. |
-| `serial` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `color` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
-| `startTime` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `endTime` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `newestOnly` | Логический флаг: 0 — выключено, 1 — включено. Значение при пропуске зависит от перегрузки. |
-| `caseSensitive` | Логический флаг: 0 — выключено, 1 — включено. Значение при пропуске зависит от перегрузки. |
+- `pattern` — Искомая подстрока или несколько альтернатив через |, например success|failed. Пробелы по краям каждой альтернативы удаляются, пустые альтернативы пропускаются. Это обычный текст, не регулярное выражение. Используйте непустой шаблон.
+- `Str` — Искомая подстрока или несколько альтернатив через |, например success|failed. Пробелы по краям каждой альтернативы удаляются, пустые альтернативы пропускаются. Это обычный текст, не регулярное выражение. Используйте непустой шаблон.
+- `maxLinesOrIgnoreCase` — Только форма из двух аргументов: -1 — весь доступный журнал без учёта регистра; 0 — не проверять ни одной строки; положительное число — проверить не более этого числа последних строк с учётом регистра. Другие отрицательные значения ограничиваются 0.
+- `serial` — Третий и последующие аргументы включают расширенную форму. Второй аргумент этой формы — числовой serial автора сообщения, не graphic/type. -1 отключает фильтр; 0 выбирает serial=0. Hex-строка с числом также преобразуется в число; имя алиаса объекта здесь не разрешается.
+- `color` — Третий аргумент расширенной формы — числовой UO hue; -1 или 0xFFFF отключают фильтр. 0 выбирает hue=0. Это не RGB.
+- `startTime` — Необязательная начальная метка Now(), Integer в миллисекундах. При заданном положительном endTime значение startTime=0 означает начало выполнения. Если обе метки отсутствуют/неположительные, фильтра времени нет.
+- `endTime` — Необязательная конечная метка Now(), Integer в миллисекундах. Отсутствует или 0 — текущее время. Порядок положительных границ несущественен. Будущая метка ограничивается текущим временем.
+- `newestOnly` — Необязательный Boolean, по умолчанию FALSE. TRUE прекращает поиск после первого совпадения; LineCount тогда 0 или 1. FALSE подсчитывает все подходящие строки, выбирая всё равно самую новую.
+- `caseSensitive` — Необязательный Boolean расширенной формы, по умолчанию FALSE. TRUE учитывает регистр. Форма только с pattern, напротив, всегда учитывает регистр.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1 — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). Внешний Stealth использует другой результат; в этом BASIC API сохранена семантика Yoko.
 
-Do not subtract one unless passing the result to legacy indexed journal getters: `InJournal` returns line number + 1, while `Journal(index)` uses a zero-based index. `-1` in the optional second parameter is the historical switch for ignore-case mode, not a line-count limit.
+## Поведение
+
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Поиск не ожидает нового текста. Пустой шаблон в текущем InJournal подходит любой строке, но не задаёт ID альтернативы; для проверки наличия строк используйте HighJournal/LowJournal.
+- Форма из двух аргументов задаёт лимит/регистр, а не serial. Для serial обязательно передать также color. Одноаргументный SetJournalLine может ограничить область поиска.
+- Первичные справочники: https://forum.yoko.com.ua/viewtopic.php?p=27633 ; https://stealth.od.ua/api/InJournal/ .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить сообщение с учётом регистра
 
 ```vb
-VAR result = UO.InJournal('example')
-UO.Print(CStr(result))
+SUB Main()
+    VAR found = UO.InJournal('You see')
+    IF found > 0 THEN
+        VAR text = UO.GetFoundedText()
+        UO.Print(text)
+    END IF
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 7 аргументов
+**Разбор параметров и выполнения:**
+
+- pattern=You see — подстрока, регистр важен. found=0 означает отсутствие.
+- Текст копируется из найденной записи; приход нового сообщения не заменяет его.
+
+### Пример 2. Несколько исходов без учёта регистра
 
 ```vb
-VAR arg1 = 'example' # pattern
-VAR arg2 = self # serial
-VAR arg3 = -1 # color
-VAR arg4 = 4 # startTime
-VAR arg5 = 5 # endTime
-VAR arg6 = 6 # newestOnly
-VAR arg7 = 7 # caseSensitive
-VAR result = UO.InJournal(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-UO.Print(CStr(result))
+SUB Main()
+    VAR found = UO.InJournal('success|failed', -1)
+    IF found > 0 THEN
+        VAR outcome = UO.GetFoundedTextID()
+        UO.Print('Alternative: ' + STR(outcome))
+    END IF
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+**Разбор параметров и выполнения:**
+
+- Второй аргумент -1 снимает лимит строк и отключает учёт регистра.
+- outcome=0 для success, 1 для failed; это номер альтернативы, не ID говорящего.
+
+### Пример 3. Проверить только двадцать последних строк
 
 ```vb
-VAR result = UO.InJournal('example', 2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR found = UO.InJournal('bank', 20)
+    VAR matches = UO.LineCount()
+    UO.Print('Matches: ' + STR(matches))
+END SUB
 ```
 
-### 4. Перегрузка: 3 аргументов
+**Разбор параметров и выполнения:**
+
+- 20 — максимум проверяемых строк, регистр важен. matches — количество подходящих строк в проверенной области.
+- found содержит позицию плюс 1, а не matches. Запись диагностического текста тоже может пополнить журнал.
+
+### Пример 4. Все расширенные параметры
 
 ```vb
-VAR result = UO.InJournal('example', self, -1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR started = Now()
+    UO.Wait(350)
+    VAR found = UO.InJournal('hello', 0x00001234, 0x0044, started, Now(), TRUE, FALSE)
+    IF found > 0 THEN
+        UO.Print(UO.GetFoundedText())
+    END IF
+END SUB
 ```
 
-### 5. Перегрузка: 4 аргументов
+**Разбор параметров и выполнения:**
+
+- serial=0x00001234 — пример автора, color=0x0044 — hue. Замените реальными значениями. started/endTime — миллисекундные метки.
+- TRUE останавливает поиск на первой строке; FALSE не учитывает регистр. Ожидание 350 мс отдельно, InJournal сам не ждёт.
+
+### Пример 5. Фильтр только по времени
 
 ```vb
-VAR result = UO.InJournal('example', self, -1, 4)
-UO.Print(CStr(result))
+SUB Main()
+    VAR started = Now()
+    UO.Wait(100)
+    VAR found = UO.InJournal('notice', -1, -1, started, Now())
+    IF found = 0 THEN
+        UO.Print('No matching message')
+    END IF
+END SUB
 ```
 
-### 6. Перегрузка: 5 аргументов
+**Разбор параметров и выполнения:**
 
-```vb
-VAR result = UO.InJournal('example', self, -1, 4, 5)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 6 аргументов
-
-```vb
-VAR result = UO.InJournal('example', self, -1, 4, 5, 6)
-UO.Print(CStr(result))
-```
-
-### 8. Условие по полученному числу
-
-```vb
-VAR arg1 = 'example' # pattern
-VAR result = UO.InJournal(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
-```
-
-### 9. Результат через собственную функцию
-
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'example' # pattern
-    VAR result = UO.InJournal(arg1)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_23`
-- `InjectionScript.Runtime.InjectionApiUO.InJournal`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(InJournal(Text(0)));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- serial=-1 и color=-1 отключают оба фильтра. Две метки ограничивают время.
+- newestOnly и caseSensitive опущены: FALSE и FALSE. Без совпадения возвращается 0.

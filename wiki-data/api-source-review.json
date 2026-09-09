@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 24,
-  "pending": 1015,
+  "reviewed": 68,
+  "pending": 971,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -513,38 +513,80 @@
     {
       "name": "GetFoundedText",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/Journal/"
+      ],
+      "finding": "String — текст выбранной записи; пустая строка без выбора. Пустой текст допустим у существующей записи. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetFoundedText"
     },
     {
       "name": "GetFoundedTextColor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTextColor/"
+      ],
+      "finding": "String — UO hue в формате 0x0044 (4 hex-цифры). Без выбора — 0x0000; hue=0 также допустим у сообщения. Это не RGB. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetFoundedTextColor"
     },
     {
       "name": "GetFoundedTextID",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/FoundedParamId/"
+      ],
+      "finding": "Zero-based matched nonempty trimmed pipe alternative; first matching alternative wins. Zero also means no recorded alternative; search success must be checked separately.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetFoundedTextID"
     },
     {
       "name": "GetFoundedTextIndex",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineIndex/"
+      ],
+      "finding": "Integer — текущий индекс от 0 (самая новая строка). -1 означает, что выбора нет либо выбранная запись уже удалена/вытеснена. Это не результат InJournal: из индекса не нужно вычитать 1. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetFoundedTextIndex"
     },
     {
       "name": "GetFoundedTextSerial",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineID/"
+      ],
+      "finding": "String — serial автора в формате 0x00001234 (8 hex-цифр). Без выбора — 0x00000000. Это не type предмета и не индекс журнала. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetFoundedTextSerial"
     },
     {
       "name": "GetFoundedTextTimer",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTime/"
+      ],
+      "finding": "Integer — момент записи в миллисекундах от начала runtime, совместимый с Now(). Записи до начала дают 0. Без выбора также 0; неверная календарная метка даёт -1. Это не прошедшее время и не десятые доли секунды UO.Timer(). Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetFoundedTextTimer"
     },
     {
       "name": "GetFoundItems",
@@ -701,20 +743,41 @@
     {
       "name": "GetJournal",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/Journal/"
+      ],
+      "finding": "String — текст строки, либо пустая строка при неверном индексе/пустом журнале. У существующей строки текст тоже может быть пустым: после чтения LineIndex >= 0 подтверждает, что запись была выбрана. Это не количество строк. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetJournal"
     },
     {
       "name": "GetJournalColor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTextColor/"
+      ],
+      "finding": "String — UO hue как 0x0044; при неверном индексе 0x0000. Это не RGB. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetJournalColor"
     },
     {
       "name": "GetJournalSerial",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineID/"
+      ],
+      "finding": "String — serial автора как 0x00001234; при неверном индексе 0x00000000. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line",
+      "forwardedTo": "UO.GetJournalSerial"
     },
     {
       "name": "GetLandscapeTile",
@@ -2575,10 +2638,15 @@
     {
       "name": "UO.ClearJournal",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/ClearJournal/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/ClearJournal/"
+      ],
+      "finding": "Unit; clears the shared Classic UO journal including System, search count and this runtime selection. Other runtimes retain immutable selections but their current index becomes -1.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.ClearJournalIgnore",
@@ -2599,10 +2667,15 @@
     {
       "name": "UO.ClearSystemJournal",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/ClearSystemJournal/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/ClearSystemJournal/"
+      ],
+      "finding": "Unit; removes entries whose Name is System, case-insensitively, from the shared buffer. Clears this runtime selection. No separate Stealth system pane.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.ClearUserStatics",
@@ -2879,8 +2952,14 @@
     {
       "name": "UO.DeleteJournal",
       "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/ClearJournal/"
+      ],
+      "finding": "Unit; no argument clears all shared entries, text argument removes matching substrings case-insensitively. Clears this runtime selection; not server data or log files.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.DeleteObject",
@@ -3377,10 +3456,15 @@
     {
       "name": "UO.FoundedParamId",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/FoundedParamId/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/FoundedParamId/"
+      ],
+      "finding": "Project alias of the zero-based matched pipe-alternative index, not speaker/type. Public page is ambiguous about parameter ID. Retain tested native Yoko pattern semantics and explicitly distinguish LineID/LineMsgType.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.Frozen",
@@ -3675,38 +3759,74 @@
     {
       "name": "UO.GetFoundedText",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/Journal/"
+      ],
+      "finding": "String — текст выбранной записи; пустая строка без выбора. Пустой текст допустим у существующей записи. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetFoundedTextColor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTextColor/"
+      ],
+      "finding": "String — UO hue в формате 0x0044 (4 hex-цифры). Без выбора — 0x0000; hue=0 также допустим у сообщения. Это не RGB. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetFoundedTextID",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/FoundedParamId/"
+      ],
+      "finding": "Zero-based matched nonempty trimmed pipe alternative; first matching alternative wins. Zero also means no recorded alternative; search success must be checked separately.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetFoundedTextIndex",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineIndex/"
+      ],
+      "finding": "Integer — текущий индекс от 0 (самая новая строка). -1 означает, что выбора нет либо выбранная запись уже удалена/вытеснена. Это не результат InJournal: из индекса не нужно вычитать 1. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetFoundedTextSerial",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineID/"
+      ],
+      "finding": "String — serial автора в формате 0x00001234 (8 hex-цифр). Без выбора — 0x00000000. Это не type предмета и не индекс журнала. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetFoundedTextTimer",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTime/"
+      ],
+      "finding": "Integer — момент записи в миллисекундах от начала runtime, совместимый с Now(). Записи до начала дают 0. Без выбора также 0; неверная календарная метка даёт -1. Это не прошедшее время и не десятые доли секунды UO.Timer(). Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetFoundItems",
@@ -3863,20 +3983,38 @@
     {
       "name": "UO.GetJournal",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/Journal/"
+      ],
+      "finding": "String — текст строки, либо пустая строка при неверном индексе/пустом журнале. У существующей строки текст тоже может быть пустым: после чтения LineIndex >= 0 подтверждает, что запись была выбрана. Это не количество строк. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetJournalColor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTextColor/"
+      ],
+      "finding": "String — UO hue как 0x0044; при неверном индексе 0x0000. Это не RGB. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetJournalSerial",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineID/"
+      ],
+      "finding": "String — serial автора как 0x00001234; при неверном индексе 0x00000000. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.GetLandscapeTile",
@@ -4858,10 +4996,15 @@
     {
       "name": "UO.HighJournal",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/HighJournal/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/HighJournal/"
+      ],
+      "finding": "Adapted index range to Yoko Journal ordering: highest index=count-1 is oldest, -1 empty. Must not copy Stealth chronological ordering.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.HP",
@@ -4970,18 +5113,30 @@
     {
       "name": "UO.InJournal",
       "overloads": 8,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/InJournal/"
-      ]
+      ],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/InJournal/"
+      ],
+      "finding": "Corrected no-match -1 to Yoko 0 (positive match is newest-relative index + 1), immutable selected record and high-bit serial filtering. Native one argument is case-sensitive; compact filters default case-insensitive. Stealth uses a different return origin.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.InJournalBetweenTimes",
       "overloads": 6,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/InJournalBetweenTimes/"
-      ]
+      ],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/InJournalBetweenTimes/"
+      ],
+      "finding": "Corrected start=0 to include the runtime start. Native BASIC times are integer Now() milliseconds, not Stealth TDateTime. End omitted/nonpositive means now; positive results follow Yoko index + 1, missing is 0.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.InParty",
@@ -5228,28 +5383,52 @@
     {
       "name": "UO.Journal",
       "overloads": 2,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/Journal/"
-      ]
+      ],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/Journal/"
+      ],
+      "finding": "String — текст строки, либо пустая строка при неверном индексе/пустом журнале. У существующей строки текст тоже может быть пустым: после чтения LineIndex >= 0 подтверждает, что запись была выбрана. Это не количество строк. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.JournalColor",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTextColor/"
+      ],
+      "finding": "String — UO hue как 0x0044; при неверном индексе 0x0000. Это не RGB. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.JournalSerial",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineID/"
+      ],
+      "finding": "String — serial автора как 0x00001234; при неверном индексе 0x00000000. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.JournalTimer",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633",
+        "https://stealth.od.ua/api/LineTime/"
+      ],
+      "finding": "Integer — метка записи в миллисекундах от начала runtime, совместимая с Now(). 0 для записи до запуска runtime; -1 для неверного индекса/времени. Это не возраст записи и не десятые секунды UO.Timer(). Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.KeyPress",
@@ -5282,16 +5461,26 @@
     {
       "name": "UO.LastJournalMessage",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LastJournalMessage/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LastJournalMessage/"
+      ],
+      "finding": "String — текст новой записи; пустая строка, если журнала нет или сама запись содержит пустой текст. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LastMessage",
       "overloads": 1,
-      "status": "pending",
-      "candidateSources": []
+      "status": "reviewed-adaptation",
+      "candidateSources": [],
+      "sources": [
+        "https://forum.yoko.com.ua/viewtopic.php?p=27633"
+      ],
+      "finding": "String of newest entry, empty if absent. This original getter leaves selected Line*/GetFoundedText unchanged, unlike LastJournalMessage.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LastObject",
@@ -5390,74 +5579,119 @@
     {
       "name": "UO.LineCount",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineCount/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineCount/"
+      ],
+      "finding": "Number of matched records from the last search, respecting all filters and limits. newestOnly caps it at 1. Not journal length or number of occurrences within one line.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineID",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineID/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineID/"
+      ],
+      "finding": "Integer — 32-битный serial автора. Без выбора — 0. Старший бит может дать отрицательное число из-за signed Integer; GetFoundedTextSerial сохраняет полное hex-представление. Это не graphic/type. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineIndex",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineIndex/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineIndex/"
+      ],
+      "finding": "Integer — текущий индекс от 0 (самая новая строка). -1 означает, что выбора нет либо выбранная запись уже удалена/вытеснена. Это не результат InJournal: из индекса не нужно вычитать 1. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineMsgType",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineMsgType/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineMsgType/"
+      ],
+      "finding": "Actual Classic UO MessageType values, including Whisper=8, Yell=9, Guild=13. External reference examples list different values; preserve the client packet enum and document it.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineName",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineName/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineName/"
+      ],
+      "finding": "String — имя автора выбранной записи, например System или имя персонажа; пустая строка без выбора/без имени. Имя не гарантирует уникальность персонажа. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineTextColor",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineTextColor/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineTextColor/"
+      ],
+      "finding": "Integer — UO hue выбранной записи (0…65535); без выбора 0. Ноль допустим как цвет. Это не RGB и не ID автора. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineTextFont",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineTextFont/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineTextFont/"
+      ],
+      "finding": "Integer — UO font ID выбранной записи (0…255 в клиенте); без выбора 0. Это ID игрового шрифта, не размер шрифта IDE. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineTime",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineTime/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineTime/"
+      ],
+      "finding": "Decimal — OLE Automation Date, число дней от 30.12.1899, дробная часть задаёт время суток. Без выбора 0. Это не миллисекунды Now() и не целый Unix timestamp. Разность двух таких меток умножается на 86400000 для миллисекунд. Selected fields are captured together; later incoming/recycled entries do not replace them. Current indices are resolved by identity; -1 on eviction. Native behavior was checked in bridge-backed tests.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LineType",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LineType/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LineType/"
+      ],
+      "finding": "Actual Classic UO TextType category 0 CLIENT, 1 SYSTEM, 2 OBJECT, 3 GUILD_ALLY. Distinct from packet MessageType and object graphic.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.LoadHotkeys",
@@ -5476,10 +5710,15 @@
     {
       "name": "UO.LowJournal",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/LowJournal/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/LowJournal/"
+      ],
+      "finding": "Adapted index range to Yoko Journal ordering: lowest index=0 is newest, -1 empty. Must not describe this as oldest in the current client.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.Luck",
@@ -6476,10 +6715,15 @@
     {
       "name": "UO.SetJournalLine",
       "overloads": 3,
-      "status": "pending",
+      "status": "reviewed-adaptation",
       "candidateSources": [
         "https://stealth.od.ua/api/SetJournalLine/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/SetJournalLine/"
+      ],
+      "finding": "Two arguments replace in-memory text at newest-relative index; invalid index ignored. One-argument legacy extension skips N oldest buffered records during search; unlike stable time boundaries this offset shifts on eviction. Snapshot selection is not rewritten by text replacement.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.SetMulPath",
@@ -7270,18 +7514,28 @@
     {
       "name": "UO.WaitJournalLine",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/WaitJournalLine/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/WaitJournalLine/"
+      ],
+      "finding": "Corrected integer Now() timestamps being treated as an age or, at 20000..100000, an OLE date. Only Decimal dates use date conversion. Boolean; timeout 0 waits until match/cancellation, polling keeps the start boundary fixed.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.WaitJournalLineSystem",
       "overloads": 1,
-      "status": "pending",
+      "status": "corrected",
       "candidateSources": [
         "https://stealth.od.ua/api/WaitJournalLineSystem/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/WaitJournalLineSystem/"
+      ],
+      "finding": "Same corrected time conversion and Boolean contract as WaitJournalLine. System entries are adapted to author Name=System in the shared Classic UO journal, not a separate Stealth system pane.",
+      "tests": "YokoInjectionFindTypeWorldTests.Journal_*; YokoInjectionCompatibilityTests.Journal_*/Stealth_Journal_Properties_Use_The_Last_Real_Matched_Line"
     },
     {
       "name": "UO.WaitMenu",

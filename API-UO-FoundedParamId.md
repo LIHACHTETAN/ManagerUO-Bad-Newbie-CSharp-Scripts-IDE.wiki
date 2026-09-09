@@ -1,70 +1,86 @@
 # UO.FoundedParamId
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Compatibility alias for the pattern-selection state used by journal searches. For `'first|second|third'`, matching `second` sets `FoundedParamId()` to `1`. It no longer exposes the internal ClassicUO journal text/message type.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает номер совпавшей альтернативы поискового шаблона.
+
+## Точный синтаксис
 
 ```text
 UO.FoundedParamId() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — индекс от 0 в списке непустых альтернатив через |: success|failed даёт 0 для success и 1 для failed. При нескольких подходящих альтернативах берётся первая в шаблоне. Без совпадения или после прямого Journal также 0. Это не serial автора, не номер строки и не type сообщения.
 
-## Ограничения
+## Поведение
 
-Because `0` is both the first valid alternative and the no-ID fallback, combine it with `LineIndex()`/`GetFoundedTextIndex()` when the distinction matters.
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Сначала проверяйте результат поиска > 0. Значение 0 само по себе не подтверждает успех. Пробелы по краям и пустые альтернативы удаляются до нумерации.
+- Первичные справочники: https://forum.yoko.com.ua/viewtopic.php?p=27633 ; https://stealth.od.ua/api/FoundedParamId/ . В этой адаптации ID означает альтернативу, поля автора и типа доступны отдельно через LineID/LineMsgType.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Два исхода
 
 ```vb
-VAR result = UO.FoundedParamId()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.FoundedParamId()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.FoundedParamId()
-    UO.Print(CStr(result))
+SUB Main()
+    IF UO.InJournal('success|failed') > 0 THEN
+        VAR outcome = UO.FoundedParamId()
+        IF outcome = 0 THEN
+            UO.Print('Success text')
+        ELSE
+            UO.Print('Failure text')
+        END IF
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- success — альтернатива 0, failed — альтернатива 1. Успех поиска проверяется отдельно.
+- Это анализ текста, а не подтверждение игровой операции сервером.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Три исхода без регистра
 
-```csharp
-return new InjectionValue(foundedTextId >= 0 ? foundedTextId : 0);
+```vb
+SUB Main()
+    IF UO.InJournal('mining|ore|empty', -1) > 0 THEN
+        VAR kind = UO.FoundedParamId()
+        UO.Print('Alternative: ' + STR(kind))
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- -1 отключает регистр. Результаты 0, 1, 2 соответствуют порядку альтернатив.
+- Если строка содержит несколько вариантов, возвращается первый подходящий по порядку шаблона.
+
+### Пример 3. Сохранить исход перед чтением другой строки
+
+```vb
+SUB Main()
+    IF UO.InJournal('success|failed') > 0 THEN
+        VAR outcome = UO.FoundedParamId()
+        VAR latest = UO.Journal(0)
+        UO.Print('Saved outcome: ' + STR(outcome))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Journal(0) меняет выбор и сбрасывает ID альтернативы, поэтому outcome сохраняется заранее.
+- Новый вызов getter после Journal уже не описывает предыдущий шаблон.

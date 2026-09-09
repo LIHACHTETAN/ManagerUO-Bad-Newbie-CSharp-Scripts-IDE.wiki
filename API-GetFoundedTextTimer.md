@@ -1,70 +1,84 @@
 # GetFoundedTextTimer
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сообщения клиента](Runtime-API-23-Client-Messages)
 
-Returns the same timestamp contract as `UO.JournalTimer(index)`, but for the line stored by the most recent successful journal search/wait operation.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает миллисекундную метку времени выбранной записи журнала.
+
+## Точный синтаксис
 
 ```text
 GetFoundedTextTimer() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-Связанное полное имя: [UO.GetFoundedTextTimer](API-UO-GetFoundedTextTimer). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer — момент записи в миллисекундах от начала runtime, совместимый с Now(). Записи до начала дают 0. Без выбора также 0; неверная календарная метка даёт -1. Это не прошедшее время и не десятые доли секунды UO.Timer().
 
-No parameters; no argument defaults apply.
+## Поведение
 
-## Ограничения
-
-Check `UO.GetFoundedTextIndex() >= 0` when zero could be ambiguous with a line recorded at the runtime epoch.
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска.
+- Первичный справочник: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Читать поле после поиска
 
 ```vb
-VAR result = GetFoundedTextTimer()
-UO.Print(CStr(result))
+SUB Main()
+    IF UO.InJournal('notice') > 0 THEN
+        VAR value = UO.GetFoundedTextTimer()
+        UO.Print('Timestamp ms: ' + STR(value))
+    END IF
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- notice — пример искомого текста. Getter вызывается без параметров только после успешного поиска.
+- Integer — момент записи в миллисекундах от начала runtime, совместимый с Now(). Записи до начала дают 0. Без выбора также 0; неверная календарная метка даёт -1. Это не прошедшее время и не десятые доли секунды UO.Timer().
+
+### Пример 2. Прочитать поле конкретной строки
 
 ```vb
-VAR result = GetFoundedTextTimer()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    VAR text = UO.Journal(0)
+    VAR index = UO.LineIndex()
+    VAR value = UO.GetFoundedTextTimer()
+    IF index >= 0 THEN
+        UO.Print(STR(value))
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- Journal(0) выбирает новую запись. index и value читаются до Print.
+- Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
+
+### Пример 3. Сохранить поле перед следующим поиском
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = GetFoundedTextTimer()
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    IF UO.InJournal('success') > 0 THEN
+        VAR saved = UO.GetFoundedTextTimer()
+        VAR nextMatch = UO.InJournal('failed')
+        UO.Print('Saved: ' + STR(saved))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию нужного поля.
+- Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.

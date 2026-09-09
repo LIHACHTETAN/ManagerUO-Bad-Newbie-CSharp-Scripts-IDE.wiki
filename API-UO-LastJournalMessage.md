@@ -1,66 +1,80 @@
 # UO.LastJournalMessage
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает текст самой новой записи локального журнала.
+
+## Точный синтаксис
 
 ```text
 UO.LastJournalMessage() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+String — текст новой записи; пустая строка, если журнала нет или сама запись содержит пустой текст.
+
+## Поведение
+
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Обновляет выбор и поля Line* так же, как Journal(0).
+- Первичный справочник: https://stealth.od.ua/api/LastJournalMessage/ .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать и сохранить текст
 
 ```vb
-VAR result = UO.LastJournalMessage()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.LastJournalMessage()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.LastJournalMessage()
-    UO.Print(CStr(result))
+SUB Main()
+    VAR text = UO.LastJournalMessage()
+    UO.Print(text)
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Аргументов нет; text копирует текущую последнюю строку.
+- Печать после чтения может сама стать последним сообщением.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Проверить подстроку
 
-```csharp
-return new InjectionValue(GetJournalText(0));
+```vb
+SUB Main()
+    VAR text = UO.LastJournalMessage()
+    IF InStr(text, 'bank') > 0 THEN
+        UO.Print('Text contains bank')
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- InStr возвращает позицию от 1 либо 0. Проверяется только одна последняя строка.
+- Для поиска по всему журналу используйте InJournal.
+
+### Пример 3. Сравнить с результатом поиска
+
+```vb
+SUB Main()
+    VAR found = UO.InJournal('needle')
+    VAR matched = UO.GetFoundedText()
+    VAR latest = UO.LastJournalMessage()
+    UO.Print('Found: ' + matched)
+    UO.Print('Latest: ' + latest)
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- matched сохраняется до чтения latest, поэтому не меняется при новом выборе.
+- Последнее сообщение может отличаться от найденного; found > 0 означает успешный поиск.

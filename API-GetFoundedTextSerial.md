@@ -1,57 +1,84 @@
 # GetFoundedTextSerial
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сообщения клиента](Runtime-API-23-Client-Messages)
 
-Возвращает serial источника последней найденной строки журнала как hex-строку. Если найденной строки нет, возвращает "0x00000000".
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает serial автора выбранной записи журнала.
+
+## Точный синтаксис
 
 ```text
 GetFoundedTextSerial() -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-Связанное полное имя: [UO.GetFoundedTextSerial](API-UO-GetFoundedTextSerial). Состав перегрузок этого короткого имени указан выше; префикс нельзя автоматически удалять у любой команды.
+## Параметры
+
+Параметров нет.
+
+## Возвращает
+
+String — serial автора в формате 0x00001234 (8 hex-цифр). Без выбора — 0x00000000. Это не type предмета и не индекс журнала.
+
+## Поведение
+
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска.
+- Первичный справочник: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Читать поле после поиска
 
 ```vb
-VAR result = GetFoundedTextSerial()
-UO.Print(CStr(result))
+SUB Main()
+    IF UO.InJournal('notice') > 0 THEN
+        VAR value = UO.GetFoundedTextSerial()
+        UO.Print('Speaker serial: ' + STR(value))
+    END IF
+END SUB
 ```
 
-### 2. Обработка пустого текста
+**Разбор параметров и выполнения:**
+
+- notice — пример искомого текста. Getter вызывается без параметров только после успешного поиска.
+- String — serial автора в формате 0x00001234 (8 hex-цифр). Без выбора — 0x00000000. Это не type предмета и не индекс журнала.
+
+### Пример 2. Прочитать поле конкретной строки
 
 ```vb
-VAR result = GetFoundedTextSerial()
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR text = UO.Journal(0)
+    VAR index = UO.LineIndex()
+    VAR value = UO.GetFoundedTextSerial()
+    IF index >= 0 THEN
+        UO.Print(STR(value))
+    END IF
+END SUB
 ```
 
-### 3. Поиск текста в результате
+**Разбор параметров и выполнения:**
+
+- Journal(0) выбирает новую запись. index и value читаются до Print.
+- Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
+
+### Пример 3. Сохранить поле перед следующим поиском
 
 ```vb
-VAR result = GetFoundedTextSerial()
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    IF UO.InJournal('success') > 0 THEN
+        VAR saved = UO.GetFoundedTextSerial()
+        VAR nextMatch = UO.InJournal('failed')
+        UO.Print('Saved: ' + STR(saved))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.NativeSubrutineDefinition.Call`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию нужного поля.
+- Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.

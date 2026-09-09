@@ -1,68 +1,86 @@
 # UO.GetFoundedTextID
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сообщения клиента](Runtime-API-23-Client-Messages)
 
-Reads the pattern ID saved by the last successful journal search. For the search text `'first|second|third'`, a match on `second` returns `1`.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает номер совпавшей альтернативы поискового шаблона.
+
+## Точный синтаксис
 
 ```text
 UO.GetFoundedTextID() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — индекс от 0 в списке непустых альтернатив через |: success|failed даёт 0 для success и 1 для failed. При нескольких подходящих альтернативах берётся первая в шаблоне. Без совпадения или после прямого Journal также 0. Это не serial автора, не номер строки и не type сообщения.
 
-## Ограничения
+## Поведение
 
-`0` is also the valid ID of the first alternative. Use `UO.GetFoundedTextIndex() >= 0` (or the corresponding `LineIndex`) to distinguish "first alternative matched" from "no current match".
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Сначала проверяйте результат поиска > 0. Значение 0 само по себе не подтверждает успех. Пробелы по краям и пустые альтернативы удаляются до нумерации.
+- Первичные справочники: https://forum.yoko.com.ua/viewtopic.php?p=27633 ; https://stealth.od.ua/api/FoundedParamId/ . В этой адаптации ID означает альтернативу, поля автора и типа доступны отдельно через LineID/LineMsgType.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Два исхода
 
 ```vb
-VAR result = UO.GetFoundedTextID()
-UO.Print(CStr(result))
+SUB Main()
+    IF UO.InJournal('success|failed') > 0 THEN
+        VAR outcome = UO.GetFoundedTextID()
+        IF outcome = 0 THEN
+            UO.Print('Success text')
+        ELSE
+            UO.Print('Failure text')
+        END IF
+    END IF
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- success — альтернатива 0, failed — альтернатива 1. Успех поиска проверяется отдельно.
+- Это анализ текста, а не подтверждение игровой операции сервером.
+
+### Пример 2. Три исхода без регистра
 
 ```vb
-VAR result = UO.GetFoundedTextID()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    IF UO.InJournal('mining|ore|empty', -1) > 0 THEN
+        VAR kind = UO.GetFoundedTextID()
+        UO.Print('Alternative: ' + STR(kind))
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- -1 отключает регистр. Результаты 0, 1, 2 соответствуют порядку альтернатив.
+- Если строка содержит несколько вариантов, возвращается первый подходящий по порядку шаблона.
+
+### Пример 3. Сохранить исход перед чтением другой строки
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = UO.GetFoundedTextID()
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    IF UO.InJournal('success|failed') > 0 THEN
+        VAR outcome = UO.GetFoundedTextID()
+        VAR latest = UO.Journal(0)
+        UO.Print('Saved outcome: ' + STR(outcome))
+    END IF
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetFoundedTextID`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Journal(0) меняет выбор и сбрасывает ID альтернативы, поэтому outcome сохраняется заранее.
+- Новый вызов getter после Journal уже не описывает предыдущий шаблон.

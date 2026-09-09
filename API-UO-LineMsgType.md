@@ -1,66 +1,84 @@
 # UO.LineMsgType
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Предметы](Runtime-API-29-Items)
 
-Возвращает тип сообщения последней найденной записи журнала.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает тип сетевого сообщения выбранной записи журнала.
+
+## Точный синтаксис
 
 ```text
 UO.LineMsgType() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8 Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255 Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних примеров.
+
+## Поведение
+
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска.
+- Первичный справочник: https://stealth.od.ua/api/LineMsgType/ .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Читать поле после поиска
 
 ```vb
-VAR result = UO.LineMsgType()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.LineMsgType()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.LineMsgType()
-    UO.Print(CStr(result))
+SUB Main()
+    IF UO.InJournal('notice') > 0 THEN
+        VAR value = UO.LineMsgType()
+        UO.Print('Message type: ' + STR(value))
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- notice — пример искомого текста. Getter вызывается без параметров только после успешного поиска.
+- Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8 Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255 Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних примеров.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Прочитать поле конкретной строки
 
-```csharp
-return new InjectionValue(foundedTextIndex >= 0 ? bridge.JournalMessageType(foundedTextIndex) : 0);
+```vb
+SUB Main()
+    VAR text = UO.Journal(0)
+    VAR index = UO.LineIndex()
+    VAR value = UO.LineMsgType()
+    IF index >= 0 THEN
+        UO.Print(STR(value))
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Journal(0) выбирает новую запись. index и value читаются до Print.
+- Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
+
+### Пример 3. Сохранить поле перед следующим поиском
+
+```vb
+SUB Main()
+    IF UO.InJournal('success') > 0 THEN
+        VAR saved = UO.LineMsgType()
+        VAR nextMatch = UO.InJournal('failed')
+        UO.Print('Saved: ' + STR(saved))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию нужного поля.
+- Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.

@@ -1,63 +1,79 @@
 # UO.LastMessage
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает текст самой новой записи локального журнала.
+
+## Точный синтаксис
 
 ```text
 UO.LastMessage() -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+String — текст новой записи; пустая строка, если журнала нет или сама запись содержит пустой текст.
+
+## Поведение
+
+- Этот getter читает новую запись, но сохраняет прежний выбор GetFoundedText/Line*. Для выбора последней записи используйте LastJournalMessage или Journal(0).
+- Первичный справочник: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Прочитать и сохранить текст
 
 ```vb
-VAR result = UO.LastMessage()
-UO.Print(CStr(result))
+SUB Main()
+    VAR text = UO.LastMessage()
+    UO.Print(text)
+END SUB
 ```
 
-### 2. Обработка пустого текста
+**Разбор параметров и выполнения:**
+
+- Аргументов нет; text копирует текущую последнюю строку.
+- Печать после чтения может сама стать последним сообщением.
+
+### Пример 2. Проверить подстроку
 
 ```vb
-VAR result = UO.LastMessage()
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR text = UO.LastMessage()
+    IF InStr(text, 'bank') > 0 THEN
+        UO.Print('Text contains bank')
+    END IF
+END SUB
 ```
 
-### 3. Поиск текста в результате
+**Разбор параметров и выполнения:**
+
+- InStr возвращает позицию от 1 либо 0. Проверяется только одна последняя строка.
+- Для поиска по всему журналу используйте InJournal.
+
+### Пример 3. Сравнить с результатом поиска
 
 ```vb
-VAR result = UO.LastMessage()
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR found = UO.InJournal('needle')
+    VAR matched = UO.GetFoundedText()
+    VAR latest = UO.LastMessage()
+    UO.Print('Found: ' + matched)
+    UO.Print('Latest: ' + latest)
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.LastMessage`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- matched сохраняется до чтения latest, поэтому не меняется при новом выборе.
+- Последнее сообщение может отличаться от найденного; found > 0 означает успешный поиск.

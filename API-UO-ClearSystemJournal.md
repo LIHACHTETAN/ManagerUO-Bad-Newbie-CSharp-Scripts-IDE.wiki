@@ -1,66 +1,80 @@
 # UO.ClearSystemJournal
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Удаляет строки с именем автора System.
+
+## Точный синтаксис
 
 ```text
 UO.ClearSystemJournal() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Unit — нет возвращаемого значения. Не возвращает число удалённых строк. Счётчик совпадений и выбор текущего скрипта сбрасываются.
+
+## Поведение
+
+- Общий буфер доступен всем скриптам: удалённые строки перестают находиться. Снимки, ранее сохранённые другими скриптами, могут остаться, но их индекс станет -1.
+- System распознаётся по имени автора без учёта регистра; это адаптация отдельного системного журнала Stealth.
+- Первичный справочник: https://stealth.od.ua/api/ClearSystemJournal/ .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Очистить выбранную область журнала
 
 ```vb
-VAR result = UO.ClearSystemJournal()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.ClearSystemJournal()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.ClearSystemJournal()
-    UO.Print(CStr(result))
+SUB Main()
+    UO.ClearSystemJournal()
+    VAR count = UO.LineCount()
+    UO.Print('Search matches after clear: ' + STR(count))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Аргументов нет. Удаляются только строки System.
+- Счётчик последнего поиска становится 0; Print после очистки может добавить новую строку.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Очистить перед ожиданием
 
-```csharp
-bridge.DeleteSystemJournal(); foundedTextIndex = -1; foundedTextId = -1; return InjectionValue.Unit;
+```vb
+SUB Main()
+    UO.ClearSystemJournal()
+    VAR started = Now()
+    VAR found = UO.WaitJournalLine(started, 'notice', 1000)
+    UO.Print(STR(found))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Очистка выполняется до сохранения временной метки. 1000 — ограниченное ожидание в миллисекундах.
+- Для исключения старых сообщений обычно достаточно метки времени; очистка затрагивает и другие скрипты.
+
+### Пример 3. Проверить сброс выбранной записи
+
+```vb
+SUB Main()
+    VAR text = UO.Journal(0)
+    UO.ClearSystemJournal()
+    VAR index = UO.LineIndex()
+    UO.Print(STR(index))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- После очистки через текущий скрипт index=-1, даже если удалялась только часть буфера.
+- Переменная text сохраняет ранее прочитанную копию, а GetFoundedText уже очищен.

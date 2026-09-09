@@ -1,70 +1,79 @@
 # UO.JournalTimer
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Returns the timestamp captured for the journal entry, converted to the same millisecond epoch used by global `Now()`. It does **not** return the age of the message.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Читает поле timestamp строки по текущему индексу, не меняя выбранную запись.
+
+## Точный синтаксис
 
 ```text
 UO.JournalTimer(index:Integer) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `index` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `index` — Обязательный Integer — текущий индекс: 0 означает самую новую строку, 1 — предыдущую. Индексы сдвигаются при приходе сообщений. Это не serial, не ID варианта шаблона и не положительный результат InJournal.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Integer — метка записи в миллисекундах от начала runtime, совместимая с Now(). 0 для записи до запуска runtime; -1 для неверного индекса/времени. Это не возраст записи и не десятые секунды UO.Timer().
 
-This follows the Yoko 1403.10+ journal-time contract where journal entries store `Now()` rather than the older `Now()/100` form. Entries older than the current runtime epoch clamp to 0; an invalid index returns -1.
+## Поведение
+
+- Каждый вызов читает текущую позицию. Для согласованного текста и полей одной записи сначала Journal(index), затем GetFoundedText/Line*. Нулевые значения могут быть настоящими данными.
+- Семейство Yoko Journal: https://forum.yoko.com.ua/viewtopic.php?p=27633 . Миллисекундная метка — адаптация к Now() этого runtime.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Поле новой записи
 
 ```vb
-VAR result = UO.JournalTimer(0)
-UO.Print(CStr(result))
+SUB Main()
+    IF UO.HighJournal() >= 0 THEN
+        VAR value = UO.JournalTimer(0)
+        UO.Print(STR(value))
+    END IF
+END SUB
 ```
 
-### 2. Условие по полученному числу
+**Разбор параметров и выполнения:**
+
+- 0 — индекс новой строки. Проверяется наличие буфера.
+- Integer — метка записи в миллисекундах от начала runtime, совместимая с Now(). 0 для записи до запуска runtime; -1 для неверного индекса/времени. Это не возраст записи и не десятые секунды UO.Timer().
+
+### Пример 2. Поле предыдущей записи
 
 ```vb
-VAR arg1 = 0 # index
-VAR result = UO.JournalTimer(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
-    UO.Print(CStr(result))
-END IF
+SUB Main()
+    IF UO.HighJournal() >= 1 THEN
+        VAR value = UO.JournalTimer(1)
+        UO.Print(STR(value))
+    END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+**Разбор параметров и выполнения:**
+
+- 1 — предыдущая строка, не serial=1.
+- Выбранная поиском запись GetFoundedText/Line* не изменяется.
+
+### Пример 3. Сохранить значение перед следующим действием
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 0 # index
-    VAR result = UO.JournalTimer(arg1)
-    RETURN result
-END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+SUB Main()
+    VAR value = UO.JournalTimer(0)
+    UO.Wait(100)
+    UO.Print('Saved value: ' + STR(value))
+END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.JournalTimer`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- value копирует поле на момент вызова. Ожидание не обновляет переменную.
+- Чтобы снова читать текущую строку 0, вызовите команду ещё раз; это уже может быть другая запись.

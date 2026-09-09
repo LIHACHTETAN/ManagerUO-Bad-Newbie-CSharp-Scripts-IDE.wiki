@@ -1,12 +1,14 @@
 # UO.WaitingForJournalText
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Scans retained journal entries whose `JournalTimer(index)` timestamp is at or after `startTime`, newest first, and waits up to `maxDelay` for a match. Pipe-separated alternatives are checked in order. A successful match stores both the journal line index and the zero-based alternative ID used by `GetFoundedText*`/`FoundedParamId`.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Ожидает текст с дополнительными режимами сравнения и необязательным запуском навыка/предмета.
+
+## Точный синтаксис
 
 ```text
 UO.WaitingForJournalText(startTime:Integer, maxDelay:Integer, text:String) -> Unit
@@ -15,88 +17,74 @@ UO.WaitingForJournalText(startTime:Integer, maxDelay:Integer, text:String, equal
 UO.WaitingForJournalText(startTime:Integer, maxDelay:Integer, text:String, equals:Integer, ignoreCase:Integer, skillNameOrObjectId:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `startTime` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `maxDelay` | `Integer`; maximum wait in milliseconds. Negative values are treated as `0`; `0` performs one immediate scan. |
-| `text` | `String`; one search string or multiple alternatives separated with `\|`. |
-| `equals` | optional `Integer` boolean: `0` = substring search (**default**), `1` = exact whole-line match. |
-| `ignoreCase` | optional `Integer` boolean: `0` = case-sensitive (**default**), `1` = case-insensitive. |
-| `skillNameOrObjectId` | optional skill name (`String`) or object serial/alias (`Integer`/object reference). When supplied, the runtime invokes that skill or uses that object **once before waiting**. |
+- `startTime` — Обязательная метка Now(), Integer миллисекунд от начала runtime. Проверяются строки с меткой не меньше startTime; 0 включает записи с нулевой меткой.
+- `maxDelay` — Обязательный максимум ожидания в миллисекундах. 0 и отрицательные значения означают один немедленный проход, а не бесконечное ожидание.
+- `text` — Искомая подстрока или несколько альтернатив через |, например success|failed. Пробелы по краям каждой альтернативы удаляются, пустые альтернативы пропускаются. Это обычный текст, не регулярное выражение. Используйте непустой шаблон.
+- `equals` — Необязательный Integer: 0 (по умолчанию) — подстрока; ненулевое значение — весь текст должен совпасть с одной альтернативой.
+- `ignoreCase` — Необязательный Integer: 0 (по умолчанию) — учитывать регистр; ненулевое — не учитывать.
+- `skillNameOrObjectId` — Необязательный навык по имени, serial/hex-строка или разрешаемый алиас объекта. Сначала распознаётся название навыка, иначе используется объект. 0/пустая строка отключают действие. Навык/предмет запускается один раз перед поиском.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Unit — возвращаемого значения нет, не присваивайте вызов переменной. После завершения GetFoundedTextIndex >= 0 означает, что выбранная запись ещё доступна; -1 — не найдено/запись удалена. GetFoundedTextID показывает совпавшую альтернативу только при успешном выборе.
 
-The first two optional booleans default to the historical Yoko values `equals=0` and `ignoreCase=0`. `startTime` is not ignored and must use the global `Now()` millisecond clock. A zero-delay call does not sleep; it only scans once.
+## Поведение
+
+- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+- Опрос с паузой до 25 мс; остановка скрипта прерывает его. Пустой список альтернатив не находит текст. Для Boolean результата используйте WaitJournalLine с его собственными параметрами и смыслом нулевого тайм-аута.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Ожидать одну подстроку
 
 ```vb
-UO.WaitingForJournalText(1, 100, 'example')
-```
-
-### 2. Расширенная перегрузка: 6 аргументов
-
-```vb
-VAR arg1 = 1 # startTime
-VAR arg2 = 100 # maxDelay
-VAR arg3 = 'example' # text
-VAR arg4 = 4 # equals
-VAR arg5 = 5 # ignoreCase
-VAR arg6 = 'Hiding' # skillNameOrObjectId
-UO.WaitingForJournalText(arg1, arg2, arg3, arg4, arg5, arg6)
-```
-
-### 3. Перегрузка: 4 аргументов
-
-```vb
-UO.WaitingForJournalText(1, 100, 'example', 4)
-```
-
-### 4. Перегрузка: 5 аргументов
-
-```vb
-UO.WaitingForJournalText(1, 100, 'example', 4, 5)
-```
-
-### 5. Условный вызов из игрового скрипта
-
-```vb
-IF UO.Connected THEN
-    VAR arg1 = 1 # startTime
-    VAR arg2 = 100 # maxDelay
-    VAR arg3 = 'example' # text
-    UO.WaitingForJournalText(arg1, arg2, arg3)
-END IF
-```
-
-### 6. Повторное использование через процедуру
-
-```vb
-SUB RunAction()
-    VAR arg1 = 1 # startTime
-    VAR arg2 = 100 # maxDelay
-    VAR arg3 = 'example' # text
-    UO.WaitingForJournalText(arg1, arg2, arg3)
+SUB Main()
+    VAR started = Now()
+    UO.WaitingForJournalText(started, 2000, 'notice')
+    IF UO.GetFoundedTextIndex() >= 0 THEN
+        UO.Print(UO.GetFoundedText())
+    END IF
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.WaitingForJournalText`
+- startTime — метка до ожидания; maxDelay=2000 мс; сравнение подстроки с учётом регистра.
+- Команда не возвращает TRUE/FALSE: проверяется выбранная запись.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### Пример 2. Точное совпадение без регистра
 
-</details>
+```vb
+SUB Main()
+    UO.WaitingForJournalText(0, 0, 'success|failed', 1, 1)
+    IF UO.GetFoundedTextIndex() >= 0 THEN
+        UO.Print(STR(UO.GetFoundedTextID()))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- startTime=0; maxDelay=0 — один проход. equals=1 — весь текст, ignoreCase=1 — без регистра.
+- Выводится номер альтернативы 0 или 1; длинная строка с дополнительными словами не подойдёт.
+
+### Пример 3. Запустить навык и ожидать результат
+
+```vb
+SUB Main()
+    VAR started = Now()
+    UO.WaitingForJournalText(started, 3000, 'hidden|failed', 0, 1, 'Hiding')
+    IF UO.GetFoundedTextIndex() >= 0 THEN
+        UO.Print(UO.GetFoundedText())
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Шестой аргумент Hiding запускает навык один раз. equals=0 — подстрока, ignoreCase=1 — без регистра.
+- Слова hidden/failed — примеры, замените текстом своего сервера. Вместо навыка можно указать serial или lastobject для использования предмета.

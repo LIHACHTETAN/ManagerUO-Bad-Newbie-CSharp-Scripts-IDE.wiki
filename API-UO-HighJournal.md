@@ -1,66 +1,79 @@
 # UO.HighJournal
 
-**ClassicUO / Yoko Injection**
-
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+ClassicUO • Runtime API
 
-## Синтаксис
+<!-- yoko-manual: 1 -->
+
+Возвращает максимальный доступный индекс журнала.
+
+## Точный синтаксис
 
 ```text
 UO.HighJournal() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer — количество строк минус 1 для непустого журнала, -1 для пустого. В Yoko индекс 0 — самая новая строка, максимальный индекс — самая старая. Это граница индексов, не количество совпадений.
+
+## Поведение
+
+- Новые сообщения и очистка изменяют границы. Внешние Stealth-примеры используют другой порядок: здесь действует порядок Journal(0) от новой к старой.
+- Первичный справочник: https://stealth.od.ua/api/HighJournal/ .
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Пример 1. Проверить наличие записей
 
 ```vb
-VAR result = UO.HighJournal()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
-
-```vb
-VAR result = UO.HighJournal()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.HighJournal()
-    UO.Print(CStr(result))
+SUB Main()
+    IF UO.HighJournal() >= 0 THEN
+        VAR text = UO.Journal(0)
+        UO.Print(text)
+    END IF
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Отрицательная граница означает пустой буфер.
+- При непустом буфере Journal(0) читает новую запись.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Количество доступных строк
 
-```csharp
-return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : bridge.JournalEntryCount() - 1);
+```vb
+SUB Main()
+    VAR total = UO.HighJournal() + 1
+    UO.Print('Rows: ' + STR(total))
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- HighJournal=-1 при пустом журнале, поэтому total=0. LowJournal описывает нижнюю границу, а не число строк.
+- Это общее количество локально сохранённых строк; LineCount относится к последнему поиску.
+
+### Пример 3. Прочитать строку на границе
+
+```vb
+SUB Main()
+    VAR index = UO.HighJournal()
+    IF index >= 0 THEN
+        VAR text = UO.Journal(index)
+        UO.Print(text)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- index передаётся непосредственно в Journal, без вычитания единицы.
+- Индекс может сдвинуться при входящих сообщениях; буфер не замораживается между вызовами.
