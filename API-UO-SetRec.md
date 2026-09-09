@@ -4,7 +4,7 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-`UO.SetRec()` is the v50 one-shot recorder. It clears the previous recording, arms capture, then lets the next compatible legacy `UO.*` command execute normally while storing the command name together with its typed arguments. The recorder disarms immediately after that one capture; `UO.UseRec()` replays the saved action.
+`UO.SetRec()` is the one-shot recorder. It clears the previous recording, arms capture, then lets the next compatible legacy `UO.*` command execute normally while storing the command name together with its typed arguments. The recorder disarms immediately after that one capture; `UO.UseRec()` replays the saved action.
 
 ## Синтаксис
 
@@ -28,7 +28,7 @@ Recording is one-shot: after one compatible command is captured, the recorder au
 - `UO.SetRec()` and `UO.UseRec()` themselves are never captured.
 - The stored command is kept in Yoko runtime state and survives the normal runtime-state snapshot/restore path.
 - `remain()` returns `0` immediately after `UO.SetRec()` and `1` after a command has been captured.
-- This v50 behavior is a documented ClassicUO/Yoko compatibility definition because no authoritative public Script.dll implementation of the historical semantics is available.
+- This behavior is a documented ClassicUO/Yoko compatibility definition because no authoritative public Script.dll implementation of the historical semantics is available.
 
 ## Примеры
 

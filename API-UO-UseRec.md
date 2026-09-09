@@ -4,7 +4,7 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Replays the command and typed arguments stored by the v50 `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
+Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 ## Синтаксис
 
@@ -27,7 +27,7 @@ No parameters; no argument defaults apply.
 Call `UO.SetRec()`, execute one recordable legacy `UO.*` command, then call `UO.UseRec()`.
 - Replay is guarded against recursive re-recording.
 - `remain()` returns `1` while a valid recorded action is available and `0` when none is stored.
-- The historical Script.dll help did not define playback internals; the behavior above is the explicit v50 ClassicUO/Yoko compatibility contract.
+- The historical Script.dll help did not define playback internals; the behavior above is the explicit ClassicUO/Yoko compatibility contract.
 
 ## Примеры
 

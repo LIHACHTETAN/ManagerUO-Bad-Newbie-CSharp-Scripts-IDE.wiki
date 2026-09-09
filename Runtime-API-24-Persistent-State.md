@@ -1274,7 +1274,7 @@ Registers a repeating handler through the same live-state event engine as `UO.Se
 <a id="api-uo-setrec"></a>
 ### [UO.SetRec](API-UO-SetRec)
 
-`UO.SetRec()` is the v50 one-shot recorder. It clears the previous recording, arms capture, then lets the next compatible legacy `UO.*` command execute normally while storing the command name together with its typed arguments. The recorder disarms immediately after that one capture; `UO.UseRec()` replays the saved action.
+`UO.SetRec()` is the one-shot recorder. It clears the previous recording, arms capture, then lets the next compatible legacy `UO.*` command execute normally while storing the command name together with its typed arguments. The recorder disarms immediately after that one capture; `UO.UseRec()` replays the saved action.
 
 <a id="api-uo-setseason"></a>
 ### [UO.SetSeason](API-UO-SetSeason)
@@ -1384,7 +1384,7 @@ Compatibility query for proxy mode. The current ClassicUO/Yoko embedded runtime 
 <a id="api-uo-userec"></a>
 ### [UO.UseRec](API-UO-UseRec)
 
-Replays the command and typed arguments stored by the v50 `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
+Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
 <a id="api-uo-useselfpaperdollscroll"></a>
 ### [UO.UseSelfPaperdollScroll](API-UO-UseSelfPaperdollScroll)

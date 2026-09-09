@@ -25,7 +25,7 @@ UO.SetEventProc(Eventname:Any, Procname:Any) -> Unit
 
 ## Допустимые значения
 
-`Eventname` — Current v50 Yoko compatibility events: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina; optional leading ev; other historical TPacketEvent names are rejected.
+`Eventname` — Current Yoko compatibility events: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina; optional leading ev; other historical TPacketEvent names are rejected.
 - `Procname` — Loaded zero-argument Yoko SUB name; empty string unregisters the handler.
 
 ## Пропущенные аргументы
@@ -34,7 +34,7 @@ Both parameters are required. Procname='' unregisters the handler; a non-empty P
 
 ## Ограничения
 
-This v50 Yoko compatibility route does **not** claim the complete historical Stealth `TPacketEvent` callback surface. The current supported event names are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina` (case-insensitive; optional leading `ev` is accepted). Unsupported names are rejected with a system message instead of being silently registered. The handler must be a loaded zero-argument Yoko SUB.
+This Yoko compatibility route does **not** claim the complete historical Stealth `TPacketEvent` callback surface. The current supported event names are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina` (case-insensitive; optional leading `ev` is accepted). Unsupported names are rejected with a system message instead of being silently registered. The handler must be a loaded zero-argument Yoko SUB.
 
 ## Примеры
 
