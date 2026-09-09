@@ -12,7 +12,7 @@
 
 ## Расширенные карточки
 
-Карточек: 605.
+Карточек: 609.
 
 - [Abs](API-Abs)
 - [Alive](API-Alive)
@@ -20,6 +20,7 @@
 - [ArrayContains](API-ArrayContains)
 - [ASC](API-ASC)
 - [Atn](API-Atn)
+- [backpack](API-backpack)
 - [BasicMod](API-BasicMod)
 - [BasicXor](API-BasicXor)
 - [CBool](API-CBool)
@@ -249,6 +250,7 @@
 - [Rnd](API-Rnd)
 - [Round](API-Round)
 - [RTrim](API-RTrim)
+- [self](API-self)
 - [Sex](API-Sex)
 - [Sgn](API-Sgn)
 - [Sin](API-Sin)
@@ -267,6 +269,7 @@
 - [UO.Alive](API-UO-Alive)
 - [UO.AllPrice](API-UO-AllPrice)
 - [UO.Armor](API-UO-Armor)
+- [UO.Backpack](API-UO-Backpack)
 - [UO.CancelTarget](API-UO-CancelTarget)
 - [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
 - [UO.CanChangeName](API-UO-CanChangeName)
@@ -569,6 +572,7 @@
 - [UO.ResistFire](API-UO-ResistFire)
 - [UO.ResistPhysical](API-UO-ResistPhysical)
 - [UO.ResistPoison](API-UO-ResistPoison)
+- [UO.Self](API-UO-Self)
 - [UO.SendGumpSelect](API-UO-SendGumpSelect)
 - [UO.SetAutoBuyDelay](API-UO-SetAutoBuyDelay)
 - [UO.SetAutoSellDelay](API-UO-SetAutoSellDelay)

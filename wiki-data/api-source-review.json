@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "commands": 1039,
-  "reviewed": 254,
-  "pending": 785,
+  "reviewed": 256,
+  "pending": 783,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -2749,10 +2749,15 @@
     {
       "name": "UO.Backpack",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Backpack/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Backpack/"
+      ],
+      "finding": "Compared the primary serial/zero contract with the exact zero-argument BASIC registration and concrete bridge. Self reads the current Player serial; Backpack finds a non-destroyed item on its Backpack layer. Missing or destroyed Player yields zero; missing/destroyed bag yields zero. Present dead/ghost Player keeps its ID. These are local-world queries, not socket-connectivity or server-permission probes. All 32 bits are retained. The return is Integer, not Boolean/type/layer/count. Quoted self in transfer destinations is distinct from UO.Self(). Intrinsics are evaluated on each unshadowed read. Ten locale cards contain three scripts, all parameters (none), snapshots/change caveats and full IsOwnSerial helper plus concrete internal stages.",
+      "tests": "OwnIdentity 5 cases: live function/intrinsic agreement, Integer kind, absent Player, destroyed Player, destroyed/missing backpack, no network side effect. Baseline had 2 failures/3 passes; after bridge fix all 5 passed. Full manual parser verified 9758 examples, 37354 direct calls, 286 pure calculations with zero errors; these do not execute gameplay."
     },
     {
       "name": "UO.BandageSelf",
@@ -7516,10 +7521,15 @@
     {
       "name": "UO.Self",
       "overloads": 1,
-      "status": "pending",
+      "status": "reviewed-project-extension",
       "candidateSources": [
         "https://stealth.od.ua/api/Self/"
-      ]
+      ],
+      "sources": [
+        "https://stealth.od.ua/api/Self/"
+      ],
+      "finding": "Compared the primary serial/zero contract with the exact zero-argument BASIC registration and concrete bridge. Self reads the current Player serial; Backpack finds a non-destroyed item on its Backpack layer. Missing or destroyed Player yields zero; missing/destroyed bag yields zero. Present dead/ghost Player keeps its ID. These are local-world queries, not socket-connectivity or server-permission probes. All 32 bits are retained. The return is Integer, not Boolean/type/layer/count. Quoted self in transfer destinations is distinct from UO.Self(). Intrinsics are evaluated on each unshadowed read. Ten locale cards contain three scripts, all parameters (none), snapshots/change caveats and full IsOwnSerial helper plus concrete internal stages.",
+      "tests": "OwnIdentity 5 cases: live function/intrinsic agreement, Integer kind, absent Player, destroyed Player, destroyed/missing backpack, no network side effect. Baseline had 2 failures/3 passes; after bridge fix all 5 passed. Full manual parser verified 9758 examples, 37354 direct calls, 286 pure calculations with zero errors; these do not execute gameplay."
     },
     {
       "name": "UO.Sell",
