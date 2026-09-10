@@ -42,6 +42,7 @@
 - [On Error / Resume](API-Basic-OnError)
 - [GoTo / label:](API-Basic-Goto)
 - [With / End With](API-Basic-With)
+- [Try / Catch / Finally / Throw](API-Basic-Try)
 
 ## Встроенные функции
 

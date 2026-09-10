@@ -42,6 +42,7 @@
 - [On Error / Resume](API-Basic-OnError-zh-tw)
 - [GoTo / label:](API-Basic-Goto-zh-tw)
 - [With / End With](API-Basic-With-zh-tw)
+- [Try / Catch / Finally / Throw](API-Basic-Try-zh-tw)
 
 ## 內建函式
 

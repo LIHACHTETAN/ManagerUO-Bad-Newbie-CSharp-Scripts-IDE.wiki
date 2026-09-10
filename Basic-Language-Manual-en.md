@@ -42,6 +42,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [On Error / Resume](API-Basic-OnError-en)
 - [GoTo / label:](API-Basic-Goto-en)
 - [With / End With](API-Basic-With-en)
+- [Try / Catch / Finally / Throw](API-Basic-Try-en)
 
 ## Built-in functions
 

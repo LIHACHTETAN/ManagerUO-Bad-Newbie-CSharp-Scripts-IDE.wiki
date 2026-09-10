@@ -42,6 +42,7 @@
 - [On Error / Resume](API-Basic-OnError-ja)
 - [GoTo / label:](API-Basic-Goto-ja)
 - [With / End With](API-Basic-With-ja)
+- [Try / Catch / Finally / Throw](API-Basic-Try-ja)
 
 ## 組み込み関数
 

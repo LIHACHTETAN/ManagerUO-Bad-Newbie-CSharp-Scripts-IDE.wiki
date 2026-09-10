@@ -42,6 +42,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [On Error / Resume](API-Basic-OnError-it)
 - [GoTo / label:](API-Basic-Goto-it)
 - [With / End With](API-Basic-With-it)
+- [Try / Catch / Finally / Throw](API-Basic-Try-it)
 
 ## Funzioni integrate
 

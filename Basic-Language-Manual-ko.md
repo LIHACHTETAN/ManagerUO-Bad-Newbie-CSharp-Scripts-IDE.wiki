@@ -42,6 +42,7 @@
 - [On Error / Resume](API-Basic-OnError-ko)
 - [GoTo / label:](API-Basic-Goto-ko)
 - [With / End With](API-Basic-With-ko)
+- [Try / Catch / Finally / Throw](API-Basic-Try-ko)
 
 ## 내장 함수
 
