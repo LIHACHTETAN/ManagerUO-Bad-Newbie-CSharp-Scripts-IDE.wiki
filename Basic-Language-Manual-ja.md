@@ -44,6 +44,7 @@
 - [With / End With](API-Basic-With-ja)
 - [Try / Catch / Finally / Throw](API-Basic-Try-ja)
 - [Wait Until / Timeout](API-Basic-WaitUntil-ja)
+- [Enum / End Enum](API-Basic-Enum-ja)
 
 ## 組み込み関数
 

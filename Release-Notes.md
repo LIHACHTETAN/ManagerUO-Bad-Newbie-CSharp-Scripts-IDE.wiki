@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -22,13 +22,13 @@
 - [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-## Производительность Yoko
+## Производительность Basic
 
 - изолированные рабочие контексты выполнения;
 - подготовленный кэш исходного текста;
 - кооперативная передача управления;
 - ограниченная работа на игровом потоке;
-- уменьшение кратковременного зависания клиента при запуске Yoko-макроса.
+- уменьшение кратковременного зависания клиента при запуске Basic-макроса.
 
 ## Полная инициализация файла
 
@@ -36,14 +36,14 @@
 
 ## Редакторы макросов
 
-Редакторы Yoko Example и связанных действий используют читаемый тёмный фон, светлый текст, заметный caret и нормальное выделение.
+Редакторы Basic Example и связанных действий используют читаемый тёмный фон, светлый текст, заметный caret и нормальное выделение.
 
 ## AutoLoad и макросы
 
-- выбор AutoLoad-файла в Yoko Injection;
+- выбор AutoLoad-файла в Basic IDE;
 - сохранение выбора отдельно для персонажа;
-- действие **Yoko Auto Load**;
-- **Yoko Example** как полный `SUB Main()` в профиле макросов;
+- действие **Basic Auto Load**;
+- **Basic Example** как полный `SUB Main()` в профиле макросов;
 - новые скрипты IDE сохраняются в `Autoload\Scripts`.
 
 ## Состав сборки
@@ -62,7 +62,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

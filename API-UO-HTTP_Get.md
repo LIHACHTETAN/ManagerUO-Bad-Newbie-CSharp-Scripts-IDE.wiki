@@ -1,10 +1,10 @@
 # UO.HTTP_Get
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported Yoko MemoryStream/File target.
+Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported Basic MemoryStream/File target.
 
 ## Синтаксис
 
@@ -13,14 +13,14 @@ UO.HTTP_Get(URL:Any) -> Unit
 UO.HTTP_Get(URL:Any, LStream:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
 | Имя | Назначение |
 | --- | --- |
 | `URL` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `LStream` | Yoko MemoryStream/File-compatible output target for raw response bytes. |
+| `LStream` | Basic MemoryStream/File-compatible output target for raw response bytes. |
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 

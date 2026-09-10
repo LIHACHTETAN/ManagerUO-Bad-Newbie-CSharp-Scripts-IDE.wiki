@@ -5,7 +5,7 @@
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -42,9 +42,9 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-Das SDK muss mit `global.json` übereinstimmen. Ein erfolgreicher Full-Build ersetzt nicht die eigenständige Prüfung der Without-Yoko-Quellen.
+Das SDK muss mit `global.json` übereinstimmen. Ein erfolgreicher Full-Build ersetzt nicht die eigenständige Prüfung der Without-Basic-Quellen.
 
-## Yoko IDE neu bauen
+## Basic IDE neu bauen
 
 Die Theia-Anwendung liegt unter `external\YokoTheia`:
 
@@ -63,7 +63,7 @@ Der auslieferbare Windows-Client wird als NativeAOT x64 geprüft. Ein grafischer
 ## Obligatorische Testbereiche
 
 - ClassicUO Full Unit Tests;
-- ClassicUO Without-Yoko Unit Tests;
+- ClassicUO Without-Basic Unit Tests;
 - InjectionScript Runtime Tests;
 - LSP-/IDE-Tests;
 - NativeAOT-Build beider Clients ohne Fehler;
@@ -71,7 +71,7 @@ Der auslieferbare Windows-Client wird als NativeAOT x64 geprüft. Ein grafischer
 - native payload probes beider Editionen;
 - Prüfung eines frisch entpackten Release-Archivs.
 
-Funktionale Regressionen müssen außerdem AutoLoad-Auswahl pro Charakter, **Yoko Auto Load**, **Yoko Example**, Dateispeicherung, Volltextindexierung ohne Scrollen, Run/Debug/Pause/Continue/Step/Stop, parallele Skripte, Statusfarben, Lokalisierung und die Abwesenheit von Yoko in der separaten Edition prüfen.
+Funktionale Regressionen müssen außerdem AutoLoad-Auswahl pro Charakter, **Basic Auto Load**, **Basic Example**, Dateispeicherung, Volltextindexierung ohne Scrollen, Run/Debug/Pause/Continue/Step/Stop, parallele Skripte, Statusfarben, Lokalisierung und die Abwesenheit von Basic in der separaten Edition prüfen.
 
 ## API-Audit
 
@@ -80,7 +80,7 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 ## Release-Archiv prüfen
@@ -98,7 +98,7 @@ Automatische Tests ersetzen keine Verbindung zu einem echten Server. Server-Gump
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

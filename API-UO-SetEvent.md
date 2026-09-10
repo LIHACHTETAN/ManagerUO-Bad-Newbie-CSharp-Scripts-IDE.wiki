@@ -1,10 +1,10 @@
 # UO.SetEvent
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Registers or removes a legacy Yoko event handler. Registration captures the current state and does **not** execute the handler immediately. Supported live events are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina`; they are evaluated while the script yields through `UO.Wait`. `repeat=FALSE/0` is one-shot and is automatically disabled after the first matching transition; `repeat=TRUE/1` remains armed. For historical compatibility, a non-numeric third argument such as `'exec OnChange'` is treated as the handler name and enables repeating mode.
+Registers or removes a legacy Basic event handler. Registration captures the current state and does **not** execute the handler immediately. Supported live events are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina`; they are evaluated while the script yields through `UO.Wait`. `repeat=FALSE/0` is one-shot and is automatically disabled after the first matching transition; `repeat=TRUE/1` remains armed. For historical compatibility, a non-numeric third argument such as `'exec OnChange'` is treated as the handler name and enables repeating mode.
 
 ## Синтаксис
 
@@ -14,7 +14,7 @@ UO.SetEvent(name:Any, stateValue:Any, repeatOrHandler:Any) -> Unit
 UO.SetEvent(nameValue:Any, stateValue:Any, repeatValue:Any, subNameValue:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
@@ -31,11 +31,11 @@ UO.SetEvent(nameValue:Any, stateValue:Any, repeatValue:Any, subNameValue:Any) ->
 
 ## Допустимые значения
 
-`eventName` — Legacy Yoko event name: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, or ChangeStamina (case-insensitive; optional leading ev is normalized).
+`eventName` — Legacy Basic event name: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, or ChangeStamina (case-insensitive; optional leading ev is normalized).
 - `enabled` — TRUE/FALSE or 1/0.
 - `repeatOrHandler` — TRUE/FALSE or 1/0 repeat flag; alternatively a SUB name or historical `exec <SUB>` / `_exec <SUB>` handler string.
 - `repeat` — FALSE/0 = one-shot; TRUE/1 = remain armed after each matching event.
-- `handler` — Loaded Yoko SUB name, or historical `exec <SUB>` / `_exec <SUB>` form.
+- `handler` — Loaded Basic SUB name, or historical `exec <SUB>` / `_exec <SUB>` form.
 
 ## Пропущенные аргументы
 

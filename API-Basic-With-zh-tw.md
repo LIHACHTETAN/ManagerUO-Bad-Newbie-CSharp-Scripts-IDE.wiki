@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: zh-tw -->
 
-With 將多個操作套用到同一個已保存的物件。成員名稱前的句點指向該物件。Yoko 也支援 With UO 與 With moduleName，明確指定命名空間；這兩種形式是引擎擴充。
+With 將多個操作套用到同一個已保存的物件。成員名稱前的句點指向該物件。Basic 也支援 With UO 與 With moduleName，明確指定命名空間；這兩種形式是引擎擴充。
 
 ## 完整語法
 

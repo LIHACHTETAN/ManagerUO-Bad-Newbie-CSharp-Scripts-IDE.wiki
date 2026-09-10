@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -25,7 +25,7 @@
 ## API Manual порожній
 
 1. Переконайтеся, що запущено повний `client`, а не `client-without-yoko`.
-2. Не відокремлюйте `ClassicUO.exe` від повного payload Yoko IDE/API.
+2. Не відокремлюйте `ClassicUO.exe` від повного payload Basic IDE/API.
 3. Закрийте IDE та клієнт, потім знову запустіть повний клієнт.
 4. Не копіюйте поверх нього каталоги IDE зі старішого пакета.
 5. Перевірте Output або журнали на помилки Runtime metadata чи локального Theia host.
@@ -34,7 +34,7 @@
 
 ## Run відкриває `launch.json`
 
-Використовуйте Yoko-команди вбудованого меню Run: **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging** або **Start Debugging**. Звичайна команда Theia/VS Code без відповідної конфігурації може відкрити `launch.json`; команди Yoko має надати комплектне Yoko-розширення.
+Використовуйте Basic-команди вбудованого меню Run: **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging** або **Start Debugging**. Звичайна команда Theia/VS Code без відповідної конфігурації може відкрити `launch.json`; команди Basic має надати комплектне Basic-розширення.
 
 ## `Already running: Main`
 
@@ -64,7 +64,7 @@
 
 Зелений означає роботу, жовтий — паузу, чорний/звичайний колір теми — вибраний зупинений скрипт.
 
-## Клієнт зависає під час Yoko-команди
+## Клієнт зависає під час Basic-команди
 
 Додайте `UO.Wait(...)` до повторюваних циклів, видаліть активні нескінченні цикли, не виконуйте великий синхронний пошук на кожній ітерації та поділіть важку роботу на невеликі кроки. Runtime й IDE мають бути з одного пакета.
 
@@ -93,7 +93,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

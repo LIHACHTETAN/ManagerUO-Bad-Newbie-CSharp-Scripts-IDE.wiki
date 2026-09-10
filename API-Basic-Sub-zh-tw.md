@@ -29,11 +29,11 @@ Return expression
 - `parameters / arguments` — 參數宣告在括號內，引數依宣告順序傳入。預設為 ByRef；ByVal 複製值，Optional 提供省略時的值，最後的 ParamArray 收集額外引數。型別、陣列、共享參照與回寫規則請參閱五個參數章節。
 - `statements / End Sub` — 內容可以為空，但必須以 End Sub 結束。每次呼叫都有自己的區域變數，遞迴也一樣。程序宣告位於檔案或模組層級，不能巢狀宣告於其他程序內。
 - `Call` — name(arguments) 可省略 Call。Call name arguments 也允許不加括號；Call name 呼叫無參數程序。Call 會丟棄回傳值。引數運算式保留原有意義，自己的程序不會自動加上 UO.。
-- `Exit Sub / Return` — Exit Sub 或不帶運算式的 Return 結束目前這次呼叫。在 Sub 內使用 Return expression 是 Yoko 相容性擴充，普通 VB.NET Sub 沒有這種形式。Sub 內的 Exit Function 會造成載入錯誤。
+- `Exit Sub / Return` — Exit Sub 或不帶運算式的 Return 結束目前這次呼叫。在 Sub 內使用 Return expression 是 Basic 相容性擴充，普通 VB.NET Sub 沒有這種形式。Sub 內的 Exit Function 會造成載入錯誤。
 
 ## 傳回值
 
-End Sub、Exit Sub 及空 Return 產生 Unit，表示沒有有意義的結果，不是成功旗標或 ID。舊式 Yoko Sub 可用 Return expression 回傳運算式。ByRef 還能另外改變呼叫端變數。以回傳結果為主要用途時，建議使用 Function。
+End Sub、Exit Sub 及空 Return 產生 Unit，表示沒有有意義的結果，不是成功旗標或 ID。舊式 Basic Sub 可用 Return expression 回傳運算式。ByRef 還能另外改變呼叫端變數。以回傳結果為主要用途時，建議使用 Function。
 
 ## 行為
 
@@ -99,7 +99,7 @@ Batches.SumInto 以 ByRef 接收 total，將 3,-9,4 收集到 values。For Each 
 ### 3. 提早結束與收尾
 
 ```vb
-# Finish 設定 trace=1 後離開，trace=99 不執行。Finally 附加數字 2，透過 ByRef 將 trace=12 回寫。LegacyValue 示範 Yoko Sub 中的 Return 7。Main 回傳 12*10+7=127。trace 的數字由範例自行定義，不是遊戲結果代碼。
+# Finish 設定 trace=1 後離開，trace=99 不執行。Finally 附加數字 2，透過 ByRef 將 trace=12 回寫。LegacyValue 示範 Basic Sub 中的 Return 7。Main 回傳 12*10+7=127。trace 的數字由範例自行定義，不是遊戲結果代碼。
 Option Explicit On
 Sub Finish(ByRef trace)
     Try
@@ -124,7 +124,7 @@ End Sub
 
 **參數與執行說明:**
 
-Finish 設定 trace=1 後離開，trace=99 不執行。Finally 附加數字 2，透過 ByRef 將 trace=12 回寫。LegacyValue 示範 Yoko Sub 中的 Return 7。Main 回傳 12*10+7=127。trace 的數字由範例自行定義，不是遊戲結果代碼。
+Finish 設定 trace=1 後離開，trace=99 不執行。Finally 附加數字 2，透過 ByRef 將 trace=12 回寫。LegacyValue 示範 Basic Sub 中的 Return 7。Main 回傳 12*10+7=127。trace 的數字由範例自行定義，不是遊戲結果代碼。
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: subrutine / parameters / returnStatement / exitProcedure

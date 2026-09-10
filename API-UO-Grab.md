@@ -1,10 +1,10 @@
 # UO.Grab
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Перемещение предметов](Runtime-API-22-Item-Movement)
 
-Подбирает указанный предмет и перемещает его в рюкзак через маршрут Yoko/ClassicUO Grab.
+Подбирает указанный предмет и перемещает его в рюкзак через маршрут Basic/ClassicUO Grab.
 
 ## Синтаксис
 
@@ -19,13 +19,13 @@ UO.Grab(amount:String, id:String) -> Integer
 UO.Grab(id:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
 | Имя | Назначение |
 | --- | --- |
-| `id` | Object/mobile serial or a supported Yoko object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
+| `id` | Object/mobile serial or a supported Basic object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
 | `amount` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
 | `Count` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
 | `ObjID` | Object/mobile/item serial. Use 0 only when the command explicitly documents 0 as a sentinel. |

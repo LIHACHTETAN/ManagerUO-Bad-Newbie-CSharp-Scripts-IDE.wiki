@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-このセクションでは、**Age of Power** ゲームサーバーを ClassicUO および Yoko Injection のドキュメントとは分けて説明します。
+このセクションでは、**Age of Power** ゲームサーバーを ClassicUO および Basic IDE のドキュメントとは分けて説明します。
 
 ## セクション
 
@@ -44,7 +44,7 @@
 
 ## コマンドに関する重要事項
 
-Age of Power のコマンドは発言としてサーバーへ送信されます。ClassicUO のローカルコンソールコマンドではなく、[Yoko API マニュアル](JA-API-Manual)の一部でもありません。Yoko スクリプトでは `UO.Say(...)` を使って送信します。
+Age of Power のコマンドは発言としてサーバーへ送信されます。ClassicUO のローカルコンソールコマンドではなく、[Basic API マニュアル](JA-API-Manual)の一部でもありません。Basic スクリプトでは `UO.Say(...)` を使って送信します。
 
 関連項目: [日本語ガイド](Manual-JA)。
 
@@ -53,7 +53,7 @@ Age of Power のコマンドは発言としてサーバーへ送信されます�
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

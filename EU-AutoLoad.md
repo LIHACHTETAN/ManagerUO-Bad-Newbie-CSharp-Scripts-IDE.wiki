@@ -5,7 +5,7 @@
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -38,19 +38,19 @@ The root of `Autoload` is reserved for AutoLoad files and the `Scripts` director
 
 ## Select the active AutoLoad
 
-1. Open **Options → Yoko Injection**.
+1. Open **Options → Basic IDE**.
 2. Choose a file in the AutoLoad field.
 3. Press **Apply**.
 
 The selection is stored per character in `YokoAutoloadFile`; its default value is `autoload.sc`. On entering the game scene, Runtime loads only the selected file and starts its `SUB Main()`. Other files in the directory do not start automatically.
 
-## Yoko Auto Load macro action
+## Basic Auto Load macro action
 
-In **Options → Macros → Classic**, **Yoko Auto Load** reads procedures from the selected AutoLoad, displays them in its procedure list, and lets a procedure be assigned to a key or button. Activating the binding executes that procedure through the shared Yoko Runtime. Changing the character or its selected AutoLoad changes the available list.
+In **Options → Macros → Classic**, **Basic Auto Load** reads procedures from the selected AutoLoad, displays them in its procedure list, and lets a procedure be assigned to a key or button. Activating the binding executes that procedure through the shared Basic Runtime. Changing the character or its selected AutoLoad changes the available list.
 
-## Yoko Example macro action
+## Basic Example macro action
 
-**Yoko Example** stores a complete small script inside the normal macro profile. The editor uses a readable dark theme with light text, a visible caret and selection.
+**Basic Example** stores a complete small script inside the normal macro profile. The editor uses a readable dark theme with light text, a visible caret and selection.
 
 ```vb
 SUB Main()
@@ -60,7 +60,7 @@ END SUB
 
 To use it:
 
-1. add **Yoko Example** to a macro;
+1. add **Basic Example** to a macro;
 2. open its source editor;
 3. write code between `SUB Main()` and `END SUB`;
 4. assign the macro to a key;
@@ -69,7 +69,7 @@ To use it:
 
 The example is stored with ordinary profile bindings, not as an extra file in the `Autoload` root. It does not replace the selected AutoLoad.
 
-## Saving from Yoko IDE
+## Saving from Basic IDE
 
 - a new unnamed document saved normally goes to `Autoload\Scripts`;
 - a file opened from disk is saved back to its original path;
@@ -94,14 +94,14 @@ SUB Main()
 END SUB
 ```
 
-`Main` starts on entry to the game scene. `PrintStatus` can be selected by **Yoko Auto Load** if it appears in the procedure list generated from this file.
+`Main` starts on entry to the game scene. `PrintStatus` can be selected by **Basic Auto Load** if it appears in the procedure list generated from this file.
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigation:**
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

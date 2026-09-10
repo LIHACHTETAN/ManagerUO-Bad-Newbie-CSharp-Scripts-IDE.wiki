@@ -5,7 +5,7 @@
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -52,7 +52,7 @@ Ein vollständiger Eintrag enthält, soweit die Runtime diese Angaben bereitstel
 - zulässige Parameterwerte;
 - Datenquelle und Route zum ClassicUO-Aufruf;
 - verwandte Eigenschaften und Elemente;
-- gültige Beispiele im Yoko-Script-Syntax.
+- gültige Beispiele im Basic-Script-Syntax.
 
 Bezeichner, Kommando- und Parameternamen werden bei einer Übersetzung nicht verändert.
 
@@ -64,7 +64,7 @@ Eigene `SUB` und `FUNCTION` aus AutoLoad oder `Autoload\Scripts` werden nicht in
 
 Bei Auswahl eines Befehls erscheint zuerst eine kompakte Karte mit Name, Typ, Kurzsignatur und Rückgabewert (oder Effekt).
 
-**Erweiterte Informationen** zeigt alle Overloads, Parameter, Standardwerte, Einschränkungen, Abhängigkeiten, Runtime-Route, verwandte Elemente und ein gültiges Yoko-Script-Beispiel. Syntax und Rückgabe bleiben in beiden Ansichten sichtbar.
+**Erweiterte Informationen** zeigt alle Overloads, Parameter, Standardwerte, Einschränkungen, Abhängigkeiten, Runtime-Route, verwandte Elemente und ein gültiges Basic-Script-Beispiel. Syntax und Rückgabe bleiben in beiden Ansichten sichtbar.
 
 ## API Inspector und Debugger
 
@@ -94,21 +94,21 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 Diese Kontrolle verhindert veraltete Einträge, nicht registrierte Befehle, falsche overloads und Beispiele in einem nicht unterstützten Syntax.
 
 ## Wenn das Manual leer ist
 
-Prüfen Sie, ob die Full-Edition verwendet wird, ob alle Yoko-/Theia-Dateien neben `ClassicUO.exe` vorhanden sind und ob keine alten IDE-Dateien darüberkopiert wurden. Eine leere linke Navigation bedeutet meist, dass die Oberfläche geöffnet wurde, aber der Runtime-Katalog nicht geladen wurde. Details stehen unter [Fehlerbehebung](DE-Troubleshooting).
+Prüfen Sie, ob die Full-Edition verwendet wird, ob alle Basic-/Theia-Dateien neben `ClassicUO.exe` vorhanden sind und ob keine alten IDE-Dateien darüberkopiert wurden. Eine leere linke Navigation bedeutet meist, dass die Oberfläche geöffnet wurde, aber der Runtime-Katalog nicht geladen wurde. Details stehen unter [Fehlerbehebung](DE-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigation:**
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

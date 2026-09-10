@@ -114,12 +114,12 @@ Sends a tokenized 0x73 ping packet and waits for the matching server echo up to 
 <a id="api-uo-clearfigures"></a>
 ### [UO.ClearFigures](API-UO-ClearFigures)
 
-Clears every client-side map figure created through the Yoko `AddFigure` API. Normal World Map marker files/user markers are not affected.
+Clears every client-side map figure created through the Basic `AddFigure` API. Normal World Map marker files/user markers are not affected.
 
 <a id="api-uo-clearinfowindow"></a>
 ### [UO.ClearInfoWindow](API-UO-ClearInfoWindow)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-closeuo"></a>
 ### [UO.CloseUO](API-UO-CloseUO)
@@ -134,22 +134,22 @@ Reads or updates the current client UI/Gump state through the registered Yoko/Cl
 <a id="api-uo-connect"></a>
 ### [UO.Connect](API-UO-Connect)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-consoleentryreply"></a>
 ### [UO.ConsoleEntryReply](API-UO-ConsoleEntryReply)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-consoleentryunicodereply"></a>
 ### [UO.ConsoleEntryUnicodeReply](API-UO-ConsoleEntryUnicodeReply)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-convertintegertoflags"></a>
 ### [UO.ConvertIntegerToFlags](API-UO-ConvertIntegerToFlags)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-disarm"></a>
 ### [UO.Disarm](API-UO-Disarm)
@@ -159,7 +159,7 @@ Operates on the active Yoko/ClassicUO runtime, network or profile state through 
 <a id="api-uo-disconnect"></a>
 ### [UO.Disconnect](API-UO-Disconnect)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-dismount"></a>
 ### [UO.Dismount](API-UO-Dismount)
@@ -219,7 +219,7 @@ Writes to the Info Window through the client text-information route. It does not
 <a id="api-uo-fillnewwindow"></a>
 ### [UO.FillNewWindow](API-UO-FillNewWindow)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-filterspeech"></a>
 ### [UO.FilterSpeech](API-UO-FilterSpeech)
@@ -264,7 +264,7 @@ Compatibility alias for the pattern-selection state used by journal searches. Fo
 <a id="api-uo-funrunning"></a>
 ### [UO.FunRunning](API-UO-FunRunning)
 
-Возвращает 1, если процедура найдена менеджером Yoko и сейчас выполняется, иначе 0. Аргумент — имя процедуры.
+Возвращает 1, если процедура найдена менеджером Basic и сейчас выполняется, иначе 0. Аргумент — имя процедуры.
 
 <a id="api-uo-gameserveripstring"></a>
 ### [UO.GameServerIPString](API-UO-GameServerIPString)
@@ -334,7 +334,7 @@ Reads Dexterity from `PlayerMobile`. `UO.GetDex()` is equivalent to reading the 
 <a id="api-uo-getflags"></a>
 ### [UO.GetFlags](API-UO-GetFlags)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getflying"></a>
 ### [UO.GetFlying](API-UO-GetFlying)
@@ -419,7 +419,7 @@ Enumerates loaded World.Mobiles only; ordinary Item objects are excluded. Option
 <a id="api-uo-getquestarrow"></a>
 ### [UO.GetQuestArrow](API-UO-GetQuestArrow)
 
-Returns the quest-arrow state directly as [exists, x, y]. This is the Yoko adaptation of the historical Pascal var/out point.
+Returns the quest-arrow state directly as [exists, x, y]. This is the Basic adaptation of the historical Pascal var/out point.
 
 <a id="api-uo-getresist"></a>
 ### [UO.GetResist](API-UO-GetResist)
@@ -454,7 +454,7 @@ Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the a
 <a id="api-uo-gettooltip"></a>
 ### [UO.GetTooltip](API-UO-GetTooltip)
 
-Reads the current Object Property List. If the OPL is not cached yet, Yoko requests it from the shard and waits up to approximately **200 ms**, polling without blocking the ClassicUO UI thread. If data arrives, the object name and property text are combined into one string.
+Reads the current Object Property List. If the OPL is not cached yet, Basic requests it from the shard and waits up to approximately **200 ms**, polling without blocking the ClassicUO UI thread. If data arrives, the object name and property text are combined into one string.
 
 <a id="api-uo-gettooltiprec"></a>
 ### [UO.GetTooltipRec](API-UO-GetTooltipRec)
@@ -479,7 +479,7 @@ If structured OPL data is not cached, requests it and waits up to approximately 
 <a id="api-uo-help"></a>
 ### [UO.Help](API-UO-Help)
 
-Печатает подсказку об использовании UO.* и пути к Manual в настройках Yoko. Это краткая подсказка, а не загрузка справки из интернета.
+Печатает подсказку об использовании UO.* и пути к Manual в настройках Basic. Это краткая подсказка, а не загрузка справки из интернета.
 
 <a id="api-uo-helprequest"></a>
 ### [UO.HelpRequest](API-UO-HelpRequest)
@@ -494,27 +494,27 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-http-body"></a>
 ### [UO.HTTP_Body](API-UO-HTTP_Body)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-http-get"></a>
 ### [UO.HTTP_Get](API-UO-HTTP_Get)
 
-Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported Yoko MemoryStream/File target.
+Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported Basic MemoryStream/File target.
 
 <a id="api-uo-http-header"></a>
 ### [UO.HTTP_Header](API-UO-HTTP_Header)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-http-post"></a>
 ### [UO.HTTP_Post](API-UO-HTTP_Post)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-info"></a>
 ### [UO.Info](API-UO-Info)
 
-Без аргумента включает локальный прицел для выбора загруженного предмета или персонажа. После выбора открывает окно Yoko Object Information и выводит информацию в журнал. Форма Info(serial) сразу выводит текст об указанном объекте в журнал и не открывает инспектор. Если интерактивный выбор недоступен, форма без аргумента использует lasttarget. Для земли и статических тайлов служит InfoTile.
+Без аргумента включает локальный прицел для выбора загруженного предмета или персонажа. После выбора открывает окно Basic Object Information и выводит информацию в журнал. Форма Info(serial) сразу выводит текст об указанном объекте в журнал и не открывает инспектор. Если интерактивный выбор недоступен, форма без аргумента использует lasttarget. Для земли и статических тайлов служит InfoTile.
 
 <a id="api-uo-infocolor"></a>
 ### [UO.InfoColor](API-UO-InfoColor)
@@ -624,7 +624,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-losoptions"></a>
 ### [UO.LOSOptions](API-UO-LOSOptions)
 
-`LOSOptions` is no longer a state-only setting. `UO.CheckLOS(...)` consumes the current value on every check. The Yoko implementation evaluates the currently loaded ClassicUO map, land, static, multi and world-item tile data. Walls and impassable tiles block LOS; RunUO mode also respects `NoShoot`; POL can opt into `NoShoot` and window-through behavior with the flags above.
+`LOSOptions` is no longer a state-only setting. `UO.CheckLOS(...)` consumes the current value on every check. The Basic implementation evaluates the currently loaded ClassicUO map, land, static, multi and world-item tile data. Walls and impassable tiles block LOS; RunUO mode also respects `NoShoot`; POL can opt into `NoShoot` and window-through behavior with the flags above.
 
 <a id="api-uo-mfgi"></a>
 ### [UO.MFGI](API-UO-MFGI)
@@ -764,7 +764,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-setarextparams"></a>
 ### [UO.SetARExtParams](API-UO-SetARExtParams)
 
-The values are no longer stored as inert runtime-only strings. Yoko passes them into the actual ClassicUO reconnect selection pipeline:
+The values are no longer stored as inert runtime-only strings. Basic passes them into the actual ClassicUO reconnect selection pipeline:
 
 <a id="api-uo-setarm"></a>
 ### [UO.SetArm](API-UO-SetArm)
@@ -804,7 +804,7 @@ The values are no longer stored as inert runtime-only strings. Yoko passes them 
 <a id="api-uo-setevent"></a>
 ### [UO.SetEvent](API-UO-SetEvent)
 
-Registers or removes a legacy Yoko event handler. Registration captures the current state and does **not** execute the handler immediately. Supported live events are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina`; they are evaluated while the script yields through `UO.Wait`. `repeat=FALSE/0` is one-shot and is automatically disabled after the first matching transition; `repeat=TRUE/1` remains armed. For historical compatibility, a non-numeric third argument such as `'exec OnChange'` is treated as the handler name and enables repeating mode.
+Registers or removes a legacy Basic event handler. Registration captures the current state and does **not** execute the handler immediately. Supported live events are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina`; they are evaluated while the script yields through `UO.Wait`. `repeat=FALSE/0` is one-shot and is automatically disabled after the first matching transition; `repeat=TRUE/1` remains armed. For historical compatibility, a non-numeric third argument such as `'exec OnChange'` is treated as the handler name and enables repeating mode.
 
 <a id="api-uo-seteventproc"></a>
 ### [UO.SetEventProc](API-UO-SetEventProc)
@@ -874,7 +874,7 @@ Controls automatic diagnostic output to the Info Window. When silent mode is dis
 <a id="api-uo-stealthinfo"></a>
 ### [UO.StealthInfo](API-UO-StealthInfo)
 
-Returns information about the actual product version and embedded ClassicUO / BadNewbie / Yoko Injection runtime as `[productName, productVersion, clientPath]`. The version is sourced from the current Yoko IDE product version instead of the old hard-coded compatibility value `1.0`.
+Returns information about the actual product version and embedded ClassicUO / BadNewbie / Basic IDE runtime as `[productName, productVersion, clientPath]`. The version is sourced from the current Basic IDE product version instead of the old hard-coded compatibility value `1.0`.
 
 <a id="api-uo-str"></a>
 ### [UO.Str](API-UO-Str)
@@ -919,7 +919,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-useproxy"></a>
 ### [UO.UseProxy](API-UO-UseProxy)
 
-Compatibility query for proxy mode. The current ClassicUO/Yoko embedded runtime does not expose a separate proxy transport, so this returns `0` rather than pretending the normal game connection is a proxy.
+Compatibility query for proxy mode. The current ClassicUO/Basic embedded runtime does not expose a separate proxy transport, so this returns `0` rather than pretending the normal game connection is a proxy.
 
 <a id="api-uo-userec"></a>
 ### [UO.UseRec](API-UO-UseRec)
@@ -939,4 +939,4 @@ Replays the command and typed arguments stored by the `UO.SetRec()` recorder thr
 <a id="api-uo-version"></a>
 ### [UO.Version](API-UO-Version)
 
-Prints the real Yoko product version from the active ClassicUO / BadNewbie / Yoko Injection client. The value is sourced from the live product-version bridge and is not a hard-coded compatibility placeholder.
+Prints the real Basic product version from the active ClassicUO / BadNewbie / Basic IDE client. The value is sourced from the live product-version bridge and is not a hard-coded compatibility placeholder.

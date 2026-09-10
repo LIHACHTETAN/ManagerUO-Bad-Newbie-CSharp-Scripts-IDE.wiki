@@ -1,11 +1,11 @@
-# Yoko Injection Runtime та IDE
+# Basic IDE Runtime та IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навігація:**
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -22,13 +22,13 @@
 - [Каталог предметів](UA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime виконує скрипти Yoko BASIC і спрямовує зареєстровані виклики `UO.*` до ClassicUO. Вбудоване середовище розробки засноване на Eclipse Theia з редактором Monaco та мовним розширенням Yoko.
+Basic Runtime виконує скрипти Basic і спрямовує зареєстровані виклики `UO.*` до ClassicUO. Вбудоване середовище розробки засноване на Eclipse Theia з редактором Monaco та мовним розширенням Basic.
 
 ## Точка входу та індексація
 
 ```vb
 SUB Main()
-    UO.Print('Yoko запущено')
+    UO.Print('Basic запущено')
 END SUB
 ```
 
@@ -37,7 +37,7 @@ END SUB
 ## Області IDE
 
 - **Explorer** — файли та вибраний екземпляр скрипта;
-- **Editor** — вихідний код Yoko BASIC;
+- **Editor** — вихідний код Basic;
 - **Outline** — `SUB` і `FUNCTION` вибраного файла;
 - **Problems** — помилки з переходом до рядка;
 - **Output / Debug Console** — хронологічні повідомлення;
@@ -99,7 +99,7 @@ END SUB
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

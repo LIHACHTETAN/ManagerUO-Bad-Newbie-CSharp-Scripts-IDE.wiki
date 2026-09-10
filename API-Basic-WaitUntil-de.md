@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: de -->
 
-Wait Until prüft eine Bedingung bis zum Erfolg oder Zeitablauf. Es ist eine Yoko-Basic-Erweiterung, keine VB.NET-Anweisung. Sie läuft im aktuellen Skript ohne neuen Thread oder weiteren Prozedurstart.
+Wait Until prüft eine Bedingung bis zum Erfolg oder Zeitablauf. Es ist eine Basic-Erweiterung, keine VB.NET-Anweisung. Sie läuft im aktuellen Skript ohne neuen Thread oder weiteren Prozedurstart.
 
 ## Genaue Syntax
 

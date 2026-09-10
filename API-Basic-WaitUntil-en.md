@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: en -->
 
-Wait Until repeatedly tests a condition until it succeeds or the time limit expires. This is a Yoko Basic extension, not a VB.NET statement. It runs in the current script and does not create a thread or start another procedure.
+Wait Until repeatedly tests a condition until it succeeds or the time limit expires. This is a Basic extension, not a VB.NET statement. It runs in the current script and does not create a thread or start another procedure.
 
 ## Exact syntax
 

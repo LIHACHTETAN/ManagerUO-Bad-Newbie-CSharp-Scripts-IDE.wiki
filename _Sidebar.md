@@ -27,11 +27,11 @@
 - [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power)
 - [Ресурси та способи отримання](UA-Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](UA-Yoko)
-- [Yoko IDE](UA-Yoko)
-- [Швидкий старт скриптів](UA-Yoko)
+- [Runtime](UA-Basic)
+- [Basic IDE](UA-Basic)
+- [Швидкий старт скриптів](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual та Inspector](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

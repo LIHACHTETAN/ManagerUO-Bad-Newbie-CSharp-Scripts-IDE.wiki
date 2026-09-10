@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -38,7 +38,7 @@
 Runtime registration → API Manual
 ```
 
-Старий довідковий текст не доводить існування команди. Символ входить до Runtime Manual лише тоді, коли його зареєстровано поточним Yoko Runtime. Зареєстровані символи, яких немає у старих даних, додаються з Runtime metadata; старі незареєстровані символи відкидаються.
+Старий довідковий текст не доводить існування команди. Символ входить до Runtime Manual лише тоді, коли його зареєстровано поточним Basic Runtime. Зареєстровані символи, яких немає у старих даних, додаються з Runtime metadata; старі незареєстровані символи відкидаються.
 
 ## Вміст запису API
 
@@ -52,7 +52,7 @@ Runtime registration → API Manual
 - джерело даних і маршрут виклику до ClassicUO;
 - ігноровані або сумісні параметри, якщо вони є;
 - пов’язані властивості та елементи;
-- правильний приклад у синтаксисі Yoko Script.
+- правильний приклад у синтаксисі Basic Script.
 
 Назви команд, параметрів і синтаксис коду не перекладаються.
 
@@ -64,7 +64,7 @@ Runtime registration → API Manual
 
 Після вибору команди спочатку показується компактна картка: точна назва, тип, короткий синтаксис і return (або ефект).
 
-**Розширена інформація** відкриває всі overload, вимоги до параметрів, значення за замовчуванням, допустимі значення, обмеження, залежності, маршрут Runtime, пов’язані елементи та робочий приклад Yoko Script. Синтаксис і return залишаються видимими в обох режимах.
+**Розширена інформація** відкриває всі overload, вимоги до параметрів, значення за замовчуванням, допустимі значення, обмеження, залежності, маршрут Runtime, пов’язані елементи та робочий приклад Basic Script. Синтаксис і return залишаються видимими в обох режимах.
 
 ## Inspector, debugger і Output
 
@@ -88,7 +88,7 @@ Locals, globals, watches і call frames належать панелям нала
 
 ## Мови
 
-Пояснення Manual підтримують коди `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA` і `KO`. Назви Runtime-символів та Yoko-синтаксис лишаються незмінними, щоб код не залежав від мови інтерфейсу.
+Пояснення Manual підтримують коди `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA` і `KO`. Назви Runtime-символів та Basic-синтаксис лишаються незмінними, щоб код не залежав від мови інтерфейсу.
 
 ## Аудит відповідності
 
@@ -99,7 +99,7 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 Це підтверджує відповідність каталогу, але не замінює ігровий тест на сервері. Якщо навігація порожня, відкрийте [усунення проблем](UA-Troubleshooting).
@@ -109,7 +109,7 @@ Invalid Yoko Script examples: 0
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

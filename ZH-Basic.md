@@ -1,11 +1,11 @@
-# Yoko Runtime 與 IDE
+# Basic Runtime 與 IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **導覽:**
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime 執行 Yoko BASIC 腳本，並把 `UO.*` 呼叫連接到 ClassicUO 的實際功能。內建 IDE 使用 **Eclipse Theia** 與 Monaco 編輯器。
+Basic Runtime 執行 Basic 腳本，並把 `UO.*` 呼叫連接到 ClassicUO 的實際功能。內建 IDE 使用 **Eclipse Theia** 與 Monaco 編輯器。
 
 ## 腳本進入點
 
@@ -30,7 +30,7 @@ Yoko Runtime 執行 Yoko BASIC 腳本，並把 `UO.*` 呼叫連接到 ClassicUO 
 
 ```vb
 SUB Main()
-    UO.Print('Hello from Yoko')
+    UO.Print('Hello from Basic')
 END SUB
 ```
 
@@ -39,7 +39,7 @@ END SUB
 ## IDE 面板
 
 - **Explorer**：檔案與目前腳本；
-- **Editor**：Yoko BASIC 編輯器；
+- **Editor**：Basic 編輯器；
 - **Outline**：目前檔案的 `SUB` 與 `FUNCTION`；
 - **Problems**：語法與驗證問題，可跳至來源行；
 - **Output / Debug Console**：按時間排序的輸出；
@@ -105,7 +105,7 @@ Runtime 使用隔離工作內容、準備好的來源快取、協作式 yielding
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

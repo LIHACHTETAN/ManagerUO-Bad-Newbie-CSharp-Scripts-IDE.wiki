@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -29,7 +29,7 @@
 ### Профиль персонажа
 
 - выбранный AutoLoad-файл;
-- макросы и Yoko Example;
+- макросы и Basic Example;
 - локальные подписи предметов;
 - большинство игровых настроек интерфейса;
 - компоновка и параметры конкретного персонажа.
@@ -65,7 +65,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

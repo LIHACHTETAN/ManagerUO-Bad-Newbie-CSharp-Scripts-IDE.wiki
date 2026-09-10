@@ -5,7 +5,7 @@
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -35,8 +35,8 @@ The ready client is built as a NativeAOT Windows application. The .NET SDK is no
 
 The distribution contains two client editions:
 
-- `client` — Bad Newbie plus Yoko Injection Runtime, IDE and API Manual;
-- `client-without-yoko` — Bad Newbie without the Yoko interface and Runtime.
+- `client` — Bad Newbie plus Basic IDE Runtime, IDE and API Manual;
+- `client-without-yoko` — Bad Newbie without the Basic interface and Runtime.
 
 The matching source trees are `project` and `project-without-yoko`. Optional client-private fonts are stored in `open-font-pack`; build and test evidence is stored in `verification`.
 
@@ -55,23 +55,23 @@ Game data is not distributed with this project. The selected data set must be co
 Compare its SHA-256 value with the `.sha256.txt` file published beside that archive:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 The displayed hash must match the published value exactly. The exact archive name may differ.
 
-## First Yoko start
+## First Basic start
 
 In the full client:
 
-1. open **Options → Yoko Injection**;
+1. open **Options → Basic IDE**;
 2. choose an AutoLoad file for the current character and press **Apply**;
-3. open Yoko IDE;
+3. open Basic IDE;
 4. create or open a script containing `SUB Main()`;
 5. validate it with `F6`;
 6. run the current script with `F5`, or start `SUB Main()` without debugging with `Ctrl+F5`.
 
-See [Yoko Runtime and IDE](EU-Yoko) and [AutoLoad and macros](EU-AutoLoad).
+See [Basic Runtime and IDE](EU-Basic) and [AutoLoad and macros](EU-AutoLoad).
 
 ## Updating an existing installation
 
@@ -82,7 +82,7 @@ Back up your own profiles, AutoLoad files, `Autoload\Scripts` and custom `Fonts`
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

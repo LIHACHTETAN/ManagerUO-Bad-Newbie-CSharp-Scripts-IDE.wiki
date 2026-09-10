@@ -1,1 +1,1 @@
-ClassicUO — Bad Newbie & Yoko Injection Edition
+ClassicUO - Bad Newbie & Basic IDE Edition

@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. `client-without-yoko` ではなく、フル版 `client` を使っていることを確認します。
 2. `ClassicUO.exe` だけを別フォルダーへコピーして起動しないでください。
-3. Yoko IDE／API payload がフルクライアントの他ファイルと同じセットにあることを確認します。
+3. Basic IDE／API payload がフルクライアントの他ファイルと同じセットにあることを確認します。
 4. IDE と ClassicUO を閉じ、フルクライアントのフォルダーから再起動します。
 5. 古いアーカイブの IDE、extension、Runtime を現在のフォルダーへ上書きしないでください。
 6. Output／Logs で Runtime metadata または local Theia host の読み込みエラーを確認します。
@@ -35,7 +35,7 @@
 
 ## Run で `launch.json` が開く
 
-Yoko extension の **Run Current Script**、**Start Script (`SUB Main`) / Run Without Debugging**、**Start Debugging** を使ってください。一般の Theia／VS Code コマンドは、対応する debug configuration がない場合に `launch.json` を開くことがあります。
+Basic extension の **Run Current Script**、**Start Script (`SUB Main`) / Run Without Debugging**、**Start Debugging** を使ってください。一般の Theia／VS Code コマンドは、対応する debug configuration がない場合に `launch.json` を開くことがあります。
 
 ## `Already running: Main`
 
@@ -65,7 +65,7 @@ step command は debugger が実行可能な文で停止中の場合だけ使え
 
 緑は running、黄は paused、黒／通常テーマ色は選択中かつ stopped です。
 
-## Yoko コマンドでクライアントが一時停止する
+## Basic コマンドでクライアントが一時停止する
 
 - 長い loop に `UO.Wait(...)` を追加；
 - 待機のない active infinite loop を削除；
@@ -73,9 +73,9 @@ step command は debugger が実行可能な文で停止中の場合だけ使え
 - 重い処理を yielding 可能な小さな段階へ分割；
 - Macro、Runtime、IDE が同じクライアント一式であることを確認。
 
-## Yoko Auto Load に procedure がない
+## Basic Auto Load に procedure がない
 
-- **Options → Yoko Injection** で正しい AutoLoad を選び **Apply**；
+- **Options → Basic IDE** で正しい AutoLoad を選び **Apply**；
 - ファイルが `Autoload` 直下にあることを確認；
 - 拡張子が `.sc`、`.inj`、`.bas`、`.txt` のいずれかを確認；
 - procedure 構文が完全であることを確認；
@@ -118,7 +118,7 @@ self／Other Player／NPC/Monster の同じグループ設定を使っている�
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

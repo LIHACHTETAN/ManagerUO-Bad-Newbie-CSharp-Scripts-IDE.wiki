@@ -139,7 +139,7 @@ The getter returns the stored non-negative cost; the setter clamps negative inpu
 <a id="api-uo-removefigure"></a>
 ### [UO.RemoveFigure](API-UO-RemoveFigure)
 
-Removes the corresponding client-side overlay from `WorldMapGump` and from Yoko runtime figure state.
+Removes the corresponding client-side overlay from `WorldMapGump` and from Basic runtime figure state.
 
 <a id="api-uo-removefromparty"></a>
 ### [UO.RemoveFromParty](API-UO-RemoveFromParty)

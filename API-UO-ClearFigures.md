@@ -1,10 +1,10 @@
 # UO.ClearFigures
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Clears every client-side map figure created through the Yoko `AddFigure` API. Normal World Map marker files/user markers are not affected.
+Clears every client-side map figure created through the Basic `AddFigure` API. Normal World Map marker files/user markers are not affected.
 
 ## Синтаксис
 
@@ -12,7 +12,7 @@ Clears every client-side map figure created through the Yoko `AddFigure` API. No
 UO.ClearFigures() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Допустимые значения
 
@@ -24,7 +24,7 @@ No parameters; no argument defaults apply.
 
 ## Ограничения
 
-This operates only on Yoko figure overlays; it does not delete persisted `userMarkers` map files.
+This operates only on Basic figure overlays; it does not delete persisted `userMarkers` map files.
 
 ## Примеры
 

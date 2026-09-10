@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: it -->
 
-With raggruppa operazioni sullo stesso oggetto acquisito. Il punto iniziale seleziona un membro di tale oggetto. With UO e With moduleName sono estensioni Yoko per indicare esplicitamente uno spazio dei nomi.
+With raggruppa operazioni sullo stesso oggetto acquisito. Il punto iniziale seleziona un membro di tale oggetto. With UO e With moduleName sono estensioni Basic per indicare esplicitamente uno spazio dei nomi.
 
 ## Sintassi esatta
 

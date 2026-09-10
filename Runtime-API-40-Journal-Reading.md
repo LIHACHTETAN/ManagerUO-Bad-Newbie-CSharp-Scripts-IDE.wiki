@@ -44,12 +44,12 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 <a id="api-uo-colorprint"></a>
 ### [UO.ColorPrint](API-UO-ColorPrint)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-consoleprint"></a>
 ### [UO.ConsolePrint](API-UO-ConsolePrint)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-deletejournal"></a>
 ### [UO.DeleteJournal](API-UO-DeleteJournal)
@@ -59,7 +59,7 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 <a id="api-uo-getgumptextlines"></a>
 ### [UO.GetGumpTextLines](API-UO-GetGumpTextLines)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-getjournal"></a>
 ### [UO.GetJournal](API-UO-GetJournal)
@@ -169,7 +169,7 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 <a id="api-uo-print"></a>
 ### [UO.Print](API-UO-Print)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-sayu"></a>
 ### [UO.SayU](API-UO-SayU)
@@ -179,7 +179,7 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 <a id="api-uo-serverprint"></a>
 ### [UO.ServerPrint](API-UO-ServerPrint)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-setjournalline"></a>
 ### [UO.SetJournalLine](API-UO-SetJournalLine)
@@ -194,7 +194,7 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 <a id="api-uo-textprint"></a>
 ### [UO.TextPrint](API-UO-TextPrint)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-uoamessage"></a>
 ### [UO.UOAMessage](API-UO-UOAMessage)

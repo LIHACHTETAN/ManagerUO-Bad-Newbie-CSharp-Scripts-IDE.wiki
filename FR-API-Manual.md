@@ -5,7 +5,7 @@
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -38,7 +38,7 @@ Le catalogue suit une règle unique:
 Runtime registration → API Manual
 ```
 
-Un ancien texte de référence ne prouve pas l’existence d’une commande. Un symbole figure dans le Runtime Manual uniquement lorsqu’il est enregistré par le Yoko Runtime courant. Les symboles enregistrés absents des anciennes données sont ajoutés depuis les Runtime metadata; les anciens symboles non enregistrés sont exclus.
+Un ancien texte de référence ne prouve pas l’existence d’une commande. Un symbole figure dans le Runtime Manual uniquement lorsqu’il est enregistré par le Basic Runtime courant. Les symboles enregistrés absents des anciennes données sont ajoutés depuis les Runtime metadata; les anciens symboles non enregistrés sont exclus.
 
 ## Contenu d’une entrée API
 
@@ -52,7 +52,7 @@ Chaque élément peut présenter:
 - la source des données et la route d’appel vers ClassicUO;
 - les paramètres ignorés ou de compatibilité, le cas échéant;
 - les propriétés et éléments liés;
-- un exemple valide en syntaxe Yoko Script.
+- un exemple valide en syntaxe Basic Script.
 
 Les identifiants des commandes, paramètres et la syntaxe du code ne sont pas traduits.
 
@@ -64,7 +64,7 @@ Les `SUB` et `FUNCTION` définies par l’utilisateur dans AutoLoad ou `Autoload
 
 La sélection d’une commande affiche d’abord une fiche compacte avec son nom exact, son type, sa signature courte et sa valeur de retour (ou son effet).
 
-**Informations détaillées** dévoile toutes les surcharges, paramètres, valeurs par défaut, contraintes, dépendances, route Runtime, éléments liés et exemple Yoko Script. La syntaxe et le retour restent visibles dans les deux modes.
+**Informations détaillées** dévoile toutes les surcharges, paramètres, valeurs par défaut, contraintes, dépendances, route Runtime, éléments liés et exemple Basic Script. La syntaxe et le retour restent visibles dans les deux modes.
 
 ## Inspector, debugger et Output
 
@@ -88,7 +88,7 @@ Locals, globals, watches et call frames appartiennent aux panneaux du débogueur
 
 ## Langues
 
-Les explications du Manual prennent en charge les codes `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA` et `KO`. Les symboles Runtime et la syntaxe Yoko restent identiques afin que les scripts ne dépendent pas de la langue de l’interface.
+Les explications du Manual prennent en charge les codes `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA` et `KO`. Les symboles Runtime et la syntaxe Basic restent identiques afin que les scripts ne dépendent pas de la langue de l’interface.
 
 ## Audit de parité
 
@@ -99,7 +99,7 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 Cela vérifie la parité du catalogue, mais ne remplace pas un test de jeu côté serveur. Si la navigation est vide, consultez le [dépannage](FR-Troubleshooting).
@@ -109,7 +109,7 @@ Cela vérifie la parité du catalogue, mais ne remplace pas un test de jeu côt�
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

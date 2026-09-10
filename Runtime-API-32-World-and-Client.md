@@ -14,7 +14,7 @@
 <a id="api-uo-getmultiallparts"></a>
 ### [UO.GetMultiAllParts](API-UO-GetMultiAllParts)
 
-Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a Yoko array with this layout:
+Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a Basic array with this layout:
 
 <a id="api-uo-getmultipartsatposition"></a>
 ### [UO.GetMultiPartsAtPosition](API-UO-GetMultiPartsAtPosition)

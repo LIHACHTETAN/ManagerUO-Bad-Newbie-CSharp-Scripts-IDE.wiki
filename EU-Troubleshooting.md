@@ -5,7 +5,7 @@
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -25,7 +25,7 @@
 ## API Manual is empty
 
 1. Confirm that you started the full `client`, not `client-without-yoko`.
-2. Keep `ClassicUO.exe` beside the complete Yoko IDE/API payload.
+2. Keep `ClassicUO.exe` beside the complete Basic IDE/API payload.
 3. Close the IDE and client, then restart the full client.
 4. Do not copy IDE directories from an older package over the current files.
 5. Inspect Output or logs for Runtime metadata or local Theia host loading errors.
@@ -34,7 +34,7 @@ An empty navigation usually means the frontend opened but did not receive the Ru
 
 ## Run opens `launch.json`
 
-Use the Yoko commands in the embedded Run menu: **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging**, or **Start Debugging**. A generic Theia/VS Code command with no matching configuration can open `launch.json`; the Yoko commands must be provided by the bundled Yoko extension.
+Use the Basic commands in the embedded Run menu: **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging**, or **Start Debugging**. A generic Theia/VS Code command with no matching configuration can open `launch.json`; the Basic commands must be provided by the bundled Basic extension.
 
 ## `Already running: Main`
 
@@ -64,7 +64,7 @@ This is obsolete behavior. The current IDE indexes the whole document when opene
 
 Green means running, yellow means paused, and black/normal theme color marks a selected stopped script.
 
-## Client stalls during a Yoko command
+## Client stalls during a Basic command
 
 Add `UO.Wait(...)` to repeated loops, remove busy infinite loops, avoid a large synchronous search on every iteration, and split expensive work into small steps. Use Runtime and IDE files from the same package.
 
@@ -93,7 +93,7 @@ Verify the checkbox, door serial, range and server rules. The client sends the c
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

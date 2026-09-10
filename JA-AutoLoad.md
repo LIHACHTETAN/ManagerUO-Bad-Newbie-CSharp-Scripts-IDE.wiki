@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -38,7 +38,7 @@ Autoload\
 
 ## キャラクター用 AutoLoad の選択
 
-1. **Options → Yoko Injection** を開きます。
+1. **Options → Basic IDE** を開きます。
 2. AutoLoad 欄でファイルを選択します。
 3. **Apply** を押します。
 
@@ -46,21 +46,21 @@ Autoload\
 
 新しいファイルが一覧にない場合は、対応拡張子で `Autoload` 直下にあることを確認し、設定ページを再度開くか更新してください。
 
-## Yoko Auto Load マクロ
+## Basic Auto Load マクロ
 
-**Options → Macros → Classic** で **Yoko Auto Load** を追加します：
+**Options → Macros → Classic** で **Basic Auto Load** を追加します：
 
 - 現在のキャラクターが選択した AutoLoad の procedures だけを一覧化；
 - 実行する procedure を選択；
 - キーまたはボタンへマクロを割り当て；
 - プロファイルを保存；
-- 割り当てキーを押すと、共通 Yoko Runtime が procedure を実行。
+- 割り当てキーを押すと、共通 Basic Runtime が procedure を実行。
 
-別の AutoLoad を選ぶと procedure 一覧も変わります。現在の機能名は **Yoko Auto Load** であり、古い **Yoko Load** ではありません。
+別の AutoLoad を選ぶと procedure 一覧も変わります。現在の機能名は **Basic Auto Load** であり、古い **Basic Load** ではありません。
 
-## Yoko Example
+## Basic Example
 
-**Yoko Example** は通常のマクロプロファイル内に保存される独立した完全スクリプトです。`Autoload` に別ファイルを作る必要はありません。
+**Basic Example** は通常のマクロプロファイル内に保存される独立した完全スクリプトです。`Autoload` に別ファイルを作る必要はありません。
 
 ```vb
 SUB Main()
@@ -70,7 +70,7 @@ END SUB
 
 手順：
 
-1. マクロへ **Yoko Example** を追加；
+1. マクロへ **Basic Example** を追加；
 2. example editor を開く；
 3. `SUB Main()` と `END SUB` を残し、その間へコードを書く；
 4. キーを割り当て；
@@ -87,19 +87,19 @@ editor は暗い背景、明るい文字、見える caret、明確な selection
 | ディスクから開いたファイル | 元の完全パス |
 | Save All | 各変更ファイルの本来の保存先 |
 
-IDE は一般の新規スクリプトを AutoLoad 直下へ自動作成しません。新しい AutoLoad が必要なら、明示的に `Autoload` 直下へ保存し、**Options → Yoko Injection** で選択します。
+IDE は一般の新規スクリプトを AutoLoad 直下へ自動作成しません。新しい AutoLoad が必要なら、明示的に `Autoload` 直下へ保存し、**Options → Basic IDE** で選択します。
 
 ## 実行時の安定性
 
-Yoko Auto Load と Yoko Example は共通 Runtime のキューから起動され、マクロキー押下時にゲームスレッドを長時間占有しない設計です。ただし、スクリプト内の無限ループ、毎回の重い検索、yielding の欠如は遅延の原因になります。反復ループには適切な `UO.Wait(...)` を入れてください。
+Basic Auto Load と Basic Example は共通 Runtime のキューから起動され、マクロキー押下時にゲームスレッドを長時間占有しない設計です。ただし、スクリプト内の無限ループ、毎回の重い検索、yielding の欠如は遅延の原因になります。反復ループには適切な `UO.Wait(...)` を入れてください。
 
 ## 確認項目
 
 - 同じキャラクターで再ログインしても AutoLoad 選択が保持される；
 - キャラクターごとに別の選択を保存できる；
-- Yoko Auto Load が選択ファイルの procedures だけを表示する；
+- Basic Auto Load が選択ファイルの procedures だけを表示する；
 - 割り当てキーで選択 procedure が実行される；
-- Yoko Example が通常のマクロプロファイルへ保存される；
+- Basic Example が通常のマクロプロファイルへ保存される；
 - 新規 IDE ファイルは `Autoload\Scripts`、既存ファイルは元の場所へ保存される。
 
 <!-- LOCALIZED-NAVIGATION:START -->
@@ -107,7 +107,7 @@ Yoko Auto Load と Yoko Example は共通 Runtime のキューから起動され
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

@@ -1,6 +1,6 @@
 # UO.UseRec
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
@@ -12,7 +12,7 @@ Replays the command and typed arguments stored by the `UO.SetRec()` recorder thr
 UO.UseRec() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Допустимые значения
 
@@ -27,7 +27,7 @@ No parameters; no argument defaults apply.
 Call `UO.SetRec()`, execute one recordable legacy `UO.*` command, then call `UO.UseRec()`.
 - Replay is guarded against recursive re-recording.
 - `remain()` returns `1` while a valid recorded action is available and `0` when none is stored.
-- The historical Script.dll help did not define playback internals; the behavior above is the explicit ClassicUO/Yoko compatibility contract.
+- The historical Script.dll help did not define playback internals; the behavior above is the explicit ClassicUO/Basic compatibility contract.
 
 ## Примеры
 

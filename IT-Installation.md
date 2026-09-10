@@ -5,7 +5,7 @@
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -35,8 +35,8 @@ Il client pronto è un’applicazione NativeAOT. Per eseguirlo normalmente non �
 
 | Cartella | Contenuto |
 | --- | --- |
-| `client` | Bad Newbie, Yoko Injection Runtime, Yoko IDE, API Manual, AutoLoad e macro Yoko |
-| `client-without-yoko` | Bad Newbie senza Yoko Runtime, IDE e macro Yoko |
+| `client` | Bad Newbie, Basic IDE Runtime, Basic IDE, API Manual, AutoLoad e macro Basic |
+| `client-without-yoko` | Bad Newbie senza Basic Runtime, IDE e macro Basic |
 
 Le cartelle sorgenti corrispondenti sono `project` e `project-without-yoko`. Non mescolare file delle due edizioni.
 
@@ -56,17 +56,17 @@ Non spostare `ClassicUO.exe` senza le librerie e risorse adiacenti. Non copiare 
 Se accanto allo ZIP è pubblicato un file `.sha256.txt`, confrontare l’hash:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 Il valore ottenuto deve coincidere con quello pubblicato.
 
 ## Primo avvio dell’edizione completa
 
-1. Aprire **Options → Yoko Injection**.
+1. Aprire **Options → Basic IDE**.
 2. Selezionare il file AutoLoad del personaggio corrente.
 3. Premere **Apply**.
-4. Aprire Yoko IDE.
+4. Aprire Basic IDE.
 5. Creare o aprire uno script.
 6. Verificare che contenga una `SUB Main()` completa.
 7. Avviarlo con **Run Script** oppure `F5`.
@@ -92,9 +92,9 @@ Estrarre la nuova distribuzione in una cartella vuota e copiare soltanto i propr
 
 - La schermata di login appare e i dati di gioco vengono trovati.
 - **Options → Bad Newbie** si apre e **Apply** conserva le modifiche.
-- Nell’edizione completa si aprono Yoko IDE e API Manual.
+- Nell’edizione completa si aprono Basic IDE e API Manual.
 - Uno script minimo con `UO.Print(...)` si avvia e termina.
-- L’edizione Without Yoko non mostra la pagina Yoko né macro Yoko.
+- L’edizione Without Basic non mostra la pagina Basic né macro Basic.
 
 [Avanti: Bad Newbie](IT-Bad-Newbie)
 
@@ -103,7 +103,7 @@ Estrarre la nuova distribuzione in una cartella vuota e copiare soltanto i propr
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

@@ -1004,7 +1004,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddDir\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 directions: consumed by the AddDir branch"
       ]
@@ -1046,7 +1046,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the AddFindList branch",
         "ARGUMENT -> position 2 type: consumed by the AddFindList branch"
@@ -1072,7 +1072,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the AddFindList branch",
         "ARGUMENT -> position 2 type: consumed by the AddFindList branch",
@@ -1091,7 +1091,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddGate\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 bookSerial: consumed by the AddGate branch"
       ]
@@ -1148,7 +1148,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the AddIgnoreList branch",
         "ARGUMENT -> position 2 type: consumed by the AddIgnoreList branch"
@@ -1174,7 +1174,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the AddIgnoreList branch",
         "ARGUMENT -> position 2 type: consumed by the AddIgnoreList branch",
@@ -1239,7 +1239,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddRecall\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 bookSerial: consumed by the AddRecall branch"
       ]
@@ -1256,7 +1256,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddStep\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 directions: consumed by the AddStep branch"
       ]
@@ -1347,7 +1347,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddType\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 name: consumed by the AddType branch"
       ]
@@ -1368,7 +1368,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AddType\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 name: consumed by the AddType branch",
         "ARGUMENT -> position 2 type: consumed by the AddType branch"
@@ -1439,7 +1439,7 @@
       "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__40_14",
       "dependencies": [
-        "STATE -> Yoko user-static store",
+        "STATE -> Basic user-static store",
         "BRIDGE CONTRACT -> IApiBridge.AddUserStatic",
         "ARGUMENT -> position 1 graphic: static tile graphic ID",
         "ARGUMENT -> position 2 x: world X coordinate",
@@ -1488,7 +1488,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AllPrice\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -1504,7 +1504,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AllPrice\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 price: consumed by the AllPrice branch"
       ]
@@ -1525,7 +1525,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AllPrice\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 price: consumed by the AllPrice branch",
         "ARGUMENT -> position 2 type: consumed by the AllPrice branch"
@@ -2107,7 +2107,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"AutoMenu\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 prompt: consumed by the AutoMenu branch",
         "ARGUMENT -> position 2 choice: consumed by the AutoMenu branch"
@@ -2280,7 +2280,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"BoxHack\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -2296,7 +2296,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Buy branch"
       ]
@@ -2317,7 +2317,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Buy branch",
         "ARGUMENT -> position 2 color: consumed by the Buy branch"
@@ -2343,7 +2343,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Buy branch",
         "ARGUMENT -> position 2 color: consumed by the Buy branch",
@@ -2374,7 +2374,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Buy branch",
         "ARGUMENT -> position 2 color: consumed by the Buy branch",
@@ -2410,7 +2410,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Buy\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Buy branch",
         "ARGUMENT -> position 2 color: consumed by the Buy branch",
@@ -2483,7 +2483,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelGump\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -2499,7 +2499,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelGump\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 gumpId: consumed by the CancelGump branch"
       ]
@@ -2511,7 +2511,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelMenu\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -2522,7 +2522,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CancelMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -2901,7 +2901,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ChangeJournalLength\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 newLength: consumed by the ChangeJournalLength branch"
       ]
@@ -3204,7 +3204,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -3220,7 +3220,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the ClearFindList branch"
       ]
@@ -3245,7 +3245,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -3261,7 +3261,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ClearIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the ClearIgnoreList branch"
       ]
@@ -3588,7 +3588,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"CloseUO\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -3920,7 +3920,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the DeleteFindList branch"
       ]
@@ -3941,7 +3941,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the DeleteFindList branch",
         "ARGUMENT -> position 2 type: consumed by the DeleteFindList branch"
@@ -3967,7 +3967,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the DeleteFindList branch",
         "ARGUMENT -> position 2 type: consumed by the DeleteFindList branch",
@@ -3986,7 +3986,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the DeleteIgnoreList branch"
       ]
@@ -4007,7 +4007,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the DeleteIgnoreList branch",
         "ARGUMENT -> position 2 type: consumed by the DeleteIgnoreList branch"
@@ -4033,7 +4033,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DeleteIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the DeleteIgnoreList branch",
         "ARGUMENT -> position 2 type: consumed by the DeleteIgnoreList branch",
@@ -4143,7 +4143,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dismount\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -4346,7 +4346,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Drop\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 object: consumed by the Drop branch"
       ]
@@ -4367,7 +4367,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Drop\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 object: consumed by the Drop branch",
         "ARGUMENT -> position 2 count: consumed by the Drop branch"
@@ -4393,7 +4393,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Drop\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 object: consumed by the Drop branch",
         "ARGUMENT -> position 2 count: consumed by the Drop branch",
@@ -4514,7 +4514,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"DropHere\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 object: consumed by the DropHere branch"
       ]
@@ -4559,7 +4559,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dump\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -4575,7 +4575,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dump\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 object: consumed by the Dump branch"
       ]
@@ -4592,7 +4592,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dye\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 dyeObject: consumed by the Dye branch"
       ]
@@ -4613,7 +4613,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Dye\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 dyeObject: consumed by the Dye branch",
         "ARGUMENT -> position 2 target: consumed by the Dye branch"
@@ -4631,7 +4631,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EasyObject\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 name: consumed by the EasyObject branch"
       ]
@@ -4652,7 +4652,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EasyObject\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 name: consumed by the EasyObject branch",
         "ARGUMENT -> position 2 object: consumed by the EasyObject branch"
@@ -4670,7 +4670,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmoteAction\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 action: consumed by the EmoteAction branch"
       ]
@@ -4687,7 +4687,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmptyContainer\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 delay: consumed by the EmptyContainer branch"
       ]
@@ -4708,7 +4708,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmptyContainer\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 delay: consumed by the EmptyContainer branch",
         "ARGUMENT -> position 2 source: consumed by the EmptyContainer branch"
@@ -4734,7 +4734,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"EmptyContainer\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Boolean success/failure value",
         "ARGUMENT -> position 1 delay: consumed by the EmptyContainer branch",
         "ARGUMENT -> position 2 source: consumed by the EmptyContainer branch",
@@ -5100,7 +5100,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterSpeech\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -5116,7 +5116,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterSpeech\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 enabled: consumed by the FilterSpeech branch"
       ]
@@ -5128,7 +5128,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterWeather\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -5144,7 +5144,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FilterWeather\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 enabled: consumed by the FilterWeather branch"
       ]
@@ -11694,7 +11694,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FindMan\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -12969,7 +12969,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FixTalk\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -12980,7 +12980,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FixWalk\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -13029,7 +13029,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"FontColor\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 color: consumed by the FontColor branch"
       ]
@@ -13046,7 +13046,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Forget\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 name: consumed by the Forget branch"
       ]
@@ -13112,7 +13112,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Gate\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -13128,7 +13128,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Gate\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 target: consumed by the Gate branch"
       ]
@@ -13656,7 +13656,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetFindedList\"]",
-        "ADAPTED OUTPUT ARGUMENT -> position 1 UserList; Pascal var/out value is returned directly through the Yoko function result instead of mutating a caller-owned output parameter",
+        "ADAPTED OUTPUT ARGUMENT -> position 1 UserList; Pascal var/out value is returned directly through the Basic function result instead of mutating a caller-owned output parameter",
         "BRIDGE CONTRACT -> IApiBridge.GetFoundItems",
         "RESULT -> new InjectionValue(bridge.GetFoundItems().Select(serial => new InjectionValue(serial)).ToArray())",
         "BRANCH LOGIC -> return new InjectionValue(bridge.GetFoundItems().Select(serial => new InjectionValue(serial)).ToArray());"
@@ -15998,7 +15998,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetQuestArrow\"]",
-        "ADAPTED OUTPUT ARGUMENT -> position 1 point; Pascal var/out value is returned directly through the Yoko function result instead of mutating a caller-owned output parameter",
+        "ADAPTED OUTPUT ARGUMENT -> position 1 point; Pascal var/out value is returned directly through the Basic function result instead of mutating a caller-owned output parameter",
         "BRIDGE CONTRACT -> IApiBridge.GetQuestArrow",
         "RESULT -> new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray())",
         "BRANCH LOGIC -> return new InjectionValue(bridge.GetQuestArrow().Select(value => new InjectionValue(value)).ToArray());"
@@ -17768,7 +17768,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"GumpObject\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 gumpId: consumed by the GumpObject branch"
       ]
@@ -17780,7 +17780,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Help\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -18061,7 +18061,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Info\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -18077,7 +18077,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Info\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 object: consumed by the Info branch"
       ]
@@ -18089,7 +18089,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoColor\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -18105,7 +18105,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoColor\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 object: consumed by the InfoColor branch"
       ]
@@ -18117,7 +18117,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoFindList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -18166,7 +18166,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoTile\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -18182,7 +18182,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoTile\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 x: consumed by the InfoTile branch"
       ]
@@ -18203,7 +18203,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"InfoTile\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 x: consumed by the InfoTile branch",
         "ARGUMENT -> position 2 y: consumed by the InfoTile branch"
@@ -19682,7 +19682,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Light\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -19698,7 +19698,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Light\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 value: consumed by the Light branch"
       ]
@@ -19811,7 +19811,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"LoadHotkeys\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -19881,7 +19881,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the MakeFakeItem branch"
       ]
@@ -19902,7 +19902,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the MakeFakeItem branch",
         "ARGUMENT -> position 2 serial: consumed by the MakeFakeItem branch"
@@ -19928,7 +19928,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the MakeFakeItem branch",
         "ARGUMENT -> position 2 serial: consumed by the MakeFakeItem branch",
@@ -19959,7 +19959,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the MakeFakeItem branch",
         "ARGUMENT -> position 2 serial: consumed by the MakeFakeItem branch",
@@ -19995,7 +19995,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the MakeFakeItem branch",
         "ARGUMENT -> position 2 serial: consumed by the MakeFakeItem branch",
@@ -20036,7 +20036,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MakeFakeItem\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the MakeFakeItem branch",
         "ARGUMENT -> position 2 serial: consumed by the MakeFakeItem branch",
@@ -20065,7 +20065,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -20081,7 +20081,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassMove branch"
       ]
@@ -20102,7 +20102,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassMove branch"
@@ -20128,7 +20128,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassMove branch",
@@ -20159,7 +20159,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassMove branch",
@@ -20203,7 +20203,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassMove branch",
@@ -20221,7 +20221,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -20249,7 +20249,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassPriceMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassPriceMove branch",
@@ -20285,7 +20285,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassPriceMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassPriceMove branch",
@@ -20334,7 +20334,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MassPriceMove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 delay: consumed by the MassPriceMove branch",
         "ARGUMENT -> position 2 quantity: consumed by the MassPriceMove branch",
@@ -20435,7 +20435,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"MFGI\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -20488,7 +20488,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Mount\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -20504,7 +20504,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Mount\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 mount: consumed by the Mount branch"
       ]
@@ -22219,7 +22219,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"OpenDoor\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -22503,7 +22503,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Poison\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -22519,7 +22519,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Poison\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 target: consumed by the Poison branch"
       ]
@@ -22872,7 +22872,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Recall\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -22888,7 +22888,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Recall\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 target: consumed by the Recall branch"
       ]
@@ -22928,7 +22928,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveEarrings\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -22976,7 +22976,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveHat\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -22987,7 +22987,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveNeckless\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -22998,7 +22998,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"RemoveRing\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -23037,7 +23037,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Rename\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 mobile: consumed by the Rename branch",
         "ARGUMENT -> position 2 newName: consumed by the Rename branch"
@@ -23073,7 +23073,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ReqProfile\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -23089,7 +23089,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ReqProfile\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 mobile: consumed by the ReqProfile branch"
       ]
@@ -23149,7 +23149,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Resend\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -23160,7 +23160,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ResetProfile\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -23225,7 +23225,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SaveHotkeys\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -23253,7 +23253,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SayU\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 text: consumed by the SayU branch"
       ]
@@ -23298,7 +23298,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SelectIgnoreList\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 list: consumed by the SelectIgnoreList branch"
       ]
@@ -23327,7 +23327,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sell\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Sell branch"
       ]
@@ -23348,7 +23348,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sell\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Sell branch",
         "ARGUMENT -> position 2 color: consumed by the Sell branch"
@@ -23374,7 +23374,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sell\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 type: consumed by the Sell branch",
         "ARGUMENT -> position 2 color: consumed by the Sell branch",
@@ -23748,7 +23748,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetCatchBag\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -23764,7 +23764,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetCatchBag\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 container: consumed by the SetCatchBag branch"
       ]
@@ -23808,7 +23808,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetDefault\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 name: consumed by the SetDefault branch",
         "ARGUMENT -> position 2 object: consumed by the SetDefault branch"
@@ -24158,7 +24158,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetRec\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -24274,7 +24274,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"SetSeason\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 season: consumed by the SetSeason branch"
       ]
@@ -24485,7 +24485,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Shop\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -24496,7 +24496,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ShowJournal\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -24512,7 +24512,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"ShutdownWindows\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 state: consumed by the ShutdownWindows branch"
       ]
@@ -24646,7 +24646,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Snoop\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -24662,7 +24662,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Snoop\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 container: consumed by the Snoop branch"
       ]
@@ -24679,7 +24679,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Sound\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 soundId: consumed by the Sound branch"
       ]
@@ -24696,7 +24696,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Specmove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 direction: consumed by the Specmove branch"
       ]
@@ -24717,7 +24717,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Specmove\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 direction: consumed by the Specmove branch",
         "ARGUMENT -> position 2 running: consumed by the Specmove branch"
@@ -25037,7 +25037,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Target\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -25053,7 +25053,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Target\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 object: consumed by the Target branch"
       ]
@@ -25587,7 +25587,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"UnsetCatchBag\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -25622,7 +25622,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"UOAMessage\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 text: consumed by the UOAMessage branch"
       ]
@@ -25871,7 +25871,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"UseRec\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -26490,7 +26490,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"VendorMenu\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 vendor: consumed by the VendorMenu branch"
       ]
@@ -26511,7 +26511,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"VendorMenu\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 menu: consumed by the VendorMenu branch",
         "ARGUMENT -> position 2 choice: consumed by the VendorMenu branch"
@@ -26524,7 +26524,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Version\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect"
       ]
     },
@@ -27510,7 +27510,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpCheck\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 index: consumed by the WaitGumpCheck branch",
         "ARGUMENT -> position 2 state: consumed by the WaitGumpCheck branch"
@@ -27540,7 +27540,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpCheck\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 index: consumed by the WaitGumpCheck branch",
         "ARGUMENT -> position 2 state: consumed by the WaitGumpCheck branch",
@@ -27580,7 +27580,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpCheck\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 index: consumed by the WaitGumpCheck branch",
         "ARGUMENT -> position 2 state: consumed by the WaitGumpCheck branch",
@@ -27606,7 +27606,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpEntry\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 index: consumed by the WaitGumpEntry branch",
         "ARGUMENT -> position 2 text: consumed by the WaitGumpEntry branch"
@@ -27636,7 +27636,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpEntry\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 index: consumed by the WaitGumpEntry branch",
         "ARGUMENT -> position 2 text: consumed by the WaitGumpEntry branch",
@@ -27676,7 +27676,7 @@
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass66_0.<RegisterLegacyManualAliases>b__1",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"WaitGumpEntry\"]",
-        "DATA -> ClassicUO client bridge and Yoko persistent runtime state",
+        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
         "RESULT -> Unit/void; inspect the documented client effect",
         "ARGUMENT -> position 1 index: consumed by the WaitGumpEntry branch",
         "ARGUMENT -> position 2 text: consumed by the WaitGumpEntry branch",

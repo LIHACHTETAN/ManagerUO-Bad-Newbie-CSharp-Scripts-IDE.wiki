@@ -5,7 +5,7 @@
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. Usare `client`, non `client-without-yoko`.
 2. Avviare `ClassicUO.exe` nella cartella completa.
-3. Verificare i payload Yoko IDE/API accanto al client.
+3. Verificare i payload Basic IDE/API accanto al client.
 4. Chiudere IDE e client, quindi riavviare l’edizione Full.
 5. Non copiare vecchi file IDE sopra quelli correnti.
 6. Controllare Output/Logs per errori di Runtime metadata o local Theia host.
@@ -35,7 +35,7 @@ La navigazione vuota di solito significa che il frontend si è aperto ma il cata
 
 ## Run apre `launch.json`
 
-Usare i comandi Yoko integrati nel menu Run: **Run Script**, **Run Without Debugging** o **Start Debugging**. Un’azione generica Theia/VS Code senza una configurazione riconosciuta può aprire `launch.json`.
+Usare i comandi Basic integrati nel menu Run: **Run Script**, **Run Without Debugging** o **Start Debugging**. Un’azione generica Theia/VS Code senza una configurazione riconosciuta può aprire `launch.json`.
 
 ## `Already running: Main`
 
@@ -61,7 +61,7 @@ Il file deve essere indicizzato per intero subito. Questo comportamento indica f
 - assicurarsi che IDE e ClassicUO appartengano alla stessa istanza;
 - non condividere file IDE copiati tra due cartelle client attive.
 
-## Il client si blocca durante una chiamata Yoko
+## Il client si blocca durante una chiamata Basic
 
 - inserire `UO.Wait(...)` nei cicli;
 - rimuovere busy loop infiniti;
@@ -98,7 +98,7 @@ Controllare permessi di scrittura, profilo attivo ed eventuali client simultanei
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

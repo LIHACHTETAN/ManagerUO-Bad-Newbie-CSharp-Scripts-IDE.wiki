@@ -19,7 +19,7 @@
 <a id="api-uo-connectedtime"></a>
 ### [UO.ConnectedTime](API-UO-ConnectedTime)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-date"></a>
 ### [UO.Date](API-UO-Date)
@@ -29,7 +29,7 @@ Operates on the active Yoko/ClassicUO runtime, network or profile state through 
 <a id="api-uo-disconnectedtime"></a>
 ### [UO.DisconnectedTime](API-UO-DisconnectedTime)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-exec"></a>
 ### [UO.Exec](API-UO-Exec)
@@ -54,22 +54,22 @@ Operates on the active Yoko/ClassicUO runtime, network or profile state through 
 <a id="api-uo-getscriptname"></a>
 ### [UO.GetScriptName](API-UO-GetScriptName)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getscriptscount"></a>
 ### [UO.GetScriptsCount](API-UO-GetScriptsCount)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getscriptslist"></a>
 ### [UO.GetScriptsList](API-UO-GetScriptsList)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getscriptstate"></a>
 ### [UO.GetScriptState](API-UO-GetScriptState)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-hide"></a>
 ### [UO.Hide](API-UO-Hide)
@@ -84,12 +84,12 @@ Operates on the active Yoko/ClassicUO runtime, network or profile state through 
 <a id="api-uo-openide"></a>
 ### [UO.OpenIDE](API-UO-OpenIDE)
 
-Открывает редактор Yoko. Без аргумента открывает обычное окно редактора; с путём — указанный файл. Относительный путь разрешается от каталога Autoload, абсолютный используется напрямую.
+Открывает редактор Basic. Без аргумента открывает обычное окно редактора; с путём — указанный файл. Относительный путь разрешается от каталога Autoload, абсолютный используется напрямую.
 
 <a id="api-uo-pauseresumescript"></a>
 ### [UO.PauseResumeScript](API-UO-PauseResumeScript)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-recall"></a>
 ### [UO.Recall](API-UO-Recall)
@@ -99,42 +99,42 @@ Operates on the active Yoko/ClassicUO runtime, network or profile state through 
 <a id="api-uo-setrunmounttimer"></a>
 ### [UO.SetRunMountTimer](API-UO-SetRunMountTimer)
 
-Sets the ClassicUO player movement completion delay used when **running while mounted**. The value is propagated from Yoko runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the ClassicUO player movement completion delay used when **running while mounted**. The value is propagated from Basic runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
 
 <a id="api-uo-setrununmounttimer"></a>
 ### [UO.SetRunUnmountTimer](API-UO-SetRunUnmountTimer)
 
-Sets the ClassicUO player movement completion delay used when **running on foot**. The value is propagated from Yoko runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the ClassicUO player movement completion delay used when **running on foot**. The value is propagated from Basic runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
 
 <a id="api-uo-setscriptname"></a>
 ### [UO.SetScriptName](API-UO-SetScriptName)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-startscript"></a>
 ### [UO.StartScript](API-UO-StartScript)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-stopallscripts"></a>
 ### [UO.StopAllScripts](API-UO-StopAllScripts)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-stopscript"></a>
 ### [UO.StopScript](API-UO-StopScript)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-subexists"></a>
 ### [UO.SubExists](API-UO-SubExists)
 
-Возвращает 1, если менеджер Yoko находит процедуру с заданным именем, иначе 0. Наличие процедуры не означает, что она уже выполняется.
+Возвращает 1, если менеджер Basic находит процедуру с заданным именем, иначе 0. Наличие процедуры не означает, что она уже выполняется.
 
 <a id="api-uo-terminate"></a>
 ### [UO.Terminate](API-UO-Terminate)
 
-Останавливает найденную менеджером Yoko процедуру по имени. Если её нет, ничего не делает. Команда не завершает Windows и не закрывает весь клиент.
+Останавливает найденную менеджером Basic процедуру по имени. Если её нет, ничего не делает. Команда не завершает Windows и не закрывает весь клиент.
 
 <a id="api-uo-time"></a>
 ### [UO.Time](API-UO-Time)

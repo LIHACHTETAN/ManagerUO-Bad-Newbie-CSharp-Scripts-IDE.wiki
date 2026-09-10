@@ -1,10 +1,10 @@
 # UO.VendorMenu
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Торговля и продавцы](Runtime-API-35-Trade-and-Vendors)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 ## Синтаксис
 
@@ -13,7 +13,7 @@ UO.VendorMenu(menu:Any, choice:Any) -> Unit
 UO.VendorMenu(vendor:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 

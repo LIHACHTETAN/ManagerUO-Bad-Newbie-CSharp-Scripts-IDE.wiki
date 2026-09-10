@@ -1,6 +1,6 @@
 # UO.SetEventProc
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
@@ -12,29 +12,29 @@ Registers a repeating handler through the same live-state event engine as `UO.Se
 UO.SetEventProc(Eventname:Any, Procname:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
 | Имя | Назначение |
 | --- | --- |
 | `Eventname` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Procname` | Loaded Yoko SUB name to execute; an empty string unregisters the handler. |
+| `Procname` | Loaded Basic SUB name to execute; an empty string unregisters the handler. |
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
 ## Допустимые значения
 
-`Eventname` — Current Yoko compatibility events: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina; optional leading ev; other historical TPacketEvent names are rejected.
-- `Procname` — Loaded zero-argument Yoko SUB name; empty string unregisters the handler.
+`Eventname` — Current Basic compatibility events: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina; optional leading ev; other historical TPacketEvent names are rejected.
+- `Procname` — Loaded zero-argument Basic SUB name; empty string unregisters the handler.
 
 ## Пропущенные аргументы
 
-Both parameters are required. Procname='' unregisters the handler; a non-empty Procname registers a repeating handler for a supported current Yoko event.
+Both parameters are required. Procname='' unregisters the handler; a non-empty Procname registers a repeating handler for a supported current Basic event.
 
 ## Ограничения
 
-This Yoko compatibility route does **not** claim the complete historical Stealth `TPacketEvent` callback surface. The current supported event names are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina` (case-insensitive; optional leading `ev` is accepted). Unsupported names are rejected with a system message instead of being silently registered. The handler must be a loaded zero-argument Yoko SUB.
+This Basic compatibility route does **not** claim the complete historical Stealth `TPacketEvent` callback surface. The current supported event names are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina` (case-insensitive; optional leading `ev` is accepted). Unsupported names are rejected with a system message instead of being silently registered. The handler must be a loaded zero-argument Basic SUB.
 
 ## Примеры
 

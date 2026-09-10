@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 ## Що це за команди
 
-Команди Age of Power — це фрази, які персонаж вимовляє у грі. ClassicUO надсилає їх серверу звичайним speech-пакетом, а сервер визначає, чи є рядок командою або звичайним мовленням. Ці фрази не належать до Runtime API Yoko Injection.
+Команди Age of Power — це фрази, які персонаж вимовляє у грі. ClassicUO надсилає їх серверу звичайним speech-пакетом, а сервер визначає, чи є рядок командою або звичайним мовленням. Ці фрази не належать до Runtime API Basic IDE.
 
 Серверний префікс може бути типографським `‘`; для команд використовуйте ASCII-апостроф `'`.
 
@@ -38,7 +38,7 @@
 'pc status
 ```
 
-### Виклик із Yoko-скрипту
+### Виклик із Basic-скрипту
 
 Використовуйте `UO.Say`, щоб надіслати рядок серверу як мовлення:
 
@@ -48,7 +48,7 @@ SUB Main()
 END SUB
 ```
 
-Не використовуйте для серверної команди локальний виклик `UO.Exec(...)`: він призначений для команд Runtime Yoko.
+Не використовуйте для серверної команди локальний виклик `UO.Exec(...)`: він призначений для команд Runtime Basic.
 
 ## Основні команди
 
@@ -251,7 +251,7 @@ END SUB
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

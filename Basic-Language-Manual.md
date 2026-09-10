@@ -44,6 +44,7 @@
 - [With / End With](API-Basic-With)
 - [Try / Catch / Finally / Throw](API-Basic-Try)
 - [Wait Until / Timeout](API-Basic-WaitUntil)
+- [Enum / End Enum](API-Basic-Enum)
 
 ## Встроенные функции
 

@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: ko -->
 
-With는 저장한 하나의 객체에 대한 작업을 묶습니다. 이름 앞의 점은 그 객체의 멤버를 뜻합니다. With UO와 With moduleName은 이름 공간을 명시적으로 선택하는 Yoko 확장 형식입니다.
+With는 저장한 하나의 객체에 대한 작업을 묶습니다. 이름 앞의 점은 그 객체의 멤버를 뜻합니다. With UO와 With moduleName은 이름 공간을 명시적으로 선택하는 Basic 확장 형식입니다.
 
 ## 정확한 구문
 

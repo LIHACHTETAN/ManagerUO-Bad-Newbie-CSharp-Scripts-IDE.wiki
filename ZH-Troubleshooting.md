@@ -5,7 +5,7 @@
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. 確認啟動的是完整 `client`，不是 `client-without-yoko`。
 2. 不要把 `ClassicUO.exe` 單獨複製到另一個資料夾執行。
-3. 確認 Yoko IDE／API payload 與完整客戶端其他檔案仍在同一套目錄。
+3. 確認 Basic IDE／API payload 與完整客戶端其他檔案仍在同一套目錄。
 4. 關閉 IDE 與 ClassicUO，再從完整客戶端目錄重新啟動。
 5. 不要把舊壓縮檔的 IDE、extension 或 Runtime 檔案覆蓋目前目錄。
 6. 在 Output／Logs 查找 Runtime metadata 或 local Theia host 載入錯誤。
@@ -35,7 +35,7 @@
 
 ## Run 開啟 `launch.json`
 
-使用 Yoko extension 提供的 **Run Current Script**、**Start Script (`SUB Main`) / Run Without Debugging** 或 **Start Debugging**。通用 Theia／VS Code 命令在沒有相符 debug configuration 時可能開啟 `launch.json`；Yoko 命令應直接作用於目前 Yoko 腳本。
+使用 Basic extension 提供的 **Run Current Script**、**Start Script (`SUB Main`) / Run Without Debugging** 或 **Start Debugging**。通用 Theia／VS Code 命令在沒有相符 debug configuration 時可能開啟 `launch.json`；Basic 命令應直接作用於目前 Basic 腳本。
 
 ## `Already running: Main`
 
@@ -65,7 +65,7 @@ Runtime 仍將同一腳本的 `Main` 實例視為 active。請在 Explorer 選�
 
 綠色代表 running，黃色代表 paused，黑色／普通主題色代表選取且 stopped。
 
-## Yoko 命令讓客戶端暫停回應
+## Basic 命令讓客戶端暫停回應
 
 - 在所有長時間迴圈加入 `UO.Wait(...)`；
 - 移除無等待的 active infinite loop；
@@ -73,9 +73,9 @@ Runtime 仍將同一腳本的 `Main` 實例視為 active。請在 Explorer 選�
 - 把重工作拆成可 yielding 的小步驟；
 - 確認 Macro、Runtime 與 IDE 檔案來自同一套客戶端。
 
-## Yoko Auto Load 沒有 procedure
+## Basic Auto Load 沒有 procedure
 
-- 在 **Options → Yoko Injection** 選擇正確 AutoLoad 並按 **Apply**；
+- 在 **Options → Basic IDE** 選擇正確 AutoLoad 並按 **Apply**；
 - 確認檔案位於 `Autoload` 頂層；
 - 確認副檔名為 `.sc`、`.inj`、`.bas` 或 `.txt`；
 - 確認 procedure 語法完整；
@@ -118,7 +118,7 @@ Runtime 仍將同一腳本的 `Main` 實例視為 active。請在 Explorer 選�
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

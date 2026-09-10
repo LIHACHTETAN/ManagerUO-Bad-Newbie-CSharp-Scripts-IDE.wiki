@@ -5,7 +5,7 @@
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## Che cosa sono questi comandi
 
-I comandi di Age of Power sono frasi pronunciate dal personaggio nel gioco. ClassicUO le invia al server come normali pacchetti vocali e il server decide se una stringa è un comando o un normale messaggio. Non fanno parte dell'API di Yoko Injection Runtime e non devono essere aggiunti al [Manuale API Yoko](IT-API-Manual).
+I comandi di Age of Power sono frasi pronunciate dal personaggio nel gioco. ClassicUO le invia al server come normali pacchetti vocali e il server decide se una stringa è un comando o un normale messaggio. Non fanno parte dell'API di Basic IDE Runtime e non devono essere aggiunti al [Manuale API Basic](IT-API-Manual).
 
 Usa il normale apostrofo ASCII `'` come prefisso, così i comandi possono essere copiati senza problemi.
 
@@ -36,7 +36,7 @@ Apri la riga di inserimento nel gioco, digita il comando completo e premi `Enter
 'pc status
 ```
 
-### Chiamare un comando da uno script Yoko
+### Chiamare un comando da uno script Basic
 
 Usa `UO.Say` affinché la stringa venga inviata al server come parlato:
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-Non usare la chiamata locale `UO.Exec(...)` per un comando del server: è destinata ai comandi di Yoko Runtime.
+Non usare la chiamata locale `UO.Exec(...)` per un comando del server: è destinata ai comandi di Basic Runtime.
 
 ## Comandi principali
 
@@ -249,7 +249,7 @@ Vedi anche: [Age of Power](IT-Age-of-Power), [quest](IT-Age-of-Power-Quests), [c
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

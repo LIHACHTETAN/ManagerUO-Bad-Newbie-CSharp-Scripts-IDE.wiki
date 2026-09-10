@@ -27,11 +27,11 @@
 - [物品目錄：資源、技能與工具](ZH-Item-Guide-Age-of-Power)
 - [資源與取得方式](ZH-Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](ZH-Yoko)
-- [Yoko IDE](ZH-Yoko)
-- [腳本快速開始](ZH-Yoko)
+- [Runtime](ZH-Basic)
+- [Basic IDE](ZH-Basic)
+- [腳本快速開始](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual 與 Inspector](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -61,7 +61,7 @@
 - [任務](ZH-Age-of-Power-Quests)
 - [製作](ZH-Age-of-Power-Crafting)
 - [資源](ZH-Age-of-Power-Resources)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad、巨集與腳本保存](ZH-AutoLoad)
 - [API Manual 與 Inspector](ZH-API-Manual)
 - [從原始碼建置與測試](ZH-Build-and-Testing)
@@ -69,16 +69,16 @@
 
 ## 關於此版本
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition** 是非官方的 Windows x64 組建，整合 ClassicUO、Bad Newbie 進階設定、Yoko Injection Runtime、獨立的 Eclipse Theia IDE 視窗，以及依目前 Runtime 實際註冊內容產生的 API Manual。
+**ClassicUO - Bad Newbie & Basic IDE Edition** 是非官方的 Windows x64 組建，整合 ClassicUO、Bad Newbie 進階設定、Basic IDE Runtime、獨立的 Eclipse Theia IDE 視窗，以及依目前 Runtime 實際註冊內容產生的 API Manual。
 
 本套件不包含 Ultima Online 遊戲資料，也不是 Electronic Arts、Broadsword、Ultima Online 或 ClassicUO 團隊的官方產品。
 
 ## 套件內容
 
-- `client` — 含 Bad Newbie 與 Yoko 的完整可執行客戶端；
+- `client` — 含 Bad Newbie 與 Basic 的完整可執行客戶端；
 - `project` — 完整版本原始碼；
 - `client-without-yoko` — 僅含 Bad Newbie 的客戶端；
-- `project-without-yoko` — 不含 Yoko 的原始碼；
+- `project-without-yoko` — 不含 Basic 的原始碼；
 - `open-font-pack` — 可選用的開放授權字型；
 - `verification` — 建置與測試報告。
 
@@ -109,13 +109,13 @@
 
 Hover 卡片只顯示客戶端確實可取得的資料，包括伺服器名稱、本機標籤、serial、graphic/body/tile ID、hue、數量、座標、container、layer 與收到的屬性。未傳送的隱藏伺服器數值不會被猜測。
 
-## Yoko Runtime
+## Basic Runtime
 
-Yoko BASIC 的進入點：
+Basic 的進入點：
 
 ```vb
 SUB Main()
-    UO.Print('Yoko 已啟動')
+    UO.Print('Basic 已啟動')
 END SUB
 ```
 
@@ -123,7 +123,7 @@ END SUB
 
 長時間迴圈中請使用 `UO.Wait(...)`，讓客戶端介面保持回應。
 
-## Yoko IDE
+## Basic IDE
 
 IDE 使用 **Eclipse Theia** 與 Monaco，包含 Explorer、Editor、Outline、Problems、Output、Debug Console、API Inspector、Variables、Watch、Call Stack 與 API Manual。
 
@@ -151,18 +151,18 @@ IDE 使用 **Eclipse Theia** 與 Monaco，包含 Explorer、Editor、Outline、P
 
 AutoLoad 檔案直接放在 `Autoload`，一般腳本放在 `Autoload\Scripts`。支援 `.sc`、`.inj`、`.bas` 與 `.txt`。
 
-在 **Options → Yoko Injection** 選擇目前檔案；每個角色會分別保存此設定。進入遊戲場景時，只會啟動所選 AutoLoad 的 `SUB Main()`。
+在 **Options → Basic IDE** 選擇目前檔案；每個角色會分別保存此設定。進入遊戲場景時，只會啟動所選 AutoLoad 的 `SUB Main()`。
 
 在 **Options → Macros → Classic**：
 
-- **Yoko Auto Load** 會列出所選 AutoLoad 的程序，並可綁定按鍵；
-- **Yoko Example** 會把完整的 `SUB Main() ... END SUB` 腳本保存在一般巨集設定檔中。
+- **Basic Auto Load** 會列出所選 AutoLoad 的程序，並可綁定按鍵；
+- **Basic Example** 會把完整的 `SUB Main() ... END SUB` 腳本保存在一般巨集設定檔中。
 
 IDE 的新未命名檔案會存到 `Autoload\Scripts`；已開啟的檔案會存回原始路徑。
 
 ## API Manual
 
-Runtime 註冊是唯一可信來源。Manual 顯示實際簽章、參數、預設值、回傳／效果、允許值、資料路徑與有效的 Yoko 範例。使用者自訂的 `SUB` 與 `FUNCTION` 只顯示在 Outline。
+Runtime 註冊是唯一可信來源。Manual 顯示實際簽章、參數、預設值、回傳／效果、允許值、資料路徑與有效的 Basic 範例。使用者自訂的 `SUB` 與 `FUNCTION` 只顯示在 Outline。
 
 API 稽核結果：遺漏、未註冊、無效簽章、重複項目與無效範例皆為 `0`。
 
@@ -181,7 +181,7 @@ API 稽核結果：遺漏、未註冊、無效簽章、重複項目與無效範�
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

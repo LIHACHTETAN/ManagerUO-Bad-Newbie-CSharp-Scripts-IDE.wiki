@@ -27,11 +27,11 @@
 - [Gegenstandskatalog: Ressourcen, Fertigkeiten und Werkzeuge](DE-Item-Guide-Age-of-Power)
 - [Ressourcen und Beschaffung](DE-Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](DE-Yoko)
-- [Yoko IDE](DE-Yoko)
-- [Skript-Schnellstart](DE-Yoko)
+- [Runtime](DE-Basic)
+- [Basic IDE](DE-Basic)
+- [Skript-Schnellstart](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch und Inspector](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -61,7 +61,7 @@
 5. [Quests](DE-Age-of-Power-Quests)
 6. [Handwerk](DE-Age-of-Power-Crafting)
 7. [Ressourcen](DE-Age-of-Power-Resources)
-8. [Yoko Runtime und IDE](DE-Yoko)
+8. [Basic Runtime und IDE](DE-Basic)
 9. [AutoLoad und Makros](DE-AutoLoad)
 10. [API Manual und Inspector](DE-API-Manual)
 11. [Build und Tests](DE-Build-and-Testing)
@@ -69,16 +69,16 @@
 
 ## Über diese Edition
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition** ist eine inoffizielle Windows-x64-Version mit ClassicUO, Bad-Newbie-Einstellungen, Yoko Injection Runtime, einem separaten Eclipse-Theia-IDE-Fenster und einem aus der tatsächlichen Runtime-Registrierung erzeugten API Manual.
+**ClassicUO - Bad Newbie & Basic IDE Edition** ist eine inoffizielle Windows-x64-Version mit ClassicUO, Bad-Newbie-Einstellungen, Basic IDE Runtime, einem separaten Eclipse-Theia-IDE-Fenster und einem aus der tatsächlichen Runtime-Registrierung erzeugten API Manual.
 
 Ultima-Online-Spieldaten sind nicht enthalten. Das Projekt ist kein offizielles Produkt von Electronic Arts, Broadsword, Ultima Online oder dem ClassicUO-Team.
 
 ## Paketinhalt
 
-- `client` — fertiger Full-Client mit Yoko;
+- `client` — fertiger Full-Client mit Basic;
 - `project` — Quellcode der vollständigen Edition;
-- `client-without-yoko` — fertiger Bad-Newbie-Client ohne Yoko;
-- `project-without-yoko` — Quellcode ohne Yoko;
+- `client-without-yoko` — fertiger Bad-Newbie-Client ohne Basic;
+- `project-without-yoko` — Quellcode ohne Basic;
 - `open-font-pack` — optionale Schriften mit offenen Lizenzen;
 - `verification` — Build- und Testberichte.
 
@@ -109,13 +109,13 @@ Mit **Use original game/source color** bleibt der dynamische UO-Hue beim Schrift
 
 Hover-Karten zeigen nur tatsächlich verfügbare Daten: Servername, lokale Beschriftung, serial, graphic/body/tile ID, hue, Menge, Koordinaten, Container, layer und empfangene Eigenschaften. Verborgene Serverwerte werden nicht erfunden.
 
-## Yoko Runtime
+## Basic Runtime
 
-Der Einstiegspunkt in Yoko BASIC lautet:
+Der Einstiegspunkt in Basic lautet:
 
 ```vb
 SUB Main()
-    UO.Print('Yoko gestartet')
+    UO.Print('Basic gestartet')
 END SUB
 ```
 
@@ -123,7 +123,7 @@ Beim Öffnen oder Ändern wird das gesamte Dokument indiziert. Scrollen bis zum 
 
 Verwenden Sie in langen Schleifen `UO.Wait(...)`, damit die Oberfläche reagieren kann.
 
-## Yoko IDE
+## Basic IDE
 
 Die IDE verwendet **Eclipse Theia** mit Monaco. Enthalten sind Explorer, Editor, Outline, Problems, Output, Debug Console, API Inspector, Variables, Watch, Call Stack und API Manual.
 
@@ -151,18 +151,18 @@ Schrittbefehle funktionieren, wenn der Debugger an einer Anweisung angehalten ha
 
 AutoLoad-Dateien liegen direkt in `Autoload`; normale Skripte in `Autoload\Scripts`. Unterstützt werden `.sc`, `.inj`, `.bas` und `.txt`.
 
-Die aktive Datei wird unter **Options → Yoko Injection** gewählt und für jeden Charakter getrennt gespeichert. Beim Betreten der Spielszene startet nur `SUB Main()` der gewählten Datei.
+Die aktive Datei wird unter **Options → Basic IDE** gewählt und für jeden Charakter getrennt gespeichert. Beim Betreten der Spielszene startet nur `SUB Main()` der gewählten Datei.
 
 Unter **Options → Macros → Classic**:
 
-- **Yoko Auto Load** listet Prozeduren der gewählten AutoLoad-Datei und bindet sie an Tasten;
-- **Yoko Example** speichert ein vollständiges Skript `SUB Main() ... END SUB` im normalen Makroprofil.
+- **Basic Auto Load** listet Prozeduren der gewählten AutoLoad-Datei und bindet sie an Tasten;
+- **Basic Example** speichert ein vollständiges Skript `SUB Main() ... END SUB` im normalen Makroprofil.
 
 Neue unbenannte IDE-Dateien werden in `Autoload\Scripts` gespeichert; geöffnete Dateien bleiben an ihrem ursprünglichen Pfad.
 
 ## API Manual
 
-Nur die Runtime-Registrierung ist maßgeblich. Das Manual enthält echte Signaturen, Parameter, Standardwerte, Rückgabe/Wirkung, erlaubte Werte, Datenroute und gültige Yoko-Beispiele. Benutzerdefinierte `SUB` und `FUNCTION` erscheinen nur in Outline.
+Nur die Runtime-Registrierung ist maßgeblich. Das Manual enthält echte Signaturen, Parameter, Standardwerte, Rückgabe/Wirkung, erlaubte Werte, Datenroute und gültige Basic-Beispiele. Benutzerdefinierte `SUB` und `FUNCTION` erscheinen nur in Outline.
 
 API-Audit: 0 fehlende, nicht registrierte, ungültige oder doppelte Einträge und 0 ungültige Beispiele.
 
@@ -183,7 +183,7 @@ Prüfen Sie vor der Automatisierung die Regeln Ihres Servers. Veröffentlichen S
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

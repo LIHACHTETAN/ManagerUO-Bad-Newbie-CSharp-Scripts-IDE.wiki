@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: ja -->
 
-Wait Until は条件が成立するか時間切れになるまで繰り返し確認します。VB.NET の文ではなく Yoko Basic の拡張です。現在のスクリプトで動作し、新しいスレッドや別の手続きを開始しません。
+Wait Until は条件が成立するか時間切れになるまで繰り返し確認します。VB.NET の文ではなく Basic の拡張です。現在のスクリプトで動作し、新しいスレッドや別の手続きを開始しません。
 
 ## 正確な構文
 

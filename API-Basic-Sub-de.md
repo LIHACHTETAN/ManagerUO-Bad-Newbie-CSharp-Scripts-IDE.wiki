@@ -29,11 +29,11 @@ Return expression
 - `parameters / arguments` — Parameter stehen in Klammern, Argumente folgen ihrer Reihenfolge. ByRef gilt standardmäßig; ByVal kopiert den Wert, Optional liefert einen ausgelassenen Wert, das letzte ParamArray sammelt zusätzliche Argumente. Die fünf Parameterkapitel erläutern Typen, Arrays, gemeinsame Referenzen und Rückschreiben.
 - `statements / End Sub` — Der Rumpf darf leer sein; End Sub ist erforderlich. Jeder Aufruf besitzt eigene lokale Variablen, auch bei Rekursion. Prozeduren stehen auf Datei- oder Modulebene, nicht innerhalb anderer Prozeduren.
 - `Call` — Bei name(arguments) ist Call optional. Call name arguments erlaubt Argumente ohne Klammern; Call name ruft eine parameterlose Prozedur auf. Call verwirft einen Rückgabewert. Argumentausdrücke behalten ihre gewöhnliche Bedeutung.
-- `Exit Sub / Return` — Exit Sub oder Return ohne Ausdruck beendet diesen Aufruf. Return expression in Sub ist eine Yoko-Kompatibilitätserweiterung, die VB.NET-Sub nicht bietet. Exit Function innerhalb von Sub ist ein Ladefehler.
+- `Exit Sub / Return` — Exit Sub oder Return ohne Ausdruck beendet diesen Aufruf. Return expression in Sub ist eine Basic-Kompatibilitätserweiterung, die VB.NET-Sub nicht bietet. Exit Function innerhalb von Sub ist ein Ladefehler.
 
 ## Rückgabewert
 
-End Sub, Exit Sub und leeres Return liefern Unit, also keinen aussagekräftigen Wert, keinen Erfolgsschalter und keine ID. Ein älteres Yoko-Sub kann mit Return expression einen Wert liefern. ByRef kann zusätzlich die Variable des Aufrufers ändern. Für Ergebnisberechnungen ist Function vorzuziehen.
+End Sub, Exit Sub und leeres Return liefern Unit, also keinen aussagekräftigen Wert, keinen Erfolgsschalter und keine ID. Ein älteres Basic-Sub kann mit Return expression einen Wert liefern. ByRef kann zusätzlich die Variable des Aufrufers ändern. Für Ergebnisberechnungen ist Function vorzuziehen.
 
 ## Verhalten
 
@@ -99,7 +99,7 @@ Batches.SumInto erhält total ByRef und sammelt 3,-9,4 in values. For Each ruft 
 ### 3. Frühes Ende und Abschluss
 
 ```vb
-# Finish setzt trace=1 und endet; trace=99 entfällt. Finally hängt 2 an, wodurch trace=12 per ByRef zurückkommt. LegacyValue zeigt Return 7 im Yoko-Sub. Main liefert 12*10+7=127. Diese Ziffern sind selbst definierte Ablaufwerte, keine Spielcodes.
+# Finish setzt trace=1 und endet; trace=99 entfällt. Finally hängt 2 an, wodurch trace=12 per ByRef zurückkommt. LegacyValue zeigt Return 7 im Basic-Sub. Main liefert 12*10+7=127. Diese Ziffern sind selbst definierte Ablaufwerte, keine Spielcodes.
 Option Explicit On
 Sub Finish(ByRef trace)
     Try
@@ -124,7 +124,7 @@ End Sub
 
 **Erläuterung der Parameter und Ausführung:**
 
-Finish setzt trace=1 und endet; trace=99 entfällt. Finally hängt 2 an, wodurch trace=12 per ByRef zurückkommt. LegacyValue zeigt Return 7 im Yoko-Sub. Main liefert 12*10+7=127. Diese Ziffern sind selbst definierte Ablaufwerte, keine Spielcodes.
+Finish setzt trace=1 und endet; trace=99 entfällt. Finally hängt 2 an, wodurch trace=12 per ByRef zurückkommt. LegacyValue zeigt Return 7 im Basic-Sub. Main liefert 12*10+7=127. Diese Ziffern sind selbst definierte Ablaufwerte, keine Spielcodes.
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: subrutine / parameters / returnStatement / exitProcedure

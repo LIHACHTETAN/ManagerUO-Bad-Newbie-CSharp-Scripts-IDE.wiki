@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -44,7 +44,7 @@
 
 ## Важливо про команди
 
-Команди Age of Power надсилаються серверу як мовлення. Вони не є командами локальної консолі ClassicUO і не входять до [API Manual](UA-API-Manual). У Yoko-скрипті для них використовується `UO.Say(...)`.
+Команди Age of Power надсилаються серверу як мовлення. Вони не є командами локальної консолі ClassicUO і не входять до [API Manual](UA-API-Manual). У Basic-скрипті для них використовується `UO.Say(...)`.
 
 Див. також: [безпека та правила серверів](Manual-UA).
 
@@ -53,7 +53,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

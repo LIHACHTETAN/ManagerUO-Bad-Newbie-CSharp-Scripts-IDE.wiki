@@ -1,10 +1,10 @@
 # UO.MakeFakeItem
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Предметы](Runtime-API-29-Items)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, Yoko allocates a free local item serial automatically.
+Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, Basic allocates a free local item serial automatically.
 
 This command does **not** send an item-create request to the Ultima Online server. It is a visual/local runtime object and can disappear when the world is reloaded or the server later sends state that replaces/removes the same serial.
 
@@ -19,14 +19,14 @@ UO.MakeFakeItem(type:Any, serial:Any, count:Any, color:Any, x:Any) -> Unit
 UO.MakeFakeItem(type:Any, serial:Any, count:Any, color:Any, x:Any, y:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
 | Имя | Назначение |
 | --- | --- |
 | `type` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
-| `serial` | optional item serial. `0` asks Yoko to allocate a collision-free local item serial automatically. A non-zero value must be a valid item serial (`0x40000000..0x7FFFFFFF`). |
+| `serial` | optional item serial. `0` asks Basic to allocate a collision-free local item serial automatically. A non-zero value must be a valid item serial (`0x40000000..0x7FFFFFFF`). |
 | `count` | optional stack amount. Values <= 0 are normalized to `1`; values above `65535` are clamped. |
 | `color` | optional hue. Clamped to the ClassicUO 16-bit hue domain and normalized by the normal client hue rules. |
 | `x` | optional world X coordinate. If omitted, the player's current X is used. |

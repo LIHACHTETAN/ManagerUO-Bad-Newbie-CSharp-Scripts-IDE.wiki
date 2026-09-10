@@ -5,7 +5,7 @@
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -42,7 +42,7 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-The full and without-Yoko source trees must be restored, built and tested independently. A successful full build does not prove that the without-Yoko edition is free of Yoko UI or Runtime dependencies.
+The full and without-Basic source trees must be restored, built and tested independently. A successful full build does not prove that the without-Basic edition is free of Basic UI or Runtime dependencies.
 
 ## Rebuild Eclipse Theia
 
@@ -67,14 +67,14 @@ The release client is validated as a Windows x64 NativeAOT payload. A graphical 
 - LSP and IDE tests;
 - NativeAOT builds with no compile errors;
 - selected AutoLoad persistence per character;
-- **Yoko Auto Load** procedure discovery and execution;
-- **Yoko Example** storage and execution;
+- **Basic Auto Load** procedure discovery and execution;
+- **Basic Example** storage and execution;
 - unnamed and existing-file Save behavior;
 - full-document initialization without scrolling;
 - Run, Debug, Pause, Continue, Step and Stop;
 - parallel scripts and green/yellow/stopped state indicators;
-- Runtime/API Manual parity and valid Yoko examples;
-- localization and without-Yoko isolation.
+- Runtime/API Manual parity and valid Basic examples;
+- localization and without-Basic isolation.
 
 ## Archive verification
 
@@ -92,7 +92,7 @@ Automated tests do not replace a visual run against a real server. Separately in
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

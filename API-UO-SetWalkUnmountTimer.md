@@ -1,10 +1,10 @@
 # UO.SetWalkUnmountTimer
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Настройки движения](Runtime-API-19-Movement-Settings)
 
-Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from Yoko runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from Basic runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
 
 Default compatibility value: `400` ms.
 
@@ -14,7 +14,7 @@ Default compatibility value: `400` ms.
 UO.SetWalkUnmountTimer(Value:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
@@ -27,7 +27,7 @@ UO.SetWalkUnmountTimer(Value:Any) -> Unit
 ## Ограничения
 
 Extremely small values can still be limited in practice by server movement acknowledgements/denials and network latency.
-- This changes the local Yoko/ClassicUO movement timing policy; it cannot force a shard to accept movement faster than the server protocol permits.
+- This changes the local Basic/ClassicUO movement timing policy; it cannot force a shard to accept movement faster than the server protocol permits.
 
 ## Примеры
 

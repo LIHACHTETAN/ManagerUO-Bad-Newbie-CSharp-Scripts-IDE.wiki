@@ -1,10 +1,10 @@
 # UO.ChangeProfile
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Файлы](Runtime-API-36-Files)
 
-Switches the **disconnected** Yoko/ClassicUO profile selection to another existing character profile on the current server. Character metadata saved with the profile is used to configure the next login/reconnect. The current profile is saved and unloaded before the new selection is accepted.
+Switches the **disconnected** Basic/ClassicUO profile selection to another existing character profile on the current server. Character metadata saved with the profile is used to configure the next login/reconnect. The current profile is saved and unloaded before the new selection is accepted.
 
 Profiles are stored under the connected server display name:
 
@@ -16,7 +16,7 @@ Profiles are stored under the connected server display name:
 UO.ChangeProfile(Name:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
@@ -33,7 +33,7 @@ UO.ChangeProfile(Name:Any) -> Any
 ## Ограничения
 
 The client must be disconnected; an in-game or connecting client returns `-2`.
-- Only one Yoko script may be active; otherwise `-3` is returned.
+- Only one Basic script may be active; otherwise `-3` is returned.
 - `Name` is case-sensitive at the API level and must resolve to an existing canonical character profile; missing profiles return `-4`.
 - The command selects the profile/reconnect target; it does not itself force an immediate network connection. Use `UO.Connect()` when appropriate.
 

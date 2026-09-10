@@ -5,7 +5,7 @@
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -42,7 +42,7 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-Les arbres source complet et sans Yoko doivent être restaurés, compilés et testés indépendamment. Une compilation Full réussie ne prouve pas que l’édition without-Yoko est exempte de dépendances Yoko UI ou Runtime.
+Les arbres source complet et sans Basic doivent être restaurés, compilés et testés indépendamment. Une compilation Full réussie ne prouve pas que l’édition without-Basic est exempte de dépendances Basic UI ou Runtime.
 
 ## Reconstruire Eclipse Theia
 
@@ -67,14 +67,14 @@ Le client final est validé comme payload Windows x64 NativeAOT. Un smoke test g
 - tests LSP et IDE;
 - compilations NativeAOT sans erreur;
 - conservation de l’AutoLoad choisi par personnage;
-- découverte et exécution des procédures **Yoko Auto Load**;
-- stockage et exécution de **Yoko Example**;
+- découverte et exécution des procédures **Basic Auto Load**;
+- stockage et exécution de **Basic Example**;
 - Save pour un nouveau fichier et un fichier existant;
 - initialisation du document entier sans défilement;
 - Run, Debug, Pause, Continue, Step et Stop;
 - scripts parallèles et marqueurs vert/jaune/arrêté;
-- parité Runtime/API Manual et exemples Yoko valides;
-- localisation et isolation de l’édition sans Yoko.
+- parité Runtime/API Manual et exemples Basic valides;
+- localisation et isolation de l’édition sans Basic.
 
 ## Vérification de l’archive
 
@@ -92,7 +92,7 @@ Les tests automatiques ne remplacent pas une exécution visuelle sur un vrai ser
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

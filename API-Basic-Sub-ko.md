@@ -29,11 +29,11 @@ Return expression
 - `parameters / arguments` — 매개변수는 괄호 안에 선언하고 인수를 선언 순서대로 전달합니다. 기본은 ByRef이며 ByVal은 값 복사, Optional은 생략한 값, 마지막 ParamArray는 추가 인수 묶음을 처리합니다. 형식, 배열, 공유 참조, 되쓰기는 다섯 매개변수 장에서 설명합니다.
 - `statements / End Sub` — 본문은 비어 있어도 되지만 End Sub로 닫아야 합니다. 재귀를 포함하여 호출마다 별도의 지역 변수를 가집니다. 프로시저는 파일이나 모듈 수준에 선언하며 다른 프로시저 안에 선언하지 않습니다.
 - `Call` — name(arguments)에서 Call은 선택 사항입니다. Call name arguments는 괄호 없는 인수도 허용하고 Call name은 매개변수 없이 호출합니다. Call은 반환값을 버립니다. 인수 표현식의 의미는 그대로이며 사용자 이름에 UO.를 추가하지 않습니다.
-- `Exit Sub / Return` — Exit Sub 또는 표현식 없는 Return은 현재 호출을 끝냅니다. Sub 안의 Return expression은 Yoko 호환 확장이며 일반 VB.NET Sub에는 없습니다. Sub 안에서 Exit Function을 쓰면 로드 오류입니다.
+- `Exit Sub / Return` — Exit Sub 또는 표현식 없는 Return은 현재 호출을 끝냅니다. Sub 안의 Return expression은 Basic 호환 확장이며 일반 VB.NET Sub에는 없습니다. Sub 안에서 Exit Function을 쓰면 로드 오류입니다.
 
 ## 반환값
 
-End Sub, Exit Sub, 빈 Return은 Unit을 반환합니다. 의미 있는 결과가 없다는 뜻이며 성공 플래그나 ID가 아닙니다. 기존 Yoko Sub는 Return expression으로 값을 반환할 수 있습니다. ByRef는 별도로 호출자의 변수를 바꿀 수 있습니다. 결과 계산용 도우미에는 Function을 권장합니다.
+End Sub, Exit Sub, 빈 Return은 Unit을 반환합니다. 의미 있는 결과가 없다는 뜻이며 성공 플래그나 ID가 아닙니다. 기존 Basic Sub는 Return expression으로 값을 반환할 수 있습니다. ByRef는 별도로 호출자의 변수를 바꿀 수 있습니다. 결과 계산용 도우미에는 Function을 권장합니다.
 
 ## 동작
 
@@ -99,7 +99,7 @@ Batches.SumInto는 total을 ByRef로 받고 3,-9,4를 values에 모읍니다. Fo
 ### 3. 조기 종료와 정리
 
 ```vb
-# Finish는 trace=1을 설정하고 종료하여 trace=99를 실행하지 않습니다. Finally가 2를 덧붙여 trace=12를 ByRef로 돌려줍니다. LegacyValue는 Yoko Sub의 Return 7을 보여 줍니다. Main은 12*10+7=127을 반환합니다. trace 숫자는 예제에서 정한 값이며 게임 결과 코드가 아닙니다.
+# Finish는 trace=1을 설정하고 종료하여 trace=99를 실행하지 않습니다. Finally가 2를 덧붙여 trace=12를 ByRef로 돌려줍니다. LegacyValue는 Basic Sub의 Return 7을 보여 줍니다. Main은 12*10+7=127을 반환합니다. trace 숫자는 예제에서 정한 값이며 게임 결과 코드가 아닙니다.
 Option Explicit On
 Sub Finish(ByRef trace)
     Try
@@ -124,7 +124,7 @@ End Sub
 
 **매개변수 및 실행 설명:**
 
-Finish는 trace=1을 설정하고 종료하여 trace=99를 실행하지 않습니다. Finally가 2를 덧붙여 trace=12를 ByRef로 돌려줍니다. LegacyValue는 Yoko Sub의 Return 7을 보여 줍니다. Main은 12*10+7=127을 반환합니다. trace 숫자는 예제에서 정한 값이며 게임 결과 코드가 아닙니다.
+Finish는 trace=1을 설정하고 종료하여 trace=99를 실행하지 않습니다. Finally가 2를 덧붙여 trace=12를 ByRef로 돌려줍니다. LegacyValue는 Basic Sub의 Return 7을 보여 줍니다. Main은 12*10+7=127을 반환합니다. trace 숫자는 예제에서 정한 값이며 게임 결과 코드가 아닙니다.
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: subrutine / parameters / returnStatement / exitProcedure

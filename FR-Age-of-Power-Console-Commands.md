@@ -5,7 +5,7 @@
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## Fonctionnement de ces commandes
 
-Les commandes Age of Power sont des phrases prononcées par le personnage dans le jeu. ClassicUO les envoie au serveur comme des paquets de parole ordinaires, puis le serveur détermine si la chaîne est une commande ou un message normal. Elles ne font pas partie de l’API Runtime de Yoko Injection et ne doivent pas être ajoutées au [Manuel API Yoko](FR-API-Manual).
+Les commandes Age of Power sont des phrases prononcées par le personnage dans le jeu. ClassicUO les envoie au serveur comme des paquets de parole ordinaires, puis le serveur détermine si la chaîne est une commande ou un message normal. Elles ne font pas partie de l’API Runtime de Basic IDE et ne doivent pas être ajoutées au [Manuel API Basic](FR-API-Manual).
 
 Utilisez l’apostrophe ASCII ordinaire `'` comme préfixe afin de pouvoir copier les commandes sans erreur.
 
@@ -36,7 +36,7 @@ Ouvrez la ligne de saisie du jeu, entrez la commande complète et appuyez sur `E
 'pc status
 ```
 
-### Appel depuis un script Yoko
+### Appel depuis un script Basic
 
 Utilisez `UO.Say` afin que la chaîne soit envoyée au serveur sous forme de parole :
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-N’utilisez pas l’appel local `UO.Exec(...)` pour une commande serveur ; il est destiné aux commandes du Runtime Yoko.
+N’utilisez pas l’appel local `UO.Exec(...)` pour une commande serveur ; il est destiné aux commandes du Runtime Basic.
 
 ## Commandes principales
 
@@ -249,7 +249,7 @@ Voir aussi : [Age of Power](FR-Age-of-Power), [quêtes](FR-Age-of-Power-Quests),
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

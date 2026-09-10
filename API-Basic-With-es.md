@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: es -->
 
-With agrupa operaciones sobre un mismo objeto guardado. El punto inicial selecciona un miembro de ese objeto. With UO y With moduleName son extensiones de Yoko para indicar explícitamente un espacio de nombres.
+With agrupa operaciones sobre un mismo objeto guardado. El punto inicial selecciona un miembro de ese objeto. With UO y With moduleName son extensiones de Basic para indicar explícitamente un espacio de nombres.
 
 ## Sintaxis exacta
 

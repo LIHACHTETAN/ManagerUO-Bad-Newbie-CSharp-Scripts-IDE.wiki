@@ -84,4 +84,4 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 <a id="api-uo-vendormenu"></a>
 ### [UO.VendorMenu](API-UO-VendorMenu)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.

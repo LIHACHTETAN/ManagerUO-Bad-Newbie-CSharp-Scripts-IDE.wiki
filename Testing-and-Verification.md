@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -27,11 +27,11 @@
 | Проверка | Ожидаемый результат |
 | --- | --- |
 | ClassicUO Full | все тесты пройдены |
-| ClassicUO without Yoko | все тесты пройдены |
+| ClassicUO without Basic | все тесты пройдены |
 | InjectionScript Runtime | все тесты пройдены |
 | LSP / IDE | все тесты пройдены |
 | Full NativeAOT build | 0 ошибок |
-| Without-Yoko build | 0 ошибок |
+| Without-Basic build | 0 ошибок |
 | API parity audit | все расхождения равны 0 |
 | Native payload probes | passed для обеих редакций |
 | Проверка распакованного ZIP | passed |
@@ -39,16 +39,16 @@
 ## Что проверяется
 
 - сохранение выбранного AutoLoad отдельно для персонажей;
-- загрузка процедур в Yoko Auto Load;
-- выполнение Yoko Example;
+- загрузка процедур в Basic Auto Load;
+- выполнение Basic Example;
 - сохранение нового и открытого файла IDE;
 - полная инициализация документа без прокрутки;
 - Run, Debug, Pause, Continue, Step и Stop;
 - параллельные скрипты и цвет состояния;
 - Runtime/API Manual parity;
-- валидность Yoko-примеров;
+- валидность Basic-примеров;
 - локализация;
-- отсутствие Yoko UI и зависимостей в отдельной редакции;
+- отсутствие Basic UI и зависимостей в отдельной редакции;
 - состав и хэши готового архива.
 
 ## Проверка API
@@ -60,7 +60,7 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 ## Проверка архива
@@ -76,7 +76,7 @@ Invalid Yoko Script examples: 0
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

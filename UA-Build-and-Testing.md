@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -42,7 +42,7 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-Повну редакцію та редакцію без Yoko потрібно відновлювати, складати й тестувати окремо. Успішне складання Full не доводить відсутності Yoko UI або Runtime-залежностей у without-Yoko.
+Повну редакцію та редакцію без Basic потрібно відновлювати, складати й тестувати окремо. Успішне складання Full не доводить відсутності Basic UI або Runtime-залежностей у without-Basic.
 
 ## Перебудова Eclipse Theia
 
@@ -67,14 +67,14 @@ npm run build
 - тести LSP та IDE;
 - NativeAOT-складання без помилок компіляції;
 - збереження вибраного AutoLoad окремо для персонажів;
-- пошук і виконання процедур **Yoko Auto Load**;
-- збереження та виконання **Yoko Example**;
+- пошук і виконання процедур **Basic Auto Load**;
+- збереження та виконання **Basic Example**;
 - Save для нового й відкритого файла;
 - повна ініціалізація документа без прокрутки;
 - Run, Debug, Pause, Continue, Step і Stop;
 - паралельні скрипти та зелені/жовті/зупинені індикатори;
-- відповідність Runtime/API Manual і правильні Yoko-приклади;
-- локалізація й ізоляція редакції без Yoko.
+- відповідність Runtime/API Manual і правильні Basic-приклади;
+- локалізація й ізоляція редакції без Basic.
 
 ## Перевірка архіву
 
@@ -92,7 +92,7 @@ npm run build
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

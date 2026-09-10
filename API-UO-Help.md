@@ -1,10 +1,10 @@
 # UO.Help
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
 
-Печатает подсказку об использовании UO.* и пути к Manual в настройках Yoko. Это краткая подсказка, а не загрузка справки из интернета.
+Печатает подсказку об использовании UO.* и пути к Manual в настройках Basic. Это краткая подсказка, а не загрузка справки из интернета.
 
 ## Синтаксис
 
@@ -12,7 +12,7 @@
 UO.Help() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Примеры
 
@@ -50,7 +50,7 @@ RunAction()
 Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
 
 ```csharp
-SystemMessage("Yoko Injection: use UO.* in scripts or the configured chat prefix. Open Options > Yoko Injection > Manual."); break;
+SystemMessage("Basic IDE: use UO.* in scripts or the configured chat prefix. Open Options > Basic IDE > Manual."); break;
 ```
 
 [Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.

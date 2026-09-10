@@ -8,8 +8,8 @@
 | --- | ---: |
 | Имена вызываемых команд | 802 |
 | Типизированные регистрации | 1292 |
-| Примеры, проверенные загрузчиком | 9808 |
-| Прямые вызовы с проверенным именем и числом аргументов | 35721 |
+| Примеры, проверенные загрузчиком | 9841 |
+| Прямые вызовы с проверенным именем и числом аргументов | 35820 |
 | Динамические вызовы методов, требующие отдельной проверки | 878 |
 | Ошибки синтаксиса и прямых вызовов | 0 |
 | Выполненные проверки чистых учебных вычислений | 286 |
@@ -49,4 +49,4 @@ Abs/Sgn/Fix/Sin/Cos/Tan/Atn/Sqr/Exp/Log сопоставлены с регист
 
 Сверка всех перегрузок, переводы на десять языков, объяснение всех внутренних функций и игровые проверки ещё не закончены. Справочник пока не считается полностью проверенным.
 
-[Текущий реестр](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection/wiki-data/runtime-api.json) · [Состояние интернет-сверки](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection/wiki-data/api-source-review.json)
+[Текущий реестр](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-BasicIDE/wiki-data/runtime-api.json) · [Состояние интернет-сверки](https://raw.githubusercontent.com/wiki/LIHACHTETAN/ClassicUO-BadNewbie-BasicIDE/wiki-data/api-source-review.json)

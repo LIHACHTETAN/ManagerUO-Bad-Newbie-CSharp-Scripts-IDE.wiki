@@ -5,7 +5,7 @@
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. Utilice `client`, no `client-without-yoko`.
 2. Ejecute `ClassicUO.exe` dentro de la carpeta completa.
-3. Compruebe los payload de Yoko IDE/API junto al cliente.
+3. Compruebe los payload de Basic IDE/API junto al cliente.
 4. Cierre IDE y cliente, y vuelva a iniciar la edición Full.
 5. No copie archivos IDE antiguos encima de los actuales.
 6. Revise Output/Logs por errores de Runtime metadata o local Theia host.
@@ -35,7 +35,7 @@ Una navegación vacía suele significar que el frontend se abrió, pero el catá
 
 ## Run abre `launch.json`
 
-Use los comandos Yoko integrados en el menú Run: **Run Script**, **Run Without Debugging** o **Start Debugging**. Una acción genérica de Theia/VS Code sin configuración reconocida puede abrir `launch.json`.
+Use los comandos Basic integrados en el menú Run: **Run Script**, **Run Without Debugging** o **Start Debugging**. Una acción genérica de Theia/VS Code sin configuración reconocida puede abrir `launch.json`.
 
 ## `Already running: Main`
 
@@ -61,7 +61,7 @@ El archivo completo debe indexarse inmediatamente. Este comportamiento señala a
 - asegúrese de que IDE y ClassicUO pertenecen a la misma instancia;
 - no comparta archivos IDE copiados entre dos carpetas de cliente activas.
 
-## El cliente se congela con una llamada Yoko
+## El cliente se congela con una llamada Basic
 
 - añada `UO.Wait(...)` en los bucles;
 - elimine bucles activos infinitos;
@@ -98,7 +98,7 @@ Revise permisos de escritura, perfil activo y clientes simultáneos escribiendo 
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

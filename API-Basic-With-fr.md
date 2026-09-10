@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: fr -->
 
-With regroupe des opérations sur un même objet mémorisé. Le point initial désigne un membre de cet objet. Yoko propose aussi With UO et With moduleName pour choisir explicitement un espace de noms : ce sont des extensions du moteur.
+With regroupe des opérations sur un même objet mémorisé. Le point initial désigne un membre de cet objet. Basic propose aussi With UO et With moduleName pour choisir explicitement un espace de noms : ce sont des extensions du moteur.
 
 ## Syntaxe exacte
 

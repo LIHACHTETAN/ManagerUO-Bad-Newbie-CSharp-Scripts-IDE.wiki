@@ -5,7 +5,7 @@
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)
@@ -38,7 +38,7 @@ API 문서는 다음 방향으로 만들어집니다.
 Runtime registration → API Manual
 ```
 
-이전 Manual, 예제 파일 또는 과거 명령 이름은 현재 API가 존재한다는 증거가 아닙니다. 현재 Yoko Runtime에 실제 등록되어 스크립트에서 사용할 수 있는 elements만 Manual에 포함합니다. Runtime에는 있지만 이전 Manual에 없던 element는 추가해야 합니다.
+이전 Manual, 예제 파일 또는 과거 명령 이름은 현재 API가 존재한다는 증거가 아닙니다. 현재 Basic Runtime에 실제 등록되어 스크립트에서 사용할 수 있는 elements만 Manual에 포함합니다. Runtime에는 있지만 이전 Manual에 없던 element는 추가해야 합니다.
 
 ## 각 API 항목의 내용
 
@@ -51,7 +51,7 @@ Runtime registration → API Manual
 - data source와 dispatch route;
 - ClassicUO까지의 구체적인 호출 경로;
 - related properties/elements;
-- 실제 Yoko Script 문법을 사용한 examples.
+- 실제 Basic Script 문법을 사용한 examples.
 
 명령 이름, identifier, path, type 및 구문은 번역하지 않습니다. 선택한 언어는 Manual의 설명문에만 적용됩니다.
 
@@ -63,7 +63,7 @@ Runtime registration → API Manual
 
 명령을 선택하면 정확한 이름, 유형, 간단한 시그니처 및 반환값(또는 효과)을 담은 요약 카드가 먼저 표시됩니다.
 
-**확장 정보**를 열면 모든 overload, 매개변수 요구사항, 기본값, 제약, 종속성, Runtime 경로, 관련 요소 및 실행 가능한 Yoko Script 예제를 확인할 수 있습니다. 두 보기 모두 구문과 return을 유지합니다.
+**확장 정보**를 열면 모든 overload, 매개변수 요구사항, 기본값, 제약, 종속성, Runtime 경로, 관련 요소 및 실행 가능한 Basic Script 예제를 확인할 수 있습니다. 두 보기 모두 구문과 return을 유지합니다.
 
 ## API Inspector, debugger 및 반환값
 
@@ -89,7 +89,7 @@ UO.Print('Result: ' + CStr(item))
 
 ## 언어
 
-Manual UI와 설명은 `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA`, `KO`를 지원합니다. 언어를 바꿔도 `UO.*`, signature, Yoko keywords, paths 또는 Runtime 동작은 바뀌지 않습니다.
+Manual UI와 설명은 `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA`, `KO`를 지원합니다. 언어를 바꿔도 `UO.*`, signature, Basic keywords, paths 또는 Runtime 동작은 바뀌지 않습니다.
 
 ## API 일치 감사
 
@@ -100,21 +100,21 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 이 결과는 등록 목록, signature, 중복 및 examples의 자동 일치를 나타냅니다. 모든 게임 서버가 같은 확장 데이터를 보낸다는 뜻은 아닙니다.
 
 ## Manual이 비어 있을 때
 
-창은 열리지만 navigation이 비어 있으면 frontend가 Runtime catalog를 받지 못했을 가능성이 큽니다. 전체 `client`를 사용하고 Yoko payload가 완전하며 이전 IDE 폴더를 덮어쓰지 않았는지 확인한 뒤 전체 클라이언트를 다시 시작하십시오. 자세한 내용은 [문제 해결](KO-Troubleshooting#api-manual이-비어-있음)을 보십시오.
+창은 열리지만 navigation이 비어 있으면 frontend가 Runtime catalog를 받지 못했을 가능성이 큽니다. 전체 `client`를 사용하고 Basic payload가 완전하며 이전 IDE 폴더를 덮어쓰지 않았는지 확인한 뒤 전체 클라이언트를 다시 시작하십시오. 자세한 내용은 [문제 해결](KO-Troubleshooting#api-manual이-비어-있음)을 보십시오.
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **탐색:**
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)

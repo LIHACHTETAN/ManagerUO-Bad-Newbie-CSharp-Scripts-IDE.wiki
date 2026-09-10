@@ -89,7 +89,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 <a id="api-uo-makefakeitem"></a>
 ### [UO.MakeFakeItem](API-UO-MakeFakeItem)
 
-Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, Yoko allocates a free local item serial automatically.
+Creates or updates a **local client-side ground `Item`** through the ClassicUO `World` item collection. The item is made drawable, receives the requested graphic/hue/count and world coordinates, and uses the current player's Z coordinate. When `serial=0`, Basic allocates a free local item serial automatically.
 
 <a id="api-uo-receiveobjectname"></a>
 ### [UO.ReceiveObjectName](API-UO-ReceiveObjectName)

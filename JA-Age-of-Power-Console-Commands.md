@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## これらのコマンドについて
 
-Age of Power のコマンドは、ゲーム内でキャラクターが発言するフレーズです。ClassicUO は通常の発言パケットとしてサーバーへ送り、サーバーが文字列をコマンドとして扱うか通常の発言として扱うかを判断します。Yoko Injection Runtime API の一部ではないため、[Yoko API マニュアル](JA-API-Manual)には追加しないでください。
+Age of Power のコマンドは、ゲーム内でキャラクターが発言するフレーズです。ClassicUO は通常の発言パケットとしてサーバーへ送り、サーバーが文字列をコマンドとして扱うか通常の発言として扱うかを判断します。Basic IDE Runtime API の一部ではないため、[Basic API マニュアル](JA-API-Manual)には追加しないでください。
 
 安全にコピーできるよう、コマンドの接頭辞には通常の ASCII アポストロフィ `'` を使います。
 
@@ -36,7 +36,7 @@ Age of Power のコマンドは、ゲーム内でキャラクターが発言す�
 'pc status
 ```
 
-### Yoko スクリプトからコマンドを呼び出す
+### Basic スクリプトからコマンドを呼び出す
 
 文字列を発言としてサーバーへ送るために `UO.Say` を使います。
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-サーバーコマンドにローカル呼び出し `UO.Exec(...)` を使わないでください。これは Yoko Runtime コマンド用です。
+サーバーコマンドにローカル呼び出し `UO.Exec(...)` を使わないでください。これは Basic Runtime コマンド用です。
 
 ## 主なコマンド
 
@@ -249,7 +249,7 @@ END SUB
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

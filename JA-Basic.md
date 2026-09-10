@@ -1,11 +1,11 @@
-# Yoko Runtime と IDE
+# Basic Runtime と IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **ナビゲーション:**
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [アイテムカタログ](JA-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime は Yoko BASIC スクリプトを実行し、`UO.*` 呼び出しを ClassicUO の実機能へ接続します。内蔵 IDE は **Eclipse Theia** と Monaco editor を使用します。
+Basic Runtime は Basic スクリプトを実行し、`UO.*` 呼び出しを ClassicUO の実機能へ接続します。内蔵 IDE は **Eclipse Theia** と Monaco editor を使用します。
 
 ## エントリーポイント
 
@@ -30,7 +30,7 @@ Yoko Runtime は Yoko BASIC スクリプトを実行し、`UO.*` 呼び出しを
 
 ```vb
 SUB Main()
-    UO.Print('Hello from Yoko')
+    UO.Print('Hello from Basic')
 END SUB
 ```
 
@@ -39,7 +39,7 @@ END SUB
 ## IDE の主要パネル
 
 - **Explorer**：ファイルと現在のスクリプト；
-- **Editor**：Yoko BASIC の編集；
+- **Editor**：Basic の編集；
 - **Outline**：選択ファイルの `SUB` と `FUNCTION`；
 - **Problems**：検証エラーとソース行への移動；
 - **Output / Debug Console**：時系列の実行出力；
@@ -105,7 +105,7 @@ Runtime は分離された worker、準備済み source cache、協調的 yieldi
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

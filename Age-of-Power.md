@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -44,7 +44,7 @@
 
 ## Важно о командах
 
-Команды Age of Power отправляются серверу как речь. Они не являются командами локальной консоли ClassicUO и не входят в [Runtime API Manual](Runtime-API-Manual). В Yoko-скрипте для них используется `UO.Say(...)`.
+Команды Age of Power отправляются серверу как речь. Они не являются командами локальной консоли ClassicUO и не входят в [Runtime API Manual](Runtime-API-Manual). В Basic-скрипте для них используется `UO.Say(...)`.
 
 См. также: [безопасность и правила серверов](Security-and-Server-Rules).
 
@@ -53,7 +53,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -38,7 +38,7 @@ API 文書は次の方向で生成されます：
 Runtime registration → API Manual
 ```
 
-古い Manual、サンプル、過去のコマンド名は、現在その API が存在する根拠にはなりません。現在の Yoko Runtime に実際に登録され、スクリプトから利用できる elements だけを Manual に含めます。Runtime に存在し旧 Manual にない element は追加対象です。
+古い Manual、サンプル、過去のコマンド名は、現在その API が存在する根拠にはなりません。現在の Basic Runtime に実際に登録され、スクリプトから利用できる elements だけを Manual に含めます。Runtime に存在し旧 Manual にない element は追加対象です。
 
 ## API 項目に含まれる情報
 
@@ -51,7 +51,7 @@ Runtime registration → API Manual
 - data source と dispatch route；
 - ClassicUO までの具体的な呼び出し経路；
 - related properties／elements；
-- 実際の Yoko Script 構文を使う examples。
+- 実際の Basic Script 構文を使う examples。
 
 コマンド名、identifier、path、type、構文は翻訳しません。Manual の説明文だけが選択言語になります。
 
@@ -63,7 +63,7 @@ AutoLoad や `Autoload\Scripts` でユーザーが宣言した `SUB`、`FUNCTION
 
 コマンドを選択すると、正確な名前、種類、短いシグネチャ、戻り値（または効果）を含む概要カードが表示されます。
 
-**詳細情報**を開くと、全 overload、パラメータ、既定値、制約、依存関係、Runtime 経路、関連項目、実行可能な Yoko Script 例を確認できます。どちらの表示でも構文と return は残ります。
+**詳細情報**を開くと、全 overload、パラメータ、既定値、制約、依存関係、Runtime 経路、関連項目、実行可能な Basic Script 例を確認できます。どちらの表示でも構文と return は残ります。
 
 ## API Inspector、debugger、戻り値
 
@@ -89,7 +89,7 @@ UO.Print('Result: ' + CStr(item))
 
 ## 言語
 
-Manual UI と説明は `EU`、`RU`、`UA`、`FR`、`DE`、`IT`、`ES`、`ZH`、`JA`、`KO` に対応します。言語を切り替えても `UO.*`、signature、Yoko keywords、paths、Runtime の動作は変化しません。
+Manual UI と説明は `EU`、`RU`、`UA`、`FR`、`DE`、`IT`、`ES`、`ZH`、`JA`、`KO` に対応します。言語を切り替えても `UO.*`、signature、Basic keywords、paths、Runtime の動作は変化しません。
 
 ## API 整合性監査
 
@@ -100,21 +100,21 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 これは登録集合、signature、重複、examples の自動整合性を示します。すべてのゲームサーバーが同じ拡張データを送ることを保証するものではありません。
 
 ## Manual が空の場合
 
-画面枠は開くのに navigation が空なら、frontend が Runtime catalog を取得できていない可能性があります。フル `client`、完全な Yoko payload、古い IDE フォルダーを上書きしていないことを確認し、フルクライアントを再起動してください。詳しくは[トラブルシューティング](JA-Troubleshooting#api-manual-が空)を参照してください。
+画面枠は開くのに navigation が空なら、frontend が Runtime catalog を取得できていない可能性があります。フル `client`、完全な Basic payload、古い IDE フォルダーを上書きしていないことを確認し、フルクライアントを再起動してください。詳しくは[トラブルシューティング](JA-Troubleshooting#api-manual-が空)を参照してください。
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **ナビゲーション:**
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

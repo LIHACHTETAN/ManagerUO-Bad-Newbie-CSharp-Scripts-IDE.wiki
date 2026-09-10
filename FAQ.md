@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-## Можно ли запускать несколько Yoko-скриптов одновременно?
+## Можно ли запускать несколько Basic-скриптов одновременно?
 
 Да. Они имеют независимые состояния running, paused и stopped. Команды управления применяются к выбранному скрипту.
 
@@ -36,7 +36,7 @@
 
 ## Можно ли писать скрипты на JavaScript?
 
-Нет, Yoko Runtime выполняет Yoko BASIC. JavaScript используется внутренними компонентами Theia, но не является языком игровых скриптов.
+Нет, Basic Runtime выполняет Basic. JavaScript используется внутренними компонентами Theia, но не является языком игровых скриптов.
 
 ## Где сохраняется новый файл IDE?
 
@@ -83,7 +83,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

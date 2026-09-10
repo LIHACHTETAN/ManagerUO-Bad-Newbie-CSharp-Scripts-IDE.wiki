@@ -1,10 +1,10 @@
 # UO.CharPrint
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Характеристики персонажа](Runtime-API-38-Character-Stats)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 ## Синтаксис
 
@@ -15,7 +15,7 @@ UO.CharPrint(id:Any, color:Any, msg:Any) -> Unit
 UO.CharPrint(id:Integer, color:Integer, msg:String) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
@@ -23,7 +23,7 @@ UO.CharPrint(id:Integer, color:Integer, msg:String) -> Unit
 | --- | --- |
 | `color` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
 | `msg` | Text value (Any / String); pass it as a quoted BASIC string. |
-| `id` | Object/mobile serial or a supported Yoko object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
+| `id` | Object/mobile serial or a supported Basic object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 

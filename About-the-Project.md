@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -24,16 +24,16 @@
 
 ![ClassicUO в украинском тёмно-золотом стиле](images/classicuo-overview-ukrainian.png)
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition** — неофициальная расширенная редакция ClassicUO для пользователей, которым нужны глубокая настройка интерфейса и встроенная среда автоматизации Yoko.
+**ClassicUO - Bad Newbie & Basic IDE Edition** — неофициальная расширенная редакция ClassicUO для пользователей, которым нужны глубокая настройка интерфейса и встроенная среда автоматизации Basic.
 
 ## Цели сборки
 
 - сохранить совместимость с игровым клиентом ClassicUO;
 - дать пользователю независимый контроль над шрифтами, цветами и игровыми подсказками;
 - улучшить наблюдаемость игровых событий: касты, параметры персонажа и доступные свойства предметов;
-- встроить полноценный цикл разработки Yoko-скриптов: редактор, запуск, отладка, Inspector и Manual;
+- встроить полноценный цикл разработки Basic-скриптов: редактор, запуск, отладка, Inspector и Manual;
 - документировать только то API, которое действительно зарегистрировано в Runtime;
-- предоставить полную редакцию и редакцию без Yoko.
+- предоставить полную редакцию и редакцию без Basic.
 
 ## Что проект не делает
 
@@ -45,7 +45,7 @@
 
 ## Основа и лицензии
 
-Основной код распространяется по **BSD 2-Clause License** с сохранением уведомления об авторских правах. Встроенная Yoko IDE использует **Eclipse Theia** и соответствующие зависимости; её пакет отмечен лицензией **EPL-2.0**. Отдельные сторонние компоненты и шрифты могут иметь собственные лицензии, которые необходимо сохранять при распространении.
+Основной код распространяется по **BSD 2-Clause License** с сохранением уведомления об авторских правах. Встроенная Basic IDE использует **Eclipse Theia** и соответствующие зависимости; её пакет отмечен лицензией **EPL-2.0**. Отдельные сторонние компоненты и шрифты могут иметь собственные лицензии, которые необходимо сохранять при распространении.
 
 См. также: [архитектура](Project-Architecture), [состав архива](Editions-and-Package-Layout), [проверка выпуска](Testing-and-Verification).
 
@@ -54,7 +54,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

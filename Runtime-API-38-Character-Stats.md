@@ -14,7 +14,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-charprint"></a>
 ### [UO.CharPrint](API-UO-CharPrint)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-clientmarkchar"></a>
 ### [UO.ClientMarkChar](API-UO-ClientMarkChar)
@@ -109,7 +109,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
 ### [UO.GetPauseScriptOnDisconnectStatus](API-UO-GetPauseScriptOnDisconnectStatus)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getstam"></a>
 ### [UO.GetStam](API-UO-GetStam)
@@ -214,7 +214,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
 ### [UO.SetPauseScriptOnDisconnectStatus](API-UO-SetPauseScriptOnDisconnectStatus)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-stam"></a>
 ### [UO.Stam](API-UO-Stam)

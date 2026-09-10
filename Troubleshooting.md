@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. Убедитесь, что используется папка `client` полной редакции, а не `client-without-yoko`.
 2. Не запускайте `ClassicUO.exe` отдельно от остальных файлов клиента.
-3. Проверьте наличие payload Yoko IDE/API рядом с клиентом.
+3. Проверьте наличие payload Basic IDE/API рядом с клиентом.
 4. Закройте IDE и клиент, затем запустите полный клиент снова.
 5. Не копируйте поверх текущей сборки каталоги IDE из старых архивов.
 6. Проверьте Output/Logs на ошибку загрузки Runtime metadata или локального Theia host.
@@ -35,7 +35,7 @@ Manual получает данные из текущего Runtime. Пустая
 
 ## Run открывает `launch.json`
 
-Используйте команды Yoko из встроенного меню Run: **Run Script**, **Run Without Debugging** или **Start Debugging**. Обычная команда Theia/VS Code для неизвестной конфигурации может открыть `launch.json`; Yoko-команды должны быть привязаны к расширению текущей сборки.
+Используйте команды Basic из встроенного меню Run: **Run Script**, **Run Without Debugging** или **Start Debugging**. Обычная команда Theia/VS Code для неизвестной конфигурации может открыть `launch.json`; Basic-команды должны быть привязаны к расширению текущей сборки.
 
 ## `Already running: Main`
 
@@ -63,7 +63,7 @@ Runtime уже считает выбранный экземпляр `Main` ак�
 - убедитесь, что IDE подключена к тому же экземпляру ClassicUO;
 - не запускайте две разные папки клиента одновременно с общей IDE-папкой.
 
-## Клиент подвисает при Yoko-команде
+## Клиент подвисает при Basic-команде
 
 - добавьте `UO.Wait(...)` в циклы;
 - исключите активные бесконечные циклы;
@@ -96,7 +96,7 @@ Runtime уже считает выбранный экземпляр `Main` ак�
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

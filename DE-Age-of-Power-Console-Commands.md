@@ -5,7 +5,7 @@
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## Funktionsweise dieser Befehle
 
-Age-of-Power-Befehle sind Sätze, die der Charakter im Spiel spricht. ClassicUO sendet sie als gewöhnliche Sprachpakete an den Server; der Server entscheidet, ob eine Zeichenfolge ein Befehl oder normale Sprache ist. Sie gehören nicht zur Yoko Injection Runtime API und nicht in das [Yoko-API-Handbuch](DE-API-Manual).
+Age-of-Power-Befehle sind Sätze, die der Charakter im Spiel spricht. ClassicUO sendet sie als gewöhnliche Sprachpakete an den Server; der Server entscheidet, ob eine Zeichenfolge ein Befehl oder normale Sprache ist. Sie gehören nicht zur Basic IDE Runtime API und nicht in das [Basic-API-Handbuch](DE-API-Manual).
 
 Verwende den gewöhnlichen ASCII-Apostroph `'` als Befehlspräfix, damit Befehle zuverlässig kopiert werden können.
 
@@ -36,7 +36,7 @@ Verwende den gewöhnlichen ASCII-Apostroph `'` als Befehlspräfix, damit Befehle
 'pc status
 ```
 
-### Aufruf aus einem Yoko-Skript
+### Aufruf aus einem Basic-Skript
 
 Verwende `UO.Say`, damit die Zeichenfolge als Sprache an den Server gesendet wird:
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-Verwende für einen Serverbefehl nicht den lokalen Aufruf `UO.Exec(...)`; dieser ist für Yoko-Runtime-Befehle bestimmt.
+Verwende für einen Serverbefehl nicht den lokalen Aufruf `UO.Exec(...)`; dieser ist für Basic-Runtime-Befehle bestimmt.
 
 ## Hauptbefehle
 
@@ -249,7 +249,7 @@ Siehe auch: [Age of Power](DE-Age-of-Power), [Quests](DE-Age-of-Power-Quests), [
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

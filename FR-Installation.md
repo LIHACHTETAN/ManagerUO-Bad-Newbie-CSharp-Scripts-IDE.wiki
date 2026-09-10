@@ -5,7 +5,7 @@
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -35,8 +35,8 @@ Le client prêt à l’emploi est compilé comme application Windows NativeAOT. 
 
 La distribution contient deux éditions du client:
 
-- `client` — Bad Newbie avec Yoko Injection Runtime, IDE et API Manual;
-- `client-without-yoko` — Bad Newbie sans interface ni Runtime Yoko.
+- `client` — Bad Newbie avec Basic IDE Runtime, IDE et API Manual;
+- `client-without-yoko` — Bad Newbie sans interface ni Runtime Basic.
 
 Les sources correspondantes sont `project` et `project-without-yoko`. Les polices facultatives, privées au client, sont dans `open-font-pack`; les rapports de compilation et de tests sont dans `verification`.
 
@@ -55,23 +55,23 @@ Les données du jeu ne sont pas distribuées avec ce projet. Le jeu de données 
 Comparez sa valeur SHA-256 avec le fichier `.sha256.txt` publié à côté:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 La valeur affichée doit correspondre exactement. Le nom précis du ZIP peut être différent.
 
-## Premier lancement de Yoko
+## Premier lancement de Basic
 
 Dans le client complet:
 
-1. ouvrez **Options → Yoko Injection**;
+1. ouvrez **Options → Basic IDE**;
 2. choisissez un fichier AutoLoad pour le personnage actuel et cliquez sur **Apply**;
-3. ouvrez Yoko IDE;
+3. ouvrez Basic IDE;
 4. créez ou ouvrez un script contenant `SUB Main()`;
 5. validez-le avec `F6`;
 6. exécutez le script actuel avec `F5`, ou démarrez `SUB Main()` sans débogage avec `Ctrl+F5`.
 
-Consultez [Yoko Runtime et IDE](FR-Yoko) et [AutoLoad et macros](FR-AutoLoad).
+Consultez [Basic Runtime et IDE](FR-Basic) et [AutoLoad et macros](FR-AutoLoad).
 
 ## Mettre à jour une installation
 
@@ -82,7 +82,7 @@ Sauvegardez vos profils, fichiers AutoLoad, `Autoload\Scripts` et polices person
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

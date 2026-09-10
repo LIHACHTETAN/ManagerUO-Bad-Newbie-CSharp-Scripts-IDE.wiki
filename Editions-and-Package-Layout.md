@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -24,23 +24,23 @@
 
 Финальный пакет содержит две редакции проекта и два готовых клиента.
 
-## Full: Bad Newbie + Yoko Injection
+## Full: Bad Newbie + Basic IDE
 
 Папки:
 
 - `project` — полный исходный код;
 - `client` — готовая NativeAOT-сборка Windows x64.
 
-Включает Bad Newbie, Yoko Runtime, Yoko IDE, API Manual, AutoLoad, макросы и отладчик.
+Включает Bad Newbie, Basic Runtime, Basic IDE, API Manual, AutoLoad, макросы и отладчик.
 
 ## Bad Newbie Only
 
 Папки:
 
-- `project-without-yoko` — исходники без Yoko;
-- `client-without-yoko` — готовый клиент без Yoko.
+- `project-without-yoko` — исходники без Basic;
+- `client-without-yoko` — готовый клиент без Basic.
 
-Эта редакция подходит, если нужны только изменения клиента и настройки Bad Newbie. В ней не должно быть страницы Yoko Injection, встроенной IDE, Yoko Runtime и Yoko-макросов.
+Эта редакция подходит, если нужны только изменения клиента и настройки Bad Newbie. В ней не должно быть страницы Basic IDE, встроенной IDE, Basic Runtime и Basic-макросов.
 
 ## Дополнительные материалы
 
@@ -65,7 +65,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

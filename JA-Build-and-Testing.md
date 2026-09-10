@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -28,7 +28,7 @@
 - `global.json` が指定する .NET SDK、または同じ feature band の互換 patch；
 - 利用可能な NuGet cache、または restore 用ネットワーク；
 - `external\YokoTheia` を変更する場合は Node.js と npm；
-- フル版、without-Yoko 版、NativeAOT 出力を別々に作る十分な空き容量。
+- フル版、without-Basic 版、NativeAOT 出力を別々に作る十分な空き容量。
 
 SDK feature band、Theia package versions、lockfile を変更した場合は、必ず IDE を含む全テストをやり直してください。
 
@@ -44,11 +44,11 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-フル版と `project-without-yoko` は別々に restore、build、test します。フル版の成功だけでは、without-Yoko 版から Yoko UI、payload、依存関係が除去されていることを証明できません。
+フル版と `project-without-yoko` は別々に restore、build、test します。フル版の成功だけでは、without-Basic 版から Basic UI、payload、依存関係が除去されていることを証明できません。
 
 ## Eclipse Theia
 
-IDE frontend、Yoko language extension、その依存関係を変更した場合に再ビルドします：
+IDE frontend、Basic language extension、その依存関係を変更した場合に再ビルドします：
 
 ```powershell
 cd .\external\YokoTheia
@@ -67,11 +67,11 @@ npm run build
 | 対象 | 期待結果 |
 | --- | --- |
 | ClassicUO Full | 全テスト成功 |
-| ClassicUO without Yoko | 全テスト成功 |
+| ClassicUO without Basic | 全テスト成功 |
 | InjectionScript Runtime | 全テスト成功 |
 | LSP / IDE | 全テスト成功 |
 | Full NativeAOT | build errors 0 |
-| without-Yoko build | build errors 0 |
+| without-Basic build | build errors 0 |
 | Runtime/API Manual parity | 差分がすべて 0 |
 | Native payload probes | 両クライアントで passed |
 | 展開後 ZIP 検証 | passed |
@@ -79,16 +79,16 @@ npm run build
 ## 機能回帰テスト
 
 - AutoLoad 選択がキャラクター単位で保存され、起動時に正しいファイルを読む；
-- Yoko Auto Load が選択 procedures を表示して実行；
-- Yoko Example が通常マクロへ保存され実行；
+- Basic Auto Load が選択 procedures を表示して実行；
+- Basic Example が通常マクロへ保存され実行；
 - IDE の新規／既存ファイルが正しい場所へ保存；
 - スクロールなしで文書全体を初期化；
 - Run、Debug、Pause、Continue、Step、Stop、all-script commands；
 - 複数スクリプト選択と緑／黄／黒の状態；
 - API Manual が Runtime registration のみから構築；
-- Yoko examples がすべて検証可能；
+- Basic examples がすべて検証可能；
 - 全対応言語で技術構文が翻訳されない；
-- without-Yoko 版に Yoko UI と実行依存関係がない。
+- without-Basic 版に Basic UI と実行依存関係がない。
 
 ## 配布アーカイブの確認
 
@@ -101,7 +101,7 @@ ZIP 作成後は、新しい一時フォルダーへ展開し、staging tree と
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

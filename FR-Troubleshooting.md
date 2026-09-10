@@ -5,7 +5,7 @@
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -25,7 +25,7 @@
 ## API Manual est vide
 
 1. Vérifiez que vous avez lancé le `client` complet et non `client-without-yoko`.
-2. Gardez `ClassicUO.exe` avec le payload Yoko IDE/API complet.
+2. Gardez `ClassicUO.exe` avec le payload Basic IDE/API complet.
 3. Fermez l’IDE et le client, puis redémarrez le client complet.
 4. Ne recopiez pas d’anciens dossiers IDE par-dessus les fichiers actuels.
 5. Consultez Output ou les journaux pour trouver une erreur de Runtime metadata ou du Theia host local.
@@ -34,7 +34,7 @@ Une navigation vide signifie généralement que le frontend s’est ouvert sans 
 
 ## Run ouvre `launch.json`
 
-Utilisez les commandes Yoko du menu Run intégré: **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging** ou **Start Debugging**. Une commande Theia/VS Code générique sans configuration adaptée peut ouvrir `launch.json`; les commandes Yoko doivent provenir de l’extension Yoko incluse.
+Utilisez les commandes Basic du menu Run intégré: **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging** ou **Start Debugging**. Une commande Theia/VS Code générique sans configuration adaptée peut ouvrir `launch.json`; les commandes Basic doivent provenir de l’extension Basic incluse.
 
 ## `Already running: Main`
 
@@ -64,7 +64,7 @@ Ce comportement est obsolète. L’IDE actuelle indexe tout le document à l’o
 
 Vert signifie en cours, jaune en pause et noir/couleur normale du thème un script arrêté sélectionné.
 
-## Le client se bloque pendant une commande Yoko
+## Le client se bloque pendant une commande Basic
 
 Ajoutez `UO.Wait(...)` aux boucles répétées, supprimez les boucles actives infinies, évitez une grosse recherche synchrone à chaque itération et découpez les tâches lourdes en petites étapes. Runtime et IDE doivent provenir du même paquet.
 
@@ -93,7 +93,7 @@ Vérifiez la case, le serial de la porte, la distance et les règles du serveur.
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

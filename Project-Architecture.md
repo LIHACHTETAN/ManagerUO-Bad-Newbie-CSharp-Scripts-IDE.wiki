@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -28,13 +28,13 @@
 ClassicUO Client
 ├─ Game / UI / Network / Renderer
 ├─ Bad Newbie settings and managers
-├─ Yoko Runtime bridge
+├─ Basic Runtime bridge
 ├─ Theia Host
 └─ Profile and resource system
 
-Yoko stack
+Basic stack
 ├─ InjectionScript Runtime
-├─ Yoko language services
+├─ Basic language services
 ├─ Eclipse Theia IDE
 ├─ API Inspector
 └─ Runtime-generated API Manual
@@ -49,18 +49,18 @@ Yoko stack
 | `src\ClassicUO.IO` | ввод-вывод и игровые данные |
 | `src\ClassicUO.Assets` | ресурсы |
 | `src\ClassicUO.TheiaHost` | запуск и интеграция окна Theia |
-| `external\InjectionScript` | Yoko Runtime и language services |
-| `external\YokoTheia` | приложение Theia и Yoko extension |
+| `external\InjectionScript` | Basic Runtime и language services |
+| `external\YokoTheia` | приложение Theia и Basic extension |
 | `tests\ClassicUO.UnitTests` | тесты клиента |
 | `verification` | отчёты проверок выпуска |
 
-## Маршрут команды Yoko
+## Маршрут команды Basic
 
 ```text
 Script source
   → parser / validator
   → registered Runtime command
-  → Yoko-to-ClassicUO bridge
+  → Basic-to-ClassicUO bridge
   → bounded game-thread operation
   → ClassicUO manager / world / network
   → result returned to script
@@ -70,14 +70,14 @@ API Manual строится из того же реестра команд, ко
 
 ## Две редакции
 
-Full-редакция включает весь Yoko stack. Bad Newbie Only собирается отдельно и не должна сохранять скрытые зависимости от IDE/Runtime.
+Full-редакция включает весь Basic stack. Bad Newbie Only собирается отдельно и не должна сохранять скрытые зависимости от IDE/Runtime.
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навигация:**
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

@@ -5,7 +5,7 @@
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -38,19 +38,19 @@ La racine de `Autoload` est réservée aux fichiers AutoLoad et au dossier `Scri
 
 ## Choisir l’AutoLoad actif
 
-1. Ouvrez **Options → Yoko Injection**.
+1. Ouvrez **Options → Basic IDE**.
 2. Choisissez un fichier dans le champ AutoLoad.
 3. Cliquez sur **Apply**.
 
 Le choix est enregistré séparément pour chaque personnage dans `YokoAutoloadFile`; la valeur par défaut est `autoload.sc`. Lors de l’entrée dans la scène de jeu, Runtime charge uniquement ce fichier et lance son `SUB Main()`. Les autres fichiers du dossier ne démarrent pas automatiquement.
 
-## Action de macro Yoko Auto Load
+## Action de macro Basic Auto Load
 
-Dans **Options → Macros → Classic**, **Yoko Auto Load** lit les procédures du fichier AutoLoad sélectionné, les présente dans une liste et permet d’associer une procédure à une touche ou un bouton. La liaison exécute cette procédure via le Yoko Runtime commun. La liste change avec le personnage et son AutoLoad sélectionné.
+Dans **Options → Macros → Classic**, **Basic Auto Load** lit les procédures du fichier AutoLoad sélectionné, les présente dans une liste et permet d’associer une procédure à une touche ou un bouton. La liaison exécute cette procédure via le Basic Runtime commun. La liste change avec le personnage et son AutoLoad sélectionné.
 
-## Action de macro Yoko Example
+## Action de macro Basic Example
 
-**Yoko Example** stocke un petit script complet directement dans le profil normal des macros. L’éditeur utilise un thème sombre lisible, avec texte clair, caret et sélection visibles.
+**Basic Example** stocke un petit script complet directement dans le profil normal des macros. L’éditeur utilise un thème sombre lisible, avec texte clair, caret et sélection visibles.
 
 ```vb
 SUB Main()
@@ -60,7 +60,7 @@ END SUB
 
 Utilisation:
 
-1. ajoutez **Yoko Example** à une macro;
+1. ajoutez **Basic Example** à une macro;
 2. ouvrez son éditeur de source;
 3. écrivez le code entre `SUB Main()` et `END SUB`;
 4. attribuez une touche à la macro;
@@ -69,7 +69,7 @@ Utilisation:
 
 L’exemple est conservé avec les liaisons ordinaires du profil, pas comme fichier supplémentaire dans la racine `Autoload`. Il ne remplace pas l’AutoLoad choisi.
 
-## Enregistrement depuis Yoko IDE
+## Enregistrement depuis Basic IDE
 
 - un nouveau document sans nom enregistré normalement va dans `Autoload\Scripts`;
 - un fichier ouvert depuis le disque est réenregistré à son chemin d’origine;
@@ -94,14 +94,14 @@ SUB Main()
 END SUB
 ```
 
-`Main` démarre à l’entrée dans la scène. `PrintStatus` peut être choisi dans **Yoko Auto Load** s’il figure dans la liste de procédures générée pour ce fichier.
+`Main` démarre à l’entrée dans la scène. `PrintStatus` peut être choisi dans **Basic Auto Load** s’il figure dans la liste de procédures générée pour ce fichier.
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigation:**
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

@@ -5,7 +5,7 @@
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -38,7 +38,7 @@ API 文件依下列方向建立：
 Runtime registration → API Manual
 ```
 
-舊文件、範例檔或歷史名稱不能證明命令仍存在。只有目前 Yoko Runtime 實際註冊、可供腳本呼叫的 elements 才能出現在 Manual；Runtime 新增而舊 Manual 沒有的 element 必須加入。
+舊文件、範例檔或歷史名稱不能證明命令仍存在。只有目前 Basic Runtime 實際註冊、可供腳本呼叫的 elements 才能出現在 Manual；Runtime 新增而舊 Manual 沒有的 element 必須加入。
 
 ## 每個 API 項目應包含
 
@@ -51,7 +51,7 @@ Runtime registration → API Manual
 - data source 與 dispatch route；
 - 到 ClassicUO 的具體呼叫路徑；
 - related properties／elements；
-- 使用真實 Yoko Script 語法的 examples。
+- 使用真實 Basic Script 語法的 examples。
 
 命令名稱、identifier、path、type 與語法不翻譯。只有說明文字可依 Manual 語言顯示。
 
@@ -63,7 +63,7 @@ Runtime registration → API Manual
 
 選取指令時先顯示精簡卡片：精確名稱、類型、簡短簽名與回傳值（或效果）。
 
-**展開詳細資訊**會顯示所有 overload、參數要求、預設值、限制、相依性、Runtime 路徑、相關項目與可執行的 Yoko Script 範例。兩種模式都保留語法與 return。
+**展開詳細資訊**會顯示所有 overload、參數要求、預設值、限制、相依性、Runtime 路徑、相關項目與可執行的 Basic Script 範例。兩種模式都保留語法與 return。
 
 ## API Inspector、除錯器與回傳值
 
@@ -89,7 +89,7 @@ UO.Print('Result: ' + CStr(item))
 
 ## 語言
 
-Manual 介面與說明可使用 `EU`、`RU`、`UA`、`FR`、`DE`、`IT`、`ES`、`ZH`、`JA`、`KO`。切換語言不會改變 `UO.*`、signature、Yoko keywords、paths 或實際 Runtime 行為。
+Manual 介面與說明可使用 `EU`、`RU`、`UA`、`FR`、`DE`、`IT`、`ES`、`ZH`、`JA`、`KO`。切換語言不會改變 `UO.*`、signature、Basic keywords、paths 或實際 Runtime 行為。
 
 ## API 一致性稽核
 
@@ -100,21 +100,21 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 此檢查表示項目集合、signature、重複與 examples 可由自動測試驗證；它不代表每個遊戲伺服器都會傳送相同的擴充資料。
 
 ## Manual 空白時
 
-如果框架已開啟但左側沒有項目，通常是 frontend 未取得 Runtime catalog。請確認使用完整 `client`、Yoko payload 完整、沒有覆蓋舊 IDE 目錄，然後重新啟動完整客戶端。完整流程見[疑難排解](ZH-Troubleshooting#api-manual-空白)。
+如果框架已開啟但左側沒有項目，通常是 frontend 未取得 Runtime catalog。請確認使用完整 `client`、Basic payload 完整、沒有覆蓋舊 IDE 目錄，然後重新啟動完整客戶端。完整流程見[疑難排解](ZH-Troubleshooting#api-manual-空白)。
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **導覽:**
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

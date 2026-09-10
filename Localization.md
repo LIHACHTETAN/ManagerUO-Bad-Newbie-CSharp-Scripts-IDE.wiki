@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -41,12 +41,12 @@
 
 - встроенные ресурсы интерфейса ClassicUO;
 - подписи страниц Bad Newbie;
-- общие подписи Yoko IDE;
+- общие подписи Basic IDE;
 - пояснения API Manual и Inspector, если для строки есть перевод.
 
 ## Что не переводится
 
-- имена команд и синтаксис Yoko;
+- имена команд и синтаксис Basic;
 - имена игроков и персонажей;
 - server speech;
 - тексты gump, присланные сервером;
@@ -61,7 +61,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

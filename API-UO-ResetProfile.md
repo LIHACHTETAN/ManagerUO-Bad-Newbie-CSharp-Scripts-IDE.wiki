@@ -1,10 +1,10 @@
 # UO.ResetProfile
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Файлы](Runtime-API-36-Files)
 
-Resets the **currently loaded ClassicUO/Yoko character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
+Resets the **currently loaded ClassicUO/Basic character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
 
 The profile directory is not `v2`: it remains under `Data/Profiles/<connected server name>/<character serial>/` (or the configured ProfilesPath equivalent).
 
@@ -14,7 +14,7 @@ The profile directory is not `v2`: it remains under `Data/Profiles/<connected se
 UO.ResetProfile() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Допустимые значения
 

@@ -34,4 +34,4 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 <a id="api-uo-grab"></a>
 ### [UO.Grab](API-UO-Grab)
 
-Подбирает указанный предмет и перемещает его в рюкзак через маршрут Yoko/ClassicUO Grab.
+Подбирает указанный предмет и перемещает его в рюкзак через маршрут Basic/ClassicUO Grab.

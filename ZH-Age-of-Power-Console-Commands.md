@@ -5,7 +5,7 @@
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## 這些指令的用途
 
-Age of Power 指令是角色在遊戲中說出的語句。ClassicUO 會將其當作一般語音封包傳送至伺服器，由伺服器判斷字串是指令還是普通對話。這些指令不屬於 Yoko Injection Runtime API，請勿加入 [Yoko API 手冊](EU-API-Manual)。
+Age of Power 指令是角色在遊戲中說出的語句。ClassicUO 會將其當作一般語音封包傳送至伺服器，由伺服器判斷字串是指令還是普通對話。這些指令不屬於 Basic IDE Runtime API，請勿加入 [Basic API 手冊](EU-API-Manual)。
 
 請使用一般 ASCII 撇號 `'` 作為指令前綴，以便安全複製指令。
 
@@ -36,7 +36,7 @@ Age of Power 指令是角色在遊戲中說出的語句。ClassicUO 會將其當
 'pc status
 ```
 
-### 從 Yoko 指令碼呼叫指令
+### 從 Basic 指令碼呼叫指令
 
 使用 `UO.Say`，讓字串以語音形式傳送至伺服器：
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-請勿使用本機 `UO.Exec(...)` 呼叫伺服器指令；此呼叫用於 Yoko Runtime 指令。
+請勿使用本機 `UO.Exec(...)` 呼叫伺服器指令；此呼叫用於 Basic Runtime 指令。
 
 ## 主要指令
 
@@ -249,7 +249,7 @@ END SUB
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

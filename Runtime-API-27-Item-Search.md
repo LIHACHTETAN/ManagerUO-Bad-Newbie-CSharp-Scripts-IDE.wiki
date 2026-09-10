@@ -79,7 +79,7 @@ Gets or sets the shared vertical tolerance used by ground-based Search Core oper
 <a id="api-uo-getfindedlist"></a>
 ### [UO.GetFindedList](API-UO-GetFindedList)
 
-Returns the found-list data directly as a Yoko Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
+Returns the found-list data directly as a Basic Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
 
 <a id="api-uo-infofindlist"></a>
 ### [UO.InfoFindList](API-UO-InfoFindList)

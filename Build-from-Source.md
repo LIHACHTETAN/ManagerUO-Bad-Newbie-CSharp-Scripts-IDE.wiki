@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -69,16 +69,16 @@ npm run build
 
 Финальный Windows-клиент проверяется как NativeAOT x64. Для графического smoke test нужны локальные игровые данные Ultima Online; они не входят в репозиторий.
 
-## Редакция без Yoko
+## Редакция без Basic
 
-Её следует собирать и тестировать отдельно. Успешная сборка Full не доказывает отсутствие Yoko-зависимостей в Bad Newbie Only.
+Её следует собирать и тестировать отдельно. Успешная сборка Full не доказывает отсутствие Basic-зависимостей в Bad Newbie Only.
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навигация:**
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

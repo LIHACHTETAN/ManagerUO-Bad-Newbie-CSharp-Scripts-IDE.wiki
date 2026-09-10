@@ -1,11 +1,11 @@
-# Yoko Runtime e IDE — Italiano
+# Basic Runtime e IDE — Italiano
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigazione:**
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Injection Runtime esegue script in sintassi Yoko BASIC e collega le chiamate `UO.*` ai meccanismi di ClassicUO. L’ambiente integrato usa Eclipse Theia con Monaco e un’estensione del linguaggio Yoko.
+Basic IDE Runtime esegue script in sintassi Basic e collega le chiamate `UO.*` ai meccanismi di ClassicUO. L’ambiente integrato usa Eclipse Theia con Monaco e un’estensione del linguaggio Basic.
 
 ## Punto di ingresso
 
@@ -30,7 +30,7 @@ Uno script avviato direttamente deve contenere:
 
 ```vb
 SUB Main()
-    UO.Print('Yoko avviato')
+    UO.Print('Basic avviato')
 END SUB
 ```
 
@@ -39,7 +39,7 @@ All’apertura o alla modifica, Runtime indicizza tutto il testo: `SUB`, `FUNCTI
 ## Aree della IDE
 
 - **Explorer** — file e script selezionato;
-- **Editor** — sorgente Yoko BASIC;
+- **Editor** — sorgente Basic;
 - **Outline** — `SUB` e `FUNCTION` del file selezionato;
 - **Problems** — errori con navigazione alla riga;
 - **Output / Debug Console** — output cronologico;
@@ -101,7 +101,7 @@ Runtime usa cache sorgente preparata, contesti di lavoro separati, yielding coop
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

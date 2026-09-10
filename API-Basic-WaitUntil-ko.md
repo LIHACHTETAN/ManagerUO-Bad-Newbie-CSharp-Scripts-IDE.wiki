@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: ko -->
 
-Wait Until은 조건이 참이 되거나 제한 시간이 끝날 때까지 반복 확인합니다. VB.NET 문이 아닌 Yoko Basic 확장입니다. 현재 스크립트에서 실행하며 새 스레드나 다른 프로시저를 시작하지 않습니다.
+Wait Until은 조건이 참이 되거나 제한 시간이 끝날 때까지 반복 확인합니다. VB.NET 문이 아닌 Basic 확장입니다. 현재 스크립트에서 실행하며 새 스레드나 다른 프로시저를 시작하지 않습니다.
 
 ## 정확한 구문
 

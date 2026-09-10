@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -35,8 +35,8 @@
 
 Пакет містить дві редакції клієнта:
 
-- `client` — Bad Newbie разом із Yoko Injection Runtime, IDE та API Manual;
-- `client-without-yoko` — Bad Newbie без інтерфейсу й Runtime Yoko.
+- `client` — Bad Newbie разом із Basic IDE Runtime, IDE та API Manual;
+- `client-without-yoko` — Bad Newbie без інтерфейсу й Runtime Basic.
 
 Їм відповідають вихідні коди `project` та `project-without-yoko`. Додаткові приватні для клієнта шрифти містяться в `open-font-pack`, а звіти складання й тестів — у `verification`.
 
@@ -55,23 +55,23 @@
 Порівняйте SHA-256 архіву зі значенням у файлі `.sha256.txt`, опублікованому поруч:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 Показане значення має збігатися повністю. Точна назва ZIP може відрізнятися.
 
-## Перший запуск Yoko
+## Перший запуск Basic
 
 У повній редакції:
 
-1. відкрийте **Options → Yoko Injection**;
+1. відкрийте **Options → Basic IDE**;
 2. виберіть AutoLoad-файл для поточного персонажа й натисніть **Apply**;
-3. відкрийте Yoko IDE;
+3. відкрийте Basic IDE;
 4. створіть або відкрийте скрипт із `SUB Main()`;
 5. перевірте його клавішею `F6`;
 6. запустіть поточний скрипт через `F5` або `SUB Main()` без налагоджувача через `Ctrl+F5`.
 
-Докладніше: [Yoko Runtime та IDE](UA-Yoko) і [AutoLoad та макроси](UA-AutoLoad).
+Докладніше: [Basic Runtime та IDE](UA-Basic) і [AutoLoad та макроси](UA-AutoLoad).
 
 ## Оновлення наявного клієнта
 
@@ -82,7 +82,7 @@ Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

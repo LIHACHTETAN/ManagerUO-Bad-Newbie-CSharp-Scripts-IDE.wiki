@@ -5,7 +5,7 @@
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## 명령어의 개요
 
-Age of Power 명령어는 캐릭터가 게임 안에서 말하는 문구입니다. ClassicUO는 이를 일반 발화 패킷으로 서버에 보내며, 서버가 문자열을 명령어 또는 일반 대화로 판단합니다. 이 명령어는 Yoko Injection Runtime API에 속하지 않으므로 [Yoko API 설명서](EU-API-Manual)에 추가하지 마십시오.
+Age of Power 명령어는 캐릭터가 게임 안에서 말하는 문구입니다. ClassicUO는 이를 일반 발화 패킷으로 서버에 보내며, 서버가 문자열을 명령어 또는 일반 대화로 판단합니다. 이 명령어는 Basic IDE Runtime API에 속하지 않으므로 [Basic API 설명서](EU-API-Manual)에 추가하지 마십시오.
 
 명령어를 안전하게 복사할 수 있도록 일반 ASCII 아포스트로피 `'`를 명령어 접두사로 사용하십시오.
 
@@ -36,7 +36,7 @@ Age of Power 명령어는 캐릭터가 게임 안에서 말하는 문구입니�
 'pc status
 ```
 
-### Yoko 스크립트에서 명령어 호출
+### Basic 스크립트에서 명령어 호출
 
 문자열이 발화로 서버에 전송되도록 `UO.Say`를 사용하십시오:
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-서버 명령어에는 로컬 `UO.Exec(...)` 호출을 사용하지 마십시오. 이 호출은 Yoko Runtime 명령어용입니다.
+서버 명령어에는 로컬 `UO.Exec(...)` 호출을 사용하지 마십시오. 이 호출은 Basic Runtime 명령어용입니다.
 
 ## 주요 명령어
 
@@ -249,7 +249,7 @@ END SUB
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)

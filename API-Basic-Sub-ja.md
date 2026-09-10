@@ -29,11 +29,11 @@ Return expression
 - `parameters / arguments` — 仮引数は括弧内に宣言し、実引数をその順序で渡します。既定は ByRef、ByVal は値のコピー、Optional は省略時の値、最後の ParamArray は追加引数をまとめます。型、配列、共有参照、書き戻しは五つの引数章で説明します。
 - `statements / End Sub` — 本体は空でも構いませんが、End Sub が必要です。再帰を含め、各呼び出しは独自のローカル変数を持ちます。宣言はファイルまたはモジュールの直下に置き、別の手続き内には置けません。
 - `Call` — name(arguments) の Call は省略可能です。Call name arguments は括弧なしの引数も受け付け、Call name は引数なしで呼び出します。Call は戻り値を捨てます。引数式は通常どおり評価され、自作名に UO. は追加されません。
-- `Exit Sub / Return` — Exit Sub または式のない Return は現在の呼び出しを終了します。Sub 内の Return expression は Yoko の互換拡張で、通常の VB.NET Sub にはありません。Sub 内の Exit Function は読み込みエラーです。
+- `Exit Sub / Return` — Exit Sub または式のない Return は現在の呼び出しを終了します。Sub 内の Return expression は Basic の互換拡張で、通常の VB.NET Sub にはありません。Sub 内の Exit Function は読み込みエラーです。
 
 ## 戻り値
 
-End Sub、Exit Sub、空の Return は Unit を返します。意味のある結果がないということで、成功フラグや ID ではありません。従来の Yoko Sub は Return expression で値を返せます。ByRef は別途呼び出し元の変数を変更できます。結果を計算する補助処理には Function を推奨します。
+End Sub、Exit Sub、空の Return は Unit を返します。意味のある結果がないということで、成功フラグや ID ではありません。従来の Basic Sub は Return expression で値を返せます。ByRef は別途呼び出し元の変数を変更できます。結果を計算する補助処理には Function を推奨します。
 
 ## 動作
 
@@ -99,7 +99,7 @@ Batches.SumInto は total を ByRef で受け取り、3,-9,4 を values にま�
 ### 3. 早期終了と後処理
 
 ```vb
-# Finish は trace=1 として終了し、trace=99 は実行しません。Finally が 2 を付け加え、ByRef で trace=12 を書き戻します。LegacyValue は Yoko Sub の Return 7 を示します。Main は 12*10+7=127 を返します。trace の数字は例独自の値で、ゲームの結果コードではありません。
+# Finish は trace=1 として終了し、trace=99 は実行しません。Finally が 2 を付け加え、ByRef で trace=12 を書き戻します。LegacyValue は Basic Sub の Return 7 を示します。Main は 12*10+7=127 を返します。trace の数字は例独自の値で、ゲームの結果コードではありません。
 Option Explicit On
 Sub Finish(ByRef trace)
     Try
@@ -124,7 +124,7 @@ End Sub
 
 **パラメーターと実行の説明:**
 
-Finish は trace=1 として終了し、trace=99 は実行しません。Finally が 2 を付け加え、ByRef で trace=12 を書き戻します。LegacyValue は Yoko Sub の Return 7 を示します。Main は 12*10+7=127 を返します。trace の数字は例独自の値で、ゲームの結果コードではありません。
+Finish は trace=1 として終了し、trace=99 は実行しません。Finally が 2 を付け加え、ByRef で trace=12 を書き戻します。LegacyValue は Basic Sub の Return 7 を示します。Main は 12*10+7=127 を返します。trace の数字は例独自の値で、ゲームの結果コードではありません。
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: subrutine / parameters / returnStatement / exitProcedure

@@ -5,7 +5,7 @@
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -35,10 +35,10 @@
 
 | 目錄 | 用途 |
 | --- | --- |
-| `client` | 含 Bad Newbie、Yoko Runtime、Yoko IDE 與 API Manual 的完整客戶端 |
-| `client-without-yoko` | 僅含 Bad Newbie，不含 Yoko 功能的客戶端 |
+| `client` | 含 Bad Newbie、Basic Runtime、Basic IDE 與 API Manual 的完整客戶端 |
+| `client-without-yoko` | 僅含 Bad Newbie，不含 Basic 功能的客戶端 |
 | `project` | 完整版本原始碼 |
-| `project-without-yoko` | 不含 Yoko 的原始碼 |
+| `project-without-yoko` | 不含 Basic 的原始碼 |
 | `open-font-pack` | 可選用的開放授權字型 |
 | `verification` | 建置、測試與封裝驗證資料 |
 
@@ -47,7 +47,7 @@
 ## 安裝步驟
 
 1. 將壓縮檔解壓縮到新的、可寫入的獨立資料夾。
-2. 進入 `client`；若不需要 Yoko，則進入 `client-without-yoko`。
+2. 進入 `client`；若不需要 Basic，則進入 `client-without-yoko`。
 3. 執行 `ClassicUO.exe`。
 4. 如果程式要求遊戲資料路徑，選擇合法取得且與伺服器相容的 Ultima Online 資料目錄。
 5. 設定伺服器、連接埠、帳號與角色設定檔。
@@ -60,17 +60,17 @@
 若發行頁同時提供 `.sha256.txt`，請比較 ZIP 的 SHA-256：
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 計算值必須與同一發行項目提供的校驗值完全一致。不要使用來源不明或校驗失敗的壓縮檔。
 
-## 完整版本的 Yoko 第一次啟動
+## 完整版本的 Basic 第一次啟動
 
-1. 開啟 **Options → Yoko Injection**。
+1. 開啟 **Options → Basic IDE**。
 2. 在 AutoLoad 欄位選擇目前角色要使用的檔案。
 3. 按 **Apply**。
-4. 開啟 Yoko IDE，建立或開啟腳本。
+4. 開啟 Basic IDE，建立或開啟腳本。
 5. 確認腳本包含 `SUB Main()` 與 `END SUB`。
 6. 使用 **Run Current Script**、**Start Script (`SUB Main`) / Run Without Debugging** 或 **Start Debugging**。
 
@@ -95,7 +95,7 @@ Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

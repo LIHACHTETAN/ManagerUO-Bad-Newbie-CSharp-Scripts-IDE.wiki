@@ -27,11 +27,11 @@
 - [아이템 카탈로그: 자원, 기술 및 도구](KO-Item-Guide-Age-of-Power)
 - [자원 및 획득 방법](KO-Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](KO-Yoko)
-- [Yoko IDE](KO-Yoko)
-- [스크립트 빠른 시작](KO-Yoko)
+- [Runtime](KO-Basic)
+- [Basic IDE](KO-Basic)
+- [스크립트 빠른 시작](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼 및 Inspector](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)
@@ -61,7 +61,7 @@
 - [퀘스트](KO-Age-of-Power-Quests)
 - [제작](KO-Age-of-Power-Crafting)
 - [자원](KO-Age-of-Power-Resources)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad, 매크로 및 스크립트 저장](KO-AutoLoad)
 - [API Manual 및 Inspector](KO-API-Manual)
 - [소스 빌드 및 테스트](KO-Build-and-Testing)
@@ -69,16 +69,16 @@
 
 ## 이 에디션 소개
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition**은 Windows x64용 비공식 빌드입니다. ClassicUO, Bad Newbie 확장 설정, Yoko Injection Runtime, 별도의 Eclipse Theia IDE 창, 현재 Runtime 등록 정보로 생성되는 API Manual을 통합합니다.
+**ClassicUO - Bad Newbie & Basic IDE Edition**은 Windows x64용 비공식 빌드입니다. ClassicUO, Bad Newbie 확장 설정, Basic IDE Runtime, 별도의 Eclipse Theia IDE 창, 현재 Runtime 등록 정보로 생성되는 API Manual을 통합합니다.
 
 Ultima Online 게임 데이터는 포함되지 않습니다. Electronic Arts, Broadsword, Ultima Online 또는 ClassicUO 팀의 공식 제품이 아닙니다.
 
 ## 패키지 구성
 
-- `client` — Yoko가 포함된 실행 가능한 전체 클라이언트;
+- `client` — Basic가 포함된 실행 가능한 전체 클라이언트;
 - `project` — 전체 에디션 소스 코드;
 - `client-without-yoko` — Bad Newbie만 포함된 클라이언트;
-- `project-without-yoko` — Yoko가 없는 소스 코드;
+- `project-without-yoko` — Basic가 없는 소스 코드;
 - `open-font-pack` — 선택 가능한 오픈 라이선스 글꼴;
 - `verification` — 빌드 및 테스트 보고서.
 
@@ -109,13 +109,13 @@ ZIP의 SHA-256을 인접한 `.sha256.txt` 파일의 값과 비교하십시오.
 
 Hover 카드는 서버 이름, 로컬 라벨, serial, graphic/body/tile ID, hue, 수량, 좌표, container, layer 및 수신된 속성처럼 클라이언트가 실제로 가진 정보만 표시합니다. 서버가 보내지 않은 숨겨진 값은 추측하지 않습니다.
 
-## Yoko Runtime
+## Basic Runtime
 
-Yoko BASIC 진입점:
+Basic 진입점:
 
 ```vb
 SUB Main()
-    UO.Print('Yoko started')
+    UO.Print('Basic started')
 END SUB
 ```
 
@@ -123,7 +123,7 @@ END SUB
 
 긴 반복문에는 `UO.Wait(...)`를 사용하여 클라이언트 UI가 계속 응답하도록 해야 합니다.
 
-## Yoko IDE
+## Basic IDE
 
 IDE는 **Eclipse Theia**와 Monaco를 사용합니다. Explorer, Editor, Outline, Problems, Output, Debug Console, API Inspector, Variables, Watch, Call Stack 및 API Manual이 포함됩니다.
 
@@ -151,18 +151,18 @@ IDE는 **Eclipse Theia**와 Monaco를 사용합니다. Explorer, Editor, Outline
 
 AutoLoad 파일은 `Autoload` 바로 아래에, 일반 스크립트는 `Autoload\Scripts`에 둡니다. `.sc`, `.inj`, `.bas`, `.txt`를 지원합니다.
 
-**Options → Yoko Injection**에서 활성 파일을 선택합니다. 선택은 캐릭터별로 저장됩니다. 게임 화면에 들어갈 때 선택된 AutoLoad의 `SUB Main()`만 실행됩니다.
+**Options → Basic IDE**에서 활성 파일을 선택합니다. 선택은 캐릭터별로 저장됩니다. 게임 화면에 들어갈 때 선택된 AutoLoad의 `SUB Main()`만 실행됩니다.
 
 **Options → Macros → Classic**:
 
-- **Yoko Auto Load**는 선택한 AutoLoad의 프로시저를 표시하고 키에 연결합니다;
-- **Yoko Example**은 완전한 `SUB Main() ... END SUB` 스크립트를 일반 매크로 프로필에 저장합니다.
+- **Basic Auto Load**는 선택한 AutoLoad의 프로시저를 표시하고 키에 연결합니다;
+- **Basic Example**은 완전한 `SUB Main() ... END SUB` 스크립트를 일반 매크로 프로필에 저장합니다.
 
 IDE의 새 이름 없는 파일은 `Autoload\Scripts`에 저장되고, 열어 둔 파일은 원래 경로에 저장됩니다.
 
 ## API Manual
 
-Runtime 등록이 유일한 기준입니다. Manual은 실제 시그니처, 매개변수, 기본값, 반환/효과, 허용값, 데이터 경로 및 유효한 Yoko 예제를 표시합니다. 사용자 `SUB`와 `FUNCTION`은 Outline에만 표시됩니다.
+Runtime 등록이 유일한 기준입니다. Manual은 실제 시그니처, 매개변수, 기본값, 반환/효과, 허용값, 데이터 경로 및 유효한 Basic 예제를 표시합니다. 사용자 `SUB`와 `FUNCTION`은 Outline에만 표시됩니다.
 
 API 감사 결과: 누락, 미등록, 잘못된 시그니처, 중복 및 잘못된 예제가 모두 `0`입니다.
 
@@ -181,7 +181,7 @@ API 감사 결과: 누락, 미등록, 잘못된 시그니처, 중복 및 잘못�
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)

@@ -104,7 +104,7 @@
 <a id="api-uo-connected"></a>
 ### [UO.Connected](API-UO-Connected)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-dir"></a>
 ### [UO.Dir](API-UO-Dir)

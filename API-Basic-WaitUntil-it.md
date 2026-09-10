@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: it -->
 
-Wait Until verifica una condizione fino al successo o alla scadenza. È un’estensione Yoko Basic, non un’istruzione VB.NET. Lavora nello script corrente senza creare thread o avviare altre procedure.
+Wait Until verifica una condizione fino al successo o alla scadenza. È un’estensione Basic, non un’istruzione VB.NET. Lavora nello script corrente senza creare thread o avviare altre procedure.
 
 ## Sintassi esatta
 

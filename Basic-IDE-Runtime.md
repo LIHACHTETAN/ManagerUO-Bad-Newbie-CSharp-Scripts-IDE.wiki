@@ -1,11 +1,11 @@
-# Yoko Injection Runtime
+# Basic IDE Runtime
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навигация:**
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime выполняет скрипты в синтаксисе Yoko BASIC и связывает команды `UO.*` с игровыми механизмами ClassicUO.
+Basic Runtime выполняет скрипты в синтаксисе Basic и связывает команды `UO.*` с игровыми механизмами ClassicUO.
 
 ## Точка входа
 
@@ -30,7 +30,7 @@ Yoko Runtime выполняет скрипты в синтаксисе Yoko BASI
 
 ```vb
 SUB Main()
-    UO.Print('Hello from Yoko')
+    UO.Print('Hello from Basic')
 END SUB
 ```
 
@@ -66,7 +66,7 @@ END SUB
 - изолированные рабочие контексты скриптов;
 - кооперативная передача управления в длительных циклах;
 - ограниченная порция работы, передаваемая игровому потоку;
-- асинхронный запуск макросов и Yoko Example.
+- асинхронный запуск макросов и Basic Example.
 
 Эти механизмы уменьшают зависание окна клиента во время выполнения команды. Однако бесконечный цикл без `Wait` или другой точки уступки всё равно является ошибкой скрипта.
 
@@ -78,14 +78,14 @@ END SUB
 - используйте API Manual для фактических сигнатур текущей версии;
 - не считайте пользовательские `SUB` частью Runtime API.
 
-См. [быстрый старт](Scripting-Quick-Start), [IDE](Yoko-IDE) и [API Manual](API-Manual-and-Inspector).
+См. [быстрый старт](Scripting-Quick-Start), [IDE](Basic-IDE) и [API Manual](API-Manual-and-Inspector).
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навигация:**
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

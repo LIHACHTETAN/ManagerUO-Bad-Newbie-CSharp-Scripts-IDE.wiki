@@ -1,11 +1,11 @@
-# Yoko Runtime und IDE — Deutsch
+# Basic Runtime und IDE — Deutsch
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigation:**
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Injection Runtime führt Skripte im Yoko-BASIC-Syntax aus und verbindet `UO.*`-Aufrufe mit ClassicUO. Die integrierte Entwicklungsumgebung basiert auf Eclipse Theia mit Monaco und einem Yoko-Spracherweiterungsmodul.
+Basic IDE Runtime führt Skripte im Basic-Syntax aus und verbindet `UO.*`-Aufrufe mit ClassicUO. Die integrierte Entwicklungsumgebung basiert auf Eclipse Theia mit Monaco und einem Basic-Spracherweiterungsmodul.
 
 ## Einstiegspunkt
 
@@ -30,7 +30,7 @@ Ein direkt gestartetes Skript benötigt:
 
 ```vb
 SUB Main()
-    UO.Print('Yoko gestartet')
+    UO.Print('Basic gestartet')
 END SUB
 ```
 
@@ -39,7 +39,7 @@ Runtime indiziert beim Öffnen oder Ändern den gesamten Text: `SUB`, `FUNCTION`
 ## Bereiche der IDE
 
 - **Explorer** — Dateien und ausgewähltes Skript;
-- **Editor** — Yoko-BASIC-Quelltext;
+- **Editor** — Basic-Quelltext;
 - **Outline** — `SUB` und `FUNCTION` der ausgewählten Datei;
 - **Problems** — Syntax- und Validierungsfehler mit Sprung zur Zeile;
 - **Output / Debug Console** — chronologische Ausgabe;
@@ -87,7 +87,7 @@ Die tatsächlich auszuführende Zeile wird hervorgehoben. `F10` folgt ausführba
 
 ## Reaktionsfähigkeit von Runtime
 
-Runtime verwendet vorbereitete Quelltext-Caches, getrennte Arbeitskontexte, kooperatives Yielding und begrenzte Arbeitseinheiten für den Spielthread. Das reduziert kurze UI-Blockierungen bei Yoko-Makros. Ein Skript muss trotzdem in langen Schleifen `UO.Wait(...)` verwenden und aktive Endlosschleifen vermeiden.
+Runtime verwendet vorbereitete Quelltext-Caches, getrennte Arbeitskontexte, kooperatives Yielding und begrenzte Arbeitseinheiten für den Spielthread. Das reduziert kurze UI-Blockierungen bei Basic-Makros. Ein Skript muss trotzdem in langen Schleifen `UO.Wait(...)` verwenden und aktive Endlosschleifen vermeiden.
 
 ## Speichern
 
@@ -101,7 +101,7 @@ Runtime verwendet vorbereitete Quelltext-Caches, getrennte Arbeitskontexte, koop
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

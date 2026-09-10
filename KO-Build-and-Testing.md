@@ -5,7 +5,7 @@
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)
@@ -28,7 +28,7 @@
 - `global.json`이 지정한 .NET SDK 또는 같은 feature band의 호환 patch;
 - 사용 가능한 NuGet cache 또는 restore용 네트워크;
 - `external\YokoTheia`를 변경할 경우 Node.js 및 npm;
-- 전체 에디션, without-Yoko 에디션 및 NativeAOT 출력을 각각 만들 충분한 공간.
+- 전체 에디션, without-Basic 에디션 및 NativeAOT 출력을 각각 만들 충분한 공간.
 
 SDK feature band, Theia package versions 또는 lockfile을 바꾼 경우 IDE를 포함한 전체 테스트를 다시 실행해야 합니다.
 
@@ -44,11 +44,11 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-전체 에디션과 `project-without-yoko`를 각각 restore, build, test해야 합니다. 전체 빌드가 성공했다고 해서 without-Yoko 에디션에서 Yoko UI, payload 및 의존성이 모두 제거되었다고 볼 수 없습니다.
+전체 에디션과 `project-without-yoko`를 각각 restore, build, test해야 합니다. 전체 빌드가 성공했다고 해서 without-Basic 에디션에서 Basic UI, payload 및 의존성이 모두 제거되었다고 볼 수 없습니다.
 
 ## Eclipse Theia
 
-IDE frontend, Yoko language extension 또는 관련 의존성을 수정한 경우 다시 빌드합니다.
+IDE frontend, Basic language extension 또는 관련 의존성을 수정한 경우 다시 빌드합니다.
 
 ```powershell
 cd .\external\YokoTheia
@@ -67,11 +67,11 @@ npm run build
 | 대상 | 예상 결과 |
 | --- | --- |
 | ClassicUO Full | 모든 테스트 통과 |
-| ClassicUO without Yoko | 모든 테스트 통과 |
+| ClassicUO without Basic | 모든 테스트 통과 |
 | InjectionScript Runtime | 모든 테스트 통과 |
 | LSP / IDE | 모든 테스트 통과 |
 | Full NativeAOT | build errors 0 |
-| without-Yoko build | build errors 0 |
+| without-Basic build | build errors 0 |
 | Runtime/API Manual parity | 모든 차이가 0 |
 | Native payload probes | 두 클라이언트 모두 passed |
 | 압축 해제한 ZIP 검증 | passed |
@@ -79,16 +79,16 @@ npm run build
 ## 기능 회귀 검사
 
 - AutoLoad 선택이 캐릭터별로 저장되고 시작 시 올바른 파일을 읽음;
-- Yoko Auto Load가 선택 procedures를 표시하고 실행;
-- Yoko Example이 일반 매크로에 저장되고 실행;
+- Basic Auto Load가 선택 procedures를 표시하고 실행;
+- Basic Example이 일반 매크로에 저장되고 실행;
 - IDE 새 파일과 기존 파일이 올바른 위치에 저장;
 - 스크롤 없이 전체 문서 초기화;
 - Run, Debug, Pause, Continue, Step, Stop 및 all-script commands;
 - 여러 스크립트 선택과 녹색/노란색/검정 상태;
 - API Manual이 Runtime registration만 사용;
-- 모든 Yoko examples가 검증 가능;
+- 모든 Basic examples가 검증 가능;
 - 지원 언어에서 기술 구문이 번역되지 않음;
-- without-Yoko 에디션에 Yoko UI 및 실행 의존성이 없음.
+- without-Basic 에디션에 Basic UI 및 실행 의존성이 없음.
 
 ## 배포 아카이브 검사
 
@@ -101,7 +101,7 @@ ZIP을 만든 뒤 새 임시 폴더에 풀고 staging tree와 각 파일의 SHA-
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)

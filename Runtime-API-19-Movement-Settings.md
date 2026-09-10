@@ -29,9 +29,9 @@ The getter returns the stored non-negative Integer; the setter clamps negative i
 <a id="api-uo-setwalkmounttimer"></a>
 ### [UO.SetWalkMountTimer](API-UO-SetWalkMountTimer)
 
-Sets the ClassicUO player movement completion delay used when **walking while mounted**. The value is propagated from Yoko runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the ClassicUO player movement completion delay used when **walking while mounted**. The value is propagated from Basic runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
 
 <a id="api-uo-setwalkunmounttimer"></a>
 ### [UO.SetWalkUnmountTimer](API-UO-SetWalkUnmountTimer)
 
-Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from Yoko runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
+Sets the ClassicUO player movement completion delay used when **walking on foot**. The value is propagated from Basic runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.

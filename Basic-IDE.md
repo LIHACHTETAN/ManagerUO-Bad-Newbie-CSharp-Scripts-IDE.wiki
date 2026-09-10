@@ -1,11 +1,11 @@
-# Yoko IDE
+# Basic IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навигация:**
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -22,14 +22,14 @@
 - [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-![Yoko IDE — встроенная среда разработки](images/yoko-ide-ukrainian.png)
+![Basic IDE — встроенная среда разработки](images/basic-ide-ukrainian.png)
 
-Активная встроенная среда разработки основана на **Eclipse Theia** с редактором Monaco и расширением языка Yoko. Устаревшие описания прежней IDE не следует использовать как инструкцию к текущей сборке.
+Активная встроенная среда разработки основана на **Eclipse Theia** с редактором Monaco и расширением языка Basic. Устаревшие описания прежней IDE не следует использовать как инструкцию к текущей сборке.
 
 ## Основные области
 
 - **Explorer** — файлы и выбор текущего скрипта;
-- **Editor** — редактирование Yoko BASIC;
+- **Editor** — редактирование Basic;
 - **Outline** — `SUB` и `FUNCTION` выбранного файла;
 - **Problems** — ошибки и переход на строку;
 - **Output / Debug Console** — хронологический вывод;
@@ -69,7 +69,7 @@
 | Step Out | `Shift+F11` | выполнить остаток текущей процедуры и вернуться |
 | Stop | `Shift+F5` | остановить выбранный скрипт |
 | Restart Debugging | `Ctrl+Shift+F5` | перезапустить выбранный выполняемый скрипт под отладчиком |
-| Stop All Scripts | меню Run | остановить все экземпляры Yoko |
+| Stop All Scripts | меню Run | остановить все экземпляры Basic |
 | Pause All Scripts | меню Run | приостановить все выполняемые экземпляры |
 | API Documentation for Symbol | `Ctrl+F1` | открыть Manual для символа под курсором |
 
@@ -103,7 +103,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

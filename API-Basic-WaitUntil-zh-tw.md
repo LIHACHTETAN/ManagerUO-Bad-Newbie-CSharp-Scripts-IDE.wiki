@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: zh-tw -->
 
-Wait Until 會重複檢查條件，直到成功或超過時限。這是 Yoko Basic 擴充語法，不是 VB.NET 陳述式。它在目前腳本內執行，不會建立執行緒或啟動另一個程序。
+Wait Until 會重複檢查條件，直到成功或超過時限。這是 Basic 擴充語法，不是 VB.NET 陳述式。它在目前腳本內執行，不會建立執行緒或啟動另一個程序。
 
 ## 完整語法
 

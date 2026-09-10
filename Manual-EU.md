@@ -27,11 +27,11 @@
 - [Item catalogue: resources, skills and tools](EU-Item-Guide-Age-of-Power)
 - [Resources and acquisition methods](EU-Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](EU-Yoko)
-- [Yoko IDE](EU-Yoko)
-- [Script quick start](EU-Yoko)
+- [Runtime](EU-Basic)
+- [Basic IDE](EU-Basic)
+- [Script quick start](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual and Inspector](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -61,7 +61,7 @@
 - [Quests](EU-Age-of-Power-Quests)
 - [Crafting](EU-Age-of-Power-Crafting)
 - [Resources](EU-Age-of-Power-Resources)
-- [Yoko Injection Runtime and IDE](EU-Yoko)
+- [Basic IDE Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual and Inspector](EU-API-Manual)
 - [Build and testing](EU-Build-and-Testing)
@@ -69,16 +69,16 @@
 
 ## About this edition
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition** is an unofficial Windows x64 build that combines ClassicUO, the Bad Newbie customization page, the Yoko Injection Runtime, a separate Eclipse Theia IDE window, and a Runtime-generated API Manual.
+**ClassicUO - Bad Newbie & Basic IDE Edition** is an unofficial Windows x64 build that combines ClassicUO, the Bad Newbie customization page, the Basic IDE Runtime, a separate Eclipse Theia IDE window, and a Runtime-generated API Manual.
 
 The package does not contain Ultima Online game data and is not an official Electronic Arts, Broadsword, Ultima Online, or ClassicUO team product.
 
 ## Package editions
 
-- `client` — ready-to-run Full client with Bad Newbie and Yoko;
+- `client` — ready-to-run Full client with Bad Newbie and Basic;
 - `project` — Full source code;
 - `client-without-yoko` — ready client with Bad Newbie only;
-- `project-without-yoko` — source without Yoko UI and Runtime;
+- `project-without-yoko` — source without Basic UI and Runtime;
 - `open-font-pack` — optional openly licensed fonts;
 - `verification` — build and test reports.
 
@@ -109,13 +109,13 @@ When **Use original game/source color** is enabled, changing the font family or 
 
 Hover cards can show the server label, a local custom label, serial, graphic/body/tile ID, hue, amount, coordinates, container, layer, and properties actually received from the server. The client never invents hidden server values.
 
-## Yoko Runtime
+## Basic Runtime
 
-Yoko scripts use Yoko BASIC syntax. The entry point is:
+Basic scripts use Basic syntax. The entry point is:
 
 ```vb
 SUB Main()
-    UO.Print('Hello from Yoko')
+    UO.Print('Hello from Basic')
 END SUB
 ```
 
@@ -132,7 +132,7 @@ SUB Main()
 END SUB
 ```
 
-## Yoko IDE
+## Basic IDE
 
 The active IDE is based on **Eclipse Theia** and Monaco. It includes Explorer, Editor, Outline, Problems, Output, Debug Console, API Inspector, Variables, Watch, Call Stack, and API Manual.
 
@@ -166,18 +166,18 @@ Step commands are available only when the debugger is stopped on an instruction.
 
 AutoLoad files are placed directly in `Autoload`; ordinary scripts are stored in `Autoload\Scripts`. Supported AutoLoad extensions are `.sc`, `.inj`, `.bas`, and `.txt`.
 
-Choose the active file in **Options → Yoko Injection**. The choice is stored separately for each character. On entering the game scene, only `SUB Main()` from the selected AutoLoad is started.
+Choose the active file in **Options → Basic IDE**. The choice is stored separately for each character. On entering the game scene, only `SUB Main()` from the selected AutoLoad is started.
 
 In **Options → Macros → Classic**:
 
-- **Yoko Auto Load** lists procedures from the selected AutoLoad and binds one to a key;
-- **Yoko Example** stores a complete `SUB Main() ... END SUB` script inside the normal macro profile.
+- **Basic Auto Load** lists procedures from the selected AutoLoad and binds one to a key;
+- **Basic Example** stores a complete `SUB Main() ... END SUB` script inside the normal macro profile.
 
 A new unnamed IDE document is saved to `Autoload\Scripts`; an opened file is saved back to its original path.
 
 ## API Manual
 
-Runtime registration is the only source of truth. User-defined procedures are shown in Outline but are not added to the Runtime API Manual. Each API entry includes its real signature, parameters, defaults, return/effect, allowed values, data route, and a valid Yoko example.
+Runtime registration is the only source of truth. User-defined procedures are shown in Outline but are not added to the Runtime API Manual. Each API entry includes its real signature, parameters, defaults, return/effect, allowed values, data route, and a valid Basic example.
 
 The API audit reports zero missing entries, zero unregistered entries, zero invalid signatures, zero duplicates, and zero invalid examples.
 
@@ -196,7 +196,7 @@ Before using automation, verify the rules of your game server. Never publish acc
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

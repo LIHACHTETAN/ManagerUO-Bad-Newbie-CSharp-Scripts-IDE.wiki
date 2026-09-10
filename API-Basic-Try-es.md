@@ -30,7 +30,7 @@ Throw
 - `Try / statements` — Try necesita un Catch, un Finally o ambos antes de End Try. Los bloques pueden anidarse. Si el cuerpo termina correctamente se omite Catch. Este subconjunto no implementa varios Catch, filtros When ni Exit Try.
 - `Catch / name / As type` — La variable de Catch es opcional. name recibe el mensaje como String. As String indica esta representación; As Exception es una escritura compatible, no un objeto .NET ni un filtro de tipo. Se rechazan otros tipos. Un nombre nuevo es local a la rutina y oculta una global homónima. Una local existente recibe una asignación respetando tipo/Const. Declare un String antes de Try si debe existir aunque Catch no se ejecute.
 - `Finally / End Try` — Finally es opcional cuando existe Catch y puede tener un cuerpo vacío. La finalización normal, errores, Return, Exit Sub/Function y transferencias de bucle/GoTo hacia fuera ejecutan los Finally pertinentes. End Try es obligatorio. La cancelación omite deliberadamente Catch y el Finally del script para impedir que se retrase la parada de emergencia.
-- `Throw stringExpression` — Throw stringExpression evalúa una vez el mensaje y crea un error nuevo. Requiere String; convierta otros valores explícitamente con CStr. Es una forma Yoko, no Throw New Exception(...) de VB.NET. Sin controlador falla la ejecución actual, no todos los demás scripts.
+- `Throw stringExpression` — Throw stringExpression evalúa una vez el mensaje y crea un error nuevo. Requiere String; convierta otros valores explícitamente con CStr. Es una forma Basic, no Throw New Exception(...) de VB.NET. Sin controlador falla la ejecución actual, no todos los demás scripts.
 - `Throw` — Throw sin mensaje solo se permite dentro de Catch, incluidos sus bloques anidados. Relanza el error activo conservando texto, archivo y línea originales. Una función llamada desde Catch necesita su propio Catch para esta forma.
 
 ## Devuelve
@@ -40,7 +40,7 @@ Try/Catch/Finally y Throw no devuelven ID, número ni Boolean. Catch expone el m
 ## Comportamiento
 
 - La preparación valida los bloques y prohíbe GoTo/On Error GoTo hacia el interior de Try, Catch o Finally. El generador guarda las direcciones del controlador y la finalización. Cada llamada tiene sus controladores activos; el error llega al Catch válido más cercano. Un error en Catch pasa por su Finally hacia un controlador externo. Sin un controlador estructurado pueden aplicarse las reglas normales de On Error.
-- El retorno, error o salto pendiente se conserva durante Finally. La finalización anidada va desde dentro hacia fuera. Un error nuevo en Finally sustituye al pendiente. Yoko también permite Return y saltos salientes desde Finally, que sustituyen la continuación pendiente; esto difiere de VB.NET. Relanzar conserva la primera ubicación del error, incluso de funciones llamadas.
+- El retorno, error o salto pendiente se conserva durante Finally. La finalización anidada va desde dentro hacia fuera. Un error nuevo en Finally sustituye al pendiente. Basic también permite Return y saltos salientes desde Finally, que sustituyen la continuación pendiente; esto difiere de VB.NET. Relanzar conserva la primera ubicación del error, incluso de funciones llamadas.
 - Pausa/parada siguen activas. Try no crea hilos, reintentos ni esperas. Las direcciones preparadas se reutilizan; compruebe directamente las condiciones normales en vez de usar excepciones. La parada de emergencia omite la finalización del script; los recursos del host mantienen sus propias reglas de liberación en el motor.
 
 ## Ejemplos

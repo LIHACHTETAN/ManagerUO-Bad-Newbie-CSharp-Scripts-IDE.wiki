@@ -1,10 +1,10 @@
 # UO.EquipDressSet
 
-**ClassicUO / Yoko Injection**
+**ClassicUO / Basic IDE**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Операции экипировки](Runtime-API-20-Equipment-Operations)
 
-Applies the saved compatibility dress set using the current Yoko equip route and configured dress speed. The command no longer returns unconditional `True` when no dress set exists.
+Applies the saved compatibility dress set using the current Basic equip route and configured dress speed. The command no longer returns unconditional `True` when no dress set exists.
 
 ## Синтаксис
 
@@ -12,7 +12,7 @@ Applies the saved compatibility dress set using the current Yoko equip route and
 UO.EquipDressSet() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Yoko; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Допустимые значения
 

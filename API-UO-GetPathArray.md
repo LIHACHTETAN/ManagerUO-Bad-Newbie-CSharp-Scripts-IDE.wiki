@@ -1,6 +1,6 @@
 # UO.GetPathArray
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Yoko BASIC](Runtime-API-42-Yoko-BASIC)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Basic](Runtime-API-42-Basic)
 
 ClassicUO • Runtime API
 

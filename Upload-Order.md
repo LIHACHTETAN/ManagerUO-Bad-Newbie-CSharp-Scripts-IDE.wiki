@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 GitHub Wiki хранится в отдельном репозитории `OWNER/REPOSITORY.wiki.git`. При загрузке через Git порядок копирования не влияет на результат: все `.md` и папку `images` можно добавить одним commit. Но первая страница `Home.md` должна уже существовать, чтобы GitHub создал Wiki-репозиторий.
 
-Для репозитория `LIHACHTETAN/ClassicUO-BadNewbie-YokoInjection` уже подготовлен файл `UPLOAD_TO_GITHUB_WIKI.cmd`. После создания первой страницы `Home` достаточно запустить его двойным нажатием.
+Для репозитория `LIHACHTETAN/ClassicUO-BadNewbie-BasicIDE` уже подготовлен файл `UPLOAD_TO_GITHUB_WIKI.cmd`. После создания первой страницы `Home` достаточно запустить его двойным нажатием.
 
 ## Пошагово
 
@@ -53,8 +53,8 @@ GitHub Wiki хранится в отдельном репозитории `OWNER
 9. `Cast-Indicators-and-Movement.md`
 10. `Localization.md`
 11. `Settings-and-Profiles.md`
-12. `Yoko-Injection-Runtime.md`
-13. `Yoko-IDE.md`
+12. `Basic IDE-Runtime.md`
+13. `Basic IDE.md`
 14. `Scripting-Quick-Start.md`
 15. `AutoLoad-and-Macros.md`
 16. `API-Manual-and-Inspector.md`
@@ -103,7 +103,7 @@ GitHub Wiki хранится в отдельном репозитории `OWNER
 
 1. `CODE-Installation.md`
 2. `CODE-Bad-Newbie.md`
-3. `CODE-Yoko.md`
+3. `CODE-Basic.md`
 4. `CODE-AutoLoad.md`
 5. `CODE-API-Manual.md`
 6. `CODE-Build-and-Testing.md`
@@ -149,7 +149,7 @@ ZIP и его SHA-256 следует прикладывать к GitHub Release 
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

@@ -14,7 +14,7 @@ Clears all pages of the currently open editable ClassicUO book through the same 
 <a id="api-uo-bookgetpagetext"></a>
 ### [UO.BookGetPageText](API-UO-BookGetPageText)
 
-Reads page text from the currently open `ModernBookGump` first. If no live page text is available, the Yoko compatibility buffer is used as a fallback.
+Reads page text from the currently open `ModernBookGump` first. If no live page text is available, the Basic compatibility buffer is used as a fallback.
 
 <a id="api-uo-booksetpagetext"></a>
 ### [UO.BookSetPageText](API-UO-BookSetPageText)
@@ -24,22 +24,22 @@ Writes a page into the currently open editable `ModernBookGump`, updates the pag
 <a id="api-uo-booksettext"></a>
 ### [UO.BookSetText](API-UO-BookSetText)
 
-Updates the currently open editable book rather than only storing a Yoko-side string. Without explicit form-feed separators, lines are divided automatically into groups of up to ten lines per page. Each affected page is updated locally and sent to the server.
+Updates the currently open editable book rather than only storing a Basic-side string. Without explicit form-feed separators, lines are divided automatically into groups of up to ten lines per page. Each affected page is updated locally and sent to the server.
 
 <a id="api-uo-clearcontextmenu"></a>
 ### [UO.ClearContextMenu](API-UO-ClearContextMenu)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-clientprintex"></a>
 ### [UO.ClientPrintEx](API-UO-ClientPrintEx)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-getcontextmenu"></a>
 ### [UO.GetContextMenu](API-UO-GetContextMenu)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-getfoundedtext"></a>
 ### [UO.GetFoundedText](API-UO-GetFoundedText)
@@ -74,22 +74,22 @@ Returns the same timestamp contract as `UO.JournalTimer(index)`, but for the lin
 <a id="api-uo-gumpautotextentry"></a>
 ### [UO.GumpAutoTextEntry](API-UO-GumpAutoTextEntry)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-numgumptextentry"></a>
 ### [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-requestcontextmenu"></a>
 ### [UO.RequestContextMenu](API-UO-RequestContextMenu)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-setcontextmenuhook"></a>
 ### [UO.SetContextMenuHook](API-UO-SetContextMenuHook)
 
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
+Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 <a id="api-uo-textclear"></a>
 ### [UO.TextClear](API-UO-TextClear)

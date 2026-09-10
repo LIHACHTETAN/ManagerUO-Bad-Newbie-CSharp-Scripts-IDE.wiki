@@ -5,7 +5,7 @@
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -38,7 +38,7 @@ The catalogue follows one rule:
 Runtime registration → API Manual
 ```
 
-Legacy reference text does not prove that a command exists. A symbol appears in the Runtime Manual only when it is registered by the current Yoko Runtime. Registered symbols missing from old documentation are added from Runtime metadata; old but unregistered symbols are excluded.
+Legacy reference text does not prove that a command exists. A symbol appears in the Runtime Manual only when it is registered by the current Basic Runtime. Registered symbols missing from old documentation are added from Runtime metadata; old but unregistered symbols are excluded.
 
 ## What an entry contains
 
@@ -52,7 +52,7 @@ Each API element can describe:
 - data source and dispatch route into ClassicUO;
 - ignored or compatibility parameters where relevant;
 - related properties and elements;
-- a valid example in Yoko Script syntax.
+- a valid example in Basic Script syntax.
 
 Command identifiers, parameter names and source syntax are not translated.
 
@@ -64,7 +64,7 @@ User-defined `SUB` and `FUNCTION` from AutoLoad or `Autoload\Scripts` are not Ru
 
 Selecting a command first shows a compact card with its exact name, kind, short signature, and return value (or effect).
 
-**Expanded information** reveals every overload, parameter requirement, default and permitted values, constraints, dependencies, Runtime route, related elements, and a working Yoko Script example. Syntax and return remain visible in both views.
+**Expanded information** reveals every overload, parameter requirement, default and permitted values, constraints, dependencies, Runtime route, related elements, and a working Basic Script example. Syntax and return remain visible in both views.
 
 ## Inspector, debugger and output
 
@@ -88,7 +88,7 @@ Locals, globals, watches and call frames belong to debugger panels. Output and D
 
 ## Languages
 
-Manual explanations support the language codes `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA` and `KO`. Runtime symbol names and Yoko syntax remain unchanged so scripts are portable between UI languages.
+Manual explanations support the language codes `EU`, `RU`, `UA`, `FR`, `DE`, `IT`, `ES`, `ZH`, `JA` and `KO`. Runtime symbol names and Basic syntax remain unchanged so scripts are portable between UI languages.
 
 ## Parity audit
 
@@ -99,7 +99,7 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 This verifies catalogue parity; it does not replace server-side gameplay testing. If the navigation is empty, follow [Troubleshooting](EU-Troubleshooting).
@@ -109,7 +109,7 @@ This verifies catalogue parity; it does not replace server-side gameplay testing
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

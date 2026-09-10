@@ -29,11 +29,11 @@ Return expression
 - `parameters / arguments` — Declare parámetros entre paréntesis y pase argumentos en su orden. ByRef es el valor predeterminado; ByVal copia el valor, Optional aporta el omitido y el último ParamArray reúne argumentos adicionales. Los cinco capítulos de parámetros detallan tipos, matrices, referencias compartidas y escritura de vuelta.
 - `statements / End Sub` — El cuerpo puede estar vacío; End Sub es obligatorio. Cada llamada tiene sus propias variables locales, también en recursión. Declare procedimientos a nivel de archivo o módulo, no dentro de otro procedimiento.
 - `Call` — Call es opcional en name(arguments). Call name arguments también admite argumentos sin paréntesis; Call name invoca un procedimiento sin parámetros. Call descarta cualquier valor devuelto. Los argumentos mantienen el sentido normal de sus expresiones.
-- `Exit Sub / Return` — Exit Sub o Return sin expresión termina esta llamada. Return expression dentro de Sub es una extensión de compatibilidad de Yoko que no existe en Sub de VB.NET. Exit Function dentro de Sub produce un error de carga.
+- `Exit Sub / Return` — Exit Sub o Return sin expresión termina esta llamada. Return expression dentro de Sub es una extensión de compatibilidad de Basic que no existe en Sub de VB.NET. Exit Function dentro de Sub produce un error de carga.
 
 ## Devuelve
 
-End Sub, Exit Sub y Return vacío producen Unit: ningún resultado significativo, ni éxito booleano ni ID. Un Sub antiguo de Yoko puede devolver expression mediante Return. ByRef puede cambiar por separado una variable del llamador. Prefiera Function para calcular un resultado.
+End Sub, Exit Sub y Return vacío producen Unit: ningún resultado significativo, ni éxito booleano ni ID. Un Sub antiguo de Basic puede devolver expression mediante Return. ByRef puede cambiar por separado una variable del llamador. Prefiera Function para calcular un resultado.
 
 ## Comportamiento
 
@@ -99,7 +99,7 @@ Batches.SumInto recibe total ByRef y reúne 3,-9,4 en values. For Each llama a A
 ### 3. Salida anticipada y limpieza
 
 ```vb
-# Finish asigna trace=1 y sale; trace=99 no se ejecuta. Finally añade 2 y trace=12 vuelve mediante ByRef. LegacyValue demuestra Return 7 dentro de un Sub Yoko. Main devuelve 12*10+7=127. Las cifras de trace pertenecen al ejemplo y no son códigos del juego.
+# Finish asigna trace=1 y sale; trace=99 no se ejecuta. Finally añade 2 y trace=12 vuelve mediante ByRef. LegacyValue demuestra Return 7 dentro de un Sub Basic. Main devuelve 12*10+7=127. Las cifras de trace pertenecen al ejemplo y no son códigos del juego.
 Option Explicit On
 Sub Finish(ByRef trace)
     Try
@@ -124,7 +124,7 @@ End Sub
 
 **Explicación de los parámetros y la ejecución:**
 
-Finish asigna trace=1 y sale; trace=99 no se ejecuta. Finally añade 2 y trace=12 vuelve mediante ByRef. LegacyValue demuestra Return 7 dentro de un Sub Yoko. Main devuelve 12*10+7=127. Las cifras de trace pertenecen al ejemplo y no son códigos del juego.
+Finish asigna trace=1 y sale; trace=99 no se ejecuta. Finally añade 2 y trace=12 vuelve mediante ByRef. LegacyValue demuestra Return 7 dentro de un Sub Basic. Main devuelve 12*10+7=127. Las cifras de trace pertenecen al ejemplo y no son códigos del juego.
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: subrutine / parameters / returnStatement / exitProcedure

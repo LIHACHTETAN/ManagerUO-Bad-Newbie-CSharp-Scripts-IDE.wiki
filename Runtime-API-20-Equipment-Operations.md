@@ -29,7 +29,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 <a id="api-uo-equipdressset"></a>
 ### [UO.EquipDressSet](API-UO-EquipDressSet)
 
-Applies the saved compatibility dress set using the current Yoko equip route and configured dress speed. The command no longer returns unconditional `True` when no dress set exists.
+Applies the saved compatibility dress set using the current Basic equip route and configured dress speed. The command no longer returns unconditional `True` when no dress set exists.
 
 <a id="api-uo-equipitems"></a>
 ### [UO.EquipItems](API-UO-EquipItems)
@@ -44,7 +44,7 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 <a id="api-uo-equipt"></a>
 ### [UO.EquipT](API-UO-EquipT)
 
-Finds the first matching item type in the backpack and equips it. With a named/string layer the general Yoko overload performs the action and returns Unit. With two exact Integer arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
+Finds the first matching item type in the backpack and equips it. With a named/string layer the general Basic overload performs the action and returns Unit. With two exact Integer arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
 
 <a id="api-uo-getequipment"></a>
 ### [UO.GetEquipment](API-UO-GetEquipment)
@@ -74,7 +74,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 <a id="api-uo-objatlayer"></a>
 ### [UO.ObjAtLayer](API-UO-ObjAtLayer)
 
-Looks up the item occupying the requested equipment layer. The direct Yoko compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
+Looks up the item occupying the requested equipment layer. The direct Basic compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
 
 <a id="api-uo-objatlayerex"></a>
 ### [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)

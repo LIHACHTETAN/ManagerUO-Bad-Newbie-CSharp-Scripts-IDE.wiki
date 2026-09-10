@@ -30,7 +30,7 @@ Throw
 - `Try / statements` — Try starts a protected block. It requires one Catch, one Finally, or both, followed by End Try. Nested blocks are allowed. A successful body skips Catch. Multiple Catch clauses, When filters and Exit Try are not implemented in this subset.
 - `Catch / name / As type` — Catch may omit its variable. Otherwise name receives the error message as String. As String states this representation; As Exception is a compatibility spelling, not a .NET object or type filter. Other catch types are rejected. A new name becomes a procedure local and shadows an equally named global. An existing local is assigned normally, respecting its type/Const rules. Declare a String before Try if it must exist on paths where Catch does not run.
 - `Finally / End Try` — Finally is optional if Catch exists; its body may be empty. Ordinary completion, errors, Return, Exit Sub/Function and outward loop/GoTo transfers execute the applicable Finally blocks. End Try is mandatory. Script cancellation deliberately bypasses Catch and script Finally so emergency stop cannot be delayed.
-- `Throw stringExpression` — Throw stringExpression evaluates the message once and raises a new script error. The message must be String; use CStr explicitly for other values. This is a Yoko form, not Throw New Exception(...) from VB.NET. Without a handler, it fails the current script run, not all other scripts.
+- `Throw stringExpression` — Throw stringExpression evaluates the message once and raises a new script error. The message must be String; use CStr explicitly for other values. This is a Basic form, not Throw New Exception(...) from VB.NET. Without a handler, it fails the current script run, not all other scripts.
 - `Throw` — Bare Throw is valid only inside Catch, including its nested blocks. It rethrows the active error without replacing its original message, file or line. A helper called from Catch cannot use bare Throw outside its own Catch.
 
 ## Returns
@@ -40,7 +40,7 @@ Try/Catch/Finally and Throw do not return an ID, number or Boolean. Catch expose
 ## Behavior
 
 - Preparation validates block nesting and disallows GoTo/On Error GoTo into Try, Catch or Finally. The generator records handler/finalization addresses. At runtime each call maintains its own active handlers; errors first reach the nearest eligible Catch. Errors in Catch continue through its Finally to an outer handler. With no structured handler, ordinary On Error rules may apply.
-- A pending return, error or outward jump is saved while Finally executes; nested finalization runs from inside outward. A new error in Finally replaces the pending error. Yoko also permits Return or outward transfers from Finally, which replace the pending continuation; this differs from VB.NET. Bare Throw retains the first failure location, including errors from called helpers.
+- A pending return, error or outward jump is saved while Finally executes; nested finalization runs from inside outward. A new error in Finally replaces the pending error. Basic also permits Return or outward transfers from Finally, which replace the pending continuation; this differs from VB.NET. Bare Throw retains the first failure location, including errors from called helpers.
 - Pause/stop checkpoints remain active. Try does not start threads, retry work or insert delays. Prepared handler addresses are reused; exception handling is for failures, not a substitute for routine checks. Emergency termination skips script cleanup; host-owned resources still follow their separate runtime lifetimes.
 
 ## Examples

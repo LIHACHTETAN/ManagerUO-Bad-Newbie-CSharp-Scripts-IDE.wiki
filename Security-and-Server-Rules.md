@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## Правила шарда
 
-Yoko Runtime позволяет автоматизировать действия персонажа. На некоторых серверах любые скрипты запрещены, на других ограничены отдельные функции. Перед использованием:
+Basic Runtime позволяет автоматизировать действия персонажа. На некоторых серверах любые скрипты запрещены, на других ограничены отдельные функции. Перед использованием:
 
 - прочитайте правила сервера;
 - уточните допустимые виды макросов;
@@ -61,7 +61,7 @@ Yoko Runtime позволяет автоматизировать действи�
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

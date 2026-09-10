@@ -5,7 +5,7 @@
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -42,9 +42,9 @@ dotnet test .\external\InjectionScript\src\InjectionScript.Tests\InjectionScript
 dotnet test .\external\InjectionScript\src\InjectionScript.Lsp.Tests\InjectionScript.Lsp.Tests.csproj -c Release
 ```
 
-L’SDK deve rispettare `global.json`. Una build Full riuscita non sostituisce la compilazione e i test indipendenti dei sorgenti Without Yoko.
+L’SDK deve rispettare `global.json`. Una build Full riuscita non sostituisce la compilazione e i test indipendenti dei sorgenti Without Basic.
 
-## Ricompilare Yoko IDE
+## Ricompilare Basic IDE
 
 L’applicazione Theia è in `external\YokoTheia`:
 
@@ -63,7 +63,7 @@ Il client Windows distribuibile viene verificato come NativeAOT x64. Uno smoke t
 ## Controlli obbligatori
 
 - unit test ClassicUO Full;
-- unit test ClassicUO Without Yoko;
+- unit test ClassicUO Without Basic;
 - test InjectionScript Runtime;
 - test LSP/IDE;
 - build NativeAOT di entrambi i client senza errori;
@@ -71,7 +71,7 @@ Il client Windows distribuibile viene verificato come NativeAOT x64. Uno smoke t
 - native payload probes per entrambe le edizioni;
 - verifica dell’archivio estratto in una cartella pulita.
 
-Le regressioni funzionali devono coprire scelta AutoLoad per personaggio, **Yoko Auto Load**, **Yoko Example**, salvataggio file, indicizzazione completa senza scrolling, Run/Debug/Pause/Continue/Step/Stop, script paralleli, colori di stato, localizzazione e assenza di Yoko nell’edizione separata.
+Le regressioni funzionali devono coprire scelta AutoLoad per personaggio, **Basic Auto Load**, **Basic Example**, salvataggio file, indicizzazione completa senza scrolling, Run/Debug/Pause/Continue/Step/Stop, script paralleli, colori di stato, localizzazione e assenza di Basic nell’edizione separata.
 
 ## Audit API
 
@@ -80,7 +80,7 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 ## Verificare l’archivio della release
@@ -98,7 +98,7 @@ I test automatici non sostituiscono un collegamento a un server reale. Gump del 
 - [Guida](Manual-IT)
 - [Installazione](IT-Installation)
 - [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Yoko](IT-Yoko)
+- [Runtime e IDE Basic](IT-Basic)
 - [AutoLoad e macro](IT-AutoLoad)
 - [Manuale API](IT-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

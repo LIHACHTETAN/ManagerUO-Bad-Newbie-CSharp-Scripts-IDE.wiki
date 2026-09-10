@@ -5,7 +5,7 @@
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -37,8 +37,8 @@ Das Paket enthält zwei getrennte Clients:
 
 | Ordner | Inhalt |
 | --- | --- |
-| `client` | Bad Newbie, Yoko Injection Runtime, Yoko IDE, API Manual, AutoLoad und Yoko-Makros |
-| `client-without-yoko` | Bad Newbie ohne Yoko Runtime, IDE und Yoko-Makros |
+| `client` | Bad Newbie, Basic IDE Runtime, Basic IDE, API Manual, AutoLoad und Basic-Makros |
+| `client-without-yoko` | Bad Newbie ohne Basic Runtime, IDE und Basic-Makros |
 
 Die entsprechenden Quellcodeordner heißen `project` und `project-without-yoko`. Mischen Sie keine Dateien der beiden Editionen.
 
@@ -58,17 +58,17 @@ Starten Sie `ClassicUO.exe` nicht ohne die danebenliegenden Bibliotheken und Res
 Wenn neben dem Archiv eine Datei `.sha256.txt` veröffentlicht wurde, vergleichen Sie die Prüfsumme:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 Der angezeigte Wert muss mit der veröffentlichten Prüfsumme übereinstimmen.
 
 ## Erster Start der Full-Edition
 
-1. Öffnen Sie **Options → Yoko Injection**.
+1. Öffnen Sie **Options → Basic IDE**.
 2. Wählen Sie den AutoLoad für den aktuellen Charakter.
 3. Drücken Sie **Apply**.
-4. Öffnen Sie Yoko IDE.
+4. Öffnen Sie Basic IDE.
 5. Erstellen oder öffnen Sie eine Skriptdatei.
 6. Stellen Sie sicher, dass eine vollständige `SUB Main()` vorhanden ist.
 7. Starten Sie sie über **Run Script** oder `F5`.
@@ -94,9 +94,9 @@ Entpacken Sie eine neue Ausgabe in einen leeren Ordner und übernehmen Sie nur I
 
 - Der Login-Bildschirm erscheint und der Client findet die Spieldaten.
 - **Options → Bad Newbie** lässt sich öffnen und **Apply** behält Änderungen.
-- In der Full-Edition öffnen sich Yoko IDE und API Manual.
+- In der Full-Edition öffnen sich Basic IDE und API Manual.
 - Ein minimales Skript mit `UO.Print(...)` startet und beendet sich.
-- Die Without-Yoko-Edition zeigt keine Yoko-Seite und keine Yoko-Makros.
+- Die Without-Basic-Edition zeigt keine Basic-Seite und keine Basic-Makros.
 
 [Weiter: Bad Newbie](DE-Bad-Newbie)
 
@@ -105,7 +105,7 @@ Entpacken Sie eine neue Ausgabe in einen leeren Ordner und übernehmen Sie nur I
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

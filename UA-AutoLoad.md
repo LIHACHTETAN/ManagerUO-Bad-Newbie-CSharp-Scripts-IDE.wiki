@@ -5,7 +5,7 @@
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -38,19 +38,19 @@ Autoload\
 
 ## Вибір активного AutoLoad
 
-1. Відкрийте **Options → Yoko Injection**.
+1. Відкрийте **Options → Basic IDE**.
 2. Виберіть файл у полі AutoLoad.
 3. Натисніть **Apply**.
 
 Вибір зберігається окремо для персонажа у `YokoAutoloadFile`; значення за замовчуванням — `autoload.sc`. Під час входу до ігрової сцени Runtime завантажує лише вибраний файл і запускає його `SUB Main()`. Інші файли каталогу автоматично не стартують.
 
-## Дія макросу Yoko Auto Load
+## Дія макросу Basic Auto Load
 
-У **Options → Macros → Classic** дія **Yoko Auto Load** читає процедури вибраного AutoLoad, показує їх у списку й дозволяє призначити процедуру на клавішу або кнопку. Прив’язка виконує процедуру через спільний Yoko Runtime. Після зміни персонажа або його AutoLoad доступний список оновлюється.
+У **Options → Macros → Classic** дія **Basic Auto Load** читає процедури вибраного AutoLoad, показує їх у списку й дозволяє призначити процедуру на клавішу або кнопку. Прив’язка виконує процедуру через спільний Basic Runtime. Після зміни персонажа або його AutoLoad доступний список оновлюється.
 
-## Дія макросу Yoko Example
+## Дія макросу Basic Example
 
-**Yoko Example** зберігає повний невеликий скрипт у звичайному профілі макросів. Редактор має читабельну темну тему зі світлим текстом, видимим caret і виділенням.
+**Basic Example** зберігає повний невеликий скрипт у звичайному профілі макросів. Редактор має читабельну темну тему зі світлим текстом, видимим caret і виділенням.
 
 ```vb
 SUB Main()
@@ -60,7 +60,7 @@ END SUB
 
 Порядок роботи:
 
-1. додайте **Yoko Example** до макросу;
+1. додайте **Basic Example** до макросу;
 2. відкрийте редактор коду;
 3. напишіть код між `SUB Main()` і `END SUB`;
 4. призначте макрос на клавішу;
@@ -69,7 +69,7 @@ END SUB
 
 Приклад зберігається поруч зі звичайними прив’язками профілю, а не окремим файлом у корені `Autoload`. Він не замінює вибраний AutoLoad.
 
-## Збереження з Yoko IDE
+## Збереження з Basic IDE
 
 - новий безіменний документ після звичайного Save потрапляє до `Autoload\Scripts`;
 - відкритий із диска файл записується назад за початковим шляхом;
@@ -94,14 +94,14 @@ SUB Main()
 END SUB
 ```
 
-`Main` стартує при вході до ігрової сцени. `PrintStatus` можна вибрати в **Yoko Auto Load**, якщо процедура з’явилася у списку цього файла.
+`Main` стартує при вході до ігрової сцени. `PrintStatus` можна вибрати в **Basic Auto Load**, якщо процедура з’явилася у списку цього файла.
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Навігація:**
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

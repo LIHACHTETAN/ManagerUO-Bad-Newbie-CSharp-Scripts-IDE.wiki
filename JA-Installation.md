@@ -5,7 +5,7 @@
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)
@@ -35,10 +35,10 @@
 
 | ディレクトリ | 内容 |
 | --- | --- |
-| `client` | Bad Newbie、Yoko Runtime、Yoko IDE、API Manual を含むフルクライアント |
-| `client-without-yoko` | Bad Newbie のみで、Yoko を含まないクライアント |
+| `client` | Bad Newbie、Basic Runtime、Basic IDE、API Manual を含むフルクライアント |
+| `client-without-yoko` | Bad Newbie のみで、Basic を含まないクライアント |
 | `project` | フル版ソースコード |
-| `project-without-yoko` | Yoko を含まないソースコード |
+| `project-without-yoko` | Basic を含まないソースコード |
 | `open-font-pack` | 任意で追加できるオープンライセンスフォント |
 | `verification` | ビルド、テスト、パッケージ検証資料 |
 
@@ -47,7 +47,7 @@
 ## インストール手順
 
 1. アーカイブを、新しい書き込み可能なフォルダーへ展開します。
-2. フル機能を使う場合は `client`、Yoko が不要なら `client-without-yoko` を開きます。
+2. フル機能を使う場合は `client`、Basic が不要なら `client-without-yoko` を開きます。
 3. `ClassicUO.exe` を実行します。
 4. 求められた場合は、サーバーと互換性のある正規の Ultima Online データフォルダーを指定します。
 5. サーバー、ポート、アカウント、キャラクタープロファイルを設定します。
@@ -60,17 +60,17 @@
 配布物に `.sha256.txt` が付属する場合は、ZIP の SHA-256 を比較します：
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 計算結果は、同じ配布物に添付された値と完全に一致する必要があります。出所不明またはハッシュ不一致のアーカイブは使用しないでください。
 
-## フル版で Yoko を初めて使う
+## フル版で Basic を初めて使う
 
-1. **Options → Yoko Injection** を開きます。
+1. **Options → Basic IDE** を開きます。
 2. 現在のキャラクター用 AutoLoad ファイルを選びます。
 3. **Apply** を押します。
-4. Yoko IDE を開き、スクリプトを新規作成または開きます。
+4. Basic IDE を開き、スクリプトを新規作成または開きます。
 5. `SUB Main()` と `END SUB` があることを確認します。
 6. **Run Current Script**、**Start Script (`SUB Main`) / Run Without Debugging**、または **Start Debugging** を使います。
 
@@ -95,7 +95,7 @@ IDE の新規無名ファイルは Save で `Autoload\Scripts` に保存され�
 - [ガイド](Manual-JA)
 - [インストール](JA-Installation)
 - [Bad Newbie](JA-Bad-Newbie)
-- [Yoko Runtime と IDE](JA-Yoko)
+- [Basic Runtime と IDE](JA-Basic)
 - [AutoLoad とマクロ](JA-AutoLoad)
 - [API マニュアル](JA-API-Manual)
 - [完全な Runtime API](Runtime-API-Manual)

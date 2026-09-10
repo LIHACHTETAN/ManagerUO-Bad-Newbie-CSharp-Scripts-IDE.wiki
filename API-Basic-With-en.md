@@ -6,7 +6,7 @@ ClassicUO • Basic
 <!-- yoko-language-guide: 1 -->
 <!-- yoko-locale: en -->
 
-With groups operations on one captured object. A leading dot selects a member of that object. Yoko also allows With UO and With moduleName as explicit namespace shorthand; these two forms are engine extensions.
+With groups operations on one captured object. A leading dot selects a member of that object. Basic also allows With UO and With moduleName as explicit namespace shorthand; these two forms are engine extensions.
 
 ## Exact syntax
 

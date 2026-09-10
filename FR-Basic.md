@@ -1,11 +1,11 @@
-# Yoko Injection Runtime et IDE
+# Basic IDE Runtime et IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigation:**
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)
@@ -22,13 +22,13 @@
 - [Catalogue des objets](FR-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime exécute les scripts Yoko BASIC et transmet les appels `UO.*` enregistrés à ClassicUO. L’environnement de développement intégré repose sur Eclipse Theia, l’éditeur Monaco et une extension de langage Yoko.
+Basic Runtime exécute les scripts Basic et transmet les appels `UO.*` enregistrés à ClassicUO. L’environnement de développement intégré repose sur Eclipse Theia, l’éditeur Monaco et une extension de langage Basic.
 
 ## Point d’entrée et indexation
 
 ```vb
 SUB Main()
-    UO.Print('Yoko démarré')
+    UO.Print('Basic démarré')
 END SUB
 ```
 
@@ -37,7 +37,7 @@ Dès l’ouverture ou la modification d’un document, tout le texte est indexé
 ## Zones de l’IDE
 
 - **Explorer** — fichiers et instance de script sélectionnée;
-- **Editor** — source Yoko BASIC;
+- **Editor** — source Basic;
 - **Outline** — `SUB` et `FUNCTION` du fichier sélectionné;
 - **Problems** — diagnostics avec navigation vers la source;
 - **Output / Debug Console** — messages chronologiques;
@@ -99,7 +99,7 @@ Une boucle active infinie sans attente peut saturer le processeur et bloquer l�
 - [Guide](Manual-FR)
 - [Installation](FR-Installation)
 - [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Yoko](FR-Yoko)
+- [Runtime et IDE Basic](FR-Basic)
 - [AutoLoad et macros](FR-AutoLoad)
 - [Manuel API](FR-API-Manual)
 - [API Runtime complète](Runtime-API-Manual)

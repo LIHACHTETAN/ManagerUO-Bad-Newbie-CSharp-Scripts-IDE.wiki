@@ -5,7 +5,7 @@
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -38,27 +38,27 @@ Direkt in `Autoload` liegen nur wählbare AutoLoad-Dateien und der Ordner `Scrip
 
 ## AutoLoad pro Charakter wählen
 
-1. Öffnen Sie **Options → Yoko Injection**.
+1. Öffnen Sie **Options → Basic IDE**.
 2. Wählen Sie im AutoLoad-Feld eine Datei aus dem obersten `Autoload`-Ordner.
 3. Drücken Sie **Apply**.
 
 Die Auswahl wird als `YokoAutoloadFile` getrennt im Profil jedes Charakters gespeichert. Der Standardwert ist `autoload.sc`. Beim Eintritt in die Spielszene wird genau die `SUB Main()` der gewählten Datei automatisch gestartet; andere AutoLoad-Dateien werden nicht automatisch ausgeführt.
 
-## Yoko Auto Load in Macros
+## Basic Auto Load in Macros
 
-Unter **Options → Macros → Classic** liest die Aktion **Yoko Auto Load** die Prozeduren des gewählten AutoLoad:
+Unter **Options → Macros → Classic** liest die Aktion **Basic Auto Load** die Prozeduren des gewählten AutoLoad:
 
-1. fügen Sie **Yoko Auto Load** zum Makro hinzu;
+1. fügen Sie **Basic Auto Load** zum Makro hinzu;
 2. wählen Sie eine angezeigte Prozedur;
 3. weisen Sie eine Taste oder Schaltfläche zu;
 4. speichern Sie das Profil;
-5. die Taste führt die Prozedur über denselben Yoko Runtime aus.
+5. die Taste führt die Prozedur über denselben Basic Runtime aus.
 
 Wechselt der Charakter oder dessen AutoLoad, wird die Liste entsprechend neu aufgebaut. Benutzerprozeduren erscheinen hier und in Outline, aber nicht als eingebaute Runtime-API-Kommandos.
 
-## Yoko Example
+## Basic Example
 
-**Yoko Example** speichert einen kleinen, vollständigen Quelltext im normalen Makroprofil. Grundform:
+**Basic Example** speichert einen kleinen, vollständigen Quelltext im normalen Makroprofil. Grundform:
 
 ```vb
 SUB Main()
@@ -68,7 +68,7 @@ END SUB
 
 Vorgehen:
 
-1. fügen Sie **Yoko Example** zu einem Makro hinzu;
+1. fügen Sie **Basic Example** zu einem Makro hinzu;
 2. öffnen Sie den Editor;
 3. schreiben Sie den Code innerhalb von `SUB Main()` und `END SUB`;
 4. weisen Sie eine Taste zu und speichern Sie das Profil;
@@ -78,7 +78,7 @@ Der Editor verwendet einen dunklen Hintergrund mit hellem Text, sichtbarem Caret
 
 ## Hängen des Clients vermeiden
 
-Yoko-Makros werden über eine verwaltete Runtime-Warteschlange gestartet. Trotzdem muss Skriptcode kooperativ sein:
+Basic-Makros werden über eine verwaltete Runtime-Warteschlange gestartet. Trotzdem muss Skriptcode kooperativ sein:
 
 ```vb
 SUB Main()
@@ -96,7 +96,7 @@ Vermeiden Sie aktive Endlosschleifen, große synchrone Suchen in jeder Iteration
 - Ein neuer IDE-Text wird mit Save unter `Autoload\Scripts` angelegt.
 - Eine vom Datenträger geöffnete Datei wird an genau diesen Pfad zurückgeschrieben.
 - Die IDE erstellt nicht automatisch neue AutoLoad-Dateien im obersten Ordner.
-- Yoko Example liegt im Charakterprofil neben den normalen Makrobindungen.
+- Basic Example liegt im Charakterprofil neben den normalen Makrobindungen.
 - Sichern Sie eigene Skripte und Profile vor dem Austausch des Clients.
 
 <!-- LOCALIZED-NAVIGATION:START -->
@@ -104,7 +104,7 @@ Vermeiden Sie aktive Endlosschleifen, große synchrone Suchen in jeder Iteration
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

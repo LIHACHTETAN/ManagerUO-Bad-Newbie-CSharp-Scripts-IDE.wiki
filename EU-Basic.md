@@ -1,11 +1,11 @@
-# Yoko Injection Runtime and IDE
+# Basic IDE Runtime and IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navigation:**
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)
@@ -22,13 +22,13 @@
 - [Item catalogue](EU-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime executes Yoko BASIC scripts and routes registered `UO.*` calls to ClassicUO. The embedded development environment is based on Eclipse Theia with the Monaco editor and a Yoko language extension.
+Basic Runtime executes Basic scripts and routes registered `UO.*` calls to ClassicUO. The embedded development environment is based on Eclipse Theia with the Monaco editor and a Basic language extension.
 
 ## Script entry point and indexing
 
 ```vb
 SUB Main()
-    UO.Print('Hello from Yoko')
+    UO.Print('Hello from Basic')
 END SUB
 ```
 
@@ -37,7 +37,7 @@ When a document is opened or changed, the entire text is indexed immediately: `S
 ## IDE areas
 
 - **Explorer** — files and the selected script instance;
-- **Editor** — Yoko BASIC source;
+- **Editor** — Basic source;
 - **Outline** — `SUB` and `FUNCTION` of the selected file;
 - **Problems** — diagnostics with source navigation;
 - **Output / Debug Console** — chronological messages;
@@ -99,7 +99,7 @@ An unbounded busy loop can consume CPU and make the client unresponsive.
 - [Guide](Manual-EU)
 - [Installation](EU-Installation)
 - [Bad Newbie](EU-Bad-Newbie)
-- [Yoko Runtime and IDE](EU-Yoko)
+- [Basic Runtime and IDE](EU-Basic)
 - [AutoLoad and macros](EU-AutoLoad)
 - [API Manual](EU-API-Manual)
 - [Full Runtime API](Runtime-API-Manual)

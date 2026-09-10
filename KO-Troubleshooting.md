@@ -5,7 +5,7 @@
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. `client-without-yoko`가 아니라 전체 `client`를 사용하는지 확인합니다.
 2. `ClassicUO.exe`만 다른 폴더로 복사해 실행하지 마십시오.
-3. Yoko IDE/API payload가 전체 클라이언트의 다른 파일과 같은 세트인지 확인합니다.
+3. Basic IDE/API payload가 전체 클라이언트의 다른 파일과 같은 세트인지 확인합니다.
 4. IDE와 ClassicUO를 닫고 전체 클라이언트 폴더에서 다시 시작합니다.
 5. 이전 아카이브의 IDE, extension 또는 Runtime 파일을 현재 폴더에 덮어쓰지 마십시오.
 6. Output/Logs에서 Runtime metadata 또는 local Theia host 로드 오류를 확인합니다.
@@ -35,7 +35,7 @@
 
 ## Run이 `launch.json`을 엶
 
-Yoko extension의 **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging** 또는 **Start Debugging**을 사용하십시오. 일반 Theia/VS Code 명령은 일치하는 debug configuration이 없으면 `launch.json`을 열 수 있습니다.
+Basic extension의 **Run Current Script**, **Start Script (`SUB Main`) / Run Without Debugging** 또는 **Start Debugging**을 사용하십시오. 일반 Theia/VS Code 명령은 일치하는 debug configuration이 없으면 `launch.json`을 열 수 있습니다.
 
 ## `Already running: Main`
 
@@ -65,7 +65,7 @@ step command는 debugger가 실행 가능한 문장에서 멈춘 경우에만 �
 
 녹색은 running, 노란색은 paused, 검정/일반 테마 색상은 선택되었고 stopped 상태입니다.
 
-## Yoko 명령 실행 시 클라이언트가 잠시 멈춤
+## Basic 명령 실행 시 클라이언트가 잠시 멈춤
 
 - 긴 반복문에 `UO.Wait(...)` 추가;
 - 대기 없는 active infinite loop 제거;
@@ -73,9 +73,9 @@ step command는 debugger가 실행 가능한 문장에서 멈춘 경우에만 �
 - 무거운 작업을 yielding 가능한 작은 단계로 분할;
 - Macro, Runtime 및 IDE 파일이 같은 클라이언트 세트인지 확인.
 
-## Yoko Auto Load에 procedure가 없음
+## Basic Auto Load에 procedure가 없음
 
-- **Options → Yoko Injection**에서 올바른 AutoLoad를 선택하고 **Apply**;
+- **Options → Basic IDE**에서 올바른 AutoLoad를 선택하고 **Apply**;
 - 파일이 `Autoload` 최상위에 있는지 확인;
 - 확장자가 `.sc`, `.inj`, `.bas`, `.txt`인지 확인;
 - procedure 문법이 완전한지 확인;
@@ -118,7 +118,7 @@ self/Other Player/NPC/Monster 중 같은 그룹의 설정을 사용하고 있는
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)

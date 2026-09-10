@@ -27,10 +27,10 @@
 - [Каталог предметов: ресурсы, навыки и инструменты](Item-Guide-Age-of-Power)
 - [Ресурсы и способы получения](Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](Yoko-Injection-Runtime)
-- [Yoko IDE](Yoko-IDE)
+- [Runtime](Basic-IDE-Runtime)
+- [Basic IDE](Basic-IDE)
 - [Быстрый старт скриптов](Scripting-Quick-Start)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual и Inspector](API-Manual-and-Inspector)
@@ -54,21 +54,21 @@
 
 ## Клиент и состав сборки
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition** — расширенная сборка ClassicUO для Windows x64. Она объединяет игровой клиент, настройки Bad Newbie, Yoko Injection Runtime, отдельное окно Yoko IDE на Eclipse Theia и API Manual, сформированный по фактической регистрации Runtime.
+**ClassicUO - Bad Newbie & Basic IDE Edition** — расширенная сборка ClassicUO для Windows x64. Она объединяет игровой клиент, настройки Bad Newbie, Basic IDE Runtime, отдельное окно Basic IDE на Eclipse Theia и API Manual, сформированный по фактической регистрации Runtime.
 
 В комплект входят две редакции:
 
 | Редакция | Состав |
 | --- | --- |
-| Full | ClassicUO, Bad Newbie, Yoko Runtime, Yoko IDE и API Manual |
-| Bad Newbie Only | ClassicUO и Bad Newbie без Yoko Runtime и IDE |
+| Full | ClassicUO, Bad Newbie, Basic Runtime, Basic IDE и API Manual |
+| Bad Newbie Only | ClassicUO и Bad Newbie без Basic Runtime и IDE |
 
 Архив содержит готовые клиенты, исходные проекты, необязательный набор открытых шрифтов и материалы проверки сборки. Игровые данные Ultima Online в архив не входят.
 
 ## Установка и первый запуск
 
 1. Распакуйте весь архив в отдельную папку с правом записи.
-2. Откройте `client` для полной редакции или `client-without-yoko` для редакции без Yoko.
+2. Откройте `client` для полной редакции или `client-without-yoko` для редакции без Basic.
 3. Запустите `ClassicUO.exe`.
 4. Укажите папку с вашими игровыми данными Ultima Online.
 5. Настройте адрес сервера, порт, учётную запись и профиль персонажа.
@@ -137,13 +137,13 @@ Weapon Damage показывает диапазон урона экипиров�
 
 Подробности: [индикаторы каста и движение](Cast-Indicators-and-Movement).
 
-## Yoko Injection Runtime
+## Basic IDE Runtime
 
-Yoko Runtime выполняет скрипты на синтаксисе Yoko BASIC и передаёт зарегистрированные вызовы `UO.*` в ClassicUO. Точка входа файла:
+Basic Runtime выполняет скрипты на синтаксисе Basic и передаёт зарегистрированные вызовы `UO.*` в ClassicUO. Точка входа файла:
 
 ```vb
 SUB Main()
-    UO.Print('Yoko запущен')
+    UO.Print('Basic запущен')
 END SUB
 ```
 
@@ -162,7 +162,7 @@ END SUB
 
 Бесконечный цикл без `UO.Wait(...)` способен занять процессор и временно остановить отрисовку клиента.
 
-## Yoko IDE
+## Basic IDE
 
 IDE построена на Eclipse Theia и Monaco. В ней доступны Explorer, Editor, Outline, Problems, Output, Debug Console, API Inspector, Variables, Watch, Call Stack и API Manual.
 
@@ -194,18 +194,18 @@ IDE построена на Eclipse Theia и Monaco. В ней доступны 
 
 Пошаговые команды доступны, когда отладчик остановлен на выполняемой инструкции. Активная строка подсвечивается. `F10` переходит по выполняемым операторам согласно синтаксису, а не просто перемещает курсор на следующую визуальную строку.
 
-Подробности: [Yoko IDE](Yoko-IDE) и [быстрый старт скриптов](Scripting-Quick-Start).
+Подробности: [Basic IDE](Basic-IDE) и [быстрый старт скриптов](Scripting-Quick-Start).
 
 ## AutoLoad и макросы
 
 AutoLoad-файлы находятся непосредственно в `Autoload`, обычные скрипты — в `Autoload\Scripts`. Поддерживаются расширения `.sc`, `.inj`, `.bas` и `.txt`.
 
-Активный AutoLoad выбирается в **Options → Yoko Injection** и сохраняется отдельно для каждого персонажа. При входе в игровой мир запускается только `SUB Main()` выбранного файла.
+Активный AutoLoad выбирается в **Options → Basic IDE** и сохраняется отдельно для каждого персонажа. При входе в игровой мир запускается только `SUB Main()` выбранного файла.
 
 В **Options → Macros → Classic**:
 
-- **Yoko Auto Load** показывает процедуры выбранного AutoLoad и назначает их на клавиши;
-- **Yoko Example** хранит полный скрипт `SUB Main() ... END SUB` в обычном профиле макросов.
+- **Basic Auto Load** показывает процедуры выбранного AutoLoad и назначает их на клавиши;
+- **Basic Example** хранит полный скрипт `SUB Main() ... END SUB` в обычном профиле макросов.
 
 Новый безымянный документ IDE при обычном Save сохраняется в `Autoload\Scripts`. Открытый существующий файл сохраняется обратно по исходному пути.
 
@@ -215,7 +215,7 @@ AutoLoad-файлы находятся непосредственно в `Autolo
 
 Каталог API строится по фактически зарегистрированному Runtime. Пользовательские `SUB` и `FUNCTION` показываются в Outline, но не добавляются в Runtime API Manual.
 
-Для каждого элемента отображаются точное имя, тип, сигнатуры, параметры, обязательность, значения по умолчанию, возвращаемое значение, допустимые значения и пример Yoko BASIC. Inspector показывает выбранную команду, а во время остановки отладчика — доступные значения переменных, стека и кадров.
+Для каждого элемента отображаются точное имя, тип, сигнатуры, параметры, обязательность, значения по умолчанию, возвращаемое значение, допустимые значения и пример Basic. Inspector показывает выбранную команду, а во время остановки отладчика — доступные значения переменных, стека и кадров.
 
 Подробности: [API Manual и Inspector](API-Manual-and-Inspector) и [полный Runtime API](Runtime-API-Manual).
 
@@ -243,7 +243,7 @@ AutoLoad-файлы находятся непосредственно в `Autolo
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

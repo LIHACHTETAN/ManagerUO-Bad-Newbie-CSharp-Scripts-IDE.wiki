@@ -5,7 +5,7 @@
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [物品目錄](ZH-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-本節單獨介紹 **Age of Power** 遊戲伺服器，不屬於 ClassicUO 與 Yoko Injection 文件的內容。
+本節單獨介紹 **Age of Power** 遊戲伺服器，不屬於 ClassicUO 與 Basic IDE 文件的內容。
 
 ## 章節
 
@@ -44,7 +44,7 @@
 
 ## 指令的重要說明
 
-Age of Power 指令會以角色發言的形式傳送至伺服器。它們不是 ClassicUO 的本機控制台指令，也不屬於 [Yoko API Manual](ZH-API-Manual)。Yoko 腳本會使用 `UO.Say(...)` 傳送這些指令。
+Age of Power 指令會以角色發言的形式傳送至伺服器。它們不是 ClassicUO 的本機控制台指令，也不屬於 [Basic API Manual](ZH-API-Manual)。Basic 腳本會使用 `UO.Say(...)` 傳送這些指令。
 
 另請參閱：[繁體中文指南](Manual-ZH)。
 
@@ -53,7 +53,7 @@ Age of Power 指令會以角色發言的形式傳送至伺服器。它們不是 
 - [指南](Manual-ZH)
 - [安裝](ZH-Installation)
 - [Bad Newbie](ZH-Bad-Newbie)
-- [Yoko Runtime 與 IDE](ZH-Yoko)
+- [Basic Runtime 與 IDE](ZH-Basic)
 - [AutoLoad 與巨集](ZH-AutoLoad)
 - [API Manual](ZH-API-Manual)
 - [完整 Runtime API](Runtime-API-Manual)

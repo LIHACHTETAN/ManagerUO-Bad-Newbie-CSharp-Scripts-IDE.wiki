@@ -5,7 +5,7 @@
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -24,7 +24,7 @@
 
 ## Qué son estos comandos
 
-Los comandos de Age of Power son frases que pronuncia el personaje dentro del juego. ClassicUO las envía al servidor como paquetes de habla normales, y el servidor decide si una cadena es un comando o habla normal. No forman parte de la API de Yoko Injection Runtime y no deben añadirse al [manual de la API de Yoko](EU-API-Manual).
+Los comandos de Age of Power son frases que pronuncia el personaje dentro del juego. ClassicUO las envía al servidor como paquetes de habla normales, y el servidor decide si una cadena es un comando o habla normal. No forman parte de la API de Basic IDE Runtime y no deben añadirse al [manual de la API de Basic](EU-API-Manual).
 
 Usa el apóstrofo ASCII normal `'` como prefijo para poder copiar los comandos sin problemas.
 
@@ -36,7 +36,7 @@ Abre la línea de entrada del juego, escribe el comando completo y pulsa `Enter`
 'pc status
 ```
 
-### Llamar a un comando desde un script de Yoko
+### Llamar a un comando desde un script de Basic
 
 Usa `UO.Say` para enviar la cadena al servidor como habla:
 
@@ -46,7 +46,7 @@ SUB Main()
 END SUB
 ```
 
-No uses la llamada local `UO.Exec(...)` para un comando del servidor; está destinada a los comandos de Yoko Runtime.
+No uses la llamada local `UO.Exec(...)` para un comando del servidor; está destinada a los comandos de Basic Runtime.
 
 ## Comandos principales
 
@@ -249,7 +249,7 @@ Véase también: [Age of Power](ES-Age-of-Power), [misiones](ES-Age-of-Power-Que
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

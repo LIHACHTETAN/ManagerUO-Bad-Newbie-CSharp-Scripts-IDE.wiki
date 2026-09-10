@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -34,7 +34,7 @@
 ## Установка готового клиента
 
 1. Распакуйте архив в отдельную папку с правом записи.
-2. Выберите `client` для полной редакции или `client-without-yoko` для редакции без Yoko.
+2. Выберите `client` для полной редакции или `client-without-yoko` для редакции без Basic.
 3. Запустите `ClassicUO.exe`.
 4. Укажите путь к каталогу игровых данных, если клиент запросит его.
 5. Настройте сервер, порт, учётную запись и профиль обычным способом.
@@ -46,16 +46,16 @@
 В PowerShell:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
-## Первый запуск Yoko
+## Первый запуск Basic
 
 В полной редакции:
 
-1. откройте настройки **Yoko Injection**;
+1. откройте настройки **Basic IDE**;
 2. выберите AutoLoad-файл для текущего персонажа;
-3. откройте Yoko IDE;
+3. откройте Basic IDE;
 4. создайте или откройте скрипт;
 5. запускайте процедуру `SUB Main()` через команду **Run Script**.
 
@@ -77,7 +77,7 @@ Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

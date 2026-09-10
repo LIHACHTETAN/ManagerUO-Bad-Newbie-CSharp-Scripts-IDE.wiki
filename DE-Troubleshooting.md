@@ -5,7 +5,7 @@
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)
@@ -26,7 +26,7 @@
 
 1. Verwenden Sie `client`, nicht `client-without-yoko`.
 2. Starten Sie `ClassicUO.exe` im vollständigen Clientordner.
-3. Prüfen Sie die Yoko-IDE-/API-Dateien neben dem Client.
+3. Prüfen Sie die Basic IDE-/API-Dateien neben dem Client.
 4. Beenden Sie IDE und Client und starten Sie die Full-Edition neu.
 5. Kopieren Sie keine IDE-Dateien aus alten Paketen darüber.
 6. Suchen Sie in Output/Logs nach Fehlern beim Laden von Runtime metadata oder dem lokalen Theia host.
@@ -35,7 +35,7 @@ Eine leere Navigation bedeutet gewöhnlich, dass das Frontend geöffnet wurde, d
 
 ## Run öffnet `launch.json`
 
-Verwenden Sie die Yoko-Kommandos des eingebauten Run-Menüs: **Run Script**, **Run Without Debugging** oder **Start Debugging**. Eine generische Theia-/VS-Code-Debugaktion ohne bekannte Konfiguration kann `launch.json` öffnen.
+Verwenden Sie die Basic-Kommandos des eingebauten Run-Menüs: **Run Script**, **Run Without Debugging** oder **Start Debugging**. Eine generische Theia-/VS-Code-Debugaktion ohne bekannte Konfiguration kann `launch.json` öffnen.
 
 ## `Already running: Main`
 
@@ -61,7 +61,7 @@ Die vollständige Datei muss sofort indiziert werden. Das Verhalten weist auf ge
 - stellen Sie sicher, dass IDE und ClassicUO zu derselben Clientinstanz gehören;
 - verwenden Sie nicht zwei Clientordner mit gemeinsam kopierten IDE-Dateien.
 
-## Client friert bei Yoko-Aufruf kurz ein
+## Client friert bei Basic-Aufruf kurz ein
 
 - ergänzen Sie `UO.Wait(...)` in Schleifen;
 - entfernen Sie aktive Endlosschleifen;
@@ -98,7 +98,7 @@ Prüfen Sie Schreibrechte, das aktive Charakterprofil und ob mehrere Clients gle
 - [Handbuch](Manual-DE)
 - [Installation](DE-Installation)
 - [Bad Newbie](DE-Bad-Newbie)
-- [Yoko Runtime und IDE](DE-Yoko)
+- [Basic Runtime und IDE](DE-Basic)
 - [AutoLoad und Makros](DE-AutoLoad)
 - [API-Handbuch](DE-API-Manual)
 - [Vollständige Runtime API](Runtime-API-Manual)

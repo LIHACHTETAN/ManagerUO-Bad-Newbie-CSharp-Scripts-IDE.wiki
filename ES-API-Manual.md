@@ -5,7 +5,7 @@
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -52,7 +52,7 @@ Cada entrada incluye, cuando la registración lo proporciona:
 - valores admitidos;
 - fuente de datos y ruta hasta la llamada ClassicUO;
 - propiedades y elementos relacionados;
-- ejemplos válidos con sintaxis Yoko Script.
+- ejemplos válidos con sintaxis Basic Script.
 
 Los nombres de comandos, identificadores y parámetros no se traducen.
 
@@ -64,7 +64,7 @@ Las `SUB` y `FUNCTION` propias de AutoLoad o `Autoload\Scripts` no se añaden al
 
 Al seleccionar un comando se muestra primero una ficha compacta con nombre exacto, tipo, sintaxis breve y valor devuelto (o efecto).
 
-**Información ampliada** muestra todas las sobrecargas, parámetros, valores predeterminados, restricciones, dependencias, ruta Runtime, elementos relacionados y un ejemplo válido de Yoko Script. La sintaxis y el retorno permanecen visibles en ambos modos.
+**Información ampliada** muestra todas las sobrecargas, parámetros, valores predeterminados, restricciones, dependencias, ruta Runtime, elementos relacionados y un ejemplo válido de Basic Script. La sintaxis y el retorno permanecen visibles en ambos modos.
 
 ## API Inspector y depurador
 
@@ -94,21 +94,21 @@ Missing from Manual: 0
 Not registered in Runtime: 0
 Invalid signatures: 0
 Duplicate entries: 0
-Invalid Yoko Script examples: 0
+Invalid Basic Script examples: 0
 ```
 
 La auditoría evita entradas obsoletas, comandos no registrados, overloads incorrectos y ejemplos con sintaxis no admitida.
 
 ## Manual vacío
 
-Compruebe que utiliza la edición completa, que todos los archivos Yoko/Theia están junto a `ClassicUO.exe` y que no se copiaron archivos IDE antiguos encima. Una navegación izquierda vacía suele indicar que se abrió el frontend, pero no se cargó el catálogo Runtime. Consulte [Solución de problemas](ES-Troubleshooting).
+Compruebe que utiliza la edición completa, que todos los archivos Basic/Theia están junto a `ClassicUO.exe` y que no se copiaron archivos IDE antiguos encima. Una navegación izquierda vacía suele indicar que se abrió el frontend, pero no se cargó el catálogo Runtime. Consulte [Solución de problemas](ES-Troubleshooting).
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **Navegación:**
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

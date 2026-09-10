@@ -54,7 +54,7 @@ Reads the currently loaded ClassicUO map/tile/art asset data using the active cl
 <a id="api-uo-gettileflags"></a>
 ### [UO.GetTileFlags](API-UO-GetTileFlags)
 
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
+Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-gettileheight"></a>
 ### [UO.GetTileHeight](API-UO-GetTileHeight)

@@ -1,11 +1,11 @@
-# Yoko Runtime 및 IDE
+# Basic Runtime 및 IDE
 
 <!-- LOCALIZED-NAVIGATION:START -->
 **탐색:**
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Yoko Runtime은 Yoko BASIC 스크립트를 실행하고 `UO.*` 호출을 ClassicUO의 실제 기능에 연결합니다. 내장 IDE는 **Eclipse Theia**와 Monaco editor를 사용합니다.
+Basic Runtime은 Basic 스크립트를 실행하고 `UO.*` 호출을 ClassicUO의 실제 기능에 연결합니다. 내장 IDE는 **Eclipse Theia**와 Monaco editor를 사용합니다.
 
 ## 진입점
 
@@ -30,7 +30,7 @@ Yoko Runtime은 Yoko BASIC 스크립트를 실행하고 `UO.*` 호출을 Classic
 
 ```vb
 SUB Main()
-    UO.Print('Hello from Yoko')
+    UO.Print('Hello from Basic')
 END SUB
 ```
 
@@ -39,7 +39,7 @@ END SUB
 ## IDE 주요 패널
 
 - **Explorer**: 파일 및 현재 스크립트;
-- **Editor**: Yoko BASIC 편집;
+- **Editor**: Basic 편집;
 - **Outline**: 선택된 파일의 `SUB`와 `FUNCTION`;
 - **Problems**: 검증 오류 및 소스 줄 이동;
 - **Output / Debug Console**: 시간순 실행 출력;
@@ -105,7 +105,7 @@ Runtime은 격리된 worker, 준비된 source cache, 협력적 yielding 및 게�
 - [안내서](Manual-KO)
 - [설치](KO-Installation)
 - [Bad Newbie](KO-Bad-Newbie)
-- [Yoko Runtime 및 IDE](KO-Yoko)
+- [Basic Runtime 및 IDE](KO-Basic)
 - [AutoLoad 및 매크로](KO-AutoLoad)
 - [API 매뉴얼](KO-API-Manual)
 - [전체 Runtime API](Runtime-API-Manual)

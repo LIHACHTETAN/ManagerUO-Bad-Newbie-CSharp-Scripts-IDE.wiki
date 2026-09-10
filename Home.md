@@ -1,4 +1,4 @@
-# ClassicUO — Українське керівництво
+# ClassicUO - Bad Newbie & Basic IDE
 
 [API: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
 
@@ -29,11 +29,11 @@
 - [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power)
 - [Ресурси та способи отримання](UA-Age-of-Power-Resources)
 
-## Yoko Injection
+## Basic IDE
 
-- [Runtime](UA-Yoko)
-- [Yoko IDE](UA-Yoko)
-- [Швидкий старт скриптів](UA-Yoko)
+- [Runtime](UA-Basic)
+- [Basic IDE](UA-Basic)
+- [Швидкий старт скриптів](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual та Inspector](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)
@@ -63,7 +63,7 @@
 - [Квести](UA-Age-of-Power-Quests)
 - [Крафт](UA-Age-of-Power-Crafting)
 - [Ресурси](UA-Age-of-Power-Resources)
-- [Yoko Injection Runtime та IDE](UA-Yoko)
+- [Basic IDE Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual та Inspector](UA-API-Manual)
 - [Складання й тестування](UA-Build-and-Testing)
@@ -71,16 +71,16 @@
 
 ## Про збірку
 
-**ClassicUO — Bad Newbie & Yoko Injection Edition** — неофіційна збірка для Windows x64. Вона поєднує ClassicUO, розширені налаштування Bad Newbie, Yoko Injection Runtime, окреме вікно IDE на Eclipse Theia та API Manual, що створюється з фактичної реєстрації Runtime.
+**ClassicUO - Bad Newbie & Basic IDE Edition** — неофіційна збірка для Windows x64. Вона поєднує ClassicUO, розширені налаштування Bad Newbie, Basic IDE Runtime, окреме вікно IDE на Eclipse Theia та API Manual, що створюється з фактичної реєстрації Runtime.
 
 Ігрові дані Ultima Online до пакета не входять. Проєкт не є офіційним продуктом Electronic Arts, Broadsword, Ultima Online або команди ClassicUO.
 
 ## Склад пакета
 
-- `client` — готовий повний клієнт із Yoko;
+- `client` — готовий повний клієнт із Basic;
 - `project` — вихідний код повної редакції;
 - `client-without-yoko` — готовий клієнт лише з Bad Newbie;
-- `project-without-yoko` — вихідний код без Yoko;
+- `project-without-yoko` — вихідний код без Basic;
 - `open-font-pack` — необов’язкові шрифти з відкритими ліцензіями;
 - `verification` — звіти складання та тестів.
 
@@ -111,13 +111,13 @@
 
 Hover-картка показує лише доступні клієнтові дані: серверну назву, локальний підпис, serial, graphic/body/tile ID, hue, кількість, координати, контейнер, layer та отримані властивості. Приховані серверні значення не вигадуються.
 
-## Yoko Runtime
+## Basic Runtime
 
-Точка входу Yoko BASIC:
+Точка входу Basic:
 
 ```vb
 SUB Main()
-    UO.Print('Yoko запущено')
+    UO.Print('Basic запущено')
 END SUB
 ```
 
@@ -125,7 +125,7 @@ END SUB
 
 У довгих циклах використовуйте `UO.Wait(...)`, щоб інтерфейс клієнта залишався чутливим.
 
-## Yoko IDE
+## Basic IDE
 
 Використовується **Eclipse Theia** з Monaco. Є Explorer, Editor, Outline, Problems, Output, Debug Console, API Inspector, Variables, Watch, Call Stack і API Manual.
 
@@ -153,18 +153,18 @@ END SUB
 
 AutoLoad-файли лежать у корені `Autoload`, звичайні скрипти — у `Autoload\Scripts`. Підтримуються `.sc`, `.inj`, `.bas` і `.txt`.
 
-Активний файл вибирається в **Options → Yoko Injection** та зберігається окремо для кожного персонажа. Під час входу запускається лише `SUB Main()` вибраного AutoLoad.
+Активний файл вибирається в **Options → Basic IDE** та зберігається окремо для кожного персонажа. Під час входу запускається лише `SUB Main()` вибраного AutoLoad.
 
 У **Options → Macros → Classic**:
 
-- **Yoko Auto Load** показує процедури вибраного AutoLoad та прив’язує їх до клавіш;
-- **Yoko Example** зберігає повний скрипт `SUB Main() ... END SUB` у звичайному профілі макросів.
+- **Basic Auto Load** показує процедури вибраного AutoLoad та прив’язує їх до клавіш;
+- **Basic Example** зберігає повний скрипт `SUB Main() ... END SUB` у звичайному профілі макросів.
 
 Новий безіменний файл IDE зберігається в `Autoload\Scripts`, а відкритий файл — за початковим шляхом.
 
 ## API Manual
 
-Єдиним джерелом істини є реєстрація Runtime. Manual містить реальні сигнатури, параметри, значення за замовчуванням, return/effect, допустимі значення, маршрут даних і приклади Yoko. Користувацькі `SUB` та `FUNCTION` залишаються в Outline.
+Єдиним джерелом істини є реєстрація Runtime. Manual містить реальні сигнатури, параметри, значення за замовчуванням, return/effect, допустимі значення, маршрут даних і приклади Basic. Користувацькі `SUB` та `FUNCTION` залишаються в Outline.
 
 Аудит API: відсутніх, незареєстрованих, дубльованих або помилкових записів і прикладів — `0`.
 
@@ -183,7 +183,7 @@ AutoLoad-файли лежать у корені `Autoload`, звичайні с
 - [Посібник](Manual-UA)
 - [Встановлення](UA-Installation)
 - [Bad Newbie](UA-Bad-Newbie)
-- [Yoko Runtime та IDE](UA-Yoko)
+- [Basic Runtime та IDE](UA-Basic)
 - [AutoLoad та макроси](UA-AutoLoad)
 - [API Manual](UA-API-Manual)
 - [Повний Runtime API](Runtime-API-Manual)

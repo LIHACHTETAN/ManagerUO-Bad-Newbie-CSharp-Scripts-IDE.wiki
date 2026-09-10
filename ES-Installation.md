@@ -5,7 +5,7 @@
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -35,8 +35,8 @@ El cliente preparado es una aplicación NativeAOT. No requiere instalar .NET SDK
 
 | Carpeta | Contenido |
 | --- | --- |
-| `client` | Bad Newbie, Yoko Injection Runtime, Yoko IDE, API Manual, AutoLoad y macros Yoko |
-| `client-without-yoko` | Bad Newbie sin Yoko Runtime, IDE ni macros Yoko |
+| `client` | Bad Newbie, Basic IDE Runtime, Basic IDE, API Manual, AutoLoad y macros Basic |
+| `client-without-yoko` | Bad Newbie sin Basic Runtime, IDE ni macros Basic |
 
 Las carpetas de código correspondientes son `project` y `project-without-yoko`. No mezcle archivos de ambas ediciones.
 
@@ -56,17 +56,17 @@ No mueva `ClassicUO.exe` sin sus bibliotecas y recursos adyacentes. Tampoco copi
 Si junto al ZIP existe un fichero `.sha256.txt`, compare la suma:
 
 ```powershell
-Get-FileHash .\ClassicUO-BadNewbie-YokoInjection.zip -Algorithm SHA256
+Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 ```
 
 El resultado debe coincidir con el valor publicado.
 
 ## Primer inicio de la edición completa
 
-1. Abra **Options → Yoko Injection**.
+1. Abra **Options → Basic IDE**.
 2. Seleccione el AutoLoad del personaje actual.
 3. Pulse **Apply**.
-4. Abra Yoko IDE.
+4. Abra Basic IDE.
 5. Cree o abra un script.
 6. Compruebe que contiene una `SUB Main()` completa.
 7. Inícielo con **Run Script** o `F5`.
@@ -92,9 +92,9 @@ Extraiga la nueva distribución en una carpeta vacía y copie solamente sus dato
 
 - Aparece la pantalla de acceso y se encuentran los datos del juego.
 - **Options → Bad Newbie** se abre y **Apply** conserva los cambios.
-- En la edición completa se abren Yoko IDE y API Manual.
+- En la edición completa se abren Basic IDE y API Manual.
 - Un script mínimo con `UO.Print(...)` inicia y termina.
-- La edición Without Yoko no muestra la página Yoko ni macros Yoko.
+- La edición Without Basic no muestra la página Basic ni macros Basic.
 
 [Siguiente: Bad Newbie](ES-Bad-Newbie)
 
@@ -103,7 +103,7 @@ Extraiga la nueva distribución en una carpeta vacía y copie solamente sus dato
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)

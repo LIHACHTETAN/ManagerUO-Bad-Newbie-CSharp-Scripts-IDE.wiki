@@ -5,7 +5,7 @@
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [Каталог предметов](Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-![AutoLoad и макросы Yoko](images/autoload-macros-ukrainian.png)
+![AutoLoad и макросы Basic](images/autoload-macros-ukrainian.png)
 
 ## Структура каталога
 
@@ -40,7 +40,7 @@ Autoload\
 
 ## Выбор AutoLoad
 
-1. Откройте **Options → Yoko Injection**.
+1. Откройте **Options → Basic IDE**.
 2. Выберите файл в поле AutoLoad.
 3. Нажмите **Apply**.
 
@@ -48,20 +48,20 @@ Autoload\
 
 При входе в игровую сцену Runtime загружает выбранный файл и запускает его `SUB Main()`. Другие AutoLoad-файлы автоматически не стартуют.
 
-## Yoko Auto Load
+## Basic Auto Load
 
-В **Options → Macros → Classic** действие **Yoko Auto Load**:
+В **Options → Macros → Classic** действие **Basic Auto Load**:
 
 - читает процедуры выбранного AutoLoad-файла;
 - показывает их в списке;
 - позволяет назначить процедуру на клавишу или кнопку;
-- выполняет выбранную процедуру через общий Yoko Runtime.
+- выполняет выбранную процедуру через общий Basic Runtime.
 
 Список меняется вместе с AutoLoad текущего персонажа.
 
-## Yoko Example
+## Basic Example
 
-**Yoko Example** хранит небольшой полноценный скрипт прямо в обычном профиле макросов. Редактор создаёт структуру:
+**Basic Example** хранит небольшой полноценный скрипт прямо в обычном профиле макросов. Редактор создаёт структуру:
 
 ```vb
 SUB Main()
@@ -71,7 +71,7 @@ END SUB
 
 Как использовать:
 
-1. добавьте действие **Yoko Example** в макрос;
+1. добавьте действие **Basic Example** в макрос;
 2. откройте редактор примера;
 3. напишите код внутри `SUB Main()` и `END SUB`;
 4. назначьте клавишу;
@@ -95,7 +95,7 @@ END SUB
 - [Руководство](Manual-RU)
 - [Установка](Installation)
 - [Bad Newbie](Bad-Newbie-Features)
-- [Yoko Runtime и IDE](Yoko-Injection-Runtime)
+- [Basic Runtime и IDE](Basic-IDE-Runtime)
 - [AutoLoad и макросы](AutoLoad-and-Macros)
 - [API Manual](API-Manual-and-Inspector)
 - [Полный Runtime API](Runtime-API-Manual)

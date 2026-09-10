@@ -5,7 +5,7 @@
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
@@ -22,7 +22,7 @@
 - [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
 <!-- LOCALIZED-NAVIGATION:END -->
 
-Esta sección trata el servidor de juego **Age of Power** por separado de la documentación de ClassicUO y Yoko Injection.
+Esta sección trata el servidor de juego **Age of Power** por separado de la documentación de ClassicUO y Basic IDE.
 
 ## Secciones
 
@@ -44,7 +44,7 @@ Esta sección trata el servidor de juego **Age of Power** por separado de la doc
 
 ## Nota importante sobre los comandos
 
-Los comandos de Age of Power se envían al servidor como habla. No son comandos de la consola local de ClassicUO ni forman parte del [Manual de API de Yoko](ES-API-Manual). Un script de Yoko los envía mediante `UO.Say(...)`.
+Los comandos de Age of Power se envían al servidor como habla. No son comandos de la consola local de ClassicUO ni forman parte del [Manual de API de Basic](ES-API-Manual). Un script de Basic los envía mediante `UO.Say(...)`.
 
 Véase también: [manual en español](Manual-ES).
 
@@ -53,7 +53,7 @@ Véase también: [manual en español](Manual-ES).
 - [Guía](Manual-ES)
 - [Instalación](ES-Installation)
 - [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Yoko](ES-Yoko)
+- [Runtime e IDE de Basic](ES-Basic)
 - [AutoLoad y macros](ES-AutoLoad)
 - [Manual de API](ES-API-Manual)
 - [Runtime API completa](Runtime-API-Manual)
