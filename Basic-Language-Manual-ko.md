@@ -19,6 +19,8 @@
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-ko)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-ko)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ko)
+- [For Each / Next](API-Basic-ForEach-ko)
+- [Continue For / Do / While](API-Basic-Continue-ko)
 - [Option Explicit](API-Basic-OptionExplicit-ko)
 - [Include](API-Basic-Include-ko)
 - [Module / End Module](API-Basic-Module-ko)

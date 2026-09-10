@@ -19,6 +19,8 @@ Reference for the Basic language of this script engine. This section is being ex
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-en)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-en)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-en)
+- [For Each / Next](API-Basic-ForEach-en)
+- [Continue For / Do / While](API-Basic-Continue-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
 - [Include](API-Basic-Include-en)
 - [Module / End Module](API-Basic-Module-en)

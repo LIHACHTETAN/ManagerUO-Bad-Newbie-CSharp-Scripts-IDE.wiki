@@ -19,6 +19,8 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-de)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-de)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-de)
+- [For Each / Next](API-Basic-ForEach-de)
+- [Continue For / Do / While](API-Basic-Continue-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
 - [Include](API-Basic-Include-de)
 - [Module / End Module](API-Basic-Module-de)

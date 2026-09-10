@@ -19,6 +19,8 @@
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-uk)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-uk)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-uk)
+- [For Each / Next](API-Basic-ForEach-uk)
+- [Continue For / Do / While](API-Basic-Continue-uk)
 - [Option Explicit](API-Basic-OptionExplicit-uk)
 - [Include](API-Basic-Include-uk)
 - [Module / End Module](API-Basic-Module-uk)

@@ -19,6 +19,8 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-fr)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-fr)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-fr)
+- [For Each / Next](API-Basic-ForEach-fr)
+- [Continue For / Do / While](API-Basic-Continue-fr)
 - [Option Explicit](API-Basic-OptionExplicit-fr)
 - [Include](API-Basic-Include-fr)
 - [Module / End Module](API-Basic-Module-fr)
