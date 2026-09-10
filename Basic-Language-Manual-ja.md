@@ -30,6 +30,8 @@
 - [ByVal](API-Basic-ByVal-ja)
 - [Optional](API-Basic-Optional-ja)
 - [ParamArray](API-Basic-ParamArray-ja)
+- [List](API-Basic-List-ja)
+- [Dictionary](API-Basic-Dictionary-ja)
 
 ## 組み込み関数
 
@@ -48,6 +50,7 @@
 - [Cos](API-Cos)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
+- [Dictionary](API-Dictionary)
 - [Exp](API-Exp)
 - [File](API-File)
 - [Fix](API-Fix)
@@ -62,6 +65,7 @@
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
+- [List](API-List)
 - [Log](API-Log)
 - [LTrim](API-LTrim)
 - [MemoryStream](API-MemoryStream)

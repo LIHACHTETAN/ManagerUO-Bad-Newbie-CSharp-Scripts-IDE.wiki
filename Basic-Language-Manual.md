@@ -30,6 +30,8 @@
 - [ByVal](API-Basic-ByVal)
 - [Optional](API-Basic-Optional)
 - [ParamArray](API-Basic-ParamArray)
+- [List](API-Basic-List)
+- [Dictionary](API-Basic-Dictionary)
 
 ## Встроенные функции
 
@@ -48,6 +50,7 @@
 - [Cos](API-Cos)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
+- [Dictionary](API-Dictionary)
 - [Exp](API-Exp)
 - [File](API-File)
 - [Fix](API-Fix)
@@ -62,6 +65,7 @@
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
+- [List](API-List)
 - [Log](API-Log)
 - [LTrim](API-LTrim)
 - [MemoryStream](API-MemoryStream)

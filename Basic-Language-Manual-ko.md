@@ -30,6 +30,8 @@
 - [ByVal](API-Basic-ByVal-ko)
 - [Optional](API-Basic-Optional-ko)
 - [ParamArray](API-Basic-ParamArray-ko)
+- [List](API-Basic-List-ko)
+- [Dictionary](API-Basic-Dictionary-ko)
 
 ## 내장 함수
 
@@ -48,6 +50,7 @@
 - [Cos](API-Cos)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
+- [Dictionary](API-Dictionary)
 - [Exp](API-Exp)
 - [File](API-File)
 - [Fix](API-Fix)
@@ -62,6 +65,7 @@
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
+- [List](API-List)
 - [Log](API-Log)
 - [LTrim](API-LTrim)
 - [MemoryStream](API-MemoryStream)

@@ -30,6 +30,8 @@ Reference for the Basic language of this script engine. This section is being ex
 - [ByVal](API-Basic-ByVal-en)
 - [Optional](API-Basic-Optional-en)
 - [ParamArray](API-Basic-ParamArray-en)
+- [List](API-Basic-List-en)
+- [Dictionary](API-Basic-Dictionary-en)
 
 ## Built-in functions
 
@@ -48,6 +50,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Cos](API-Cos)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
+- [Dictionary](API-Dictionary)
 - [Exp](API-Exp)
 - [File](API-File)
 - [Fix](API-Fix)
@@ -62,6 +65,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
+- [List](API-List)
 - [Log](API-Log)
 - [LTrim](API-LTrim)
 - [MemoryStream](API-MemoryStream)

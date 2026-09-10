@@ -324,6 +324,25 @@
       "dependencies": []
     },
     {
+      "name": "Dictionary",
+      "parameters": [],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.BasicDictionary",
+      "dependencies": []
+    },
+    {
+      "name": "Dictionary",
+      "parameters": [
+        {
+          "name": "source",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.BasicDictionary",
+      "dependencies": []
+    },
+    {
       "name": "Dir",
       "parameters": [],
       "returns": "Integer",
@@ -5024,6 +5043,25 @@
       "parameters": [],
       "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_0.<RegisterCharacterGetterAliases>b__4",
+      "dependencies": []
+    },
+    {
+      "name": "List",
+      "parameters": [],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.BasicList",
+      "dependencies": []
+    },
+    {
+      "name": "List",
+      "parameters": [
+        {
+          "name": "source",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.BasicList",
       "dependencies": []
     },
     {
@@ -34723,6 +34761,254 @@
     {
       "name": "WorldNum",
       "returns": "Integer"
+    }
+  ],
+  "objectTypes": [
+    {
+      "name": "List",
+      "factory": "List",
+      "members": [
+        {
+          "name": "Add",
+          "parameters": [
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.Add"
+        },
+        {
+          "name": "Clear",
+          "parameters": [],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.Clear"
+        },
+        {
+          "name": "Contains",
+          "parameters": [
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.Contains"
+        },
+        {
+          "name": "Count",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.Count"
+        },
+        {
+          "name": "IndexOf",
+          "parameters": [
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.IndexOf"
+        },
+        {
+          "name": "Insert",
+          "parameters": [
+            {
+              "name": "index",
+              "kind": "Any"
+            },
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.Insert"
+        },
+        {
+          "name": "Item",
+          "parameters": [
+            {
+              "name": "index",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Any",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.GetAt"
+        },
+        {
+          "name": "Remove",
+          "parameters": [
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.Remove"
+        },
+        {
+          "name": "RemoveAt",
+          "parameters": [
+            {
+              "name": "index",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.RemoveAt"
+        },
+        {
+          "name": "Set",
+          "parameters": [
+            {
+              "name": "index",
+              "kind": "Any"
+            },
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.SetAt"
+        },
+        {
+          "name": "ToArray",
+          "parameters": [],
+          "returns": "Array",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ListObject.ToArray"
+        }
+      ]
+    },
+    {
+      "name": "Dictionary",
+      "factory": "Dictionary",
+      "members": [
+        {
+          "name": "Add",
+          "parameters": [
+            {
+              "name": "key",
+              "kind": "Any"
+            },
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Add"
+        },
+        {
+          "name": "Clear",
+          "parameters": [],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Clear"
+        },
+        {
+          "name": "ContainsKey",
+          "parameters": [
+            {
+              "name": "key",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.ContainsKey"
+        },
+        {
+          "name": "Count",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Count"
+        },
+        {
+          "name": "Get",
+          "parameters": [
+            {
+              "name": "key",
+              "kind": "Any"
+            },
+            {
+              "name": "fallback",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Any",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Get"
+        },
+        {
+          "name": "Item",
+          "parameters": [
+            {
+              "name": "key",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Any",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.GetAt"
+        },
+        {
+          "name": "Keys",
+          "parameters": [],
+          "returns": "Array",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Keys"
+        },
+        {
+          "name": "Remove",
+          "parameters": [
+            {
+              "name": "key",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Remove"
+        },
+        {
+          "name": "Set",
+          "parameters": [
+            {
+              "name": "key",
+              "kind": "Any"
+            },
+            {
+              "name": "value",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.SetAt"
+        },
+        {
+          "name": "Values",
+          "parameters": [],
+          "returns": "Array",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Values"
+        }
+      ]
+    },
+    {
+      "name": "DictionaryEntry",
+      "factory": null,
+      "members": [
+        {
+          "name": "Key",
+          "parameters": [],
+          "returns": "Any",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryEntryObject.<.ctor>b__2_0"
+        },
+        {
+          "name": "Value",
+          "parameters": [],
+          "returns": "Any",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryEntryObject.<.ctor>b__2_1"
+        }
+      ]
     }
   ],
   "shortcuts": [

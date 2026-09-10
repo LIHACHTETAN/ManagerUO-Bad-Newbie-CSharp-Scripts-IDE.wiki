@@ -30,6 +30,8 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [ByVal](API-Basic-ByVal-es)
 - [Optional](API-Basic-Optional-es)
 - [ParamArray](API-Basic-ParamArray-es)
+- [List](API-Basic-List-es)
+- [Dictionary](API-Basic-Dictionary-es)
 
 ## Funciones integradas
 
@@ -48,6 +50,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [Cos](API-Cos)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
+- [Dictionary](API-Dictionary)
 - [Exp](API-Exp)
 - [File](API-File)
 - [Fix](API-Fix)
@@ -62,6 +65,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
+- [List](API-List)
 - [Log](API-Log)
 - [LTrim](API-LTrim)
 - [MemoryStream](API-MemoryStream)

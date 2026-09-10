@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "commands": 1039,
-  "reviewed": 360,
+  "commands": 1041,
+  "reviewed": 362,
   "pending": 679,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
@@ -219,6 +219,17 @@
       ],
       "finding": "Dexterity current points, Integer, from the actual PlayerMobile field (ushort), zero for missing/destroyed Player. Compared current primary Stealth own/ObjID contracts with RegisterCharacterGetterAliases, ExecuteStealthCompatibility, numeric conversion and concrete bridge. Only GetStr/GetInt/GetDex have ObjID overloads; other names here are zero-argument. The object overload only has own-character data: foreign serial returns zero, even for another loaded mobile. This project limitation is explicitly documented rather than guessing values or claiming a remote status request. No network packet or built-in delay. Bare Int(value) and Str(value) are distinct BASIC operations and their mixed cards were not replaced by these attribute-only contracts. Unshadowed intrinsics are fresh reads. Numeric attribute results are not Boolean; the complete AttributeAtLeast helper returns comparison 1/0. Ten translations contain exact arguments, return meaning, coercion, native stages, three diverse complete examples, and a fourth serial/alias example for object overloads.",
       "tests": "YokoAttributeTests: 13 cases passed. All attribute aliases/functions/intrinsics and six object forms (bare/UO GetStr/GetInt/GetDex), current update, 65535, missing/destroyed Player, foreign item/unknown serial, numeric/hex/self/AddObject names, no packets, and mixed BASIC Int/Str behavior. Six destroyed-player regressions reproduced before the fix. Complete helpers extracted from all 242 root/locale cards executed at 0,79,80,81,65535 and with a destroyed Player (1452 assertions of helper results), with no gameplay Main execution. Reviewed IDE result-kind cases passed."
+    },
+    {
+      "name": "Dictionary",
+      "overloads": 2,
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2?view=net-8.0"
+      ],
+      "finding": "Dictionary is an object factory in this Basic dialect, not generic VB.NET syntax. Compared InjectionApi native registrations, DictionaryObject, CollectionArguments, IndexedValueSlot and ForScope to the primary .NET collection contract. Methods are called on an instance, not invented global Dictionary.Method commands. Indices are zero-based integral numbers; dictionary keys are finite numbers or ordinal text (1 equals 1.0, text 1 is distinct). Copy/snapshot operations copy only the outer container. Direct For Each deliberately rejects mutation on its next step; dictionary entries expose Key()/Value(). Stored values and counts are not Boolean; membership/removal report 1/0. No game/network operations.",
+      "tests": "BasicCollectionTests 24/24, full runtime667/667 before metadata-only exports; client33/33 including780 executed Basic scripts across26guides/10locales, compiled member export and1363 example files loaded. Theia tests cover collection member snippets, parameter help, scope, private access, aliases and invalidation. API verifier checked13564 examples/54813 direct calls; dynamic calls have separate runtime/example tests. Native Scintilla and LSP collection completion are still being integrated, not certified here."
     },
     {
       "name": "Dir",
@@ -2295,6 +2306,17 @@
       ],
       "finding": "Integer value of Hits, not a percentage or Boolean. Zero is valid and also means absent data. Only the zero-argument self form is registered; do not pass an object argument. Reads local data without an automatic status request; unlike Stealth GetHP, this client does not request missing stats as a side effect. Missing/destroyed entities return 0. HP fields may contain a relative server scale.",
       "tests": "YokoCharacterQueryTests; Character_Stats_And_Resists_Work_As_Functions_And_Parameters; static RegisterCharacterGetterAliases and concrete bridge field mapping review"
+    },
+    {
+      "name": "List",
+      "overloads": 2,
+      "status": "reviewed-project-extension",
+      "candidateSources": [],
+      "sources": [
+        "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?view=net-8.0"
+      ],
+      "finding": "List is an object factory in this Basic dialect, not generic VB.NET syntax. Compared InjectionApi native registrations, ListObject, CollectionArguments, IndexedValueSlot and ForScope to the primary .NET collection contract. Methods are called on an instance, not invented global List.Method commands. Indices are zero-based integral numbers; dictionary keys are finite numbers or ordinal text (1 equals 1.0, text 1 is distinct). Copy/snapshot operations copy only the outer container. Direct For Each deliberately rejects mutation on its next step; dictionary entries expose Key()/Value(). Stored values and counts are not Boolean; membership/removal report 1/0. No game/network operations.",
+      "tests": "BasicCollectionTests 24/24, full runtime667/667 before metadata-only exports; client33/33 including780 executed Basic scripts across26guides/10locales, compiled member export and1363 example files loaded. Theia tests cover collection member snippets, parameter help, scope, private access, aliases and invalidation. API verifier checked13564 examples/54813 direct calls; dynamic calls have separate runtime/example tests. Native Scintilla and LSP collection completion are still being integrated, not certified here."
     },
     {
       "name": "Log",

@@ -30,6 +30,8 @@
 - [ByVal](API-Basic-ByVal-zh-tw)
 - [Optional](API-Basic-Optional-zh-tw)
 - [ParamArray](API-Basic-ParamArray-zh-tw)
+- [List](API-Basic-List-zh-tw)
+- [Dictionary](API-Basic-Dictionary-zh-tw)
 
 ## 內建函式
 
@@ -48,6 +50,7 @@
 - [Cos](API-Cos)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
+- [Dictionary](API-Dictionary)
 - [Exp](API-Exp)
 - [File](API-File)
 - [Fix](API-Fix)
@@ -62,6 +65,7 @@
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
+- [List](API-List)
 - [Log](API-Log)
 - [LTrim](API-LTrim)
 - [MemoryStream](API-MemoryStream)
