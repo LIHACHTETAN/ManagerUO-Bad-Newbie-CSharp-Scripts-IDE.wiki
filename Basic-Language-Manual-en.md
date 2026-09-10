@@ -20,6 +20,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-en)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-en)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-en)
+- [Select Case / Case / Exit Select](API-Basic-SelectCase-en)
 - [For / To / Step / Next / Exit For](API-Basic-For-en)
 - [For Each / Next](API-Basic-ForEach-en)
 - [While / Wend / Exit While / Break](API-Basic-While-en)

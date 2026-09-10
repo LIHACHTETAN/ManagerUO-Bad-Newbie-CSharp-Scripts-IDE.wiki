@@ -20,6 +20,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-it)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-it)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-it)
+- [Select Case / Case / Exit Select](API-Basic-SelectCase-it)
 - [For / To / Step / Next / Exit For](API-Basic-For-it)
 - [For Each / Next](API-Basic-ForEach-it)
 - [While / Wend / Exit While / Break](API-Basic-While-it)

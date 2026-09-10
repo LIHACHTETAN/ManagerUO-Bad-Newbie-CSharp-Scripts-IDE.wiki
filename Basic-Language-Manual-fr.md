@@ -20,6 +20,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-fr)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-fr)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-fr)
+- [Select Case / Case / Exit Select](API-Basic-SelectCase-fr)
 - [For / To / Step / Next / Exit For](API-Basic-For-fr)
 - [For Each / Next](API-Basic-ForEach-fr)
 - [While / Wend / Exit While / Break](API-Basic-While-fr)

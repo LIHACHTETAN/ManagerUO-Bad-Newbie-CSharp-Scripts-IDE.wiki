@@ -20,6 +20,7 @@
 - [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-ja)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-ja)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ja)
+- [Select Case / Case / Exit Select](API-Basic-SelectCase-ja)
 - [For / To / Step / Next / Exit For](API-Basic-For-ja)
 - [For Each / Next](API-Basic-ForEach-ja)
 - [While / Wend / Exit While / Break](API-Basic-While-ja)
