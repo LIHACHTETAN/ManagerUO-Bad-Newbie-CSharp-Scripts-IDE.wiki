@@ -37,23 +37,39 @@ Integer Z, знаковая высота -128..127; отрицательное �
 
 Реальные внутренние этапы чтения. PredictionEquals — полностью объявленная пользовательская BASIC-функция, не встроенная команда и не процедура движения.
 
-#### 1. ExecuteStealthCompatibility / ReadPredictedCoordinate
+#### 1. ExecuteStealthCompatibility
+
+Зарегистрированная нативная функция вызывает ReadPredictedCoordinate, который выбирает свойство IPredictedMovementBridge. NewMoveXY и поиск маршрута не запускаются.
+
+Только показанная в синтаксисе функция UO без аргументов. Нет параметров target, serial, type, цели, дистанции или timeout. Число не Boolean, ID или запись tile: 1 не означает достижение цели.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+
+#### 2. ReadPredictedCoordinate
 
 Зарегистрированная нативная функция вызывает ReadPredictedCoordinate, который выбирает свойство IPredictedMovementBridge. NewMoveXY и поиск маршрута не запускаются.
 
 Внешние реализации IApiBridge без IPredictedMovementBridge сохраняют запасное чтение текущих координат/направления. Classic UO реализует интерфейс с учётом очереди.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility / ReadPredictedCoordinate`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ReadPredictedCoordinate`.
 
-#### 2. Invoke / ReadPredictedPosition
+#### 3. Invoke
 
 Invoke выполняет чтение на игровом потоке; с рабочего потока ожидается обработка запроса менеджером. Отмена скрипта прерывает ожидание. Паузы и дополнительные сетевые запросы не добавляются.
 
+Integer Z, знаковая высота -128..127; отрицательное значение сохраняется. 0 — допустимая высота либо отсутствие персонажа.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Invoke`.
+
+#### 4. ReadPredictedPosition
+
 ReadPredictedPosition возвращает 0 при отсутствующем/уничтоженном Player; иначе вызывает GetEndPosition и выбирает компонент.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Invoke / ReadPredictedPosition`.
+GetEndPosition читает X/Y/Z/направление последнего уже добавленного Mobile.Step. При пустой очереди читает текущее положение/направление персонажа. Это чтение O(1): шаг не извлекается, движение и пакет не отправляются, маршрут не рассчитывается, достижения команда не ждёт.
 
-#### 3. GetEndPosition
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ReadPredictedPosition`.
+
+#### 5. GetEndPosition
 
 GetEndPosition читает X/Y/Z/направление последнего уже добавленного Mobile.Step. При пустой очереди читает текущее положение/направление персонажа. Это чтение O(1): шаг не извлекается, движение и пакет не отправляются, маршрут не рассчитывается, достижения команда не ждёт.
 
@@ -61,13 +77,13 @@ X и Y — координаты мира/карты, не пиксели гам�
 
 Исходник проекта: `src/ClassicUO.Client/Game/GameObjects/Mobile.cs`; функция `GetEndPosition`.
 
-#### 4. InjectionValue
+#### 6. InjectionValue
 
 Integer Z, знаковая высота -128..127; отрицательное значение сохраняется. 0 — допустимая высота либо отсутствие персонажа.
 
 Это локальный прогноз, не подтверждённое прибытие. Новые/завершённые шаги, отказ сервера, очистка очереди или телепорт могут его изменить. Отдельные вызовы компонентов не атомарны; совпадение X не доказывает совпадение Y/Z или подтверждение сервера.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InjectionValue`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionValue.cs`; функция `InjectionValue`.
 
 PredictionEquals(expected) принимает одно числовое значение координаты/высоты/направления, проверяет наличие персонажа и сравнивает один компонент прогноза. Возвращает Integer Boolean: 1=TRUE или 0=FALSE. Не ждёт и не гарантирует прибытие.
 

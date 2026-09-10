@@ -6,6 +6,10 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 
 ## Sprachkonstrukte
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-de)
+- [SUB Main()](API-Basic-Program-de)
+- [AS](API-Basic-Types-de)
+- [CONST](API-Basic-Constants-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
 - [VAR / DIM](API-Basic-Variables-de)
 

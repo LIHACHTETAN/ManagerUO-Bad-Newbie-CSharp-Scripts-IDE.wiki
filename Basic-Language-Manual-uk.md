@@ -6,6 +6,10 @@
 
 ## Конструкції мови
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-uk)
+- [SUB Main()](API-Basic-Program-uk)
+- [AS](API-Basic-Types-uk)
+- [CONST](API-Basic-Constants-uk)
 - [Option Explicit](API-Basic-OptionExplicit-uk)
 - [VAR / DIM](API-Basic-Variables-uk)
 

@@ -6,6 +6,10 @@
 
 ## 語言結構
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-zh-tw)
+- [SUB Main()](API-Basic-Program-zh-tw)
+- [AS](API-Basic-Types-zh-tw)
+- [CONST](API-Basic-Constants-zh-tw)
 - [Option Explicit](API-Basic-OptionExplicit-zh-tw)
 - [VAR / DIM](API-Basic-Variables-zh-tw)
 

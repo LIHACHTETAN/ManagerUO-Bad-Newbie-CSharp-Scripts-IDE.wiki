@@ -6,6 +6,10 @@
 
 ## 언어 구문
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-ko)
+- [SUB Main()](API-Basic-Program-ko)
+- [AS](API-Basic-Types-ko)
+- [CONST](API-Basic-Constants-ko)
 - [Option Explicit](API-Basic-OptionExplicit-ko)
 - [VAR / DIM](API-Basic-Variables-ko)
 

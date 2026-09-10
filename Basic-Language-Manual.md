@@ -6,6 +6,10 @@
 
 ## Конструкции языка
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals)
+- [SUB Main()](API-Basic-Program)
+- [AS](API-Basic-Types)
+- [CONST](API-Basic-Constants)
 - [Option Explicit](API-Basic-OptionExplicit)
 - [VAR / DIM](API-Basic-Variables)
 

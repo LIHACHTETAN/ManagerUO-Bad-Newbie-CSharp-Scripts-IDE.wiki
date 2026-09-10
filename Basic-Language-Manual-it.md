@@ -6,6 +6,10 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 
 ## Costrutti del linguaggio
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-it)
+- [SUB Main()](API-Basic-Program-it)
+- [AS](API-Basic-Types-it)
+- [CONST](API-Basic-Constants-it)
 - [Option Explicit](API-Basic-OptionExplicit-it)
 - [VAR / DIM](API-Basic-Variables-it)
 

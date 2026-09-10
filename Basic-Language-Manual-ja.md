@@ -6,6 +6,10 @@
 
 ## 言語構文
 
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-ja)
+- [SUB Main()](API-Basic-Program-ja)
+- [AS](API-Basic-Types-ja)
+- [CONST](API-Basic-Constants-ja)
 - [Option Explicit](API-Basic-OptionExplicit-ja)
 - [VAR / DIM](API-Basic-Variables-ja)
 
