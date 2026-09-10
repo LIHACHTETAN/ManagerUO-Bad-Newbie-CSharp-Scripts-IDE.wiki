@@ -41,6 +41,7 @@
 - [Dictionary](API-Basic-Dictionary-ja)
 - [On Error / Resume](API-Basic-OnError-ja)
 - [GoTo / label:](API-Basic-Goto-ja)
+- [With / End With](API-Basic-With-ja)
 
 ## 組み込み関数
 

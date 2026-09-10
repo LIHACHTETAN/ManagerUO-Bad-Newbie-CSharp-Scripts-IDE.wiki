@@ -41,6 +41,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Dictionary](API-Basic-Dictionary-de)
 - [On Error / Resume](API-Basic-OnError-de)
 - [GoTo / label:](API-Basic-Goto-de)
+- [With / End With](API-Basic-With-de)
 
 ## Integrierte Funktionen
 

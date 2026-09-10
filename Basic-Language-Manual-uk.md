@@ -41,6 +41,7 @@
 - [Dictionary](API-Basic-Dictionary-uk)
 - [On Error / Resume](API-Basic-OnError-uk)
 - [GoTo / label:](API-Basic-Goto-uk)
+- [With / End With](API-Basic-With-uk)
 
 ## Вбудовані функції
 

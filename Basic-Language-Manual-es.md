@@ -41,6 +41,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [Dictionary](API-Basic-Dictionary-es)
 - [On Error / Resume](API-Basic-OnError-es)
 - [GoTo / label:](API-Basic-Goto-es)
+- [With / End With](API-Basic-With-es)
 
 ## Funciones integradas
 
