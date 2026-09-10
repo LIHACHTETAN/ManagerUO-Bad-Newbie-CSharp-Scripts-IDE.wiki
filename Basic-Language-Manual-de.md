@@ -15,6 +15,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-de)
 - [NOT / AND / OR / XOR](API-Basic-Logic-de)
 - [String + / &](API-Basic-Concatenation-de)
+- [+= / -= / *= / /=](API-Basic-CompoundAssignment-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
 
 ## Integrierte Funktionen

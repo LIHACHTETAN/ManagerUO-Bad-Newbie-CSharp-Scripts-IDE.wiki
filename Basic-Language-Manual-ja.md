@@ -15,6 +15,7 @@
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-ja)
 - [NOT / AND / OR / XOR](API-Basic-Logic-ja)
 - [String + / &](API-Basic-Concatenation-ja)
+- [+= / -= / *= / /=](API-Basic-CompoundAssignment-ja)
 - [Option Explicit](API-Basic-OptionExplicit-ja)
 
 ## 組み込み関数

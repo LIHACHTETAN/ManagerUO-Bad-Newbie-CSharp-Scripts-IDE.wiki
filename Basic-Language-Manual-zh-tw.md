@@ -15,6 +15,7 @@
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-zh-tw)
 - [NOT / AND / OR / XOR](API-Basic-Logic-zh-tw)
 - [String + / &](API-Basic-Concatenation-zh-tw)
+- [+= / -= / *= / /=](API-Basic-CompoundAssignment-zh-tw)
 - [Option Explicit](API-Basic-OptionExplicit-zh-tw)
 
 ## 內建函式

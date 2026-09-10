@@ -15,6 +15,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-en)
 - [NOT / AND / OR / XOR](API-Basic-Logic-en)
 - [String + / &](API-Basic-Concatenation-en)
+- [+= / -= / *= / /=](API-Basic-CompoundAssignment-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
 
 ## Built-in functions

@@ -15,6 +15,7 @@
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison)
 - [NOT / AND / OR / XOR](API-Basic-Logic)
 - [String + / &](API-Basic-Concatenation)
+- [+= / -= / *= / /=](API-Basic-CompoundAssignment)
 - [Option Explicit](API-Basic-OptionExplicit)
 
 ## Встроенные функции

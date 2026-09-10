@@ -15,6 +15,7 @@
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-ko)
 - [NOT / AND / OR / XOR](API-Basic-Logic-ko)
 - [String + / &](API-Basic-Concatenation-ko)
+- [+= / -= / *= / /=](API-Basic-CompoundAssignment-ko)
 - [Option Explicit](API-Basic-OptionExplicit-ko)
 
 ## 내장 함수
