@@ -1,30 +1,10 @@
 # Runtime API — Навыки
 
-**Версия · Символов: 13**
+**Символов: 9**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getskillcap"></a>
-### [GetSkillCap](API-GetSkillCap)
-
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
-
-<a id="api-getskillcurrentvalue"></a>
-### [GetSkillCurrentValue](API-GetSkillCurrentValue)
-
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
-
-<a id="api-getskilllockstate"></a>
-### [GetSkillLockState](API-GetSkillLockState)
-
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
-
-<a id="api-getskillvalue"></a>
-### [GetSkillValue](API-GetSkillValue)
-
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillcap"></a>
 ### [UO.GetSkillCap](API-UO-GetSkillCap)

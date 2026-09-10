@@ -1,15 +1,10 @@
 # Runtime API — Расстояние и направление
 
-**Версия · Символов: 4**
+**Символов: 3**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getdistance"></a>
-### [GetDistance](API-GetDistance)
-
-Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.
 
 <a id="api-uo-calcdir"></a>
 ### [UO.CalcDir](API-UO-CalcDir)

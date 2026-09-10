@@ -1,15 +1,10 @@
 # Runtime API — Фильтры поиска
 
-**Версия · Символов: 16**
+**Символов: 15**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getignorelist"></a>
-### [GetIgnoreList](API-GetIgnoreList)
-
-Возвращает текущий список игнорирования (заполняется через Ignore , очищается через IgnoreReset ).
 
 <a id="api-uo-addchatuserignore"></a>
 ### [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore)

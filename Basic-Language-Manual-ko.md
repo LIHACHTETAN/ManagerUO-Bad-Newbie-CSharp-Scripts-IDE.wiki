@@ -7,6 +7,7 @@
 ## 언어 구문
 
 - [SUB Main()](API-Basic-Program-ko)
+- [Basic / UO.](API-Basic-ApiNames-ko)
 - [VAR / DIM](API-Basic-Variables-ko)
 - [AS](API-Basic-Types-ko)
 - [CONST](API-Basic-Constants-ko)
@@ -16,7 +17,7 @@
 - [NOT / AND / OR / XOR](API-Basic-Logic-ko)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-ko)
 - [String + / &](API-Basic-Concatenation-ko)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-ko)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-ko)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-ko)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ko)
 - [For / To / Step / Next / Exit For](API-Basic-For-ko)

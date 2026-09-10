@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## 參數
 
 - `target` — target：既有純量名稱或 items[index]、grid[x][y] 等元素。元素必須初始化，從零開始的索引須有效。這不會宣告變數。
-- `operator` — operator：+= 相加或串接兩個 String；-= 相減；*= 相乘；/= 相除。請寫成單一 += 權杖而非 + =。支援這四種形式。
+- `operator` — += 與 &= 將數字相加或連接兩個 String；-= 減、*= 乘、/= 除。預處理器把 &= 改成 +=，所以 5 &= 3 會存入 8。String 與數字需明確使用 CStr。每個運算子須連寫成單一符號。
 - `value` — value：目標與索引之後僅計算一次的運算式。種類須符合操作；數字加入 String 前請用 CStr 轉換。
 
 ## 傳回值
@@ -80,7 +81,7 @@ NextIndex 增加 ByRef 參數 calls 並傳回0。items[0] 起始為5，+=2 改�
 ### 3. 處理受保護常數
 
 ```vb
-# limit 是 CONST 5。limit+=1 在寫回時出錯；CATCH 將錯誤存入 problem，設定 caught=TRUE。limit 仍為5。Main 以明確 CStr 傳回 "5:1"。旗標代表錯誤處理，不是指定的回傳值。
+# limit 是 CONST 5。limit+=1 在寫回時出錯；CATCH 將錯誤存入 problem，設定 caught=TRUE。limit 仍為5。Main 以明確 CStr 傳回 "5:1"。旗標代表錯誤處理，不是指定的回傳值。 以變數組合文字：report=CStr(limit)，接著 report &= ":" 與 report &= CStr(caught)。每次 &= 更新 report；Return report 得到 "5:1"。
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **參數與執行說明:**
 
-limit 是 CONST 5。limit+=1 在寫回時出錯；CATCH 將錯誤存入 problem，設定 caught=TRUE。limit 仍為5。Main 以明確 CStr 傳回 "5:1"。旗標代表錯誤處理，不是指定的回傳值。
+limit 是 CONST 5。limit+=1 在寫回時出錯；CATCH 將錯誤存入 problem，設定 caught=TRUE。limit 仍為5。Main 以明確 CStr 傳回 "5:1"。旗標代表錯誤處理，不是指定的回傳值。 以變數組合文字：report=CStr(limit)，接著 report &= ":" 與 report &= CStr(caught)。每次 &= 更新 report；Return report 得到 "5:1"。
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

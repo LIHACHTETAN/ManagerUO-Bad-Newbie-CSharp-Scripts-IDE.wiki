@@ -7,6 +7,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 ## Costrutti del linguaggio
 
 - [SUB Main()](API-Basic-Program-it)
+- [Basic / UO.](API-Basic-ApiNames-it)
 - [VAR / DIM](API-Basic-Variables-it)
 - [AS](API-Basic-Types-it)
 - [CONST](API-Basic-Constants-it)
@@ -16,7 +17,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [NOT / AND / OR / XOR](API-Basic-Logic-it)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-it)
 - [String + / &](API-Basic-Concatenation-it)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-it)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-it)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-it)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-it)
 - [For / To / Step / Next / Exit For](API-Basic-For-it)

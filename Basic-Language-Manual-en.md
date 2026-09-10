@@ -7,6 +7,7 @@ Reference for the Basic language of this script engine. This section is being ex
 ## Language constructs
 
 - [SUB Main()](API-Basic-Program-en)
+- [Basic / UO.](API-Basic-ApiNames-en)
 - [VAR / DIM](API-Basic-Variables-en)
 - [AS](API-Basic-Types-en)
 - [CONST](API-Basic-Constants-en)
@@ -16,7 +17,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [NOT / AND / OR / XOR](API-Basic-Logic-en)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-en)
 - [String + / &](API-Basic-Concatenation-en)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-en)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-en)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-en)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-en)
 - [For / To / Step / Next / Exit For](API-Basic-For-en)

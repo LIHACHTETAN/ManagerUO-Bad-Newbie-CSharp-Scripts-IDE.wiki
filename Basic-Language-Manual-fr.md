@@ -7,6 +7,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 ## Constructions du langage
 
 - [SUB Main()](API-Basic-Program-fr)
+- [Basic / UO.](API-Basic-ApiNames-fr)
 - [VAR / DIM](API-Basic-Variables-fr)
 - [AS](API-Basic-Types-fr)
 - [CONST](API-Basic-Constants-fr)
@@ -16,7 +17,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [NOT / AND / OR / XOR](API-Basic-Logic-fr)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-fr)
 - [String + / &](API-Basic-Concatenation-fr)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-fr)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-fr)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-fr)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-fr)
 - [For / To / Step / Next / Exit For](API-Basic-For-fr)

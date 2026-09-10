@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## Paramètres
 
 - `target` — target : scalaire existant ou élément items[index], grid[x][y]. L’élément doit être initialisé et les indices valides, à partir de zéro. Ceci ne déclare pas de variable.
-- `operator` — operator : += additionne ou joint deux String ; -= soustrait ; *= multiplie ; /= divise. Employer un jeton +=, pas + =. Ces quatre formes sont prises en charge.
+- `operator` — += et &= additionnent des nombres ou joignent deux String; -= soustrait; *= multiplie; /= divise. Le préprocesseur remplace &= par +=: 5 &= 3 stocke donc 8. String et nombre exigent un CStr explicite. Écrivez chaque opérateur en un seul jeton.
 - `value` — value : expression évaluée une fois après la cible et ses indices. Son type doit convenir à l’opération. Convertir les nombres avec CStr pour les ajouter à une String.
 
 ## Retour
@@ -80,7 +81,7 @@ NextIndex incrémente calls reçu ByRef et renvoie 0. items[0] vaut initialement
 ### 3. Protection d’une constante
 
 ```vb
-# limit est CONST 5. limit+=1 échoue à l’écriture ; CATCH stocke l’erreur dans problem et met caught=TRUE. limit reste 5. Main renvoie "5:1" avec CStr explicites. Le drapeau représente le traitement d’erreur, pas un résultat d’affectation.
+# limit est CONST 5. limit+=1 échoue à l’écriture ; CATCH stocke l’erreur dans problem et met caught=TRUE. limit reste 5. Main renvoie "5:1" avec CStr explicites. Le drapeau représente le traitement d’erreur, pas un résultat d’affectation. La chaîne est construite dans une variable: report=CStr(limit), puis report &= ":" et report &= CStr(caught). Chaque &= met à jour report; Return report donne "5:1".
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **Explication des paramètres et du déroulement:**
 
-limit est CONST 5. limit+=1 échoue à l’écriture ; CATCH stocke l’erreur dans problem et met caught=TRUE. limit reste 5. Main renvoie "5:1" avec CStr explicites. Le drapeau représente le traitement d’erreur, pas un résultat d’affectation.
+limit est CONST 5. limit+=1 échoue à l’écriture ; CATCH stocke l’erreur dans problem et met caught=TRUE. limit reste 5. Main renvoie "5:1" avec CStr explicites. Le drapeau représente le traitement d’erreur, pas un résultat d’affectation. La chaîne est construite dans une variable: report=CStr(limit), puis report &= ":" et report &= CStr(caught). Chaque &= met à jour report; Return report donne "5:1".
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

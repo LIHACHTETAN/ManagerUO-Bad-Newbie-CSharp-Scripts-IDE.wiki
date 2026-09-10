@@ -1,30 +1,10 @@
 # Runtime API — Предметы
 
-**Версия · Символов: 23**
+**Символов: 19**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getfounditems"></a>
-### [GetFoundItems](API-GetFoundItems)
-
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
-
-<a id="api-getserial"></a>
-### [GetSerial](API-GetSerial)
-
-Возвращает параметр обьекта (по умолчанию - персонажа игрока) - сериал.
-
-<a id="api-gettype"></a>
-### [GetType](API-GetType)
-
-Возвращает графический тип (art ID) объекта с указанным ObjID .
-
-<a id="api-getwordcount"></a>
-### [GetWordCount](API-GetWordCount)
-
-Возвращает количество непустых частей строки. Без delimiter разделителями являются пробельные символы; явно заданная непустая строка используется как точный разделитель.
 
 <a id="api-uo-addtype"></a>
 ### [UO.AddType](API-UO-AddType)

@@ -1,6 +1,6 @@
 # Runtime API — Линия видимости
 
-**Версия · Символов: 2**
+**Символов: 2**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

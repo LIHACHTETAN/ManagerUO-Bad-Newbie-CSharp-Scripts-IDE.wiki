@@ -1,25 +1,10 @@
 # Runtime API — Файлы
 
-**Версия · Символов: 13**
+**Символов: 10**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-file"></a>
-### [File](API-File)
-
-Создаёт объект доступа к файлу, но не открывает его автоматически. Доступные методы: Open(), Create(), Close(), WriteLn(value), ReadNumber(). Open открывает чтение; Create открывает запись с начала и НЕ обрезает существующий более длинный файл. WriteLn записывает строку, ReadNumber читает строку как десятичный Integer, иначе даёт 0. Полный контракт — в разделе файловых объектов.
-
-<a id="api-getprofile"></a>
-### [GetProfile](API-GetProfile)
-
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
-
-<a id="api-memorystream"></a>
-### [MemoryStream](API-MemoryStream)
-
-Создаёт пустой двоичный поток в памяти. Методы: Clear(), Length(), Position(), Rewind(), ReadByte(), ToArray(), SaveToFile(path). ReadByte возвращает -1 в конце. Поток можно передать в HTTP_Get; отдельного метода WriteByte в данной реализации нет.
 
 <a id="api-uo-changeprofile"></a>
 ### [UO.ChangeProfile](API-UO-ChangeProfile)

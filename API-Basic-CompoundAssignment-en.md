@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## Parameters
 
 - `target` — target: an existing scalar name or array element such as items[index] or grid[x][y]. Arrays need initialized elements and valid zero-based indices. This statement does not declare a variable.
-- `operator` — operator: += adds numbers or joins two Strings; -= subtracts; *= multiplies; /= divides. Use one token such as +=, not + =. These four forms are supported.
+- `operator` — += and &= add numbers or join two Strings; -= subtracts; *= multiplies; /= divides. The preprocessor changes &= to +=, so 5 &= 3 stores 8. String and number require explicit CStr. Write each operator as one token.
 - `value` — value: an expression evaluated once after the target and indices. Its kind must work with the selected operation. Convert numbers with CStr before appending them to a String.
 
 ## Returns
@@ -80,7 +81,7 @@ NextIndex increments its ByRef parameter calls and returns index 0. items[0] sta
 ### 3. Handle a protected constant
 
 ```vb
-# limit is CONST 5. The attempt limit+=1 raises an error at writeback; CATCH stores it in problem and sets caught=TRUE. limit remains 5. Main returns "5:1" via explicit CStr conversions. The flag describes error handling, not an assignment return value.
+# limit is CONST 5. The attempt limit+=1 raises an error at writeback; CATCH stores it in problem and sets caught=TRUE. limit remains 5. Main returns "5:1" via explicit CStr conversions. The flag describes error handling, not an assignment return value. The report is now built in a variable: report=CStr(limit), then report &= ":" and report &= CStr(caught). Each &= updates report; Return report yields "5:1".
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **Parameter and execution notes:**
 
-limit is CONST 5. The attempt limit+=1 raises an error at writeback; CATCH stores it in problem and sets caught=TRUE. limit remains 5. Main returns "5:1" via explicit CStr conversions. The flag describes error handling, not an assignment return value.
+limit is CONST 5. The attempt limit+=1 raises an error at writeback; CATCH stores it in problem and sets caught=TRUE. limit remains 5. Main returns "5:1" via explicit CStr conversions. The flag describes error handling, not an assignment return value. The report is now built in a variable: report=CStr(limit), then report &= ":" and report &= CStr(caught). Each &= updates report; Return report yields "5:1".
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

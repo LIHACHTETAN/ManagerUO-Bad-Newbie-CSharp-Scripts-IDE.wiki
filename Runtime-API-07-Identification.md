@@ -1,45 +1,10 @@
 # Runtime API — Идентификация
 
-**Версия · Символов: 16**
+**Символов: 9**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-charactertitle"></a>
-### [CharacterTitle](API-CharacterTitle)
-
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
-
-<a id="api-charname"></a>
-### [CharName](API-CharName)
-
-Возвращает имя текущего персонажа.
-
-<a id="api-chartitle"></a>
-### [CharTitle](API-CharTitle)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getrace"></a>
-### [GetRace](API-GetRace)
-
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
-
-<a id="api-getsex"></a>
-### [GetSex](API-GetSex)
-
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
-
-<a id="api-race"></a>
-### [Race](API-Race)
-
-Возвращает расу персонажа в виде числового значения (из расширенной информации о статусе).
-
-<a id="api-sex"></a>
-### [Sex](API-Sex)
-
-Возвращает значение пола текущего персонажа.
 
 <a id="api-uo-charactertitle"></a>
 ### [UO.CharacterTitle](API-UO-CharacterTitle)

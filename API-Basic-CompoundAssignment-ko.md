@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## 매개변수
 
 - `target` — target: 기존 스칼라 이름 또는 items[index], grid[x][y] 같은 요소입니다. 요소는 초기화되어야 하며 0부터 시작하는 인덱스가 유효해야 합니다. 변수를 선언하지 않습니다.
-- `operator` — operator: +=는 숫자 덧셈 또는 String끼리 연결, -=는 뺄셈, *=는 곱셈, /=는 나눗셈입니다. + =가 아닌 단일 += 토큰으로 쓰세요. 이 네 형태를 지원합니다.
+- `operator` — +=와 &=는 숫자를 더하거나 두 String을 연결하며 -=는 빼기, *=는 곱하기, /=는 나누기입니다. 전처리기가 &=를 +=로 바꾸므로 5 &= 3은 8을 저장합니다. String과 숫자에는 명시적인 CStr이 필요합니다. 연산자를 하나의 토큰으로 쓰세요.
 - `value` — value: 대상과 인덱스 뒤에 한 번 계산할 식입니다. 종류가 연산에 맞아야 합니다. 숫자를 String에 추가하기 전에 CStr로 변환하세요.
 
 ## 반환값
@@ -80,7 +81,7 @@ NextIndex는 ByRef 매개변수 calls를 증가시키고 0을 반환합니다. i
 ### 3. 상수 보호 처리
 
 ```vb
-# limit는 CONST 5입니다. limit+=1은 쓸 때 오류가 나고 CATCH는 problem에 저장하며 caught=TRUE로 만듭니다. limit는 5를 유지합니다. Main은 명시적 CStr로 "5:1"을 반환합니다. 플래그는 오류 처리 결과이지 대입 반환값이 아닙니다.
+# limit는 CONST 5입니다. limit+=1은 쓸 때 오류가 나고 CATCH는 problem에 저장하며 caught=TRUE로 만듭니다. limit는 5를 유지합니다. Main은 명시적 CStr로 "5:1"을 반환합니다. 플래그는 오류 처리 결과이지 대입 반환값이 아닙니다. 변수에서 문자열을 만듭니다. report=CStr(limit) 다음 report &= ":"와 report &= CStr(caught)를 실행합니다. 각 &=는 report를 갱신하고 Return report는 "5:1"을 반환합니다.
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **매개변수 및 실행 설명:**
 
-limit는 CONST 5입니다. limit+=1은 쓸 때 오류가 나고 CATCH는 problem에 저장하며 caught=TRUE로 만듭니다. limit는 5를 유지합니다. Main은 명시적 CStr로 "5:1"을 반환합니다. 플래그는 오류 처리 결과이지 대입 반환값이 아닙니다.
+limit는 CONST 5입니다. limit+=1은 쓸 때 오류가 나고 CATCH는 problem에 저장하며 caught=TRUE로 만듭니다. limit는 5를 유지합니다. Main은 명시적 CStr로 "5:1"을 반환합니다. 플래그는 오류 처리 결과이지 대입 반환값이 아닙니다. 변수에서 문자열을 만듭니다. report=CStr(limit) 다음 report &= ":"와 report &= CStr(caught)를 실행합니다. 각 &=는 report를 갱신하고 Return report는 "5:1"을 반환합니다.
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

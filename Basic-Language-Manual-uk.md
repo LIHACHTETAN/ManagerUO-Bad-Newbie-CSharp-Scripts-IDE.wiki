@@ -7,6 +7,7 @@
 ## Конструкції мови
 
 - [SUB Main()](API-Basic-Program-uk)
+- [Basic / UO.](API-Basic-ApiNames-uk)
 - [VAR / DIM](API-Basic-Variables-uk)
 - [AS](API-Basic-Types-uk)
 - [CONST](API-Basic-Constants-uk)
@@ -16,7 +17,7 @@
 - [NOT / AND / OR / XOR](API-Basic-Logic-uk)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-uk)
 - [String + / &](API-Basic-Concatenation-uk)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-uk)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-uk)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-uk)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-uk)
 - [For / To / Step / Next / Exit For](API-Basic-For-uk)

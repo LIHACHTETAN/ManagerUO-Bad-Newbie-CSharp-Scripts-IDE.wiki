@@ -1,30 +1,10 @@
 # Runtime API — Команды движения
 
-**Версия · Символов: 40**
+**Символов: 36**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getdirection"></a>
-### [GetDirection](API-GetDirection)
-
-Возвращает направление (0–7), в котором обращён мобайл с ObjID .
-
-<a id="api-getnextstepz"></a>
-### [GetNextStepZ](API-GetNextStepZ)
-
-Вычисляет ожидаемый уровень Z для следующего шага из ( CurrX , CurrY ) в направлении ( DestX , DestY ) в мире WorldNum , начиная с CurrZ .
-
-<a id="api-getwalkmounttimer"></a>
-### [GetWalkMountTimer](API-GetWalkMountTimer)
-
-Возвращает текущую задержку ходьбы (в миллисекундах), используемую, когда персонаж верхом и идёт шагом.
-
-<a id="api-getwalkunmounttimer"></a>
-### [GetWalkUnmountTimer](API-GetWalkUnmountTimer)
-
-Возвращает текущую задержку ходьбы (в миллисекундах), используемую, когда персонаж идёт пешком.
 
 <a id="api-uo-addstep"></a>
 ### [UO.AddStep](API-UO-AddStep)

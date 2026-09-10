@@ -1,50 +1,10 @@
 # Runtime API — Время и ожидание
 
-**Версия · Символов: 39**
+**Символов: 31**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getping"></a>
-### [GetPing](API-GetPing)
-
-Без аргумента возвращает сохранённый ServerPing из статистики соединения. Форма с timeout инициирует проверку ping через клиентское соединение и ждёт ответ до указанного срока в миллисекундах. Не перепутайте с отдельной функцией ICMP Ping произвольного узла.
-
-<a id="api-getrunmounttimer"></a>
-### [GetRunMountTimer](API-GetRunMountTimer)
-
-Возвращает задержку (в миллисекундах) между шагами при беге в верхом (на лошади и т.
-
-<a id="api-getrununmounttimer"></a>
-### [GetRunUnMountTimer](API-GetRunUnMountTimer)
-
-Возвращает задержку (в миллисекундах) между шагами при беге пешком (без маунта), используемую функциями Move* и Step*.
-
-<a id="api-getscriptname"></a>
-### [GetScriptName](API-GetScriptName)
-
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
-
-<a id="api-getscriptscount"></a>
-### [GetScriptsCount](API-GetScriptsCount)
-
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
-
-<a id="api-getscriptslist"></a>
-### [GetScriptsList](API-GetScriptsList)
-
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
-
-<a id="api-getscriptstate"></a>
-### [GetScriptState](API-GetScriptState)
-
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
-
-<a id="api-timer"></a>
-### [Timer](API-Timer)
-
-Возвращает время с запуска runtime в секундах как Decimal. Это не календарное время и не десятые доли секунды. UO.Timer() использует другую единицу.
 
 <a id="api-uo-addrecall"></a>
 ### [UO.AddRecall](API-UO-AddRecall)
@@ -200,8 +160,3 @@ Replaces the stored geometry/style/text for an existing figure and the next Worl
 ### [UO.Waiting](API-UO-Waiting)
 
 Определяет, установлена ли ловушка прицела одной из команд wait*, например WaitTargetObject, или например Cast 'Flame
-
-<a id="api-wait"></a>
-### [wait](API-wait)
-
-Приостанавливает выполнение скрипта на указанное время.

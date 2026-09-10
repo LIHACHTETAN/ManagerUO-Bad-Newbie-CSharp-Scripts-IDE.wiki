@@ -1,6 +1,6 @@
 # Runtime API — Сохранённые объекты
 
-**Версия · Символов: 5**
+**Символов: 5**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

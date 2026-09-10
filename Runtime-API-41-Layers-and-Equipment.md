@@ -1,6 +1,6 @@
 # Runtime API — Слои и экипировка
 
-**Версия · Символов: 44**
+**Символов: 44**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

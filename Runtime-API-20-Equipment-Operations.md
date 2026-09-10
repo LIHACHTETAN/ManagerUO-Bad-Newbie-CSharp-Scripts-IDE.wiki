@@ -1,35 +1,10 @@
 # Runtime API — Операции экипировки
 
-**Версия · Символов: 27**
+**Символов: 22**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getequipment"></a>
-### [GetEquipment](API-GetEquipment)
-
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
-
-<a id="api-getlayer"></a>
-### [GetLayer](API-GetLayer)
-
-Возвращает слой экипировки, на котором находится объект с ObjID .
-
-<a id="api-getlayercount"></a>
-### [GetLayerCount](API-GetLayerCount)
-
-Возвращает количество статических слоёв в указанной позиции карты ( X , Y ) в мире WorldNum .
-
-<a id="api-getplayerstatustext"></a>
-### [GetPlayerStatusText](API-GetPlayerStatusText)
-
-Возвращает строку статуса мобайла с ObjID .
-
-<a id="api-gettilelayer"></a>
-### [GetTileLayer](API-GetTileLayer)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-dress"></a>
 ### [UO.Dress](API-UO-Dress)

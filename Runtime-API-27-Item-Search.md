@@ -1,15 +1,10 @@
 # Runtime API — Поиск предметов
 
-**Версия · Символов: 17**
+**Символов: 16**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getfindedlist"></a>
-### [GetFindedList](API-GetFindedList)
-
-Returns the found-list data directly as a Yoko Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
 
 <a id="api-uo-addfindlist"></a>
 ### [UO.AddFindList](API-UO-AddFindList)

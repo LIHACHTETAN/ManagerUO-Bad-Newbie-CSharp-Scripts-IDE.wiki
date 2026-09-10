@@ -1,30 +1,10 @@
 # Runtime API — Торговля и продавцы
 
-**Версия · Символов: 20**
+**Символов: 16**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getshoplist"></a>
-### [GetShopList](API-GetShopList)
-
-Возвращает содержимое последнего списка товаров вендора в виде массива строк.
-
-<a id="api-gettradecontainer"></a>
-### [GetTradeContainer](API-GetTradeContainer)
-
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
-
-<a id="api-gettradeopponent"></a>
-### [GetTradeOpponent](API-GetTradeOpponent)
-
-Возвращает серийный номер (ID) оппонента в указанном окне безопасного обмена.
-
-<a id="api-gettradeopponentname"></a>
-### [GetTradeOpponentName](API-GetTradeOpponentName)
-
-Возвращает имя оппонента в указанном окне безопасного обмена.
 
 <a id="api-uo-canceltrade"></a>
 ### [UO.CancelTrade](API-UO-CancelTrade)

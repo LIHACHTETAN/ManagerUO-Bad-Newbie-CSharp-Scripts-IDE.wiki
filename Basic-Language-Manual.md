@@ -7,6 +7,7 @@
 ## Конструкции языка
 
 - [SUB Main()](API-Basic-Program)
+- [Basic / UO.](API-Basic-ApiNames)
 - [VAR / DIM](API-Basic-Variables)
 - [AS](API-Basic-Types)
 - [CONST](API-Basic-Constants)
@@ -16,7 +17,7 @@
 - [NOT / AND / OR / XOR](API-Basic-Logic)
 - [AndAlso / OrElse](API-Basic-ShortCircuit)
 - [String + / &](API-Basic-Concatenation)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If)
 - [For / To / Step / Next / Exit For](API-Basic-For)

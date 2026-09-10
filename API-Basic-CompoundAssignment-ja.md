@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## パラメーター
 
 - `target` — target：既存のスカラー名、items[index]、grid[x][y] など。要素は初期化済みで、ゼロ始まりの添字が有効である必要があります。変数の宣言はしません。
-- `operator` — operator：+= は加算または String 同士の結合、-= は減算、*= は乗算、/= は除算です。+ = ではなく単一の += トークンで書きます。この4種類に対応します。
+- `operator` — += と &= は数値を加算するか二つの String を結合します。-= は減算、*= は乗算、/= は除算です。プリプロセッサーが &= を += に変えるため、5 &= 3 は 8 を保存します。String と数値には明示的な CStr が必要です。各演算子は一つのトークンとして書きます。
 - `value` — value：対象と添字の後に一度だけ評価する式。種類が演算に適合する必要があります。String に数値を追加する前に CStr で変換します。
 
 ## 戻り値
@@ -80,7 +81,7 @@ NextIndex は ByRef 引数 calls を増やし0を返します。items[0] は5か
 ### 3. 定数保護の処理
 
 ```vb
-# limit は CONST 5。limit+=1 は書き込み時に失敗し、CATCH が problem に保存して caught=TRUE にします。limit は5のままです。Main は明示的な CStr で "5:1" を返します。フラグはエラー処理の結果で、代入の戻り値ではありません。
+# limit は CONST 5。limit+=1 は書き込み時に失敗し、CATCH が problem に保存して caught=TRUE にします。limit は5のままです。Main は明示的な CStr で "5:1" を返します。フラグはエラー処理の結果で、代入の戻り値ではありません。 文字列は変数で作ります。report=CStr(limit) の後、report &= ":" と report &= CStr(caught) を実行します。各 &= が report を更新し、Return report が "5:1" を返します。
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **パラメーターと実行の説明:**
 
-limit は CONST 5。limit+=1 は書き込み時に失敗し、CATCH が problem に保存して caught=TRUE にします。limit は5のままです。Main は明示的な CStr で "5:1" を返します。フラグはエラー処理の結果で、代入の戻り値ではありません。
+limit は CONST 5。limit+=1 は書き込み時に失敗し、CATCH が problem に保存して caught=TRUE にします。limit は5のままです。Main は明示的な CStr で "5:1" を返します。フラグはエラー処理の結果で、代入の戻り値ではありません。 文字列は変数で作ります。report=CStr(limit) の後、report &= ":" と report &= CStr(caught) を実行します。各 &= が report を更新し、Return report が "5:1" を返します。
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

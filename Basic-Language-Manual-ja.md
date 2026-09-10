@@ -7,6 +7,7 @@
 ## 言語構文
 
 - [SUB Main()](API-Basic-Program-ja)
+- [Basic / UO.](API-Basic-ApiNames-ja)
 - [VAR / DIM](API-Basic-Variables-ja)
 - [AS](API-Basic-Types-ja)
 - [CONST](API-Basic-Constants-ja)
@@ -16,7 +17,7 @@
 - [NOT / AND / OR / XOR](API-Basic-Logic-ja)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-ja)
 - [String + / &](API-Basic-Concatenation-ja)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-ja)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-ja)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-ja)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ja)
 - [For / To / Step / Next / Exit For](API-Basic-For-ja)

@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## Parametri
 
 - `target` — target: scalare esistente o elemento items[index], grid[x][y]. Servono elementi inizializzati e indici validi a partire da zero. L’istruzione non dichiara variabili.
-- `operator` — operator: += somma o unisce due String; -= sottrae; *= moltiplica; /= divide. Scrivere un unico token +=, non + =. Sono supportate queste quattro forme.
+- `operator` — += e &= sommano numeri o uniscono due String; -= sottrae; *= moltiplica; /= divide. Il preprocessore trasforma &= in +=, quindi 5 &= 3 memorizza 8. String e numero richiedono CStr esplicito. Scrivi ogni operatore come singolo token.
 - `value` — value: espressione valutata una volta dopo destinazione e indici. Il tipo deve essere adatto all’operazione. Convertire i numeri con CStr prima di aggiungerli a String.
 
 ## Restituisce
@@ -80,7 +81,7 @@ NextIndex incrementa calls ricevuto ByRef e restituisce 0. items[0] parte da 5; 
 ### 3. Gestire una costante protetta
 
 ```vb
-# limit è CONST 5. limit+=1 fallisce in scrittura; CATCH salva l’errore in problem e imposta caught=TRUE. limit resta 5. Main restituisce "5:1" con CStr espliciti. Il flag descrive la gestione dell’errore, non il risultato dell’assegnazione.
+# limit è CONST 5. limit+=1 fallisce in scrittura; CATCH salva l’errore in problem e imposta caught=TRUE. limit resta 5. Main restituisce "5:1" con CStr espliciti. Il flag descrive la gestione dell’errore, non il risultato dell’assegnazione. Il testo si costruisce in una variabile: report=CStr(limit), poi report &= ":" e report &= CStr(caught). Ogni &= aggiorna report; Return report restituisce "5:1".
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **Spiegazione dei parametri e dell’esecuzione:**
 
-limit è CONST 5. limit+=1 fallisce in scrittura; CATCH salva l’errore in problem e imposta caught=TRUE. limit resta 5. Main restituisce "5:1" con CStr espliciti. Il flag descrive la gestione dell’errore, non il risultato dell’assegnazione.
+limit è CONST 5. limit+=1 fallisce in scrittura; CATCH salva l’errore in problem e imposta caught=TRUE. limit resta 5. Main restituisce "5:1" con CStr espliciti. Il flag descrive la gestione dell’errore, non il risultato dell’assegnazione. Il testo si costruisce in una variabile: report=CStr(limit), poi report &= ":" e report &= CStr(caught). Ogni &= aggiorna report; Return report restituisce "5:1".
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

@@ -1,50 +1,10 @@
 # Runtime API — Сообщения клиента
 
-**Версия · Символов: 29**
+**Символов: 21**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getcontextmenu"></a>
-### [GetContextMenu](API-GetContextMenu)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getfoundedtext"></a>
-### [GetFoundedText](API-GetFoundedText)
-
-Возвращает текст последней найденной поиском строки журнала. Если найденный индекс отсутствует, возвращает пустую строку. Это не то же самое, что GetJournal(0), который читает самую новую строку.
-
-<a id="api-getfoundedtextcolor"></a>
-### [GetFoundedTextColor](API-GetFoundedTextColor)
-
-Возвращает цвет последней найденной строки журнала как hex-строку. Если найденной строки нет, возвращает "0x0000".
-
-<a id="api-getfoundedtextid"></a>
-### [GetFoundedTextID](API-GetFoundedTextID)
-
-Reads the pattern ID saved by the last successful journal search. For the search text `'first|second|third'`, a match on `second` returns `1`.
-
-<a id="api-getfoundedtextindex"></a>
-### [GetFoundedTextIndex](API-GetFoundedTextIndex)
-
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
-
-<a id="api-getfoundedtextserial"></a>
-### [GetFoundedTextSerial](API-GetFoundedTextSerial)
-
-Возвращает serial источника последней найденной строки журнала как hex-строку. Если найденной строки нет, возвращает "0x00000000".
-
-<a id="api-getfoundedtexttimer"></a>
-### [GetFoundedTextTimer](API-GetFoundedTextTimer)
-
-Returns the same timestamp contract as `UO.JournalTimer(index)`, but for the line stored by the most recent successful journal search/wait operation.
-
-<a id="api-messagebox"></a>
-### [messagebox](API-messagebox)
-
-Печатает строку через клиентский bridge. messagebox является совместимым именем message и не открывает модальный диалог.
 
 <a id="api-uo-bookcleartext"></a>
 ### [UO.BookClearText](API-UO-BookClearText)

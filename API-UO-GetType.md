@@ -18,7 +18,7 @@ UO.GetType(ObjID:Any) -> Any
 
 ## Параметры
 
-- `ObjID` — Serial конкретного объекта либо разрешаемый алиас, например "self", "backpack", "lasttarget" или имя, сохранённое AddObject. Graphic/type сюда не передаётся. В форме без аргументов используется self.
+- `ObjID` — Обязательный serial/ID игрового объекта либо строковый алиас "self", "backpack", "lasttarget" или имя AddObject. Это не graphic/type и не имя типа Basic. Чтобы прочитать себя, явно передайте "self"; формы без аргументов нет.
 
 ## Возвращает
 

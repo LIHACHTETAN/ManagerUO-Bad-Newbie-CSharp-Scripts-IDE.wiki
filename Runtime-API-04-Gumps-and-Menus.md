@@ -1,70 +1,10 @@
 # Runtime API — Гампы и меню
 
-**Версия · Символов: 55**
+**Символов: 43**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getgump"></a>
-### [GetGump](API-GetGump)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpbuttonsdescription"></a>
-### [GetGumpButtonsDescription](API-GetGumpButtonsDescription)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpcount"></a>
-### [GetGumpCount](API-GetGumpCount)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpfulllines"></a>
-### [GetGumpFullLines](API-GetGumpFullLines)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpid"></a>
-### [GetGumpID](API-GetGumpID)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpinfo"></a>
-### [GetGumpInfo](API-GetGumpInfo)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpscount"></a>
-### [GetGumpsCount](API-GetGumpsCount)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpserial"></a>
-### [GetGumpSerial](API-GetGumpSerial)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getgumpshortlines"></a>
-### [GetGumpShortLines](API-GetGumpShortLines)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getlastmenuitems"></a>
-### [GetLastMenuItems](API-GetLastMenuItems)
-
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
-
-<a id="api-getmenuitems"></a>
-### [GetMenuItems](API-GetMenuItems)
-
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
-
-<a id="api-getmenuitemsex"></a>
-### [GetMenuItemsEx](API-GetMenuItemsEx)
-
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-automenu"></a>
 ### [UO.AutoMenu](API-UO-AutoMenu)

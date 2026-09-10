@@ -7,6 +7,7 @@
 ## 語言結構
 
 - [SUB Main()](API-Basic-Program-zh-tw)
+- [Basic / UO.](API-Basic-ApiNames-zh-tw)
 - [VAR / DIM](API-Basic-Variables-zh-tw)
 - [AS](API-Basic-Types-zh-tw)
 - [CONST](API-Basic-Constants-zh-tw)
@@ -16,7 +17,7 @@
 - [NOT / AND / OR / XOR](API-Basic-Logic-zh-tw)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-zh-tw)
 - [String + / &](API-Basic-Concatenation-zh-tw)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-zh-tw)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-zh-tw)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-zh-tw)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-zh-tw)
 - [For / To / Step / Next / Exit For](API-Basic-For-zh-tw)

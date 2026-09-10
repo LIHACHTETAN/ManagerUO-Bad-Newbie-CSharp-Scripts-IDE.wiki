@@ -1,6 +1,6 @@
 # Runtime API — Управление скриптом
 
-**Версия · Символов: 1**
+**Символов: 1**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 

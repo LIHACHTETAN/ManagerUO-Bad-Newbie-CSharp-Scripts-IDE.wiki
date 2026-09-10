@@ -1,107 +1,298 @@
-# Runtime API — Yoko BASIC
+# Runtime API — Basic
 
-**Версия · Символов: 20**
+[Basic: конструкции и примеры](Basic-Language-Manual) · [Все имена](Runtime-API-Alphabetical-Index)
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
+Встроенные функции Basic вызываются без UO. Игровой API требует UO. [Правило имён и миграция](API-Basic-ApiNames).
 
-Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
+<a id="api-abs"></a>
+### [Abs](API-Abs)
+
+Возвращает модуль числа.
 
 <a id="api-arraycontains"></a>
 ### [ArrayContains](API-ArrayContains)
 
-Возвращает 1, если первый аргумент является массивом и содержит значение pattern, иначе 0. Результат — число, не массив. Для сравнения элементов используется равенство значений runtime.
+Проверяет наличие элемента во внешнем уровне массива.
+
+<a id="api-asc"></a>
+### [ASC](API-ASC)
+
+Читает код первого символа либо разбирает целое число; смысл зависит от количества аргументов.
+
+<a id="api-atn"></a>
+### [Atn](API-Atn)
+
+Вычисляет арктангенс.
 
 <a id="api-basicmod"></a>
 ### [BasicMod](API-BasicMod)
 
-Целочисленный остаток numerator % denominator. Знаменатель 0 вызывает ошибку runtime; знаменатель -1 возвращает 0, включая минимальный Integer.
+Вычисляет остаток целочисленного деления. В BASIC также используется оператор Mod.
 
 <a id="api-basicxor"></a>
 ### [BasicXor](API-BasicXor)
 
-Логическое исключающее ИЛИ: аргументы преобразуются в числа и сравниваются с нулём. Возвращает 1, если истинен ровно один аргумент, иначе 0. Это не побитовое XOR целых чисел.
+Логическое исключающее ИЛИ двух числовых условий. Это не побитовый XOR масок.
+
+<a id="api-cbool"></a>
+### [CBool](API-CBool)
+
+Преобразует число в числовой признак истинности.
+
+<a id="api-cdbl"></a>
+### [CDbl](API-CDbl)
+
+Преобразует числовое значение или текст в Decimal.
+
+<a id="api-chr"></a>
+### [Chr](API-Chr)
+
+Создаёт строку по Unicode-коду.
+
+<a id="api-cint"></a>
+### [CInt](API-CInt)
+
+Округляет до ближайшего целого, ровно половину — от нуля.
+
+<a id="api-clng"></a>
+### [CLng](API-CLng)
+
+Округляет до ближайшего целого, ровно половину — от нуля.
+
+<a id="api-contains"></a>
+### [contains](API-contains)
+
+Проверяет наличие всех битов маски, подстроки либо элемента массива в зависимости от видов аргументов.
+
+<a id="api-cos"></a>
+### [Cos](API-Cos)
+
+Вычисляет косинус.
+
+<a id="api-csng"></a>
+### [CSng](API-CSng)
+
+Преобразует числовое значение или текст в Decimal.
+
+<a id="api-cstr"></a>
+### [CStr](API-CStr)
+
+Преобразует значение скрипта в текст.
+
+<a id="api-dictionary"></a>
+### [Dictionary](API-Dictionary)
+
+Dictionary() создаёт словарь ключ → значение. Методы вызываются у полученного объекта. Числовые и текстовые ключи различаются; "ore" и "Ore" — разные ключи.
+
+<a id="api-exp"></a>
+### [Exp](API-Exp)
+
+Возводит e в степень.
+
+<a id="api-file"></a>
+### [File](API-File)
+
+Создаёт объект для построчного чтения целых чисел и записи локального файла. Сам вызов File ещё не открывает файл.
+
+<a id="api-fix"></a>
+### [Fix](API-Fix)
+
+Отбрасывает дробную часть к нулю.
 
 <a id="api-getarraylength"></a>
 ### [GetArrayLength](API-GetArrayLength)
 
-Возвращает число элементов массива. Передавая результат другой команды, сначала убедитесь, что она возвращает массив, а не Integer или строку.
+Читает длину внешнего уровня массива.
 
-<a id="api-getlandtilesarray"></a>
-### [GetLandTilesArray](API-GetLandTilesArray)
+<a id="api-getword"></a>
+### [GetWord](API-GetWord)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Выделяет слово по индексу после разделения строки.
 
-<a id="api-getlandtilesarrayex"></a>
-### [GetLandTilesArrayEx](API-GetLandTilesArrayEx)
+<a id="api-getwordcount"></a>
+### [GetWordCount](API-GetWordCount)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Считает непустые слова после разделения строки.
 
-<a id="api-getpatharray"></a>
-### [GetPathArray](API-GetPathArray)
+<a id="api-hex"></a>
+### [Hex](API-Hex)
 
-Builds a path using the ClassicUO pathfinder and returns the resulting point array; optimization flags affect the registered path strategy.
+Форматирует целое в шестнадцатеричный текст.
 
-<a id="api-getpatharray3d"></a>
-### [GetPathArray3D](API-GetPathArray3D)
+<a id="api-instr"></a>
+### [InStr](API-InStr)
 
-Builds a 3D path and returns X/Y/Z points. AccuracyZ is part of the destination condition and Run influences step sequencing.
+Ищет первое вхождение подстроки с заданной позиции.
 
-<a id="api-getstatictilesarray"></a>
-### [GetStaticTilesArray](API-GetStaticTilesArray)
+<a id="api-instrrev"></a>
+### [InStrRev](API-InStrRev)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Ищет последнее вхождение подстроки.
 
-<a id="api-getstatictilesarrayex"></a>
-### [GetStaticTilesArrayEx](API-GetStaticTilesArrayEx)
+<a id="api-int"></a>
+### [Int](API-Int)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Int(value) округляет число Basic вниз, к минус бесконечности.
 
-<a id="api-getworldtilesarray"></a>
-### [GetWorldTilesArray](API-GetWorldTilesArray)
+<a id="api-isnumeric"></a>
+### [IsNumeric](API-IsNumeric)
 
-Возвращает массив записей тайлов и загруженных мировых предметов в прямоугольнике с включёнными границами. Порядок min/max нормализуется. Координаты ограничены 0–65535, map — 0–255, площадь — не более 1 000 000 клеток; выход за эти ограничения вызывает ошибку runtime. Игровые данные другой незагруженной карты могут быть недоступны.
+Проверяет возможность числового разбора.
 
-<a id="api-uo-findtypesarrayex"></a>
-### [UO.FindTypesArrayEx](API-UO-FindTypesArrayEx)
+<a id="api-lcase"></a>
+### [LCase](API-LCase)
 
-Ищет объекты, соответствующие любой комбинации из массивов типов ObjTypes , цветов Colors и контейнеров Containers .
+Переводит буквы в нижний регистр.
 
-<a id="api-uo-getarraylength"></a>
-### [UO.GetArrayLength](API-UO-GetArrayLength)
+<a id="api-left"></a>
+### [left](API-left)
 
-Возвращает число элементов массива. Передавая результат другой команды, сначала убедитесь, что она возвращает массив, а не Integer или строку.
+Возвращает часть строки с начала.
 
-<a id="api-uo-getlandtilesarray"></a>
-### [UO.GetLandTilesArray](API-UO-GetLandTilesArray)
+<a id="api-len"></a>
+### [len](API-len)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Возвращает длину строки или текстового представления числа.
 
-<a id="api-uo-getlandtilesarrayex"></a>
-### [UO.GetLandTilesArrayEx](API-UO-GetLandTilesArrayEx)
+<a id="api-list"></a>
+### [List](API-List)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+List() создаёт упорядоченный список изменяемой длины. Сохраните полученный объект в переменную: items.Add — метод объекта, отдельной глобальной команды List.Add нет.
 
-<a id="api-uo-getpatharray"></a>
-### [UO.GetPathArray](API-UO-GetPathArray)
+<a id="api-log"></a>
+### [Log](API-Log)
 
-Builds a path using the ClassicUO pathfinder and returns the resulting point array; optimization flags affect the registered path strategy.
+Вычисляет натуральный логарифм.
 
-<a id="api-uo-getpatharray3d"></a>
-### [UO.GetPathArray3D](API-UO-GetPathArray3D)
+<a id="api-ltrim"></a>
+### [LTrim](API-LTrim)
 
-Builds a 3D path and returns X/Y/Z points. AccuracyZ is part of the destination condition and Run influences step sequencing.
+Удаляет крайние пробельные символы слева.
 
-<a id="api-uo-getstatictilesarray"></a>
-### [UO.GetStaticTilesArray](API-UO-GetStaticTilesArray)
+<a id="api-memorystream"></a>
+### [MemoryStream](API-MemoryStream)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Создаёт пустой двоичный поток в памяти для совместимых команд, например HTTP_Get(URL,stream).
 
-<a id="api-uo-getstatictilesarrayex"></a>
-### [UO.GetStaticTilesArrayEx](API-UO-GetStaticTilesArrayEx)
+<a id="api-message"></a>
+### [message](API-message)
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
-<a id="api-uo-getworldtilesarray"></a>
-### [UO.GetWorldTilesArray](API-UO-GetWorldTilesArray)
 
-Возвращает массив записей тайлов и загруженных мировых предметов в прямоугольнике с включёнными границами. Порядок min/max нормализуется. Координаты ограничены 0–65535, map — 0–255, площадь — не более 1 000 000 клеток; выход за эти ограничения вызывает ошибку runtime. Игровые данные другой незагруженной карты могут быть недоступны.
+<a id="api-messagebox"></a>
+### [messagebox](API-messagebox)
+
+
+
+<a id="api-mid"></a>
+### [mid](API-mid)
+
+Выделяет часть строки; у двух форм разное начало отсчёта.
+
+<a id="api-now"></a>
+### [Now](API-Now)
+
+Читает прошедшее время runtime в миллисекундах.
+
+<a id="api-remain"></a>
+### [remain](API-remain)
+
+Проверяет наличие одного действия, сохранённого регистратором SetRec для UseRec.
+
+<a id="api-replace"></a>
+### [Replace](API-Replace)
+
+Заменяет все точные вхождения подстроки.
+
+<a id="api-rgb"></a>
+### [RGB](API-RGB)
+
+Упаковывает три компонента цвета в совместимое целое TColor.
+
+<a id="api-right"></a>
+### [right](API-right)
+
+Возвращает часть строки с конца.
+
+<a id="api-rnd"></a>
+### [Rnd](API-Rnd)
+
+Возвращает псевдослучайную дробь с управлением последовательностью.
+
+<a id="api-round"></a>
+### [Round](API-Round)
+
+Округляет до заданного количества знаков после точки, половину — к ближайшему чётному.
+
+<a id="api-rtrim"></a>
+### [RTrim](API-RTrim)
+
+Удаляет крайние пробельные символы справа.
+
+<a id="api-sgn"></a>
+### [Sgn](API-Sgn)
+
+Возвращает знак числа.
+
+<a id="api-sin"></a>
+### [Sin](API-Sin)
+
+Вычисляет синус.
+
+<a id="api-sleep"></a>
+### [sleep](API-sleep)
+
+
+
+<a id="api-space"></a>
+### [Space](API-Space)
+
+Создаёт строку из обычных пробелов.
+
+<a id="api-sqr"></a>
+### [Sqr](API-Sqr)
+
+Вычисляет квадратный корень.
+
+<a id="api-str"></a>
+### [str](API-str)
+
+Str(value) преобразует скалярное значение Basic в текст.
+
+<a id="api-strcomp"></a>
+### [StrComp](API-StrComp)
+
+Сравнивает две строки по ordinal-порядку UTF-16.
+
+<a id="api-string"></a>
+### [String](API-String)
+
+Повторяет один символ заданное число раз.
+
+<a id="api-tan"></a>
+### [Tan](API-Tan)
+
+Вычисляет тангенс.
+
+<a id="api-timer"></a>
+### [Timer](API-Timer)
+
+Читает прошедшее время от начала runtime в секундах.
+
+<a id="api-trim"></a>
+### [Trim](API-Trim)
+
+Удаляет крайние пробельные символы с обеих сторон.
+
+<a id="api-ucase"></a>
+### [UCase](API-UCase)
+
+Переводит буквы в верхний регистр.
+
+<a id="api-val"></a>
+### [val](API-val)
+
+Разбирает всю строку как целое либо дробное число.
+
+<a id="api-wait"></a>
+### [wait](API-wait)

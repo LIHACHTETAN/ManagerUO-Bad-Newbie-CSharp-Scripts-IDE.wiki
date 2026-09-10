@@ -7,6 +7,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 ## Sprachkonstrukte
 
 - [SUB Main()](API-Basic-Program-de)
+- [Basic / UO.](API-Basic-ApiNames-de)
 - [VAR / DIM](API-Basic-Variables-de)
 - [AS](API-Basic-Types-de)
 - [CONST](API-Basic-Constants-de)
@@ -16,7 +17,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [NOT / AND / OR / XOR](API-Basic-Logic-de)
 - [AndAlso / OrElse](API-Basic-ShortCircuit-de)
 - [String + / &](API-Basic-Concatenation-de)
-- [+= / -= / *= / /=](API-Basic-CompoundAssignment-de)
+- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment-de)
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-de)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-de)
 - [For / To / Step / Next / Exit For](API-Basic-For-de)

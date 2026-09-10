@@ -1,15 +1,10 @@
 # Runtime API — Поиск маршрута
 
-**Версия · Символов: 8**
+**Символов: 7**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getscriptpath"></a>
-### [GetScriptPath](API-GetScriptPath)
-
-Возвращает полный путь к файлу скрипта с индексом ScriptIndex .
 
 <a id="api-uo-getscriptpath"></a>
 ### [UO.GetScriptPath](API-UO-GetScriptPath)

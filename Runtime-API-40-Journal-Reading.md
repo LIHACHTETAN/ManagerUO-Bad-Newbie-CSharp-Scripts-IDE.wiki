@@ -1,35 +1,10 @@
 # Runtime API — Чтение журнала
 
-**Версия · Символов: 48**
+**Символов: 43**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getgumptextlines"></a>
-### [GetGumpTextLines](API-GetGumpTextLines)
-
-Reads or updates the current client UI/Gump state through the registered Yoko/ClassicUO UI route.
-
-<a id="api-getjournal"></a>
-### [GetJournal](API-GetJournal)
-
-Возвращает текст сохранённой строки журнала. Индекс 0 — самая новая строка, далее в прошлое. Если индекс недоступен, возвращает пустую строку.
-
-<a id="api-getjournalcolor"></a>
-### [GetJournalColor](API-GetJournalColor)
-
-Возвращает цвет сохранённой строки журнала по индексу; 0 — самая новая строка. Используйте вместе с GetJournal и GetJournalSerial.
-
-<a id="api-getjournalserial"></a>
-### [GetJournalSerial](API-GetJournalSerial)
-
-Возвращает serial источника строки журнала по индексу; 0 — самая новая строка. Это serial отправителя, а не индекс сообщения.
-
-<a id="api-message"></a>
-### [message](API-message)
-
-Печатает строку через клиентский bridge. messagebox является совместимым именем message и не открывает модальный диалог.
 
 <a id="api-uo-addtojournal"></a>
 ### [UO.AddToJournal](API-UO-AddToJournal)

@@ -1,4 +1,4 @@
-# += / -= / *= / /=
+# += / -= / *= / /= / &=
 
 ClassicUO • Basic
 
@@ -15,12 +15,13 @@ target += value
 target -= value
 target *= value
 target /= value
+target &= value
 ```
 
 ## Параметры
 
 - `target` — target: существующее скалярное имя либо элемент массива items[index], grid[x][y]. Элементы должны быть инициализированы, индексы допустимы и отсчитываются от нуля. Инструкция не объявляет переменную.
-- `operator` — operator: += складывает числа или соединяет две String; -= вычитает; *= умножает; /= делит. Пишите единый токен +=, а не + =. Поддерживаются эти четыре формы.
+- `operator` — += и &= складывают числа или соединяют две String; -= вычитает; *= умножает; /= делит. Препроцессор заменяет &= на +=, поэтому 5 &= 3 сохраняет 8. Для String и числа нужен явный CStr. Оператор пишется единым токеном.
 - `value` — value: выражение, однократно вычисляемое после цели и индексов. Его вид должен подходить операции. Перед добавлением числа к String преобразуйте его через CStr.
 
 ## Возвращает
@@ -80,7 +81,7 @@ NextIndex увеличивает параметр calls, переданный By
 ### 3. Обработать защиту константы
 
 ```vb
-# limit объявлен как CONST 5. Попытка limit+=1 вызывает ошибку при записи; CATCH сохраняет её в problem и ставит caught=TRUE. limit остаётся 5. Main возвращает "5:1" с явными преобразованиями CStr. Флаг описывает обработку ошибки, а не возврат присваивания.
+# limit объявлен как CONST 5. Попытка limit+=1 вызывает ошибку при записи; CATCH сохраняет её в problem и ставит caught=TRUE. limit остаётся 5. Main возвращает "5:1" с явными преобразованиями CStr. Флаг описывает обработку ошибки, а не возврат присваивания. Строка собирается в переменной: report=CStr(limit), затем report &= ":" и report &= CStr(caught). Каждое &= обновляет report; Return report возвращает "5:1".
 Option Explicit On
 SUB Main()
     CONST limit = 5
@@ -90,16 +91,20 @@ SUB Main()
     CATCH problem
         caught = TRUE
     END TRY
-    RETURN CStr(limit) + ":" + CStr(caught)
+    VAR report = CStr(limit)
+    report &= ":"
+    report &= CStr(caught)
+    RETURN report
 END SUB
 ```
 
 **Разбор параметров и выполнения:**
 
-limit объявлен как CONST 5. Попытка limit+=1 вызывает ошибку при записи; CATCH сохраняет её в problem и ставит caught=TRUE. limit остаётся 5. Main возвращает "5:1" с явными преобразованиями CStr. Флаг описывает обработку ошибки, а не возврат присваивания.
+limit объявлен как CONST 5. Попытка limit+=1 вызывает ошибку при записи; CATCH сохраняет её в problem и ставит caught=TRUE. limit остаётся 5. Main возвращает "5:1" с явными преобразованиями CStr. Флаг описывает обработку ошибки, а не возврат присваивания. Строка собирается в переменной: report=CStr(limit), затем report &= ":" и report &= CStr(caught). Каждое &= обновляет report; Return report возвращает "5:1".
 
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4: compoundAssignment / compoundOperator
+Runtime/BasicSyntaxPreprocessor.cs: ReplaceConcatenationOutsideLiterals
 Analysis/InvalidSymbolVisitor.cs: VisitCompoundAssignment / ValidateAssignmentTarget
 Runtime/Interpreter.cs: VisitCompoundAssignment
 Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce

@@ -1,15 +1,10 @@
 # Runtime API — Списки и глобальные значения
 
-**Версия · Символов: 12**
+**Символов: 11**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getglobal"></a>
-### [GetGlobal](API-GetGlobal)
-
-Возвращает значение глобальной переменной VarName из указанного GlobalRegion .
 
 <a id="api-uo-clearbadlocationlist"></a>
 ### [UO.ClearBadLocationList](API-UO-ClearBadLocationList)

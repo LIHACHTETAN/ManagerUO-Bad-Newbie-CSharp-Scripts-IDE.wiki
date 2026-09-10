@@ -1,20 +1,10 @@
 # Runtime API — Репутация и отношения
 
-**Версия · Символов: 4**
+**Символов: 2**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getnotoriety"></a>
-### [GetNotoriety](API-GetNotoriety)
-
-Возвращает значение нотариетета мобайла с ObjID (см.
-
-<a id="api-notoriety"></a>
-### [Notoriety](API-Notoriety)
-
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getnotoriety"></a>
 ### [UO.GetNotoriety](API-UO-GetNotoriety)

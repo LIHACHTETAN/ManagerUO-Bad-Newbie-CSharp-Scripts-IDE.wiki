@@ -1,75 +1,10 @@
 # Runtime API — Тайлы и статика
 
-**Версия · Символов: 36**
+**Символов: 23**
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
-
-<a id="api-getlandscapetile"></a>
-### [GetLandscapeTile](API-GetLandscapeTile)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getlandtileat"></a>
-### [GetLandTileAt](API-GetLandTileAt)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getlandtiledata"></a>
-### [GetLandTileData](API-GetLandTileData)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getstaticart"></a>
-### [GetStaticArt](API-GetStaticArt)
-
-Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
-
-<a id="api-getstatictileat"></a>
-### [GetStaticTileAt](API-GetStaticTileAt)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getstatictiledata"></a>
-### [GetStaticTileData](API-GetStaticTileData)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getstatictiles"></a>
-### [GetStaticTiles](API-GetStaticTiles)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-gettileflags"></a>
-### [GetTileFlags](API-GetTileFlags)
-
-Operates on the active Yoko/ClassicUO runtime, network or profile state through the registered implementation route.
-
-<a id="api-gettileheight"></a>
-### [GetTileHeight](API-GetTileHeight)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-gettilename"></a>
-### [GetTileName](API-GetTileName)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-gettilexym"></a>
-### [GetTileXYM](API-GetTileXYM)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getuserstatic"></a>
-### [GetUserStatic](API-GetUserStatic)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
-
-<a id="api-getuserstatics"></a>
-### [GetUserStatics](API-GetUserStatics)
-
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-adduserstatic"></a>
 ### [UO.AddUserStatic](API-UO-AddUserStatic)
