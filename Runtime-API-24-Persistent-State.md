@@ -361,11 +361,6 @@ Removes leading whitespace.
 
 Возвращает миллисекунды с запуска runtime как Integer, ограничивая результат диапазоном 0…2147483647. Это не текущая дата и не Unix timestamp.
 
-<a id="api-paralysed"></a>
-### [Paralysed](API-Paralysed)
-
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
-
 <a id="api-paralyzed"></a>
 ### [Paralyzed](API-Paralyzed)
 
@@ -1105,11 +1100,6 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 ### [UO.OpenDoor](API-UO-OpenDoor)
 
 Отправляет серверу запрос на открытие двери перед персонажем.
-
-<a id="api-uo-paralysed"></a>
-### [UO.Paralysed](API-UO-Paralysed)
-
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-paralyzed"></a>
 ### [UO.Paralyzed](API-UO-Paralyzed)

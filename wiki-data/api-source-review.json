@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "commands": 1041,
-  "reviewed": 362,
-  "pending": 679,
+  "commands": 1039,
+  "reviewed": 361,
+  "pending": 678,
   "complete": false,
   "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
   "entries": [
@@ -2498,12 +2498,6 @@
       "candidateSources": []
     },
     {
-      "name": "Paralysed",
-      "overloads": 2,
-      "status": "pending",
-      "candidateSources": []
-    },
-    {
       "name": "Paralyzed",
       "overloads": 2,
       "status": "pending",
@@ -4287,7 +4281,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -4737,7 +4731,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -5302,7 +5296,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -5314,7 +5308,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -5326,7 +5320,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -6531,7 +6525,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -6653,7 +6647,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -6667,7 +6661,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {
@@ -7604,18 +7598,6 @@
       "candidateSources": []
     },
     {
-      "name": "UO.Paralysed",
-      "overloads": 2,
-      "status": "reviewed-project-extension",
-      "candidateSources": [],
-      "sources": [
-        "https://stealth.od.ua/api/Paralyzed/",
-        "https://stealth.od.ua/api/IsParalyzed/"
-      ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
-      "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
-    },
-    {
       "name": "UO.Paralyzed",
       "overloads": 2,
       "status": "reviewed-project-extension",
@@ -7626,7 +7608,7 @@
         "https://stealth.od.ua/api/Paralyzed/",
         "https://stealth.od.ua/api/IsParalyzed/"
       ],
-      "finding": "American Paralyzed and British Paralysed spellings and listed aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
+      "finding": "Paralyzed and the retained state-query aliases share GetLocked/IsParalyzed. Both no-argument self and one-object forms are supported, unlike the split reference API. Returns Integer 1/0; removed false positives for destroyed mobiles; query does not apply or cure paralysis.",
       "tests": "ObjectPredicates_ParalysisAliasesShareSelfAndExplicitObjectSemantics; ObjectPredicates_MetadataReportsNumericBooleanAndPreservesNamedLayerUnion"
     },
     {

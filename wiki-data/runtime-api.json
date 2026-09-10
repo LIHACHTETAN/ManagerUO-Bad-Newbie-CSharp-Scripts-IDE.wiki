@@ -5251,25 +5251,6 @@
       "dependencies": []
     },
     {
-      "name": "Paralysed",
-      "parameters": [],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
-      "dependencies": []
-    },
-    {
-      "name": "Paralysed",
-      "parameters": [
-        {
-          "name": "value",
-          "kind": "Any"
-        }
-      ],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
-      "dependencies": []
-    },
-    {
       "name": "Paralyzed",
       "parameters": [],
       "returns": "Integer",
@@ -27018,25 +26999,6 @@
       "dependencies": []
     },
     {
-      "name": "UO.Paralysed",
-      "parameters": [],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__40",
-      "dependencies": []
-    },
-    {
-      "name": "UO.Paralysed",
-      "parameters": [
-        {
-          "name": "value",
-          "kind": "Any"
-        }
-      ],
-      "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass43_1.<RegisterCharacterGetterAliases>b__41",
-      "dependencies": []
-    },
-    {
       "name": "UO.Paralyzed",
       "parameters": [],
       "returns": "Integer",
@@ -34103,10 +34065,6 @@
       "returns": "String"
     },
     {
-      "name": "Paralysed",
-      "returns": "Integer"
-    },
-    {
       "name": "Paralyzed",
       "returns": "Integer"
     },
@@ -34652,10 +34610,6 @@
     },
     {
       "name": "UO.Online",
-      "returns": "Integer"
-    },
-    {
-      "name": "UO.Paralysed",
       "returns": "Integer"
     },
     {
