@@ -36,6 +36,7 @@
 - [List](API-Basic-List-zh-tw)
 - [Dictionary](API-Basic-Dictionary-zh-tw)
 - [On Error / Resume](API-Basic-OnError-zh-tw)
+- [GoTo / label:](API-Basic-Goto-zh-tw)
 
 ## 內建函式
 

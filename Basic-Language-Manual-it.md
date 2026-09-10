@@ -36,6 +36,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [List](API-Basic-List-it)
 - [Dictionary](API-Basic-Dictionary-it)
 - [On Error / Resume](API-Basic-OnError-it)
+- [GoTo / label:](API-Basic-Goto-it)
 
 ## Funzioni integrate
 

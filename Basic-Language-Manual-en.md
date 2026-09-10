@@ -36,6 +36,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [List](API-Basic-List-en)
 - [Dictionary](API-Basic-Dictionary-en)
 - [On Error / Resume](API-Basic-OnError-en)
+- [GoTo / label:](API-Basic-Goto-en)
 
 ## Built-in functions
 

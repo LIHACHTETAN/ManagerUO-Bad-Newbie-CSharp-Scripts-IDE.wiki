@@ -36,6 +36,7 @@
 - [List](API-Basic-List-ko)
 - [Dictionary](API-Basic-Dictionary-ko)
 - [On Error / Resume](API-Basic-OnError-ko)
+- [GoTo / label:](API-Basic-Goto-ko)
 
 ## 내장 함수
 
