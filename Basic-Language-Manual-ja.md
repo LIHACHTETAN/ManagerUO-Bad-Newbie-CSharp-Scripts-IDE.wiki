@@ -43,6 +43,7 @@
 - [GoTo / label:](API-Basic-Goto-ja)
 - [With / End With](API-Basic-With-ja)
 - [Try / Catch / Finally / Throw](API-Basic-Try-ja)
+- [Wait Until / Timeout](API-Basic-WaitUntil-ja)
 
 ## 組み込み関数
 

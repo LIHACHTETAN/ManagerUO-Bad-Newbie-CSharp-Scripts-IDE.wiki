@@ -43,6 +43,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [GoTo / label:](API-Basic-Goto-de)
 - [With / End With](API-Basic-With-de)
 - [Try / Catch / Finally / Throw](API-Basic-Try-de)
+- [Wait Until / Timeout](API-Basic-WaitUntil-de)
 
 ## Integrierte Funktionen
 

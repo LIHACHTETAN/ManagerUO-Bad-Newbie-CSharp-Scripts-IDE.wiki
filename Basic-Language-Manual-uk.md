@@ -43,6 +43,7 @@
 - [GoTo / label:](API-Basic-Goto-uk)
 - [With / End With](API-Basic-With-uk)
 - [Try / Catch / Finally / Throw](API-Basic-Try-uk)
+- [Wait Until / Timeout](API-Basic-WaitUntil-uk)
 
 ## Вбудовані функції
 

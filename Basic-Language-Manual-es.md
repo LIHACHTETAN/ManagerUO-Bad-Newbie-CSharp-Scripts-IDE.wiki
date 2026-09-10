@@ -43,6 +43,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [GoTo / label:](API-Basic-Goto-es)
 - [With / End With](API-Basic-With-es)
 - [Try / Catch / Finally / Throw](API-Basic-Try-es)
+- [Wait Until / Timeout](API-Basic-WaitUntil-es)
 
 ## Funciones integradas
 

@@ -43,6 +43,7 @@
 - [GoTo / label:](API-Basic-Goto-ko)
 - [With / End With](API-Basic-With-ko)
 - [Try / Catch / Finally / Throw](API-Basic-Try-ko)
+- [Wait Until / Timeout](API-Basic-WaitUntil-ko)
 
 ## 내장 함수
 
