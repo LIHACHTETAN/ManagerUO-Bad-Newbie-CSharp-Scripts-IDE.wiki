@@ -14,8 +14,11 @@
 - [+, -, *, /, MOD](API-Basic-Arithmetic)
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison)
 - [NOT / AND / OR / XOR](API-Basic-Logic)
+- [AndAlso / OrElse](API-Basic-ShortCircuit)
 - [String + / &](API-Basic-Concatenation)
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment)
+- [DIM / REDIM / PRESERVE](API-Basic-Arrays)
+- [IF / ELSEIF / ELSE / END IF](API-Basic-If)
 - [Option Explicit](API-Basic-OptionExplicit)
 
 ## Встроенные функции

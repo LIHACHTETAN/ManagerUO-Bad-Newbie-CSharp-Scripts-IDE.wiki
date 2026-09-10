@@ -14,8 +14,11 @@
 - [+, -, *, /, MOD](API-Basic-Arithmetic-ko)
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-ko)
 - [NOT / AND / OR / XOR](API-Basic-Logic-ko)
+- [AndAlso / OrElse](API-Basic-ShortCircuit-ko)
 - [String + / &](API-Basic-Concatenation-ko)
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-ko)
+- [DIM / REDIM / PRESERVE](API-Basic-Arrays-ko)
+- [IF / ELSEIF / ELSE / END IF](API-Basic-If-ko)
 - [Option Explicit](API-Basic-OptionExplicit-ko)
 
 ## 내장 함수

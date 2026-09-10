@@ -14,8 +14,11 @@
 - [+, -, *, /, MOD](API-Basic-Arithmetic-zh-tw)
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-zh-tw)
 - [NOT / AND / OR / XOR](API-Basic-Logic-zh-tw)
+- [AndAlso / OrElse](API-Basic-ShortCircuit-zh-tw)
 - [String + / &](API-Basic-Concatenation-zh-tw)
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-zh-tw)
+- [DIM / REDIM / PRESERVE](API-Basic-Arrays-zh-tw)
+- [IF / ELSEIF / ELSE / END IF](API-Basic-If-zh-tw)
 - [Option Explicit](API-Basic-OptionExplicit-zh-tw)
 
 ## 內建函式

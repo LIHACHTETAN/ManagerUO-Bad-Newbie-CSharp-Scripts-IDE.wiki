@@ -14,8 +14,11 @@ Reference for the Basic language of this script engine. This section is being ex
 - [+, -, *, /, MOD](API-Basic-Arithmetic-en)
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-en)
 - [NOT / AND / OR / XOR](API-Basic-Logic-en)
+- [AndAlso / OrElse](API-Basic-ShortCircuit-en)
 - [String + / &](API-Basic-Concatenation-en)
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-en)
+- [DIM / REDIM / PRESERVE](API-Basic-Arrays-en)
+- [IF / ELSEIF / ELSE / END IF](API-Basic-If-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
 
 ## Built-in functions

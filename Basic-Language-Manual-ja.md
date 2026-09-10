@@ -14,8 +14,11 @@
 - [+, -, *, /, MOD](API-Basic-Arithmetic-ja)
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-ja)
 - [NOT / AND / OR / XOR](API-Basic-Logic-ja)
+- [AndAlso / OrElse](API-Basic-ShortCircuit-ja)
 - [String + / &](API-Basic-Concatenation-ja)
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-ja)
+- [DIM / REDIM / PRESERVE](API-Basic-Arrays-ja)
+- [IF / ELSEIF / ELSE / END IF](API-Basic-If-ja)
 - [Option Explicit](API-Basic-OptionExplicit-ja)
 
 ## 組み込み関数

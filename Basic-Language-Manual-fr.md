@@ -14,8 +14,11 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [+, -, *, /, MOD](API-Basic-Arithmetic-fr)
 - [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-fr)
 - [NOT / AND / OR / XOR](API-Basic-Logic-fr)
+- [AndAlso / OrElse](API-Basic-ShortCircuit-fr)
 - [String + / &](API-Basic-Concatenation-fr)
 - [+= / -= / *= / /=](API-Basic-CompoundAssignment-fr)
+- [DIM / REDIM / PRESERVE](API-Basic-Arrays-fr)
+- [IF / ELSEIF / ELSE / END IF](API-Basic-If-fr)
 - [Option Explicit](API-Basic-OptionExplicit-fr)
 
 ## Fonctions intégrées
