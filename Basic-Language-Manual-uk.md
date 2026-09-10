@@ -45,6 +45,7 @@
 - [Try / Catch / Finally / Throw](API-Basic-Try-uk)
 - [Wait Until / Timeout](API-Basic-WaitUntil-uk)
 - [Enum / End Enum](API-Basic-Enum-uk)
+- [Using / End Using](API-Basic-Using-uk)
 
 ## Вбудовані функції
 

@@ -45,6 +45,7 @@
 - [Try / Catch / Finally / Throw](API-Basic-Try-zh-tw)
 - [Wait Until / Timeout](API-Basic-WaitUntil-zh-tw)
 - [Enum / End Enum](API-Basic-Enum-zh-tw)
+- [Using / End Using](API-Basic-Using-zh-tw)
 
 ## 內建函式
 

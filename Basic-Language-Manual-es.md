@@ -45,6 +45,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [Try / Catch / Finally / Throw](API-Basic-Try-es)
 - [Wait Until / Timeout](API-Basic-WaitUntil-es)
 - [Enum / End Enum](API-Basic-Enum-es)
+- [Using / End Using](API-Basic-Using-es)
 
 ## Funciones integradas
 

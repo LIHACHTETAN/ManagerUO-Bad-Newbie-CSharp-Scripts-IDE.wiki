@@ -45,6 +45,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [Try / Catch / Finally / Throw](API-Basic-Try-fr)
 - [Wait Until / Timeout](API-Basic-WaitUntil-fr)
 - [Enum / End Enum](API-Basic-Enum-fr)
+- [Using / End Using](API-Basic-Using-fr)
 
 ## Fonctions intégrées
 

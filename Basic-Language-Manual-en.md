@@ -45,6 +45,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Try / Catch / Finally / Throw](API-Basic-Try-en)
 - [Wait Until / Timeout](API-Basic-WaitUntil-en)
 - [Enum / End Enum](API-Basic-Enum-en)
+- [Using / End Using](API-Basic-Using-en)
 
 ## Built-in functions
 
