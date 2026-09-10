@@ -35,6 +35,7 @@
 - [ParamArray](API-Basic-ParamArray)
 - [List](API-Basic-List)
 - [Dictionary](API-Basic-Dictionary)
+- [On Error / Resume](API-Basic-OnError)
 
 ## Встроенные функции
 

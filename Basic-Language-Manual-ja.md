@@ -35,6 +35,7 @@
 - [ParamArray](API-Basic-ParamArray-ja)
 - [List](API-Basic-List-ja)
 - [Dictionary](API-Basic-Dictionary-ja)
+- [On Error / Resume](API-Basic-OnError-ja)
 
 ## 組み込み関数
 

@@ -35,6 +35,7 @@
 - [ParamArray](API-Basic-ParamArray-zh-tw)
 - [List](API-Basic-List-zh-tw)
 - [Dictionary](API-Basic-Dictionary-zh-tw)
+- [On Error / Resume](API-Basic-OnError-zh-tw)
 
 ## 內建函式
 

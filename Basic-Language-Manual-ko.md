@@ -35,6 +35,7 @@
 - [ParamArray](API-Basic-ParamArray-ko)
 - [List](API-Basic-List-ko)
 - [Dictionary](API-Basic-Dictionary-ko)
+- [On Error / Resume](API-Basic-OnError-ko)
 
 ## 내장 함수
 

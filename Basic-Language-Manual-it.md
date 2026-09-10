@@ -35,6 +35,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [ParamArray](API-Basic-ParamArray-it)
 - [List](API-Basic-List-it)
 - [Dictionary](API-Basic-Dictionary-it)
+- [On Error / Resume](API-Basic-OnError-it)
 
 ## Funzioni integrate
 

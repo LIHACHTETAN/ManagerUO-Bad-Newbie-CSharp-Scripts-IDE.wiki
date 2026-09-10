@@ -35,6 +35,7 @@
 - [ParamArray](API-Basic-ParamArray-uk)
 - [List](API-Basic-List-uk)
 - [Dictionary](API-Basic-Dictionary-uk)
+- [On Error / Resume](API-Basic-OnError-uk)
 
 ## Вбудовані функції
 

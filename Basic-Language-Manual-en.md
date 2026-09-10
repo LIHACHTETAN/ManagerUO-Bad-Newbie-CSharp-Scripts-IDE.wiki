@@ -35,6 +35,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [ParamArray](API-Basic-ParamArray-en)
 - [List](API-Basic-List-en)
 - [Dictionary](API-Basic-Dictionary-en)
+- [On Error / Resume](API-Basic-OnError-en)
 
 ## Built-in functions
 

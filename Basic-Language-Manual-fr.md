@@ -35,6 +35,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [ParamArray](API-Basic-ParamArray-fr)
 - [List](API-Basic-List-fr)
 - [Dictionary](API-Basic-Dictionary-fr)
+- [On Error / Resume](API-Basic-OnError-fr)
 
 ## Fonctions intégrées
 

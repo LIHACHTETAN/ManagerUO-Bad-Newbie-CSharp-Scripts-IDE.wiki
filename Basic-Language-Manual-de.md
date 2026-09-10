@@ -35,6 +35,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [ParamArray](API-Basic-ParamArray-de)
 - [List](API-Basic-List-de)
 - [Dictionary](API-Basic-Dictionary-de)
+- [On Error / Resume](API-Basic-OnError-de)
 
 ## Integrierte Funktionen
 
