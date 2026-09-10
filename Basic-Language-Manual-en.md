@@ -26,6 +26,8 @@ Reference for the Basic language of this script engine. This section is being ex
 - [While / Wend / Exit While / Break](API-Basic-While-en)
 - [Do / Loop / While / Until / Repeat](API-Basic-Do-en)
 - [Continue For / Do / While](API-Basic-Continue-en)
+- [Sub / Call / Exit Sub / End Sub](API-Basic-Sub-en)
+- [Function / Return / Exit Function / End Function](API-Basic-Function-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
 - [Include](API-Basic-Include-en)
 - [Module / End Module](API-Basic-Module-en)

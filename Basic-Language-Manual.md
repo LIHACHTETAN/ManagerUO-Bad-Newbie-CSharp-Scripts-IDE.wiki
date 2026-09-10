@@ -26,6 +26,8 @@
 - [While / Wend / Exit While / Break](API-Basic-While)
 - [Do / Loop / While / Until / Repeat](API-Basic-Do)
 - [Continue For / Do / While](API-Basic-Continue)
+- [Sub / Call / Exit Sub / End Sub](API-Basic-Sub)
+- [Function / Return / Exit Function / End Function](API-Basic-Function)
 - [Option Explicit](API-Basic-OptionExplicit)
 - [Include](API-Basic-Include)
 - [Module / End Module](API-Basic-Module)
