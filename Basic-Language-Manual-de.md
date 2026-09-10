@@ -21,6 +21,8 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
 - [Include](API-Basic-Include-de)
+- [Module / End Module](API-Basic-Module-de)
+- [Public / Private](API-Basic-Visibility-de)
 
 ## Integrierte Funktionen
 

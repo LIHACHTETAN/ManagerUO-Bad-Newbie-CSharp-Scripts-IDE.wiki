@@ -38,6 +38,7 @@ DIM et REDIM ne renvoient aucune valeur (Unit). items[i] renvoie la valeur et so
 - Affectation et passage ByVal copient la référence, pas les éléments : les alias voient les mutations communes. REDIM crée un nouveau tableau ; les alias conservent l’ancien. PRESERVE copie les coordonnées communes des tableaux imbriqués, sans cloner intégralement les objets.
 - Indices à partir de zéro uniquement. DIM items[2]=5 et les initialiseurs REDIM sont refusés avec SC014 ; affecter les cases séparément. Mauvais indice ou lecture non initialisée provoquent des erreurs interceptables.
 - Ce dialecte diffère des tableaux typés VB.NET par les types dynamiques et PRESERVE multidimensionnel. Un booléen stocké utilise 1/0 ; un nombre quelconque ou une longueur n’est pas un indicateur de succès.
+- RETURN array renvoie la référence du tableau ; son stockage survit à la fonction créatrice. Affecter le résultat ne copie pas les éléments. Une fonction partagée peut créer un tableau pour un champ Module. Chaque nouveau lancement crée ses propres tableaux lorsque DIM est exécuté.
 
 ## Exemples
 

@@ -21,6 +21,8 @@ Reference for the Basic language of this script engine. This section is being ex
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
 - [Include](API-Basic-Include-en)
+- [Module / End Module](API-Basic-Module-en)
+- [Public / Private](API-Basic-Visibility-en)
 
 ## Built-in functions
 

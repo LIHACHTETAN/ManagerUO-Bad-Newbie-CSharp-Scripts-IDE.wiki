@@ -38,6 +38,7 @@ DIM und REDIM liefern keinen Wert (Unit). items[i] liefert den gespeicherten Wer
 - Zuweisung und ByVal kopieren die Referenz, nicht die Elemente. Aliase sehen Änderungen gemeinsamer Plätze. REDIM bindet ein neues Array, alte Aliase behalten das bisherige. PRESERVE kopiert gemeinsame Koordinaten verschachtelter Arrays, klont aber keine beliebigen Objekte vollständig.
 - Indizes beginnen bei null. DIM items[2]=5 und REDIM-Initialisierer werden mit SC014 abgelehnt; Elemente separat zuweisen. Ungültige Indizes und uninitialisierte Zugriffe sind abfangbare Fehler.
 - Dieser Basic-Dialekt unterscheidet sich durch dynamische Elementarten und mehrdimensionales PRESERVE von VB.NET. Gespeicherte boolesche Werte verwenden 1/0; beliebige Zahlen oder Längen sind keine Erfolgsflags.
+- RETURN array gibt die Array-Referenz zurück; der Speicher bleibt nach dem Funktionsende erhalten. Eine Zuweisung kopiert keine Elemente. Eine Hilfsfunktion kann so ein Array für ein Module-Feld erstellen. Separate Skriptläufe erzeugen beim erneuten DIM neue Arrays.
 
 ## Beispiele
 

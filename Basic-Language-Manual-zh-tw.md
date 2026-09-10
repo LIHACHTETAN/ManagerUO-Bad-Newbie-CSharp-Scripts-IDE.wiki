@@ -21,6 +21,8 @@
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-zh-tw)
 - [Option Explicit](API-Basic-OptionExplicit-zh-tw)
 - [Include](API-Basic-Include-zh-tw)
+- [Module / End Module](API-Basic-Module-zh-tw)
+- [Public / Private](API-Basic-Visibility-zh-tw)
 
 ## 內建函式
 

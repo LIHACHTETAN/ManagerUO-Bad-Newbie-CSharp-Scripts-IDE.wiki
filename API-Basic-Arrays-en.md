@@ -38,6 +38,7 @@ DIM and REDIM return no value (Unit). items[i] returns the stored value with its
 - Normal assignment and ByVal parameter passing copy an array reference, not its elements. Mutating a shared slot is visible through aliases. REDIM binds a new array; aliases retain the old one. PRESERVE copies matching nested array coordinates, not an unrestricted deep clone of objects.
 - Only zero-based dimensions are supported. Inline DIM/REDIM initializers such as DIM items[2]=5 are rejected with SC014; assign each slot separately. Invalid indices and reads of missing/uninitialized elements raise catchable errors.
 - This is the project’s Basic dialect. Its dynamic element kinds and multidimensional PRESERVE differ from VB.NET typed arrays. A Boolean stored in an element uses 1/0; an arbitrary numeric element or array length is not a Boolean flag.
+- RETURN array returns the array reference; its storage survives the creating function. Assigning the result to another variable does not copy elements. A shared helper can therefore create an array for a Module field. Separate script runs create fresh arrays when DIM executes again.
 
 ## Examples
 

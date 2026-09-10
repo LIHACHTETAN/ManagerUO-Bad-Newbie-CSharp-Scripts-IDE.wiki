@@ -21,6 +21,8 @@
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ja)
 - [Option Explicit](API-Basic-OptionExplicit-ja)
 - [Include](API-Basic-Include-ja)
+- [Module / End Module](API-Basic-Module-ja)
+- [Public / Private](API-Basic-Visibility-ja)
 
 ## 組み込み関数
 

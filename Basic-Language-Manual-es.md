@@ -21,6 +21,8 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-es)
 - [Option Explicit](API-Basic-OptionExplicit-es)
 - [Include](API-Basic-Include-es)
+- [Module / End Module](API-Basic-Module-es)
+- [Public / Private](API-Basic-Visibility-es)
 
 ## Funciones integradas
 

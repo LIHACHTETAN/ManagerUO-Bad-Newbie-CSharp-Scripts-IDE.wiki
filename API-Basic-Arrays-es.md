@@ -38,6 +38,7 @@ DIM y REDIM no devuelven valores (Unit). items[i] devuelve el valor con su tipo 
 - La asignación y ByVal copian la referencia, no los elementos. Los alias ven cambios en celdas compartidas. REDIM enlaza una matriz nueva; los alias mantienen la anterior. PRESERVE copia coordenadas comunes de matrices anidadas, sin clonar objetos arbitrarios por completo.
 - Los índices empiezan en cero. DIM items[2]=5 y los inicializadores REDIM se rechazan con SC014; asigne cada celda por separado. Índices inválidos y lecturas no inicializadas producen errores capturables.
 - Este dialecto difiere de las matrices tipadas de VB.NET por sus tipos dinámicos y PRESERVE multidimensional. Un booleano almacenado usa 1/0; un número cualquiera o una longitud no es un indicador de éxito.
+- RETURN array devuelve la referencia al array; sus datos permanecen tras finalizar la función creadora. Asignar el resultado no copia elementos. Una función compartida puede crear un array para un campo Module. Ejecuciones independientes crean arrays nuevos al ejecutar DIM de nuevo.
 
 ## Ejemplos
 

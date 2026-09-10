@@ -38,6 +38,7 @@ DIM e REDIM non restituiscono valori (Unit). items[i] restituisce il valore e il
 - Assegnazione e ByVal copiano il riferimento, non gli elementi. Gli alias vedono le modifiche comuni. REDIM collega un nuovo array; gli alias conservano quello vecchio. PRESERVE copia le coordinate comuni di array annidati, senza clonare interamente oggetti arbitrari.
 - Indici solo da zero. DIM items[2]=5 e inizializzatori REDIM vengono rifiutati con SC014; assegnare le celle separatamente. Indici errati e letture non inizializzate producono errori gestibili.
 - Questo dialetto Basic differisce dagli array tipizzati VB.NET per tipi dinamici e PRESERVE multidimensionale. Un booleano memorizzato usa 1/0; un numero qualsiasi o la lunghezza non sono flag di successo.
+- RETURN array restituisce il riferimento all’array, che rimane valido dopo la funzione creatrice. Assegnare il risultato non copia gli elementi. Una funzione comune può creare un array per un campo Module. Avvii separati creano array nuovi quando rieseguono DIM.
 
 ## Esempi
 

@@ -21,6 +21,8 @@
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ko)
 - [Option Explicit](API-Basic-OptionExplicit-ko)
 - [Include](API-Basic-Include-ko)
+- [Module / End Module](API-Basic-Module-ko)
+- [Public / Private](API-Basic-Visibility-ko)
 
 ## 내장 함수
 

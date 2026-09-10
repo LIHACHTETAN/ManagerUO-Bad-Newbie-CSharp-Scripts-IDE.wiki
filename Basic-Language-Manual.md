@@ -21,6 +21,8 @@
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If)
 - [Option Explicit](API-Basic-OptionExplicit)
 - [Include](API-Basic-Include)
+- [Module / End Module](API-Basic-Module)
+- [Public / Private](API-Basic-Visibility)
 
 ## Встроенные функции
 
