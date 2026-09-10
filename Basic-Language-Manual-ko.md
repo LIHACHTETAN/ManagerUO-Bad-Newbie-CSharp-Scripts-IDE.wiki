@@ -25,6 +25,11 @@
 - [Include](API-Basic-Include-ko)
 - [Module / End Module](API-Basic-Module-ko)
 - [Public / Private](API-Basic-Visibility-ko)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-ko)
+- [ByRef](API-Basic-ByRef-ko)
+- [ByVal](API-Basic-ByVal-ko)
+- [Optional](API-Basic-Optional-ko)
+- [ParamArray](API-Basic-ParamArray-ko)
 
 ## 내장 함수
 

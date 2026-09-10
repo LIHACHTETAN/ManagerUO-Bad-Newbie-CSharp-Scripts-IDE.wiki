@@ -25,6 +25,11 @@
 - [Include](API-Basic-Include)
 - [Module / End Module](API-Basic-Module)
 - [Public / Private](API-Basic-Visibility)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters)
+- [ByRef](API-Basic-ByRef)
+- [ByVal](API-Basic-ByVal)
+- [Optional](API-Basic-Optional)
+- [ParamArray](API-Basic-ParamArray)
 
 ## Встроенные функции
 

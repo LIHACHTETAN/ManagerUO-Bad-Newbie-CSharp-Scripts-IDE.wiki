@@ -25,6 +25,11 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Include](API-Basic-Include-en)
 - [Module / End Module](API-Basic-Module-en)
 - [Public / Private](API-Basic-Visibility-en)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-en)
+- [ByRef](API-Basic-ByRef-en)
+- [ByVal](API-Basic-ByVal-en)
+- [Optional](API-Basic-Optional-en)
+- [ParamArray](API-Basic-ParamArray-en)
 
 ## Built-in functions
 

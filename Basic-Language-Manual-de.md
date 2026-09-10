@@ -25,6 +25,11 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Include](API-Basic-Include-de)
 - [Module / End Module](API-Basic-Module-de)
 - [Public / Private](API-Basic-Visibility-de)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-de)
+- [ByRef](API-Basic-ByRef-de)
+- [ByVal](API-Basic-ByVal-de)
+- [Optional](API-Basic-Optional-de)
+- [ParamArray](API-Basic-ParamArray-de)
 
 ## Integrierte Funktionen
 

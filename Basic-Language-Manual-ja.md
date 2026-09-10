@@ -25,6 +25,11 @@
 - [Include](API-Basic-Include-ja)
 - [Module / End Module](API-Basic-Module-ja)
 - [Public / Private](API-Basic-Visibility-ja)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-ja)
+- [ByRef](API-Basic-ByRef-ja)
+- [ByVal](API-Basic-ByVal-ja)
+- [Optional](API-Basic-Optional-ja)
+- [ParamArray](API-Basic-ParamArray-ja)
 
 ## 組み込み関数
 

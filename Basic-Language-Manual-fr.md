@@ -25,6 +25,11 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [Include](API-Basic-Include-fr)
 - [Module / End Module](API-Basic-Module-fr)
 - [Public / Private](API-Basic-Visibility-fr)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-fr)
+- [ByRef](API-Basic-ByRef-fr)
+- [ByVal](API-Basic-ByVal-fr)
+- [Optional](API-Basic-Optional-fr)
+- [ParamArray](API-Basic-ParamArray-fr)
 
 ## Fonctions intégrées
 

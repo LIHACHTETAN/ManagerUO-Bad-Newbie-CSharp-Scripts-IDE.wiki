@@ -25,6 +25,11 @@
 - [Include](API-Basic-Include-uk)
 - [Module / End Module](API-Basic-Module-uk)
 - [Public / Private](API-Basic-Visibility-uk)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-uk)
+- [ByRef](API-Basic-ByRef-uk)
+- [ByVal](API-Basic-ByVal-uk)
+- [Optional](API-Basic-Optional-uk)
+- [ParamArray](API-Basic-ParamArray-uk)
 
 ## Вбудовані функції
 

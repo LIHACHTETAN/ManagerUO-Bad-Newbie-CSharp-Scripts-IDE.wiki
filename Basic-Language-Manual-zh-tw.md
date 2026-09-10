@@ -25,6 +25,11 @@
 - [Include](API-Basic-Include-zh-tw)
 - [Module / End Module](API-Basic-Module-zh-tw)
 - [Public / Private](API-Basic-Visibility-zh-tw)
+- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters-zh-tw)
+- [ByRef](API-Basic-ByRef-zh-tw)
+- [ByVal](API-Basic-ByVal-zh-tw)
+- [Optional](API-Basic-Optional-zh-tw)
+- [ParamArray](API-Basic-ParamArray-zh-tw)
 
 ## 內建函式
 
