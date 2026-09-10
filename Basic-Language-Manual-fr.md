@@ -20,6 +20,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-fr)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-fr)
 - [Option Explicit](API-Basic-OptionExplicit-fr)
+- [Include](API-Basic-Include-fr)
 
 ## Fonctions intégrées
 

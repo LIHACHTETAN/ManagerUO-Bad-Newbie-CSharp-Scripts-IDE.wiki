@@ -20,6 +20,7 @@
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If)
 - [Option Explicit](API-Basic-OptionExplicit)
+- [Include](API-Basic-Include)
 
 ## Встроенные функции
 

@@ -20,6 +20,7 @@
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-ja)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ja)
 - [Option Explicit](API-Basic-OptionExplicit-ja)
+- [Include](API-Basic-Include-ja)
 
 ## 組み込み関数
 

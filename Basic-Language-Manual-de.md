@@ -20,6 +20,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-de)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
+- [Include](API-Basic-Include-de)
 
 ## Integrierte Funktionen
 

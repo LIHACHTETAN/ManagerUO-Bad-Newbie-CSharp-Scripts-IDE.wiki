@@ -20,6 +20,7 @@
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-zh-tw)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-zh-tw)
 - [Option Explicit](API-Basic-OptionExplicit-zh-tw)
+- [Include](API-Basic-Include-zh-tw)
 
 ## 內建函式
 

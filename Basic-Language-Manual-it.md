@@ -20,6 +20,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-it)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-it)
 - [Option Explicit](API-Basic-OptionExplicit-it)
+- [Include](API-Basic-Include-it)
 
 ## Funzioni integrate
 

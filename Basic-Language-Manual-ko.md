@@ -20,6 +20,7 @@
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-ko)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-ko)
 - [Option Explicit](API-Basic-OptionExplicit-ko)
+- [Include](API-Basic-Include-ko)
 
 ## 내장 함수
 

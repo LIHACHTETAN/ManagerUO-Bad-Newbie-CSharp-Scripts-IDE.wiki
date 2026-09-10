@@ -20,6 +20,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [DIM / REDIM / PRESERVE](API-Basic-Arrays-en)
 - [IF / ELSEIF / ELSE / END IF](API-Basic-If-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
+- [Include](API-Basic-Include-en)
 
 ## Built-in functions
 
