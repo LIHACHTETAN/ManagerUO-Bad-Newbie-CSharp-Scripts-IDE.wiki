@@ -214,8 +214,10 @@ END SUB
 ### Чтение значения
 
 ```vb
-VAR value = 'lasttarget'
-UO.Print(CStr(value))
+SUB Main()
+    VAR value = 'lasttarget'
+    UO.Print(CStr(value))
+END SUB
 ```
 
 ### Использование в процедуре
@@ -225,5 +227,8 @@ SUB ShowValue()
     VAR value = 'lasttarget'
     UO.Print(CStr(value))
 END SUB
-ShowValue()
+
+SUB Main()
+    ShowValue()
+END SUB
 ```

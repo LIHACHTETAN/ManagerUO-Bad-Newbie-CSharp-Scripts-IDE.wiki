@@ -1,6 +1,6 @@
 # ClassicUO Wiki
 
-[API 51.0.1: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
+[API: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
 
 ## Швидкий старт
 
@@ -37,6 +37,12 @@
 - [Повний Runtime API](Runtime-API-Manual)
 - [Алфавітний покажчик API](Runtime-API-Alphabetical-Index)
 - [Аудит Runtime API](Runtime-API-Audit)
+
+## Basic
+
+- [Мова скриптів](Basic-Language-Manual)
+- [Змінні VAR / DIM](API-Basic-Variables-uk)
+- [Option Explicit](API-Basic-OptionExplicit-uk)
 
 ## Розробка та публікація
 

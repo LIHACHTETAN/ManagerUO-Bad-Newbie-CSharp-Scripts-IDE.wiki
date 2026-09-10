@@ -174,8 +174,10 @@ END SUB
 ### Чтение значения
 
 ```vb
-VAR value = 'self'
-UO.Print(CStr(value))
+SUB Main()
+    VAR value = 'self'
+    UO.Print(CStr(value))
+END SUB
 ```
 
 ### Использование в процедуре
@@ -185,5 +187,8 @@ SUB ShowValue()
     VAR value = 'self'
     UO.Print(CStr(value))
 END SUB
-ShowValue()
+
+SUB Main()
+    ShowValue()
+END SUB
 ```

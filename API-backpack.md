@@ -185,8 +185,10 @@ END SUB
 ### Чтение значения
 
 ```vb
-VAR value = 'backpack'
-UO.Print(CStr(value))
+SUB Main()
+    VAR value = 'backpack'
+    UO.Print(CStr(value))
+END SUB
 ```
 
 ### Использование в процедуре
@@ -196,5 +198,8 @@ SUB ShowValue()
     VAR value = 'backpack'
     UO.Print(CStr(value))
 END SUB
-ShowValue()
+
+SUB Main()
+    ShowValue()
+END SUB
 ```
