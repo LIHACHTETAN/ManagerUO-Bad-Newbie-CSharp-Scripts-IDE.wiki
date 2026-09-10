@@ -6,12 +6,16 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 
 ## Construcciones del lenguaje
 
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-es)
 - [SUB Main()](API-Basic-Program-es)
+- [VAR / DIM](API-Basic-Variables-es)
 - [AS](API-Basic-Types-es)
 - [CONST](API-Basic-Constants-es)
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-es)
+- [+, -, *, /, MOD](API-Basic-Arithmetic-es)
+- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-es)
+- [NOT / AND / OR / XOR](API-Basic-Logic-es)
+- [String + / &](API-Basic-Concatenation-es)
 - [Option Explicit](API-Basic-OptionExplicit-es)
-- [VAR / DIM](API-Basic-Variables-es)
 
 ## Funciones integradas
 

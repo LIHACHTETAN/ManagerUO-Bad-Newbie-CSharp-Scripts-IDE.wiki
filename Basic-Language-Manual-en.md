@@ -6,12 +6,16 @@ Reference for the Basic language of this script engine. This section is being ex
 
 ## Language constructs
 
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-en)
 - [SUB Main()](API-Basic-Program-en)
+- [VAR / DIM](API-Basic-Variables-en)
 - [AS](API-Basic-Types-en)
 - [CONST](API-Basic-Constants-en)
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-en)
+- [+, -, *, /, MOD](API-Basic-Arithmetic-en)
+- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-en)
+- [NOT / AND / OR / XOR](API-Basic-Logic-en)
+- [String + / &](API-Basic-Concatenation-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
-- [VAR / DIM](API-Basic-Variables-en)
 
 ## Built-in functions
 

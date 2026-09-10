@@ -6,12 +6,16 @@
 
 ## 言語構文
 
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-ja)
 - [SUB Main()](API-Basic-Program-ja)
+- [VAR / DIM](API-Basic-Variables-ja)
 - [AS](API-Basic-Types-ja)
 - [CONST](API-Basic-Constants-ja)
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-ja)
+- [+, -, *, /, MOD](API-Basic-Arithmetic-ja)
+- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-ja)
+- [NOT / AND / OR / XOR](API-Basic-Logic-ja)
+- [String + / &](API-Basic-Concatenation-ja)
 - [Option Explicit](API-Basic-OptionExplicit-ja)
-- [VAR / DIM](API-Basic-Variables-ja)
 
 ## 組み込み関数
 

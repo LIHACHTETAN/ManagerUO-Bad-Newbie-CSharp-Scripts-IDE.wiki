@@ -6,12 +6,16 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 
 ## Sprachkonstrukte
 
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-de)
 - [SUB Main()](API-Basic-Program-de)
+- [VAR / DIM](API-Basic-Variables-de)
 - [AS](API-Basic-Types-de)
 - [CONST](API-Basic-Constants-de)
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-de)
+- [+, -, *, /, MOD](API-Basic-Arithmetic-de)
+- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-de)
+- [NOT / AND / OR / XOR](API-Basic-Logic-de)
+- [String + / &](API-Basic-Concatenation-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
-- [VAR / DIM](API-Basic-Variables-de)
 
 ## Integrierte Funktionen
 

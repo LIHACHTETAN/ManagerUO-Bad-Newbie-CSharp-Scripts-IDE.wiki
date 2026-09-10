@@ -6,12 +6,16 @@
 
 ## Конструкции языка
 
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals)
 - [SUB Main()](API-Basic-Program)
+- [VAR / DIM](API-Basic-Variables)
 - [AS](API-Basic-Types)
 - [CONST](API-Basic-Constants)
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals)
+- [+, -, *, /, MOD](API-Basic-Arithmetic)
+- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison)
+- [NOT / AND / OR / XOR](API-Basic-Logic)
+- [String + / &](API-Basic-Concatenation)
 - [Option Explicit](API-Basic-OptionExplicit)
-- [VAR / DIM](API-Basic-Variables)
 
 ## Встроенные функции
 

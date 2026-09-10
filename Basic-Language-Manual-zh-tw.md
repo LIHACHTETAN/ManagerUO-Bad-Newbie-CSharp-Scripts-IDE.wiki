@@ -6,12 +6,16 @@
 
 ## 語言結構
 
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-zh-tw)
 - [SUB Main()](API-Basic-Program-zh-tw)
+- [VAR / DIM](API-Basic-Variables-zh-tw)
 - [AS](API-Basic-Types-zh-tw)
 - [CONST](API-Basic-Constants-zh-tw)
+- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals-zh-tw)
+- [+, -, *, /, MOD](API-Basic-Arithmetic-zh-tw)
+- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison-zh-tw)
+- [NOT / AND / OR / XOR](API-Basic-Logic-zh-tw)
+- [String + / &](API-Basic-Concatenation-zh-tw)
 - [Option Explicit](API-Basic-OptionExplicit-zh-tw)
-- [VAR / DIM](API-Basic-Variables-zh-tw)
 
 ## 內建函式
 
