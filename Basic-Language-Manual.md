@@ -46,6 +46,7 @@
 - [Wait Until / Timeout](API-Basic-WaitUntil)
 - [Enum / End Enum](API-Basic-Enum)
 - [Using / End Using](API-Basic-Using)
+- [Named arguments / :=](API-Basic-NamedArguments)
 
 ## Встроенные функции
 

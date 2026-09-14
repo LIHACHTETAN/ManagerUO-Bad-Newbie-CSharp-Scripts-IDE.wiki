@@ -46,6 +46,7 @@
 - [Wait Until / Timeout](API-Basic-WaitUntil-ko)
 - [Enum / End Enum](API-Basic-Enum-ko)
 - [Using / End Using](API-Basic-Using-ko)
+- [Named arguments / :=](API-Basic-NamedArguments-ko)
 
 ## 내장 함수
 

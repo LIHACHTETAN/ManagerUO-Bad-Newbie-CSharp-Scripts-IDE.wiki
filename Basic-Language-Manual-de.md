@@ -46,6 +46,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Wait Until / Timeout](API-Basic-WaitUntil-de)
 - [Enum / End Enum](API-Basic-Enum-de)
 - [Using / End Using](API-Basic-Using-de)
+- [Named arguments / :=](API-Basic-NamedArguments-de)
 
 ## Integrierte Funktionen
 

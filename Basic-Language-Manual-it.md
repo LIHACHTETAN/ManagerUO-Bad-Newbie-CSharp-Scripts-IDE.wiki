@@ -46,6 +46,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [Wait Until / Timeout](API-Basic-WaitUntil-it)
 - [Enum / End Enum](API-Basic-Enum-it)
 - [Using / End Using](API-Basic-Using-it)
+- [Named arguments / :=](API-Basic-NamedArguments-it)
 
 ## Funzioni integrate
 
