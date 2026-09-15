@@ -52,6 +52,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Structure / New / fields](API-Basic-Structure-de)
 - [Declare / Lib / Alias](API-Basic-Declare-de)
 - [Windows.bas](API-Basic-Windows-de)
+- [Class / New / Me / Property](API-Basic-Class-de)
 - [Named arguments / :=](API-Basic-NamedArguments-de)
 - [JSON / Config.bas](API-Basic-Config-de)
 

@@ -52,6 +52,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Structure / New / fields](API-Basic-Structure-en)
 - [Declare / Lib / Alias](API-Basic-Declare-en)
 - [Windows.bas](API-Basic-Windows-en)
+- [Class / New / Me / Property](API-Basic-Class-en)
 - [Named arguments / :=](API-Basic-NamedArguments-en)
 - [JSON / Config.bas](API-Basic-Config-en)
 

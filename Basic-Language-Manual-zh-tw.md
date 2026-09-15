@@ -52,6 +52,7 @@
 - [Structure / New / fields](API-Basic-Structure-zh-tw)
 - [Declare / Lib / Alias](API-Basic-Declare-zh-tw)
 - [Windows.bas](API-Basic-Windows-zh-tw)
+- [Class / New / Me / Property](API-Basic-Class-zh-tw)
 - [Named arguments / :=](API-Basic-NamedArguments-zh-tw)
 - [JSON / Config.bas](API-Basic-Config-zh-tw)
 

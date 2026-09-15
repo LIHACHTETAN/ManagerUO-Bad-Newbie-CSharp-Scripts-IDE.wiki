@@ -52,6 +52,7 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [Structure / New / fields](API-Basic-Structure-it)
 - [Declare / Lib / Alias](API-Basic-Declare-it)
 - [Windows.bas](API-Basic-Windows-it)
+- [Class / New / Me / Property](API-Basic-Class-it)
 - [Named arguments / :=](API-Basic-NamedArguments-it)
 - [JSON / Config.bas](API-Basic-Config-it)
 

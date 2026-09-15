@@ -52,6 +52,7 @@
 - [Structure / New / fields](API-Basic-Structure-ja)
 - [Declare / Lib / Alias](API-Basic-Declare-ja)
 - [Windows.bas](API-Basic-Windows-ja)
+- [Class / New / Me / Property](API-Basic-Class-ja)
 - [Named arguments / :=](API-Basic-NamedArguments-ja)
 - [JSON / Config.bas](API-Basic-Config-ja)
 
