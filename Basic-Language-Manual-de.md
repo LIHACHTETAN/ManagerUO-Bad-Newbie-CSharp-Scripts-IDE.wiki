@@ -47,6 +47,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Enum / End Enum](API-Basic-Enum-de)
 - [Using / End Using](API-Basic-Using-de)
 - [Named arguments / :=](API-Basic-NamedArguments-de)
+- [JSON / Config.bas](API-Basic-Config-de)
 
 ## Integrierte Funktionen
 
@@ -75,8 +76,15 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Hex](API-Hex)
 - [InStr](API-InStr)
 - [InStrRev](API-InStrRev)
-- [Int](API-Int)
+- [Int](API-Int-de)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean-de)
+- [JsonKind](API-JsonKind-de)
+- [JsonLoad](API-JsonLoad-de)
+- [JsonNull](API-JsonNull-de)
+- [JsonParse](API-JsonParse-de)
+- [JsonSave](API-JsonSave-de)
+- [JsonStringify](API-JsonStringify-de)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -100,7 +108,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str)
+- [str](API-str-de)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

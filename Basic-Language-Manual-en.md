@@ -47,6 +47,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Enum / End Enum](API-Basic-Enum-en)
 - [Using / End Using](API-Basic-Using-en)
 - [Named arguments / :=](API-Basic-NamedArguments-en)
+- [JSON / Config.bas](API-Basic-Config-en)
 
 ## Built-in functions
 
@@ -75,8 +76,15 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Hex](API-Hex)
 - [InStr](API-InStr)
 - [InStrRev](API-InStrRev)
-- [Int](API-Int)
+- [Int](API-Int-en)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean-en)
+- [JsonKind](API-JsonKind-en)
+- [JsonLoad](API-JsonLoad-en)
+- [JsonNull](API-JsonNull-en)
+- [JsonParse](API-JsonParse-en)
+- [JsonSave](API-JsonSave-en)
+- [JsonStringify](API-JsonStringify-en)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -100,7 +108,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str)
+- [str](API-str-en)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

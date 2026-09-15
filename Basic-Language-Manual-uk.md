@@ -47,6 +47,7 @@
 - [Enum / End Enum](API-Basic-Enum-uk)
 - [Using / End Using](API-Basic-Using-uk)
 - [Named arguments / :=](API-Basic-NamedArguments-uk)
+- [JSON / Config.bas](API-Basic-Config-uk)
 
 ## Вбудовані функції
 
@@ -75,8 +76,15 @@
 - [Hex](API-Hex)
 - [InStr](API-InStr)
 - [InStrRev](API-InStrRev)
-- [Int](API-Int)
+- [Int](API-Int-uk)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean-uk)
+- [JsonKind](API-JsonKind-uk)
+- [JsonLoad](API-JsonLoad-uk)
+- [JsonNull](API-JsonNull-uk)
+- [JsonParse](API-JsonParse-uk)
+- [JsonSave](API-JsonSave-uk)
+- [JsonStringify](API-JsonStringify-uk)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -100,7 +108,7 @@
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str)
+- [str](API-str-uk)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

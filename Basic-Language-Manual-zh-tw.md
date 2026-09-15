@@ -47,6 +47,7 @@
 - [Enum / End Enum](API-Basic-Enum-zh-tw)
 - [Using / End Using](API-Basic-Using-zh-tw)
 - [Named arguments / :=](API-Basic-NamedArguments-zh-tw)
+- [JSON / Config.bas](API-Basic-Config-zh-tw)
 
 ## 內建函式
 
@@ -75,8 +76,15 @@
 - [Hex](API-Hex)
 - [InStr](API-InStr)
 - [InStrRev](API-InStrRev)
-- [Int](API-Int)
+- [Int](API-Int-zh-tw)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean-zh-tw)
+- [JsonKind](API-JsonKind-zh-tw)
+- [JsonLoad](API-JsonLoad-zh-tw)
+- [JsonNull](API-JsonNull-zh-tw)
+- [JsonParse](API-JsonParse-zh-tw)
+- [JsonSave](API-JsonSave-zh-tw)
+- [JsonStringify](API-JsonStringify-zh-tw)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -100,7 +108,7 @@
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str)
+- [str](API-str-zh-tw)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

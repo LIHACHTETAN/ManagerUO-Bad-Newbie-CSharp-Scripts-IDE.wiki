@@ -47,6 +47,7 @@
 - [Enum / End Enum](API-Basic-Enum)
 - [Using / End Using](API-Basic-Using)
 - [Named arguments / :=](API-Basic-NamedArguments)
+- [JSON / Config.bas](API-Basic-Config)
 
 ## Встроенные функции
 
@@ -77,6 +78,13 @@
 - [InStrRev](API-InStrRev)
 - [Int](API-Int)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean)
+- [JsonKind](API-JsonKind)
+- [JsonLoad](API-JsonLoad)
+- [JsonNull](API-JsonNull)
+- [JsonParse](API-JsonParse)
+- [JsonSave](API-JsonSave)
+- [JsonStringify](API-JsonStringify)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)

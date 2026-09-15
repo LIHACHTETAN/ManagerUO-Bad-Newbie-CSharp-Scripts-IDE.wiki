@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: имён команд — 802, типизированных регистраций — 1292, сочетаний имени с числом аргументов — 1219. Примеры во внешней библиотеке с учётом повторения кода в переводах: 9911. Проверка синтаксиса и прямых вызовов (наличие функции, число аргументов): 36069. Динамические вызовы методов объектов: 988; они, строковые callback и игровые действия на сервере этой проверкой не выполнялись.
+Текущий каталог: имён команд — 809, типизированных регистраций — 1302, сочетаний имени с числом аргументов — 1229. Примеры с учётом переводов: 10175; проверены синтаксис и 37400 прямых вызовов. Динамические вызовы объектов: 1307. Это не проверка всех игровых действий на сервере.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -14,7 +14,7 @@
 
 ## Расширенные карточки
 
-Карточек: 412.
+Карточек: 419.
 
 - [Abs](API-Abs)
 - [ArrayContains](API-ArrayContains)
@@ -43,6 +43,13 @@
 - [InStrRev](API-InStrRev)
 - [Int](API-Int)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean)
+- [JsonKind](API-JsonKind)
+- [JsonLoad](API-JsonLoad)
+- [JsonNull](API-JsonNull)
+- [JsonParse](API-JsonParse)
+- [JsonSave](API-JsonSave)
+- [JsonStringify](API-JsonStringify)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -206,8 +213,8 @@
 - [UO.GetParalysed](API-UO-GetParalysed)
 - [UO.GetParalyzed](API-UO-GetParalyzed)
 - [UO.GetParent](API-UO-GetParent)
-- [UO.GetPathArray](API-UO-GetPathArray)
 - [UO.GetPathArray3D](API-UO-GetPathArray3D)
+- [UO.GetPathArray](API-UO-GetPathArray)
 - [UO.GetPetsCurrent](API-UO-GetPetsCurrent)
 - [UO.GetPetsMax](API-UO-GetPetsMax)
 - [UO.GetPhysicalResist](API-UO-GetPhysicalResist)

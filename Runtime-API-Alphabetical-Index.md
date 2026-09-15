@@ -1,6 +1,6 @@
 # Runtime API — алфавитный указатель
 
-870 символов, 802 имён вызываемых команд.
+877 символов, 809 имён вызываемых команд.
 
 [Оглавление](Runtime-API-Manual) · [Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
 
@@ -61,6 +61,13 @@
 - [Int](API-Int)
 - [Invalid](API-Invalid)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean)
+- [JsonKind](API-JsonKind)
+- [JsonLoad](API-JsonLoad)
+- [JsonNull](API-JsonNull)
+- [JsonParse](API-JsonParse)
+- [JsonSave](API-JsonSave)
+- [JsonStringify](API-JsonStringify)
 - [lastattack](API-lastattack)
 - [lastcorpse](API-lastcorpse)
 - [laststatus](API-laststatus)

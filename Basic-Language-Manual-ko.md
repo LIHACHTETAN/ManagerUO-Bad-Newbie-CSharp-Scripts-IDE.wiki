@@ -47,6 +47,7 @@
 - [Enum / End Enum](API-Basic-Enum-ko)
 - [Using / End Using](API-Basic-Using-ko)
 - [Named arguments / :=](API-Basic-NamedArguments-ko)
+- [JSON / Config.bas](API-Basic-Config-ko)
 
 ## 내장 함수
 
@@ -75,8 +76,15 @@
 - [Hex](API-Hex)
 - [InStr](API-InStr)
 - [InStrRev](API-InStrRev)
-- [Int](API-Int)
+- [Int](API-Int-ko)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean-ko)
+- [JsonKind](API-JsonKind-ko)
+- [JsonLoad](API-JsonLoad-ko)
+- [JsonNull](API-JsonNull-ko)
+- [JsonParse](API-JsonParse-ko)
+- [JsonSave](API-JsonSave-ko)
+- [JsonStringify](API-JsonStringify-ko)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -100,7 +108,7 @@
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str)
+- [str](API-str-ko)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

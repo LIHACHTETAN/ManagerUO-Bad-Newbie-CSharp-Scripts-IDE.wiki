@@ -47,6 +47,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [Enum / End Enum](API-Basic-Enum-fr)
 - [Using / End Using](API-Basic-Using-fr)
 - [Named arguments / :=](API-Basic-NamedArguments-fr)
+- [JSON / Config.bas](API-Basic-Config-fr)
 
 ## Fonctions intégrées
 
@@ -75,8 +76,15 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [Hex](API-Hex)
 - [InStr](API-InStr)
 - [InStrRev](API-InStrRev)
-- [Int](API-Int)
+- [Int](API-Int-fr)
 - [IsNumeric](API-IsNumeric)
+- [JsonBoolean](API-JsonBoolean-fr)
+- [JsonKind](API-JsonKind-fr)
+- [JsonLoad](API-JsonLoad-fr)
+- [JsonNull](API-JsonNull-fr)
+- [JsonParse](API-JsonParse-fr)
+- [JsonSave](API-JsonSave-fr)
+- [JsonStringify](API-JsonStringify-fr)
 - [LCase](API-LCase)
 - [left](API-left)
 - [len](API-len)
@@ -100,7 +108,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str)
+- [str](API-str-fr)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)
