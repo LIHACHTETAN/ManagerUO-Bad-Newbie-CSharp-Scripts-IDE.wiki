@@ -49,6 +49,7 @@
 - [AddressOf / callbacks](API-Basic-Callbacks-ko)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-ko)
 - [CreateTimer / script timers](API-Basic-Timers-ko)
+- [Structure / New / fields](API-Basic-Structure-ko)
 - [Named arguments / :=](API-Basic-NamedArguments-ko)
 - [JSON / Config.bas](API-Basic-Config-ko)
 

@@ -49,6 +49,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [AddressOf / callbacks](API-Basic-Callbacks-de)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-de)
 - [CreateTimer / script timers](API-Basic-Timers-de)
+- [Structure / New / fields](API-Basic-Structure-de)
 - [Named arguments / :=](API-Basic-NamedArguments-de)
 - [JSON / Config.bas](API-Basic-Config-de)
 

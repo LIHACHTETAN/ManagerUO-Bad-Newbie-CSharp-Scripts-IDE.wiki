@@ -49,6 +49,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [AddressOf / callbacks](API-Basic-Callbacks-es)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-es)
 - [CreateTimer / script timers](API-Basic-Timers-es)
+- [Structure / New / fields](API-Basic-Structure-es)
 - [Named arguments / :=](API-Basic-NamedArguments-es)
 - [JSON / Config.bas](API-Basic-Config-es)
 
