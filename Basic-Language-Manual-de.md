@@ -48,6 +48,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Using / End Using](API-Basic-Using-de)
 - [AddressOf / callbacks](API-Basic-Callbacks-de)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-de)
+- [CreateTimer / script timers](API-Basic-Timers-de)
 - [Named arguments / :=](API-Basic-NamedArguments-de)
 - [JSON / Config.bas](API-Basic-Config-de)
 
@@ -66,6 +67,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [CLng](API-CLng)
 - [contains](API-contains)
 - [Cos](API-Cos)
+- [CreateTimer](API-CreateTimer-de)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
 - [Dictionary](API-Dictionary)

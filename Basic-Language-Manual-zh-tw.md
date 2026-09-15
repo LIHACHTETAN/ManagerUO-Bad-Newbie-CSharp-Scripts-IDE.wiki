@@ -48,6 +48,7 @@
 - [Using / End Using](API-Basic-Using-zh-tw)
 - [AddressOf / callbacks](API-Basic-Callbacks-zh-tw)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-zh-tw)
+- [CreateTimer / script timers](API-Basic-Timers-zh-tw)
 - [Named arguments / :=](API-Basic-NamedArguments-zh-tw)
 - [JSON / Config.bas](API-Basic-Config-zh-tw)
 
@@ -66,6 +67,7 @@
 - [CLng](API-CLng)
 - [contains](API-contains)
 - [Cos](API-Cos)
+- [CreateTimer](API-CreateTimer-zh-tw)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
 - [Dictionary](API-Dictionary)

@@ -48,6 +48,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [Using / End Using](API-Basic-Using-fr)
 - [AddressOf / callbacks](API-Basic-Callbacks-fr)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-fr)
+- [CreateTimer / script timers](API-Basic-Timers-fr)
 - [Named arguments / :=](API-Basic-NamedArguments-fr)
 - [JSON / Config.bas](API-Basic-Config-fr)
 
@@ -66,6 +67,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [CLng](API-CLng)
 - [contains](API-contains)
 - [Cos](API-Cos)
+- [CreateTimer](API-CreateTimer-fr)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
 - [Dictionary](API-Dictionary)

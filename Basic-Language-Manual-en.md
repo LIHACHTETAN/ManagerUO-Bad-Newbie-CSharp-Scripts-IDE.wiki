@@ -48,6 +48,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Using / End Using](API-Basic-Using-en)
 - [AddressOf / callbacks](API-Basic-Callbacks-en)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-en)
+- [CreateTimer / script timers](API-Basic-Timers-en)
 - [Named arguments / :=](API-Basic-NamedArguments-en)
 - [JSON / Config.bas](API-Basic-Config-en)
 
@@ -66,6 +67,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [CLng](API-CLng)
 - [contains](API-contains)
 - [Cos](API-Cos)
+- [CreateTimer](API-CreateTimer-en)
 - [CSng](API-CSng)
 - [CStr](API-CStr)
 - [Dictionary](API-Dictionary)
