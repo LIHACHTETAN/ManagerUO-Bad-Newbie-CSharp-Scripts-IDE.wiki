@@ -46,6 +46,7 @@
 - [Wait Until / Timeout](API-Basic-WaitUntil-ja)
 - [Enum / End Enum](API-Basic-Enum-ja)
 - [Using / End Using](API-Basic-Using-ja)
+- [AddressOf / callbacks](API-Basic-Callbacks-ja)
 - [Named arguments / :=](API-Basic-NamedArguments-ja)
 - [JSON / Config.bas](API-Basic-Config-ja)
 

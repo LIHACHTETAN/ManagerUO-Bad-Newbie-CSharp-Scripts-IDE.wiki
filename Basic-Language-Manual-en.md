@@ -46,6 +46,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Wait Until / Timeout](API-Basic-WaitUntil-en)
 - [Enum / End Enum](API-Basic-Enum-en)
 - [Using / End Using](API-Basic-Using-en)
+- [AddressOf / callbacks](API-Basic-Callbacks-en)
 - [Named arguments / :=](API-Basic-NamedArguments-en)
 - [JSON / Config.bas](API-Basic-Config-en)
 
