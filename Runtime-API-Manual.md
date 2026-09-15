@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: имён команд — 809, типизированных регистраций — 1302, сочетаний имени с числом аргументов — 1229. Примеры с учётом переводов: 10175; проверены синтаксис и 37400 прямых вызовов. Динамические вызовы объектов: 1307. Это не проверка всех игровых действий на сервере.
+Текущий каталог: имён команд — 809, типизированных регистраций — 1302, сочетаний имени с числом аргументов — 1229. Примеры с учётом переводов: 10349; проверены синтаксис и 38115 прямых вызовов. Динамические вызовы объектов: 1307. Это не проверка всех игровых действий на сервере.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -14,7 +14,7 @@
 
 ## Расширенные карточки
 
-Карточек: 419.
+Карточек: 425.
 
 - [Abs](API-Abs)
 - [ArrayContains](API-ArrayContains)
@@ -230,6 +230,11 @@
 - [UO.GetResistPhysical](API-UO-GetResistPhysical)
 - [UO.GetResistPoison](API-UO-GetResistPoison)
 - [UO.GetRun](API-UO-GetRun)
+- [UO.GetScriptName](API-UO-GetScriptName)
+- [UO.GetScriptPath](API-UO-GetScriptPath)
+- [UO.GetScriptsCount](API-UO-GetScriptsCount)
+- [UO.GetScriptsList](API-UO-GetScriptsList)
+- [UO.GetScriptState](API-UO-GetScriptState)
 - [UO.GetSerial](API-UO-GetSerial)
 - [UO.GetSex](API-UO-GetSex)
 - [UO.GetSkillCap](API-UO-GetSkillCap)
@@ -404,6 +409,7 @@
 - [UO.SkillLockState](API-UO-SkillLockState)
 - [UO.Stam](API-UO-Stam)
 - [UO.Stamina](API-UO-Stamina)
+- [UO.StartScript](API-UO-StartScript)
 - [UO.Step](API-UO-Step)
 - [UO.StepQ](API-UO-StepQ)
 - [UO.Str](API-UO-Str)
