@@ -47,6 +47,7 @@
 - [Enum / End Enum](API-Basic-Enum)
 - [Using / End Using](API-Basic-Using)
 - [AddressOf / callbacks](API-Basic-Callbacks)
+- [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events)
 - [Named arguments / :=](API-Basic-NamedArguments)
 - [JSON / Config.bas](API-Basic-Config)
 

@@ -47,6 +47,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Enum / End Enum](API-Basic-Enum-de)
 - [Using / End Using](API-Basic-Using-de)
 - [AddressOf / callbacks](API-Basic-Callbacks-de)
+- [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-de)
 - [Named arguments / :=](API-Basic-NamedArguments-de)
 - [JSON / Config.bas](API-Basic-Config-de)
 

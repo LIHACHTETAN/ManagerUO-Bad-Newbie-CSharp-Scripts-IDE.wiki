@@ -47,6 +47,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [Enum / End Enum](API-Basic-Enum-es)
 - [Using / End Using](API-Basic-Using-es)
 - [AddressOf / callbacks](API-Basic-Callbacks-es)
+- [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-es)
 - [Named arguments / :=](API-Basic-NamedArguments-es)
 - [JSON / Config.bas](API-Basic-Config-es)
 

@@ -47,6 +47,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Enum / End Enum](API-Basic-Enum-en)
 - [Using / End Using](API-Basic-Using-en)
 - [AddressOf / callbacks](API-Basic-Callbacks-en)
+- [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-en)
 - [Named arguments / :=](API-Basic-NamedArguments-en)
 - [JSON / Config.bas](API-Basic-Config-en)
 
