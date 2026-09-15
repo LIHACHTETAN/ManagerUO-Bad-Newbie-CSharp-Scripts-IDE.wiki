@@ -50,6 +50,8 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-es)
 - [CreateTimer / script timers](API-Basic-Timers-es)
 - [Structure / New / fields](API-Basic-Structure-es)
+- [Declare / Lib / Alias](API-Basic-Declare-es)
+- [Windows.bas](API-Basic-Windows-es)
 - [Named arguments / :=](API-Basic-NamedArguments-es)
 - [JSON / Config.bas](API-Basic-Config-es)
 

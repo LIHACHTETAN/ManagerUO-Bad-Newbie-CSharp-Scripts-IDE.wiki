@@ -50,6 +50,8 @@
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events)
 - [CreateTimer / script timers](API-Basic-Timers)
 - [Structure / New / fields](API-Basic-Structure)
+- [Declare / Lib / Alias](API-Basic-Declare)
+- [Windows.bas](API-Basic-Windows)
 - [Named arguments / :=](API-Basic-NamedArguments)
 - [JSON / Config.bas](API-Basic-Config)
 

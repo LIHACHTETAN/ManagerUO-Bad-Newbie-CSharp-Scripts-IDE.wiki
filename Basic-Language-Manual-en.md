@@ -50,6 +50,8 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-en)
 - [CreateTimer / script timers](API-Basic-Timers-en)
 - [Structure / New / fields](API-Basic-Structure-en)
+- [Declare / Lib / Alias](API-Basic-Declare-en)
+- [Windows.bas](API-Basic-Windows-en)
 - [Named arguments / :=](API-Basic-NamedArguments-en)
 - [JSON / Config.bas](API-Basic-Config-en)
 

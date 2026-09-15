@@ -50,6 +50,8 @@ Riferimento del linguaggio Basic di questo motore di script. La sezione si ampli
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-it)
 - [CreateTimer / script timers](API-Basic-Timers-it)
 - [Structure / New / fields](API-Basic-Structure-it)
+- [Declare / Lib / Alias](API-Basic-Declare-it)
+- [Windows.bas](API-Basic-Windows-it)
 - [Named arguments / :=](API-Basic-NamedArguments-it)
 - [JSON / Config.bas](API-Basic-Config-it)
 

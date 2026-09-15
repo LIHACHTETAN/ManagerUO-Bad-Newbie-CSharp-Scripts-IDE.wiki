@@ -50,6 +50,8 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-de)
 - [CreateTimer / script timers](API-Basic-Timers-de)
 - [Structure / New / fields](API-Basic-Structure-de)
+- [Declare / Lib / Alias](API-Basic-Declare-de)
+- [Windows.bas](API-Basic-Windows-de)
 - [Named arguments / :=](API-Basic-NamedArguments-de)
 - [JSON / Config.bas](API-Basic-Config-de)
 
