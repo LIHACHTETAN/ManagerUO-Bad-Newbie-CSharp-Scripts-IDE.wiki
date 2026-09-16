@@ -48,6 +48,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Using / End Using](API-Basic-Using-en)
 - [AddressOf / callbacks](API-Basic-Callbacks-en)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-en)
+- [AddHandler UO.JournalEntry / client events](API-Basic-GameEvents-en)
 - [CreateTimer / script timers](API-Basic-Timers-en)
 - [Structure / New / fields](API-Basic-Structure-en)
 - [Declare / Lib / Alias](API-Basic-Declare-en)

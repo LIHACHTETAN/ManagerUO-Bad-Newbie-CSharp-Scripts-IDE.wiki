@@ -48,6 +48,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [Using / End Using](API-Basic-Using-es)
 - [AddressOf / callbacks](API-Basic-Callbacks-es)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-es)
+- [AddHandler UO.JournalEntry / client events](API-Basic-GameEvents-es)
 - [CreateTimer / script timers](API-Basic-Timers-es)
 - [Structure / New / fields](API-Basic-Structure-es)
 - [Declare / Lib / Alias](API-Basic-Declare-es)

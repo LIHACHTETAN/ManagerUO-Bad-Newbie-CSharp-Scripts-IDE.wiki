@@ -48,6 +48,7 @@
 - [Using / End Using](API-Basic-Using-ja)
 - [AddressOf / callbacks](API-Basic-Callbacks-ja)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-ja)
+- [AddHandler UO.JournalEntry / client events](API-Basic-GameEvents-ja)
 - [CreateTimer / script timers](API-Basic-Timers-ja)
 - [Structure / New / fields](API-Basic-Structure-ja)
 - [Declare / Lib / Alias](API-Basic-Declare-ja)

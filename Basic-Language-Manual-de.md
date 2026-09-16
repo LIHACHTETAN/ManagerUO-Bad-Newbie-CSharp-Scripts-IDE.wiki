@@ -48,6 +48,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Using / End Using](API-Basic-Using-de)
 - [AddressOf / callbacks](API-Basic-Callbacks-de)
 - [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events-de)
+- [AddHandler UO.JournalEntry / client events](API-Basic-GameEvents-de)
 - [CreateTimer / script timers](API-Basic-Timers-de)
 - [Structure / New / fields](API-Basic-Structure-de)
 - [Declare / Lib / Alias](API-Basic-Declare-de)
