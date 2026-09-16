@@ -1,6 +1,6 @@
 # Runtime API — алфавитный указатель
 
-878 символов, 810 имён вызываемых команд.
+879 символов, 811 имён вызываемых команд.
 
 [Оглавление](Runtime-API-Manual) · [Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
 
@@ -36,6 +36,7 @@
 - [CSng](API-CSng)
 - [CStr](API-CStr)
 - [dead](API-Dead)
+- [Delay](API-Delay)
 - [Dictionary](API-Dictionary)
 - [Ear](API-Ear)
 - [Earrings](API-Earrings)
