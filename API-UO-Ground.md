@@ -1,66 +1,220 @@
 # UO.Ground
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает специальное значение, обозначающее землю как цель или место назначения в методах работы с предметами и поиска.
+Возвращает специальное обозначение земли для параметра контейнера поиска или места назначения переноса.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.Ground() -> Any
+UO.Ground() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха; проверяйте результат поиска или переноса, которому передали это значение.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Параметров нет. Сам вызов Ground() ничего не ищет, не перемещает, не открывает target, не отправляет пакеты и не меняет результаты предыдущего поиска. До входа в игру тоже возвращает 0.
+- Передавайте в позицию container/destination команд FindType, FindList, Count, FindTypeEx, FindTypesArrayEx, CountEx или MoveItem. Поиск видит загруженные объекты мира, но не загружает далёкие клетки. Для переноса на землю X/Y/Z — координаты мира, не пиксели окна контейнера.
+- FindType(type, color) по-прежнему ищет в инвентаре: второй параметр — цвет. Для земли пишите FindType(type, color, UO.Ground()). В старых компактных FindType/MoveItem число -1 обозначает инвентарь; в совместимых FindTypeEx/FindTypesArrayEx/CountEx -1 также допускается как земля. Используйте UO.Ground() или явное имя ground, не переносите числовые обозначения между разными командами без проверки.
+- Первоисточник: [Stealth Ground](https://stealth.od.ua/api/Ground/). Различия обозначений между командами и примеры выше описывают этот клиент.
+
+### Внутренние функции: от вызова до результата
+
+Ниже реальные внутренние этапы. FindGroundTypes — полностью описанная функция скрипта, а не дополнительная встроенная команда.
+
+#### 1. ExecuteStealthCompatibility
+
+Ветка runtime без аргументов возвращает Integer 0 без обращения к игровому bridge.
+
+Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха; проверяйте результат поиска или переноса, которому передали это значение.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+
+#### 2. ConvertContainer
+
+Компактный поиск переводит явный 0 во внутреннее обозначение земли, сохраняя -1 для инвентаря по умолчанию. Совместимый поиск принимает 0 и исторический -1 для земли; имена контейнеров разрешаются отдельно.
+
+FindType(type, color) по-прежнему ищет в инвентаре: второй параметр — цвет. Для земли пишите FindType(type, color, UO.Ground()). В старых компактных FindType/MoveItem число -1 обозначает инвентарь; в совместимых FindTypeEx/FindTypesArrayEx/CountEx -1 также допускается как земля. Используйте UO.Ground() или явное имя ground, не переносите числовые обозначения между разными командами без проверки.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertContainer`.
+
+#### 3. ConvertStealthSearchContainer
+
+Компактный поиск переводит явный 0 во внутреннее обозначение земли, сохраняя -1 для инвентаря по умолчанию. Совместимый поиск принимает 0 и исторический -1 для земли; имена контейнеров разрешаются отдельно.
+
+FindType(type, color) по-прежнему ищет в инвентаре: второй параметр — цвет. Для земли пишите FindType(type, color, UO.Ground()). В старых компактных FindType/MoveItem число -1 обозначает инвентарь; в совместимых FindTypeEx/FindTypesArrayEx/CountEx -1 также допускается как земля. Используйте UO.Ground() или явное имя ground, не переносите числовые обозначения между разными командами без проверки.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertStealthSearchContainer`.
+
+#### 4. ResolveTransferDestination
+
+Обработчик назначения сохраняет явную землю как 0. Bridge клиента использует мировые координаты; в пакете выбрасывания поле контейнера записывается как 0xFFFFFFFF. Значение API и поле пакета имеют разное представление.
+
+Замените 0x40001001 на serial доступного предмета. IsObjectExists сначала проверяет загруженный объект. MoveItem(item, amount, destination, X, Y, Z): amount=0 — вся стопка, Ground() — земля, GetX/GetY/GetZ — мировая клетка персонажа. result равен 1, если клиент принял запрос переноса, иначе 0. Это результат MoveItem, а не Ground(), и не подтверждение доставки от сервера.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ResolveTransferDestination`.
+
+#### 5. MoveItem
+
+Обработчик назначения сохраняет явную землю как 0. Bridge клиента использует мировые координаты; в пакете выбрасывания поле контейнера записывается как 0xFFFFFFFF. Значение API и поле пакета имеют разное представление.
+
+Замените 0x40001001 на serial доступного предмета. IsObjectExists сначала проверяет загруженный объект. MoveItem(item, amount, destination, X, Y, Z): amount=0 — вся стопка, Ground() — земля, GetX/GetY/GetZ — мировая клетка персонажа. result равен 1, если клиент принял запрос переноса, иначе 0. Это результат MoveItem, а не Ground(), и не подтверждение доставки от сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `MoveItem`.
+
+Параметров нет. Сам вызов Ground() ничего не ищет, не перемещает, не открывает target, не отправляет пакеты и не меняет результаты предыдущего поиска. До входа в игру тоже возвращает 0.
+
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Прочитать обозначение земли
 
 ```vb
-VAR result = UO.Ground()
-UO.Print(CStr(result))
-```
+# Прочитать обозначение земли
+#
+# Возвращает специальное обозначение земли для параметра контейнера поиска или места назначения
+# переноса.
+#
+# Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не
+# ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха;
+# проверяйте результат поиска или переноса, которому передали это значение.
 
-### 2. Явные аргументы и сохранение результата
+SUB Main()
+    # destination получает Integer 0, Print выводит это число. Сам вызов ничего не выбрасывает.
 
-```vb
-VAR result = UO.Ground()
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR result = UO.Ground()
-    UO.Print(CStr(result))
+    VAR destination = UO.Ground()
+    UO.Print(CStr(destination))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- destination получает Integer 0, Print выводит это число. Сам вызов ничего не выбрасывает.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Найти стопку золота на земле
 
-```csharp
-return new InjectionValue(0);
+```vb
+# Найти стопку золота на земле
+#
+# Возвращает специальное обозначение земли для параметра контейнера поиска или места назначения
+# переноса.
+#
+# Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не
+# ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха;
+# проверяйте результат поиска или переноса, которому передали это значение.
+
+SUB Main()
+    # 0x0EED — графика золота; второй -1 означает любой hue. Ground() задаёт поиск в мире, FALSE
+    # отключает рекурсию контейнеров. FindTypeEx возвращает один serial или 0 при отсутствии
+    # результата. <> 0 проверяет этот serial. Используются текущие FindDistance/FindVertical и
+    # список Ignore.
+
+    VAR id = UO.FindTypeEx(0x0EED, -1, UO.Ground(), FALSE)
+    IF id <> 0 THEN
+        UO.Print(HEX(id))
+    ELSE
+        UO.Print('0')
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- 0x0EED — графика золота; второй -1 означает любой hue. Ground() задаёт поиск в мире, FALSE отключает рекурсию контейнеров. FindTypeEx возвращает один serial или 0 при отсутствии результата. <> 0 проверяет этот serial. Используются текущие FindDistance/FindVertical и список Ignore.
+
+### Полная функция для поиска двух график на земле
+
+```vb
+# Полная функция для поиска двух график на земле
+#
+# Возвращает специальное обозначение земли для параметра контейнера поиска или места назначения
+# переноса.
+#
+# Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не
+# ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха;
+# проверяйте результат поиска или переноса, которому передали это значение.
+
+SUB Main()
+    # FindGroundTypes(firstType, secondType, radius, height) ищет золото 0x0EED и чёрный жемчуг
+    # 0x0F7A с radius=5 и height=10. DIM types[1] создаёт две ячейки; colors[0] и containers[0] — по
+    # одной. Целая стопка считается одним результатом; типы/цвета — альтернативы, пересекающиеся
+    # контейнеры не дублируют ID. Функция возвращает сохранённый массив serial; Finally
+    # восстанавливает оба предела. Main выводит каждый ID. Код функции приведён полностью.
+
+    VAR ids = FindGroundTypes(0x0EED, 0x0F7A, 5, 10)
+    FOR EACH id IN ids
+        UO.Print(HEX(id))
+    NEXT
+END SUB
+
+FUNCTION FindGroundTypes(firstType, secondType, radius, height)
+    VAR oldDistance = UO.FindDistance()
+    VAR oldVertical = UO.FindVertical()
+    DIM types[1]
+    types[0] = firstType
+    types[1] = secondType
+    DIM colors[0]
+    colors[0] = -1
+    DIM containers[0]
+    containers[0] = UO.Ground()
+    TRY
+        UO.FindDistance(radius)
+        UO.FindVertical(height)
+        UO.FindTypesArrayEx(types, colors, containers, FALSE)
+        RETURN UO.GetFoundItems()
+    FINALLY
+        UO.FindDistance(oldDistance)
+        UO.FindVertical(oldVertical)
+    END TRY
+END FUNCTION
+```
+
+**Разбор параметров и выполнения:**
+
+- FindGroundTypes(firstType, secondType, radius, height) ищет золото 0x0EED и чёрный жемчуг 0x0F7A с radius=5 и height=10. DIM types[1] создаёт две ячейки; colors[0] и containers[0] — по одной. Целая стопка считается одним результатом; типы/цвета — альтернативы, пересекающиеся контейнеры не дублируют ID. Функция возвращает сохранённый массив serial; Finally восстанавливает оба предела. Main выводит каждый ID. Код функции приведён полностью.
+
+### Перенести известный предмет на клетку персонажа
+
+```vb
+# Перенести известный предмет на клетку персонажа
+#
+# Возвращает специальное обозначение земли для параметра контейнера поиска или места назначения
+# переноса.
+#
+# Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не
+# ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха;
+# проверяйте результат поиска или переноса, которому передали это значение.
+
+SUB Main()
+    # Замените 0x40001001 на serial доступного предмета. IsObjectExists сначала проверяет
+    # загруженный объект. MoveItem(item, amount, destination, X, Y, Z): amount=0 — вся стопка,
+    # Ground() — земля, GetX/GetY/GetZ — мировая клетка персонажа. result равен 1, если клиент
+    # принял запрос переноса, иначе 0. Это результат MoveItem, а не Ground(), и не подтверждение
+    # доставки от сервера.
+
+    VAR item = 0x40001001
+    IF UO.IsObjectExists(item) THEN
+        VAR result = UO.MoveItem(item, 0, UO.Ground(), UO.GetX('self'), UO.GetY('self'), UO.GetZ('self'))
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Замените 0x40001001 на serial доступного предмета. IsObjectExists сначала проверяет загруженный объект. MoveItem(item, amount, destination, X, Y, Z): amount=0 — вся стопка, Ground() — земля, GetX/GetY/GetZ — мировая клетка персонажа. result равен 1, если клиент принял запрос переноса, иначе 0. Это результат MoveItem, а не Ground(), и не подтверждение доставки от сервера.
+
+---
+
+[en](API-UO-Ground-en) · [ru](API-UO-Ground) · [uk](API-UO-Ground-uk) · [fr](API-UO-Ground-fr) · [de](API-UO-Ground-de) · [it](API-UO-Ground-it) · [es](API-UO-Ground-es) · [zh-tw](API-UO-Ground-zh-tw) · [ja](API-UO-Ground-ja) · [ko](API-UO-Ground-ko)
+
+[Basic](Basic-Language-Manual)
