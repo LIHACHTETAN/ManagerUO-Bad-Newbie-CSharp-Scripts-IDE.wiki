@@ -1,68 +1,149 @@
 # UO.GetTradeOpponent
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Торговля и продавцы](Runtime-API-35-Trade-and-Vendors)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает серийный номер (ID) оппонента в указанном окне безопасного обмена.
+Возвращает числовой serial персонажа-партнёра.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetTradeOpponent(TradeNum:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `TradeNum` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `TradeNum` — Целое число: текущий номер окна от 1 до TradeCount(). 0 и отрицательные значения недопустимы. Это не serial.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer: serial персонажа из LocalSerial окна; 0 при отсутствии окна. Не контейнер и не Boolean; проверяйте <> 0.
+
+## Поведение
+
+- GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade нумеруют окна с 1; TradeContainer/TradeOpponent/TradeName и все формы TradeCheck — с 0. Это явная совместимость данного клиента: внешние справочники разных движков используют разные начала отсчёта.
+- Чтение выполняется на игровом потоке по живым окнам текущего мира. Закрытые окна не считаются. Вызовы чтения не отправляют пакетов и не ждут ответа. Порядок UI может меняться при открытии, закрытии и переносе окна наверх; номер не является постоянным идентификатором.
+- ConfirmTrade и запись своего TradeCheck отправляют пакет только при изменении согласия. Чужое согласие задаёт сервер. CancelTrade отправляет отмену один раз. 1/TRUE — локальное состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что состав предметов не изменился.
+
+### Внутренние функции: от вызова до результата
+
+Ниже — путь вызова в C#. После него приведены исполняемые Basic-примеры; это не попытка заново реализовать сетевой протокол в скрипте.
+
+#### 1. ExecuteStealthCompatibility
+
+Регистрация выбирает форму по числу аргументов; числа преобразуются через NumberConversions. Для TradeCheck с двумя аргументами стороны 1/2 проверяются и переводятся в 0/1 bridge. Legacy-serial форматируется через ToHex.
+
+Integer: serial персонажа из LocalSerial окна; 0 при отсутствии окна. Не контейнер и не Boolean; проверяйте <> 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+
+#### 2. GetTradeOpponent
+
+Invoke передаёт чтение/изменение на игровой поток с отменой скрипта; метод читает ID1/ID2, LocalSerial, OpponentName или флажки выбранного TradingGump.
+
+Возвращает числовой serial персонажа-партнёра.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetTradeOpponent`.
+
+#### 3. FindNumberedTrade
+
+FindNumberedTrade проверяет number>0 до вычитания 1; FindTrade отклоняет отрицательный индекс и перечисляет только незакрытые TradingGump текущего World.
+
+GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade нумеруют окна с 1; TradeContainer/TradeOpponent/TradeName и все формы TradeCheck — с 0. Это явная совместимость данного клиента: внешние справочники разных движков используют разные начала отсчёта.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindNumberedTrade`.
+
+Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
+
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Прямой вызов
+### Прямое чтение или действие
 
 ```vb
-VAR result = UO.GetTradeOpponent(1)
-UO.Print(CStr(result))
-```
+# Прямое чтение или действие
+#
+# Возвращает числовой serial персонажа-партнёра.
+#
+# Integer: serial персонажа из LocalSerial окна; 0 при отсутствии окна. Не контейнер и не
+# Boolean; проверяйте <> 0.
 
-### 2. Явные аргументы и сохранение результата
+SUB Main()
+    # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер
+    # (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
 
-```vb
-VAR arg1 = 1 # TradeNum
-VAR result = UO.GetTradeOpponent(arg1)
-UO.Print(CStr(result))
-```
-
-### 3. Получение результата внутри процедуры
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # TradeNum
-    VAR result = UO.GetTradeOpponent(arg1)
-    UO.Print(CStr(result))
+    VAR value = UO.GetTradeOpponent(1)
+    UO.Print(HEX(value))
 END SUB
-ReadResult()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Другой сценарий и параметры
 
-```csharp
-return new InjectionValue(bridge.GetTradeOpponent(Arg(0)));
+```vb
+# Другой сценарий и параметры
+#
+# Возвращает числовой serial персонажа-партнёра.
+#
+# Integer: serial персонажа из LocalSerial окна; 0 при отсутствии окна. Не контейнер и не
+# Boolean; проверяйте <> 0.
+
+SUB Main()
+    # total — снимок числа окон; index — текущий индекс/номер. Пример перебора ничего не
+    # подтверждает. В GetTradeContainer два вызова читают свой контейнер (1) и чужой (2) первого
+    # окна (1).
+
+    VAR total = UO.TradeCount()
+    FOR VAR index = 1 TO total - 0
+        VAR value = UO.GetTradeOpponent(index)
+        UO.Print(CStr(index) + ": " + HEX(value))
+    NEXT
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- total — снимок числа окон; index — текущий индекс/номер. Пример перебора ничего не подтверждает. В GetTradeContainer два вызова читают свой контейнер (1) и чужой (2) первого окна (1).
+
+### Полный помощник со всеми функциями
+
+```vb
+# Полный помощник со всеми функциями
+#
+# Возвращает числовой serial персонажа-партнёра.
+#
+# Integer: serial персонажа из LocalSerial окна; 0 при отсутствии окна. Не контейнер и не
+# Boolean; проверяйте <> 0.
+
+SUB Main()
+    # Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают
+    # риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия
+    # expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
+
+    VAR value = ReadTradeValue(1)
+    UO.Print(HEX(value))
+END SUB
+
+FUNCTION ReadTradeValue(index)
+    VAR total = UO.TradeCount()
+    IF index < 1 OR index >= total + 1 THEN
+        RETURN 0
+    END IF
+    RETURN UO.GetTradeOpponent(index)
+END FUNCTION
+```
+
+**Разбор параметров и выполнения:**
+
+- Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
+
+---
+
+[en](API-UO-GetTradeOpponent-en) · [ru](API-UO-GetTradeOpponent) · [uk](API-UO-GetTradeOpponent-uk) · [fr](API-UO-GetTradeOpponent-fr) · [de](API-UO-GetTradeOpponent-de) · [it](API-UO-GetTradeOpponent-it) · [es](API-UO-GetTradeOpponent-es) · [zh-tw](API-UO-GetTradeOpponent-zh-tw) · [ja](API-UO-GetTradeOpponent-ja) · [ko](API-UO-GetTradeOpponent-ko)
+
+[Basic](Basic-Language-Manual)

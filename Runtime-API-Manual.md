@@ -4,7 +4,7 @@
 
 [Все команды по алфавиту](Runtime-API-Alphabetical-Index) · [Практические правила и сценарии](Runtime-API-Usage) · [Аудит](Runtime-API-Audit) · [Внешняя папка API Manual](API-Manual-and-Inspector)
 
-Текущий каталог: имён команд — 811, типизированных регистраций — 1305, сочетаний имени с числом аргументов — 1232. Примеры с учётом переводов: 10951; проверены синтаксис и 41397 прямых вызовов. Динамические вызовы объектов: 1978; вызовы через переменные функций: 44. Динамические цели не считаются статически проверенными командами; примеры Basic дополнительно выполняются тестами. Это не проверка всех игровых действий на сервере.
+Текущий каталог: имён команд — 811, типизированных регистраций — 1305, сочетаний имени с числом аргументов — 1232. Примеры с учётом переводов: 11266; проверены синтаксис и 42849 прямых вызовов. Динамические вызовы объектов: 1978; вызовы через переменные функций: 44. Динамические цели не считаются статически проверенными командами; примеры Basic дополнительно выполняются тестами. Это не проверка всех игровых действий на сервере.
 
 Полная сверка возвращаемых значений с официальными интернет-источниками и реализацией продолжается. Для адаптированных и собственных команд справочник описывает поведение этого проекта. Отсутствующий внешний источник не означает, что поведение стороннего клиента можно приписать нашей команде. Переводы и часть подробных карточек ещё дорабатываются.
 
@@ -14,7 +14,7 @@
 
 ## Расширенные карточки
 
-Карточек: 435.
+Карточек: 445.
 
 - [Abs](API-Abs)
 - [ArrayContains](API-ArrayContains)
@@ -88,6 +88,7 @@
 - [UO.Backpack](API-UO-Backpack)
 - [UO.CalcDir](API-UO-CalcDir)
 - [UO.CancelTarget](API-UO-CancelTarget)
+- [UO.CancelTrade](API-UO-CancelTrade)
 - [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
 - [UO.CanChangeName](API-UO-CanChangeName)
 - [UO.CharacterTitle](API-UO-CharacterTitle)
@@ -103,6 +104,7 @@
 - [UO.ClientTargetResponsePresent](API-UO-ClientTargetResponsePresent)
 - [UO.CloseSimpleGump](API-UO-CloseSimpleGump)
 - [UO.ColdResist](API-UO-ColdResist)
+- [UO.ConfirmTrade](API-UO-ConfirmTrade)
 - [UO.Connected](API-UO-Connected)
 - [UO.ContainerOf](API-UO-ContainerOf)
 - [UO.Count](API-UO-Count)
@@ -268,6 +270,9 @@
 - [UO.GetTitle](API-UO-GetTitle)
 - [UO.GetTooltip](API-UO-GetTooltip)
 - [UO.GetTooltipRec](API-UO-GetTooltipRec)
+- [UO.GetTradeContainer](API-UO-GetTradeContainer)
+- [UO.GetTradeOpponent](API-UO-GetTradeOpponent)
+- [UO.GetTradeOpponentName](API-UO-GetTradeOpponentName)
 - [UO.GetType](API-UO-GetType)
 - [UO.GetWeight](API-UO-GetWeight)
 - [UO.GetWord](API-UO-GetWord)
@@ -433,6 +438,11 @@
 - [UO.Terminate](API-UO-Terminate)
 - [UO.TerminateAll](API-UO-TerminateAll)
 - [UO.TicksTarget](API-UO-TicksTarget)
+- [UO.TradeCheck](API-UO-TradeCheck)
+- [UO.TradeContainer](API-UO-TradeContainer)
+- [UO.TradeCount](API-UO-TradeCount)
+- [UO.TradeName](API-UO-TradeName)
+- [UO.TradeOpponent](API-UO-TradeOpponent)
 - [UO.WaitForClientTargetResponse](API-UO-WaitForClientTargetResponse)
 - [UO.WaitForTarget](API-UO-WaitForTarget)
 - [UO.WaitGump](API-UO-WaitGump)
