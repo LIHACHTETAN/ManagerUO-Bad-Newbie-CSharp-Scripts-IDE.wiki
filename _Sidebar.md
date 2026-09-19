@@ -1,4 +1,4 @@
-# ClassicUO
+# Bad Newbie & Basic IDE
 
 [Home](Home) · [A–Z API](Runtime-API-Alphabetical-Index) · [Languages](Languages)
 
