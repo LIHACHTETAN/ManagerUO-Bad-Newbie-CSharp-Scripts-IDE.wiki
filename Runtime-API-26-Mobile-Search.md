@@ -16,6 +16,6 @@
 <a id="api-uo-findmobile"></a>
 ### [UO.FindMobile](API-UO-FindMobile)
 
-[Search](UO-Topic-search)
+Находит одного ближайшего загруженного персонажа/существо по совместным строковым фильтрам. Самого игрока исключает.
 
 Searches loaded ClassicUO mobiles with progressively narrower state/range/vertical/direction/kind filters. The zero-argument form is equivalent to all filters set to 'all'. Returns the selected mobile serial or 0 when no mobile matches.

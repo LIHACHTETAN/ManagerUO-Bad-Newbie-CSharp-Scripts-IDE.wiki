@@ -1,12 +1,12 @@
 # UO.FindMobile
 
-**ClassicUO / Basic IDE**
+[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Constants & Special Values](Constants-and-Special-Values)
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
+<!-- yoko-manual: 1 -->
 
-Searches loaded ClassicUO mobiles with progressively narrower state/range/vertical/direction/kind filters. The zero-argument form is equivalent to all filters set to 'all'. Returns the selected mobile serial or 0 when no mobile matches.
+Находит одного ближайшего загруженного персонажа/существо по совместным строковым фильтрам. Самого игрока исключает.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.FindMobile() -> Integer
@@ -17,146 +17,165 @@ UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionOrK
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionFilter:Any, kindFilter:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `stateFilter` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `rangeFilter` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `verticalFilter` | Vertical filter: 'all', 'above', 'below', or a numeric Z/tolerance value accepted by the runtime parser. |
-| `directionOrKind` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `directionFilter` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `kindFilter` | Mobile kind filter: 'all', 'human', 'npc', or 'mob'/'monster' according to the loaded ClassicUO mobile classification. |
+- `stateFilter` — Обычно all / alive / dead; необязателен. Все аргументы в реализации являются строками фильтров, поэтому допустимо объединить несколько слов в одном аргументе.
+- `rangeFilter` — Обычно all / near (0..4) / medium (5..9) / far (от 10 до общего радиуса). Числовой радиус в этой позиции не принимается; общий предел меняется через UO.FindDistance(value).
+- `verticalFilter` — all / above / below. above: candidate.Z > self.Z, below: candidate.Z < self.Z. Это не этаж и не числовой допуск Z.
+- `directionOrKind` — Четвёртая позиция формы с четырьмя аргументами: all, north/south/east/west или human/npc/mob. Может быть составной строкой.
+- `directionFilter` — Четвёртая позиция формы с пятью аргументами: all или сравнение X/Y north/south/east/west. Это расположение относительно self, а не направление взгляда.
+- `kindFilter` — Пятая позиция: all / human / npc / mob. human определяется списком graphic тела; npc — IsNpc и human; mob — IsNpc и НЕ human. Слово monster не принимается.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer: serial одного mobile, либо 0, если совпадений нет. Это не количество, не массив, не type и не Boolean. Проверка found <> 0 означает наличие результата; сравнение found = TRUE сравнивало бы ID с 1 и здесь неверно.
 
-`stateFilter` — Mobile life-state filter: 'all', 'alive', or 'dead'.
-- `rangeFilter` — Range filter: 'all', 'near', 'medium', 'far', or a non-negative numeric tile radius.
-- `verticalFilter` — Vertical filter: 'all', 'above', 'below', or a numeric Z/tolerance value accepted by the runtime parser.
-- `directionOrKind` — Direction filter: 'all', 'north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest', or numeric direction 0..7. In the 4-argument form the slot can alternatively hold a kind filter.
-- `directionFilter` — Direction filter: 'all', 'north', 'northeast', 'east', 'southeast', 'south', 'southwest', 'west', 'northwest', or numeric direction 0..7. In the 4-argument form the slot can alternatively hold a kind filter.
-- `kindFilter` — Mobile kind filter: 'all', 'human', 'npc', or 'mob'/'monster' according to the loaded ClassicUO mobile classification.
+## Поведение
 
-## Пропущенные аргументы
+- Применяется в UO.FindMobile: от 0 до 5 аргументов. Пропущенные хвостовые аргументы равны all. Каждый аргумент может содержать одно слово или несколько слов, разделённых пробелом, табуляцией, запятой, точкой с запятой, | или +. Все условия объединяются через AND; символ | здесь не означает OR.
+- Поиск просматривает только загруженные mobiles, исключает self и ограничивает расстояние величиной max(1, UO.FindDistance()). Расстояние измеряется по правилу max(abs(dx), abs(dy)); диагональная клетка считается одной. Для движущихся объектов дистанция может учитывать очередь шагов, а сравнения X/Y/Z читают текущие координаты.
+- Из подходящих выбирается ближайший; при равной дистанции — меньший serial. Возвращается Integer serial или 0, а не true/false, количество или массив.
+- UO.FindMobile не меняет FindItem/FindCount/GetFoundItems, не применяет Ignore и UO.FindVertical, не проверяет видимость, проходимость или линию обзора. Он не выполняет перемещение, выбор target либо загрузку удалённых объектов.
+- Числовые радиусы/Z/направления, слова monster, northeast, northwest, southeast, southwest не являются фильтрами. Неизвестное слово вызывает ошибку при проверке кандидата; если кандидатов нет, этот участок может не выполниться. Для диагональной области объединяйте north east и т. п.; для числовой проверки используйте свойства найденных объектов или UO.GetMobiles().
 
-The zero-argument form uses state/range/vertical/direction/kind='all'. Shorter overloads leave omitted trailing filters at 'all'.
+### Как это выполняется внутри
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. AddFilterValue
+
+Регистрирует чтение bare-имени без скобок.
+
+Возвращает String с написанием имени в нижнем регистре. Это строка-селектор, а не запускаемая процедура.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `AddFilterValue`.
+
+#### 2. FindMobile
+
+Дополняет отсутствующие аргументы значением all; получает список mobiles, координаты self и FindDistance.
+
+Исключает self и кандидатов за горизонтальной границей.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindMobile`.
+
+#### 3. ExpandMobileFilters / MatchesMobileFilters
+
+Разбивает строки на отдельные слова и проверяет состояние, дистанцию, Z, X/Y и вид тела.
+
+Каждый кандидат должен удовлетворить всем словам. above/below сравнивают высоты строго, near/medium/far имеют фиксированные границы.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExpandMobileFilters / MatchesMobileFilters`.
+
+#### 4. OrderBy / ThenBy / FirstOrDefault
+
+Сортирует прошедших по расстоянию, затем serial.
+
+Первый serial становится результатом. Пустая выборка даёт Integer 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `OrderBy / ThenBy / FirstOrDefault`.
+
+Последовательность поиска можно увидеть в полностью приведённом помощнике FindAndDescribe ниже. Это пользовательская обёртка над реальной командой, а не обещание доступа ко всем внутренним методам.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Поиск и проверка результата
 
 ```vb
 SUB Main()
-    VAR anyMobile = UO.FindMobile()
+    # Высота объекта строго больше Z персонажа. Равная Z не подходит.
+    VAR found = UO.FindMobile(all, all, above)
+    IF found = 0 THEN
+        UO.Print("No matching mobile")
+        RETURN
+    END IF
+    # found — ID, а не graphic/type и не логическое значение.
+    UO.Print("ID: " + CStr(found) + " | Name: " + UO.GetName(found))
+    UO.Print("Z: " + CStr(UO.GetZ(found)) + " | Self Z: " + CStr(UO.GetZ(self)))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Передано all, all, above: Высота объекта строго больше Z персонажа. Равная Z не подходит.
+- 0 обрабатывается до чтения свойств. Print показывает ID, имя и высоты; никакое игровое действие не запускается.
+
+### Пример 2. Сочетание условий с временным радиусом
 
 ```vb
 SUB Main()
-    VAR enemy = UO.FindMobile('alive', 18, 'all', 'east', 'human')
+    # Радиус общий для FindMobile; сохраняем настройку скрипта.
+    VAR previous = UO.FindDistance()
+    TRY
+        UO.FindDistance(18)
+        VAR found = UO.FindMobile(alive, near, all, all, mob)
+        IF found <> 0 THEN
+            UO.Print("Match: " + CStr(found))
+            UO.Print("Distance: " + CStr(UO.GetDistance(found)))
+        ELSE
+            UO.Print("No match in the loaded area")
+        END IF
+    FINALLY
+        UO.FindDistance(previous)
+    END TRY
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- 18 — внешний предел; alive, near, all, all, mob задаёт совместные условия. near остаётся диапазоном до 4, medium — 5..9, far — от 10.
+- Finally возвращает прежний радиус при обычном завершении или обрабатываемой ошибке. Скрипт не расширяет загрузку мира.
+
+### Пример 3. Полная функция для составного фильтра
 
 ```vb
 SUB Main()
-    VAR result = UO.FindMobile()
-    UO.Print(CStr(result))
+    # Пробел объединяет условия через AND.
+    VAR id = FindAndDescribe("north east")
+    UO.Print("Returned ID: " + CStr(id))
 END SUB
+
+FUNCTION FindAndDescribe(filters)
+    # filters — строка, например "north east".
+    VAR id = UO.FindMobile(filters)
+    IF id = 0 THEN
+        UO.Print("Nothing matched: " + filters)
+        RETURN 0
+    END IF
+    UO.Print(UO.GetName(id) + " | " + CStr(id))
+    RETURN id
+END FUNCTION
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- В helper передаётся строка "north east". Это несколько условий одного запроса, а не последовательный поиск разных целей.
+- FindAndDescribe объявлена целиком. Она возвращает ID/0, не меняя target или персонажа.
+
+### Пример 4. Найти существо и отдельно проверить точную дистанцию
 
 ```vb
 SUB Main()
-    VAR arg1 = 1 # stateFilter
-    VAR arg2 = 2 # rangeFilter
-    VAR arg3 = 3 # verticalFilter
-    VAR arg4 = 4 # directionFilter
-    VAR arg5 = 5 # kindFilter
-    VAR result = UO.FindMobile(arg1, arg2, arg3, arg4, arg5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.FindMobile(1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.FindMobile(1, 2)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    VAR result = UO.FindMobile(1, 2, 3)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    VAR result = UO.FindMobile(1, 2, 3, 4)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 9
-
-```vb
-SUB Main()
-    VAR result = UO.FindMobile()
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    # Этот вызов ищет ближайшего живого нечеловеческого NPC.
+    VAR found = UO.FindMobile(alive, all, all, all, mob)
+    IF found = 0 THEN
+        UO.Print("No loaded creature")
+        RETURN
+    END IF
+    # Число 2 — условие BASIC, а не строковый фильтр FindMobile.
+    IF UO.GetDistance(found) <= 2 THEN
+        UO.Print("Creature within two tiles: " + CStr(found))
+    ELSE
+        UO.Print("Nearest creature is farther away")
     END IF
 END SUB
 ```
 
-### Пример 10
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR result = UO.FindMobile()
-    RETURN result
-END FUNCTION
+- alive/all/all/all/mob — пять поддерживаемых позиций. Дистанция 2 проверяется после получения ближайшего результата.
+- Такой скрипт не проверяет путь до существа и не начинает движение.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_8`
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_9`
-- `InjectionScript.Runtime.InjectionApiUO.FindMobile`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+Проверка примеров: скрипты загружены и выполнены в тестовом окружении движка с известными объектами и без выбранной цели/слоя. Отдельно проверены границы расстояния и высоты. Это не тест торговли на игровом сервере.

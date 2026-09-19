@@ -1,12 +1,10 @@
 # UO.ObjAtLayerEx
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
-ClassicUO • Runtime API
+[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Constants & Special Values](Constants-and-Special-Values)
 
 <!-- yoko-manual: 1 -->
 
-Находит предмет на числовом слое экипировки заданного mobile.
+Читает предмет/контейнер в заданном слое у указанного загруженного персонажа.
 
 ## Точный синтаксис
 
@@ -18,109 +16,150 @@ UO.ObjAtLayerEx(LayerType:Any, PlayerID:Any) -> Integer
 
 ## Параметры
 
-- `LayerType` — Обязательный номер слоя 1..29. Числа 0 и вне диапазона возвращают 0. Здесь нужен номер, а не строковое имя Rhand; для правой руки передайте 1.
-- `PlayerID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Объект должен быть mobile; для собственного персонажа передайте self.
+- `LayerType` — Числовой номер слоя 1..29. Принимается целое или числовая строка, например 26 или "0x1A". Строковые имена Rhand/ShopBuyRestock и bare-константы слоёв здесь не преобразуются в номера. Используйте число.
+- `PlayerID` — Serial персонажа/mobile, числом, hex-строкой или разрешаемым объектным именем, например "self"/"lasttarget". Graphic/type предмета или ID самого контейнера не подходят.
 
 ## Возвращает
 
-Integer — serial предмета на указанном слое указанного mobile. Integer 0 — слой недопустим или пуст, mobile неизвестен/удалён либо его экипировка ещё не получена. Это не номер слоя и не признак наличия предмета только в значениях 1/0: при успехе возвращается полный ID.
+Integer: serial предмета/контейнера на слое либо 0 при пустом/неизвестном слое, недопустимом номере или отсутствии загруженного Mobile. Это не Boolean и не номер слоя.
 
 ## Поведение
 
-- Читается локальная модель клиента; запросов серверу, ожидания и перемещения нет.
-- Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться.
-- Читается уже известная экипировка выбранного mobile. Закрытые банковские/торговые контейнеры могут быть неизвестны; команда не запрашивает их открытие.
-- Номера слоёв совпадают с ObjAtLayer. Строковые имена из этого списка относятся к форме ObjAtLayer(name), а здесь используйте соответствующие числа:
-- 1 OneHanded/Rhand/RightHand; 2 TwoHanded/Lhand/LeftHand; 3 Shoes; 4 Pants; 5 Shirt; 6 Helmet/Hat; 7 Gloves; 8 Ring; 9 Talisman; 10 Necklace/Neck.
-- 11 Hair; 12 Waist; 13 Torso; 14 Bracelet/Brace; 15 Face; 16 Beard; 17 Tunic; 18 Earrings/Ear; 19 Arms; 20 Cloak.
-- 21 Backpack/Bpack/BackpackLayer; 22 Robe; 23 Skirt; 24 Legs; 25 Mount; 26 ShopBuyRestock/Rstk; 27 ShopBuy/NRstk; 28 ShopSell/Sell; 29 Bank.
+- Чтение локальное, без target, покупки, открытия контейнера и сетевого запроса.
+- Проверяется диапазон 1..29. Конвертация неподходящего строкового параметра может вызвать ошибку; произвольное имя слоя не следует передавать вместо числа.
+- Для собственного персонажа со строковым именем слоя доступна отдельная UO.ObjAtLayer. Не путайте layer с world Z, индексом статики или координатой гампа.
+
+### Как это выполняется внутри
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. ExecuteStealthCompatibility / Arg
+
+Разрешает PlayerID и числовой LayerType.
+
+Это общий преобразователь числа/serial, а не ConvertLayer.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility / Arg`.
+
+#### 2. ObjAtLayerEx / FindItemByLayer
+
+На игровом потоке проверяет слой 1..29 и ищет Mobile по ID.
+
+Возвращает serial из слота, иначе 0.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ObjAtLayerEx / FindItemByLayer`.
+
+В примерах показаны два разных владельца слоя и безопасная обработка отсутствующего результата.
+
 
 ## Примеры
 
-### Пример 1. Проверить свою правую руку
+### Пример 1. Получить магазинный контейнер и перечислить товары
 
 ```vb
-# Проверить свою правую руку
-#
-# Находит предмет на числовом слое экипировки заданного mobile.
-#
-# Integer — serial предмета на указанном слое указанного mobile. Integer 0 — слой недопустим или
-# пуст, mobile неизвестен/удалён либо его экипировка ещё не получена. Это не номер слоя и не
-# признак наличия предмета только в значениях 1/0: при успехе возвращается полный ID.
-
 SUB Main()
-    # LayerType=1 — OneHanded; PlayerID=self — собственный персонаж.
-    # В отличие от ObjAtLayer("Rhand"), эта форма возвращает числовой serial.
-
-    VAR item = UO.ObjAtLayerEx(1, 'self')
-    IF item <> 0 THEN
-        UO.Print('Equipped item serial: ' + STR(item))
+    # ShopBuyRestock: vendor layer 26 (0x1A). Сам ничего не покупает.
+    # lasttarget должен содержать ID выбранного NPC-продавца.
+    VAR vendor = lasttarget
+    IF vendor = 0 THEN
+        UO.Print("Vendor not selected")
+        RETURN
     END IF
+
+    # В ObjAtLayerEx передаётся числовой номер, не строка ShopBuyRestock.
+    VAR shop = UO.ObjAtLayerEx(26, vendor)
+    IF shop = 0 THEN
+        UO.Print("ShopBuyRestock container is not loaded")
+        RETURN
+    END IF
+    UO.Print("Shop container ID: " + CStr(shop))
+
+    # Только уже загруженное непосредственное содержимое. Вложенности не обходятся.
+    VAR items = UO.GetContent(shop)
+    VAR i = 0
+    WHILE i < GetArrayLength(items)
+        VAR item = items[i]
+        UO.Print(UO.GetName(item) + " | ID: " + CStr(item))
+        UO.Print("Graphic: " + CStr(UO.GetType(item)))
+        i = i + 1
+    WEND
+    UO.Print("Loaded entries: " + CStr(GetArrayLength(items)))
 END SUB
 ```
 
 **Разбор параметров и выполнения:**
 
-- LayerType=1 — OneHanded; PlayerID=self — собственный персонаж.
-- В отличие от ObjAtLayer("Rhand"), эта форма возвращает числовой serial.
+- LayerType=26; PlayerID=vendor; shop — serial контейнера. Для GetContent передаётся shop, а не номер слоя.
+- Массив индексируется с 0 до длины минус 1. Каждый элемент — serial. Пустой массив означает отсутствие загруженных непосредственных элементов; покупка не выполняется.
 
-### Пример 2. Читать оружие выбранного mobile
+### Пример 2. Отобрать товары нужного graphic и посчитать единицы
 
 ```vb
-# Читать оружие выбранного mobile
-#
-# Находит предмет на числовом слое экипировки заданного mobile.
-#
-# Integer — serial предмета на указанном слое указанного mobile. Integer 0 — слой недопустим или
-# пуст, mobile неизвестен/удалён либо его экипировка ещё не получена. Это не номер слоя и не
-# признак наличия предмета только в значениях 1/0: при успехе возвращается полный ID.
-
 SUB Main()
-    # Обе команды получают один сохранённый serial target. 1 и 2 — разные слои экипировки.
-    # 0 может означать отсутствие предмета или ещё неизвестную экипировку; это не запрос серверу на
-    # полный осмотр.
-
-    VAR target = UO.GetSerial('lasttarget')
-    IF UO.IsNpc(target) THEN
-        VAR right = UO.ObjAtLayerEx(1, target)
-        VAR left = UO.ObjAtLayerEx(2, target)
-        UO.Print('Right layer: ' + STR(right))
-        UO.Print('Left layer: ' + STR(left))
+    VAR vendor = lasttarget
+    IF vendor = 0 THEN
+        UO.Print("Vendor not selected")
+        RETURN
     END IF
+    VAR shop = UO.ObjAtLayerEx(26, vendor)
+    IF shop = 0 THEN
+        UO.Print("Shop layer is not loaded")
+        RETURN
+    END IF
+    # Демонстрационный graphic ткани. Подставьте нужный graphic/type.
+    VAR wantedType = 0x1766
+    VAR stacks = 0
+    VAR units = 0
+    VAR items = UO.GetContent(shop)
+    VAR i = 0
+    WHILE i < GetArrayLength(items)
+        VAR item = items[i]
+        IF UO.GetType(item) = wantedType THEN
+            stacks = stacks + 1
+            # GetQuantity читает количество единиц в конкретном стеке.
+            units = units + UO.GetQuantity(item)
+        END IF
+        i = i + 1
+    WEND
+    UO.Print("Stacks: " + CStr(stacks) + " | Units: " + CStr(units))
 END SUB
 ```
 
 **Разбор параметров и выполнения:**
 
-- Обе команды получают один сохранённый serial target. 1 и 2 — разные слои экипировки.
-- 0 может означать отсутствие предмета или ещё неизвестную экипировку; это не запрос серверу на полный осмотр.
+- wantedType — graphic, а item — ID отдельного предмета. stacks считает записи/стопки; units складывает количество в них.
+- Это чтение уже полученного количества, а не остаток, гарантированный будущей покупкой. Цена здесь не назначается.
 
-### Пример 3. Не путать надетую вещь с содержимым сумки
+### Пример 3. Сравнить три магазинных слоя через полную процедуру
 
 ```vb
-# Не путать надетую вещь с содержимым сумки
-#
-# Находит предмет на числовом слое экипировки заданного mobile.
-#
-# Integer — serial предмета на указанном слое указанного mobile. Integer 0 — слой недопустим или
-# пуст, mobile неизвестен/удалён либо его экипировка ещё не получена. Это не номер слоя и не
-# признак наличия предмета только в значениях 1/0: при успехе возвращается полный ID.
-
 SUB Main()
-    # ObjAtLayerEx возвращает только serial рюкзака на слое 21.
-    # Поиск золота выполняется отдельным FindType. Возвращаемый bag не является количеством
-    # предметов в рюкзаке.
-
-    VAR bag = UO.ObjAtLayerEx(21, 'self')
-    IF bag <> 0 THEN
-        VAR gold = UO.FindType(0x0EED, -1, bag)
-        UO.Print('Backpack serial: ' + STR(bag))
-        UO.Print('Known gold item: ' + gold)
+    VAR vendor = lasttarget
+    IF vendor = 0 THEN
+        UO.Print("Vendor not selected")
+        RETURN
     END IF
+    # Каждый слой читается отдельно. Имена ниже — подписи, номера — параметры API.
+    ShowVendorLayer(vendor, 26, "ShopBuyRestock / Rstk")
+    ShowVendorLayer(vendor, 27, "ShopBuy / NRstk")
+    ShowVendorLayer(vendor, 28, "ShopSell / Sell")
+END SUB
+
+SUB ShowVendorLayer(vendor, layerNumber, caption)
+    VAR container = UO.ObjAtLayerEx(layerNumber, vendor)
+    IF container = 0 THEN
+        UO.Print(caption + ": not loaded")
+        RETURN
+    END IF
+    VAR items = UO.GetContent(container)
+    UO.Print(caption + " | Container ID: " + CStr(container))
+    UO.Print("Loaded entries: " + CStr(GetArrayLength(items)))
 END SUB
 ```
 
 **Разбор параметров и выполнения:**
 
-- ObjAtLayerEx возвращает только serial рюкзака на слое 21.
-- Поиск золота выполняется отдельным FindType. Возвращаемый bag не является количеством предметов в рюкзаке.
+- ShowVendorLayer объявлена целиком. vendor — ID NPC, layerNumber — 26/27/28, caption — только подпись.
+- Контейнеры могут быть неизвестны клиенту. 0 проверяется до GetContent: явный GetContent(0) означал бы запрос предметов на земле, что здесь не требуется.
+
+Проверка примеров: скрипты загружены и выполнены в тестовом окружении движка с известными объектами и без выбранной цели/слоя. Отдельно проверены границы расстояния и высоты. Это не тест торговли на игровом сервере.

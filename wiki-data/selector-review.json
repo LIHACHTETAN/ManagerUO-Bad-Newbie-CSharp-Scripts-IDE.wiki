@@ -1,0 +1,11 @@
+{
+  "cards": 59,
+  "examples": 184,
+  "tests": {
+    "passed": 390,
+    "failed": 0,
+    "skipped": 0
+  },
+  "scope": "Search words, layer constants, UO.FindMobile, UO.ObjAtLayerEx",
+  "limits": "Deterministic runtime fixtures; no live game-server purchase, movement or rendering validation."
+}

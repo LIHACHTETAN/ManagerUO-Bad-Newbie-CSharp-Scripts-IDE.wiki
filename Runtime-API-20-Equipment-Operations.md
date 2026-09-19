@@ -107,7 +107,7 @@ Looks up the item occupying the requested equipment layer. The direct Basic comp
 <a id="api-uo-objatlayerex"></a>
 ### [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
 
-[Character](UO-Topic-character)
+Читает предмет/контейнер в заданном слое у указанного загруженного персонажа.
 
 Возвращает серийный номер (ID) предмета, экипированного в указанном слое заданного мобайла.
 

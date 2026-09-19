@@ -1,44 +1,148 @@
 # east
 
-**ClassicUO / Basic IDE**
+[Constants & Special Values](Constants-and-Special-Values) · [Search / Position Keywords](Constants-and-Special-Values#search-keywords) · [UO.FindMobile](API-UO-FindMobile)
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Именованные параметры](Runtime-API-08-Named-Parameters)
+<!-- yoko-manual: 1 -->
 
-Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
+`east` — специальное строковое значение для отбора в `UO.FindMobile`. X объекта строго больше X персонажа. Y не ограничивается.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 east -> String (чтение без скобок)
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Значение читается без круглых скобок. Способы передачи в команды и отличие от числового ID описаны ниже.
+
+## Параметры
+
+Параметров нет.
+
+## Возвращает
+
+При чтении `east` без скобок: String `"east"`. Само значение ничего не ищет. Вызов `UO.FindMobile(...)` возвращает Integer — serial найденного mobile или 0 при отсутствии результата.
+
+## Поведение
+
+- X объекта строго больше X персонажа. Y не ограничивается.
+- Применяется в UO.FindMobile: от 0 до 5 аргументов. Пропущенные хвостовые аргументы равны all. Каждый аргумент может содержать одно слово или несколько слов, разделённых пробелом, табуляцией, запятой, точкой с запятой, | или +. Все условия объединяются через AND; символ | здесь не означает OR.
+- Поиск просматривает только загруженные mobiles, исключает self и ограничивает расстояние величиной max(1, UO.FindDistance()). Расстояние измеряется по правилу max(abs(dx), abs(dy)); диагональная клетка считается одной. Для движущихся объектов дистанция может учитывать очередь шагов, а сравнения X/Y/Z читают текущие координаты.
+- Из подходящих выбирается ближайший; при равной дистанции — меньший serial. Возвращается Integer serial или 0, а не true/false, количество или массив.
+- UO.FindMobile не меняет FindItem/FindCount/GetFoundItems, не применяет Ignore и UO.FindVertical, не проверяет видимость, проходимость или линию обзора. Он не выполняет перемещение, выбор target либо загрузку удалённых объектов.
+- Числовые радиусы/Z/направления, слова monster, northeast, northwest, southeast, southwest не являются фильтрами. Неизвестное слово вызывает ошибку при проверке кандидата; если кандидатов нет, этот участок может не выполниться. Для диагональной области объединяйте north east и т. п.; для числовой проверки используйте свойства найденных объектов или UO.GetMobiles().
+
+### Как это выполняется внутри
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. AddFilterValue
+
+Регистрирует чтение bare-имени без скобок.
+
+Возвращает String с написанием имени в нижнем регистре. Это строка-селектор, а не запускаемая процедура.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `AddFilterValue`.
+
+#### 2. FindMobile
+
+Дополняет отсутствующие аргументы значением all; получает список mobiles, координаты self и FindDistance.
+
+Исключает self и кандидатов за горизонтальной границей.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindMobile`.
+
+#### 3. ExpandMobileFilters / MatchesMobileFilters
+
+Разбивает строки на отдельные слова и проверяет состояние, дистанцию, Z, X/Y и вид тела.
+
+Каждый кандидат должен удовлетворить всем словам. above/below сравнивают высоты строго, near/medium/far имеют фиксированные границы.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExpandMobileFilters / MatchesMobileFilters`.
+
+#### 4. OrderBy / ThenBy / FirstOrDefault
+
+Сортирует прошедших по расстоянию, затем serial.
+
+Первый serial становится результатом. Пустая выборка даёт Integer 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `OrderBy / ThenBy / FirstOrDefault`.
+
+Последовательность поиска можно увидеть в полностью приведённом помощнике FindAndDescribe ниже. Это пользовательская обёртка над реальной командой, а не обещание доступа ко всем внутренним методам.
+
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
-
-### 1. Чтение значения
+### Пример 1. Поиск и проверка результата
 
 ```vb
-VAR value = east
-UO.Print(CStr(value))
-```
-
-### 2. Использование в процедуре
-
-```vb
-SUB ShowValue()
-    VAR value = east
-    UO.Print(CStr(value))
+SUB Main()
+    # X объекта строго больше X персонажа. Y не ограничивается.
+    VAR found = UO.FindMobile(all, all, all, east)
+    IF found = 0 THEN
+        UO.Print("No matching mobile")
+        RETURN
+    END IF
+    # found — ID, а не graphic/type и не логическое значение.
+    UO.Print("ID: " + CStr(found) + " | Name: " + UO.GetName(found))
+    UO.Print("Z: " + CStr(UO.GetZ(found)) + " | Self Z: " + CStr(UO.GetZ(self)))
 END SUB
-ShowValue()
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
+- Передано all, all, all, east: X объекта строго больше X персонажа. Y не ограничивается.
+- 0 обрабатывается до чтения свойств. Print показывает ID, имя и высоты; никакое игровое действие не запускается.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### Пример 2. Сочетание условий с временным радиусом
 
-</details>
+```vb
+SUB Main()
+    # Радиус общий для FindMobile; сохраняем настройку скрипта.
+    VAR previous = UO.FindDistance()
+    TRY
+        UO.FindDistance(18)
+        VAR found = UO.FindMobile(alive, near, all, east)
+        IF found <> 0 THEN
+            UO.Print("Match: " + CStr(found))
+            UO.Print("Distance: " + CStr(UO.GetDistance(found)))
+        ELSE
+            UO.Print("No match in the loaded area")
+        END IF
+    FINALLY
+        UO.FindDistance(previous)
+    END TRY
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- 18 — внешний предел; alive, near, all, east задаёт совместные условия. near остаётся диапазоном до 4, medium — 5..9, far — от 10.
+- Finally возвращает прежний радиус при обычном завершении или обрабатываемой ошибке. Скрипт не расширяет загрузку мира.
+
+### Пример 3. Полная функция для составного фильтра
+
+```vb
+SUB Main()
+    # Пробел объединяет условия через AND.
+    VAR id = FindAndDescribe("east north")
+    UO.Print("Returned ID: " + CStr(id))
+END SUB
+
+FUNCTION FindAndDescribe(filters)
+    # filters — строка, например "east north".
+    VAR id = UO.FindMobile(filters)
+    IF id = 0 THEN
+        UO.Print("Nothing matched: " + filters)
+        RETURN 0
+    END IF
+    UO.Print(UO.GetName(id) + " | " + CStr(id))
+    RETURN id
+END FUNCTION
+```
+
+**Разбор параметров и выполнения:**
+
+- В helper передаётся строка "east north". Это несколько условий одного запроса, а не последовательный поиск разных целей.
+- FindAndDescribe объявлена целиком. Она возвращает ID/0, не меняя target или персонажа.
+
+Проверка примеров: скрипты загружены и выполнены в тестовом окружении движка с известными объектами и без выбранной цели/слоя. Отдельно проверены границы расстояния и высоты. Это не тест торговли на игровом сервере.
