@@ -1,130 +1,241 @@
-# Basic
+# BASIC Language
 
-Справочник языка Basic этого движка скриптов. Раздел дополняется по мере реализации и проверки возможностей языка.
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
+
+Справочник поддерживаемого языка этого движка. Это не обещание совместимости со всеми возможностями VB.NET. Игровые команды пишутся с `UO.`, конструкции и встроенные функции BASIC — без этого префикса.
 
 [en](Basic-Language-Manual-en) · [ru](Basic-Language-Manual) · [uk](Basic-Language-Manual-uk) · [fr](Basic-Language-Manual-fr) · [de](Basic-Language-Manual-de) · [it](Basic-Language-Manual-it) · [es](Basic-Language-Manual-es) · [zh-tw](Basic-Language-Manual-zh-tw) · [ja](Basic-Language-Manual-ja) · [ko](Basic-Language-Manual-ko)
 
-## Конструкции языка
+<a id="language-overview"></a>
+## Language Overview
 
-- [SUB Main()](API-Basic-Program)
-- [Basic / UO.](API-Basic-ApiNames)
-- [VAR / DIM](API-Basic-Variables)
-- [AS](API-Basic-Types)
-- [CONST](API-Basic-Constants)
-- [123 / 0x0EED / "text" / TRUE](API-Basic-Literals)
-- [+, -, *, /, MOD](API-Basic-Arithmetic)
-- [=, ==, <>, <, >, <=, >=](API-Basic-Comparison)
-- [NOT / AND / OR / XOR](API-Basic-Logic)
-- [AndAlso / OrElse](API-Basic-ShortCircuit)
-- [String + / &](API-Basic-Concatenation)
-- [+= / -= / *= / /= / &=](API-Basic-CompoundAssignment)
-- [DIM / REDIM / PRESERVE](API-Basic-Arrays)
-- [IF / ELSEIF / ELSE / END IF](API-Basic-If)
-- [Select Case / Case / Exit Select](API-Basic-SelectCase)
-- [For / To / Step / Next / Exit For](API-Basic-For)
-- [For Each / Next](API-Basic-ForEach)
-- [While / Wend / Exit While / Break](API-Basic-While)
-- [Do / Loop / While / Until / Repeat](API-Basic-Do)
-- [Continue For / Do / While](API-Basic-Continue)
-- [Sub / Call / Exit Sub / End Sub](API-Basic-Sub)
-- [Function / Return / Exit Function / End Function](API-Basic-Function)
-- [Option Explicit](API-Basic-OptionExplicit)
-- [Include](API-Basic-Include)
-- [Module / End Module](API-Basic-Module)
-- [Public / Private](API-Basic-Visibility)
-- [Parameters / ByRef / ByVal / Optional / ParamArray](API-Basic-Parameters)
-- [ByRef](API-Basic-ByRef)
-- [ByVal](API-Basic-ByVal)
-- [Optional](API-Basic-Optional)
-- [ParamArray](API-Basic-ParamArray)
-- [List](API-Basic-List)
-- [Dictionary](API-Basic-Dictionary)
-- [On Error / Resume](API-Basic-OnError)
-- [GoTo / label:](API-Basic-Goto)
-- [With / End With](API-Basic-With)
-- [Try / Catch / Finally / Throw](API-Basic-Try)
-- [Wait Until / Timeout](API-Basic-WaitUntil)
-- [Enum / End Enum](API-Basic-Enum)
-- [Using / End Using](API-Basic-Using)
-- [AddressOf / callbacks](API-Basic-Callbacks)
-- [Event / AddHandler / RemoveHandler / RaiseEvent](API-Basic-Events)
-- [AddHandler UO.JournalEntry / client events](API-Basic-GameEvents)
-- [CreateTimer / script timers](API-Basic-Timers)
-- [Async / Await / Delay](API-Basic-Async)
-- [Structure / New / fields](API-Basic-Structure)
-- [Declare / Lib / Alias](API-Basic-Declare)
-- [Windows.bas](API-Basic-Windows)
-- [Class / New / Me / Property](API-Basic-Class)
-- [Named arguments / :=](API-Basic-NamedArguments)
-- [JSON / Config.bas](API-Basic-Config)
 
-## Встроенные функции
+[ApiNames](API-Basic-ApiNames) · [Types](API-Basic-Types) · [OptionExplicit](API-Basic-OptionExplicit)
 
-- [Abs](API-Abs)
-- [ArrayContains](API-ArrayContains)
-- [ASC](API-ASC)
-- [Atn](API-Atn)
-- [BasicMod](API-BasicMod)
-- [BasicXor](API-BasicXor)
-- [CBool](API-CBool)
-- [CDbl](API-CDbl)
-- [Chr](API-Chr)
-- [CInt](API-CInt)
-- [CLng](API-CLng)
-- [contains](API-contains)
-- [Cos](API-Cos)
-- [CreateTimer](API-CreateTimer)
-- [CSng](API-CSng)
-- [CStr](API-CStr)
-- [Delay](API-Delay)
-- [Dictionary](API-Dictionary)
-- [Exp](API-Exp)
-- [File](API-File)
-- [Fix](API-Fix)
-- [GetArrayLength](API-GetArrayLength)
-- [GetWord](API-GetWord)
-- [GetWordCount](API-GetWordCount)
-- [Hex](API-Hex)
-- [InStr](API-InStr)
-- [InStrRev](API-InStrRev)
-- [Int](API-Int)
-- [IsNumeric](API-IsNumeric)
-- [JsonBoolean](API-JsonBoolean)
-- [JsonKind](API-JsonKind)
-- [JsonLoad](API-JsonLoad)
-- [JsonNull](API-JsonNull)
-- [JsonParse](API-JsonParse)
-- [JsonSave](API-JsonSave)
-- [JsonStringify](API-JsonStringify)
-- [LCase](API-LCase)
-- [left](API-left)
-- [len](API-len)
-- [List](API-List)
-- [Log](API-Log)
-- [LTrim](API-LTrim)
-- [MemoryStream](API-MemoryStream)
-- [message](API-message)
-- [messagebox](API-messagebox)
-- [mid](API-mid)
-- [Now](API-Now)
-- [remain](API-remain)
-- [Replace](API-Replace)
-- [RGB](API-RGB)
-- [right](API-right)
-- [Rnd](API-Rnd)
-- [Round](API-Round)
-- [RTrim](API-RTrim)
-- [Sgn](API-Sgn)
-- [Sin](API-Sin)
-- [sleep](API-sleep)
-- [Space](API-Space)
-- [Sqr](API-Sqr)
-- [str](API-str)
-- [StrComp](API-StrComp)
-- [String](API-String)
-- [Tan](API-Tan)
-- [Timer](API-Timer)
-- [Trim](API-Trim)
-- [UCase](API-UCase)
-- [val](API-val)
-- [wait](API-wait)
+<a id="program-structure"></a>
+## Program Structure
+
+
+Темы: `SUB Main()`, `Statements`, `Comments`, `Case Sensitivity`.
+
+
+[Program](API-Basic-Program)
+
+<a id="variables-constants"></a>
+## Variables & Constants
+
+
+Темы: `DIM`, `VAR`, `CONST`, `Scope`, `Lifetime`.
+
+
+[Variables](API-Basic-Variables) · [Constants](API-Basic-Constants) · [OptionExplicit](API-Basic-OptionExplicit)
+
+<a id="data-types"></a>
+## Data Types
+
+
+Темы: `INTEGER`, `STRING`, `BOOLEAN`, `DOUBLE`, `Arrays`, `List`, `Dictionary`, `Structure`, `Class`.
+
+
+[Types](API-Basic-Types) · [Arrays](API-Basic-Arrays) · [List](API-Basic-List) · [Dictionary](API-Basic-Dictionary) · [Structure](API-Basic-Structure) · [Class](API-Basic-Class)
+
+<a id="literals"></a>
+## Literals
+
+
+Темы: `Decimal`, `Hex`, `String`, `TRUE`, `FALSE`.
+
+
+[Literals](API-Basic-Literals)
+
+<a id="operators"></a>
+## Operators
+
+
+Темы: `Arithmetic`, `Comparison`, `Logic`, `Short Circuit`, `Concatenation`, `Compound Assignment`.
+
+
+[Arithmetic](API-Basic-Arithmetic) · [Comparison](API-Basic-Comparison) · [Logic](API-Basic-Logic) · [ShortCircuit](API-Basic-ShortCircuit) · [Concatenation](API-Basic-Concatenation) · [CompoundAssignment](API-Basic-CompoundAssignment)
+
+<a id="conditions"></a>
+## Conditions
+
+
+Темы: `IF`, `ELSEIF`, `ELSE`, `SELECT CASE`.
+
+
+[If](API-Basic-If) · [SelectCase](API-Basic-SelectCase)
+
+<a id="loops"></a>
+## Loops
+
+
+Темы: `FOR`, `FOR EACH`, `WHILE`, `DO / LOOP`, `BREAK`, `CONTINUE`.
+
+
+[For](API-Basic-For) · [ForEach](API-Basic-ForEach) · [While](API-Basic-While) · [Do](API-Basic-Do) · [Continue](API-Basic-Continue)
+
+<a id="procedures"></a>
+## Procedures
+
+
+Темы: `SUB`, `CALL`, `Parameters`, `BYVAL`, `BYREF`, `OPTIONAL`, `PARAMARRAY`.
+
+
+[Sub](API-Basic-Sub) · [Parameters](API-Basic-Parameters) · [ByVal](API-Basic-ByVal) · [ByRef](API-Basic-ByRef) · [Optional](API-Basic-Optional) · [ParamArray](API-Basic-ParamArray) · [NamedArguments](API-Basic-NamedArguments)
+
+<a id="functions"></a>
+## Functions
+
+
+Темы: `FUNCTION`, `RETURN`, `Return Types`.
+
+
+[Function](API-Basic-Function) · [Parameters](API-Basic-Parameters) · [ByVal](API-Basic-ByVal) · [ByRef](API-Basic-ByRef) · [Optional](API-Basic-Optional) · [ParamArray](API-Basic-ParamArray)
+
+<a id="arrays-collections"></a>
+## Arrays & Collections
+
+
+Темы: `Arrays`, `REDIM`, `PRESERVE`, `List`, `Dictionary`.
+
+
+[Arrays](API-Basic-Arrays) · [List](API-Basic-List) · [Dictionary](API-Basic-Dictionary) · [ForEach](API-Basic-ForEach)
+
+<a id="modules-includes"></a>
+## Modules & Includes
+
+
+Темы: `INCLUDE`, `MODULE`, `PUBLIC`, `PRIVATE`.
+
+
+[Include](API-Basic-Include) · [Module](API-Basic-Module) · [Visibility](API-Basic-Visibility)
+
+<a id="classes"></a>
+## Classes
+
+
+Темы: `CLASS`, `NEW`, `ME`, `PROPERTY`, `Methods`, `Visibility`.
+
+
+[Class](API-Basic-Class) · [With](API-Basic-With) · [Visibility](API-Basic-Visibility)
+
+<a id="structures-enums"></a>
+## Structures & Enums
+
+
+Темы: `STRUCTURE`, `ENUM`.
+
+
+[Structure](API-Basic-Structure) · [Enum](API-Basic-Enum)
+
+<a id="error-handling"></a>
+## Error Handling
+
+
+Темы: `TRY`, `CATCH`, `FINALLY`, `THROW`, `ON ERROR`, `RESUME`.
+
+
+[Try](API-Basic-Try) · [OnError](API-Basic-OnError) · [Goto](API-Basic-Goto)
+
+<a id="events-callbacks"></a>
+## Events & Callbacks
+
+
+Темы: `EVENT`, `AddHandler`, `RemoveHandler`, `RaiseEvent`, `AddressOf`, `UO Game Events`.
+
+
+[Callbacks](API-Basic-Callbacks) · [Events](API-Basic-Events) · [GameEvents](API-Basic-GameEvents)
+
+<a id="timers"></a>
+## Timers
+
+
+Темы: `CreateTimer`, `Script Timers`.
+
+
+[Timers](API-Basic-Timers)
+
+<a id="async"></a>
+## Async
+
+
+Темы: `ASYNC`, `AWAIT`, `DELAY`.
+
+
+[Async](API-Basic-Async)
+
+<a id="wait-timing"></a>
+## Wait & Timing
+
+
+Темы: `UO.Wait`, `wait`, `Delay`, `Wait Until`, `Timeout`.
+
+
+[WaitUntil](API-Basic-WaitUntil) · [Timers](API-Basic-Timers) · [Async](API-Basic-Async)
+
+<a id="files-data"></a>
+## Files & Data
+
+
+Темы: `File`, `JSON`, `MemoryStream`, `Config`.
+
+
+[Config](API-Basic-Config) · [Using](API-Basic-Using)
+
+<a id="native-dll"></a>
+## Native DLL
+
+
+Темы: `DECLARE`, `LIB`, `ALIAS`.
+
+
+[Declare](API-Basic-Declare) · [Windows](API-Basic-Windows)
+
+<a id="built-in-basic-functions"></a>
+## Built-in BASIC Functions
+
+
+Темы: `String`, `Math`, `Conversion`, `Date / Time`, `Collections`.
+
+
+### String
+
+
+[ASC](API-ASC) · [Chr](API-Chr) · [contains](API-contains) · [GetWord](API-GetWord) · [GetWordCount](API-GetWordCount) · [InStr](API-InStr) · [InStrRev](API-InStrRev) · [LCase](API-LCase) · [left](API-left) · [len](API-len) · [LTrim](API-LTrim) · [mid](API-mid) · [remain](API-remain) · [Replace](API-Replace) · [right](API-right) · [RTrim](API-RTrim) · [Space](API-Space) · [StrComp](API-StrComp) · [String](API-String) · [Trim](API-Trim) · [UCase](API-UCase)
+
+
+### Math
+
+
+[Abs](API-Abs) · [Atn](API-Atn) · [BasicMod](API-BasicMod) · [BasicXor](API-BasicXor) · [Cos](API-Cos) · [Exp](API-Exp) · [Fix](API-Fix) · [Int](API-Int) · [Log](API-Log) · [Rnd](API-Rnd) · [Round](API-Round) · [Sgn](API-Sgn) · [Sin](API-Sin) · [Sqr](API-Sqr) · [Tan](API-Tan) · [RGB](API-RGB)
+
+
+### Conversion
+
+
+[CBool](API-CBool) · [CDbl](API-CDbl) · [CInt](API-CInt) · [CLng](API-CLng) · [CSng](API-CSng) · [CStr](API-CStr) · [Hex](API-Hex) · [IsNumeric](API-IsNumeric) · [str](API-Str) · [val](API-val)
+
+
+### Date / Time
+
+
+[CreateTimer](API-CreateTimer) · [Delay](API-Delay) · [Now](API-Now) · [sleep](API-sleep) · [Timer](API-Timer) · [wait](API-wait)
+
+
+### Collections
+
+
+[ArrayContains](API-ArrayContains) · [Dictionary](API-Dictionary) · [GetArrayLength](API-GetArrayLength) · [List](API-List)
+
+
+### Files / JSON / Data
+
+
+[File](API-File) · [JsonBoolean](API-JsonBoolean) · [JsonKind](API-JsonKind) · [JsonLoad](API-JsonLoad) · [JsonNull](API-JsonNull) · [JsonParse](API-JsonParse) · [JsonSave](API-JsonSave) · [JsonStringify](API-JsonStringify) · [MemoryStream](API-MemoryStream)
+
+
+### Messages
+
+
+[message](API-message) · [messagebox](API-messagebox)

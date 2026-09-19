@@ -1,26 +1,10 @@
 # Age of Power — 방어구 제작
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
+[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[일반 금속 방어구](#일반-금속-방어구) · [Ring Mail 방어구](#ring-mail-방어구) · [Chain Mail 방어구](#chain-mail-방어구) · [Plate Mail 방어구](#plate-mail-방어구) · [일반 leather](#일반-leather) · [유색 leather](#유색-leather) · [특수 세트](#특수-세트)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 각 행의 재료는 모든 부위에 그 행에서 지정한 수량의 해당 재료 ingots가 필요하다는 뜻입니다.
 
@@ -160,25 +144,3 @@ Golden–Black Rock의 `118/133 ingots`는 배합 총량과 일치하지 않습�
 | Wyrm leather | `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`를 제작할 수 있습니다. 일반 leather에 Tailor tools를 사용하고, 유색 leather는 backpack 안에 두어야 합니다. 기술 요구치, 수량, 속성은 제공되지 않습니다. |
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [Tinkering과 뼈 방어구](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

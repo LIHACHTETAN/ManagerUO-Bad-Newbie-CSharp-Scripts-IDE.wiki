@@ -1,26 +1,10 @@
 # Age of Power — 伺服器指南
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[章節](#章節) · [指令的重要說明](#指令的重要說明)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 本節單獨介紹 **Age of Power** 遊戲伺服器，不屬於 ClassicUO 與 Basic IDE 文件的內容。
 
@@ -47,25 +31,3 @@
 Age of Power 指令會以角色發言的形式傳送至伺服器。它們不是 ClassicUO 的本機控制台指令，也不屬於 [Basic API Manual](ZH-API-Manual)。Basic 腳本會使用 `UO.Say(...)` 傳送這些指令。
 
 另請參閱：[繁體中文指南](Manual-ZH)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

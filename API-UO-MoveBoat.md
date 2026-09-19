@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Boats](UO-Topic-boats)
 
 Управляет лодкой, которой правит персонаж, через пакетное HS-управление (тот же механизм, что и управление мышью в официальном клиенте; пакет 0xBF, субкоманда 0x33).
 
@@ -28,36 +28,50 @@ UO.MoveBoat(Direction:Any, Speed:Any) -> Unit
 `Direction` — 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW; string aliases only where Behavior lists them.
 - `Speed` — Boat speed enum: 0=stop, 1=slow, 2=fast; values above 2 are clamped to 2.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.MoveBoat(1, 2)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # Direction
-VAR arg2 = 2 # Speed
-VAR result = UO.MoveBoat(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    UO.MoveBoat(0, 0)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    UO.MoveBoat(1, 2)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # Direction
+    VAR arg2 = 2 # Speed
+    UO.MoveBoat(arg1, arg2)
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
     VAR arg1 = 1 # Direction
     VAR arg2 = 2 # Speed
-    VAR result = UO.MoveBoat(arg1, arg2)
-    UO.Print(CStr(result))
+    UO.MoveBoat(arg1, arg2)
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

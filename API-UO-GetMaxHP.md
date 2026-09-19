@@ -1,6 +1,6 @@
 # UO.GetMaxHP
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Характеристики персонажа](Runtime-API-38-Character-Stats)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 
@@ -12,9 +12,9 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetMaxHP() -> Integer
-UO.GetMaxHP(ObjID:Any) -> Any
 UO.GetMaxHP(id:Integer) -> Integer
 UO.GetMaxHP(id:String) -> Integer
+UO.GetMaxHP(ObjID:Any) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

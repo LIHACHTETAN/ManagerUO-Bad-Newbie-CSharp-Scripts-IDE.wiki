@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сообщения клиента](Runtime-API-23-Client-Messages)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Books](UO-Topic-books)
 
 Clears all pages of the currently open editable ClassicUO book through the same real page-update packet path used by `BookSetPageText`.
 
@@ -26,32 +26,46 @@ No parameters; no argument defaults apply.
 
 A writable book must be open for a server-side book change. With no open book, only the compatibility buffer can be cleared and an error is reported for the missing live target.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.BookClearText()
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR result = UO.BookClearText()
-UO.Print(CStr(result))
+SUB Main()
+    UO.BookClearText()
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    UO.BookClearText()
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    UO.BookClearText()
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
-    VAR result = UO.BookClearText()
-    UO.Print(CStr(result))
+    UO.BookClearText()
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

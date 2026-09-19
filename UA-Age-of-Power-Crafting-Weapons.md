@@ -1,26 +1,10 @@
 # Age of Power — зброя та Bowcraft
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
+[Age of Power](UA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Звичайна зброя Blacksmithing](#звичайна-зброя-blacksmithing) · [Золоті вироби](#золоті-вироби) · [Bowcraft — луки](#bowcraft--луки) · [Bowcraft — арбалети](#bowcraft--арбалети) · [Blood Crossbow](#blood-crossbow) · [Ланцюжок arcane weapon](#ланцюжок-arcane-weapon) · [Некрафтові унікальні предмети](#некрафтові-унікальні-предмети)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [галерея результатів крафту →](UA-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -140,25 +124,3 @@ Skill невідомий; дві схеми містять різні кільк
 `Cold Bow`, `Venomstrike`, `Orc’s Blade` та `Secret Wizard’s Hat` є здобиччю, а не звичайними рецептами. `Elven Glefa` та `Dragon bone bow` потребують instruction scroll; повний рецепт невідомий.
 
 Див. також: [крафт](UA-Age-of-Power-Crafting), [Carpentry](UA-Age-of-Power-Crafting-Carpentry), [Tinkering](UA-Age-of-Power-Crafting-Tinkering), [ресурси](UA-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
-
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

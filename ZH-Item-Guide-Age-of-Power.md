@@ -1,26 +1,10 @@
 # Age of Power 物品目錄
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Item-Guide-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Quick navigation](#quick-navigation) · [物品](#物品) · [Detailed item cards](#detailed-item-cards) · [Как пользоваться](#как-пользоваться)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 集中列出物品，連結至配方、材料、技能與取得方式。
 
@@ -3262,25 +3246,3 @@
 4. Unknown NPC, quest or tool data is marked explicitly and is not inferred.
 
 See also: [依職業的配方](ZH-Age-of-Power-Crafting).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

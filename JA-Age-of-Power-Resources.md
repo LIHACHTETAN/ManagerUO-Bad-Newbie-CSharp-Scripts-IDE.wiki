@@ -1,26 +1,10 @@
 # Age of Power — リソース
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
+[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[金属と ingots](#金属と-ingots) · [木材と boards](#木材と-boards) · [革、布、遺骸](#革布遺骸) · [標準 Alchemy 試薬](#標準-alchemy-試薬) · [固有試薬](#固有試薬) · [宝石と Alchemy stones](#宝石と-alchemy-stones) · [機械部品](#機械部品) · [クエスト用および希少部品](#クエスト用および希少部品) · [追加情報](#追加情報)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## 金属と ingots
@@ -38,11 +22,9 @@
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
 | ![Iron ingots — Age of Power のリソース](images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots — Age of Power のリソース](images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots — Age of Power のリソース](images/aop/resources/ingot-shadow-iron.gif) |
-
 | Copper | Bronze | Gold |
 | --- | --- | --- |
 | ![Copper ingots — Age of Power のリソース](images/aop/resources/ingot-copper.gif) | ![Bronze ingots — Age of Power のリソース](images/aop/resources/ingot-bronze.gif) | ![Gold ingots — Age of Power のリソース](images/aop/resources/ingot-gold.gif) |
-
 | Agapite | Verite | Valorite |
 | --- | --- | --- |
 | ![Agapite ingots — Age of Power のリソース](images/aop/resources/ingot-agapite.gif) | ![Verite ingots — Age of Power のリソース](images/aop/resources/ingot-verite.gif) | ![Valorite ingots — Age of Power のリソース](images/aop/resources/ingot-valorite.gif) |
@@ -221,25 +203,3 @@
 - 次のグループには、このガイド内で別個の明確な画像がありません: 上にない固有金属、色付きおよび固有の logs/boards、cut leather、colored leather、Wyrm leather、Wyrm bone、Wyrm heart、原石、Bowstring、essences、Green Band、Piano Parts。
 
 関連項目: [クラフト](JA-Age-of-Power-Crafting)、[防具](JA-Age-of-Power-Crafting-Armor)、[武器](JA-Age-of-Power-Crafting-Weapons)、[Carpentry](JA-Age-of-Power-Crafting-Carpentry)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[Tailoring/Alchemy/Cooking](JA-Age-of-Power-Crafting-Consumables)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

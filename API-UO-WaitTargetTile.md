@@ -1,6 +1,6 @@
 # UO.WaitTargetTile
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
 
 ClassicUO • Runtime API
 
@@ -12,8 +12,8 @@ ClassicUO • Runtime API
 
 ```text
 UO.WaitTargetTile(selector:Any) -> Unit
-UO.WaitTargetTile(type:Any, x:Any, y:Any, z:Any) -> Unit
 UO.WaitTargetTile(x:Any, y:Any, z:Any) -> Unit
+UO.WaitTargetTile(type:Any, x:Any, y:Any, z:Any) -> Unit
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

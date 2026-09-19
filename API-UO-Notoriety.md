@@ -1,6 +1,6 @@
 # UO.Notoriety
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Репутация и отношения](Runtime-API-31-Notoriety-and-Relations)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mobiles](UO-Topic-mobiles)
 
 ClassicUO • Runtime API
 

@@ -1,26 +1,10 @@
 # Age of Power — Konsolenbefehle für Spieler
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
+[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Funktionsweise dieser Befehle](#funktionsweise-dieser-befehle) · [Hauptbefehle](#hauptbefehle) · [Händler](#händler) · [Allgemeine Befehle](#allgemeine-befehle) · [Kommunikation](#kommunikation) · [Herstellung](#herstellung) · [Charakter und Fertigkeiten](#charakter-und-fertigkeiten) · [Gefängnis und Attribute](#gefängnis-und-attribute) · [Haustiersteuerung](#haustiersteuerung) · [Haussteuerung](#haussteuerung) · [Schiffssteuerung](#schiffssteuerung) · [Bankkonto](#bankkonto) · [Gilde](#gilde) · [Weitere Charakterbefehle](#weitere-charakterbefehle)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Funktionsweise dieser Befehle
 
@@ -243,25 +227,3 @@ Diese Befehle funktionieren in der Nähe des Gildensteins.
 | `'pc unlock <password>` | Entsperrt den Bankzugang. Gib das Passwort niemals in der Wiki oder in einem Skript an und speichere es dort nicht. |
 
 Siehe auch: [Age of Power](DE-Age-of-Power), [Quests](DE-Age-of-Power-Quests), [Herstellung und Ressourcen](DE-Age-of-Power-Crafting), [Deutsches Handbuch](Manual-DE).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

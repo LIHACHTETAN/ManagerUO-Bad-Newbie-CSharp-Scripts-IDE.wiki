@@ -1,6 +1,6 @@
 # UO.GetArrayLength
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Basic](Runtime-API-42-Basic)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Files / JSON / Data](UO-Topic-files-json-data)
 
 ClassicUO • Runtime API
 

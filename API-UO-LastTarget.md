@@ -1,6 +1,6 @@
 # UO.LastTarget
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Именованные параметры](Runtime-API-08-Named-Parameters)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
 
 ClassicUO • Runtime API
 

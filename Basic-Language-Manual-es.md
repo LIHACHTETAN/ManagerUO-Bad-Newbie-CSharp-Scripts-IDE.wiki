@@ -119,7 +119,7 @@ Referencia del lenguaje Basic de este motor de scripts. La sección se amplía a
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str-es)
+- [str](API-Str-es)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

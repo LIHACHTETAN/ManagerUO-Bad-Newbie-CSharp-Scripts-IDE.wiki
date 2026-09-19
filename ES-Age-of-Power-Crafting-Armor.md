@@ -1,26 +1,10 @@
 # Age of Power — fabricación de armaduras
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
-- [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Basic](ES-Basic)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
-- [Idiomas](Languages)
+[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Armaduras de metal común](#armaduras-de-metal-común) · [Malla de anillas](#malla-de-anillas) · [Cota de malla](#cota-de-malla) · [Armadura de placas](#armadura-de-placas) · [Cuero común](#cuero-común) · [Cuero de color](#cuero-de-color) · [Conjuntos especiales](#conjuntos-especiales)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > El material indicado en una fila significa que cada pieza requiere la cantidad señalada de lingotes de ese material.
 
@@ -160,25 +144,3 @@ Patrón común de cantidades: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leg
 | Wyrm leather | `Wyrm leather kilt`, `Wyrm leather female studded` y `Wyrm leather boots` se fabrican usando las herramientas de Tailor sobre cuero normal, con el cuero de color dentro de la mochila. Los requisitos de habilidad, las cantidades y las propiedades no están especificados. |
 
 Véase también: [fabricación](ES-Age-of-Power-Crafting), [Tinkering y armaduras de hueso](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
-- [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Basic](ES-Basic)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
-- [Idiomas](Languages)
-
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,26 +1,10 @@
 # Age of Power — Ressourcen
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
+[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Metalle und Ingots](#metalle-und-ingots) · [Holz und Bretter](#holz-und-bretter) · [Leder, Stoff und Überreste](#leder-stoff-und-überreste) · [Gewöhnliche Alchemy-Reagenzien](#gewöhnliche-alchemy-reagenzien) · [Einzigartige Reagenzien](#einzigartige-reagenzien) · [Edelsteine und Alchemy-Steine](#edelsteine-und-alchemy-steine) · [Mechanische Komponenten](#mechanische-komponenten) · [Quest- und seltene Komponenten](#quest--und-seltene-komponenten) · [Zusätzliche Hinweise](#zusätzliche-hinweise)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## Metalle und Ingots
@@ -38,11 +22,9 @@ In den Rezepten kommen die Schreibweisen `Copper/Cooper`, `Coper` und `Mythril/M
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
 | ![Iron ingots](images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](images/aop/resources/ingot-shadow-iron.gif) |
-
 | Copper | Bronze | Gold |
 | --- | --- | --- |
 | ![Copper ingots](images/aop/resources/ingot-copper.gif) | ![Bronze ingots](images/aop/resources/ingot-bronze.gif) | ![Gold ingots](images/aop/resources/ingot-gold.gif) |
-
 | Agapite | Verite | Valorite |
 | --- | --- | --- |
 | ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
@@ -221,25 +203,3 @@ Die genauen Rezepte stehen unter [Tinkering](DE-Age-of-Power-Crafting-Tinkering)
 - Für folgende Gruppen gibt es kein eigenes eindeutiges Bild: oben nicht abgebildete einzigartige Metalle; farbige und einzigartige Logs/Boards; cut leather, farbiges Leder, Wyrm leather, Wyrm bone und Wyrm heart; rohe Edelsteine; Bowstring; Essenzen; Green Band und Piano Parts.
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Rüstungen](DE-Age-of-Power-Crafting-Armor), [Waffen](DE-Age-of-Power-Crafting-Weapons), [Carpentry](DE-Age-of-Power-Crafting-Carpentry), [Tinkering](DE-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](DE-Age-of-Power-Crafting-Consumables).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

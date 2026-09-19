@@ -1,6 +1,6 @@
 # UO.Race
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Идентификация](Runtime-API-07-Identification)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 

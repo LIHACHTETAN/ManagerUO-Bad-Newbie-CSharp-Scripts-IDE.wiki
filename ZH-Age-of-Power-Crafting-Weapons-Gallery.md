@@ -1,26 +1,10 @@
 # Age of Power — 武器圖庫
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Blacksmith 武器](#blacksmith-武器) · [Golden 製品](#golden-製品) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [使用 instruction scroll 的武器](#使用-instruction-scroll-的武器)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power 製作成品圖庫。材料不會以成品形式呈現。
 
@@ -111,25 +95,3 @@
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

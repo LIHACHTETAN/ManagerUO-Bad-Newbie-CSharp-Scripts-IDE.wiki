@@ -1,26 +1,10 @@
 # Age of Power — 任務
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Hunter Guild 基礎](#hunter-guild-基礎) · [任務 NPC 位置](#任務-npc-位置) · [永久委託](#永久委託) · [Britain — Benedict 藥水交換](#britain--benedict-藥水交換) · [永久 Cult 系統 — Mortram、Van 與 Mika](#永久-cult-系統--mortramvan-與-mika) · [Shards of the Cult — Mortram — 19.08.2025](#shards-of-the-cult--mortram--19082025)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Hunter Guild 基礎
 
@@ -77,7 +61,6 @@
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![No-Dachi 插圖](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow 插圖](images/aop/quest/reward-composite-bow-illustration.jpg) |
-
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![No-Dachi 圖示](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow 圖示](images/aop/quest/reward-composite-bow.gif) |
@@ -301,25 +284,3 @@
 - **獎勵:** Gold；archer — 一把平衡弓；warrior — 一面盾牌；mage — 一頂巫師帽。
 
 過去有日期的活動列於[任務存檔](ZH-Age-of-Power-Quest-Archive)。另請參閱：[Age of Power](ZH-Age-of-Power)、[控制台指令](ZH-Age-of-Power-Console-Commands)、[製作](ZH-Age-of-Power-Crafting)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

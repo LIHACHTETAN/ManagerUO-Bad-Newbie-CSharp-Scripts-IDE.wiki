@@ -2,17 +2,17 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Списки и глобальные значения](Runtime-API-33-Lists-and-Globals)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
 
 Устанавливает значение глобальной переменной в указанной области видимости.
 
 ## Синтаксис
 
 ```text
-UO.SetGlobal(GlobalRegion:Any, VarName:Any, VarValue:Any) -> Unit
-UO.SetGlobal(name:String, value:Decimal) -> Unit
-UO.SetGlobal(name:String, value:Integer) -> Unit
 UO.SetGlobal(name:String, value:String) -> Unit
+UO.SetGlobal(name:String, value:Integer) -> Unit
+UO.SetGlobal(name:String, value:Decimal) -> Unit
+UO.SetGlobal(GlobalRegion:Any, VarName:Any, VarValue:Any) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -29,37 +29,60 @@ UO.SetGlobal(name:String, value:String) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.SetGlobal('example', 'example')
-```
-
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # GlobalRegion
-VAR arg2 = 2 # VarName
-VAR arg3 = 3 # VarValue
-VAR result = UO.SetGlobal(arg1, arg2, arg3)
-UO.Print(CStr(result))
+SUB Main()
+    UO.SetGlobal(0, 'example', 'example')
+END SUB
 ```
 
-### 3. Условный вызов из игрового скрипта
+### Пример 2
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = 'example' # name
-    VAR arg2 = 'example' # value
-    UO.SetGlobal(arg1, arg2)
-END IF
+SUB Main()
+    UO.SetGlobal(0, 0)
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 3
+
+```vb
+SUB Main()
+    UO.SetGlobal('example', 'example')
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # GlobalRegion
+    VAR arg2 = 2 # VarName
+    VAR arg3 = 3 # VarValue
+    UO.SetGlobal(arg1, arg2, arg3)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 'example' # name
+        VAR arg2 = 'example' # value
+        UO.SetGlobal(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB RunAction()
@@ -67,8 +90,11 @@ SUB RunAction()
     VAR arg2 = 'example' # value
     UO.SetGlobal(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

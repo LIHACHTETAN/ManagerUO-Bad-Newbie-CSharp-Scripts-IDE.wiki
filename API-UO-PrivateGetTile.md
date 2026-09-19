@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
@@ -28,43 +28,57 @@ UO.PrivateGetTile(x:Integer, y:Integer, unknown:Integer, minTile:Integer, maxTil
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 3, 4, 5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.PrivateGetTile(0, 0, 0, 0, 0)
+END SUB
 ```
 
-### 2. Обработка пустого текста
+### Пример 2
 
 ```vb
-VAR arg1 = UO.GetX() # x
-VAR arg2 = UO.GetY() # y
-VAR arg3 = 3 # unknown
-VAR arg4 = 4 # minTile
-VAR arg5 = 5 # maxTile
-VAR result = UO.PrivateGetTile(arg1, arg2, arg3, arg4, arg5)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 3, 4, 5)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 3. Поиск текста в результате
+### Пример 3
 
 ```vb
-VAR arg1 = UO.GetX() # x
-VAR arg2 = UO.GetY() # y
-VAR arg3 = 3 # unknown
-VAR arg4 = 4 # minTile
-VAR arg5 = 5 # maxTile
-VAR result = UO.PrivateGetTile(arg1, arg2, arg3, arg4, arg5)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR arg1 = UO.GetX() # x
+    VAR arg2 = UO.GetY() # y
+    VAR arg3 = 3 # unknown
+    VAR arg4 = 4 # minTile
+    VAR arg5 = 5 # maxTile
+    VAR result = UO.PrivateGetTile(arg1, arg2, arg3, arg4, arg5)
+    IF len(result) > 0 THEN
+        UO.Print(result)
+    ELSE
+        UO.Print('Empty')
+    END IF
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = UO.GetX() # x
+    VAR arg2 = UO.GetY() # y
+    VAR arg3 = 3 # unknown
+    VAR arg4 = 4 # minTile
+    VAR arg5 = 5 # maxTile
+    VAR result = UO.PrivateGetTile(arg1, arg2, arg3, arg4, arg5)
+    IF contains(LCase(result), 'example') THEN
+        UO.Print('Match')
+    END IF
+END SUB
 ```
 
 <details>

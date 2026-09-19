@@ -1,26 +1,6 @@
 # Risoluzione dei problemi — Italiano
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
-
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## API Manual vuoto
 
@@ -92,25 +72,3 @@ Controllare checkbox, distanza, serial raggiungibile e regole del server. L’az
 ## Le checkbox scompaiono dopo Apply
 
 Controllare permessi di scrittura, profilo attivo ed eventuali client simultanei che scrivono le stesse impostazioni. Le opzioni Experimental devono rimanere salvate dopo Apply e riapertura.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
-
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

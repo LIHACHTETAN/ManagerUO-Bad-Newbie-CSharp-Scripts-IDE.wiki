@@ -1,26 +1,10 @@
 # Age of Power — guida a Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
+[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Parti e meccanismi](#parti-e-meccanismi) · [Chiavi](#chiavi) · [Gioielli normali e Golden](#gioielli-normali-e-golden) · [Anelli di rigenerazione](#anelli-di-rigenerazione) · [Gioielli delle caratteristiche](#gioielli-delle-caratteristiche) · [Attrezzi di Carpentry](#attrezzi-di-carpentry) · [Attrezzi](#attrezzi) · [Fili metallici](#fili-metallici) · [Contenitori e recipienti](#contenitori-e-recipienti) · [Stoviglie e piccoli oggetti](#stoviglie-e-piccoli-oggetti) · [Illuminazione](#illuminazione) · [Armatura Daemon Bone Armor](#armatura-daemon-bone-armor) · [Armatura Wyrm Bone Armor](#armatura-wyrm-bone-armor) · [Addon per la casa](#addon-per-la-casa)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Un campo vuoto per l'abilità viene indicato come **sconosciuto**.
 
@@ -206,25 +190,3 @@ La colonna si chiama `Tinkering & Alchemy` e ogni pezzo riporta `95%`; non è in
 | Oven | 80% | 200 iron ingots |
 
 Vedi anche: [crafting](IT-Age-of-Power-Crafting), [armature](IT-Age-of-Power-Crafting-Armor), [Carpentry](IT-Age-of-Power-Crafting-Carpentry), [risorse](IT-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
-
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

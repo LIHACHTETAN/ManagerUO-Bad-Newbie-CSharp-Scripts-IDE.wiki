@@ -1,6 +1,6 @@
 # UO.WaitGump
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
 
 ClassicUO • Runtime API
 
@@ -11,6 +11,8 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
+UO.WaitGump(triggerId:Integer) -> Unit
+UO.WaitGump(triggerId:String) -> Unit
 UO.WaitGump(Value:Any) -> Unit
 UO.WaitGump(trigger1:Any, trigger2:Any) -> Unit
 UO.WaitGump(trigger1:Any, trigger2:Any, trigger3:Any) -> Unit
@@ -27,8 +29,6 @@ UO.WaitGump(trigger1:Any, trigger2:Any, trigger3:Any, trigger4:Any, trigger5:Any
 UO.WaitGump(trigger1:Any, trigger2:Any, trigger3:Any, trigger4:Any, trigger5:Any, trigger6:Any, trigger7:Any, trigger8:Any, trigger9:Any, trigger10:Any, trigger11:Any, trigger12:Any, trigger13:Any, trigger14:Any) -> Unit
 UO.WaitGump(trigger1:Any, trigger2:Any, trigger3:Any, trigger4:Any, trigger5:Any, trigger6:Any, trigger7:Any, trigger8:Any, trigger9:Any, trigger10:Any, trigger11:Any, trigger12:Any, trigger13:Any, trigger14:Any, trigger15:Any) -> Unit
 UO.WaitGump(trigger1:Any, trigger2:Any, trigger3:Any, trigger4:Any, trigger5:Any, trigger6:Any, trigger7:Any, trigger8:Any, trigger9:Any, trigger10:Any, trigger11:Any, trigger12:Any, trigger13:Any, trigger14:Any, trigger15:Any, trigger16:Any) -> Unit
-UO.WaitGump(triggerId:Integer) -> Unit
-UO.WaitGump(triggerId:String) -> Unit
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

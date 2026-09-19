@@ -1,26 +1,10 @@
 # Age of Power — armi e Bowcraft
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
+[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Armi normali di Blacksmithing](#armi-normali-di-blacksmithing) · [Lavori in Golden](#lavori-in-golden) · [Bowcraft — archi](#bowcraft--archi) · [Bowcraft — balestre](#bowcraft--balestre) · [Creazione della Blood Crossbow](#creazione-della-blood-crossbow) · [Catena di armi Arcane](#catena-di-armi-arcane) · [Oggetti unici non creabili](#oggetti-unici-non-creabili)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [galleria dei risultati di crafting →](IT-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -140,25 +124,3 @@ Le armi devono avere tipo, livello e durata identici. Tipi supportati: `Viking S
 `Cold Bow`, `Venomstrike`, `Orc’s Blade` e `Secret Wizard’s Hat` sono bottino, non ricette normali. `Elven Glefa` e `Dragon bone bow` richiedono una instruction scroll, ma le ricette complete sono sconosciute.
 
 Vedi anche: [crafting](IT-Age-of-Power-Crafting), [Carpentry](IT-Age-of-Power-Crafting-Carpentry), [Tinkering](IT-Age-of-Power-Crafting-Tinkering), [risorse](IT-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
-
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

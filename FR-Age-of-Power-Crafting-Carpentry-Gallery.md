@@ -1,26 +1,10 @@
 # Age of Power — galerie de Carpentry
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
+[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Outils et bâtons](#outils-et-bâtons) · [Boucliers de Blacksmithing répertoriés dans Carpentry](#boucliers-de-blacksmithing-répertoriés-dans-carpentry) · [Mobilier](#mobilier) · [Chaises et bancs](#chaises-et-bancs) · [Boucliers de Carpentry et autres objets](#boucliers-de-carpentry-et-autres-objets) · [Addons](#addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
 
@@ -85,25 +69,3 @@
 | Image | Objet fabriqué |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
-
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

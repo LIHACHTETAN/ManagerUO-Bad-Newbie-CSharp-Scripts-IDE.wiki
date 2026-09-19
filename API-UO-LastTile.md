@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
@@ -25,41 +25,65 @@ UO.LastTile(index:Any) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.LastTile()
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.LastTile()
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 1 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 0 # index
-VAR result = UO.LastTile(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.LastTile(0)
+END SUB
 ```
 
-### 3. Обработка пустого текста
+### Пример 3
 
 ```vb
-VAR result = UO.LastTile()
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR result = UO.LastTile()
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 4. Поиск текста в результате
+### Пример 4
 
 ```vb
-VAR result = UO.LastTile()
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR arg1 = 0 # index
+    VAR result = UO.LastTile(arg1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.LastTile()
+    IF len(result) > 0 THEN
+        UO.Print(result)
+    ELSE
+        UO.Print('Empty')
+    END IF
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.LastTile()
+    IF contains(LCase(result), 'example') THEN
+        UO.Print('Match')
+    END IF
+END SUB
 ```
 
 <details>

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 The values are no longer stored as inert runtime-only strings. Basic passes them into the actual ClassicUO reconnect selection pipeline:
 
@@ -45,56 +45,82 @@ UO.SetARExtParams(ShardName:Any, CharName:Any, UseAtEveryConnect:Any) -> Unit
 - Selection can only succeed if the requested shard/character is actually returned by the server.
 - The connected server's profile folder is created using the actual display server name, for example `Data/Profiles/Age of Power/0x12345678/`.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.SetARExtParams()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # ShardName
-VAR arg2 = 2 # CharName
-VAR arg3 = 3 # UseAtEveryConnect
-VAR result = UO.SetARExtParams(arg1, arg2, arg3)
-UO.Print(CStr(result))
+SUB Main()
+    UO.SetARExtParams('Age of Power', 'LIHACH', 1)
+END SUB
 ```
 
-### 3. Перегрузка: 1 аргументов
+### Пример 2
 
 ```vb
-VAR result = UO.SetARExtParams(1)
-UO.Print(CStr(result))
+SUB Main()
+    # Use current shard/current character as reconnect selection.
+    UO.SetARExtParams()
+END SUB
 ```
 
-### 4. Перегрузка: 2 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.SetARExtParams(1, 2)
-UO.Print(CStr(result))
+SUB Main()
+    UO.SetARExtParams()
+END SUB
 ```
 
-### 5. Явные аргументы и сохранение результата
+### Пример 4
 
 ```vb
-VAR result = UO.SetARExtParams()
-UO.Print(CStr(result))
+SUB Main()
+    VAR arg1 = 1 # ShardName
+    VAR arg2 = 2 # CharName
+    VAR arg3 = 3 # UseAtEveryConnect
+    UO.SetARExtParams(arg1, arg2, arg3)
+END SUB
 ```
 
-### 6. Получение результата внутри процедуры
+### Пример 5
+
+```vb
+SUB Main()
+    UO.SetARExtParams(1)
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    UO.SetARExtParams(1, 2)
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    UO.SetARExtParams()
+END SUB
+```
+
+### Пример 8
 
 ```vb
 SUB ReadResult()
-    VAR result = UO.SetARExtParams()
-    UO.Print(CStr(result))
+    UO.SetARExtParams()
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

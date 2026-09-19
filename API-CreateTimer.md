@@ -11,15 +11,8 @@ CreateTimer создаёт остановленный таймер обратн�
 ## Точный синтаксис
 
 ```text
-CreateTimer(milliseconds, handler) -> Object (ScriptTimer)
-CreateTimer(milliseconds, handler, repeating) -> Object (ScriptTimer)
-timer.Start() -> Unit
-timer.Stop() -> Unit
-timer.Dispose() -> Unit
-timer.Enabled() -> Integer (0/1)
-timer.Interval() -> Integer (ms)
-timer.SetInterval(milliseconds) -> Unit
-Using timer ... End Using
+CreateTimer(milliseconds:Any, handler:Any) -> Object
+CreateTimer(milliseconds:Any, handler:Any, repeating:Any) -> Object
 ```
 
 ## Параметры

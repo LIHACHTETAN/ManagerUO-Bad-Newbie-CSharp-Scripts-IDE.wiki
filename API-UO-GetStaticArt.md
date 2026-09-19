@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
 
@@ -34,25 +34,37 @@ Requires decodable art assets in the active ClassicUO data source. Empty Array m
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.GetStaticArt(1, -1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # ObjType
-VAR arg2 = -1 # Hue
-VAR result = UO.GetStaticArt(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.GetStaticArt(0x0190, -1)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.GetStaticArt(1, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # ObjType
+    VAR arg2 = -1 # Hue
+    VAR result = UO.GetStaticArt(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
@@ -61,7 +73,10 @@ SUB ReadResult()
     VAR result = UO.GetStaticArt(arg1, arg2)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

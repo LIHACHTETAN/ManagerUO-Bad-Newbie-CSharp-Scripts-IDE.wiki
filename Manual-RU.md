@@ -1,54 +1,6 @@
 # ClassicUO — полное руководство на русском языке
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## Быстрый старт
-
-- [Главная](Manual-RU)
-- [О проекте](About-the-Project)
-- [Установка](Installation)
-- [Редакции и состав](Editions-and-Package-Layout)
-- [Языки](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Возможности Bad Newbie](Bad-Newbie-Features)
-- [Шрифты и цвета](Typography-and-Fonts)
-- [Hover Cards и Info Bar](Hover-Cards-and-Info-Bar)
-- [Каст и движение](Cast-Indicators-and-Movement)
-- [Локализация](Localization)
-- [Настройки и профили](Settings-and-Profiles)
-
-## Age of Power
-
-- [Обзор мира](Age-of-Power)
-- [Консольные команды](Age-of-Power-Console-Commands)
-- [Квесты и NPC](Age-of-Power-Quests)
-- [Крафт — оглавление](Age-of-Power-Crafting)
-- [Каталог предметов: ресурсы, навыки и инструменты](Item-Guide-Age-of-Power)
-- [Ресурсы и способы получения](Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](Basic-IDE-Runtime)
-- [Basic IDE](Basic-IDE)
-- [Быстрый старт скриптов](Scripting-Quick-Start)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual и Inspector](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Алфавитный указатель API](Runtime-API-Alphabetical-Index)
-- [Аудит Runtime API](Runtime-API-Audit)
-
-## Разработка и публикация
-
-- [Архитектура](Project-Architecture)
-- [Сборка из исходников](Build-from-Source)
-- [Тестирование](Testing-and-Verification)
-- [Решение проблем](Troubleshooting)
-- [FAQ](FAQ)
-- [Безопасность и правила](Security-and-Server-Rules)
-- [Порядок загрузки файлов](Upload-Order)
-- [Публикация Wiki](Publishing-the-Wiki)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — Киев, воин и украинская символика](images/wiki-hero-kyiv-warrior.png)
 
@@ -237,25 +189,3 @@ AutoLoad-файлы находятся непосредственно в `Autolo
 - Не сохраняется параметр: нажмите Apply, проверьте право записи в папку настроек и убедитесь, что профили разных установок не смешаны.
 
 Полный список решений находится в [разделе устранения неполадок](Troubleshooting).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
 Включает/выключает разрешение на изменение погоды.
 
@@ -27,39 +27,66 @@ UO.FilterWeather(enabled:Any) -> Unit
 
 `enabled` — TRUE/FALSE or 1/0.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.FilterWeather()
+SUB Main()
+    VAR result = UO.FilterWeather()
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 1 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # enabled
-UO.FilterWeather(arg1)
+SUB Main()
+    UO.FilterWeather(0)
+END SUB
 ```
 
-### 3. Условный вызов из игрового скрипта
+### Пример 3
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
     UO.FilterWeather()
-END IF
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # enabled
+    UO.FilterWeather(arg1)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        UO.FilterWeather()
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB RunAction()
     UO.FilterWeather()
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

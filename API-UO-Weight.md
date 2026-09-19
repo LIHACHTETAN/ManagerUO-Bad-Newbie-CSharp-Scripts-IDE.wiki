@@ -1,6 +1,6 @@
 # UO.Weight
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Характеристики персонажа](Runtime-API-38-Character-Stats)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 

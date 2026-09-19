@@ -1,26 +1,10 @@
 # Age of Power — Tinkering gallery
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
+[Age of Power](EU-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Parts and mechanisms](#parts-and-mechanisms) · [Keys](#keys) · [Jewelry](#jewelry) · [Regeneration rings](#regeneration-rings) · [Stat jewelry](#stat-jewelry) · [Carpentry tools](#carpentry-tools) · [Tools](#tools) · [Wires](#wires) · [Containers](#containers) · [Utensils](#utensils) · [Lighting](#lighting) · [Daemon Bone Armor](#daemon-bone-armor) · [House addons](#house-addons) · [Wyrm Bone Armor](#wyrm-bone-armor)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Gallery of Age of Power crafting results. Ingredients are not presented as finished items.
 
@@ -215,25 +199,3 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
-
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

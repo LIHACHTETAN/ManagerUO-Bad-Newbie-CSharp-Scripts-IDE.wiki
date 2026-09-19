@@ -1,26 +1,10 @@
 # Age of Power — Carpentry
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
+[Age of Power](EU-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Boards](#boards) · [Tables and counters](#tables-and-counters) · [Containers and furniture](#containers-and-furniture) · [Chairs and benches](#chairs-and-benches) · [Colored-board furniture](#colored-board-furniture) · [Piano parts](#piano-parts) · [Signs](#signs) · [Shields and miscellaneous items](#shields-and-miscellaneous-items) · [Staves and tools](#staves-and-tools) · [Addons](#addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Visual variants with the same name and recipe are combined into one row with a variant count.
 
@@ -197,25 +181,3 @@ Properties and stat requirements not listed below are unknown.
 The item is named `Folded blanket poo`; whether this is a typo is unknown.
 
 See also: [crafting](EU-Age-of-Power-Crafting), [weapons](EU-Age-of-Power-Crafting-Weapons), [Tinkering](EU-Age-of-Power-Crafting-Tinkering), [resources](EU-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
-
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

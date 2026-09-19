@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Localization](UO-Topic-localization)
 
 Возвращает CodePage кодировки Encoding.Default текущего .NET runtime. Это не переключатель языка клиента и не обещание Windows ANSI-кодировки; современный .NET обычно возвращает UTF-8 (65001).
 
@@ -16,34 +16,41 @@ UO.GetUserCodepage() -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.GetUserCodepage()
-UO.Print(CStr(result))
-```
-
-### 2. Условие по полученному числу
+### Пример 1
 
 ```vb
-VAR result = UO.GetUserCodepage()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.GetUserCodepage()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.GetUserCodepage()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 3
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.GetUserCodepage()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

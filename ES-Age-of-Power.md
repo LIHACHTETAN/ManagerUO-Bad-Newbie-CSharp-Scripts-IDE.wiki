@@ -1,26 +1,10 @@
 # Age of Power — guía del servidor
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
-- [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Basic](ES-Basic)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
-- [Idiomas](Languages)
+[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Secciones](#secciones) · [Nota importante sobre los comandos](#nota-importante-sobre-los-comandos)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Esta sección trata el servidor de juego **Age of Power** por separado de la documentación de ClassicUO y Basic IDE.
 
@@ -47,25 +31,3 @@ Esta sección trata el servidor de juego **Age of Power** por separado de la doc
 Los comandos de Age of Power se envían al servidor como habla. No son comandos de la consola local de ClassicUO ni forman parte del [Manual de API de Basic](ES-API-Manual). Un script de Basic los envía mediante `UO.Say(...)`.
 
 Véase también: [manual en español](Manual-ES).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
-- [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Basic](ES-Basic)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
-- [Idiomas](Languages)
-
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

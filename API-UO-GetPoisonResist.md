@@ -1,6 +1,6 @@
 # UO.GetPoisonResist
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сопротивления](Runtime-API-21-Resistances)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 

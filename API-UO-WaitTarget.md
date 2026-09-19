@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
 
 Компактный выбор автоматической цели. Конкретный serial/именованный объект ставится в очередь напрямую. Значения 0 и -1 включают поиск по загруженным персонажам/предметам с фильтрами type, color, distance, notoriety, nearest и maxZ; учитывается Ignore. При отсутствии совпадения подготовленная цель очищается. Команда не начинает каст или применение предмета.
 
@@ -34,77 +34,98 @@ UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any, near
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Практический пример
+### Пример 1
 
 ```vb
-UO.WaitTarget(self)
+SUB Main()
+    UO.WaitTarget(self)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 7 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = self # target
-VAR arg2 = 0x0EED # type
-VAR arg3 = -1 # color
-VAR arg4 = 5 # distance
-VAR arg5 = -1 # notoriety
-VAR arg6 = 1 # nearest
-VAR arg7 = 7 # maxZ
-UO.WaitTarget(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-```
-
-### 3. Перегрузка: 2 аргументов
-
-```vb
-UO.WaitTarget(self, 0x0EED)
-```
-
-### 4. Перегрузка: 3 аргументов
-
-```vb
-UO.WaitTarget(self, 0x0EED, -1)
-```
-
-### 5. Перегрузка: 4 аргументов
-
-```vb
-UO.WaitTarget(self, 0x0EED, -1, 5)
-```
-
-### 6. Перегрузка: 5 аргументов
-
-```vb
-UO.WaitTarget(self, 0x0EED, -1, 5, -1)
-```
-
-### 7. Перегрузка: 6 аргументов
-
-```vb
-UO.WaitTarget(self, 0x0EED, -1, 5, -1, 1)
-```
-
-### 8. Условный вызов из игрового скрипта
-
-```vb
-IF UO.Connected THEN
+SUB Main()
     VAR arg1 = self # target
-    UO.WaitTarget(arg1)
-END IF
+    VAR arg2 = 0x0EED # type
+    VAR arg3 = -1 # color
+    VAR arg4 = 5 # distance
+    VAR arg5 = -1 # notoriety
+    VAR arg6 = 1 # nearest
+    VAR arg7 = 7 # maxZ
+    UO.WaitTarget(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+END SUB
 ```
 
-### 9. Повторное использование через процедуру
+### Пример 3
+
+```vb
+SUB Main()
+    UO.WaitTarget(self, 0x0EED)
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    UO.WaitTarget(self, 0x0EED, -1)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    UO.WaitTarget(self, 0x0EED, -1, 5)
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    UO.WaitTarget(self, 0x0EED, -1, 5, -1)
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    UO.WaitTarget(self, 0x0EED, -1, 5, -1, 1)
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = self # target
+        UO.WaitTarget(arg1)
+    END IF
+END SUB
+```
+
+### Пример 9
 
 ```vb
 SUB RunAction()
     VAR arg1 = self # target
     UO.WaitTarget(arg1)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

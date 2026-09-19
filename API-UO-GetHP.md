@@ -1,6 +1,6 @@
 # UO.GetHP
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Характеристики персонажа](Runtime-API-38-Character-Stats)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 
@@ -12,9 +12,9 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetHP() -> Integer
-UO.GetHP(ObjID:Any) -> Any
 UO.GetHP(id:Integer) -> Integer
 UO.GetHP(id:String) -> Integer
+UO.GetHP(ObjID:Any) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

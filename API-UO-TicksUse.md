@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 Возвращает сохранённую метку UO.Timer для применения объекта. Единица — десятая доля секунды.
 
@@ -16,34 +16,41 @@ UO.TicksUse() -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.TicksUse()
-UO.Print(CStr(result))
-```
-
-### 2. Условие по полученному числу
+### Пример 1
 
 ```vb
-VAR result = UO.TicksUse()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.TicksUse()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.TicksUse()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 3
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.TicksUse()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

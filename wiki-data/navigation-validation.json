@@ -1,0 +1,23 @@
+{
+  "pages": 2114,
+  "changedPages": 1138,
+  "internalLinksChecked": 70413,
+  "registeredNames": 811,
+  "classifiedUO": 743,
+  "basicGuides": 51,
+  "errors": [],
+  "preExistingLinkErrors": [],
+  "exampleVerification": {
+    "registrations": 1305,
+    "commandNames": 811,
+    "examples": 11339,
+    "files": 3579,
+    "checkedCalls": 43032,
+    "dynamicObjectCalls": 1982,
+    "dynamicCallbackCalls": 44,
+    "pureCalculationChecks": 286,
+    "errors": [],
+    "note": "Examples were parsed/loaded and direct function names/argument counts checked. Gameplay, dynamic object methods and string-selected callbacks were not executed.",
+    "scope": "Source project external API Manual plus 36 new Wiki topic pages and the return-values guide. Gameplay was not executed."
+  }
+}

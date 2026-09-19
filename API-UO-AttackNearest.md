@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Бой и способности](Runtime-API-01-Combat-and-Abilities)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
 
 Выбирает персонажа по notoriety и дополнительным фильтрам distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly, затем посылает запрос атаки. classMask сопоставляется с загруженным текстом имени, титула и экипировки, а не со скрытым серверным классом. Возвращаемое ненулевое значение — выбранный serial; 0 — подходящей цели нет. Поддерживается 1–9 аргументов.
 
@@ -40,92 +40,112 @@ UO.AttackNearest(notoriety:Any, distance:Any, body:Any, maxZ:Any, nearest:Any, c
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.AttackNearest(-1)
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 9 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = -1 # notoriety
-VAR arg2 = 5 # distance
-VAR arg3 = -1 # body
-VAR arg4 = 4 # maxZ
-VAR arg5 = 1 # nearest
-VAR arg6 = -1 # color
-VAR arg7 = 7 # classMask
-VAR arg8 = 8 # aliveOnly
-VAR arg9 = 9 # visibleOnly
-VAR result = UO.AttackNearest(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5, -1)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5, -1, 4)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5, -1, 4, 1)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 6 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5, -1, 4, 1, -1)
-UO.Print(CStr(result))
-```
-
-### 8. Перегрузка: 7 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5, -1, 4, 1, -1, 7)
-UO.Print(CStr(result))
-```
-
-### 9. Перегрузка: 8 аргументов
-
-```vb
-VAR result = UO.AttackNearest(-1, 5, -1, 4, 1, -1, 7, 8)
-UO.Print(CStr(result))
-```
-
-### 10. Условие по полученному числу
-
-```vb
-VAR arg1 = -1 # notoriety
-VAR result = UO.AttackNearest(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.AttackNearest(-1)
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 11. Результат через собственную функцию
+### Пример 2
+
+```vb
+SUB Main()
+    VAR arg1 = -1 # notoriety
+    VAR arg2 = 5 # distance
+    VAR arg3 = -1 # body
+    VAR arg4 = 4 # maxZ
+    VAR arg5 = 1 # nearest
+    VAR arg6 = -1 # color
+    VAR arg7 = 7 # classMask
+    VAR arg8 = 8 # aliveOnly
+    VAR arg9 = 9 # visibleOnly
+    VAR result = UO.AttackNearest(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5, -1, 4)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5, -1, 4, 1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5, -1, 4, 1, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5, -1, 4, 1, -1, 7)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR result = UO.AttackNearest(-1, 5, -1, 4, 1, -1, 7, 8)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 10
+
+```vb
+SUB Main()
+    VAR arg1 = -1 # notoriety
+    VAR result = UO.AttackNearest(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 11
 
 ```vb
 FUNCTION ReadResult()
@@ -133,8 +153,11 @@ FUNCTION ReadResult()
     VAR result = UO.AttackNearest(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

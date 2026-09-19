@@ -1,6 +1,6 @@
 # UO.InJournal
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
 
 ClassicUO • Runtime API
 
@@ -11,14 +11,14 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
+UO.InJournal(pattern:String) -> Integer
 UO.InJournal(Str:Any) -> Any
+UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any, caseSensitive:Any) -> Integer
-UO.InJournal(pattern:String) -> Integer
-UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

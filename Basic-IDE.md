@@ -1,26 +1,31 @@
 # Basic IDE
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Навигация по разделу
+
+| Тема | Подробнее |
+| --- | --- |
+| Overview | [Открытие IDE](Basic-IDE-Runtime) |
+| Explorer | [Файлы и панели](Basic-IDE) |
+| Editor | [Редактор и автодополнение](Basic-IDE) |
+| Outline | [Процедуры и функции](Basic-IDE) |
+| Problems | [Проверка и ошибки](Basic-IDE) |
+| Output | [Вывод скрипта](Basic-IDE) |
+| Debug Console | [Отладчик](Basic-IDE) |
+| API Inspector | [Inspector и справочник](API-Manual-and-Inspector) |
+| Variables | [Locals и globals](Basic-IDE) |
+| Watch | [Выражения наблюдения](Basic-IDE) |
+| Call Stack | [Стек вызовов](Basic-IDE) |
+| Run | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Pause | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Stop | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Restart | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Breakpoints | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Step Into | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Step Over | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Step Out | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
+| Keyboard Shortcuts | [Клавиши и управление выполнением](Basic-IDE#команды-run) |
 
 ![Basic IDE — встроенная среда разработки](images/basic-ide-ukrainian.png)
 
@@ -97,25 +102,3 @@
 - перед запуском IDE предлагает сохранить несохранённый текст.
 
 Закрытие окна IDE не останавливает уже запущенные скрипты, пока работает ClassicUO Runtime. После повторного открытия состояние должно снова отображаться.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

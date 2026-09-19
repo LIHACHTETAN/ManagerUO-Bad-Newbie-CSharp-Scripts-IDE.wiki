@@ -1,26 +1,10 @@
 # Age of Power — галерея Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
+[Age of Power](UA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Деталі та механізми](#деталі-та-механізми) · [Ключі](#ключі) · [Біжутерія](#біжутерія) · [Кільця регенерації](#кільця-регенерації) · [Біжутерія характеристик](#біжутерія-характеристик) · [Інструменти Carpentry](#інструменти-carpentry) · [Інструменти](#інструменти) · [Дроти](#дроти) · [Контейнери](#контейнери) · [Посуд](#посуд) · [Освітлення](#освітлення) · [Daemon Bone Armor](#daemon-bone-armor) · [Будинкові аддони](#будинкові-аддони) · [Wyrm Bone Armor](#wyrm-bone-armor)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Показано готові результати крафту Age of Power; інгредієнти до галереї не входять.
 
@@ -215,25 +199,3 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
-
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

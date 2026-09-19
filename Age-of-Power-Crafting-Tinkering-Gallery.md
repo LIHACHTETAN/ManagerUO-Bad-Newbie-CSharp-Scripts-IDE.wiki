@@ -1,26 +1,10 @@
 # Age of Power — галерея Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Parts and mechanisms](#parts-and-mechanisms) · [Keys](#keys) · [Jewelry](#jewelry) · [Regeneration rings](#regeneration-rings) · [Stat jewelry](#stat-jewelry) · [Carpentry tools](#carpentry-tools) · [Tools](#tools) · [Wires](#wires) · [Containers](#containers) · [Utensils](#utensils) · [Lighting](#lighting) · [Daemon Bone Armor](#daemon-bone-armor) · [House addons](#house-addons) · [Wyrm Bone Armor](#wyrm-bone-armor)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Галерея готовых предметов Tinkering Age of Power.
 
@@ -216,25 +200,3 @@
 | ![Wyrm bone Gloves — Age of Power](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,26 +1,10 @@
 # Age of Power — Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
+[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[부품과 기계 장치](#부품과-기계-장치) · [열쇠](#열쇠) · [일반 및 Golden 장신구](#일반-및-golden-장신구) · [재생 반지](#재생-반지) · [능력치 장신구](#능력치-장신구) · [Carpentry 도구](#carpentry-도구) · [도구](#도구) · [철사](#철사) · [용기](#용기) · [식기와 소품](#식기와-소품) · [조명](#조명) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [주택 addons](#주택-addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 비어 있는 기술 칸은 **알 수 없음**으로 표시합니다.
 
@@ -206,25 +190,3 @@
 | Oven | 80% | 200 iron ingots |
 
 함께 보기: [제작](KO-Age-of-Power-Crafting), [방어구](KO-Age-of-Power-Crafting-Armor), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [자원](KO-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

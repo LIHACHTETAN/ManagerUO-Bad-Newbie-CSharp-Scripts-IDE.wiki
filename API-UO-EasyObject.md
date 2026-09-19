@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сохранённые объекты](Runtime-API-05-Stored-Objects)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 Выводит сериал обьекта в формате EasyUO.
 
@@ -24,42 +24,69 @@ UO.EasyObject(name:Any, object:Any) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.EasyObject('example')
+SUB Main()
+    VAR result = UO.EasyObject(0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 2 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 'example' # name
-VAR arg2 = self # object
-UO.EasyObject(arg1, arg2)
+SUB Main()
+    UO.EasyObject('example', self)
+END SUB
 ```
 
-### 3. Условный вызов из игрового скрипта
+### Пример 3
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
+    UO.EasyObject('example')
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
     VAR arg1 = 'example' # name
-    UO.EasyObject(arg1)
-END IF
+    VAR arg2 = self # object
+    UO.EasyObject(arg1, arg2)
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 5
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 'example' # name
+        UO.EasyObject(arg1)
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB RunAction()
     VAR arg1 = 'example' # name
     UO.EasyObject(arg1)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

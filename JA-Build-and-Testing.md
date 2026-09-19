@@ -1,26 +1,6 @@
 # ソースからのビルドとテスト
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 開発環境
 
@@ -95,25 +75,3 @@ npm run build
 ZIP 作成後は、新しい一時フォルダーへ展開し、staging tree と各ファイルの SHA-256 を比較し、両方の実行 payload に native probes を再実行します。ZIP 自体の SHA-256 は隣接する `.sha256.txt` に書きますが、Wiki に特定の配布物だけの値を固定記載しません。
 
 自動テストは実サーバー試験の代用ではありません。server gump、shard 固有 packet extension、ゲームデータ互換性、フォント、hover、Info Bar、キャスト表示、移動を手動確認してください。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

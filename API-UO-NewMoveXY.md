@@ -1,6 +1,6 @@
 # UO.NewMoveXY
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск маршрута](Runtime-API-25-Pathfinding)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
 
 ClassicUO • Runtime API
 

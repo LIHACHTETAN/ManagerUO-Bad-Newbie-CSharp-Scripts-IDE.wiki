@@ -1,26 +1,10 @@
 # Age of Power — Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[零件與機構](#零件與機構) · [鑰匙](#鑰匙) · [標準與 Golden 珠寶](#標準與-golden-珠寶) · [再生戒指](#再生戒指) · [屬性珠寶](#屬性珠寶) · [Carpentry 工具](#carpentry-工具) · [工具](#工具) · [金屬線](#金屬線) · [容器與器皿](#容器與器皿) · [餐具與小物品](#餐具與小物品) · [照明](#照明) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [房屋 addons](#房屋-addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 空白的技能欄位會顯示為 **未知**。
 
@@ -206,25 +190,3 @@
 | Oven | 80% | 200 iron ingots |
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[護甲](ZH-Age-of-Power-Crafting-Armor)、[Carpentry](ZH-Age-of-Power-Crafting-Carpentry)、[資源](ZH-Age-of-Power-Resources)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

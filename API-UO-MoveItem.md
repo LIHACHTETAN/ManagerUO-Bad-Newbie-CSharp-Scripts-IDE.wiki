@@ -1,6 +1,6 @@
 # UO.MoveItem
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 ClassicUO • Runtime API
 
@@ -14,9 +14,9 @@ ClassicUO • Runtime API
 UO.MoveItem(id:Any) -> Integer
 UO.MoveItem(id:Any, amount:Any) -> Integer
 UO.MoveItem(id:Any, amount:Any, targetContainer:Any) -> Integer
-UO.MoveItem(id:Any, amount:Any, targetContainer:Any, x:Any, y:Any, z:Any) -> Integer
 UO.MoveItem(item:Any, amount:Any, container:Any, x:Any) -> Integer
 UO.MoveItem(item:Any, amount:Any, container:Any, x:Any, y:Any) -> Integer
+UO.MoveItem(id:Any, amount:Any, targetContainer:Any, x:Any, y:Any, z:Any) -> Integer
 UO.MoveItem(item:Any, amount:Any, container:Any, x:Any, y:Any, z:Any, timeout:Any) -> Integer
 UO.MoveItem(item:Any, amount:Any, container:Any, x:Any, y:Any, z:Any, timeout:Any, waitConfirmation:Any) -> Integer
 ```

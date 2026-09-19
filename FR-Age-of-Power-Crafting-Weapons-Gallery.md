@@ -1,26 +1,10 @@
 # Age of Power — galerie des armes
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
+[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Armes de Blacksmithing](#armes-de-blacksmithing) · [Ouvrages en Golden](#ouvrages-en-golden) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [Armes à instruction scroll](#armes-à-instruction-scroll)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
 
@@ -112,25 +96,3 @@
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
-
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,6 @@
 # UO.GetPetsCurrent
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Именованные параметры](Runtime-API-08-Named-Parameters)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mobiles](UO-Topic-mobiles)
 
 ClassicUO • Runtime API
 

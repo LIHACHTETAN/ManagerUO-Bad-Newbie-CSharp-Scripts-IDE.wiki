@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Положительный результат требует достижения конечной точки. Превышение лимита обхода и недопустимые координаты не считаются успехом.
 
@@ -42,30 +42,58 @@ For the meaning of algorithm values and flags, see `UO.LOSOptions`.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.CheckLOS(1, 2, 3, 4, 5, 6, 7)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # Xfrom
-VAR arg2 = 2 # Yfrom
-VAR arg3 = 3 # Zfrom
-VAR arg4 = 4 # Xto
-VAR arg5 = 5 # Yto
-VAR arg6 = 6 # Zto
-VAR arg7 = 7 # WorldNum
-VAR result = UO.CheckLOS(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-UO.Print(CStr(result))
+SUB Main()
+    VAR x1 = UO.GetX('self')
+    VAR y1 = UO.GetY('self')
+    VAR z1 = UO.GetZ('self')
+
+    UO.LOSOptions(3)
+    VAR visible = UO.CheckLOS(x1, y1, z1, x1 + 10, y1, z1, UO.WorldNum())
+    UO.Print(visible)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    # Require diagonal corner clearance too
+    UO.LOSOptions(3 + 256)
+    VAR visible = UO.CheckLOS(1000, 1000, 0, 1010, 1010, 0, UO.WorldNum())
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR result = UO.CheckLOS(1, 2, 3, 4, 5, 6, 7)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # Xfrom
+    VAR arg2 = 2 # Yfrom
+    VAR arg3 = 3 # Zfrom
+    VAR arg4 = 4 # Xto
+    VAR arg5 = 5 # Yto
+    VAR arg6 = 6 # Zto
+    VAR arg7 = 7 # WorldNum
+    VAR result = UO.CheckLOS(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
 
 ```vb
 SUB ReadResult()
@@ -79,7 +107,10 @@ SUB ReadResult()
     VAR result = UO.CheckLOS(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

@@ -1,6 +1,6 @@
 # UO.Name
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Именованные параметры](Runtime-API-08-Named-Parameters)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 ClassicUO • Runtime API
 

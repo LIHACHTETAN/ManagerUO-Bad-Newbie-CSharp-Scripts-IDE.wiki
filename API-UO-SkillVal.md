@@ -2,15 +2,15 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Навыки](Runtime-API-18-Skills)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 ## Синтаксис
 
 ```text
-UO.SkillVal(skill:Any, variant:Any) -> Integer
 UO.SkillVal(skillName:String) -> Integer
+UO.SkillVal(skill:Any, variant:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -31,36 +31,50 @@ UO.SkillVal(skillName:String) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.SkillVal('Hiding')
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.SkillVal(0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 2 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 'Hiding' # skill
-VAR arg2 = 2 # variant
-VAR result = UO.SkillVal(arg1, arg2)
-UO.Print(CStr(result))
-```
-
-### 3. Условие по полученному числу
-
-```vb
-VAR arg1 = 'Hiding' # skillName
-VAR result = UO.SkillVal(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.SkillVal('Hiding')
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 4. Результат через собственную функцию
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 'Hiding' # skill
+    VAR arg2 = 2 # variant
+    VAR result = UO.SkillVal(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 'Hiding' # skillName
+    VAR result = UO.SkillVal(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 5
 
 ```vb
 FUNCTION ReadResult()
@@ -68,8 +82,11 @@ FUNCTION ReadResult()
     VAR result = UO.SkillVal(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

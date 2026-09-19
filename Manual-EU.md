@@ -1,54 +1,6 @@
 # ClassicUO — English Guide
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## Quick start
-
-- [Home](Manual-EU)
-- [About the project](Manual-EU)
-- [Installation](EU-Installation)
-- [Editions and package layout](Manual-EU)
-- [Languages](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Bad Newbie features](EU-Bad-Newbie)
-- [Fonts and colors](EU-Bad-Newbie)
-- [Hover Cards and Info Bar](EU-Bad-Newbie)
-- [Casting and movement](EU-Bad-Newbie)
-- [Localization](EU-Bad-Newbie)
-- [Settings and profiles](EU-Bad-Newbie)
-
-## Age of Power
-
-- [World overview](EU-Age-of-Power)
-- [Console commands](EU-Age-of-Power-Console-Commands)
-- [Quests and NPCs](EU-Age-of-Power-Quests)
-- [Crafting — index](EU-Age-of-Power-Crafting)
-- [Item catalogue: resources, skills and tools](EU-Item-Guide-Age-of-Power)
-- [Resources and acquisition methods](EU-Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](EU-Basic)
-- [Basic IDE](EU-Basic)
-- [Script quick start](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual and Inspector](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Alphabetical API index](Runtime-API-Alphabetical-Index)
-- [Runtime API audit](Runtime-API-Audit)
-
-## Development and publishing
-
-- [Architecture](EU-Build-and-Testing)
-- [Build from source](EU-Build-and-Testing)
-- [Testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [FAQ](EU-Troubleshooting)
-- [Security and rules](EU-Troubleshooting)
-- [File upload order](EU-Build-and-Testing)
-- [Publishing the Wiki](EU-Build-and-Testing)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — Kyiv, warrior and Ukrainian symbolism](images/wiki-hero-kyiv-warrior.png)
 
@@ -190,25 +142,3 @@ The API audit reports zero missing entries, zero unregistered entries, zero inva
 - Missing NPC cast indicator: check the NPC/Monster switch, non-zero length, visibility range, and whether the server sends a detectable action.
 
 Before using automation, verify the rules of your game server. Never publish account credentials, private profiles, logs, or copyrighted game data.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
-
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

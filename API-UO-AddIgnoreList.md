@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Фильтры поиска](Runtime-API-37-Search-Filters)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Добавляет свойства предмета для поиска в указанный список.
 
@@ -31,36 +31,60 @@ UO.AddIgnoreList(list:Any, type:Any, color:Any) -> Unit
 - `type` — Decimal or 0x-prefixed graphic/body/tile ID; -1/0xFFFF is wildcard only where Behavior explicitly allows it.
 - `color` — Decimal or 0x-prefixed hue; -1 is any/default only where Behavior explicitly allows it.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.AddIgnoreList(1, 0x0EED)
+SUB Main()
+    VAR result = UO.AddIgnoreList(0, 0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # list
-VAR arg2 = 0x0EED # type
-VAR arg3 = -1 # color
-UO.AddIgnoreList(arg1, arg2, arg3)
+SUB Main()
+    UO.AddIgnoreList(0, 0x0190, -1)
+END SUB
 ```
 
-### 3. Условный вызов из игрового скрипта
+### Пример 3
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
+    UO.AddIgnoreList(1, 0x0EED)
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
     VAR arg1 = 1 # list
     VAR arg2 = 0x0EED # type
-    UO.AddIgnoreList(arg1, arg2)
-END IF
+    VAR arg3 = -1 # color
+    UO.AddIgnoreList(arg1, arg2, arg3)
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 5
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 1 # list
+        VAR arg2 = 0x0EED # type
+        UO.AddIgnoreList(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB RunAction()
@@ -68,8 +92,11 @@ SUB RunAction()
     VAR arg2 = 0x0EED # type
     UO.AddIgnoreList(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

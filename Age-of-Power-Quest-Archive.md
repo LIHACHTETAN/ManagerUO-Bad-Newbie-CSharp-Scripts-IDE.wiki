@@ -1,26 +1,10 @@
 # Age of Power — архив квестов и событий
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Квесты и события по датам](#квесты-и-события-по-датам)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Квесты и события по датам
 
@@ -87,25 +71,3 @@
 Всего на момент формирования страницы: **57** публикаций.
 
 См. также: [Age of Power](Age-of-Power), [постоянные квесты](Age-of-Power-Quests), [команды](Age-of-Power-Console-Commands).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
@@ -24,35 +24,49 @@ UO.GetUserStatic(id:Any) -> String
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.GetUserStatic(self)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.GetUserStatic(0)
+END SUB
 ```
 
-### 2. Обработка пустого текста
+### Пример 2
 
 ```vb
-VAR arg1 = self # id
-VAR result = UO.GetUserStatic(arg1)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR result = UO.GetUserStatic(self)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 3. Поиск текста в результате
+### Пример 3
 
 ```vb
-VAR arg1 = self # id
-VAR result = UO.GetUserStatic(arg1)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR arg1 = self # id
+    VAR result = UO.GetUserStatic(arg1)
+    IF len(result) > 0 THEN
+        UO.Print(result)
+    ELSE
+        UO.Print('Empty')
+    END IF
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = self # id
+    VAR result = UO.GetUserStatic(arg1)
+    IF contains(LCase(result), 'example') THEN
+        UO.Print('Match')
+    END IF
+END SUB
 ```
 
 <details>

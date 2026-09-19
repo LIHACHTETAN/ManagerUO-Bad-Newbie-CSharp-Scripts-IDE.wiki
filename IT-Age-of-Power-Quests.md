@@ -1,26 +1,10 @@
 # Age of Power — quest
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
+[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Nozioni di base della Hunter Guild](#nozioni-di-base-della-hunter-guild) · [Posizioni degli NPC delle quest](#posizioni-degli-npc-delle-quest) · [Incarichi permanenti](#incarichi-permanenti) · [Britain — scambio di pozioni con Benedict](#britain--scambio-di-pozioni-con-benedict) · [Sistema permanente del Cult — Mortram, Van e Mika](#sistema-permanente-del-cult--mortram-van-e-mika) · [Shards of the Cult — Mortram (aggiunta 19.08.2025)](#shards-of-the-cult--mortram-aggiunta-19082025)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Nozioni di base della Hunter Guild
 
@@ -77,7 +61,6 @@ Le icone delle quest richiedono `AOP-fonts.zip`. Tra un incarico e l'altro si ap
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![Illustrazione di No-Dachi](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Illustrazione di Composite Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
-
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![Icona di No-Dachi](images/aop/quest/reward-no-dachi.gif) | ![Icona di Composite Bow](images/aop/quest/reward-composite-bow.gif) |
@@ -301,25 +284,3 @@ Tutti e tre gli NPC si trovano a Vesper, a ovest della piazza centrale, alle coo
 - **Ricompensa:** Gold; arciere — un balanced bow; guerriero — uno shield; mago — un wizard's hat.
 
 Gli eventi passati con una data sono elencati nell'[archivio delle quest](IT-Age-of-Power-Quest-Archive). Vedi anche: [Age of Power](IT-Age-of-Power), [comandi console](IT-Age-of-Power-Console-Commands), [crafting](IT-Age-of-Power-Crafting).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
-
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

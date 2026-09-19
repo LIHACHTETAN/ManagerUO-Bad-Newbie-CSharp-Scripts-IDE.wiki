@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Линия видимости](Runtime-API-15-Line-of-Sight)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Закрыть окно клиента Ultima Online.
 
@@ -22,32 +22,49 @@ None; this command's registered overload takes no positional arguments.
 
 No parameters; no argument defaults apply.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.CloseHandle()
-```
-
-### 2. Условный вызов из игрового скрипта
+### Пример 1
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
     UO.CloseHandle()
-END IF
+END SUB
 ```
 
-### 3. Повторное использование через процедуру
+### Пример 2
+
+```vb
+SUB Main()
+    UO.CloseHandle()
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        UO.CloseHandle()
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
     UO.CloseHandle()
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

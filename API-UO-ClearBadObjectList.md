@@ -1,6 +1,6 @@
 # UO.ClearBadObjectList
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Списки и глобальные значения](Runtime-API-33-Lists-and-Globals)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 ClassicUO • Runtime API
 

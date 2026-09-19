@@ -2,15 +2,15 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды каста](Runtime-API-11-Casting-Commands)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Magic](UO-Topic-magic)
 
 Активирует способность оружия по её имени или числовому ID. CastAbility является алиасом UseAbility. Возвращает 0 при неверном ID/отсутствии персонажа; принятие запроса не гарантирует успешный удар на сервере.
 
 ## Синтаксис
 
 ```text
-UO.CastAbility(abilityId:Integer) -> Integer
 UO.CastAbility(abilityName:String) -> Integer
+UO.CastAbility(abilityId:Integer) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -26,27 +26,31 @@ UO.CastAbility(abilityName:String) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.CastAbility('example')
-UO.Print(CStr(result))
-```
-
-### 2. Условие по полученному числу
+### Пример 1
 
 ```vb
-VAR arg1 = 'example' # abilityName
-VAR result = UO.CastAbility(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.CastAbility('example')
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+### Пример 2
+
+```vb
+SUB Main()
+    VAR arg1 = 'example' # abilityName
+    VAR result = UO.CastAbility(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 3
 
 ```vb
 FUNCTION ReadResult()
@@ -54,8 +58,11 @@ FUNCTION ReadResult()
     VAR result = UO.CastAbility(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

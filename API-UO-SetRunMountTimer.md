@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Время и ожидание](Runtime-API-39-Time-and-Waiting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
 
 Sets the ClassicUO player movement completion delay used when **running while mounted**. The value is propagated from Basic runtime state into `MovementSpeed.TimeToCompleteMovement`; it is no longer a state-only compatibility variable.
 
@@ -29,34 +29,48 @@ UO.SetRunMountTimer(Value:Any) -> Unit
 Extremely small values can still be limited in practice by server movement acknowledgements/denials and network latency.
 - This changes the local Basic/ClassicUO movement timing policy; it cannot force a shard to accept movement faster than the server protocol permits.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.SetRunMountTimer(1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # Value
-VAR result = UO.SetRunMountTimer(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    UO.SetRunMountTimer(100)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    UO.SetRunMountTimer(1)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # Value
+    UO.SetRunMountTimer(arg1)
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
     VAR arg1 = 1 # Value
-    VAR result = UO.SetRunMountTimer(arg1)
-    UO.Print(CStr(result))
+    UO.SetRunMountTimer(arg1)
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

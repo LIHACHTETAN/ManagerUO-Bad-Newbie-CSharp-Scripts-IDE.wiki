@@ -1,26 +1,10 @@
 # Age of Power — крафт обладунків
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
+[Age of Power](UA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Обладунки з простого металу](#обладунки-з-простого-металу) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Проста шкіра](#проста-шкіра) · [Кольорова шкіра](#кольорова-шкіра) · [Спеціальні комплекти](#спеціальні-комплекти)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Назва матеріалу в рядку означає, що кожна частина потребує вказаної кількості ingots саме цього матеріалу.
 
@@ -160,25 +144,3 @@
 | Wyrm leather | Доступні `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`; Tailor tools застосовуються до звичайної шкіри, кольорова мусить бути у backpack. Skill, кількості та властивості не вказані. |
 
 Див. також: [крафт](UA-Age-of-Power-Crafting), [Tinkering і bone armor](UA-Age-of-Power-Crafting-Tinkering), [ресурси](UA-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
-
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,26 +1,10 @@
 # Age of Power — Carpentry gallery
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
+[Age of Power](EU-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Tools and staves](#tools-and-staves) · [Blacksmith shields listed in Carpentry page](#blacksmith-shields-listed-in-carpentry-page) · [Furniture](#furniture) · [Chairs and benches](#chairs-and-benches) · [Carpentry shields and other](#carpentry-shields-and-other) · [Addons](#addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Gallery of Age of Power crafting results. Ingredients are not presented as finished items.
 
@@ -85,25 +69,3 @@
 | Image | Crafted result |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
-
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

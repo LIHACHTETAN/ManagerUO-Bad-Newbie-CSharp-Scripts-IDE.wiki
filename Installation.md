@@ -1,31 +1,11 @@
 # Установка
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Требования
 
 - Windows x64;
-- распакованный финальный архив сборки;
+- распакованный архив выбранной сборки;
 - легально полученные игровые данные Ultima Online;
 - доступ к выбранному игровому серверу.
 
@@ -34,7 +14,7 @@
 ## Установка готового клиента
 
 1. Распакуйте архив в отдельную папку с правом записи.
-2. Выберите `client` для полной редакции или `client-without-yoko` для редакции без Basic.
+2. Выберите `Full/client` для полной редакции или `Classic/client` для редакции с отключёнными Bad Newbie и BASIC.
 3. Запустите `ClassicUO.exe`.
 4. Укажите путь к каталогу игровых данных, если клиент запросит его.
 5. Настройте сервер, порт, учётную запись и профиль обычным способом.
@@ -71,25 +51,3 @@ Get-FileHash .\ClassicUO-BadNewbie-BasicIDE.zip -Algorithm SHA256
 - пользовательских шрифтов.
 
 Не копируйте поверх новой версии старые исполняемые файлы, библиотеки IDE или сгенерированные зависимости: это может вернуть артефакты предыдущей сборки.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,26 +1,10 @@
 # Age of Power — 消耗品と Tailoring のギャラリー
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
+[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Tailoring の布製品](#tailoring-の布製品) · [Alchemy の作製品](#alchemy-の作製品) · [魔法耐性エリクサー](#魔法耐性エリクサー) · [Cooking の作製品](#cooking-の作製品)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -169,25 +153,3 @@
 | ![Fried Eggs — Age of Power の作製品](images/aop/crafting/consumables/fried-eggs.gif) | **Fried Eggs** |
 | ![Leg of Lamb — Age of Power の作製品](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — Age of Power の作製品](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

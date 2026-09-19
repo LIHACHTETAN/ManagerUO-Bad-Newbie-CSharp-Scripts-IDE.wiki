@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Creates a persistent client-side overlay entry used by the actual ClassicUO `WorldMapGump`. The map renders line, ellipse, rectangle, direction-arrow and text figure kinds. World-coordinate figures follow the current map transform/zoom; screen-coordinate figures are relative to the map gump. The returned ID is used by `UpdateFigure` and `RemoveFigure`.
 
@@ -32,24 +32,70 @@ The figure is local to this ClassicUO client; no server packet is sent.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.AddFigure(1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # Figure
-VAR result = UO.AddFigure(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    # Red world-space rectangle with a label
+    DIM fig(11)
+    fig[0] = 2
+    fig[1] = 0
+    fig[2] = UO.GetX(self)-3
+    fig[3] = UO.GetY(self)-3
+    fig[4] = UO.GetX(self)+3
+    fig[5] = UO.GetY(self)+3
+    fig[6] = 0
+    fig[7] = 1
+    fig[8] = 255
+    fig[9] = UO.WorldNum()
+    fig[10] = 'Area'
+    VAR figureId = UO.AddFigure(fig)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    # Direction arrow from player toward a world point
+    DIM dirFig(11)
+    dirFig[0] = 3
+    dirFig[1] = 0
+    dirFig[2] = UO.GetX(self)+10
+    dirFig[3] = UO.GetY(self)
+    dirFig[4] = 0
+    dirFig[5] = 0
+    dirFig[6] = 0
+    dirFig[7] = 1
+    dirFig[8] = 65280
+    dirFig[9] = UO.WorldNum()
+    dirFig[10] = 'East'
+    VAR arrowId = UO.AddFigure(dirFig)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR result = UO.AddFigure(1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # Figure
+    VAR result = UO.AddFigure(arg1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
 
 ```vb
 SUB ReadResult()
@@ -57,7 +103,10 @@ SUB ReadResult()
     VAR result = UO.AddFigure(arg1)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

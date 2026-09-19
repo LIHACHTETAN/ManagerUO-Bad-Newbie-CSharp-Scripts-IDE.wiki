@@ -1,26 +1,10 @@
 # Age of Power — Tinkering ギャラリー
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
+[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[部品と機構](#部品と機構) · [鍵](#鍵) · [宝飾品](#宝飾品) · [再生リング](#再生リング) · [宝飾品 delle caratteristiche](#宝飾品-delle-caratteristiche) · [Carpentry 用道具](#carpentry-用道具) · [道具](#道具) · [ワイヤー](#ワイヤー) · [容器](#容器) · [食器類](#食器類) · [照明](#照明) · [Daemon Bone Armor 防具](#daemon-bone-armor-防具) · [家屋アドオン](#家屋アドオン) · [Wyrm Bone Armor 防具](#wyrm-bone-armor-防具)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Age of Power のクラフト成果物ギャラリーです。素材は完成品として表示しません。
 
@@ -215,25 +199,3 @@
 | ![Wyrm bone Gloves — Age of Power の作製品](images/aop/crafting/tinkering/daemon-bone-gloves.png) | **Wyrm bone Gloves** |
 | ![Wyrm bone Arms — Age of Power の作製品](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power の作製品](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

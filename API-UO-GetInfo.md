@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
 
 В текущей реализации принимает точную строку "character" и возвращает имя своего персонажа. Для любого другого значения возвращает строку "UNKNOWN". Это не команда окна Info и не универсальный запрос произвольного свойства.
 
@@ -24,34 +24,40 @@ UO.GetInfo(arg:String) -> String
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Практический пример
+### Пример 1
 
 ```vb
-UO.Print(UO.GetInfo('character'))
+SUB Main()
+    UO.Print(UO.GetInfo('character'))
+END SUB
 ```
 
-### 2. Обработка пустого текста
+### Пример 2
 
 ```vb
-VAR arg1 = 'example' # arg
-VAR result = UO.GetInfo(arg1)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR arg1 = 'example' # arg
+    VAR result = UO.GetInfo(arg1)
+    IF len(result) > 0 THEN
+        UO.Print(result)
+    ELSE
+        UO.Print('Empty')
+    END IF
+END SUB
 ```
 
-### 3. Поиск текста в результате
+### Пример 3
 
 ```vb
-VAR arg1 = 'example' # arg
-VAR result = UO.GetInfo(arg1)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR arg1 = 'example' # arg
+    VAR result = UO.GetInfo(arg1)
+    IF contains(LCase(result), 'example') THEN
+        UO.Print('Match')
+    END IF
+END SUB
 ```
 
 <details>

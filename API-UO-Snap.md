@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Сохраняет снимок клиента через TakeScreenshot. Без аргументов выбираются стандартное имя, quality=100 и includeUi=1. quality ограничивается 1–100; includeUi определяет включение интерфейса. Возвращает результат клиентской операции сохранения.
 
@@ -10,9 +10,9 @@
 
 ```text
 UO.Snap() -> Integer
-UO.Snap(file:Any, quality:Any, includeUI:Any) -> Integer
 UO.Snap(name:String) -> Integer
 UO.Snap(name:String, quality:Integer) -> Integer
+UO.Snap(file:Any, quality:Any, includeUI:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -30,58 +30,71 @@ UO.Snap(name:String, quality:Integer) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.Snap()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 'example.txt' # file
-VAR arg2 = 2 # quality
-VAR arg3 = 3 # includeUI
-VAR result = UO.Snap(arg1, arg2, arg3)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 1 аргументов
-
-```vb
-VAR result = UO.Snap('example')
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.Snap('example', 2)
-UO.Print(CStr(result))
-```
-
-### 5. Условие по полученному числу
-
-```vb
-VAR result = UO.Snap()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.Snap()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 6. Результат через собственную функцию
+### Пример 2
+
+```vb
+SUB Main()
+    VAR arg1 = 'example.txt' # file
+    VAR arg2 = 2 # quality
+    VAR arg3 = 3 # includeUI
+    VAR result = UO.Snap(arg1, arg2, arg3)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR result = UO.Snap('example')
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR result = UO.Snap('example', 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.Snap()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.Snap()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

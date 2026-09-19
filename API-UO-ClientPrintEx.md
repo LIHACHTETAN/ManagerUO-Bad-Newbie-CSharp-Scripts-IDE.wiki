@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Сообщения клиента](Runtime-API-23-Client-Messages)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
@@ -25,29 +25,41 @@ UO.ClientPrintEx(SenderID:Any, Color:Any, Font:Any, Text:Any) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.ClientPrintEx(1, -1, 3, 'example')
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # SenderID
-VAR arg2 = -1 # Color
-VAR arg3 = 3 # Font
-VAR arg4 = 'example' # Text
-VAR result = UO.ClientPrintEx(arg1, arg2, arg3, arg4)
-UO.Print(CStr(result))
+SUB Main()
+    UO.ClientPrintEx(self, -1, 0, 'example text')
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    UO.ClientPrintEx(1, -1, 3, 'example')
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # SenderID
+    VAR arg2 = -1 # Color
+    VAR arg3 = 3 # Font
+    VAR arg4 = 'example' # Text
+    UO.ClientPrintEx(arg1, arg2, arg3, arg4)
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
@@ -55,10 +67,12 @@ SUB ReadResult()
     VAR arg2 = -1 # Color
     VAR arg3 = 3 # Font
     VAR arg4 = 'example' # Text
-    VAR result = UO.ClientPrintEx(arg1, arg2, arg3, arg4)
-    UO.Print(CStr(result))
+    UO.ClientPrintEx(arg1, arg2, arg3, arg4)
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

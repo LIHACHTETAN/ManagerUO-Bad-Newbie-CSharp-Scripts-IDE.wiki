@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск предметов](Runtime-API-27-Item-Search)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Resolves the named list created in runtime state, then executes the same Search Core used by FindType/FindNotoriety. The list name is not treated as a numeric type string.
 
@@ -40,84 +40,118 @@ The named list must exist in runtime state. Missing/empty lists produce the docu
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.FindList(1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindList(0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 7 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # list
-VAR arg2 = backpack # container
-VAR arg3 = 5 # distance
-VAR arg4 = -1 # notoriety
-VAR arg5 = 1 # nearest
-VAR arg6 = 6 # maxZ
-VAR arg7 = 7 # includeIgnored
-VAR result = UO.FindList(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindList(0, 0, 0, 0, 0)
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.FindList(1, backpack)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindList(1)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 4. Перегрузка: 3 аргументов
+### Пример 4
 
 ```vb
-VAR result = UO.FindList(1, backpack, 5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR arg1 = 1 # list
+    VAR arg2 = backpack # container
+    VAR arg3 = 5 # distance
+    VAR arg4 = -1 # notoriety
+    VAR arg5 = 1 # nearest
+    VAR arg6 = 6 # maxZ
+    VAR arg7 = 7 # includeIgnored
+    VAR result = UO.FindList(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 5. Перегрузка: 4 аргументов
+### Пример 5
 
 ```vb
-VAR result = UO.FindList(1, backpack, 5, -1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindList(1, backpack)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 6. Перегрузка: 5 аргументов
+### Пример 6
 
 ```vb
-VAR result = UO.FindList(1, backpack, 5, -1, 1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindList(1, backpack, 5)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 7. Перегрузка: 6 аргументов
+### Пример 7
 
 ```vb
-VAR result = UO.FindList(1, backpack, 5, -1, 1, 6)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindList(1, backpack, 5, -1)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 8. Обработка пустого текста
+### Пример 8
 
 ```vb
-VAR arg1 = 1 # list
-VAR result = UO.FindList(arg1)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR result = UO.FindList(1, backpack, 5, -1, 1)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 9. Поиск текста в результате
+### Пример 9
 
 ```vb
-VAR arg1 = 1 # list
-VAR result = UO.FindList(arg1)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR result = UO.FindList(1, backpack, 5, -1, 1, 6)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 10
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # list
+    VAR result = UO.FindList(arg1)
+    IF len(result) > 0 THEN
+        UO.Print(result)
+    ELSE
+        UO.Print('Empty')
+    END IF
+END SUB
+```
+
+### Пример 11
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # list
+    VAR result = UO.FindList(arg1)
+    IF contains(LCase(result), 'example') THEN
+        UO.Print('Match')
+    END IF
+END SUB
 ```
 
 <details>

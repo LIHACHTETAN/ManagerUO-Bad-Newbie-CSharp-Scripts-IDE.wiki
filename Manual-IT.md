@@ -1,54 +1,6 @@
 # ClassicUO — Guida italiana
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## Avvio rapido
-
-- [Pagina principale](Manual-IT)
-- [Informazioni sul progetto](Manual-IT)
-- [Installazione](IT-Installation)
-- [Edizioni e contenuto del pacchetto](Manual-IT)
-- [Lingue](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Funzionalità di Bad Newbie](IT-Bad-Newbie)
-- [Caratteri e colori](IT-Bad-Newbie)
-- [Hover Cards e Info Bar](IT-Bad-Newbie)
-- [Lancio e movimento](IT-Bad-Newbie)
-- [Localizzazione](IT-Bad-Newbie)
-- [Impostazioni e profili](IT-Bad-Newbie)
-
-## Age of Power
-
-- [Panoramica del mondo](IT-Age-of-Power)
-- [Comandi della console](IT-Age-of-Power-Console-Commands)
-- [Missioni e NPC](IT-Age-of-Power-Quests)
-- [Artigianato — indice](IT-Age-of-Power-Crafting)
-- [Catalogo oggetti: risorse, abilità e strumenti](IT-Item-Guide-Age-of-Power)
-- [Risorse e metodi di ottenimento](IT-Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](IT-Basic)
-- [Basic IDE](IT-Basic)
-- [Avvio rapido degli script](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API e Inspector](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Indice alfabetico API](Runtime-API-Alphabetical-Index)
-- [Audit Runtime API](Runtime-API-Audit)
-
-## Sviluppo e pubblicazione
-
-- [Architettura](IT-Build-and-Testing)
-- [Compilazione dai sorgenti](IT-Build-and-Testing)
-- [Test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [FAQ](IT-Troubleshooting)
-- [Sicurezza e regole](IT-Troubleshooting)
-- [Ordine di caricamento dei file](IT-Build-and-Testing)
-- [Pubblicazione della Wiki](IT-Build-and-Testing)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — Kyiv, guerriero e simboli ucraini](images/wiki-hero-kyiv-warrior.png)
 
@@ -177,25 +129,3 @@ Audit API: 0 elementi mancanti o non registrati, 0 firme non valide, 0 duplicati
 Prima di usare automazioni, verificare le regole del server. Non pubblicare credenziali, profili privati, log o dati di gioco protetti.
 
 ---
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigazione:**
-- [Guida](Manual-IT)
-- [Installazione](IT-Installation)
-- [Bad Newbie](IT-Bad-Newbie)
-- [Runtime e IDE Basic](IT-Basic)
-- [AutoLoad e macro](IT-AutoLoad)
-- [Manuale API](IT-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilazione e test](IT-Build-and-Testing)
-- [Risoluzione dei problemi](IT-Troubleshooting)
-- [Lingue](Languages)
-
-**Age of Power:**
-- [Panoramica](IT-Age-of-Power)
-- [Comandi del server](IT-Age-of-Power-Console-Commands)
-- [Missioni](IT-Age-of-Power-Quests)
-- [Artigianato](IT-Age-of-Power-Crafting)
-- [Risorse](IT-Age-of-Power-Resources)
-- [Catalogo oggetti](IT-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

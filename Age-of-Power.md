@@ -1,71 +1,35 @@
-# Age of Power — справочник сервера
+# Age of Power
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
-
-Здесь собрана игровая информация сервера **Age of Power**: команды, квесты, NPC, координаты, крафт, ресурсы и изображения предметов.
+Справочник конкретного сервера: команды игроков, NPC, задания, предметы, изготовление и ресурсы. Он доступен в GitHub Wiki и не входит в API Manual клиента.
 
 ## Разделы
 
-
-
-| Раздел | Что находится внутри |
+| Раздел | Что найдёте |
 | --- | --- |
-| [Консольные команды игроков](Age-of-Power-Console-Commands) | Серверные речевые команды, точное написание и назначение. |
-| [Постоянные квесты](Age-of-Power-Quests) | Квестовые NPC, изображения и ориентиры, координаты, стоимость, цели, порядок выполнения и награды. |
-| [Архив квестов и событий](Age-of-Power-Quest-Archive) | Датированные квесты, события и изменения сервера. |
-| [Крафт и ресурсы](Age-of-Power-Crafting) | Навигация по таблицам предметов, навыков и материалов. |
-| [Доспехи](Age-of-Power-Crafting-Armor) | Ring Mail, Chain Mail, Plate Mail, кожа и особые доспехи. |
-| [Оружие и Bowcraft](Age-of-Power-Crafting-Weapons) | Обычное, золотое, магическое и стрелковое оружие. |
-| [Carpentry](Age-of-Power-Crafting-Carpentry) | Доски, мебель, контейнеры, щиты, посохи и фурнитура. |
-| [Tinkering](Age-of-Power-Crafting-Tinkering) | Таблица механика, инструменты и механические изделия. |
-| [Tailoring, Cooking и Alchemy](Age-of-Power-Crafting-Consumables) | Ткань, кожа, еда, зелья, камни и связанные реагенты. |
-| [Справочник ресурсов](Age-of-Power-Resources) | Названия материалов, изображения доступных ресурсов и переходы к рецептам, где они используются. |
-| Каталог предметов: ресурсы, навыки и инструменты | [Каталог предметов: ресурсы, навыки и инструменты](Item-Guide-Age-of-Power) |
+| [Overview](Age-of-Power) | Обзор и быстрый выбор задачи. |
+| [Console Commands](Age-of-Power-Console-Commands) | Что произнести в игре: точное написание, параметры и назначение. |
+| [Quests & NPC](Age-of-Power-Quests) | NPC, координаты, цели, условия и награды постоянных заданий. |
+| [Crafting](Age-of-Power-Crafting) | Профессии, рецепты, материалы, навыки и инструменты. |
+| [Items](Item-Guide-Age-of-Power) | Каталог вещей и переходы к таблицам изготовления. |
+| [Resources](Age-of-Power-Resources) | Материалы, изображения и связанные рецепты. |
+| [Guides](Age-of-Power-Guides) | Последовательности действий и источники сведений. |
 
-## Важно о командах
+## Начать с задачи
 
-Команды Age of Power отправляются серверу как речь. Они не являются командами локальной консоли ClassicUO и не входят в [Runtime API Manual](Runtime-API-Manual). В Basic-скрипте для них используется `UO.Say(...)`.
+| Хочу | Куда перейти |
+| --- | --- |
+| Узнать статус, координаты или открыть банк | [Серверные команды](Age-of-Power-Console-Commands) |
+| Найти NPC и выбрать постоянное задание | [Гильдия охотников и квестовые NPC](Age-of-Power-Quests) |
+| Найти рецепт и нужный навык | [Крафт](Age-of-Power-Crafting) → [каталог предметов](Item-Guide-Age-of-Power) |
+| Узнать, где используется материал | [Ресурсы](Age-of-Power-Resources) |
+| Посмотреть оружие или доспех | [Оружие](Age-of-Power-Crafting-Weapons) · [Доспехи](Age-of-Power-Crafting-Armor) |
+| Проверить старое событие | [Датированный архив заданий](Age-of-Power-Quest-Archive) |
+| Проверить источник сведений | [Источники сервера](Age-of-Power-Sources) |
 
-См. также: [безопасность и правила серверов](Security-and-Server-Rules).
+## Команда сервера и команда клиента
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+Серверные фразы вводятся в строку речи. В BASIC для передачи такой строки применяется `UO.Say(...)`. Например, `'pc status` — команда Age of Power, а `UO.Say` — функция клиентского API. Это два разных справочника.
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+В архиве событий сохранены даты: запись об историческом квесте не подтверждает, что он доступен сейчас. Точные числа, координаты и рецепты проверяются по указанным источникам сервера.

@@ -1,6 +1,6 @@
 # UO.IsWarMode
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Бой и способности](Runtime-API-01-Combat-and-Abilities)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
 
 ClassicUO • Runtime API
 

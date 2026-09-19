@@ -119,7 +119,7 @@
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str-zh-tw)
+- [str](API-Str-zh-tw)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

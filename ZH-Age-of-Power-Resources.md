@@ -1,26 +1,10 @@
 # Age of Power — 資源
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[金屬與 ingots](#金屬與-ingots) · [木材與 boards](#木材與-boards) · [皮革、布料與遺骸](#皮革布料與遺骸) · [標準 Alchemy 試劑](#標準-alchemy-試劑) · [獨特試劑](#獨特試劑) · [Gemstones 與 Alchemy stones](#gemstones-與-alchemy-stones) · [機械組件](#機械組件) · [任務與稀有組件](#任務與稀有組件) · [補充說明](#補充說明)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <a id="metals-and-ingots"></a>
 ## 金屬與 ingots
@@ -38,11 +22,9 @@
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
 | ![Iron ingots](images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](images/aop/resources/ingot-shadow-iron.gif) |
-
 | Copper | Bronze | Gold |
 | --- | --- | --- |
 | ![Copper ingots](images/aop/resources/ingot-copper.gif) | ![Bronze ingots](images/aop/resources/ingot-bronze.gif) | ![Gold ingots](images/aop/resources/ingot-gold.gif) |
-
 | Agapite | Verite | Valorite |
 | --- | --- | --- |
 | ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
@@ -221,25 +203,3 @@
 - 下列群組在本指南中沒有獨立且明確的圖片：上方未顯示的獨特金屬；有色與獨特 logs/boards；cut leather、colored leather、Wyrm leather、Wyrm bone 與 Wyrm heart；未加工 gemstones；Bowstring；essences；Green Band；以及 Piano Parts。
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[護甲](ZH-Age-of-Power-Crafting-Armor)、[武器](ZH-Age-of-Power-Crafting-Weapons)、[Carpentry](ZH-Age-of-Power-Crafting-Carpentry)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[Tailoring/Alchemy/Cooking](ZH-Age-of-Power-Crafting-Consumables)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

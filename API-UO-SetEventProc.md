@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
 
 Registers a repeating handler through the same live-state event engine as `UO.SetEvent`. `Procname=''` unregisters the event. Registration does not execute the handler immediately; the handler is evaluated on subsequent `UO.Wait` yields when the documented event transition occurs.
 
@@ -36,36 +36,58 @@ Both parameters are required. Procname='' unregisters the handler; a non-empty P
 
 This Basic compatibility route does **not** claim the complete historical Stealth `TPacketEvent` callback surface. The current supported event names are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina` (case-insensitive; optional leading `ev` is accepted). Unsupported names are rejected with a system message instead of being silently registered. The handler must be a loaded zero-argument Basic SUB.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.SetEventProc(1, 2)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # Eventname
-VAR arg2 = 2 # Procname
-VAR result = UO.SetEventProc(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    UO.SetEventProc('ChangeHitPoints', 'OnHpChange')
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    UO.SetEventProc('ChangeHitPoints', '')
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    UO.SetEventProc(1, 2)
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # Eventname
+    VAR arg2 = 2 # Procname
+    UO.SetEventProc(arg1, arg2)
+END SUB
+```
+
+### Пример 5
 
 ```vb
 SUB ReadResult()
     VAR arg1 = 1 # Eventname
     VAR arg2 = 2 # Procname
-    VAR result = UO.SetEventProc(arg1, arg2)
-    UO.Print(CStr(result))
+    UO.SetEventProc(arg1, arg2)
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

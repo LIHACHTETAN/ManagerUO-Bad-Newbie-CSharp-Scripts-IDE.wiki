@@ -1,26 +1,10 @@
 # Age of Power — Carpentry
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
+[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Boards](#boards) · [Tables et comptoirs](#tables-et-comptoirs) · [Conteneurs et mobilier](#conteneurs-et-mobilier) · [Chaises et bancs](#chaises-et-bancs) · [Mobilier en boards colorées](#mobilier-en-boards-colorées) · [Pièces de Piano](#pièces-de-piano) · [Panneaux](#panneaux) · [Boucliers et objets divers](#boucliers-et-objets-divers) · [Bâtons et outils](#bâtons-et-outils) · [Addons](#addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Les variantes visuelles ayant le même nom et la même recette sont regroupées sur une ligne avec leur nombre de variantes.
 
@@ -197,25 +181,3 @@ Les propriétés et caractéristiques requises absentes du tableau sont inconnue
 L’objet porte le nom `Folded blanket poo` ; une éventuelle faute est inconnue.
 
 Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [armes](FR-Age-of-Power-Crafting-Weapons), [Tinkering](FR-Age-of-Power-Crafting-Tinkering), [ressources](FR-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
-
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

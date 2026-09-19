@@ -10,8 +10,8 @@ Str(value) преобразует скалярное значение Basic в �
 ## Точный синтаксис
 
 ```text
-str(value:Decimal) -> String
 str(value:Integer) -> String
+str(value:Decimal) -> String
 str(value:String) -> String
 ```
 

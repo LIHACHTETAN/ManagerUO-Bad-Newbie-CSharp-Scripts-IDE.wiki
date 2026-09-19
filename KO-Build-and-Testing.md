@@ -1,26 +1,6 @@
 # 소스 빌드 및 테스트
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 개발 환경
 
@@ -95,25 +75,3 @@ npm run build
 ZIP을 만든 뒤 새 임시 폴더에 풀고 staging tree와 각 파일의 SHA-256을 비교한 다음 두 실행 payload에 native probes를 다시 실행합니다. ZIP 자체의 SHA-256은 인접한 `.sha256.txt`에 기록하지만 Wiki에는 특정 배포 파일의 값을 고정해 쓰지 않습니다.
 
 자동 테스트는 실제 서버 테스트를 대신하지 않습니다. server gump, shard별 packet extension, 게임 데이터 호환성, 글꼴, hover, Info Bar, 시전 표시기 및 이동을 직접 확인해야 합니다.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

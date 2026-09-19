@@ -1,26 +1,20 @@
 # Устранение неполадок
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Навигация по разделу
+
+| Тема | Подробнее |
+| --- | --- |
+| Client Startup | [Требования и первый запуск](Installation) |
+| Login | [Адрес сервера и настройки](Installation) |
+| Network | [Состояние соединения и задержка](UO-Topic-client-connection) |
+| Proxy | [Ограничения API](UO-Topic-proxy) |
+| BASIC Runtime | [Ошибки языка](API-Basic-Try) · [Контракт вызова](Runtime-API-Parameters) |
+| BASIC IDE | [Панели и отладка](Basic-IDE) |
+| AutoLoad | [Файл, процедура и макрос](AutoLoad-and-Macros) |
+| Scripts | [Возврат команды](Runtime-API-Return-Values) · [Остановка процедур](API-UO-TerminateAll) |
+| Build Errors | [SDK, зависимости и логи](Build-from-Source) |
 
 ## API Manual пустой
 
@@ -90,25 +84,3 @@ Runtime уже считает выбранный экземпляр `Main` ак�
 ## Auto Open Doors не работает
 
 Проверьте флажок, доступность двери, расстояние и серверные ограничения. Клиент отправляет действие по конкретному serial перед шагом и ограничивает повторение примерно 500 мс для одной двери.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

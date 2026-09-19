@@ -1,26 +1,10 @@
 # Age of Power — довідник сервера
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
+[Age of Power](UA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Розділи](#розділи) · [Важливо про команди](#важливо-про-команди)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Тут зібрана ігрова інформація сервера **Age of Power**: команди, квести, NPC, координати, крафт, ресурси та зображення предметів.
 
@@ -47,25 +31,3 @@
 Команди Age of Power надсилаються серверу як мовлення. Вони не є командами локальної консолі ClassicUO і не входять до [API Manual](UA-API-Manual). У Basic-скрипті для них використовується `UO.Say(...)`.
 
 Див. також: [безпека та правила серверів](Manual-UA).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
-
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

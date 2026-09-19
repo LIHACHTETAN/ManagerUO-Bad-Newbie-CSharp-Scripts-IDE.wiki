@@ -1,6 +1,6 @@
 # UO.GetY
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Координаты](Runtime-API-14-Coordinates)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 ClassicUO • Runtime API
 
@@ -12,9 +12,9 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetY() -> Integer
-UO.GetY(ObjID:Any) -> Any
-UO.GetY(id:Integer) -> Integer
 UO.GetY(id:String) -> Integer
+UO.GetY(id:Integer) -> Integer
+UO.GetY(ObjID:Any) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

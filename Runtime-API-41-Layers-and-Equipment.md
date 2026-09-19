@@ -2,7 +2,7 @@
 
 **Символов: 44**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
+[Новые тематические разделы](UO-API-by-Topic) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Правила и сценарии](Runtime-API-Usage)
 
 Для каждой команды доступна отдельная карточка: актуальные перегрузки, параметры, ограничения и несколько примеров.
 
@@ -214,10 +214,14 @@
 <a id="api-uo-mount"></a>
 ### [UO.Mount](API-UO-Mount)
 
+[Character](UO-Topic-character)
+
 Предлагает сесть на лошадь, указав "седло", сделаное командой Dismount.
 
 <a id="api-uo-sell"></a>
 ### [UO.Sell](API-UO-Sell)
+
+[Shops & Vendors](UO-Topic-shops-vendors)
 
 К имени вендора vendorname дописывает ключевое слово продажи из файла injection.xml (обычно это sell) и произносит эту фразу, после чего продаёт в меню продажи, которое покажет вендор, вещи согласно списку listname.
 

@@ -1,6 +1,6 @@
 # UO.GetGraphic
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 ClassicUO • Runtime API
 
@@ -12,8 +12,8 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetGraphic() -> String
-UO.GetGraphic(id:Integer) -> String
 UO.GetGraphic(id:String) -> String
+UO.GetGraphic(id:Integer) -> String
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Команды движения](Runtime-API-12-Movement-Commands)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Removes the corresponding client-side overlay from `WorldMapGump` and from Basic runtime figure state.
 
@@ -28,24 +28,38 @@ Local client operation only; no server packet is sent.
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.RemoveFigure(1)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # FigureID
-VAR result = UO.RemoveFigure(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    IF UO.RemoveFigure(figureId) = 0 THEN
+        UO.Print('Figure already absent')
+    END IF
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.RemoveFigure(1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # FigureID
+    VAR result = UO.RemoveFigure(arg1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
@@ -53,7 +67,10 @@ SUB ReadResult()
     VAR result = UO.RemoveFigure(arg1)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

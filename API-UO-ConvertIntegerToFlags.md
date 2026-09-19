@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
@@ -25,25 +25,37 @@ UO.ConvertIntegerToFlags(Group:Any, Value:Any) -> Any
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.ConvertIntegerToFlags(1, 2)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # Group
-VAR arg2 = 2 # Value
-VAR result = UO.ConvertIntegerToFlags(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.ConvertIntegerToFlags(0, 0)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.ConvertIntegerToFlags(1, 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # Group
+    VAR arg2 = 2 # Value
+    VAR result = UO.ConvertIntegerToFlags(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
@@ -52,7 +64,10 @@ SUB ReadResult()
     VAR result = UO.ConvertIntegerToFlags(arg1, arg2)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

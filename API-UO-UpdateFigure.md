@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Время и ожидание](Runtime-API-39-Time-and-Waiting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Replaces the stored geometry/style/text for an existing figure and the next World Map render uses the updated values.
 
@@ -29,25 +29,51 @@ The same local-only and brush-rendering limitations as `AddFigure` apply. Unknow
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.UpdateFigure(1, 2)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # FigureID
-VAR arg2 = 2 # figure
-VAR result = UO.UpdateFigure(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    DIM fig(11)
+    fig[0] = 4
+    fig[1] = 0
+    fig[2] = UO.GetX(self)
+    fig[3] = UO.GetY(self)
+    fig[4] = 0
+    fig[5] = 0
+    fig[6] = 0
+    fig[7] = 1
+    fig[8] = 65535
+    fig[9] = UO.WorldNum()
+    fig[10] = 'Updated'
+    IF UO.UpdateFigure(figureId, fig) = 0 THEN
+        UO.Print('Figure not found')
+    END IF
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.UpdateFigure(1, 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # FigureID
+    VAR arg2 = 2 # figure
+    VAR result = UO.UpdateFigure(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
@@ -56,7 +82,10 @@ SUB ReadResult()
     VAR result = UO.UpdateFigure(arg1, arg2)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

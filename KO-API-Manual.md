@@ -1,26 +1,6 @@
 # API Manual 및 Inspector
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 <!-- V51-API-NOTICE:START -->
 ## API Manual
@@ -108,25 +88,3 @@ Invalid Basic Script examples: 0
 ## Manual이 비어 있을 때
 
 창은 열리지만 navigation이 비어 있으면 frontend가 Runtime catalog를 받지 못했을 가능성이 큽니다. 전체 `client`를 사용하고 Basic payload가 완전하며 이전 IDE 폴더를 덮어쓰지 않았는지 확인한 뒤 전체 클라이언트를 다시 시작하십시오. 자세한 내용은 [문제 해결](KO-Troubleshooting#api-manual이-비어-있음)을 보십시오.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

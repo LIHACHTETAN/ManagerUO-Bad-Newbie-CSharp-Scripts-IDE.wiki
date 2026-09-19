@@ -1,6 +1,6 @@
 # UO.GetGump
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
 
 ClassicUO • Runtime API
 
@@ -11,10 +11,10 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.GetGump(gumpId:Integer, identifier:String) -> Any
-UO.GetGump(gumpId:Integer, identifier:String, key:Integer) -> Any
 UO.GetGump(identifier:String) -> Any
 UO.GetGump(identifier:String, key:Integer) -> Any
+UO.GetGump(gumpId:Integer, identifier:String) -> Any
+UO.GetGump(gumpId:Integer, identifier:String, key:Integer) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

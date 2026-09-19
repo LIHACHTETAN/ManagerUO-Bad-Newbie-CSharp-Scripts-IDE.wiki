@@ -1,26 +1,10 @@
 # Age of Power — Herstellung und Ressourcen
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
+[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Vollständiger Katalog](#vollständiger-katalog) · [So werden die Rezepte gelesen](#so-werden-die-rezepte-gelesen) · [Serverbefehle für Serienherstellung](#serverbefehle-für-serienherstellung) · [Unbekannte Angaben](#unbekannte-angaben) · [Wichtige Änderungen](#wichtige-änderungen)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Vollständiger Katalog
 
@@ -72,25 +56,3 @@ Nach dem manuellen Start eines gültigen Rezepts stehen folgende Befehle zur Ver
 - Improved Heavy Yew und Improved Bracelet, 03.05.2023
 
 Siehe auch: [Age of Power](DE-Age-of-Power), [Quests](DE-Age-of-Power-Quests), [Ressourcen](DE-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

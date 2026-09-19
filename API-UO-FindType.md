@@ -1,6 +1,6 @@
 # UO.FindType
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск предметов](Runtime-API-27-Item-Search)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 ClassicUO • Runtime API
 
@@ -14,6 +14,8 @@ ClassicUO • Runtime API
 UO.FindType(type:Any) -> String
 UO.FindType(type:Any, color:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any) -> String
+UO.FindType(type:Any, color:Any, container:Any, range:Any) -> String
+UO.FindType(type:Any, color:Any, container:Any, distance:Any, recursive:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nearest:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, mobileOnly:Any) -> String
@@ -23,8 +25,6 @@ UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nea
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, mobileOnly:Any, itemOnly:Any, includeIgnored:Any, includeSelf:Any, aliveOnly:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, mobileOnly:Any, itemOnly:Any, includeIgnored:Any, includeSelf:Any, aliveOnly:Any, visibleOnly:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, mobileOnly:Any, itemOnly:Any, includeIgnored:Any, includeSelf:Any, aliveOnly:Any, visibleOnly:Any, nameMask:Any) -> String
-UO.FindType(type:Any, color:Any, container:Any, distance:Any, recursive:Any) -> String
-UO.FindType(type:Any, color:Any, container:Any, range:Any) -> String
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

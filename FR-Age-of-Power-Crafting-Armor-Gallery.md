@@ -1,26 +1,10 @@
 # Age of Power — galerie des armures
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
+[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Armures en Iron](#armures-en-iron) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Cuir ordinaire](#cuir-ordinaire) · [Cuir coloré](#cuir-coloré) · [Ensembles spéciaux fabriqués](#ensembles-spéciaux-fabriqués)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
 
@@ -376,25 +360,3 @@
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
-
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

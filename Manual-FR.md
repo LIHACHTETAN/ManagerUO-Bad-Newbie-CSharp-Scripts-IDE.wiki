@@ -1,54 +1,6 @@
 # ClassicUO — Guide français
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## Démarrage rapide
-
-- [Accueil](Manual-FR)
-- [À propos du projet](Manual-FR)
-- [Installation](FR-Installation)
-- [Éditions et contenu du paquet](Manual-FR)
-- [Langues](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Fonctionnalités de Bad Newbie](FR-Bad-Newbie)
-- [Polices et couleurs](FR-Bad-Newbie)
-- [Hover Cards et Info Bar](FR-Bad-Newbie)
-- [Incantation et déplacement](FR-Bad-Newbie)
-- [Localisation](FR-Bad-Newbie)
-- [Paramètres et profils](FR-Bad-Newbie)
-
-## Age of Power
-
-- [Présentation du monde](FR-Age-of-Power)
-- [Commandes console](FR-Age-of-Power-Console-Commands)
-- [Quêtes et PNJ](FR-Age-of-Power-Quests)
-- [Artisanat — sommaire](FR-Age-of-Power-Crafting)
-- [Catalogue d’objets : ressources, compétences et outils](FR-Item-Guide-Age-of-Power)
-- [Ressources et méthodes d’obtention](FR-Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](FR-Basic)
-- [Basic IDE](FR-Basic)
-- [Démarrage rapide des scripts](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API et Inspector](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Index alphabétique de l’API](Runtime-API-Alphabetical-Index)
-- [Audit de l’API Runtime](Runtime-API-Audit)
-
-## Développement et publication
-
-- [Architecture](FR-Build-and-Testing)
-- [Compilation depuis les sources](FR-Build-and-Testing)
-- [Tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [FAQ](FR-Troubleshooting)
-- [Sécurité et règles](FR-Troubleshooting)
-- [Ordre d’envoi des fichiers](FR-Build-and-Testing)
-- [Publication du Wiki](FR-Build-and-Testing)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — Kyiv, guerrier et symboles ukrainiens](images/wiki-hero-kyiv-warrior.png)
 
@@ -175,25 +127,3 @@ Audit API: aucun élément manquant ou non enregistré, aucune signature invalid
 - Indicateur NPC absent: vérifiez l’option NPC/Monster, la longueur, la visibilité et les événements fournis par le serveur.
 
 Vérifiez les règles de votre serveur avant toute automatisation. Ne publiez jamais vos identifiants, profils privés, journaux ou données de jeu protégées.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-FR)
-- [Installation](FR-Installation)
-- [Bad Newbie](FR-Bad-Newbie)
-- [Runtime et IDE Basic](FR-Basic)
-- [AutoLoad et macros](FR-AutoLoad)
-- [Manuel API](FR-API-Manual)
-- [API Runtime complète](Runtime-API-Manual)
-- [Compilation et tests](FR-Build-and-Testing)
-- [Dépannage](FR-Troubleshooting)
-- [Langues](Languages)
-
-**Age of Power:**
-- [Présentation](FR-Age-of-Power)
-- [Commandes du serveur](FR-Age-of-Power-Console-Commands)
-- [Quêtes](FR-Age-of-Power-Quests)
-- [Artisanat](FR-Age-of-Power-Crafting)
-- [Ressources](FR-Age-of-Power-Resources)
-- [Catalogue des objets](FR-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

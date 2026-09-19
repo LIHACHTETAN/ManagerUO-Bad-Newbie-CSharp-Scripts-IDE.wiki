@@ -1,26 +1,10 @@
 # Age of Power — Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
+[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Teile und Mechanismen](#teile-und-mechanismen) · [Schlüssel](#schlüssel) · [Gewöhnlicher und goldener Schmuck](#gewöhnlicher-und-goldener-schmuck) · [Regenerationsringe](#regenerationsringe) · [Attributsschmuck](#attributsschmuck) · [Carpentry-Werkzeuge](#carpentry-werkzeuge) · [Werkzeuge](#werkzeuge) · [Drähte](#drähte) · [Behälter und Gefäße](#behälter-und-gefäße) · [Geschirr und Kleinteile](#geschirr-und-kleinteile) · [Beleuchtung](#beleuchtung) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [Haus-Addons](#haus-addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Ein leeres Fertigkeitsfeld wird als **unbekannt** angezeigt.
 
@@ -206,25 +190,3 @@ Die Spalte heißt `Tinkering & Alchemy`, und für jedes Teil steht `95%`; ob bei
 | Oven | 80% | 200 iron ingots |
 
 Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Rüstungen](DE-Age-of-Power-Crafting-Armor), [Carpentry](DE-Age-of-Power-Crafting-Carpentry), [Ressourcen](DE-Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

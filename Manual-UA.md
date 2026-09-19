@@ -1,54 +1,6 @@
 # ClassicUO — Українське керівництво
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## Швидкий старт
-
-- [Головна](Manual-UA)
-- [Про проєкт](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Редакції та склад](Manual-UA)
-- [Мови](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Можливості Bad Newbie](UA-Bad-Newbie)
-- [Шрифти та кольори](UA-Bad-Newbie)
-- [Hover Cards та Info Bar](UA-Bad-Newbie)
-- [Каст і рух](UA-Bad-Newbie)
-- [Локалізація](UA-Bad-Newbie)
-- [Налаштування та профілі](UA-Bad-Newbie)
-
-## Age of Power
-
-- [Огляд світу](UA-Age-of-Power)
-- [Консольні команди](UA-Age-of-Power-Console-Commands)
-- [Квести та NPC](UA-Age-of-Power-Quests)
-- [Крафт — зміст](UA-Age-of-Power-Crafting)
-- [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power)
-- [Ресурси та способи отримання](UA-Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](UA-Basic)
-- [Basic IDE](UA-Basic)
-- [Швидкий старт скриптів](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual та Inspector](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Алфавітний покажчик API](Runtime-API-Alphabetical-Index)
-- [Аудит Runtime API](Runtime-API-Audit)
-
-## Розробка та публікація
-
-- [Архітектура](UA-Build-and-Testing)
-- [Складання з вихідного коду](UA-Build-and-Testing)
-- [Тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [FAQ](UA-Troubleshooting)
-- [Безпека та правила](UA-Troubleshooting)
-- [Порядок завантаження файлів](UA-Build-and-Testing)
-- [Публікація Wiki](UA-Build-and-Testing)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — Київ, воїн і українська символіка](images/wiki-hero-kyiv-warrior.png)
 
@@ -175,25 +127,3 @@ AutoLoad-файли лежать у корені `Autoload`, звичайні с
 - Немає індикатора NPC: перевірте окремий флажок, довжину, видимість і серверні події.
 
 Перед автоматизацією перевірте правила свого сервера. Не публікуйте логіни, паролі, особисті профілі, журнали та ігрові дані.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
-
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

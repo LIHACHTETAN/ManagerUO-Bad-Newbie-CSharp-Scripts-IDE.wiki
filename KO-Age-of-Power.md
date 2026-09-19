@@ -1,26 +1,10 @@
 # Age of Power — 서버 안내서
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
+[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[섹션](#섹션) · [명령어에 관한 중요 사항](#명령어에-관한-중요-사항)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 이 섹션에서는 **Age of Power** 게임 서버를 ClassicUO 및 Basic IDE 문서와 별도로 다룹니다.
 
@@ -47,25 +31,3 @@
 Age of Power 명령어는 발화로 서버에 전송됩니다. ClassicUO 로컬 콘솔 명령어가 아니며 [Basic API 매뉴얼](KO-API-Manual)의 일부도 아닙니다. Basic 스크립트에서는 `UO.Say(...)`로 전송합니다.
 
 함께 보기: [한국어 안내서](Manual-KO).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

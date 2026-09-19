@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Операции экипировки](Runtime-API-20-Equipment-Operations)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
@@ -27,39 +27,63 @@ UO.SetDress(name:String) -> Unit
 
 `name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.SetDress()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 1 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 'example' # name
-UO.SetDress(arg1)
+SUB Main()
+    UO.SetDress()
+END SUB
 ```
 
-### 3. Явные аргументы и сохранение результата
+### Пример 2
 
 ```vb
-VAR result = UO.SetDress()
-UO.Print(CStr(result))
+SUB Main()
+    UO.SetDress(0)
+END SUB
 ```
 
-### 4. Получение результата внутри процедуры
+### Пример 3
+
+```vb
+SUB Main()
+    UO.SetDress()
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 'example' # name
+    UO.SetDress(arg1)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    UO.SetDress()
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB ReadResult()
-    VAR result = UO.SetDress()
-    UO.Print(CStr(result))
+    UO.SetDress()
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

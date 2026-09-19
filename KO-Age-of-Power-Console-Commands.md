@@ -1,26 +1,10 @@
 # Age of Power — 플레이어 콘솔 명령어
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
+[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[명령어의 개요](#명령어의-개요) · [주요 명령어](#주요-명령어) · [상인](#상인) · [일반 명령어](#일반-명령어) · [통신](#통신) · [제작](#제작) · [캐릭터와 기술](#캐릭터와-기술) · [감옥과 능력치](#감옥과-능력치) · [애완동물 제어](#애완동물-제어) · [집 제어](#집-제어) · [선박 제어](#선박-제어) · [은행 계좌](#은행-계좌) · [길드](#길드) · [기타 캐릭터 명령어](#기타-캐릭터-명령어)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## 명령어의 개요
 
@@ -243,25 +227,3 @@ END SUB
 | `'pc unlock <password>` | 은행 접근 잠금을 해제합니다. 비밀번호를 Wiki나 스크립트에 절대로 기록하거나 저장하지 마십시오. |
 
 함께 보기: [Age of Power](KO-Age-of-Power), [퀘스트](KO-Age-of-Power-Quests), [제작과 자원](KO-Age-of-Power-Crafting), [영문 설명서](Manual-EU).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**탐색:**
-- [안내서](Manual-KO)
-- [설치](KO-Installation)
-- [Bad Newbie](KO-Bad-Newbie)
-- [Basic Runtime 및 IDE](KO-Basic)
-- [AutoLoad 및 매크로](KO-AutoLoad)
-- [API 매뉴얼](KO-API-Manual)
-- [전체 Runtime API](Runtime-API-Manual)
-- [빌드 및 테스트](KO-Build-and-Testing)
-- [문제 해결](KO-Troubleshooting)
-- [언어](Languages)
-
-**Age of Power:**
-- [개요](KO-Age-of-Power)
-- [서버 명령어](KO-Age-of-Power-Console-Commands)
-- [퀘스트](KO-Age-of-Power-Quests)
-- [제작](KO-Age-of-Power-Crafting)
-- [자원](KO-Age-of-Power-Resources)
-- [아이템 카탈로그](KO-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

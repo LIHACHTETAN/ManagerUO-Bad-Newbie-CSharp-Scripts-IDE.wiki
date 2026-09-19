@@ -1,26 +1,10 @@
 # Age of Power — Tinkering
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Parts и механизмы](#parts-и-механизмы) · [Ключи](#ключи) · [Обычная и золотая бижутерия](#обычная-и-золотая-бижутерия) · [Кольца регенерации](#кольца-регенерации) · [Бижутерия характеристик](#бижутерия-характеристик) · [Carpentry tools](#carpentry-tools) · [Инструменты](#инструменты) · [Wires](#wires) · [Контейнеры и сосуды](#контейнеры-и-сосуды) · [Посуда и мелкие предметы](#посуда-и-мелкие-предметы) · [Освещение](#освещение) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [House addons](#house-addons)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Пустой skill в исходной таблице обозначен **«не указано»**.
 
@@ -206,25 +190,3 @@
 | Oven | 80% | 200 iron ingots |
 
 См. также: [крафт](Age-of-Power-Crafting), [доспехи](Age-of-Power-Crafting-Armor), [Carpentry](Age-of-Power-Crafting-Carpentry), [ресурсы](Age-of-Power-Resources).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

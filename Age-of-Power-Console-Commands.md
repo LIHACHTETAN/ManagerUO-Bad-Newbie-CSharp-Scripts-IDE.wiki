@@ -1,26 +1,10 @@
 # Age of Power — консольные команды игроков
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Что это за команды](#что-это-за-команды) · [Основные команды](#основные-команды) · [Торговцы](#торговцы) · [Общие команды](#общие-команды) · [Общение](#общение) · [Крафт](#крафт) · [Персонаж и навыки](#персонаж-и-навыки) · [Тюрьма и статы](#тюрьма-и-статы) · [Управление животными](#управление-животными) · [Управление домом](#управление-домом) · [Управление кораблём](#управление-кораблём) · [Банковский счёт](#банковский-счёт) · [Гильдия](#гильдия) · [Прочие команды персонажа](#прочие-команды-персонажа)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Список нормализован для копирования и не описывает внутреннюю реализацию сервера.
 
@@ -245,25 +229,3 @@ END SUB
 | `'pc unlock <пароль>` | Разблокировать доступ к банку. Пароль нельзя публиковать или хранить в Wiki/скрипте. |
 
 См. также: [Age of Power](Age-of-Power), [квесты](Age-of-Power-Quests), [крафт и ресурсы](Age-of-Power-Crafting), [безопасность и правила](Security-and-Server-Rules).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

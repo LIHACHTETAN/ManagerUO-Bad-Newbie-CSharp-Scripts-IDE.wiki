@@ -1,26 +1,10 @@
 # Age of Power — server guide
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
+[Age of Power](EU-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Sections](#sections) · [Important note about commands](#important-note-about-commands)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 This section covers the **Age of Power** game server separately from the ClassicUO and Basic IDE documentation.
 
@@ -47,25 +31,3 @@ This section covers the **Age of Power** game server separately from the Classic
 Age of Power commands are sent to the server as speech. They are not ClassicUO local-console commands and are not part of the [Basic API Manual](EU-API-Manual). A Basic script sends them with `UO.Say(...)`.
 
 See also: [English manual](Manual-EU).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Guide](Manual-EU)
-- [Installation](EU-Installation)
-- [Bad Newbie](EU-Bad-Newbie)
-- [Basic Runtime and IDE](EU-Basic)
-- [AutoLoad and macros](EU-AutoLoad)
-- [API Manual](EU-API-Manual)
-- [Full Runtime API](Runtime-API-Manual)
-- [Build and testing](EU-Build-and-Testing)
-- [Troubleshooting](EU-Troubleshooting)
-- [Languages](Languages)
-
-**Age of Power:**
-- [Overview](EU-Age-of-Power)
-- [Server commands](EU-Age-of-Power-Console-Commands)
-- [Quests](EU-Age-of-Power-Quests)
-- [Crafting](EU-Age-of-Power-Crafting)
-- [Resources](EU-Age-of-Power-Resources)
-- [Item catalogue](EU-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

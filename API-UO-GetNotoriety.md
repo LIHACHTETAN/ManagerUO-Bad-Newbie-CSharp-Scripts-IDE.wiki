@@ -1,6 +1,6 @@
 # UO.GetNotoriety
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Репутация и отношения](Runtime-API-31-Notoriety-and-Relations)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mobiles](UO-Topic-mobiles)
 
 ClassicUO • Runtime API
 
@@ -12,9 +12,9 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetNotoriety() -> Integer
-UO.GetNotoriety(ObjID:Any) -> Any
 UO.GetNotoriety(id:Integer) -> Integer
 UO.GetNotoriety(id:String) -> Integer
+UO.GetNotoriety(ObjID:Any) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

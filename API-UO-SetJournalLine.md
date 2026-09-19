@@ -1,6 +1,6 @@
 # UO.SetJournalLine
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
 
 ClassicUO • Runtime API
 
@@ -11,9 +11,9 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.SetJournalLine(StringIndex:Any, Text:Any) -> Unit
 UO.SetJournalLine(index:Integer) -> Unit
 UO.SetJournalLine(index:Integer, text:String) -> Unit
+UO.SetJournalLine(StringIndex:Any, Text:Any) -> Unit
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

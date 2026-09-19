@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Способности оружия](Runtime-API-06-Weapon-Abilities)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
 
 Возвращает массив положительных ID способностей оружия текущего персонажа. Флаг активной способности удаляется из ID. Если персонажа/способностей нет, массив пустой.
 
@@ -16,32 +16,39 @@ UO.GetWeaponAbilities() -> Any
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Практический пример
-
-```vb
-VAR abilities = UO.GetWeaponAbilities()
-IF GetArrayLength(abilities) > 0 THEN
-    UO.Print(CStr(abilities[0]))
-END IF
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR result = UO.GetWeaponAbilities()
-UO.Print(CStr(result))
+SUB Main()
+    VAR abilities = UO.GetWeaponAbilities()
+    IF GetArrayLength(abilities) > 0 THEN
+        UO.Print(CStr(abilities[0]))
+    END IF
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.GetWeaponAbilities()
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
 
 ```vb
 SUB ReadResult()
     VAR result = UO.GetWeaponAbilities()
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

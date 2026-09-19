@@ -1,26 +1,6 @@
 # AutoLoad、マクロ、スクリプト保存
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## ディレクトリ規則
 
@@ -101,25 +81,3 @@ Basic Auto Load と Basic Example は共通 Runtime のキューから起動さ�
 - 割り当てキーで選択 procedure が実行される；
 - Basic Example が通常のマクロプロファイルへ保存される；
 - 新規 IDE ファイルは `Autoload\Scripts`、既存ファイルは元の場所へ保存される。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

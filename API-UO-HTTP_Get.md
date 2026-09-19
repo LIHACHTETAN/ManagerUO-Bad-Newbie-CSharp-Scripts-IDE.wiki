@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [HTTP](UO-Topic-http)
 
 Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported Basic MemoryStream/File target.
 
@@ -37,43 +37,67 @@ Omitting LStream stores the response body in the runtime HTTP body buffer; suppl
 
 Network errors/timeouts remain runtime failures. For binary payloads use LStream/MemoryStream rather than converting bytes through UTF-8 text.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.HTTP_Get('https://example.com/')
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 2 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 'https://example.com/' # URL
-VAR arg2 = 2 # LStream
-VAR result = UO.HTTP_Get(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    UO.HTTP_Get('https://example.com/')
+END SUB
 ```
 
-### 3. Явные аргументы и сохранение результата
+### Пример 2
 
 ```vb
-VAR arg1 = 'https://example.com/' # URL
-VAR result = UO.HTTP_Get(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR stream = MemoryStream()
+    UO.HTTP_Get('https://example.com/file.bin', stream)
+END SUB
 ```
 
-### 4. Получение результата внутри процедуры
+### Пример 3
+
+```vb
+SUB Main()
+    UO.HTTP_Get('https://example.com/')
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 'https://example.com/' # URL
+    VAR arg2 = 2 # LStream
+    UO.HTTP_Get(arg1, arg2)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 'https://example.com/' # URL
+    UO.HTTP_Get(arg1)
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB ReadResult()
     VAR arg1 = 'https://example.com/' # URL
-    VAR result = UO.HTTP_Get(arg1)
-    UO.Print(CStr(result))
+    UO.HTTP_Get(arg1)
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

@@ -1,6 +1,6 @@
 # UO.Hide
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Управление клиентом](Runtime-API-09-Client-Control)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 ClassicUO • Runtime API
 

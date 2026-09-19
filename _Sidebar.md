@@ -1,69 +1,40 @@
-# ClassicUO Wiki
+# ClassicUO
 
-[API: команди та приклади](Runtime-API-Manual) · [Сценарії](Runtime-API-Usage)
+[Home](Home) · [A–Z API](Runtime-API-Alphabetical-Index) · [Languages](Languages)
 
-## Швидкий старт
+- [1. Getting Started](Getting-Started)
 
-- [Головна](Home)
-- [Про проєкт](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Редакції та склад](Manual-UA)
+- [2. BASIC Language](Basic-Language-Manual)
 
-## ClassicUO / Bad Newbie
+- [3. UO API by Topic](UO-API-by-Topic)
 
-- [Можливості Bad Newbie](UA-Bad-Newbie)
-- [Шрифти та кольори](UA-Bad-Newbie)
-- [Hover Cards та Info Bar](UA-Bad-Newbie)
-- [Каст і рух](UA-Bad-Newbie)
-- [Локалізація](UA-Bad-Newbie)
-- [Налаштування та профілі](UA-Bad-Newbie)
+- [4. Constants & Special Values](Constants-and-Special-Values)
 
-## Age of Power
+- [5. Runtime API Reference](Runtime-API-Reference)
 
-- [Огляд світу](UA-Age-of-Power)
-- [Консольні команди](UA-Age-of-Power-Console-Commands)
-- [Квести та NPC](UA-Age-of-Power-Quests)
-- [Крафт — зміст](UA-Age-of-Power-Crafting)
-- [Каталог предметів: ресурси, навички та інструменти](UA-Item-Guide-Age-of-Power)
-- [Ресурси та способи отримання](UA-Age-of-Power-Resources)
+- [6. Examples & Recipes](Examples-and-Recipes)
 
-## Basic IDE
+- [7. BASIC IDE](Basic-IDE)
 
-- [Runtime](UA-Basic)
-- [Basic IDE](UA-Basic)
-- [Швидкий старт скриптів](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual та Inspector](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Алфавітний покажчик API](Runtime-API-Alphabetical-Index)
-- [Аудит Runtime API](Runtime-API-Audit)
+- [8. AutoLoad & Macros](AutoLoad-and-Macros)
 
-## Basic
+- [9. Project Architecture](Project-Architecture)
 
-- [Мова скриптів](Basic-Language-Manual)
-- [Змінні VAR / DIM](API-Basic-Variables-uk)
-- [Option Explicit](API-Basic-OptionExplicit-uk)
+- [10. Development & Build](Build-from-Source)
 
-## Розробка та публікація
+- [11. Testing & Verification](Testing-and-Verification)
 
-- [Архітектура](UA-Build-and-Testing)
-- [Складання з вихідного коду](UA-Build-and-Testing)
-- [Тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [FAQ](UA-Troubleshooting)
-- [Безпека та правила](UA-Troubleshooting)
-- [Порядок завантаження файлів](UA-Build-and-Testing)
-- [Публікація Wiki](UA-Build-and-Testing)
+- [12. Age of Power](Age-of-Power)
 
-## Мови
+- [13. Troubleshooting](Troubleshooting)
 
-- [English · `EU`](Manual-EU)
-- [Русский · `RU`](Manual-RU)
-- [Українська · `UA`](Manual-UA)
-- [Français · `FR`](Manual-FR)
-- [Deutsch · `DE`](Manual-DE)
-- [Italiano · `IT`](Manual-IT)
-- [Español · `ES`](Manual-ES)
-- [繁體中文 · `ZH`](Manual-ZH)
-- [日本語 · `JA`](Manual-JA)
-- [한국어 · `KO`](Manual-KO)
+
+### Частые задачи
+
+
+- [Предметы и перенос](UO-Topic-items)
+- [Поиск](UO-Topic-search)
+- [Цели](UO-Topic-targeting)
+- [Движение и путь](UO-Topic-movement)
+- [Гампы](UO-Topic-gumps)
+- [Возвращаемые значения](Runtime-API-Return-Values)

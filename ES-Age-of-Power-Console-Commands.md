@@ -1,26 +1,10 @@
 # Age of Power — comandos de consola del jugador
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
-- [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Basic](ES-Basic)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
-- [Idiomas](Languages)
+[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Qué son estos comandos](#qué-son-estos-comandos) · [Comandos principales](#comandos-principales) · [Vendedores](#vendedores) · [Comandos generales](#comandos-generales) · [Comunicación](#comunicación) · [Fabricación](#fabricación) · [Personaje y habilidades](#personaje-y-habilidades) · [Cárcel y estadísticas](#cárcel-y-estadísticas) · [Control de mascotas](#control-de-mascotas) · [Control de casas](#control-de-casas) · [Control de barcos](#control-de-barcos) · [Cuenta bancaria](#cuenta-bancaria) · [Gremio](#gremio) · [Otros comandos del personaje](#otros-comandos-del-personaje)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Qué son estos comandos
 
@@ -243,25 +227,3 @@ Estos comandos funcionan cerca de la guild stone.
 | `'pc unlock <password>` | Desbloquea el acceso bancario. No incluyas ni guardes nunca la contraseña en la Wiki ni en un script. |
 
 Véase también: [Age of Power](ES-Age-of-Power), [misiones](ES-Age-of-Power-Quests), [fabricación y recursos](ES-Age-of-Power-Crafting), [manual en inglés](Manual-EU).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navegación:**
-- [Guía](Manual-ES)
-- [Instalación](ES-Installation)
-- [Bad Newbie](ES-Bad-Newbie)
-- [Runtime e IDE de Basic](ES-Basic)
-- [AutoLoad y macros](ES-AutoLoad)
-- [Manual de API](ES-API-Manual)
-- [Runtime API completa](Runtime-API-Manual)
-- [Compilación y pruebas](ES-Build-and-Testing)
-- [Solución de problemas](ES-Troubleshooting)
-- [Idiomas](Languages)
-
-**Age of Power:**
-- [Descripción](ES-Age-of-Power)
-- [Comandos del servidor](ES-Age-of-Power-Console-Commands)
-- [Misiones](ES-Age-of-Power-Quests)
-- [Fabricación](ES-Age-of-Power-Crafting)
-- [Recursos](ES-Age-of-Power-Resources)
-- [Catálogo de objetos](ES-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск предметов](Runtime-API-27-Item-Search)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
@@ -37,86 +37,123 @@ UO.FindMan(notoriety:Any, distance:Any, nearest:Any, maxZ:Any, body:Any, color:A
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.FindMan()
+SUB Main()
+    VAR result = UO.FindMan(5)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 7 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = -1 # notoriety
-VAR arg2 = 5 # distance
-VAR arg3 = 1 # nearest
-VAR arg4 = 4 # maxZ
-VAR arg5 = 0x0EED # body
-VAR arg6 = -1 # color
-VAR arg7 = 7 # includeSelf
-VAR result = UO.FindMan(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 1 аргументов
-
-```vb
-VAR result = UO.FindMan(-1)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.FindMan(-1, 5)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.FindMan(-1, 5, 1)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.FindMan(-1, 5, 1, 4)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.FindMan(-1, 5, 1, 4, 0x0EED)
-UO.Print(CStr(result))
-```
-
-### 8. Перегрузка: 6 аргументов
-
-```vb
-VAR result = UO.FindMan(-1, 5, 1, 4, 0x0EED, -1)
-UO.Print(CStr(result))
-```
-
-### 9. Условный вызов из игрового скрипта
-
-```vb
-IF UO.Connected THEN
+SUB Main()
     UO.FindMan()
-END IF
+END SUB
 ```
 
-### 10. Повторное использование через процедуру
+### Пример 3
+
+```vb
+SUB Main()
+    UO.FindMan()
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = -1 # notoriety
+    VAR arg2 = 5 # distance
+    VAR arg3 = 1 # nearest
+    VAR arg4 = 4 # maxZ
+    VAR arg5 = 0x0EED # body
+    VAR arg6 = -1 # color
+    VAR arg7 = 7 # includeSelf
+    VAR result = UO.FindMan(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.FindMan(-1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.FindMan(-1, 5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.FindMan(-1, 5, 1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.FindMan(-1, 5, 1, 4)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR result = UO.FindMan(-1, 5, 1, 4, 0x0EED)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 10
+
+```vb
+SUB Main()
+    VAR result = UO.FindMan(-1, 5, 1, 4, 0x0EED, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 11
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        UO.FindMan()
+    END IF
+END SUB
+```
+
+### Пример 12
 
 ```vb
 SUB RunAction()
     UO.FindMan()
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

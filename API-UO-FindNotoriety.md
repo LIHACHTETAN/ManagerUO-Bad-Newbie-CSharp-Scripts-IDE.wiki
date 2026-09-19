@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск предметов](Runtime-API-27-Item-Search)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
@@ -39,67 +39,97 @@ Uses real notoriety values; do not treat hue, body or name as substitutes. 0 mea
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.FindNotoriety(0x0EED, -1)
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 7 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 0x0EED # type
-VAR arg2 = -1 # notoriety
-VAR arg3 = 5 # distance
-VAR arg4 = 1 # nearest
-VAR arg5 = 5 # maxZ
-VAR arg6 = -1 # color
-VAR arg7 = backpack # container
-VAR result = UO.FindNotoriety(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0190, 5)
+END SUB
 ```
 
-### 3. Перегрузка: 3 аргументов
+### Пример 2
 
 ```vb
-VAR result = UO.FindNotoriety(0x0EED, -1, 5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0190, 5, 18, TRUE, 12, -1, backpack)
+END SUB
 ```
 
-### 4. Перегрузка: 4 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0EED, -1)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 5. Перегрузка: 5 аргументов
+### Пример 4
 
 ```vb
-VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1, 5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR arg1 = 0x0EED # type
+    VAR arg2 = -1 # notoriety
+    VAR arg3 = 5 # distance
+    VAR arg4 = 1 # nearest
+    VAR arg5 = 5 # maxZ
+    VAR arg6 = -1 # color
+    VAR arg7 = backpack # container
+    VAR result = UO.FindNotoriety(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 6. Перегрузка: 6 аргументов
+### Пример 5
 
 ```vb
-VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1, 5, -1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0EED, -1, 5)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 7. Явные аргументы и сохранение результата
+### Пример 6
 
 ```vb
-VAR arg1 = 0x0EED # type
-VAR arg2 = -1 # notoriety
-VAR result = UO.FindNotoriety(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 8. Получение результата внутри процедуры
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1, 5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1, 5, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR arg1 = 0x0EED # type
+    VAR arg2 = -1 # notoriety
+    VAR result = UO.FindNotoriety(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 10
 
 ```vb
 SUB ReadResult()
@@ -108,7 +138,10 @@ SUB ReadResult()
     VAR result = UO.FindNotoriety(arg1, arg2)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

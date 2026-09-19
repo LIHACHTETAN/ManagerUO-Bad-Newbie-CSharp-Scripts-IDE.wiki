@@ -1,6 +1,6 @@
 # UO.InJournalBetweenTimes
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Чтение журнала](Runtime-API-40-Journal-Reading)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
 
 ClassicUO • Runtime API
 
@@ -12,10 +12,10 @@ ClassicUO • Runtime API
 
 ```text
 UO.InJournalBetweenTimes(pattern:String, startTime:Integer) -> Integer
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer) -> Integer
-UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer, limit:Integer) -> Integer
 UO.InJournalBetweenTimes(text:Any, startTime:Any) -> Any
+UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer) -> Integer
 UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any) -> Any
+UO.InJournalBetweenTimes(pattern:String, startTime:Integer, endTime:Integer, limit:Integer) -> Integer
 UO.InJournalBetweenTimes(text:Any, startTime:Any, endTime:Any, maxLinesOrIgnoreCase:Any) -> Any
 ```
 

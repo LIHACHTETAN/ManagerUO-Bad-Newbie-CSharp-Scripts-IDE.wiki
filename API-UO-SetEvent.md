@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
 
 Registers or removes a legacy Basic event handler. Registration captures the current state and does **not** execute the handler immediately. Supported live events are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina`; they are evaluated while the script yields through `UO.Wait`. `repeat=FALSE/0` is one-shot and is automatically disabled after the first matching transition; `repeat=TRUE/1` remains armed. For historical compatibility, a non-numeric third argument such as `'exec OnChange'` is treated as the handler name and enables repeating mode.
 
@@ -45,43 +45,77 @@ Two arguments register/enable state tracking with repeat enabled but no handler.
 
 `enabled=FALSE/0` unregisters the event. Handler strings may be a SUB name or the historical `exec <SUB>` / `_exec <SUB>` form. The handler runs only if that SUB exists. `SeeNewPlayer` fires when a newly loaded non-self mobile appears relative to the registration/previous poll snapshot. Change events fire only on value transitions; `Death` fires on the alive-to-dead transition. Event dispatch is guarded against recursive re-entry while a handler is executing.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.SetEvent('example', 2)
+SUB Main()
+    UO.SetEvent('ChangeHitPoints', TRUE, TRUE, 'OnHpChange')
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 4 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # nameValue
-VAR arg2 = 2 # stateValue
-VAR arg3 = 3 # repeatValue
-VAR arg4 = 4 # subNameValue
-UO.SetEvent(arg1, arg2, arg3, arg4)
+SUB Main()
+    UO.SetEvent('SeeNewPlayer', TRUE, 'exec OnPlayer')
+END SUB
 ```
 
-### 3. Перегрузка: 3 аргументов
+### Пример 3
 
 ```vb
-UO.SetEvent('example', 2, 3)
+SUB Main()
+    UO.SetEvent('ChangeMana', FALSE)
+END SUB
 ```
 
-### 4. Условный вызов из игрового скрипта
+### Пример 4
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = 'example' # name
+SUB Main()
+    UO.SetEvent('example', 2)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # nameValue
     VAR arg2 = 2 # stateValue
-    UO.SetEvent(arg1, arg2)
-END IF
+    VAR arg3 = 3 # repeatValue
+    VAR arg4 = 4 # subNameValue
+    UO.SetEvent(arg1, arg2, arg3, arg4)
+END SUB
 ```
 
-### 5. Повторное использование через процедуру
+### Пример 6
+
+```vb
+SUB Main()
+    UO.SetEvent('example', 2, 3)
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 'example' # name
+        VAR arg2 = 2 # stateValue
+        UO.SetEvent(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 8
 
 ```vb
 SUB RunAction()
@@ -89,8 +123,11 @@ SUB RunAction()
     VAR arg2 = 2 # stateValue
     UO.SetEvent(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

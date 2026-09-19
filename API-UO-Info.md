@@ -1,6 +1,6 @@
 # UO.Info
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Идентификация](Runtime-API-07-Identification)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
 
 ClassicUO • Runtime API
 

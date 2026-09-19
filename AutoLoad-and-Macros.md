@@ -1,26 +1,22 @@
 # AutoLoad и макросы
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Навигация по разделу
+
+| Тема | Подробнее |
+| --- | --- |
+| AutoLoad Overview | [Как устроена автозагрузка](AutoLoad-and-Macros#структура-каталога) |
+| SUB Main() | [Точка входа](API-Basic-Program) |
+| AutoLoad File Selection | [Выбор файла](AutoLoad-and-Macros#выбор-autoload) |
+| Per-Character AutoLoad | [Область профиля](Settings-and-Profiles) |
+| Procedures | [SUB](API-Basic-Sub) · [CallSub](API-UO-CallSub) · [Terminate](API-UO-Terminate) |
+| BASIC Auto Load | [Запуск процедуры макросом](AutoLoad-and-Macros#basic-auto-load) |
+| BASIC Command | [Вызов команды](API-UO-Exec) |
+| BASIC Example | [Выбор примера](AutoLoad-and-Macros#basic-example) |
+| Key Bindings | [Макросы и горячие клавиши](AutoLoad-and-Macros) |
+| Autoload\Scripts | [Сохранение скриптов](AutoLoad-and-Macros#сохранение-файлов-из-ide) |
+| Examples | [Примеры процедур](API-Basic-Sub) · [Скрипты](Examples-and-Recipes) |
 
 ![AutoLoad и макросы Basic](images/autoload-macros-ukrainian.png)
 
@@ -89,25 +85,3 @@ END SUB
 - новый безымянный файл → `Autoload\Scripts`;
 - ранее открытый файл → исходный путь;
 - AutoLoad-файлы верхнего уровня не создаются IDE автоматически: их выбирает и организует пользователь.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

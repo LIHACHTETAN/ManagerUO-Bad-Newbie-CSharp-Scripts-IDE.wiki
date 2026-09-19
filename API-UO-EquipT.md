@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Операции экипировки](Runtime-API-20-Equipment-Operations)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 Finds the first matching item type in the backpack and equips it. With a named/string layer the general Basic overload performs the action and returns Unit. With two exact Integer arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
 
@@ -10,7 +10,7 @@ Finds the first matching item type in the backpack and equips it. With a named/s
 
 ```text
 UO.EquipT(layer:Any, type:Any) -> Unit
-UO.EquipT(layer:Integer, type:Integer) -> Integer
+UO.Equipt(layer:Integer, type:Integer) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -31,25 +31,37 @@ UO.EquipT(layer:Integer, type:Integer) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.EquipT(1, 0x0EED)
-```
-
-### 2. Условный вызов из игрового скрипта
+### Пример 1
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = 1 # layer
-    VAR arg2 = 0x0EED # type
-    UO.EquipT(arg1, arg2)
-END IF
+SUB Main()
+    VAR result = UO.EquipT('Rhand', 0x0190)
+END SUB
 ```
 
-### 3. Повторное использование через процедуру
+### Пример 2
+
+```vb
+SUB Main()
+    UO.EquipT(1, 0x0EED)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 1 # layer
+        VAR arg2 = 0x0EED # type
+        UO.EquipT(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
@@ -57,8 +69,11 @@ SUB RunAction()
     VAR arg2 = 0x0EED # type
     UO.EquipT(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

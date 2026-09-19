@@ -66,7 +66,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_20",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_23",
       "dependencies": [
         "CALCULATION -> Math.Atan(number), result in radians",
         "ARGUMENT -> position 1 number: tangent value",
@@ -114,7 +114,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_15",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_18",
       "dependencies": []
     },
     {
@@ -126,7 +126,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_11",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_14",
       "dependencies": [
         "CONVERSION -> value to Double",
         "ARGUMENT -> position 1 value: numeric or numeric text value",
@@ -154,7 +154,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_10",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_13",
       "dependencies": []
     },
     {
@@ -166,7 +166,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_13",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_16",
       "dependencies": []
     },
     {
@@ -194,11 +194,51 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_18",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_21",
       "dependencies": [
         "CALCULATION -> Math.Cos(radians)",
         "ARGUMENT -> position 1 radians: angle in radians",
         "RESULT -> cosine as Decimal"
+      ]
+    },
+    {
+      "name": "CreateTimer",
+      "parameters": [
+        {
+          "name": "milliseconds",
+          "kind": "Any"
+        },
+        {
+          "name": "handler",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__14_1",
+      "dependencies": [
+        "Create a stopped repeating script timer; call Start() to schedule its zero-argument Sub callback."
+      ]
+    },
+    {
+      "name": "CreateTimer",
+      "parameters": [
+        {
+          "name": "milliseconds",
+          "kind": "Any"
+        },
+        {
+          "name": "handler",
+          "kind": "Any"
+        },
+        {
+          "name": "repeating",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__14_2",
+      "dependencies": [
+        "Create a stopped script timer; repeat True repeats after completion, False fires once. No additional thread is created."
       ]
     },
     {
@@ -210,7 +250,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_12",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_15",
       "dependencies": [
         "CONVERSION -> value to Single-compatible number",
         "ARGUMENT -> position 1 value: numeric or numeric text value",
@@ -226,8 +266,22 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_14",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_17",
       "dependencies": []
+    },
+    {
+      "name": "Delay",
+      "parameters": [
+        {
+          "name": "milliseconds",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__14_0",
+      "dependencies": [
+        "Create a task completing after 0..2147483647 milliseconds; Await it in an Async Function. No worker thread is created."
+      ]
     },
     {
       "name": "Dictionary",
@@ -257,7 +311,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_21",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_24",
       "dependencies": [
         "CALCULATION -> Math.Exp(power)",
         "ARGUMENT -> position 1 power: exponent of Euler's number",
@@ -285,7 +339,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_9",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_12",
       "dependencies": []
     },
     {
@@ -373,7 +427,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_16",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_19",
       "dependencies": []
     },
     {
@@ -437,7 +491,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_8",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_11",
       "dependencies": []
     },
     {
@@ -453,6 +507,141 @@
       "dependencies": []
     },
     {
+      "name": "JsonBoolean",
+      "parameters": [
+        {
+          "name": "value",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi.BasicJsonBoolean",
+      "dependencies": []
+    },
+    {
+      "name": "JsonKind",
+      "parameters": [
+        {
+          "name": "value",
+          "kind": "Any"
+        }
+      ],
+      "returns": "String",
+      "implementation": "InjectionScript.Runtime.BasicJson.Kind",
+      "dependencies": []
+    },
+    {
+      "name": "JsonLoad",
+      "parameters": [
+        {
+          "name": "fileName",
+          "kind": "String"
+        }
+      ],
+      "returns": "Any",
+      "implementation": "InjectionScript.Runtime.BasicJson.Load",
+      "dependencies": []
+    },
+    {
+      "name": "JsonLoad",
+      "parameters": [
+        {
+          "name": "fileName",
+          "kind": "String"
+        },
+        {
+          "name": "defaultValue",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Any",
+      "implementation": "InjectionScript.Runtime.BasicJson.Load",
+      "dependencies": []
+    },
+    {
+      "name": "JsonNull",
+      "parameters": [],
+      "returns": "Object",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_28",
+      "dependencies": []
+    },
+    {
+      "name": "JsonParse",
+      "parameters": [
+        {
+          "name": "text",
+          "kind": "String"
+        }
+      ],
+      "returns": "Any",
+      "implementation": "InjectionScript.Runtime.BasicJson.Parse",
+      "dependencies": []
+    },
+    {
+      "name": "JsonSave",
+      "parameters": [
+        {
+          "name": "fileName",
+          "kind": "String"
+        },
+        {
+          "name": "value",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Unit",
+      "implementation": "InjectionScript.Runtime.BasicJson.Save",
+      "dependencies": []
+    },
+    {
+      "name": "JsonSave",
+      "parameters": [
+        {
+          "name": "fileName",
+          "kind": "String"
+        },
+        {
+          "name": "value",
+          "kind": "Any"
+        },
+        {
+          "name": "indented",
+          "kind": "Integer"
+        }
+      ],
+      "returns": "Unit",
+      "implementation": "InjectionScript.Runtime.BasicJson.Save",
+      "dependencies": []
+    },
+    {
+      "name": "JsonStringify",
+      "parameters": [
+        {
+          "name": "value",
+          "kind": "Any"
+        }
+      ],
+      "returns": "String",
+      "implementation": "InjectionScript.Runtime.BasicJson.Stringify",
+      "dependencies": []
+    },
+    {
+      "name": "JsonStringify",
+      "parameters": [
+        {
+          "name": "value",
+          "kind": "Any"
+        },
+        {
+          "name": "indented",
+          "kind": "Integer"
+        }
+      ],
+      "returns": "String",
+      "implementation": "InjectionScript.Runtime.BasicJson.Stringify",
+      "dependencies": []
+    },
+    {
       "name": "LCase",
       "parameters": [
         {
@@ -461,7 +650,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_0",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_3",
       "dependencies": []
     },
     {
@@ -544,7 +733,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_22",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_25",
       "dependencies": [
         "CALCULATION -> Math.Log(number), number must be positive",
         "ARGUMENT -> position 1 number: positive numeric value",
@@ -560,7 +749,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_3",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_6",
       "dependencies": []
     },
     {
@@ -716,7 +905,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__10_23",
+      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__14_26",
       "dependencies": [
         "CALCULATION -> positive: next value; zero: repeat last value; negative: restart a deterministic runtime-local sequence",
         "ARGUMENT -> position 1 seedMode: BASIC-compatible seed/repetition selector",
@@ -748,7 +937,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_7",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_10",
       "dependencies": [
         "CALCULATION -> BasicRound(number, digits)",
         "ARGUMENT -> position 1 number: value to round",
@@ -765,7 +954,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_4",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_7",
       "dependencies": []
     },
     {
@@ -789,7 +978,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_17",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_20",
       "dependencies": [
         "CALCULATION -> Math.Sin(radians)",
         "ARGUMENT -> position 1 radians: angle in radians",
@@ -817,7 +1006,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_5",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_8",
       "dependencies": []
     },
     {
@@ -829,7 +1018,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_6",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_9",
       "dependencies": [
         "CALCULATION -> Math.Sqrt(BasicDouble(number))",
         "ARGUMENT -> position 1 number: non-negative numeric value",
@@ -929,7 +1118,7 @@
         }
       ],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_19",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_22",
       "dependencies": [
         "CALCULATION -> Math.Tan(radians)",
         "ARGUMENT -> position 1 radians: angle in radians",
@@ -940,7 +1129,7 @@
       "name": "Timer",
       "parameters": [],
       "returns": "Decimal",
-      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__10_24",
+      "implementation": "InjectionScript.Runtime.InjectionApi.<Register>b__14_27",
       "dependencies": []
     },
     {
@@ -952,7 +1141,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_2",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_5",
       "dependencies": []
     },
     {
@@ -964,7 +1153,7 @@
         }
       ],
       "returns": "String",
-      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__10_1",
+      "implementation": "InjectionScript.Runtime.InjectionApi+<>c.<Register>b__14_4",
       "dependencies": []
     },
     {
@@ -2439,7 +2628,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"CalcDir\"]",
@@ -3841,7 +4030,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"CountEx\"]",
@@ -4167,7 +4356,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"Dist\"]",
@@ -8261,7 +8450,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindAtCoord\"]",
@@ -11394,7 +11583,7 @@
     {
       "name": "UO.FindDistance",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindDistance\"]",
@@ -11413,7 +11602,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Unit",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindDistance\"]",
@@ -12870,7 +13059,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindTypeEx\"]",
@@ -12903,23 +13092,23 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindTypesArrayEx\"]",
         "ARGUMENT -> position 1 ObjTypes; read by ArrayArg",
         "ARGUMENT -> position 2 Colors; read by ArrayArg",
-        "ARGUMENT -> position 3 Containers; read by ArrayArg",
+        "ARGUMENT -> position 3 Containers; read by arguments[]",
         "ARGUMENT -> position 4 InSub; read by Arg",
         "BRIDGE CONTRACT -> IApiBridge.FindTypes",
-        "RESULT -> new InjectionValue(bridge.FindTypes(ArrayArg(0), ArrayArg(1), ArrayArg(2).Select(value => value == -1 ? 1 : value).ToArray(), Arg(3) != 0))",
-        "BRANCH LOGIC -> return new InjectionValue(bridge.FindTypes(ArrayArg(0), ArrayArg(1), ArrayArg(2).Select(value => value == -1 ? 1 : value).ToArray(), Arg(3) != 0));"
+        "RESULT -> new InjectionValue(bridge.FindTypes(ArrayArg(0), ArrayArg(1), searchContainers.Select(ConvertStealthSearchContainer).ToArray(), Arg(3) != 0))",
+        "BRANCH LOGIC -> InjectionValue[] searchContainers = arguments[2].Kind == InjectionValueKind.Array ? arguments[2].Array : new[] { arguments[2] }; return new InjectionValue(bridge.FindTypes(ArrayArg(0), ArrayArg(1), searchContainers.Select(ConvertStealthSearchContainer).ToArray(), Arg(3) != 0));"
       ]
     },
     {
       "name": "UO.FindVertical",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindVertical\"]",
@@ -12938,7 +13127,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Unit",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"FindVertical\"]",
@@ -16109,7 +16298,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "String",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetScriptName\"]",
@@ -16127,7 +16316,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "String",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetScriptPath\"]",
@@ -16140,7 +16329,7 @@
     {
       "name": "UO.GetScriptsCount",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetScriptsCount\"]",
@@ -16152,7 +16341,7 @@
     {
       "name": "UO.GetScriptsList",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Array",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetScriptsList\"]",
@@ -16169,7 +16358,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"GetScriptState\"]",
@@ -17651,7 +17840,7 @@
     {
       "name": "UO.Ground",
       "parameters": [],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"Ground\"]",
@@ -24750,7 +24939,7 @@
           "kind": "Any"
         }
       ],
-      "returns": "Any",
+      "returns": "Integer",
       "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass41_0.<RegisterStealthCompatibility>b__0",
       "dependencies": [
         "DISPATCH -> InjectionApiUO.ExecuteStealthCompatibility[\"StartScript\"]",
@@ -25442,8 +25631,8 @@
         "ARGUMENT -> position 1 TradeNum; read by Arg",
         "ARGUMENT -> position 2 Num; read by Arg",
         "BRIDGE CONTRACT -> IApiBridge.TradeCheck",
-        "RESULT -> new InjectionValue(bridge.TradeCheck(Arg(0), Arg(1), 0, false))",
-        "BRANCH LOGIC -> return new InjectionValue(bridge.TradeCheck(Arg(0), Arg(1), 0, false));"
+        "RESULT -> new InjectionValue(tradeSide is 1 or 2 ? bridge.TradeCheck(Arg(0), tradeSide - 1, 0, false) : 0)",
+        "BRANCH LOGIC -> int tradeSide = Arg(1); return new InjectionValue(tradeSide is 1 or 2 ? bridge.TradeCheck(Arg(0), tradeSide - 1, 0, false) : 0);"
       ]
     },
     {
@@ -29686,6 +29875,100 @@
           "implementation": "InjectionScript.Runtime.ObjectTypes.DictionaryObject.Values"
         }
       ]
+    },
+    {
+      "name": "ScriptTimer",
+      "factory": "CreateTimer",
+      "members": [
+        {
+          "name": "Dispose",
+          "parameters": [],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTimerObject.Dispose"
+        },
+        {
+          "name": "Enabled",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTimerObject.Enabled"
+        },
+        {
+          "name": "Interval",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTimerObject.Interval"
+        },
+        {
+          "name": "SetInterval",
+          "parameters": [
+            {
+              "name": "milliseconds",
+              "kind": "Any"
+            }
+          ],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTimerObject.SetInterval"
+        },
+        {
+          "name": "Start",
+          "parameters": [],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTimerObject.Start"
+        },
+        {
+          "name": "Stop",
+          "parameters": [],
+          "returns": "Unit",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTimerObject.Stop"
+        }
+      ]
+    },
+    {
+      "name": "ScriptTask",
+      "factory": "Delay",
+      "members": [
+        {
+          "name": "IsCanceled",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTaskObject.<.ctor>b__16_2"
+        },
+        {
+          "name": "IsCompleted",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTaskObject.<.ctor>b__16_0"
+        },
+        {
+          "name": "IsFaulted",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTaskObject.<.ctor>b__16_1"
+        },
+        {
+          "name": "Result",
+          "parameters": [],
+          "returns": "Any",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.ScriptTaskObject.GetResult"
+        }
+      ]
+    },
+    {
+      "name": "JsonBoolean",
+      "factory": "JsonBoolean",
+      "members": [
+        {
+          "name": "Value",
+          "parameters": [],
+          "returns": "Integer",
+          "implementation": "InjectionScript.Runtime.ObjectTypes.JsonBooleanObject.<.ctor>b__5_0"
+        }
+      ]
+    },
+    {
+      "name": "JsonNull",
+      "factory": "JsonNull",
+      "members": []
     },
     {
       "name": "DictionaryEntry",

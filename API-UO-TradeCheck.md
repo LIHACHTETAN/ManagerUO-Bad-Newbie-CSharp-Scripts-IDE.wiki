@@ -10,8 +10,8 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.TradeCheck(TradeNum:Any, Num:Any) -> Any
 UO.TradeCheck(windowIndex:Any) -> Integer
+UO.TradeCheck(TradeNum:Any, Num:Any) -> Any
 UO.TradeCheck(windowIndex:Any, checkbox:Any, stateValue:Any) -> Integer
 ```
 

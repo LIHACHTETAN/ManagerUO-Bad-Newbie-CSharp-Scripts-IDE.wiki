@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
 
 Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
@@ -29,45 +29,71 @@ UO.WaitGumpEntry(index:Any, text:Any, index2:Any, text2:Any, index3:Any, text3:A
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.WaitGumpEntry(0, 'example')
+SUB Main()
+    VAR result = UO.WaitGumpEntry(0, 0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 6 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 0 # index
-VAR arg2 = 'example' # text
-VAR arg3 = 0 # index2
-VAR arg4 = 4 # text2
-VAR arg5 = 0 # index3
-VAR arg6 = 6 # text3
-UO.WaitGumpEntry(arg1, arg2, arg3, arg4, arg5, arg6)
+SUB Main()
+    UO.WaitGumpEntry(0, 'example text', 0, 'example text', 0, 'example text')
+END SUB
 ```
 
-### 3. Перегрузка: 4 аргументов
+### Пример 3
 
 ```vb
-UO.WaitGumpEntry(0, 'example', 0, 4)
+SUB Main()
+    UO.WaitGumpEntry(0, 'example')
+END SUB
 ```
 
-### 4. Условный вызов из игрового скрипта
+### Пример 4
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
     VAR arg1 = 0 # index
     VAR arg2 = 'example' # text
-    UO.WaitGumpEntry(arg1, arg2)
-END IF
+    VAR arg3 = 0 # index2
+    VAR arg4 = 4 # text2
+    VAR arg5 = 0 # index3
+    VAR arg6 = 6 # text3
+    UO.WaitGumpEntry(arg1, arg2, arg3, arg4, arg5, arg6)
+END SUB
 ```
 
-### 5. Повторное использование через процедуру
+### Пример 5
+
+```vb
+SUB Main()
+    UO.WaitGumpEntry(0, 'example', 0, 4)
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 0 # index
+        VAR arg2 = 'example' # text
+        UO.WaitGumpEntry(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 7
 
 ```vb
 SUB RunAction()
@@ -75,8 +101,11 @@ SUB RunAction()
     VAR arg2 = 'example' # text
     UO.WaitGumpEntry(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

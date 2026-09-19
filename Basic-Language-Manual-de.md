@@ -119,7 +119,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str-de)
+- [str](API-Str-de)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

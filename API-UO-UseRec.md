@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Record / Playback](UO-Topic-record-playback)
 
 Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
 
@@ -29,32 +29,54 @@ Call `UO.SetRec()`, execute one recordable legacy `UO.*` command, then call `UO.
 - `remain()` returns `1` while a valid recorded action is available and `0` when none is stored.
 - The historical Script.dll help did not define playback internals; the behavior above is the explicit ClassicUO/Basic compatibility contract.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.UseRec()
+SUB Main()
+    UO.SetRec()
+    UO.SetDefault('healbag', 0x40001234)
+
+    IF remain() = 1 THEN
+        UO.UseRec()
+    END IF
+END SUB
 ```
 
-### 2. Условный вызов из игрового скрипта
+### Пример 2
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
     UO.UseRec()
-END IF
+END SUB
 ```
 
-### 3. Повторное использование через процедуру
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        UO.UseRec()
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
     UO.UseRec()
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

@@ -1,26 +1,10 @@
 # Age of Power — クエスト
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
+[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Hunter Guild の基本](#hunter-guild-の基本) · [クエスト NPC の場所](#クエスト-npc-の場所) · [常設依頼](#常設依頼) · [Britain — Benedict のポーション交換](#britain--benedict-のポーション交換) · [常設 Cult システム — Mortram、Van、Mika](#常設-cult-システム--mortramvanmika) · [Shards of the Cult — Mortram（19.08.2025 追加）](#shards-of-the-cult--mortram19082025-追加)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Hunter Guild の基本
 
@@ -77,7 +61,6 @@
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![No-Dachi のイラスト](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow のイラスト](images/aop/quest/reward-composite-bow-illustration.jpg) |
-
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![No-Dachi のアイコン](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow のアイコン](images/aop/quest/reward-composite-bow.gif) |
@@ -301,25 +284,3 @@
 - **報酬:** Gold。archer — balanced bow、warrior — shield、mage — wizard's hat。
 
 過去の日付付きイベントは[クエストアーカイブ](JA-Age-of-Power-Quest-Archive)にあります。関連項目: [Age of Power](JA-Age-of-Power)、[コンソールコマンド](JA-Age-of-Power-Console-Commands)、[クラフト](JA-Age-of-Power-Crafting)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

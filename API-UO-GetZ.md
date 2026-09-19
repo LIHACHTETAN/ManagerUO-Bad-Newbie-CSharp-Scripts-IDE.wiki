@@ -1,6 +1,6 @@
 # UO.GetZ
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Координаты](Runtime-API-14-Coordinates)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 ClassicUO • Runtime API
 
@@ -12,9 +12,9 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetZ() -> Integer
-UO.GetZ(ObjID:Any) -> Any
-UO.GetZ(id:Integer) -> Integer
 UO.GetZ(id:String) -> Integer
+UO.GetZ(id:Integer) -> Integer
+UO.GetZ(ObjID:Any) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

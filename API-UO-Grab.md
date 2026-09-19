@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Перемещение предметов](Runtime-API-22-Item-Movement)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 Подбирает указанный предмет и перемещает его в рюкзак через маршрут Basic/ClassicUO Grab.
 
@@ -10,13 +10,13 @@
 
 ```text
 UO.Grab() -> Integer
-UO.Grab(Count:Any, ObjID:Any) -> Any
-UO.Grab(amount:Any, item:Any, container:Any) -> Integer
-UO.Grab(amount:Any, item:Any, container:Any, timeout:Any) -> Integer
+UO.Grab(id:Any) -> Integer
 UO.Grab(amount:Integer, id:Integer) -> Integer
 UO.Grab(amount:Integer, id:String) -> Integer
 UO.Grab(amount:String, id:String) -> Integer
-UO.Grab(id:Any) -> Integer
+UO.Grab(Count:Any, ObjID:Any) -> Any
+UO.Grab(amount:Any, item:Any, container:Any) -> Integer
+UO.Grab(amount:Any, item:Any, container:Any, timeout:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -37,66 +37,105 @@ UO.Grab(id:Any) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.Grab()
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.Grab(1, self)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 4 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # amount
-VAR arg2 = self # item
-VAR arg3 = backpack # container
-VAR arg4 = 1000 # timeout
-VAR result = UO.Grab(arg1, arg2, arg3, arg4)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.Grab()
+END SUB
 ```
 
-### 3. Перегрузка: 1 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.Grab(self)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.Grab(0)
+END SUB
 ```
 
-### 4. Перегрузка: 2 аргументов
+### Пример 4
 
 ```vb
-VAR result = UO.Grab(1, self)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.Grab(1, self, backpack)
-UO.Print(CStr(result))
-```
-
-### 6. Условие по полученному числу
-
-```vb
-VAR result = UO.Grab()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.Grab()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 7. Результат через собственную функцию
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # amount
+    VAR arg2 = self # item
+    VAR arg3 = backpack # container
+    VAR arg4 = 1000 # timeout
+    VAR result = UO.Grab(arg1, arg2, arg3, arg4)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.Grab(self)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.Grab(1, self)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.Grab(1, self, backpack)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR result = UO.Grab()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 10
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.Grab()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

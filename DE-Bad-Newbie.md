@@ -1,26 +1,6 @@
 # Bad Newbie — Deutsch
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 Die Seite **Options → Bad Newbie** bündelt zusätzliche Einstellungen für Darstellung, Bewegung, Hover-Informationen und Automatisierung. Änderungen werden mit **Apply** übernommen und in der vorgesehenen globalen oder charakterbezogenen Einstellung gespeichert.
 
@@ -88,25 +68,3 @@ Für Weapon Damage gilt die Reihenfolge: erweiterter Serverstatus, OPL des ausge
 Zum Funktionsumfang gehören AutoLoot, AutoBuy und AutoSell mit Regeln nach graphic, hue, Menge, Preis oder Name. Zielobjekte können über das Spiel-Target gewählt werden.
 
 Experimental-Checkboxen müssen nach **Apply** erhalten bleiben. Die globalen FPS-Einstellungen, Auto Open Doors, click automove und die Steuerung standardmäßiger UO-Hotkeys besitzen eigene Speicher- und Aktivierungsregeln. Auto Open Doors arbeitet mit dem konkreten Tür-serial vor einem Schritt und drosselt Wiederholungen für dieselbe Tür.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -1,6 +1,6 @@
 # UO.GetPathArray
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Basic](Runtime-API-42-Basic)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
 
 ClassicUO • Runtime API
 

@@ -1,6 +1,6 @@
 # UO.ObjAtLayer
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Операции экипировки](Runtime-API-20-Equipment-Operations)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 
@@ -11,8 +11,8 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.ObjAtLayer(LayerType:Any) -> Integer
 UO.ObjAtLayer(layer:String) -> Any
+UO.ObjAtLayer(LayerType:Any) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

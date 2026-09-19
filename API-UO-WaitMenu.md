@@ -2,17 +2,17 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
 
 Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
 ## Синтаксис
 
 ```text
+UO.WaitMenu(prompt:String, choice:String) -> Unit
 UO.WaitMenu(MenuCaption:Any, ElementCaption:Any) -> Unit
 UO.WaitMenu(prompt1:String, choice1:String, prompt2:String, choice2:String) -> Unit
 UO.WaitMenu(prompt1:String, choice1:String, prompt2:String, choice2:String, prompt3:String, choice3:String) -> Unit
-UO.WaitMenu(prompt:String, choice:String) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -45,45 +45,79 @@ UO.WaitMenu(prompt:String, choice:String) -> Unit
 - `prompt3` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 - `choice3` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.WaitMenu('example', 'example')
-```
-
-### 2. Расширенная перегрузка: 6 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 'example' # prompt1
-VAR arg2 = 'example' # choice1
-VAR arg3 = 'example' # prompt2
-VAR arg4 = 'example' # choice2
-VAR arg5 = 'example' # prompt3
-VAR arg6 = 'example' # choice3
-UO.WaitMenu(arg1, arg2, arg3, arg4, arg5, arg6)
+SUB Main()
+    UO.WaitMenu(0, 0)
+END SUB
 ```
 
-### 3. Перегрузка: 4 аргументов
+### Пример 2
 
 ```vb
-UO.WaitMenu('example', 'example', 'example', 'example')
+SUB Main()
+    UO.WaitMenu(0, 0, 0, 0)
+END SUB
 ```
 
-### 4. Условный вызов из игрового скрипта
+### Пример 3
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = 'example' # prompt
-    VAR arg2 = 'example' # choice
-    UO.WaitMenu(arg1, arg2)
-END IF
+SUB Main()
+    UO.WaitMenu(0, 0, 0, 0, 0, 0)
+END SUB
 ```
 
-### 5. Повторное использование через процедуру
+### Пример 4
+
+```vb
+SUB Main()
+    UO.WaitMenu('example', 'example')
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 'example' # prompt1
+    VAR arg2 = 'example' # choice1
+    VAR arg3 = 'example' # prompt2
+    VAR arg4 = 'example' # choice2
+    VAR arg5 = 'example' # prompt3
+    VAR arg6 = 'example' # choice3
+    UO.WaitMenu(arg1, arg2, arg3, arg4, arg5, arg6)
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    UO.WaitMenu('example', 'example', 'example', 'example')
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 'example' # prompt
+        VAR arg2 = 'example' # choice
+        UO.WaitMenu(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 8
 
 ```vb
 SUB RunAction()
@@ -91,8 +125,11 @@ SUB RunAction()
     VAR arg2 = 'example' # choice
     UO.WaitMenu(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

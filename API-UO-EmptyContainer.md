@@ -1,6 +1,6 @@
 # UO.EmptyContainer
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Контейнеры](Runtime-API-13-Containers)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 ClassicUO • Runtime API
 

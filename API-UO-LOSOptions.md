@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 `LOSOptions` is no longer a state-only setting. `UO.CheckLOS(...)` consumes the current value on every check. The Basic implementation evaluates the currently loaded ClassicUO map, land, static, multi and world-item tile data. Walls and impassable tiles block LOS; RunUO mode also respects `NoShoot`; POL can opt into `NoShoot` and window-through behavior with the flags above.
 
@@ -33,38 +33,76 @@ This is a **Basic / ClassicUO adaptation** of the historical Stealth LOS options
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.LOSOptions()
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 1 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # value
-VAR result = UO.LOSOptions(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    # RunUO-style LOS
+    UO.LOSOptions(3)
+    VAR visible = UO.CheckLOS(UO.GetX('self'), UO.GetY('self'), UO.GetZ('self'), 1500, 1600, 0, UO.WorldNum())
+    UO.Print(visible)
+END SUB
 ```
 
-### 3. Явные аргументы и сохранение результата
+### Пример 2
 
 ```vb
-VAR result = UO.LOSOptions()
-UO.Print(CStr(result))
+SUB Main()
+    # POL + NoShoot + allow windows
+    UO.LOSOptions(4 + 512 + 1024)
+END SUB
 ```
 
-### 4. Получение результата внутри процедуры
+### Пример 3
+
+```vb
+SUB Main()
+    # Sphere-compatible selection + diagonal corner validation
+    UO.LOSOptions(1 + 256)
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR result = UO.LOSOptions()
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # value
+    VAR result = UO.LOSOptions(arg1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.LOSOptions()
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
 
 ```vb
 SUB ReadResult()
     VAR result = UO.LOSOptions()
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

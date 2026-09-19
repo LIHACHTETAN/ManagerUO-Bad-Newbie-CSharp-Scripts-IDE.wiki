@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Бой и способности](Runtime-API-01-Combat-and-Abilities)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
 
 Включает 1, выключает 0 или переключает flip боевой режим.
 
@@ -25,41 +25,66 @@ UO.WarMode(mode:Integer) -> Unit
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.WarMode()
-UO.Print(CStr(result))
+SUB Main()
+    UO.WarMode(0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 1 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # mode
-UO.WarMode(arg1)
+SUB Main()
+    VAR result = UO.WarMode()
+END SUB
 ```
 
-### 3. Условие по полученному числу
+### Пример 3
 
 ```vb
-VAR result = UO.WarMode()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.WarMode()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 4. Результат через собственную функцию
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # mode
+    UO.WarMode(arg1)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.WarMode()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.WarMode()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

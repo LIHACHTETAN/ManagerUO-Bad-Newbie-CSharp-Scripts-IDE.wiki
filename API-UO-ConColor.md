@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Меняет цвет текста, который пишет Injection в консоли.
 
@@ -26,34 +26,51 @@ UO.ConColor(color:Any) -> Unit
 
 `color` — Decimal or 0x-prefixed hue; -1 is any/default only where Behavior explicitly allows it.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.ConColor(-1)
-```
-
-### 2. Условный вызов из игрового скрипта
+### Пример 1
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = -1 # color
-    UO.ConColor(arg1)
-END IF
+SUB Main()
+    UO.ConColor(0)
+END SUB
 ```
 
-### 3. Повторное использование через процедуру
+### Пример 2
+
+```vb
+SUB Main()
+    UO.ConColor(-1)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = -1 # color
+        UO.ConColor(arg1)
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
     VAR arg1 = -1 # color
     UO.ConColor(arg1)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

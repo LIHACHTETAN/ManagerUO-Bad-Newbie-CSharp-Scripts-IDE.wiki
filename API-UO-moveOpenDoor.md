@@ -1,6 +1,6 @@
 # UO.moveOpenDoor
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Настройки движения](Runtime-API-19-Movement-Settings)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
 
 ClassicUO • Runtime API
 

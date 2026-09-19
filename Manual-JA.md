@@ -1,54 +1,6 @@
 # ClassicUO — 日本語ガイド
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## クイックスタート
-
-- [ホーム](Manual-JA)
-- [プロジェクトについて](Manual-JA)
-- [インストール](JA-Installation)
-- [エディションとパッケージ構成](Manual-JA)
-- [言語](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Bad Newbie の機能](JA-Bad-Newbie)
-- [フォントと色](JA-Bad-Newbie)
-- [Hover Cards と Info Bar](JA-Bad-Newbie)
-- [詠唱と移動](JA-Bad-Newbie)
-- [ローカライズ](JA-Bad-Newbie)
-- [設定とプロファイル](JA-Bad-Newbie)
-
-## Age of Power
-
-- [世界概要](JA-Age-of-Power)
-- [コンソールコマンド](JA-Age-of-Power-Console-Commands)
-- [クエストと NPC](JA-Age-of-Power-Quests)
-- [クラフト — 目次](JA-Age-of-Power-Crafting)
-- [アイテムカタログ：リソース、スキル、ツール](JA-Item-Guide-Age-of-Power)
-- [リソースと入手方法](JA-Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](JA-Basic)
-- [Basic IDE](JA-Basic)
-- [スクリプトのクイックスタート](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアルと Inspector](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [API アルファベット索引](Runtime-API-Alphabetical-Index)
-- [Runtime API 監査](Runtime-API-Audit)
-
-## 開発と公開
-
-- [アーキテクチャ](JA-Build-and-Testing)
-- [ソースからビルド](JA-Build-and-Testing)
-- [テスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [FAQ](JA-Troubleshooting)
-- [セキュリティとルール](JA-Troubleshooting)
-- [ファイルのアップロード順序](JA-Build-and-Testing)
-- [Wiki の公開](JA-Build-and-Testing)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — キーウ、戦士、ウクライナの象徴](images/wiki-hero-kyiv-warrior.png)
 
@@ -175,25 +127,3 @@ API の監査結果：不足、未登録、無効シグネチャ、重複、無�
 - NPC 表示がない：NPC/Monster 設定、長さ、表示距離、サーバーイベントを確認してください。
 
 自動化を使用する前にサーバールールを確認してください。認証情報、個人プロファイル、ログ、保護されたゲームデータを公開しないでください。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

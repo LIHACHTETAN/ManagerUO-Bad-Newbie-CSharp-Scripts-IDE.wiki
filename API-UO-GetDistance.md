@@ -1,6 +1,6 @@
 # UO.GetDistance
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Расстояние и направление](Runtime-API-03-Distance-and-Direction)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 ClassicUO • Runtime API
 
@@ -11,12 +11,12 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.GetDistance(ObjID:Any) -> Any
-UO.GetDistance(id1:Any, x2:Any, y2:Any) -> Integer
-UO.GetDistance(id:Integer) -> Integer
 UO.GetDistance(id:String) -> Integer
-UO.GetDistance(x1:Integer, y1:Integer, x2:Integer, y2:Integer) -> Integer
+UO.GetDistance(id:Integer) -> Integer
+UO.GetDistance(ObjID:Any) -> Any
 UO.GetDistance(x:Integer, y:Integer) -> Integer
+UO.GetDistance(id1:Any, x2:Any, y2:Any) -> Integer
+UO.GetDistance(x1:Integer, y1:Integer, x2:Integer, y2:Integer) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

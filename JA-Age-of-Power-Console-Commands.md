@@ -1,26 +1,10 @@
 # Age of Power — プレイヤー用コンソールコマンド
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
+[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[これらのコマンドについて](#これらのコマンドについて) · [主なコマンド](#主なコマンド) · [ベンダー](#ベンダー) · [一般コマンド](#一般コマンド) · [通信](#通信) · [クラフト](#クラフト) · [キャラクターとスキル](#キャラクターとスキル) · [収監時間とステータス](#収監時間とステータス) · [ペット操作](#ペット操作) · [家屋操作](#家屋操作) · [船の操作](#船の操作) · [銀行口座](#銀行口座) · [ギルド](#ギルド) · [その他のキャラクターコマンド](#その他のキャラクターコマンド)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## これらのコマンドについて
 
@@ -243,25 +227,3 @@ END SUB
 | `'pc unlock <password>` | 銀行アクセスのロックを解除します。Wiki やスクリプトにパスワードを書き込んだり保存したりしないでください。 |
 
 関連項目: [Age of Power](JA-Age-of-Power)、[クエスト](JA-Age-of-Power-Quests)、[クラフトとリソース](JA-Age-of-Power-Crafting)、[日本語ガイド](Manual-JA)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**ナビゲーション:**
-- [ガイド](Manual-JA)
-- [インストール](JA-Installation)
-- [Bad Newbie](JA-Bad-Newbie)
-- [Basic Runtime と IDE](JA-Basic)
-- [AutoLoad とマクロ](JA-AutoLoad)
-- [API マニュアル](JA-API-Manual)
-- [完全な Runtime API](Runtime-API-Manual)
-- [ビルドとテスト](JA-Build-and-Testing)
-- [トラブルシューティング](JA-Troubleshooting)
-- [言語](Languages)
-
-**Age of Power:**
-- [概要](JA-Age-of-Power)
-- [サーバーコマンド](JA-Age-of-Power-Console-Commands)
-- [クエスト](JA-Age-of-Power-Quests)
-- [クラフト](JA-Age-of-Power-Crafting)
-- [リソース](JA-Age-of-Power-Resources)
-- [アイテムカタログ](JA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

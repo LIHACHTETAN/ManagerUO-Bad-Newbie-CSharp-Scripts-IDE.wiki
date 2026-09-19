@@ -1,6 +1,6 @@
 # UO.SendGumpSelect
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
 
 ClassicUO • Runtime API
 
@@ -11,11 +11,11 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
+UO.SendGumpSelect(triggerId:Integer) -> Integer
+UO.SendGumpSelect(triggerId:String) -> Integer
 UO.SendGumpSelect(gumpIndex:Any, triggerId:Any) -> Integer
 UO.SendGumpSelect(serial:Any, gumpId:Any, triggerId:Any) -> Integer
 UO.SendGumpSelect(serial:Any, gumpId:Any, triggerId:Any, timeout:Any) -> Integer
-UO.SendGumpSelect(triggerId:Integer) -> Integer
-UO.SendGumpSelect(triggerId:String) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

@@ -119,7 +119,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [sleep](API-sleep)
 - [Space](API-Space)
 - [Sqr](API-Sqr)
-- [str](API-str-en)
+- [str](API-Str-en)
 - [StrComp](API-StrComp)
 - [String](API-String)
 - [Tan](API-Tan)

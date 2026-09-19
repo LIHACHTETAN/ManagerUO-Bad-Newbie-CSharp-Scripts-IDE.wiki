@@ -1,26 +1,10 @@
 # Age of Power — 護甲製作
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[一般金屬護甲](#一般金屬護甲) · [Ring Mail 護甲](#ring-mail-護甲) · [Chain Mail 護甲](#chain-mail-護甲) · [Plate Mail 護甲](#plate-mail-護甲) · [一般 leather](#一般-leather) · [彩色 leather](#彩色-leather) · [特殊套裝](#特殊套裝)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > 每一列所列的材料，表示每件裝備都需要該列指定數量的該種 ingots。
 
@@ -160,25 +144,3 @@ Golden–Black Rock 的 `118/133 ingots` 與配方總量不一致：Platemail+Sh
 | Wyrm leather | 可製作 `Wyrm leather kilt`、`Wyrm leather female studded` 與 `Wyrm leather boots`；對一般 leather 使用 Tailor tools，並將彩色 leather 放在 backpack 內。未提供技能需求、數量與屬性。 |
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[Tinkering 與骨甲](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

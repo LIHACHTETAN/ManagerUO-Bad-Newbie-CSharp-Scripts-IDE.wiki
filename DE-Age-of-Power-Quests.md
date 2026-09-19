@@ -1,26 +1,10 @@
 # Age of Power — Quests
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
+[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Grundlagen der Hunter Guild](#grundlagen-der-hunter-guild) · [Standorte der Quest-NPCs](#standorte-der-quest-npcs) · [Permanente Aufträge](#permanente-aufträge) · [Britain — Tranktausch bei Benedict](#britain--tranktausch-bei-benedict) · [Permanentes Cult-System — Mortram, Van und Mika](#permanentes-cult-system--mortram-van-und-mika) · [Shards of the Cult — Mortram (hinzugefügt am 19.08.2025)](#shards-of-the-cult--mortram-hinzugefügt-am-19082025)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Grundlagen der Hunter Guild
 
@@ -77,7 +61,6 @@ Quest-Symbole benötigen `AOP-fonts.zip`. Zwischen Aufträgen gilt eine Abklingz
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![No-Dachi illustration](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow illustration](images/aop/quest/reward-composite-bow-illustration.jpg) |
-
 | No-Dachi | Composite Bow |
 | --- | --- |
 | ![No-Dachi icon](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow icon](images/aop/quest/reward-composite-bow.gif) |
@@ -305,25 +288,3 @@ Alle drei NPCs stehen in Vesper westlich des zentralen Platzes bei `2857, 808`.
 - **Belohnung:** Gold; Bogenschütze — ein ausbalancierter Bogen; Krieger — ein Schild; Magier — ein Wizard's Hat.
 
 Vergangene datierte Ereignisse stehen im [Quest-Archiv](DE-Age-of-Power-Quest-Archive). Siehe auch: [Age of Power](DE-Age-of-Power), [Konsolenbefehle](DE-Age-of-Power-Console-Commands), [Herstellung](DE-Age-of-Power-Crafting).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

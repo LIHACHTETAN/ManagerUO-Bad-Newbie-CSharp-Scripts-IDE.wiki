@@ -2,15 +2,15 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Списки и глобальные значения](Runtime-API-33-Lists-and-Globals)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
 
 Возвращает значение глобальной переменной VarName из указанного GlobalRegion .
 
 ## Синтаксис
 
 ```text
-UO.GetGlobal(GlobalRegion:Any, VarName:Any) -> Any
 UO.GetGlobal(name:String) -> String
+UO.GetGlobal(GlobalRegion:Any, VarName:Any) -> Any
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -33,44 +33,68 @@ UO.GetGlobal(name:String) -> String
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.GetGlobal('example')
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.GetGlobal(0, 'example')
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 2 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # GlobalRegion
-VAR arg2 = 2 # VarName
-VAR result = UO.GetGlobal(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.GetGlobal(0)
+END SUB
 ```
 
-### 3. Обработка пустого текста
+### Пример 3
 
 ```vb
-VAR arg1 = 'example' # name
-VAR result = UO.GetGlobal(arg1)
-IF len(result) > 0 THEN
-    UO.Print(result)
-ELSE
-    UO.Print('Empty')
-END IF
+SUB Main()
+    VAR result = UO.GetGlobal('example')
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 4. Поиск текста в результате
+### Пример 4
 
 ```vb
-VAR arg1 = 'example' # name
-VAR result = UO.GetGlobal(arg1)
-IF contains(LCase(result), 'example') THEN
-    UO.Print('Match')
-END IF
+SUB Main()
+    VAR arg1 = 1 # GlobalRegion
+    VAR arg2 = 2 # VarName
+    VAR result = UO.GetGlobal(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 'example' # name
+    VAR result = UO.GetGlobal(arg1)
+    IF len(result) > 0 THEN
+        UO.Print(result)
+    ELSE
+        UO.Print('Empty')
+    END IF
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR arg1 = 'example' # name
+    VAR result = UO.GetGlobal(arg1)
+    IF contains(LCase(result), 'example') THEN
+        UO.Print('Match')
+    END IF
+END SUB
 ```
 
 <details>

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client & Connection](UO-Topic-client-connection)
 
 Sends a tokenized 0x73 ping packet and waits for the matching server echo up to timeoutMS. It does not substitute IsOnline() for a network round trip.
 
@@ -10,8 +10,8 @@ Sends a tokenized 0x73 ping packet and waits for the matching server echo up to 
 
 ```text
 UO.CheckLag() -> Integer
-UO.CheckLag(timeout:Any, retries:Any) -> Integer
 UO.CheckLag(timeoutMS:Any) -> Any
+UO.CheckLag(timeout:Any, retries:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -32,50 +32,69 @@ Requires a connected server that echoes 0x73. Timeout/offline/no matching ACK re
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.CheckLag()
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.CheckLag(1000)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 2 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1000 # timeout
-VAR arg2 = 2 # retries
-VAR result = UO.CheckLag(arg1, arg2)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 1 аргументов
-
-```vb
-VAR result = UO.CheckLag(1000)
-UO.Print(CStr(result))
-```
-
-### 4. Условие по полученному числу
-
-```vb
-VAR result = UO.CheckLag()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.CheckLag()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 5. Результат через собственную функцию
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1000 # timeout
+    VAR arg2 = 2 # retries
+    VAR result = UO.CheckLag(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR result = UO.CheckLag(1000)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.CheckLag()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.CheckLag()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

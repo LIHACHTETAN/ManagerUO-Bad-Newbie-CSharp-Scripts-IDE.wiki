@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Файлы](Runtime-API-36-Files)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
 
 Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
@@ -23,39 +23,66 @@ UO.ReqProfile(mobile:Any) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.ReqProfile()
+SUB Main()
+    VAR result = UO.ReqProfile()
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 1 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = self # mobile
-UO.ReqProfile(arg1)
+SUB Main()
+    UO.ReqProfile(self)
+END SUB
 ```
 
-### 3. Условный вызов из игрового скрипта
+### Пример 3
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
     UO.ReqProfile()
-END IF
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = self # mobile
+    UO.ReqProfile(arg1)
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        UO.ReqProfile()
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB RunAction()
     UO.ReqProfile()
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

@@ -1,6 +1,6 @@
 # UO.Waiting
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Время и ожидание](Runtime-API-39-Time-and-Waiting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
 
 ClassicUO • Runtime API
 

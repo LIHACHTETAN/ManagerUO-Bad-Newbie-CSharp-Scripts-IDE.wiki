@@ -1,54 +1,6 @@
 # ClassicUO — Deutsche Anleitung
 
-<!-- LOCALIZED-NAVIGATION:START -->
-## Schnellstart
-
-- [Startseite](Manual-DE)
-- [Über das Projekt](Manual-DE)
-- [Installation](DE-Installation)
-- [Editionen und Paketinhalt](Manual-DE)
-- [Sprachen](Languages)
-
-## ClassicUO / Bad Newbie
-
-- [Funktionen von Bad Newbie](DE-Bad-Newbie)
-- [Schriftarten und Farben](DE-Bad-Newbie)
-- [Hover Cards und Info Bar](DE-Bad-Newbie)
-- [Zaubern und Bewegung](DE-Bad-Newbie)
-- [Lokalisierung](DE-Bad-Newbie)
-- [Einstellungen und Profile](DE-Bad-Newbie)
-
-## Age of Power
-
-- [Weltübersicht](DE-Age-of-Power)
-- [Konsolenbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests und NPCs](DE-Age-of-Power-Quests)
-- [Handwerk — Übersicht](DE-Age-of-Power-Crafting)
-- [Gegenstandskatalog: Ressourcen, Fertigkeiten und Werkzeuge](DE-Item-Guide-Age-of-Power)
-- [Ressourcen und Beschaffung](DE-Age-of-Power-Resources)
-
-## Basic IDE
-
-- [Runtime](DE-Basic)
-- [Basic IDE](DE-Basic)
-- [Skript-Schnellstart](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch und Inspector](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Alphabetischer API-Index](Runtime-API-Alphabetical-Index)
-- [Runtime-API-Audit](Runtime-API-Audit)
-
-## Entwicklung und Veröffentlichung
-
-- [Architektur](DE-Build-and-Testing)
-- [Aus Quellcode erstellen](DE-Build-and-Testing)
-- [Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [FAQ](DE-Troubleshooting)
-- [Sicherheit und Regeln](DE-Troubleshooting)
-- [Datei-Upload-Reihenfolge](DE-Build-and-Testing)
-- [Wiki veröffentlichen](DE-Build-and-Testing)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ![ClassicUO Age of Power — Kyiv, Krieger und ukrainische Symbolik](images/wiki-hero-kyiv-warrior.png)
 
@@ -177,25 +129,3 @@ API-Audit: 0 fehlende, nicht registrierte, ungültige oder doppelte Einträge un
 Prüfen Sie vor der Automatisierung die Regeln Ihres Servers. Veröffentlichen Sie keine Zugangsdaten, privaten Profile, Logs oder geschützten Spieldaten.
 
 ---
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Navigation:**
-- [Handbuch](Manual-DE)
-- [Installation](DE-Installation)
-- [Bad Newbie](DE-Bad-Newbie)
-- [Basic Runtime und IDE](DE-Basic)
-- [AutoLoad und Makros](DE-AutoLoad)
-- [API-Handbuch](DE-API-Manual)
-- [Vollständige Runtime API](Runtime-API-Manual)
-- [Build und Tests](DE-Build-and-Testing)
-- [Fehlerbehebung](DE-Troubleshooting)
-- [Sprachen](Languages)
-
-**Age of Power:**
-- [Übersicht](DE-Age-of-Power)
-- [Serverbefehle](DE-Age-of-Power-Console-Commands)
-- [Quests](DE-Age-of-Power-Quests)
-- [Handwerk](DE-Age-of-Power-Crafting)
-- [Ressourcen](DE-Age-of-Power-Resources)
-- [Gegenstandskatalog](DE-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

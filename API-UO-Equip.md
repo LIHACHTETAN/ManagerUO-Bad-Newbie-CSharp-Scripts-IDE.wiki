@@ -2,16 +2,16 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Операции экипировки](Runtime-API-20-Equipment-Operations)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 Слой проверяется до перемещения предмета и должен совпадать с реальным слоем экипировки предмета. Неподходящий предмет не поднимается.
 
 ## Синтаксис
 
 ```text
-UO.Equip(Layer:Any, ObjID:Any) -> Any
 UO.Equip(layer:String, id:Integer) -> Integer
 UO.Equip(layer:String, id:String) -> Integer
+UO.Equip(Layer:Any, ObjID:Any) -> Any
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -33,28 +33,40 @@ Reads or mutates the current ClassicUO item/equipment state through the register
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.Equip('example', self)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.Equip('Rhand', self)
+END SUB
 ```
 
-### 2. Условие по полученному числу
+### Пример 2
 
 ```vb
-VAR arg1 = 'example' # layer
-VAR arg2 = self # id
-VAR result = UO.Equip(arg1, arg2)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.Equip('example', self)
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 'example' # layer
+    VAR arg2 = self # id
+    VAR result = UO.Equip(arg1, arg2)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 FUNCTION ReadResult()
@@ -63,8 +75,11 @@ FUNCTION ReadResult()
     VAR result = UO.Equip(arg1, arg2)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

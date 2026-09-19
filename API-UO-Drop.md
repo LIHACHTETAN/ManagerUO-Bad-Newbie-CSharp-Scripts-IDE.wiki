@@ -1,6 +1,6 @@
 # UO.Drop
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Перемещение предметов](Runtime-API-22-Item-Movement)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 ClassicUO • Runtime API
 
@@ -11,10 +11,10 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.Drop(ObjID:Any, Count:Any, X:Any, Y:Any, Z:Any) -> Any
 UO.Drop(object:Any) -> Integer
 UO.Drop(object:Any, count:Any) -> Integer
 UO.Drop(object:Any, count:Any, destination:Any) -> Integer
+UO.Drop(ObjID:Any, Count:Any, X:Any, Y:Any, Z:Any) -> Any
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

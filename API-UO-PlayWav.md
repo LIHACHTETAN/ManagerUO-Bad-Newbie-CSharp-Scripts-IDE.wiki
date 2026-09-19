@@ -2,15 +2,15 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
 Воспроизводит WAV-файл асинхронно.
 
 ## Синтаксис
 
 ```text
-UO.PlayWav(FileName:Any) -> Any
 UO.PlayWav(file:String) -> Integer
+UO.PlayWav(FileName:Any) -> Any
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -30,27 +30,39 @@ UO.PlayWav(file:String) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.PlayWav('example.txt')
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.PlayWav('example.txt')
+END SUB
 ```
 
-### 2. Условие по полученному числу
+### Пример 2
 
 ```vb
-VAR arg1 = 'example.txt' # file
-VAR result = UO.PlayWav(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.PlayWav('example.txt')
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 3. Результат через собственную функцию
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 'example.txt' # file
+    VAR result = UO.PlayWav(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 FUNCTION ReadResult()
@@ -58,8 +70,11 @@ FUNCTION ReadResult()
     VAR result = UO.PlayWav(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

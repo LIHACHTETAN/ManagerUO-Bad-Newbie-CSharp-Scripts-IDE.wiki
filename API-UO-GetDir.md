@@ -1,6 +1,6 @@
 # UO.GetDir
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
 
 ClassicUO • Runtime API
 
@@ -12,8 +12,8 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetDir() -> Integer
-UO.GetDir(id:Integer) -> Integer
 UO.GetDir(id:String) -> Integer
+UO.GetDir(id:Integer) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

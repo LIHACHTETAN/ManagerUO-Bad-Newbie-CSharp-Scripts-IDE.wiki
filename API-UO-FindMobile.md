@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск персонажей](Runtime-API-26-Mobile-Search)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Searches loaded ClassicUO mobiles with progressively narrower state/range/vertical/direction/kind filters. The zero-argument form is equivalent to all filters set to 'all'. Returns the selected mobile serial or 0 when no mobile matches.
 
@@ -13,8 +13,8 @@ UO.FindMobile() -> Integer
 UO.FindMobile(stateFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any) -> Integer
-UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionFilter:Any, kindFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionOrKind:Any) -> Integer
+UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionFilter:Any, kindFilter:Any) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -47,74 +47,107 @@ The zero-argument form uses state/range/vertical/direction/kind='all'. Shorter o
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.FindMobile()
-UO.Print(CStr(result))
+SUB Main()
+    VAR anyMobile = UO.FindMobile()
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 5 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # stateFilter
-VAR arg2 = 2 # rangeFilter
-VAR arg3 = 3 # verticalFilter
-VAR arg4 = 4 # directionFilter
-VAR arg5 = 5 # kindFilter
-VAR result = UO.FindMobile(arg1, arg2, arg3, arg4, arg5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR enemy = UO.FindMobile('alive', 18, 'all', 'east', 'human')
+END SUB
 ```
 
-### 3. Перегрузка: 1 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.FindMobile(1)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.FindMobile(1, 2)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.FindMobile(1, 2, 3)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.FindMobile(1, 2, 3, 4)
-UO.Print(CStr(result))
-```
-
-### 7. Условие по полученному числу
-
-```vb
-VAR result = UO.FindMobile()
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.FindMobile()
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 8. Результат через собственную функцию
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # stateFilter
+    VAR arg2 = 2 # rangeFilter
+    VAR arg3 = 3 # verticalFilter
+    VAR arg4 = 4 # directionFilter
+    VAR arg5 = 5 # kindFilter
+    VAR result = UO.FindMobile(arg1, arg2, arg3, arg4, arg5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.FindMobile(1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.FindMobile(1, 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.FindMobile(1, 2, 3)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.FindMobile(1, 2, 3, 4)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR result = UO.FindMobile()
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 10
 
 ```vb
 FUNCTION ReadResult()
     VAR result = UO.FindMobile()
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

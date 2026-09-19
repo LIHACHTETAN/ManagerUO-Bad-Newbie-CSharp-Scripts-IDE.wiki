@@ -1,26 +1,10 @@
 # Age of Power — квесты
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Как работает гильдия охотников](#как-работает-гильдия-охотников) · [Где находятся квестовые NPC](#где-находятся-квестовые-npc) · [Постоянные задания](#постоянные-задания) · [Britain — Benedict: обмен квестовых potions](#britain--benedict-обмен-квестовых-potions) · [Постоянная система «Культ» — Mortram, Van и Mika](#постоянная-система-культ--mortram-van-и-mika) · [«Осколки Культа» — Mortram (добавлено 19.08.2025)](#осколки-культа--mortram-добавлено-19082025)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 ## Как работает гильдия охотников
 
@@ -312,25 +296,3 @@
 - **Награда:** Gold, точное количество не указано; лучник — сбалансированный лук, воин — щит, маг — шапка чародея; точные имена и характеристики не указаны
 
 Прошедшие датированные события находятся в [архиве квестов](Age-of-Power-Quest-Archive). См. также: [Age of Power](Age-of-Power), [консольные команды](Age-of-Power-Console-Commands), [крафт](Age-of-Power-Crafting).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

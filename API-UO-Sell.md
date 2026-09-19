@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Слои и экипировка](Runtime-API-41-Layers-and-Equipment)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Shops & Vendors](UO-Topic-shops-vendors)
 
 К имени вендора vendorname дописывает ключевое слово продажи из файла injection.xml (обычно это sell) и произносит эту фразу, после чего продаёт в меню продажи, которое покажет вендор, вещи согласно списку listname.
 
@@ -26,49 +26,78 @@ UO.Sell(type:Any, color:Any, quantity:Any) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.Sell(0x0EED)
+SUB Main()
+    VAR result = UO.Sell(0)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 0x0EED # type
-VAR arg2 = -1 # color
-VAR arg3 = 3 # quantity
-UO.Sell(arg1, arg2, arg3)
+SUB Main()
+    UO.Sell(0x0190, -1, 1)
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+### Пример 3
 
 ```vb
-UO.Sell(0x0EED, -1)
+SUB Main()
+    UO.Sell(0x0EED)
+END SUB
 ```
 
-### 4. Условный вызов из игрового скрипта
+### Пример 4
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
     VAR arg1 = 0x0EED # type
-    UO.Sell(arg1)
-END IF
+    VAR arg2 = -1 # color
+    VAR arg3 = 3 # quantity
+    UO.Sell(arg1, arg2, arg3)
+END SUB
 ```
 
-### 5. Повторное использование через процедуру
+### Пример 5
+
+```vb
+SUB Main()
+    UO.Sell(0x0EED, -1)
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 0x0EED # type
+        UO.Sell(arg1)
+    END IF
+END SUB
+```
+
+### Пример 7
 
 ```vb
 SUB RunAction()
     VAR arg1 = 0x0EED # type
     UO.Sell(arg1)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

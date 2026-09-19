@@ -1,26 +1,10 @@
 # Age of Power — 武器與 Bowcraft
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
+[Age of Power](ZH-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[標準 Blacksmithing 武器](#標準-blacksmithing-武器) · [Golden 製品](#golden-製品) · [Bowcraft — 弓](#bowcraft--弓) · [Bowcraft — 弩](#bowcraft--弩) · [Blood Crossbow](#blood-crossbow) · [Arcane 武器鏈](#arcane-武器鏈) · [無法製作的獨特物品](#無法製作的獨特物品)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 [製作成品圖庫 →](ZH-Age-of-Power-Crafting-Weapons-Gallery)
 
@@ -140,25 +124,3 @@ Unique equipment 與 Bowcraft 使用互相矛盾的製作鏈：
 `Cold Bow`、`Venomstrike`、`Orc’s Blade` 與 `Secret Wizard’s Hat` 是戰利品，不是一般配方。`Elven Glefa` 與 `Dragon bone bow` 需要 instruction scroll，但完整配方未知。
 
 另請參閱：[製作](ZH-Age-of-Power-Crafting)、[Carpentry](ZH-Age-of-Power-Crafting-Carpentry)、[Tinkering](ZH-Age-of-Power-Crafting-Tinkering)、[資源](ZH-Age-of-Power-Resources)。
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**導覽:**
-- [指南](Manual-ZH)
-- [安裝](ZH-Installation)
-- [Bad Newbie](ZH-Bad-Newbie)
-- [Basic Runtime 與 IDE](ZH-Basic)
-- [AutoLoad 與巨集](ZH-AutoLoad)
-- [API Manual](ZH-API-Manual)
-- [完整 Runtime API](Runtime-API-Manual)
-- [建置與測試](ZH-Build-and-Testing)
-- [疑難排解](ZH-Troubleshooting)
-- [語言](Languages)
-
-**Age of Power:**
-- [概覽](ZH-Age-of-Power)
-- [伺服器指令](ZH-Age-of-Power-Console-Commands)
-- [任務](ZH-Age-of-Power-Quests)
-- [製作](ZH-Age-of-Power-Crafting)
-- [資源](ZH-Age-of-Power-Resources)
-- [物品目錄](ZH-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
 
 Готовит последовательность из двух целей: явно заданный объект id и найденный на земле предмет графики type/цвета color. Если один из объектов не найден, следующая автоматическая цель отменяется.
 
@@ -25,36 +25,44 @@ UO.WaitTargetObjectType(id:Any, type:Any, color:Any) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.WaitTargetObjectType(self, 0x0EED)
+SUB Main()
+    UO.WaitTargetObjectType(self, 0x0EED)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = self # id
-VAR arg2 = 0x0EED # type
-VAR arg3 = -1 # color
-UO.WaitTargetObjectType(arg1, arg2, arg3)
-```
-
-### 3. Условный вызов из игрового скрипта
-
-```vb
-IF UO.Connected THEN
+SUB Main()
     VAR arg1 = self # id
     VAR arg2 = 0x0EED # type
-    UO.WaitTargetObjectType(arg1, arg2)
-END IF
+    VAR arg3 = -1 # color
+    UO.WaitTargetObjectType(arg1, arg2, arg3)
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = self # id
+        VAR arg2 = 0x0EED # type
+        UO.WaitTargetObjectType(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
@@ -62,8 +70,11 @@ SUB RunAction()
     VAR arg2 = 0x0EED # type
     UO.WaitTargetObjectType(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

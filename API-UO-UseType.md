@@ -2,24 +2,24 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Использование предметов](Runtime-API-02-Item-Use)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 ## Синтаксис
 
 ```text
+UO.UseType(type:Integer) -> Integer
+UO.UseType(type:String) -> Integer
+UO.UseType(type:Integer, color:Integer) -> Integer
+UO.UseType(type:String, color:String) -> Integer
+UO.UseType(type:Integer, color:String) -> Integer
+UO.UseType(type:String, color:Integer) -> Integer
 UO.UseType(ObjType:Any, Color:Any) -> Any
 UO.UseType(type:Any, color:Any, container:Any) -> Integer
 UO.UseType(type:Any, color:Any, container:Any, distance:Any) -> Integer
 UO.UseType(type:Any, color:Any, container:Any, distance:Any, nearest:Any) -> Integer
 UO.UseType(type:Any, color:Any, container:Any, distance:Any, nearest:Any, maxZ:Any) -> Integer
-UO.UseType(type:Integer) -> Integer
-UO.UseType(type:Integer, color:Integer) -> Integer
-UO.UseType(type:Integer, color:String) -> Integer
-UO.UseType(type:String) -> Integer
-UO.UseType(type:String, color:Integer) -> Integer
-UO.UseType(type:String, color:String) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -47,68 +47,106 @@ UO.UseType(type:String, color:String) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.UseType(0x0EED)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.UseType(0x0190, -1)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 6 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 0x0EED # type
-VAR arg2 = -1 # color
-VAR arg3 = backpack # container
-VAR arg4 = 5 # distance
-VAR arg5 = 1 # nearest
-VAR arg6 = 6 # maxZ
-VAR result = UO.UseType(arg1, arg2, arg3, arg4, arg5, arg6)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.UseType(0)
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.UseType(0x0EED, -1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.UseType(0)
+END SUB
 ```
 
-### 4. Перегрузка: 3 аргументов
+### Пример 4
 
 ```vb
-VAR result = UO.UseType(0x0EED, -1, backpack)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.UseType(0x0EED, -1, backpack, 5)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.UseType(0x0EED, -1, backpack, 5, 1)
-UO.Print(CStr(result))
-```
-
-### 7. Условие по полученному числу
-
-```vb
-VAR arg1 = 0x0EED # type
-VAR result = UO.UseType(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.UseType(0x0EED)
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 8. Результат через собственную функцию
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 0x0EED # type
+    VAR arg2 = -1 # color
+    VAR arg3 = backpack # container
+    VAR arg4 = 5 # distance
+    VAR arg5 = 1 # nearest
+    VAR arg6 = 6 # maxZ
+    VAR result = UO.UseType(arg1, arg2, arg3, arg4, arg5, arg6)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.UseType(0x0EED, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.UseType(0x0EED, -1, backpack)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.UseType(0x0EED, -1, backpack, 5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR result = UO.UseType(0x0EED, -1, backpack, 5, 1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 10
+
+```vb
+SUB Main()
+    VAR arg1 = 0x0EED # type
+    VAR result = UO.UseType(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 11
 
 ```vb
 FUNCTION ReadResult()
@@ -116,8 +154,11 @@ FUNCTION ReadResult()
     VAR result = UO.UseType(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

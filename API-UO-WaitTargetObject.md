@@ -1,6 +1,6 @@
 # UO.WaitTargetObject
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Прицел и цели](Runtime-API-30-Targeting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
 
 ClassicUO • Runtime API
 
@@ -11,9 +11,9 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
+UO.WaitTargetObject(id:String) -> Unit
 UO.WaitTargetObject(ObjID:Any) -> Unit
 UO.WaitTargetObject(id1:String, id2:String) -> Unit
-UO.WaitTargetObject(id:String) -> Unit
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

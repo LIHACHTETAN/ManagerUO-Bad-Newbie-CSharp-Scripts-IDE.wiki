@@ -1,26 +1,21 @@
 # Архитектура проекта
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Навигация по разделу
+
+| Тема | Подробнее |
+| --- | --- |
+| Client Architecture | [Каталоги исходников](Project-Architecture#каталоги-исходников) |
+| BASIC Runtime Architecture | [Маршрут команды](Project-Architecture#маршрут-команды-basic) |
+| Runtime Bridge | [Вызов через мост клиента](Project-Architecture#маршрут-команды-basic) |
+| IDE Integration | [Окно IDE и runtime](Basic-IDE-Runtime) |
+| Network Architecture | [Соединение и данные мира](UO-Topic-client-connection) |
+| Authentication | [Параметры сервера](Installation) · [Ограничения Proxy API](UO-Topic-proxy) |
+| Proxy Transport | [Фактические возможности и ограничения](UO-Topic-proxy) |
+| Connection Flow | [Connect / Connected / Online](UO-Topic-client-connection) |
+| Profiles | [Область настроек](Settings-and-Profiles) |
+| Script Execution Flow | [Путь от скрипта к клиенту](Project-Architecture#маршрут-команды-basic) · [Управление экземплярами](UO-Topic-scripts-runtime) |
 
 ## Основные компоненты
 
@@ -70,26 +65,4 @@ API Manual строится из того же реестра команд, ко
 
 ## Две редакции
 
-Full-редакция включает весь Basic stack. Bad Newbie Only собирается отдельно и не должна сохранять скрытые зависимости от IDE/Runtime.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+Full включает Bad Newbie и весь стек BASIC. Classic собирается отдельно с отключёнными функциями Bad Newbie и BASIC; проверяется отсутствие их инициализации и зависимостей в готовом клиенте.

@@ -11,22 +11,7 @@ Async Function создаёт задачу скрипта. Await приоста�
 ## Точный синтаксис
 
 ```text
-Async Function Work(ByVal value As Integer) As Task(Of Integer)
-    Await Delay(100)
-    Return value
-End Function
-Async Function Work() As Task
-    Await Delay(100)
-End Function
-Delay(milliseconds) -> Object (ScriptTask)
-Await task
-Dim value = Await task
-value = Await task
-Return Await task
-task.IsCompleted() -> Integer (0/1)
-task.IsFaulted() -> Integer (0/1)
-task.IsCanceled() -> Integer (0/1)
-task.Result() -> T / Unit
+Delay(milliseconds:Any) -> Object
 ```
 
 ## Параметры

@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
 
 Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
 
@@ -28,27 +28,41 @@ UO.AutoMenu(prompt:Any, choice:Any) -> Unit
 `MenuCaption` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 - `ElementCaption` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.AutoMenu(1, 2)
-```
-
-### 2. Условный вызов из игрового скрипта
+### Пример 1
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = 1 # prompt
-    VAR arg2 = 2 # choice
-    UO.AutoMenu(arg1, arg2)
-END IF
+SUB Main()
+    UO.AutoMenu(0, 0)
+END SUB
 ```
 
-### 3. Повторное использование через процедуру
+### Пример 2
+
+```vb
+SUB Main()
+    UO.AutoMenu(1, 2)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 1 # prompt
+        VAR arg2 = 2 # choice
+        UO.AutoMenu(arg1, arg2)
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
@@ -56,8 +70,11 @@ SUB RunAction()
     VAR arg2 = 2 # choice
     UO.AutoMenu(arg1, arg2)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

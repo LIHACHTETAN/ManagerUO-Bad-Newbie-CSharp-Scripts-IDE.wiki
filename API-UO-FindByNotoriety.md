@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Поиск персонажей](Runtime-API-26-Mobile-Search)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Ищет загруженного персонажа по расстоянию и маске notoriety. Возвращает serial или 0. Принимает от 2 до 32 аргументов: distance и до 31 значения notoriety. Маска может передаваться также строкой или массивом; применяются общие фильтры поиска.
 
@@ -85,288 +85,356 @@ UO.FindByNotoriety(distance:Any, notoriety:Any, notoriety2:Any, notoriety3:Any, 
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Одна репутация
+### Пример 1
 
 ```vb
-VAR found = UO.FindByNotoriety(10, 6)
-UO.Print(CStr(found))
+SUB Main()
+    VAR found = UO.FindByNotoriety(10, 6)
+    UO.Print(CStr(found))
+END SUB
 ```
 
-### 2. Несколько значений репутации
+### Пример 2
 
 ```vb
-VAR found = UO.FindByNotoriety(10, 3, 6)
-UO.Print(CStr(found))
+SUB Main()
+    VAR found = UO.FindByNotoriety(10, 3, 6)
+    UO.Print(CStr(found))
+END SUB
 ```
 
-### 3. Проверить отсутствие результата
+### Пример 3
 
 ```vb
-VAR found = UO.FindByNotoriety(5, 6)
-IF found = 0 THEN
-    UO.Print('No matching mobile')
-ELSE
-    UO.Info(found)
-END IF
+SUB Main()
+    VAR found = UO.FindByNotoriety(5, 6)
+    IF found = 0 THEN
+        UO.Print('No matching mobile')
+    ELSE
+        UO.Info(found)
+    END IF
+END SUB
 ```
 
-### 4. Расширенная перегрузка: 32 аргументов
+### Пример 4
 
 ```vb
-VAR arg1 = 5 # distance
-VAR arg2 = -1 # notoriety
-VAR arg3 = 3 # notoriety2
-VAR arg4 = 4 # notoriety3
-VAR arg5 = 5 # notoriety4
-VAR arg6 = 6 # notoriety5
-VAR arg7 = 7 # notoriety6
-VAR arg8 = 8 # notoriety7
-VAR arg9 = 9 # notoriety8
-VAR arg10 = 10 # notoriety9
-VAR arg11 = 11 # notoriety10
-VAR arg12 = 12 # notoriety11
-VAR arg13 = 13 # notoriety12
-VAR arg14 = 14 # notoriety13
-VAR arg15 = 15 # notoriety14
-VAR arg16 = 16 # notoriety15
-VAR arg17 = 17 # notoriety16
-VAR arg18 = 18 # notoriety17
-VAR arg19 = 19 # notoriety18
-VAR arg20 = 20 # notoriety19
-VAR arg21 = 21 # notoriety20
-VAR arg22 = 22 # notoriety21
-VAR arg23 = 23 # notoriety22
-VAR arg24 = 24 # notoriety23
-VAR arg25 = 25 # notoriety24
-VAR arg26 = 26 # notoriety25
-VAR arg27 = 27 # notoriety26
-VAR arg28 = 28 # notoriety27
-VAR arg29 = 29 # notoriety28
-VAR arg30 = 30 # notoriety29
-VAR arg31 = 31 # notoriety30
-VAR arg32 = 32 # notoriety31
-VAR result = UO.FindByNotoriety(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16, arg17, arg18, arg19, arg20, arg21, arg22, arg23, arg24, arg25, arg26, arg27, arg28, arg29, arg30, arg31, arg32)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5)
-UO.Print(CStr(result))
-```
-
-### 8. Перегрузка: 6 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6)
-UO.Print(CStr(result))
-```
-
-### 9. Перегрузка: 7 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7)
-UO.Print(CStr(result))
-```
-
-### 10. Перегрузка: 8 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8)
-UO.Print(CStr(result))
-```
-
-### 11. Перегрузка: 9 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9)
-UO.Print(CStr(result))
-```
-
-### 12. Перегрузка: 10 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10)
-UO.Print(CStr(result))
-```
-
-### 13. Перегрузка: 11 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11)
-UO.Print(CStr(result))
-```
-
-### 14. Перегрузка: 12 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)
-UO.Print(CStr(result))
-```
-
-### 15. Перегрузка: 13 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13)
-UO.Print(CStr(result))
-```
-
-### 16. Перегрузка: 14 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)
-UO.Print(CStr(result))
-```
-
-### 17. Перегрузка: 15 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15)
-UO.Print(CStr(result))
-```
-
-### 18. Перегрузка: 16 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16)
-UO.Print(CStr(result))
-```
-
-### 19. Перегрузка: 17 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17)
-UO.Print(CStr(result))
-```
-
-### 20. Перегрузка: 18 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18)
-UO.Print(CStr(result))
-```
-
-### 21. Перегрузка: 19 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19)
-UO.Print(CStr(result))
-```
-
-### 22. Перегрузка: 20 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20)
-UO.Print(CStr(result))
-```
-
-### 23. Перегрузка: 21 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21)
-UO.Print(CStr(result))
-```
-
-### 24. Перегрузка: 22 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22)
-UO.Print(CStr(result))
-```
-
-### 25. Перегрузка: 23 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23)
-UO.Print(CStr(result))
-```
-
-### 26. Перегрузка: 24 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24)
-UO.Print(CStr(result))
-```
-
-### 27. Перегрузка: 25 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25)
-UO.Print(CStr(result))
-```
-
-### 28. Перегрузка: 26 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)
-UO.Print(CStr(result))
-```
-
-### 29. Перегрузка: 27 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27)
-UO.Print(CStr(result))
-```
-
-### 30. Перегрузка: 28 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28)
-UO.Print(CStr(result))
-```
-
-### 31. Перегрузка: 29 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29)
-UO.Print(CStr(result))
-```
-
-### 32. Перегрузка: 30 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30)
-UO.Print(CStr(result))
-```
-
-### 33. Перегрузка: 31 аргументов
-
-```vb
-VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31)
-UO.Print(CStr(result))
-```
-
-### 34. Условие по полученному числу
-
-```vb
-VAR arg1 = 5 # distance
-VAR arg2 = -1 # notoriety
-VAR result = UO.FindByNotoriety(arg1, arg2)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR arg1 = 5 # distance
+    VAR arg2 = -1 # notoriety
+    VAR arg3 = 3 # notoriety2
+    VAR arg4 = 4 # notoriety3
+    VAR arg5 = 5 # notoriety4
+    VAR arg6 = 6 # notoriety5
+    VAR arg7 = 7 # notoriety6
+    VAR arg8 = 8 # notoriety7
+    VAR arg9 = 9 # notoriety8
+    VAR arg10 = 10 # notoriety9
+    VAR arg11 = 11 # notoriety10
+    VAR arg12 = 12 # notoriety11
+    VAR arg13 = 13 # notoriety12
+    VAR arg14 = 14 # notoriety13
+    VAR arg15 = 15 # notoriety14
+    VAR arg16 = 16 # notoriety15
+    VAR arg17 = 17 # notoriety16
+    VAR arg18 = 18 # notoriety17
+    VAR arg19 = 19 # notoriety18
+    VAR arg20 = 20 # notoriety19
+    VAR arg21 = 21 # notoriety20
+    VAR arg22 = 22 # notoriety21
+    VAR arg23 = 23 # notoriety22
+    VAR arg24 = 24 # notoriety23
+    VAR arg25 = 25 # notoriety24
+    VAR arg26 = 26 # notoriety25
+    VAR arg27 = 27 # notoriety26
+    VAR arg28 = 28 # notoriety27
+    VAR arg29 = 29 # notoriety28
+    VAR arg30 = 30 # notoriety29
+    VAR arg31 = 31 # notoriety30
+    VAR arg32 = 32 # notoriety31
+    VAR result = UO.FindByNotoriety(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16, arg17, arg18, arg19, arg20, arg21, arg22, arg23, arg24, arg25, arg26, arg27, arg28, arg29, arg30, arg31, arg32)
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 35. Результат через собственную функцию
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 9
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 10
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 11
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 12
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 13
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 14
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 15
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 16
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 17
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 18
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 19
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 20
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 21
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 22
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 23
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 24
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 25
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 26
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 27
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 28
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 29
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 30
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 31
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 32
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 33
+
+```vb
+SUB Main()
+    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 34
+
+```vb
+SUB Main()
+    VAR arg1 = 5 # distance
+    VAR arg2 = -1 # notoriety
+    VAR result = UO.FindByNotoriety(arg1, arg2)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 35
 
 ```vb
 FUNCTION ReadResult()
@@ -375,8 +443,11 @@ FUNCTION ReadResult()
     VAR result = UO.FindByNotoriety(arg1, arg2)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

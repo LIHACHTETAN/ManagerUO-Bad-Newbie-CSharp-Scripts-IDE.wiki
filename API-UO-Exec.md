@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Время и ожидание](Runtime-API-39-Time-and-Waiting)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
 
 В загруженом файле скрипта запускает на выполнение функцию name.
 
@@ -26,34 +26,51 @@ UO.Exec(parameters:String) -> Unit
 
 `name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-UO.Exec('example')
-```
-
-### 2. Условный вызов из игрового скрипта
+### Пример 1
 
 ```vb
-IF UO.Connected THEN
-    VAR arg1 = 'example' # parameters
-    UO.Exec(arg1)
-END IF
+SUB Main()
+    UO.Exec('example')
+END SUB
 ```
 
-### 3. Повторное использование через процедуру
+### Пример 2
+
+```vb
+SUB Main()
+    UO.Exec('example')
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = 'example' # parameters
+        UO.Exec(arg1)
+    END IF
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB RunAction()
     VAR arg1 = 'example' # parameters
     UO.Exec(arg1)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>

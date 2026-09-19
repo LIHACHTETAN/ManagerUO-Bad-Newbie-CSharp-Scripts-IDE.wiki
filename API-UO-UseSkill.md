@@ -2,21 +2,21 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Навыки](Runtime-API-18-Skills)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
 
 Отправляет запрос на применение заклинания/навыка. Строковая форма с одним аргументом возвращает 1 при принятии запроса клиентом и 0 при неизвестном имени или отказе. Это не подтверждение успешного эффекта на сервере. Форма с target сначала ставит цель в очередь, затем отправляет действие. Компактные формы с target=0/-1 ищут персонажа по фильтрам; явный serial используется напрямую. Последний флаг wait/waitTarget включает ожидание расходования очереди target до 1000 мс; при тайм-ауте возвращается 0 и очередь очищается. Флаг не является длительностью в миллисекундах.
 
 ## Синтаксис
 
 ```text
+UO.UseSkill(skillName:String) -> Integer
 UO.UseSkill(SkillName:Any) -> Any
+UO.UseSkill(skillName:Any, target:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Integer
 UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, waitTarget:Any) -> Integer
-UO.UseSkill(skillName:Any, target:Any) -> Integer
-UO.UseSkill(skillName:String) -> Integer
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -39,76 +39,92 @@ UO.UseSkill(skillName:String) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Практический пример
+### Пример 1
 
 ```vb
-VAR accepted = UO.UseSkill('Hiding')
-UO.Print(CStr(accepted))
+SUB Main()
+    VAR accepted = UO.UseSkill('Hiding')
+    UO.Print(CStr(accepted))
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 7 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 'Hiding' # skill
-VAR arg2 = self # target
-VAR arg3 = 5 # distance
-VAR arg4 = -1 # notoriety
-VAR arg5 = 1 # nearest
-VAR arg6 = 6 # maxZ
-VAR arg7 = 7 # waitTarget
-VAR result = UO.UseSkill(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-UO.Print(CStr(result))
-```
-
-### 3. Перегрузка: 2 аргументов
-
-```vb
-VAR result = UO.UseSkill('Hiding', self)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.UseSkill('Hiding', self, 5)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.UseSkill('Hiding', self, 5, -1)
-UO.Print(CStr(result))
-```
-
-### 6. Перегрузка: 5 аргументов
-
-```vb
-VAR result = UO.UseSkill('Hiding', self, 5, -1, 1)
-UO.Print(CStr(result))
-```
-
-### 7. Перегрузка: 6 аргументов
-
-```vb
-VAR result = UO.UseSkill('Hiding', self, 5, -1, 1, 6)
-UO.Print(CStr(result))
-```
-
-### 8. Условие по полученному числу
-
-```vb
-VAR arg1 = 'Hiding' # skillName
-VAR result = UO.UseSkill(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR arg1 = 'Hiding' # skill
+    VAR arg2 = self # target
+    VAR arg3 = 5 # distance
+    VAR arg4 = -1 # notoriety
+    VAR arg5 = 1 # nearest
+    VAR arg6 = 6 # maxZ
+    VAR arg7 = 7 # waitTarget
+    VAR result = UO.UseSkill(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 9. Результат через собственную функцию
+### Пример 3
+
+```vb
+SUB Main()
+    VAR result = UO.UseSkill('Hiding', self)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR result = UO.UseSkill('Hiding', self, 5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.UseSkill('Hiding', self, 5, -1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.UseSkill('Hiding', self, 5, -1, 1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.UseSkill('Hiding', self, 5, -1, 1, 6)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR arg1 = 'Hiding' # skillName
+    VAR result = UO.UseSkill(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 9
 
 ```vb
 FUNCTION ReadResult()
@@ -116,8 +132,11 @@ FUNCTION ReadResult()
     VAR result = UO.UseSkill(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

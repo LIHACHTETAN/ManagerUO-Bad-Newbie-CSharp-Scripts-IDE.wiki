@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Линия видимости](Runtime-API-15-Line-of-Sight)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
 Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match nothing.
 
@@ -23,36 +23,50 @@ UO.CloseClientUIWindow(UIWindowType:Any, ID:Any) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.CloseClientUIWindow(1, self)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = 1 # UIWindowType
-VAR arg2 = self # ID
-VAR result = UO.CloseClientUIWindow(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    UO.CloseClientUIWindow(0x0190, self)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    UO.CloseClientUIWindow(1, self)
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # UIWindowType
+    VAR arg2 = self # ID
+    UO.CloseClientUIWindow(arg1, arg2)
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
     VAR arg1 = 1 # UIWindowType
     VAR arg2 = self # ID
-    VAR result = UO.CloseClientUIWindow(arg1, arg2)
-    UO.Print(CStr(result))
+    UO.CloseClientUIWindow(arg1, arg2)
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

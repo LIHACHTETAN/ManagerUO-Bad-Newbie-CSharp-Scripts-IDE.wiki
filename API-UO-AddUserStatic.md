@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
@@ -32,38 +32,60 @@ UO.AddUserStatic(graphic:Any, x:Any, y:Any, z:Any, hue:Any, map:Any) -> Integer
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.AddUserStatic(1, 2)
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 6 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 0x0EED # graphic
-VAR arg2 = UO.GetX() # x
-VAR arg3 = UO.GetY() # y
-VAR arg4 = UO.GetZ() # z
-VAR arg5 = -1 # hue
-VAR arg6 = 6 # map
-VAR result = UO.AddUserStatic(arg1, arg2, arg3, arg4, arg5, arg6)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.AddUserStatic(self, 0)
+END SUB
 ```
 
-### 3. Явные аргументы и сохранение результата
+### Пример 2
 
 ```vb
-VAR arg1 = 1 # StaticItem
-VAR arg2 = 2 # WorldNum
-VAR result = UO.AddUserStatic(arg1, arg2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.AddUserStatic(0, 0, 0, 0, 0, 0)
+END SUB
 ```
 
-### 4. Получение результата внутри процедуры
+### Пример 3
+
+```vb
+SUB Main()
+    VAR result = UO.AddUserStatic(1, 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 0x0EED # graphic
+    VAR arg2 = UO.GetX() # x
+    VAR arg3 = UO.GetY() # y
+    VAR arg4 = UO.GetZ() # z
+    VAR arg5 = -1 # hue
+    VAR arg6 = 6 # map
+    VAR result = UO.AddUserStatic(arg1, arg2, arg3, arg4, arg5, arg6)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 1 # StaticItem
+    VAR arg2 = 2 # WorldNum
+    VAR result = UO.AddUserStatic(arg1, arg2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB ReadResult()
@@ -72,7 +94,10 @@ SUB ReadResult()
     VAR result = UO.AddUserStatic(arg1, arg2)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

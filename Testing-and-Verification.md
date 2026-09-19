@@ -1,26 +1,21 @@
 # Тестирование и проверка выпуска
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Навигация по разделу
+
+| Тема | Подробнее |
+| --- | --- |
+| Unit Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| Runtime API Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| Search Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| Profile Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| Proxy Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| IDE Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| Build Tests | [Состав проверок](Testing-and-Verification#что-проверяется) |
+| Smoke Tests | [Пределы автоматической проверки](Testing-and-Verification#ограничение-автоматических-тестов) |
+| Verification Gates | [Обязательные проверки](Testing-and-Verification#обязательные-проверки-финального-пакета) |
+| Verification Reports | [Проверка пакета](Testing-and-Verification#проверка-архива) · [Аудит API](Runtime-API-Audit) |
 
 ## Обязательные проверки финального пакета
 
@@ -70,25 +65,3 @@ Invalid Basic Script examples: 0
 ## Ограничение автоматических тестов
 
 Автоматические тесты не заменяют подключение к реальному серверу. Отдельно проверяйте визуальный результат, серверные gump, конкретные пакетные расширения шарда и действия, зависящие от игровых данных.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

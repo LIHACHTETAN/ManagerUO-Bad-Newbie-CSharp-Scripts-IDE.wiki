@@ -1,6 +1,6 @@
 # UO.Hidden
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Флаги состояния](Runtime-API-28-State-Flags)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
 ClassicUO • Runtime API
 
@@ -12,8 +12,8 @@ ClassicUO • Runtime API
 
 ```text
 UO.Hidden() -> Integer
-UO.Hidden(id:Integer) -> Integer
 UO.Hidden(idText:String) -> Integer
+UO.Hidden(id:Integer) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

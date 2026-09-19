@@ -1,6 +1,6 @@
 # ASC
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
 
 ClassicUO • Runtime API
 
@@ -11,8 +11,8 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-ASC(text:String, defaultValue:Integer) -> Integer
 ASC(value:String) -> Integer
+ASC(text:String, defaultValue:Integer) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

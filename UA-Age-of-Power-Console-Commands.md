@@ -1,26 +1,10 @@
 # Age of Power — консольні команди гравців
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
+[Age of Power](UA-Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+[Що це за команди](#що-це-за-команди) · [Основні команди](#основні-команди) · [Торговці](#торговці) · [Загальні команди](#загальні-команди) · [Спілкування](#спілкування) · [Крафт](#крафт) · [Персонаж та навички](#персонаж-та-навички) · [В'язниця та характеристики](#вязниця-та-характеристики) · [Управління тваринами](#управління-тваринами) · [Управління будинком](#управління-будинком) · [Управління кораблем](#управління-кораблем) · [Банківський рахунок](#банківський-рахунок) · [Гільдія](#гільдія) · [Інші команди персонажа](#інші-команди-персонажа)
+
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
 > Команди наведено у вигляді, придатному для копіювання.
 
@@ -245,25 +229,3 @@ END SUB
 | `'pc unlock <пароль>` | Розблокувати доступ до банку. Пароль не можна публікувати або зберігати у відкритому тексті чи скрипті. |
 
 Див. також: [Age of Power](UA-Age-of-Power), [квести](UA-Age-of-Power-Quests), [крафт та ресурси](UA-Age-of-Power-Crafting), [безпека та правила](Manual-UA).
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навігація:**
-- [Посібник](Manual-UA)
-- [Встановлення](UA-Installation)
-- [Bad Newbie](UA-Bad-Newbie)
-- [Basic Runtime та IDE](UA-Basic)
-- [AutoLoad та макроси](UA-AutoLoad)
-- [API Manual](UA-API-Manual)
-- [Повний Runtime API](Runtime-API-Manual)
-- [Складання й тестування](UA-Build-and-Testing)
-- [Усунення проблем](UA-Troubleshooting)
-- [Мови](Languages)
-
-**Age of Power:**
-- [Огляд](UA-Age-of-Power)
-- [Команди сервера](UA-Age-of-Power-Console-Commands)
-- [Квести](UA-Age-of-Power-Quests)
-- [Крафт](UA-Age-of-Power-Crafting)
-- [Ресурси](UA-Age-of-Power-Resources)
-- [Каталог предметів](UA-Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->

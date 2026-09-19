@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Тайлы и статика](Runtime-API-34-Tiles-and-Statics)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
@@ -26,26 +26,38 @@ UO.ReadStaticsXY(X:Any, Y:Any, WorldNum:Any) -> Any
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), 3)
-UO.Print(CStr(result))
-```
-
-### 2. Явные аргументы и сохранение результата
+### Пример 1
 
 ```vb
-VAR arg1 = UO.GetX() # X
-VAR arg2 = UO.GetY() # Y
-VAR arg3 = 3 # WorldNum
-VAR result = UO.ReadStaticsXY(arg1, arg2, arg3)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.ReadStaticsXY(UO.GetX(self), UO.GetY(self), 0)
+END SUB
 ```
 
-### 3. Получение результата внутри процедуры
+### Пример 2
+
+```vb
+SUB Main()
+    VAR result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), 3)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 3
+
+```vb
+SUB Main()
+    VAR arg1 = UO.GetX() # X
+    VAR arg2 = UO.GetY() # Y
+    VAR arg3 = 3 # WorldNum
+    VAR result = UO.ReadStaticsXY(arg1, arg2, arg3)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 4
 
 ```vb
 SUB ReadResult()
@@ -55,7 +67,10 @@ SUB ReadResult()
     VAR result = UO.ReadStaticsXY(arg1, arg2, arg3)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

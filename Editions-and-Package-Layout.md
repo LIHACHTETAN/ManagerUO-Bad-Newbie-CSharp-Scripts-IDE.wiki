@@ -1,83 +1,20 @@
 # Редакции и состав архива
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+Пакет организован как два независимых проекта; у каждого есть собственная папка собранного клиента.
 
-Финальный пакет содержит две редакции проекта и два готовых клиента.
-
-## Full: Bad Newbie + Basic IDE
-
-Папки:
-
-- `project` — полный исходный код;
-- `client` — готовая NativeAOT-сборка Windows x64.
-
-Включает Bad Newbie, Basic Runtime, Basic IDE, API Manual, AutoLoad, макросы и отладчик.
-
-## Bad Newbie Only
-
-Папки:
-
-- `project-without-yoko` — исходники без Basic;
-- `client-without-yoko` — готовый клиент без Basic.
-
-Эта редакция подходит, если нужны только изменения клиента и настройки Bad Newbie. В ней не должно быть страницы Basic IDE, встроенной IDE, Basic Runtime и Basic-макросов.
-
-## Дополнительные материалы
-
-- `open-font-pack` — необязательные шрифты с открытыми лицензиями;
-- `verification` — результаты сборки, тестов и проверки готового пакета;
-- `README_START_HERE.txt` — краткая инструкция по архиву.
-
-## Рабочие каталоги клиента
-
-| Путь | Назначение |
+| Путь | Содержимое |
 | --- | --- |
-| `Autoload` | AutoLoad-файлы верхнего уровня |
-| `Autoload\Scripts` | обычные скрипты, в том числе новые файлы из IDE |
-| `Fonts` | пользовательские `.ttf` и `.otf` |
-| `settings` | настройки приложения и профилей |
-| `Logs` | диагностические журналы, если включены |
+| `Full` | Полный проект: Bad Newbie, BASIC runtime, Basic IDE, API Manual, AutoLoad и скриптовые макросы. |
+| `Full/client` | Собранный клиент Full. |
+| `Classic` | Проект Classic с полностью отключёнными функциями Bad Newbie и BASIC, включая AutoLoad и изменения проверки stamina. |
+| `Classic/client` | Собранный клиент Classic. |
 
-Не публикуйте содержимое профилей и журналов без проверки: там могут находиться имена персонажей, адрес сервера или другие личные данные.
+В каждой папке проекта есть `BUILD_WINDOWS.cmd`, `BUILD_TEST_WINDOWS.cmd` и `TEST_WINDOWS.cmd`. По умолчанию сборка обновляет `client` в этом же проекте; иной выходной путь задаётся параметром `OutputDirectory`.
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+## Материалы и настройки
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+Исходники находятся в `src` и `external`, сценарии проверок — в `scripts`, отчёты — в `verification`. В Full справочник `API Manual` хранится внешними файлами; обычные скрипты находятся в `Autoload/Scripts`. Игровые данные Ultima Online в исходники не входят.
+
+Статус тестового или финального архива указывается в описании конкретного файла выпуска. Эта страница объясняет устройство пакета и не означает, что незавершённые проверки финального выпуска уже пройдены.

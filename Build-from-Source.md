@@ -1,32 +1,25 @@
 # Сборка из исходников
 
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
+[Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+## Навигация по разделу
+
+| Тема | Подробнее |
+| --- | --- |
+| Build from Source | [Сборка через CMD](Build-from-Source#быстрый-путь) |
+| SDK Requirements | [SDK и окружение](Build-from-Source#требования) |
+| Project Structure | [Исходники](Project-Architecture#каталоги-исходников) |
+| Dependencies | [Theia](Build-from-Source#eclipse-theia) · [Восстановление .NET](Build-from-Source#ручная-проверка-net) |
+| Native DLLs | [NativeAOT](Build-from-Source#nativeaot) · [BASIC Declare](API-Basic-Declare) |
+| Build Scripts | [BUILD_WINDOWS.cmd и TEST_WINDOWS.cmd](Build-from-Source#быстрый-путь) |
+| GitHub Actions | [Проверки перед публикацией](Testing-and-Verification) |
+| Packaging | [Два проекта и два клиента](Editions-and-Package-Layout) · [Проверка архива](Testing-and-Verification#проверка-архива) |
 
 ## Требования
 
 - Windows x64;
-- 64-битный PowerShell;
-- .NET SDK, закреплённый в `global.json`, или совместимый patch той же feature band;
+- Windows PowerShell 5.1 или совместимое окружение PowerShell для сценариев;
+- .NET SDK, точно указанный в `global.json` (`rollForward` отключён);
 - доступный NuGet cache либо сеть для восстановления пакетов;
 - Node.js и npm для пересборки Eclipse Theia, если менялась IDE;
 - достаточно свободного места для NativeAOT и двух редакций.
@@ -38,10 +31,10 @@
 Из корня полной редакции запустите:
 
 ```powershell
-.\BUILD_V49_WINDOWS.cmd
+.\BUILD_WINDOWS.cmd
 ```
 
-Сценарий выполняет проверку окружения, тесты, сборку и контроль выходного каталога. Для изменения путей используйте параметры `BUILD_V49_WINDOWS.ps1`, в частности `OutputDirectory`, `BaselineClientDirectory`, `NuGetPackagesDirectory` и параметры smoke test.
+Сценарий выполняет проверку окружения, тесты, сборку и контроль выходного каталога. Результат помещается в `client` внутри выбранного проекта. `OutputDirectory` задаёт другой каталог; `UoDirectory` указывает данные игры для smoke test. `TEST_WINDOWS.cmd` запускает проверки отдельно. `BUILD_TEST_WINDOWS.cmd` включает тестовый режим сборки; он не заменяет финальные проверки документации.
 
 ## Ручная проверка .NET
 
@@ -71,26 +64,4 @@ npm run build
 
 ## Редакция без Basic
 
-Её следует собирать и тестировать отдельно. Успешная сборка Full не доказывает отсутствие Basic-зависимостей в Bad Newbie Only.
-
-<!-- LOCALIZED-NAVIGATION:START -->
-**Навигация:**
-- [Руководство](Manual-RU)
-- [Установка](Installation)
-- [Bad Newbie](Bad-Newbie-Features)
-- [Basic Runtime и IDE](Basic-IDE-Runtime)
-- [AutoLoad и макросы](AutoLoad-and-Macros)
-- [API Manual](API-Manual-and-Inspector)
-- [Полный Runtime API](Runtime-API-Manual)
-- [Сборка и тестирование](Build-from-Source)
-- [Устранение неполадок](Troubleshooting)
-- [Языки](Languages)
-
-**Age of Power:**
-- [Обзор](Age-of-Power)
-- [Команды сервера](Age-of-Power-Console-Commands)
-- [Квесты](Age-of-Power-Quests)
-- [Крафт](Age-of-Power-Crafting)
-- [Ресурсы](Age-of-Power-Resources)
-- [Каталог предметов](Item-Guide-Age-of-Power)
-<!-- LOCALIZED-NAVIGATION:END -->
+Редакция **Classic** полностью отключает Bad Newbie и Basic IDE, включая runtime, скрипты и AutoLoad. Её собирают и проверяют отдельно: успешная сборка Full не подтверждает корректность Classic. См. [состав пакета](Editions-and-Package-Layout).

@@ -1,6 +1,6 @@
 # Round
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Постоянное состояние](Runtime-API-24-Persistent-State)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
 
 ClassicUO • Runtime API
 
@@ -11,8 +11,8 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-Round(number:Any, digits:Any) -> Decimal
 Round(value:Any) -> Any
+Round(number:Any, digits:Any) -> Decimal
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.

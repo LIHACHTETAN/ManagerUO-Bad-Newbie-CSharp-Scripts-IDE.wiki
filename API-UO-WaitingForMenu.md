@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Гампы и меню](Runtime-API-04-Gumps-and-Menus)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
 
 Waits for a server menu and returns 1 only when the requested occurrence/name is satisfied. menuCount selects the ordinal distinct menu appearance; menuName is matched case-sensitively. blockMenu=TRUE sends the menu cancel/right-click response and closes the matched menu. skillOrSerial optionally uses a skill or object before the wait starts.
 
@@ -52,60 +52,88 @@ A timeout or unmatched menu returns 0. Empty menuName accepts any caption. The m
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-VAR result = UO.WaitingForMenu(100)
-UO.Print(CStr(result))
+SUB Main()
+    VAR ok = UO.WaitingForMenu(3000, 1, FALSE, 'Bank')
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 5 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = 100 # delayValue
-VAR arg2 = 2 # menuCountValue
-VAR arg3 = 3 # blockMenuValue
-VAR arg4 = 4 # menuNameValue
-VAR arg5 = 'Hiding' # skillOrSerial
-VAR result = UO.WaitingForMenu(arg1, arg2, arg3, arg4, arg5)
-UO.Print(CStr(result))
+SUB Main()
+    VAR ok = UO.WaitingForMenu(5000, 1, TRUE, 'Choose item', 'Blacksmithy')
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+### Пример 3
 
 ```vb
-VAR result = UO.WaitingForMenu(100, 2)
-UO.Print(CStr(result))
-```
-
-### 4. Перегрузка: 3 аргументов
-
-```vb
-VAR result = UO.WaitingForMenu(100, 2, 3)
-UO.Print(CStr(result))
-```
-
-### 5. Перегрузка: 4 аргументов
-
-```vb
-VAR result = UO.WaitingForMenu(100, 2, 3, 4)
-UO.Print(CStr(result))
-```
-
-### 6. Условие по полученному числу
-
-```vb
-VAR arg1 = 100 # delay
-VAR result = UO.WaitingForMenu(arg1)
-# Пример порога; выберите подходящий смыслу команды.
-IF result > 0 THEN
+SUB Main()
+    VAR result = UO.WaitingForMenu(100)
     UO.Print(CStr(result))
-END IF
+END SUB
 ```
 
-### 7. Результат через собственную функцию
+### Пример 4
+
+```vb
+SUB Main()
+    VAR arg1 = 100 # delayValue
+    VAR arg2 = 2 # menuCountValue
+    VAR arg3 = 3 # blockMenuValue
+    VAR arg4 = 4 # menuNameValue
+    VAR arg5 = 'Hiding' # skillOrSerial
+    VAR result = UO.WaitingForMenu(arg1, arg2, arg3, arg4, arg5)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR result = UO.WaitingForMenu(100, 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
+
+```vb
+SUB Main()
+    VAR result = UO.WaitingForMenu(100, 2, 3)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 7
+
+```vb
+SUB Main()
+    VAR result = UO.WaitingForMenu(100, 2, 3, 4)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 8
+
+```vb
+SUB Main()
+    VAR arg1 = 100 # delay
+    VAR result = UO.WaitingForMenu(arg1)
+    # Пример порога; выберите подходящий смыслу команды.
+    IF result > 0 THEN
+        UO.Print(CStr(result))
+    END IF
+END SUB
+```
+
+### Пример 9
 
 ```vb
 FUNCTION ReadResult()
@@ -113,8 +141,11 @@ FUNCTION ReadResult()
     VAR result = UO.WaitingForMenu(arg1)
     RETURN result
 END FUNCTION
-VAR answer = ReadResult()
-UO.Print(CStr(answer))
+
+SUB Main()
+    VAR answer = ReadResult()
+    UO.Print(CStr(answer))
+END SUB
 ```
 
 <details>

@@ -1,6 +1,6 @@
 # UO.GetActiveAbility
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Способности оружия](Runtime-API-06-Weapon-Abilities)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
 
 ClassicUO • Runtime API
 

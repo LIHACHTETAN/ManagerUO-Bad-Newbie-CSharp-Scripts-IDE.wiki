@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Файлы](Runtime-API-36-Files)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
 
 Extended profile selection for a disconnected client. The command validates that the target profile exists beneath the selected server-name folder, saves/unloads the current profile, stores the selected shard in ClassicUO settings and supplies the target character to the real login character-selection flow.
 
@@ -41,41 +41,60 @@ The server folder uses the actual display server name, not `V2`, not `IP:port`, 
 
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
-
-```vb
-VAR result = UO.ExtChangeProfile('example.txt')
-UO.Print(CStr(result))
-```
-
-### 2. Расширенная перегрузка: 3 аргументов
+### Пример 1
 
 ```vb
-VAR arg1 = 'example.txt' # ProfileName
-VAR arg2 = 2 # ShardName
-VAR arg3 = 3 # CharName
-VAR result = UO.ExtChangeProfile(arg1, arg2, arg3)
-UO.Print(CStr(result))
+SUB Main()
+    VAR rc = UO.ExtChangeProfile('0x12345678', 'Age of Power', 'LIHACH')
+    IF rc = 0 THEN
+        UO.Connect()
+    END IF
+END SUB
 ```
 
-### 3. Перегрузка: 2 аргументов
+### Пример 2
 
 ```vb
-VAR result = UO.ExtChangeProfile('example.txt', 2)
-UO.Print(CStr(result))
+SUB Main()
+    VAR result = UO.ExtChangeProfile('example.txt')
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 4. Явные аргументы и сохранение результата
+### Пример 3
 
 ```vb
-VAR arg1 = 'example.txt' # ProfileName
-VAR result = UO.ExtChangeProfile(arg1)
-UO.Print(CStr(result))
+SUB Main()
+    VAR arg1 = 'example.txt' # ProfileName
+    VAR arg2 = 2 # ShardName
+    VAR arg3 = 3 # CharName
+    VAR result = UO.ExtChangeProfile(arg1, arg2, arg3)
+    UO.Print(CStr(result))
+END SUB
 ```
 
-### 5. Получение результата внутри процедуры
+### Пример 4
+
+```vb
+SUB Main()
+    VAR result = UO.ExtChangeProfile('example.txt', 2)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 5
+
+```vb
+SUB Main()
+    VAR arg1 = 'example.txt' # ProfileName
+    VAR result = UO.ExtChangeProfile(arg1)
+    UO.Print(CStr(result))
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB ReadResult()
@@ -83,7 +102,10 @@ SUB ReadResult()
     VAR result = UO.ExtChangeProfile(arg1)
     UO.Print(CStr(result))
 END SUB
-ReadResult()
+
+SUB Main()
+    ReadResult()
+END SUB
 ```
 
 <details>

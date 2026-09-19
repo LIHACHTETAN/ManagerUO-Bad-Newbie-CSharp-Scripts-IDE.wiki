@@ -2,17 +2,17 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Фильтры поиска](Runtime-API-37-Search-Filters)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
 Добавляет указанный объект в список игнорирования.
 
 ## Синтаксис
 
 ```text
-UO.Ignore(ObjID:Any) -> Unit
-UO.Ignore(id:Any, stateValue:Any) -> Unit
 UO.Ignore(id:Integer) -> Unit
 UO.Ignore(id:String) -> Unit
+UO.Ignore(ObjID:Any) -> Unit
+UO.Ignore(id:Any, stateValue:Any) -> Unit
 ```
 
 Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
@@ -27,42 +27,69 @@ UO.Ignore(id:String) -> Unit
 
 Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+
 ## Примеры
 
-Каждый блок — отдельный пример. Перед игровым действием замените демонстрационные serial, графику, координаты и имена на свои. Примеры перегрузок показывают порядок аргументов; допустимые значения определяются описанием команды. `Unit` нельзя трактовать как подтверждение успеха.
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
 
-### 1. Прямой вызов
+### Пример 1
 
 ```vb
-UO.Ignore(self)
+SUB Main()
+    UO.Ignore(self)
+END SUB
 ```
 
-### 2. Расширенная перегрузка: 2 аргументов
+### Пример 2
 
 ```vb
-VAR arg1 = self # id
-VAR arg2 = 2 # stateValue
-UO.Ignore(arg1, arg2)
+SUB Main()
+    UO.Ignore(0, 0)
+END SUB
 ```
 
-### 3. Условный вызов из игрового скрипта
+### Пример 3
 
 ```vb
-IF UO.Connected THEN
+SUB Main()
+    UO.Ignore(self)
+END SUB
+```
+
+### Пример 4
+
+```vb
+SUB Main()
     VAR arg1 = self # id
-    UO.Ignore(arg1)
-END IF
+    VAR arg2 = 2 # stateValue
+    UO.Ignore(arg1, arg2)
+END SUB
 ```
 
-### 4. Повторное использование через процедуру
+### Пример 5
+
+```vb
+SUB Main()
+    IF UO.Connected THEN
+        VAR arg1 = self # id
+        UO.Ignore(arg1)
+    END IF
+END SUB
+```
+
+### Пример 6
 
 ```vb
 SUB RunAction()
     VAR arg1 = self # id
     UO.Ignore(arg1)
 END SUB
-# Запуск процедуры выполняет действие:
-RunAction()
+
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
 ```
 
 <details>
