@@ -7744,7 +7744,7 @@
       ],
       "page": "UO-Topic-movement",
       "commands": [
-        "uo.stealthpath"
+        "uo.clientpath"
       ]
     },
     {
