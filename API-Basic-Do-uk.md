@@ -49,6 +49,7 @@ Do, Loop, Repeat, Until та Exit Do нічого не повертають. П�
 - Підготовка зіставляє блоки й перевіряє переходи. Умови одночасно на початку та в кінці одного Do спричиняють SC020. Рушій перевіряє вираз у вибраній позиції й повторює тіло за правилом While/Until.
 - Continue Do з умовою в кінці обов’язково перевіряє цю умову; з умовою на початку повертає до заголовка. Під час виходу з Try його Finally виконується рівно один раз.
 - Repeat спочатку виконує тіло: перевіряйте порожній масив до входу. Автоматичного таймауту немає. Для очікування гри використовуйте свідомий Wait та часову межу; пауза й зупинка працюють.
+- В одній умові LOOP UNTIL можна поєднати перевірки: (A) OrElse (B) OrElse (C) завершує цикл за будь-якою з них; (A) AndAlso (B) потребує обох. Дужки задають групи. Це один складений вираз, а не кілька UNTIL. OrElse та AndAlso пропускають зайві перевірки. Великі набори зручно перебирати в List/масиві власною функцією. Вихід із циклу не вимикає UO.Follow: викличте UO.Follow(0), наприклад у Finally; фонові умови масиву stopConditions команди Follow не потребують такого циклу.
 
 ## Приклади
 
@@ -128,6 +129,27 @@ End Sub
 
 values містить 3,5,0 і гарантовано не порожній. Repeat читає комірку, збільшує index і суму. Until зупиняється при value=0 або межі масиву; OrElse пропускає другу перевірку після знайденого нуля. total=8 та index=3 дають 83.
 
+### 4. Три незалежні причини зупинки
+
+```vb
+# Це локальна модель без очікувань та ігрових пакетів. hp=100 — здоров’я, leaderVisible=True — видимість, elapsed=0 — минулі мілісекунди. Кожен прохід додає 250 до elapsed і віднімає 10 від hp. На шостому проході hp=40: перша умова істинна, решта не обчислюються. Main повертає 1500 мс, а не true. У грі читайте поточний стан і додавайте очікування, як у прикладі UO.Follow.
+Option Explicit On
+Sub Main()
+    Var hp = 100
+    Var leaderVisible = True
+    Var elapsed = 0
+    Do
+        elapsed += 250
+        hp -= 10
+    Loop Until (hp <= 40) OrElse (Not leaderVisible) OrElse (elapsed >= 30000)
+    Return elapsed
+End Sub
+```
+
+**Пояснення параметрів і виконання:**
+
+Це локальна модель без очікувань та ігрових пакетів. hp=100 — здоров’я, leaderVisible=True — видимість, elapsed=0 — минулі мілісекунди. Кожен прохід додає 250 до elapsed і віднімає 10 від hp. На шостому проході hp=40: перша умова істинна, решта не обчислюються. Main повертає 1500 мс, а не true. У грі читайте поточний стан і додавайте очікування, як у прикладі UO.Follow.
+
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4
 Analysis/LoopStructureValidator.cs
@@ -140,4 +162,4 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 [en](API-Basic-Do-en) · [ru](API-Basic-Do) · [uk](API-Basic-Do-uk) · [fr](API-Basic-Do-fr) · [de](API-Basic-Do-de) · [it](API-Basic-Do-it) · [es](API-Basic-Do-es) · [zh-tw](API-Basic-Do-zh-tw) · [ja](API-Basic-Do-ja) · [ko](API-Basic-Do-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[Basic](Basic-Language-Manual)

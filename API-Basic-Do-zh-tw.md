@@ -49,6 +49,7 @@ Do、Loop、Repeat、Until、Exit Do 不回傳值。範例由 Main 明確回傳 
 - 準備階段配對區塊並檢查跳轉。同一個 Do 的開頭與結尾同時指定條件會產生 SC020。引擎在所選位置求值，依 While/Until 規則重複。
 - 後置條件迴圈中的 Continue Do 仍會檢查後置條件；前置條件迴圈則返回標頭。跳轉離開 Try 前，對應 Finally 恰好執行一次。
 - Repeat 先執行：進入前要防範空陣列。沒有隱含逾時。等待遊戲事件時使用 Wait 與期限；暫停、停止檢查仍有效。
+- 一個 LOOP UNTIL 條件可組合多項判斷：(A) OrElse (B) OrElse (C) 在任一條件成立時結束；(A) AndAlso (B) 則要求兩者皆成立。以括號分組。這是一個複合運算式，不是多個 UNTIL 子句。OrElse 與 AndAlso 會略過不必要的判斷。大量條件可在自訂函式中遍歷 List 或陣列。離開迴圈不會自動關閉 UO.Follow，請呼叫 UO.Follow(0)，例如放在 Finally 中。Follow 的 stopConditions 陣列可在背景判斷，不需要此迴圈。
 
 ## 範例
 
@@ -128,6 +129,27 @@ End Sub
 
 values=[3,5,0] 已知不為空。Repeat 讀儲存格、增加 index、累計 total。Until 在值為零或到達長度時結束；找到零時 OrElse 略過第二個檢查。total=8、index=3，回傳 83。
 
+### 4. 三個獨立的停止原因
+
+```vb
+# 這是不含等待或遊戲封包的本機模擬。hp=100 代表生命值，leaderVisible=True 代表可見狀態，elapsed=0 代表經過的毫秒。每次迴圈將 elapsed 加250，hp 減10。第六次時 hp=40，第一個條件成立，其餘條件不再計算。Main 回傳1500毫秒，而非 true。在遊戲中請如 UO.Follow 範例讀取目前狀態並加入等待。
+Option Explicit On
+Sub Main()
+    Var hp = 100
+    Var leaderVisible = True
+    Var elapsed = 0
+    Do
+        elapsed += 250
+        hp -= 10
+    Loop Until (hp <= 40) OrElse (Not leaderVisible) OrElse (elapsed >= 30000)
+    Return elapsed
+End Sub
+```
+
+**參數與執行說明:**
+
+這是不含等待或遊戲封包的本機模擬。hp=100 代表生命值，leaderVisible=True 代表可見狀態，elapsed=0 代表經過的毫秒。每次迴圈將 elapsed 加250，hp 減10。第六次時 hp=40，第一個條件成立，其餘條件不再計算。Main 回傳1500毫秒，而非 true。在遊戲中請如 UO.Follow 範例讀取目前狀態並加入等待。
+
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4
 Analysis/LoopStructureValidator.cs
@@ -140,4 +162,4 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 [en](API-Basic-Do-en) · [ru](API-Basic-Do) · [uk](API-Basic-Do-uk) · [fr](API-Basic-Do-fr) · [de](API-Basic-Do-de) · [it](API-Basic-Do-it) · [es](API-Basic-Do-es) · [zh-tw](API-Basic-Do-zh-tw) · [ja](API-Basic-Do-ja) · [ko](API-Basic-Do-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[Basic](Basic-Language-Manual)

@@ -6188,6 +6188,8 @@ UO.Follow(target:Any) -> Integer
 UO.Follow(target:Any, distance:Any) -> Integer
 UO.Follow(target:Any, distance:Any, running:Any) -> Integer
 UO.Follow(target:Any, distance:Any, running:Any, stopConditions:Any) -> Integer
+UO.Follow(x:Any, y:Any, z:Any, distance:Any, running:Any) -> Integer
+UO.Follow(x:Any, y:Any, z:Any, distance:Any, running:Any, stopConditions:Any) -> Integer
 ```
 
 ### [UO.SetClassMask](API-UO-SetClassMask)

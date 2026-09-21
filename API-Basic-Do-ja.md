@@ -49,6 +49,7 @@ Do、Loop、Repeat、Until、Exit Do に戻り値はありません。例では 
 - 準備時にブロックを対応付け、遷移を検査します。同じ Do の先頭と末尾両方に条件があると SC020 です。選んだ位置で評価し、While/Until の規則で繰り返します。
 - 後置条件の Continue Do はその後置条件を必ず検査します。前置条件ならヘッダーに戻ります。離れる Try の Finally は遷移前にちょうど一度実行されます。
 - Repeat はまず実行するので、空配列は入る前に処理します。暗黙の時間制限はありません。ゲーム待機には Wait と期限を使います。一時停止・停止の検査は有効です。
+- 1つの LOOP UNTIL 条件に複数の判定を組み合わせられます。(A) OrElse (B) OrElse (C) はいずれかが真なら終了し、(A) AndAlso (B) は両方が真の場合に終了します。括弧でグループ化してください。複数の UNTIL ではなく1つの複合式です。OrElse と AndAlso は不要な判定を省略します。大量の条件は独自関数で List や配列を走査できます。ループ終了だけでは UO.Follow は停止しません。例えば Finally で UO.Follow(0) を呼び出してください。Follow の stopConditions 配列なら、このループなしでバックグラウンド判定を行えます。
 
 ## 使用例
 
@@ -128,6 +129,27 @@ End Sub
 
 values=[3,5,0] は空ではありません。Repeat はセルを読み、index を増やし total に加算します。Until はゼロまたは長さの境界で終了し、ゼロ発見時は OrElse が二つ目の検査を省略します。total=8、index=3 で 83 を返します。
 
+### 4. 3つの独立した停止条件
+
+```vb
+# 待機やゲームパケットを使わないローカルのシミュレーションです。hp=100 は体力、leaderVisible=True は視認状態、elapsed=0 は経過ミリ秒です。各反復で elapsed に250を加え、hp から10を引きます。6回目に hp=40 となり、最初の条件が真になるため残りは評価されません。Main の戻り値は1500ミリ秒であり true ではありません。実際のゲームでは UO.Follow の例のように現在の状態を読み、待機を入れてください。
+Option Explicit On
+Sub Main()
+    Var hp = 100
+    Var leaderVisible = True
+    Var elapsed = 0
+    Do
+        elapsed += 250
+        hp -= 10
+    Loop Until (hp <= 40) OrElse (Not leaderVisible) OrElse (elapsed >= 30000)
+    Return elapsed
+End Sub
+```
+
+**パラメーターと実行の説明:**
+
+待機やゲームパケットを使わないローカルのシミュレーションです。hp=100 は体力、leaderVisible=True は視認状態、elapsed=0 は経過ミリ秒です。各反復で elapsed に250を加え、hp から10を引きます。6回目に hp=40 となり、最初の条件が真になるため残りは評価されません。Main の戻り値は1500ミリ秒であり true ではありません。実際のゲームでは UO.Follow の例のように現在の状態を読み、待機を入れてください。
+
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4
 Analysis/LoopStructureValidator.cs
@@ -140,4 +162,4 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 [en](API-Basic-Do-en) · [ru](API-Basic-Do) · [uk](API-Basic-Do-uk) · [fr](API-Basic-Do-fr) · [de](API-Basic-Do-de) · [it](API-Basic-Do-it) · [es](API-Basic-Do-es) · [zh-tw](API-Basic-Do-zh-tw) · [ja](API-Basic-Do-ja) · [ko](API-Basic-Do-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[Basic](Basic-Language-Manual)

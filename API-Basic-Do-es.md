@@ -49,6 +49,7 @@ Do, Loop, Repeat, Until y Exit Do no devuelven valores. Los ejemplos devuelven e
 - La preparación empareja bloques y valida transferencias. Condiciones al principio y al final del mismo Do producen SC020. El motor comprueba en la posición elegida y repite según While/Until.
 - Continue Do comprueba también la condición final cuando existe; con condición inicial vuelve a la cabecera. Los Finally abandonados se ejecutan exactamente una vez antes de transferir.
 - Repeat ejecuta primero: comprueba arrays vacíos antes de entrar. Sin plazo implícito. Para esperar al juego usa Wait y un límite temporal; pausa/parada siguen activas.
+- Una condición LOOP UNTIL puede combinar comprobaciones: (A) OrElse (B) OrElse (C) sale si se cumple cualquiera; (A) AndAlso (B) exige ambas. Los paréntesis forman grupos. Es una expresión compuesta, no varias cláusulas UNTIL. OrElse y AndAlso omiten comprobaciones innecesarias. Para conjuntos grandes, recorra una List o un array en su propia función. Salir del bucle no desactiva UO.Follow: llame a UO.Follow(0), por ejemplo en Finally. El array stopConditions de Follow ofrece comprobaciones en segundo plano sin este bucle.
 
 ## Ejemplos
 
@@ -128,6 +129,27 @@ End Sub
 
 values=[3,5,0] no está vacío. Repeat lee, incrementa index y suma. Until termina en cero o en el límite del array; OrElse omite la segunda comprobación al encontrar cero. total=8 e index=3 producen 83.
 
+### 4. Tres motivos independientes para detenerse
+
+```vb
+# Simulación local sin esperas ni paquetes de juego: hp=100 es la salud, leaderVisible=True la visibilidad y elapsed=0 el tiempo transcurrido en milisegundos. Cada vuelta suma 250 a elapsed y resta 10 a hp. En la sexta vuelta hp=40: la primera condición es verdadera y se omiten las demás. Main devuelve 1500 milisegundos, no true. En el juego lea el estado actual e incluya una espera, como en el ejemplo de UO.Follow.
+Option Explicit On
+Sub Main()
+    Var hp = 100
+    Var leaderVisible = True
+    Var elapsed = 0
+    Do
+        elapsed += 250
+        hp -= 10
+    Loop Until (hp <= 40) OrElse (Not leaderVisible) OrElse (elapsed >= 30000)
+    Return elapsed
+End Sub
+```
+
+**Explicación de los parámetros y la ejecución:**
+
+Simulación local sin esperas ni paquetes de juego: hp=100 es la salud, leaderVisible=True la visibilidad y elapsed=0 el tiempo transcurrido en milisegundos. Cada vuelta suma 250 a elapsed y resta 10 a hp. En la sexta vuelta hp=40: la primera condición es verdadera y se omiten las demás. Main devuelve 1500 milisegundos, no true. En el juego lea el estado actual e incluya una espera, como en el ejemplo de UO.Follow.
+
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4
 Analysis/LoopStructureValidator.cs
@@ -140,4 +162,4 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 [en](API-Basic-Do-en) · [ru](API-Basic-Do) · [uk](API-Basic-Do-uk) · [fr](API-Basic-Do-fr) · [de](API-Basic-Do-de) · [it](API-Basic-Do-it) · [es](API-Basic-Do-es) · [zh-tw](API-Basic-Do-zh-tw) · [ja](API-Basic-Do-ja) · [ko](API-Basic-Do-ko)
 
-[Basic](Basic-Language-Manual-es)
+[Basic](Basic-Language-Manual)

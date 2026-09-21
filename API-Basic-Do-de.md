@@ -49,6 +49,7 @@ Do, Loop, Repeat, Until und Exit Do haben keinen Rückgabewert. Beispiele geben 
 - Vorbereitung verknüpft Blöcke und prüft Übergänge. Bedingungen an beiden Enden desselben Do ergeben SC020. Die Engine prüft an der gewählten Position und wiederholt nach der While/Until-Regel.
 - Continue Do prüft bei nachgestellter Bedingung diese weiterhin; bei vorgestellter kehrt es zum Kopf zurück. Verlassene Finally-Blöcke laufen vor dem Übergang genau einmal.
 - Repeat führt zuerst aus: leere Arrays vorher abfangen. Kein implizites Zeitlimit. Beim Warten auf das Spiel Wait und Frist verwenden; Pause/Stopp bleiben aktiv.
+- Eine LOOP UNTIL-Bedingung kann mehrere Prüfungen verbinden: (A) OrElse (B) OrElse (C) beendet bei einem Treffer; (A) AndAlso (B) erfordert beide. Klammern bilden Gruppen. Verwenden Sie einen zusammengesetzten Ausdruck statt mehrerer UNTIL-Klauseln. OrElse und AndAlso überspringen unnötige Prüfungen. Große Mengen lassen sich in einer eigenen Funktion als List/Array durchlaufen. Das Schleifenende deaktiviert UO.Follow nicht: Rufen Sie etwa in Finally UO.Follow(0) auf. Das Follow-Array stopConditions bietet Hintergrundprüfungen ohne diese Schleife.
 
 ## Beispiele
 
@@ -128,6 +129,27 @@ End Sub
 
 values=[3,5,0] ist nicht leer. Repeat liest, erhöht index und summiert. Until beendet bei null oder Arraygrenze; OrElse überspringt die zweite Prüfung nach einer gefundenen null. total=8 und index=3 ergeben 83.
 
+### 4. Drei unabhängige Abbruchgründe
+
+```vb
+# Lokale Simulation ohne Wartezeiten oder Spielpakete: hp=100 ist die Gesundheit, leaderVisible=True die Sichtbarkeit und elapsed=0 die verstrichene Zeit in Millisekunden. Jeder Durchlauf erhöht elapsed um 250 und senkt hp um 10. Im sechsten Durchlauf gilt hp=40; die erste Bedingung ist wahr, weitere entfallen. Main liefert 1500 Millisekunden, nicht true. Im Spiel aktuelle Werte lesen und eine Wartezeit einbauen, wie im UO.Follow-Beispiel.
+Option Explicit On
+Sub Main()
+    Var hp = 100
+    Var leaderVisible = True
+    Var elapsed = 0
+    Do
+        elapsed += 250
+        hp -= 10
+    Loop Until (hp <= 40) OrElse (Not leaderVisible) OrElse (elapsed >= 30000)
+    Return elapsed
+End Sub
+```
+
+**Erläuterung der Parameter und Ausführung:**
+
+Lokale Simulation ohne Wartezeiten oder Spielpakete: hp=100 ist die Gesundheit, leaderVisible=True die Sichtbarkeit und elapsed=0 die verstrichene Zeit in Millisekunden. Jeder Durchlauf erhöht elapsed um 250 und senkt hp um 10. Im sechsten Durchlauf gilt hp=40; die erste Bedingung ist wahr, weitere entfallen. Main liefert 1500 Millisekunden, nicht true. Im Spiel aktuelle Werte lesen und eine Wartezeit einbauen, wie im UO.Follow-Beispiel.
+
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4
 Analysis/LoopStructureValidator.cs
@@ -140,4 +162,4 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 [en](API-Basic-Do-en) · [ru](API-Basic-Do) · [uk](API-Basic-Do-uk) · [fr](API-Basic-Do-fr) · [de](API-Basic-Do-de) · [it](API-Basic-Do-it) · [es](API-Basic-Do-es) · [zh-tw](API-Basic-Do-zh-tw) · [ja](API-Basic-Do-ja) · [ko](API-Basic-Do-ko)
 
-[Basic](Basic-Language-Manual-de)
+[Basic](Basic-Language-Manual)

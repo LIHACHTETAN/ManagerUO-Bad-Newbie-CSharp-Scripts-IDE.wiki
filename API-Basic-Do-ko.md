@@ -49,6 +49,7 @@ Do, Loop, Repeat, Until, Exit Do에는 반환값이 없습니다. 예제는 Main
 - 준비 단계에서 블록과 이동을 검사합니다. 같은 Do의 처음과 끝 모두에 조건을 지정하면 SC020입니다. 엔진은 선택한 위치에서 평가하고 While/Until 규칙으로 반복합니다.
 - 후조건의 Continue Do는 끝 조건을 반드시 검사하며 전조건이면 헤더로 돌아갑니다. Try를 떠나는 이동 전에 Finally가 정확히 한 번 실행됩니다.
 - Repeat는 먼저 실행하므로 빈 배열은 진입 전에 처리하세요. 암묵적 시간 제한은 없습니다. 게임 대기에는 Wait와 기한을 사용하며 일시 중지·정지 검사는 유지됩니다.
+- 하나의 LOOP UNTIL 조건에 여러 검사를 결합할 수 있습니다. (A) OrElse (B) OrElse (C)는 하나라도 참이면 종료하며, (A) AndAlso (B)는 둘 다 참이어야 합니다. 괄호로 묶어 주세요. 여러 UNTIL 절이 아닌 하나의 복합식입니다. OrElse와 AndAlso는 불필요한 검사를 건너뜁니다. 많은 조건은 사용자 함수에서 List나 배열로 순회할 수 있습니다. 루프 종료만으로 UO.Follow가 꺼지지는 않습니다. 예를 들어 Finally에서 UO.Follow(0)를 호출하세요. Follow의 stopConditions 배열은 이러한 루프 없이 백그라운드 검사를 제공합니다.
 
 ## 예제
 
@@ -128,6 +129,27 @@ End Sub
 
 values=[3,5,0]은 비어 있지 않습니다. Repeat는 셀을 읽고 index를 늘려 합산합니다. Until은 0이나 배열 끝에서 멈추며 0을 찾으면 OrElse가 두 번째 검사를 생략합니다. total=8, index=3으로 83을 반환합니다.
 
+### 4. 서로 독립적인 세 가지 중지 조건
+
+```vb
+# 대기나 게임 패킷이 없는 로컬 시뮬레이션입니다. hp=100은 체력, leaderVisible=True는 표시 여부, elapsed=0은 경과 밀리초입니다. 반복마다 elapsed에 250을 더하고 hp에서 10을 뺍니다. 여섯 번째 반복에서 hp=40이 되어 첫 조건이 참이므로 나머지는 평가하지 않습니다. Main은 true가 아니라 1500밀리초를 반환합니다. 실제 게임에서는 UO.Follow 예제처럼 현재 상태를 읽고 대기를 넣으세요.
+Option Explicit On
+Sub Main()
+    Var hp = 100
+    Var leaderVisible = True
+    Var elapsed = 0
+    Do
+        elapsed += 250
+        hp -= 10
+    Loop Until (hp <= 40) OrElse (Not leaderVisible) OrElse (elapsed >= 30000)
+    Return elapsed
+End Sub
+```
+
+**매개변수 및 실행 설명:**
+
+대기나 게임 패킷이 없는 로컬 시뮬레이션입니다. hp=100은 체력, leaderVisible=True는 표시 여부, elapsed=0은 경과 밀리초입니다. 반복마다 elapsed에 250을 더하고 hp에서 10을 뺍니다. 여섯 번째 반복에서 hp=40이 되어 첫 조건이 참이므로 나머지는 평가하지 않습니다. Main은 true가 아니라 1500밀리초를 반환합니다. 실제 게임에서는 UO.Follow 예제처럼 현재 상태를 읽고 대기를 넣으세요.
+
 <!-- implementation references (not callable script procedures):
 Parsing/injection.g4
 Analysis/LoopStructureValidator.cs
@@ -140,4 +162,4 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 [en](API-Basic-Do-en) · [ru](API-Basic-Do) · [uk](API-Basic-Do-uk) · [fr](API-Basic-Do-fr) · [de](API-Basic-Do-de) · [it](API-Basic-Do-it) · [es](API-Basic-Do-es) · [zh-tw](API-Basic-Do-zh-tw) · [ja](API-Basic-Do-ja) · [ko](API-Basic-Do-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[Basic](Basic-Language-Manual)

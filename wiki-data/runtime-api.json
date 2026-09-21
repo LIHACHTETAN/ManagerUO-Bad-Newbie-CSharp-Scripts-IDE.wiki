@@ -13348,6 +13348,72 @@
       ]
     },
     {
+      "name": "UO.Follow",
+      "parameters": [
+        {
+          "name": "x",
+          "kind": "Any"
+        },
+        {
+          "name": "y",
+          "kind": "Any"
+        },
+        {
+          "name": "z",
+          "kind": "Any"
+        },
+        {
+          "name": "distance",
+          "kind": "Any"
+        },
+        {
+          "name": "running",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Integer",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass52_1.<Register>b__31",
+      "dependencies": [
+        "BRIDGE CONTRACT -> IApiCoordinateFollowBridge.FollowPoint",
+        "RESULT -> immediate acceptance 1/0; background coordinate task stops on arrival, route failure or any condition"
+      ]
+    },
+    {
+      "name": "UO.Follow",
+      "parameters": [
+        {
+          "name": "x",
+          "kind": "Any"
+        },
+        {
+          "name": "y",
+          "kind": "Any"
+        },
+        {
+          "name": "z",
+          "kind": "Any"
+        },
+        {
+          "name": "distance",
+          "kind": "Any"
+        },
+        {
+          "name": "running",
+          "kind": "Any"
+        },
+        {
+          "name": "stopConditions",
+          "kind": "Any"
+        }
+      ],
+      "returns": "Integer",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass52_1.<Register>b__31",
+      "dependencies": [
+        "BRIDGE CONTRACT -> IApiCoordinateFollowBridge.FollowPoint",
+        "RESULT -> immediate acceptance 1/0; background coordinate task stops on arrival, route failure or any condition"
+      ]
+    },
+    {
       "name": "UO.Followers",
       "parameters": [],
       "returns": "Integer",
@@ -15645,7 +15711,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -15714,7 +15780,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -15788,7 +15854,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -15867,7 +15933,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -15951,7 +16017,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -16040,7 +16106,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -16134,7 +16200,7 @@
         }
       ],
       "returns": "Array",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactGetPathArray3D",
         "ARGUMENT -> position 1 startX; consumed by the compact runtime route",
@@ -21544,7 +21610,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactMoveXYZ",
         "ARGUMENT -> position 1 x; consumed by the compact runtime route",
@@ -21590,7 +21656,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactMoveXYZ",
         "ARGUMENT -> position 1 x; consumed by the compact runtime route",
@@ -21641,7 +21707,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactMoveXYZ",
         "ARGUMENT -> position 1 x; consumed by the compact runtime route",
@@ -21697,7 +21763,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactMoveXYZ",
         "ARGUMENT -> position 1 x; consumed by the compact runtime route",
@@ -21758,7 +21824,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_31",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_32",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactMoveXYZ",
         "ARGUMENT -> position 1 x; consumed by the compact runtime route",
@@ -25194,7 +25260,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_34",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactStepQ",
         "ARGUMENT -> position 1 direction; consumed by the compact runtime route",
@@ -25221,7 +25287,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_34",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactStepQ",
         "ARGUMENT -> position 1 direction; consumed by the compact runtime route",
@@ -25253,7 +25319,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_34",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactStepQ",
         "ARGUMENT -> position 1 direction; consumed by the compact runtime route",
@@ -25290,7 +25356,7 @@
         }
       ],
       "returns": "Integer",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_33",
+      "implementation": "InjectionScript.Runtime.InjectionApiUO.<Register>b__52_34",
       "dependencies": [
         "SCRIPT API -> InjectionApiUO.CompactStepQ",
         "ARGUMENT -> position 1 direction; consumed by the compact runtime route",

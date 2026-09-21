@@ -1,6 +1,6 @@
 # All Commands
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
-Зарегистрировано **814 имён** и **1314 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
+Зарегистрировано **814 имён** и **1316 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
 ## BASIC built-ins
 
 - [Abs](API-Abs)
