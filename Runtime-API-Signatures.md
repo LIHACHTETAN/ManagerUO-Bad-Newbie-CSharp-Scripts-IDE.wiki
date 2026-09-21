@@ -6187,4 +6187,19 @@ UO.Follow() -> Integer
 UO.Follow(target:Any) -> Integer
 UO.Follow(target:Any, distance:Any) -> Integer
 UO.Follow(target:Any, distance:Any, running:Any) -> Integer
+UO.Follow(target:Any, distance:Any, running:Any, stopConditions:Any) -> Integer
+```
+
+### [UO.SetClassMask](API-UO-SetClassMask)
+
+```text
+UO.SetClassMask(name:Any, required:Any) -> Integer
+UO.SetClassMask(name:Any, required:Any, forbidden:Any) -> Integer
+```
+
+### [UO.ClearClassMask](API-UO-ClearClassMask)
+
+```text
+UO.ClearClassMask() -> Integer
+UO.ClearClassMask(name:Any) -> Integer
 ```

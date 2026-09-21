@@ -70,3 +70,9 @@ SUB Main()
     END IF
 END SUB
 ```
+
+## Пользовательские классы экипировки
+
+[UO.SetClassMask](API-UO-SetClassMask) · [UO.ClearClassMask](API-UO-ClearClassMask) · [UO.AttackNearest](API-UO-AttackNearest)
+
+Названия групп и типы надетых вещей задаются скриптом; порядок имён через `|` задаёт приоритет.

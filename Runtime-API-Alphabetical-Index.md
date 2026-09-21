@@ -886,3 +886,7 @@
 - [Waist](API-Waist)
 - [wait](API-wait)
 - [west](API-west)
+
+- [UO.SetClassMask](API-UO-SetClassMask) — пользовательские правила экипировки для ClassMask.
+
+- [UO.ClearClassMask](API-UO-ClearClassMask) — пользовательские правила экипировки для ClassMask.

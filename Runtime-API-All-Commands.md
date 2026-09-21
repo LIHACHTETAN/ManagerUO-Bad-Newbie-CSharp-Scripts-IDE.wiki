@@ -1,6 +1,6 @@
 # All Commands
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
-Зарегистрировано **812 имён** и **1309 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
+Зарегистрировано **814 имён** и **1314 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
 ## BASIC built-ins
 
 - [Abs](API-Abs)
@@ -817,3 +817,7 @@
 - [UO.X](API-UO-X) — [World & Geometry](UO-Topic-world-geometry)
 - [UO.Y](API-UO-Y) — [World & Geometry](UO-Topic-world-geometry)
 - [UO.Z](API-UO-Z) — [World & Geometry](UO-Topic-world-geometry)
+
+- [UO.SetClassMask](API-UO-SetClassMask) — пользовательские правила экипировки для ClassMask.
+
+- [UO.ClearClassMask](API-UO-ClearClassMask) — пользовательские правила экипировки для ClassMask.

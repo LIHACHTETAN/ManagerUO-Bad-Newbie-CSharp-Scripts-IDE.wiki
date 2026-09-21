@@ -1,12 +1,12 @@
 # UO.FindMan
 
-**ClassicUO / Basic IDE**
+[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands)
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
+<!-- yoko-manual: 1 -->
 
-Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
+Находит один serial по notoriety, расстоянию, высоте, телу и hue. Применяется для предварительного выбора цели без автоматической атаки.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.FindMan() -> Unit
@@ -19,159 +19,113 @@ UO.FindMan(notoriety:Any, distance:Any, nearest:Any, maxZ:Any, body:Any, color:A
 UO.FindMan(notoriety:Any, distance:Any, nearest:Any, maxZ:Any, body:Any, color:Any, includeSelf:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `notoriety` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `distance` | Distance/radius in tiles. Explicit distance overrides the shared FindDistance state for overloads that provide it. |
-| `nearest` | Boolean ordering flag. TRUE selects/orders nearest matches first; FALSE preserves the runtime search order. |
-| `maxZ` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `body` | Item/mobile/tile type (graphic/body ID). -1/0xFFFF may mean wildcard only for commands that document it. |
-| `color` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
-| `includeSelf` | Boolean. TRUE allows the player mobile to be included; FALSE excludes self. |
+- `notoriety` — Статус отношения к персонажу, полученный от сервера: 0 — неизвестный, 1 — Innocent, 2 — Ally, 3 — Gray, 4 — Criminal, 5 — Enemy, 6 — Murderer, 7 — Invulnerable. Число означает один статус; "5|6" или массив чисел — любой из перечисленных. Это не цвет одежды и не класс. Отрицательное число (обычно -1), 0xFFFF, "any", пустая строка или пустой массив отдельно отключают этот фильтр. Некорректная строка без допустимых чисел не находит никого. Порядок статусов приоритет не задаёт. Фильтр 5 выбирает Enemy, а не автоматически любого NPC/монстра; реальные значения зависят от сервера.
+- `distance` — Горизонтальный радиус в клетках включительно: 5 допускает расстояние 0..5. Расстояние — max(abs(dx),abs(dy)), поэтому соседняя диагональ тоже 1. По умолчанию или при отрицательном числе берётся UO.FindDistance(), а не безлимитный поиск. 0 оставляет ту же клетку X/Y. Не длина маршрута; препятствия и этажи этим параметром не проверяются.
+- `nearest` — true/1 по умолчанию — ближайший, при равной дистанции меньший serial; false/0 — первый в списке клиента, не самый дальний.
+- `maxZ` — Максимум abs(Z цели - Z своего персонажа) включительно, в единицах Z мира. Это не число этажей и не клетки X/Y. maxZ=4 при Z игрока 10 допускает Z цели 6..14; 0 требует ровно одинаковую высоту. По умолчанию/при отрицательном числе берётся UO.FindVertical(). На лестнице равная Z может исключить нужную цель. Даже малая разность Z не доказывает доступность этажа.
+- `body` — Graphic тела персонажа/NPC, не ID конкретного персонажа и не type надетой брони. Число, hex-строка, строка "0x0190|0x0191" или массив чисел. Например 0x0190 и 0x0191 — стандартные человеческие тела; список не включает автоматически другие расы/превращения. Отрицательное число (-1 по умолчанию), 0xFFFF, "any", пустая строка или пустой массив отдельно — любое тело. Неизвестный текст без допустимого числа даёт пустой результат.
+- `color` — Hue самого mobile: Integer или числовая/hex-строка. Отрицательное число (-1 по умолчанию) и 0xFFFF — любой hue; 0 — именно hue 0, а не любое значение. Не цвет полоски notoriety и не оттенок одежды. Цвет надетой вещи этот параметр не проверяет.
+- `includeSelf` — true/1 разрешает self при соблюдении остальных фильтров; false/0 по умолчанию исключает. Ignore действует и для self.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer serial, либо 0 без результата. Проверяйте id <> 0; это не Boolean и не количество. Не изменяет FindItem/FindCount/GetFoundItems и не начинает атаку.
+
+## Поведение
+
+- Поиск локальный: только уже загруженные mobiles. Учитывается Ignore; self исключён, кроме явного includeSelf=true в поддерживающих его командах. Контейнеры и предметы не являются mobiles.
+- Условия применяются вместе (AND). Допустимые альтернативы внутри body/notoriety объединены через OR. Поиск не меняет FindItem, FindCount и GetFoundItems.
+- В body/notoriety маска с допустимыми числами использует именно их: "any|5" всё равно ограничивает значением 5. Пустые/неверные элементы рядом с допустимыми числами игнорируются. Для отсутствия ограничения передайте -1 отдельно. Не переносите это правило на classMask: неизвестное имя класса отклоняет весь список.
+- Команды не открывают область мира, не бегут к цели и не проверяют проходимость маршрута. Между выбором и обработкой сервером состояние мира может измениться.
+- Передача true и 1 равнозначна для флагов, false и 0 также. Другие ненулевые числа тоже преобразуются в true, но 8/9 не являются отдельными режимами; используйте понятные true/false.
+- Точный порядок: notoriety, distance, nearest, maxZ, body, color, includeSelf. Отличается от AttackNearest и GetMobiles.
+- Нет параметров classMask, aliveOnly или visibleOnly. При необходимости проверяйте найденный ID отдельно; для выбора среди всех живых/видимых используйте GetMobiles, чтобы мёртвый ближайший не заслонял остальных.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. CompactFindMan
+
+Разбирает 1..7 аргументов.
+
+Применяет общие фильтры через FilterMobiles.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactFindMan`.
+
+#### 2. FilterMobiles
+
+Возвращает подходящие mobiles.
+
+При nearest=true затем сортировка по расстоянию и serial; FirstOrDefault возвращает ID/0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FilterMobiles`.
+
+Поиск не имеет побочного эффекта атаки.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Найти и сохранить ближайшего союзника
 
 ```vb
 SUB Main()
-    VAR result = UO.FindMan(5)
+    # Поиск ничего не атакует: сохраняем результат для следующего действия.
+    VAR ally = UO.FindMan(2, 12)
+    IF ally = 0 THEN
+        RETURN
+    END IF
+    UO.AddObject("ally_nearby", ally)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- 2 — Ally, 12 — радиус. Остальное: nearest=true, maxZ=FindVertical(), любое body/hue, self исключён. Команда только сохраняет цель, не атакует.
+
+### Пример 2. Указать каждое условие перед дальнейшим действием
 
 ```vb
 SUB Main()
-    UO.FindMan()
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.FindMan()
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = -1 # notoriety
-    VAR arg2 = 5 # distance
-    VAR arg3 = 1 # nearest
-    VAR arg4 = 4 # maxZ
-    VAR arg5 = 0x0EED # body
-    VAR arg6 = -1 # color
-    VAR arg7 = 7 # includeSelf
-    VAR result = UO.FindMan(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.FindMan(-1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.FindMan(-1, 5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    VAR result = UO.FindMan(-1, 5, 1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    VAR result = UO.FindMan(-1, 5, 1, 4)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 9
-
-```vb
-SUB Main()
-    VAR result = UO.FindMan(-1, 5, 1, 4, 0x0EED)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 10
-
-```vb
-SUB Main()
-    VAR result = UO.FindMan(-1, 5, 1, 4, 0x0EED, -1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 11
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.FindMan()
+    # Здесь nearest идёт третьим: порядок отличается от AttackNearest.
+    VAR status = 5
+    VAR radius = 8
+    VAR nearest = true
+    VAR height = 4
+    VAR bodies = "0x0190|0x0191"
+    VAR bodyHue = -1
+    VAR includeMe = false
+    VAR enemy = UO.FindMan(status, radius, nearest, height, bodies, bodyHue, includeMe)
+    IF enemy <> 0 THEN
+        IF UO.IsDead(enemy) = 0 THEN
+            UO.Attack(enemy)
+        END IF
     END IF
 END SUB
 ```
 
-### Пример 12
+**Разбор параметров и выполнения:**
+
+- Проверка IsDead выполнена отдельно. body задаёт тела; bodyHue=-1 не ограничивает их hue. По одежде эта команда не классифицирует.
+
+### Пример 3. Найти первый mobile с конкретным hue
 
 ```vb
-SUB RunAction()
-    UO.FindMan()
-END SUB
-
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    VAR chosenHue = 0x0455 # Пример hue ТЕЛА; замените нужным значением.
+    VAR mobile = UO.FindMan(-1, 10, false, 8, -1, chosenHue, false)
+    IF mobile = 0 THEN
+        RETURN
+    END IF
+    # Сохраняем для осмотра/дальнейшего скрипта, атаки нет.
+    UO.AddObject("body_hue_match", mobile)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-- `InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__341_3`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-{
-                    int mobile = bridge.GetMobiles().FirstOrDefault();
-                    if (mobile != 0) state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile);
-                    break;
-                }
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Первый -1 отключает notoriety, второй -1 отключает body. false в третьей позиции выключает сортировку; последний false исключает self. Hue одежды не проверяется.

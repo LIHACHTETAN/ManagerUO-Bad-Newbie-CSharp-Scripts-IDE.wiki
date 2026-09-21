@@ -23,7 +23,7 @@
 
 [Combat](UO-Topic-combat)
 
-Выбирает персонажа по notoriety и дополнительным фильтрам distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly, затем посылает запрос атаки. classMask сопоставляется с загруженным текстом имени, титула и экипировки, а не со скрытым серверным классом. Возвращаемое ненулевое значение — выбранный serial; 0 — подходящей цели нет. Поддерживается 1–9 аргументов.
+Выбирает персонажа по notoriety и дополнительным фильтрам distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly, затем посылает запрос атаки. classMask выбирает пользовательские правила надетой экипировки и их приоритет; правила создаются через UO.SetClassMask. Возвращаемое ненулевое значение — выбранный serial; 0 — подходящей цели нет. Поддерживается 1–9 аргументов.
 
 <a id="api-uo-iswarmode"></a>
 ### [UO.IsWarMode](API-UO-IsWarMode)
