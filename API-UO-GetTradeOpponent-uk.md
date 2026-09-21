@@ -31,13 +31,13 @@ Integer: serial персонажа з LocalSerial вікна; 0, якщо вік
 
 Нижче наведено шлях виклику C#, а потім виконувані приклади Basic. Скрипти не реалізують мережевий протокол заново.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Реєстрація вибирає форму за кількістю аргументів; NumberConversions перетворює числа. TradeCheck із двома аргументами перевіряє сторони 1/2 і переводить їх у 0/1 bridge. Legacy-serial форматує ToHex.
 
 Integer: serial персонажа з LocalSerial вікна; 0, якщо вікна немає. Не контейнер і не Boolean; перевіряйте <> 0.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponent
 

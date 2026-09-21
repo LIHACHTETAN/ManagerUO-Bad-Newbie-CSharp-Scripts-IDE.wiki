@@ -34,13 +34,13 @@ UO.Dist(Xfrom:Any, Yfrom:Any, Xto:Any, Yto:Any) -> Integer
 
 第三個範例用一般指令碼函式重建演算法；不表示引擎內部呼叫此範例函式。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 轉接器按 Xfrom,Yfrom,Xto,Yto 順序將位置 0..3 讀為整數，再呼叫純計算函式。
 
 有效座標傳回非負 Integer 格數。0 表示 XY 相同，1 表示一格，不是成功旗標。另行比較 distance<=2 才會得到 1/True 或 0/False。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. GetDistance
 

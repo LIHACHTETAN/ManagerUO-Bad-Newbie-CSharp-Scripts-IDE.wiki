@@ -24,7 +24,7 @@ No parameters; no argument defaults apply.
 
 ## Ограничения
 
-This command prints version information and intentionally returns no value. Use `StealthInfo()` when a script needs version data as values.
+This command prints version information and returns no value. Use `UO.ClientInfo()` to read the product name, version and client directory as an array.
 
 **Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
 

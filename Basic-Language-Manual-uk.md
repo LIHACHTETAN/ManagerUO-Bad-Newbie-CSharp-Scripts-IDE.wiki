@@ -27,6 +27,7 @@
 - [Do / Loop / While / Until / Repeat](API-Basic-Do-uk)
 - [Continue For / Do / While](API-Basic-Continue-uk)
 - [Sub / Call / Exit Sub / End Sub](API-Basic-Sub-uk)
+- [Safe Call](API-Basic-SafeCall-uk)
 - [Function / Return / Exit Function / End Function](API-Basic-Function-uk)
 - [Option Explicit](API-Basic-OptionExplicit-uk)
 - [Include](API-Basic-Include-uk)

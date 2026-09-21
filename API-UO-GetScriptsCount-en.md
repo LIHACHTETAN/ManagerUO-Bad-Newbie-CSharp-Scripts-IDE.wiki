@@ -33,13 +33,13 @@ Integer >= 0: the number of active executions, including paused ones. A count, n
 
 Implementation trace below uses actual client method names. The Basic examples include complete callable helpers; these C# method names are not additional script commands.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 The runtime dispatches the registered UO call and wraps the bridge result as Integer, String or Array.
 
 Integer >= 0: the number of active executions, including paused ones. A count, not a Boolean or script index.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptsCount
 

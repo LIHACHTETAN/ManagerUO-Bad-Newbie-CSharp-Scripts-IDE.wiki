@@ -27,7 +27,7 @@
 ### Inspection
 
 
-[UO.Help](API-UO-Help) · [UO.Dump](API-UO-Dump) · [UO.Info](API-UO-Info) · [UO.InfoColor](API-UO-InfoColor) · [UO.GetInfo](API-UO-GetInfo) · [UO.ExtendedInfo](API-UO-ExtendedInfo) · [UO.InfoTile](API-UO-InfoTile) · [UO.InfoGump](API-UO-InfoGump) · [UO.InfoGumps](API-UO-InfoGumps) · [UO.ApiNameExists](API-UO-ApiNameExists) · [UO.ApiParameterExists](API-UO-ApiParameterExists) · [UO.ApiSignatureExists](API-UO-ApiSignatureExists) · [UO.Version](API-UO-Version) · [UO.StealthInfo](API-UO-StealthInfo)
+[UO.Help](API-UO-Help) · [UO.Dump](API-UO-Dump) · [UO.Info](API-UO-Info) · [UO.InfoColor](API-UO-InfoColor) · [UO.GetInfo](API-UO-GetInfo) · [UO.ExtendedInfo](API-UO-ExtendedInfo) · [UO.InfoTile](API-UO-InfoTile) · [UO.InfoGump](API-UO-InfoGump) · [UO.InfoGumps](API-UO-InfoGumps) · [UO.ApiNameExists](API-UO-ApiNameExists) · [UO.ApiParameterExists](API-UO-ApiParameterExists) · [UO.ApiSignatureExists](API-UO-ApiSignatureExists) · [UO.Version](API-UO-Version) · [UO.ClientInfo](API-UO-ClientInfo)
 
 
 <a id="examples"></a>

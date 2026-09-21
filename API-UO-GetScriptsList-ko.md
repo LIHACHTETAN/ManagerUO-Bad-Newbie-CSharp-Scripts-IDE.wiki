@@ -33,13 +33,13 @@ Integer의 Array: 인덱스 0..N-1 또는 빈 배열입니다. 요소는 이름�
 
 아래는 클라이언트의 실제 메서드입니다. Basic 예제에는 완전한 보조 함수가 있으며 내부 C# 메서드 이름은 추가 스크립트 명령이 아닙니다.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime은 등록된 UO 호출을 실행하고 브리지 결과를 Integer, String 또는 Array로 감쌉니다.
 
 Integer의 Array: 인덱스 0..N-1 또는 빈 배열입니다. 요소는 이름이나 텍스트 레코드가 아닌 숫자입니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteStealthCompatibility`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptsList
 

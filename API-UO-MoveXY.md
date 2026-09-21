@@ -47,13 +47,13 @@ Integer 1 — в конце проверки персонаж находится
 
 Ниже разобрана реальная цепочка клиента. Это описание внутренних C#-функций, а не дополнительные команды BASIC. Запускаемые функции примеров, включая GoToPoint и AfterStep, объявлены целиком в разделе «Примеры».
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Ветка MoveXY разбирает пять аргументов X/Y/Optimized/Accuracy/Running; локальная функция MoveTo направляет их в MoveToCanonical с текущей Z и accuracyZ=255.
 
 Передаёт подготовленные значения в MoveToCanonical. Это внутренний C#-метод; его имя нельзя вызвать как UO-команду.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. MoveToCanonical
 

@@ -26,19 +26,19 @@ Integer, всегда 0. Этот ноль — допустимое обозна
 - Параметров нет. Сам вызов Ground() ничего не ищет, не перемещает, не открывает target, не отправляет пакеты и не меняет результаты предыдущего поиска. До входа в игру тоже возвращает 0.
 - Передавайте в позицию container/destination команд FindType, FindList, Count, FindTypeEx, FindTypesArrayEx, CountEx или MoveItem. Поиск видит загруженные объекты мира, но не загружает далёкие клетки. Для переноса на землю X/Y/Z — координаты мира, не пиксели окна контейнера.
 - FindType(type, color) по-прежнему ищет в инвентаре: второй параметр — цвет. Для земли пишите FindType(type, color, UO.Ground()). В старых компактных FindType/MoveItem число -1 обозначает инвентарь; в совместимых FindTypeEx/FindTypesArrayEx/CountEx -1 также допускается как земля. Используйте UO.Ground() или явное имя ground, не переносите числовые обозначения между разными командами без проверки.
-- Первоисточник: [Stealth Ground](https://stealth.od.ua/api/Ground/). Различия обозначений между командами и примеры выше описывают этот клиент.
+- Различия обозначений между командами и примеры выше описывают этот клиент.
 
 ### Внутренние функции: от вызова до результата
 
 Ниже реальные внутренние этапы. FindGroundTypes — полностью описанная функция скрипта, а не дополнительная встроенная команда.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Ветка runtime без аргументов возвращает Integer 0 без обращения к игровому bridge.
 
 Integer, всегда 0. Этот ноль — допустимое обозначение земли, а не FALSE, не ошибка поиска, не ID предмета, graphic, номер карты или координата. Не проверяйте Ground() как признак успеха; проверяйте результат поиска или переноса, которому передали это значение.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. ConvertContainer
 
@@ -48,13 +48,13 @@ FindType(type, color) по-прежнему ищет в инвентаре: вт
 
 Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertContainer`.
 
-#### 3. ConvertStealthSearchContainer
+#### 3. ConvertClientSearchContainer
 
 Компактный поиск переводит явный 0 во внутреннее обозначение земли, сохраняя -1 для инвентаря по умолчанию. Совместимый поиск принимает 0 и исторический -1 для земли; имена контейнеров разрешаются отдельно.
 
 FindType(type, color) по-прежнему ищет в инвентаре: второй параметр — цвет. Для земли пишите FindType(type, color, UO.Ground()). В старых компактных FindType/MoveItem число -1 обозначает инвентарь; в совместимых FindTypeEx/FindTypesArrayEx/CountEx -1 также допускается как земля. Используйте UO.Ground() или явное имя ground, не переносите числовые обозначения между разными командами без проверки.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertStealthSearchContainer`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertClientSearchContainer`.
 
 #### 4. ResolveTransferDestination
 

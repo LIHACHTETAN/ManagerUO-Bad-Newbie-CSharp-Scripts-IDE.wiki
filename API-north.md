@@ -31,7 +31,7 @@ north -> String (чтение без скобок)
 - UO.FindMobile не меняет FindItem/FindCount/GetFoundItems, не применяет Ignore и UO.FindVertical, не проверяет видимость, проходимость или линию обзора. Он не выполняет перемещение, выбор target либо загрузку удалённых объектов.
 - Числовые радиусы/Z/направления, слова monster, northeast, northwest, southeast, southwest не являются фильтрами. Неизвестное слово вызывает ошибку при проверке кандидата; если кандидатов нет, этот участок может не выполниться. Для диагональной области объединяйте north east и т. п.; для числовой проверки используйте свойства найденных объектов или UO.GetMobiles().
 
-### Как это выполняется внутри
+### Внутренние функции: последовательность выполнения
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
@@ -51,21 +51,29 @@ north -> String (чтение без скобок)
 
 Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindMobile`.
 
-#### 3. ExpandMobileFilters / MatchesMobileFilters
+#### 3. ExpandMobileFilters
 
-Разбивает строки на отдельные слова и проверяет состояние, дистанцию, Z, X/Y и вид тела.
+Разбивает строки по поддерживаемым разделителям.
+
+Пустая строка заменяется на all. Выдаёт последовательность слов для проверки одного кандидата.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExpandMobileFilters`.
+
+#### 4. MatchesMobileFilters
+
+Проверяет состояние, дистанцию, Z, X/Y и вид тела.
 
 Каждый кандидат должен удовлетворить всем словам. above/below сравнивают высоты строго, near/medium/far имеют фиксированные границы.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExpandMobileFilters / MatchesMobileFilters`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `MatchesMobileFilters`.
 
-#### 4. OrderBy / ThenBy / FirstOrDefault
+#### 5. OrderBy
 
-Сортирует прошедших по расстоянию, затем serial.
+FindMobile использует стандартную сортировку LINQ по расстоянию и ThenBy по serial.
 
-Первый serial становится результатом. Пустая выборка даёт Integer 0.
+FirstOrDefault берёт первый serial. Пустая выборка даёт Integer 0. Это стандартные операции C#, не команды BASIC.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `OrderBy / ThenBy / FirstOrDefault`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `OrderBy`.
 
 Последовательность поиска можно увидеть в полностью приведённом помощнике FindAndDescribe ниже. Это пользовательская обёртка над реальной командой, а не обещание доступа ко всем внутренним методам.
 

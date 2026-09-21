@@ -33,13 +33,13 @@ String: display name, or "" when the index is absent. A valid execution can also
 
 Implementation trace below uses actual client method names. The Basic examples include complete callable helpers; these C# method names are not additional script commands.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 The runtime dispatches the registered UO call and wraps the bridge result as Integer, String or Array.
 
 String: display name, or "" when the index is absent. A valid execution can also have an explicitly empty name.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptName
 

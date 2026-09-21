@@ -26,19 +26,19 @@ Integer이며 항상 0입니다. 이 0은 유효한 지면 선택 값으로, FAL
 - 인수가 없습니다. Ground()만 호출하면 검색, 이동, 타깃 열기, 패킷 전송이나 이전 검색 결과 변경이 없습니다. 로그인 전에도 0입니다.
 - FindType, FindList, Count, FindTypeEx, FindTypesArrayEx, CountEx, MoveItem의 container/destination 자리에 전달합니다. 검색은 로딩된 객체를 보며 먼 칸을 로딩하지 않습니다. 지면 X/Y/Z는 컨테이너 화면 픽셀이 아닌 월드 좌표입니다.
 - FindType(type, color)는 여전히 인벤토리를 검색합니다. 두 번째 인수는 색입니다. 지면은 FindType(type, color, UO.Ground())로 지정하세요. 기존 간결형 FindType/MoveItem의 -1은 인벤토리이며, 호환형 FindTypeEx/FindTypesArrayEx/CountEx는 -1도 지면으로 받습니다. 서로 다른 명령 사이에 숫자를 복사하기보다 UO.Ground() 또는 ground 이름을 권장합니다.
-- 일차 자료: [Stealth Ground](https://stealth.od.ua/api/Ground/). 위 규칙과 예제는 이 클라이언트를 설명합니다.
+- 위 규칙과 예제는 이 클라이언트를 설명합니다.
 
 ### 내부 함수: 호출부터 결과까지
 
 실제 내부 처리입니다. FindGroundTypes는 완전한 사용자 함수이며 추가 내장 명령이 아닙니다.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 인수 없는 runtime 분기는 게임 bridge 호출 없이 Integer 0을 반환합니다.
 
 Integer이며 항상 0입니다. 이 0은 유효한 지면 선택 값으로, FALSE, 검색 실패, ID, 그래픽, 지도 번호, 좌표가 아닙니다. Ground() 자체를 성공 여부로 검사하지 말고 이를 사용하는 검색이나 이동의 결과를 검사하세요.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteStealthCompatibility`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteClientApiCompatibility`.
 
 #### 2. ConvertContainer
 
@@ -48,13 +48,13 @@ FindType(type, color)는 여전히 인벤토리를 검색합니다. 두 번째 �
 
 프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ConvertContainer`.
 
-#### 3. ConvertStealthSearchContainer
+#### 3. ConvertClientSearchContainer
 
 간결형 검색은 명시적 0을 내부 지면 범위로 바꾸며 -1은 기본 인벤토리로 유지합니다. 호환 검색은 0과 기존 -1을 지면으로 받으며 컨테이너 이름은 따로 해석합니다.
 
 FindType(type, color)는 여전히 인벤토리를 검색합니다. 두 번째 인수는 색입니다. 지면은 FindType(type, color, UO.Ground())로 지정하세요. 기존 간결형 FindType/MoveItem의 -1은 인벤토리이며, 호환형 FindTypeEx/FindTypesArrayEx/CountEx는 -1도 지면으로 받습니다. 서로 다른 명령 사이에 숫자를 복사하기보다 UO.Ground() 또는 ground 이름을 권장합니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ConvertStealthSearchContainer`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ConvertClientSearchContainer`.
 
 #### 4. ResolveTransferDestination
 

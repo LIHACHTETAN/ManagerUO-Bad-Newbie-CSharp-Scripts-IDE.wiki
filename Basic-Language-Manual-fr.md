@@ -27,6 +27,7 @@ Référence du langage Basic de ce moteur de scripts. Cette section est enrichie
 - [Do / Loop / While / Until / Repeat](API-Basic-Do-fr)
 - [Continue For / Do / While](API-Basic-Continue-fr)
 - [Sub / Call / Exit Sub / End Sub](API-Basic-Sub-fr)
+- [Safe Call](API-Basic-SafeCall-fr)
 - [Function / Return / Exit Function / End Function](API-Basic-Function-fr)
 - [Option Explicit](API-Basic-OptionExplicit-fr)
 - [Include](API-Basic-Include-fr)

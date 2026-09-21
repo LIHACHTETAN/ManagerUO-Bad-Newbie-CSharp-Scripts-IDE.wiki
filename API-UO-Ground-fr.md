@@ -26,19 +26,19 @@ Integer, toujours 0. Ce zéro désigne correctement le sol, pas FALSE, un échec
 - Aucun paramètre. Ground() seul ne cherche ni ne déplace rien, n’ouvre aucune cible, n’envoie aucun paquet et ne modifie pas les résultats précédents. Renvoie aussi 0 avant connexion.
 - À passer dans container/destination de FindType, FindList, Count, FindTypeEx, FindTypesArrayEx, CountEx ou MoveItem. La recherche lit les objets chargés sans charger les cases lointaines. X/Y/Z au sol sont des coordonnées du monde, pas des pixels du conteneur.
 - FindType(type, color) cherche toujours dans l’inventaire : le deuxième argument est la couleur. Pour le sol : FindType(type, color, UO.Ground()). Les formes compactes FindType/MoveItem utilisent -1 pour l’inventaire ; les formes compatibles FindTypeEx/FindTypesArrayEx/CountEx acceptent aussi -1 pour le sol. Préférez UO.Ground() ou le nom ground aux constantes numériques propres à chaque commande.
-- Source primaire : [Stealth Ground](https://stealth.od.ua/api/Ground/). Ces conventions et exemples décrivent ce client.
+- Ces conventions et exemples décrivent ce client.
 
 ### Fonctions internes : de l’appel au résultat
 
 Opérations internes réelles. FindGroundTypes est une fonction utilisateur complète, pas une commande intégrée supplémentaire.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La branche runtime sans argument renvoie Integer 0 sans appeler le bridge du jeu.
 
 Integer, toujours 0. Ce zéro désigne correctement le sol, pas FALSE, un échec, un ID, un graphique, une carte ou une coordonnée. Testez le résultat de la recherche ou du transfert, pas Ground() comme indicateur de réussite.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. ConvertContainer
 
@@ -48,13 +48,13 @@ FindType(type, color) cherche toujours dans l’inventaire : le deuxième argume
 
 Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ConvertContainer`.
 
-#### 3. ConvertStealthSearchContainer
+#### 3. ConvertClientSearchContainer
 
 L’adaptateur compact convertit 0 explicite en sol interne, et garde -1 pour l’inventaire. L’adaptateur compatible accepte 0 et l’ancien -1 pour le sol ; les noms de conteneurs sont résolus séparément.
 
 FindType(type, color) cherche toujours dans l’inventaire : le deuxième argument est la couleur. Pour le sol : FindType(type, color, UO.Ground()). Les formes compactes FindType/MoveItem utilisent -1 pour l’inventaire ; les formes compatibles FindTypeEx/FindTypesArrayEx/CountEx acceptent aussi -1 pour le sol. Préférez UO.Ground() ou le nom ground aux constantes numériques propres à chaque commande.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ConvertStealthSearchContainer`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ConvertClientSearchContainer`.
 
 #### 4. ResolveTransferDestination
 

@@ -34,13 +34,13 @@ Integer 방향 코드: 0=북, 1=북동, 2=동, 3=남동, 4=남, 5=남서, 6=서,
 
 세 번째 예제는 일반 스크립트 함수로 알고리즘을 재현합니다. 엔진이 이 예제 함수를 내부적으로 호출한다는 뜻은 아닙니다.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 어댑터가 위치 0..3을 Xfrom,Yfrom,Xto,Yto 순서의 정수로 읽고 계산 함수를 호출합니다.
 
 Integer 방향 코드: 0=북, 1=북동, 2=동, 3=남동, 4=남, 5=남서, 6=서, 7=북서. 같은 지점이면 100입니다. Boolean이 아닙니다. 0은 실패가 아닌 북쪽이고 1은 성공이 아닌 북동쪽입니다. 100을 이동 방향으로 전달하지 마세요.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteStealthCompatibility`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteClientApiCompatibility`.
 
 #### 2. CalculateDirection
 

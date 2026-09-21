@@ -31,13 +31,13 @@ Integer：視窗 LocalSerial 中的對方角色 serial；視窗不存在時為 0
 
 以下說明 C# 呼叫路徑，之後提供可執行的 Basic 範例。腳本不會重新實作網路協定。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 註冊依參數數量選擇形式，NumberConversions 轉換數字。兩參數 TradeCheck 驗證 1/2 側別後映射到 bridge 的 0/1。舊形式 serial 由 ToHex 格式化。
 
 Integer：視窗 LocalSerial 中的對方角色 serial；視窗不存在時為 0。不是容器或 Boolean；用 <> 0 判斷。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponent
 

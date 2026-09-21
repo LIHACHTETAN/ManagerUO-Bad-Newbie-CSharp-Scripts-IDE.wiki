@@ -33,13 +33,13 @@ String：已記錄的原始檔路徑；找不到索引時為 ""。從檔案啟�
 
 以下列出客戶端的實際方法。Basic 範例包含完整輔助函式；內部 C# 方法名稱不是額外的腳本指令。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime 呼叫已註冊的 UO 指令，將橋接結果包裝為 Integer、String 或 Array。
 
 String：已記錄的原始檔路徑；找不到索引時為 ""。從檔案啟動通常具有完整路徑；指令或記憶體中的程式碼可能沒有一般檔案。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

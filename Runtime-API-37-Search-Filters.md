@@ -39,7 +39,7 @@
 
 [Journal](UO-Topic-journal)
 
-Добавляет регистронезависимый текстовый фильтр в JournalManager самого ClassicUO. Утверждение исторической справки, будто фильтр действует только во внешнем Stealth, к этой реализации не относится.
+Добавляет регистронезависимый текстовый фильтр в JournalManager самого ClassicUO.
 
 <a id="api-uo-clearchatuserignore"></a>
 ### [UO.ClearChatUserIgnore](API-UO-ClearChatUserIgnore)

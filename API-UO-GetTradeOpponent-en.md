@@ -31,13 +31,13 @@ Integer: partner character serial from the window’s LocalSerial; 0 if absent. 
 
 The C# call path is explained below, followed by executable Basic helpers. The scripts do not reimplement the network protocol.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Registration selects by argument count and NumberConversions converts numbers. The two-argument TradeCheck validates sides 1/2 and maps them to bridge indices 0/1. Legacy serials pass through ToHex.
 
 Integer: partner character serial from the window’s LocalSerial; 0 if absent. Not a container or Boolean; test <> 0.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponent
 

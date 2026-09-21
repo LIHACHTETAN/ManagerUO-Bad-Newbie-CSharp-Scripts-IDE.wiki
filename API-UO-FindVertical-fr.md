@@ -28,19 +28,19 @@ Sans argument : Integer, limite actuelle (différence en unités Z du monde), pa
 - Valeur du runtime du script courant, partagée par ses procédures ; les runtimes indépendants ont leurs propres valeurs. Lire/écrire ne cherche rien, ne vide pas FindItem/FindCount/GetFoundItems, n’envoie aucun paquet, ne déplace personne et ne charge aucun objet lointain.
 - FindTypeEx et FindTypesArrayEx appliquent ces limites au sol, pas au contenu des conteneurs. Type, couleur, Ignore et objets chargés restent déterminants. FindAtCoord ignore les deux limites. Les distance/maxZ explicites des commandes étendues peuvent les remplacer ; -1 dans ces paramètres utilise le défaut, contrairement à -1 affecté à la configuration. FindList filtre aussi Z dans les conteneurs : cette exception ne le concerne pas.
 - Sauvegardez avant une recherche temporaire et restaurez dans Finally : aucune annulation automatique. Finally couvre la fin normale et les erreurs interceptables ; l’arrêt d’urgence n’est pas un mécanisme de nettoyage.
-- Référence : [Stealth FindVertical](https://stealth.od.ua/api/FindVertical/). Ce client conserve ses valeurs initiales/plages : FindDistance 18 / 0..255 ; FindVertical 2 / 0..120. La syntaxe Basic et les filtres étendus décrivent ce projet.
+- Ce client conserve ses valeurs initiales/plages : FindDistance 18 / 0..255 ; FindVertical 2 / 0..120. La syntaxe Basic et les filtres étendus décrivent ce projet.
 
 ### Fonctions internes : de l’appel au résultat
 
 Étapes internes réelles. CountGroundInRange est une fonction utilisateur entièrement définie, pas une commande intégrée cachée.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Zéro argument sélectionne la lecture ; un argument convertit value puis écrit. Les métadonnées distinguent Integer et Unit.
 
 Sans argument : Integer, limite actuelle (différence en unités Z du monde), pas un ID, un nombre d’objets ou un Boolean. 0 indique une limite nulle, pas un échec. Avec value : Unit, aucune valeur ; ni TRUE/FALSE ni ancienne valeur. Relisez FindVertical() après écriture.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. GetFindVertical
 

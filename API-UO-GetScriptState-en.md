@@ -33,13 +33,13 @@ Integer state code: 0 = absent/unknown, 1 = running, 2 = paused. This is not a B
 
 Implementation trace below uses actual client method names. The Basic examples include complete callable helpers; these C# method names are not additional script commands.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 The runtime dispatches the registered UO call and wraps the bridge result as Integer, String or Array.
 
 Integer state code: 0 = absent/unknown, 1 = running, 2 = paused. This is not a Boolean: compare explicitly with 1 or 2.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptState
 

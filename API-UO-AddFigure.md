@@ -27,7 +27,7 @@ UO.AddFigure(Figure:Any) -> Any
 The figure is local to this ClassicUO client; no server packet is sent.
 - Only figures whose `worldNum` matches the currently displayed facet are drawn.
 - Historical `brushColor`/`brushStyle` fields are retained for compatibility; the current Basic renderer guarantees outline/text rendering and does not claim pixel-identical Delphi brush hatching.
-- `fkDirection` with world coordinates and `x2=0,y2=0` draws from the current player toward `x1,y1`, matching the common Stealth usage pattern.
+- `fkDirection` with world coordinates and `x2=0,y2=0` draws from the current player toward `x1,y1`, using the current player as the origin.
 - Figures remain in the client-side map collection until removed/cleared or the process ends.
 
 ## Примеры
@@ -112,7 +112,7 @@ END SUB
 <details>
 <summary>Реализация и проверка контракта </summary>
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
 
 Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
 

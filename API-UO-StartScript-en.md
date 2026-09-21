@@ -33,13 +33,13 @@ Integer: active execution count after an accepted launch; 65535 (0xFFFF) = launc
 
 Implementation trace below uses actual client method names. The Basic examples include complete callable helpers; these C# method names are not additional script commands.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 The runtime dispatches the registered UO call and wraps the bridge result as Integer, String or Array.
 
 Integer: active execution count after an accepted launch; 65535 (0xFFFF) = launch failure. This is not a new script index, Boolean or completion result.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. StartScript
 

@@ -28,19 +28,19 @@ UO.FindVertical(value:Any) -> Unit
 - 현재 스크립트 runtime에 저장하며 그 프로시저들이 공유합니다. 독립 runtime의 설정은 별개입니다. 읽기/쓰기는 검색, FindItem/FindCount/GetFoundItems 초기화, 패킷 전송, 캐릭터 이동, 먼 객체 로딩을 하지 않습니다.
 - FindTypeEx와 FindTypesArrayEx는 지면 검색에만 이 제한을 사용하고 컨테이너 내용에는 적용하지 않습니다. type, hue, Ignore, 로딩된 객체 조건은 유지됩니다. FindAtCoord는 두 제한을 무시합니다. 확장 명령의 명시적 distance/maxZ는 기본값을 대체할 수 있습니다. 해당 인수의 -1은 기본값 사용이며 이 설정을 -1로 쓰는 것과 다릅니다. FindList는 컨테이너에서도 Z를 검사하므로 위 예외가 적용되지 않습니다.
 - 임시 검색 전에 저장하고 Finally에서 복원하세요. 자동 복구는 없습니다. Finally는 정상 종료와 포착 가능한 스크립트 오류에 적용되며 비상 중지는 정리 수단으로 사용하면 안 됩니다.
-- 참고: [Stealth FindVertical](https://stealth.od.ua/api/FindVertical/). 이 클라이언트의 고유 기본값/범위는 FindDistance 18 / 0..255, FindVertical 2 / 0..120입니다. 위 Basic 문법과 확장 필터는 이 프로젝트를 설명합니다.
+- 이 클라이언트의 고유 기본값/범위는 FindDistance 18 / 0..255, FindVertical 2 / 0..120입니다. 위 Basic 문법과 확장 필터는 이 프로젝트를 설명합니다.
 
 ### 내부 함수: 호출부터 결과까지
 
 실제 내부 단계입니다. CountGroundInRange는 완전한 사용자 함수이며 숨겨진 내장 명령이 아닙니다.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 인수 0개는 읽기를, 1개는 value 변환 후 쓰기를 선택합니다. 메타데이터는 Integer와 Unit을 구분합니다.
 
 인수 없음: Integer, 현재 제한(월드 Z 단위의 높이 차이)이며 ID, 개수, Boolean이 아닙니다. 0은 실패가 아니라 범위 0입니다. value 있음: Unit, 반환값이 없으며 TRUE/FALSE나 이전 값도 아닙니다. 설정 후 FindVertical()으로 저장값을 읽으세요.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteStealthCompatibility`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteClientApiCompatibility`.
 
 #### 2. GetFindVertical
 

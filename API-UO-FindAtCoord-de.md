@@ -27,19 +27,19 @@ Integer-Serial des ersten passenden Objekts in der Ergebnisliste dieses Clients.
 - Erfasst nicht entfernte Items auf dem Boden und Mobiles, auch den Spieler an dieser Zelle. Behälterinhalt und angelegte Gegenstände werden ausgeschlossen: deren X/Y sind keine Weltpositionen. Ignorierte Serials werden übersprungen.
 - Alle Z-Höhen an diesen X/Y sind zulässig. FindDistance und FindVertical begrenzen diese genaue Zellensuche nicht. Nur geladene Objekte der aktuellen Welt sind sichtbar; Gelände, Statics oder fremde Karten werden nicht geladen. Kein Paket, Zielcursor oder Gegenstandstransfer wird ausgelöst.
 - Jeder Aufruf leert zunächst die vorherigen Suchergebnisse. FindCount() zählt Objekte, FindFullQuantity() Stapelmengen (ein Mobile zählt eins), GetFoundItems() liefert Serials. Zuerst werden Items, dann Mobiles in der aktuellen Reihenfolge ihrer Sammlung geprüft. Die Liste vor einer weiteren Suche speichern.
-- Referenz: [Stealth FindAtCoord](https://stealth.od.ua/api/FindAtCoord/). Die oben genannten Filter und Reihenfolgen gelten für diesen Client.
+- Die oben genannten Filter und Reihenfolgen gelten für diesen Client.
 
 ### Interne Funktionen: vom Aufruf zum Ergebnis
 
 Dies sind die tatsächlichen internen Schritte. CountGraphicAt ist eine vollständig definierte Skriptfunktion, kein weiterer eingebauter Befehl.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Der registrierte Laufzeitpfad wandelt zwei positionale oder benannte X/Y-Argumente um und liefert den Integer der Bridge zurück.
 
 Integer-Serial des ersten passenden Objekts in der Ergebnisliste dieses Clients. 0 bedeutet: kein Treffer, Spieler fehlt/ist entfernt oder Koordinaten außerhalb 0..65535. Das ist eine Objekt-ID, kein Typ, keine Anzahl und kein Boolean. Alle 32 Bits bleiben erhalten; mit <> 0 prüfen, nicht mit = TRUE oder > 0. Dieselbe ID wird FindItem().
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteStealthCompatibility`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteClientApiCompatibility`.
 
 #### 2. FindAtCoord
 

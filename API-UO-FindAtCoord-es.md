@@ -27,19 +27,19 @@ Integer: serial del primer objeto coincidente en la lista de este cliente. 0 ind
 - Examina Items no eliminados en el suelo y Mobiles, incluido el personaje en esa casilla. Excluye contenido de contenedores y equipo: sus X/Y no son coordenadas del mundo. Excluye serials ignorados.
 - Admite cualquier altura Z en esos X/Y exactos. FindDistance y FindVertical no limitan esta búsqueda. Solo ve objetos cargados del mundo actual; no carga terreno, estáticos ni otro mapa. No envía paquetes, abre target ni mueve objetos.
 - Cada llamada borra primero la búsqueda anterior. FindCount() cuenta objetos, FindFullQuantity() suma unidades de pilas (un Mobile aporta uno), GetFoundItems() proporciona serials. Primero Items, después Mobiles, según el orden actual de cada colección. Guardar la lista antes de otra búsqueda.
-- Referencia: [Stealth FindAtCoord](https://stealth.od.ua/api/FindAtCoord/). El orden y los filtros anteriores describen este cliente.
+- El orden y los filtros anteriores describen este cliente.
 
 ### Funciones internas: de la llamada al resultado
 
 Estos son los pasos internos reales. CountGraphicAt es una función de script definida completamente, no otro comando integrado.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La ruta registrada convierte los dos argumentos X/Y posicionales o con nombre; devuelve el Integer del puente.
 
 Integer: serial del primer objeto coincidente en la lista de este cliente. 0 indica que no hay resultados, falta el personaje/está eliminado o las coordenadas están fuera de 0..65535. Es un ID, no un tipo, cantidad o Boolean. Conserva los 32 bits: comprobar <> 0, no = TRUE ni > 0. El mismo ID pasa a FindItem().
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteStealthCompatibility`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteClientApiCompatibility`.
 
 #### 2. FindAtCoord
 

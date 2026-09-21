@@ -33,13 +33,13 @@ Código Integer: 0 = ausente/desconocido, 1 = ejecutándose, 2 = pausado. No es 
 
 Estos son métodos reales del cliente. Los ejemplos Basic incluyen auxiliares completos; los nombres internos C# no son comandos de script adicionales.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 El runtime llama al comando UO registrado y envuelve la respuesta del puente como Integer, String o Array.
 
 Código Integer: 0 = ausente/desconocido, 1 = ejecutándose, 2 = pausado. No es Boolean: comparar expresamente con 1 o 2.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteStealthCompatibility`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptState
 

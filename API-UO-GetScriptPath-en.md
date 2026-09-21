@@ -33,13 +33,13 @@ String: stored source-file path, or "" when the index is absent. File launches n
 
 Implementation trace below uses actual client method names. The Basic examples include complete callable helpers; these C# method names are not additional script commands.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 The runtime dispatches the registered UO call and wraps the bridge result as Integer, String or Array.
 
 String: stored source-file path, or "" when the index is absent. File launches normally have a full path; a command or in-memory source may have no ordinary source file.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

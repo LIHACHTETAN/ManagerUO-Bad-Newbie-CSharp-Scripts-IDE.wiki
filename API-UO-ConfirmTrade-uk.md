@@ -33,13 +33,13 @@ Integer: 1 = TRUE — вікно є, власну згоду встановле�
 
 Нижче наведено шлях виклику C#, а потім виконувані приклади Basic. Скрипти не реалізують мережевий протокол заново.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Реєстрація вибирає форму за кількістю аргументів; NumberConversions перетворює числа. TradeCheck із двома аргументами перевіряє сторони 1/2 і переводить їх у 0/1 bridge. Legacy-serial форматує ToHex.
 
 Integer: 1 = TRUE — вікно є, власну згоду встановлено або вже було встановлено; 0 = FALSE — вікна немає. Не підтверджує завершення сервером. Повторення не знімає згоду.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. ConfirmTrade
 

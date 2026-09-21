@@ -33,13 +33,13 @@ Integer 상태 코드: 0 = 없음/알 수 없음, 1 = 실행 중, 2 = 일시 정
 
 아래는 클라이언트의 실제 메서드입니다. Basic 예제에는 완전한 보조 함수가 있으며 내부 C# 메서드 이름은 추가 스크립트 명령이 아닙니다.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime은 등록된 UO 호출을 실행하고 브리지 결과를 Integer, String 또는 Array로 감쌉니다.
 
 Integer 상태 코드: 0 = 없음/알 수 없음, 1 = 실행 중, 2 = 일시 정지. Boolean이 아니므로 1 또는 2와 명시적으로 비교합니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteStealthCompatibility`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptState
 

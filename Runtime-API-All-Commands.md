@@ -1,6 +1,6 @@
 # All Commands
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
-Зарегистрировано **811 имён** и **1305 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
+Зарегистрировано **812 имён** и **1309 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
 ## BASIC built-ins
 
 - [Abs](API-Abs)
@@ -251,6 +251,7 @@
 - [UO.FixTalk](API-UO-FixTalk) — [Speech & Chat](UO-Topic-speech-chat)
 - [UO.FixWalk](API-UO-FixWalk) — [Movement](UO-Topic-movement)
 - [UO.Flying](API-UO-Flying) — [Character](UO-Topic-character)
+- [UO.Follow](API-UO-Follow) — фоновое следование за персонажем/NPC; остановка Follow().
 - [UO.Followers](API-UO-Followers) — [Mobiles](UO-Topic-mobiles)
 - [UO.FollowersMax](API-UO-FollowersMax) — [Mobiles](UO-Topic-mobiles)
 - [UO.FontColor](API-UO-FontColor) — [Client UI](UO-Topic-client-ui)
@@ -715,9 +716,9 @@
 - [UO.Stamina](API-UO-Stamina) — [Character](UO-Topic-character)
 - [UO.StartScript](API-UO-StartScript) — [Scripts & Runtime](UO-Topic-scripts-runtime)
 - [UO.StealthCnt](API-UO-StealthCnt) — [Skills](UO-Topic-skills)
-- [UO.StealthInfo](API-UO-StealthInfo) — [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
-- [UO.StealthPath](API-UO-StealthPath) — [Profiles & Configuration](UO-Topic-profiles-configuration)
-- [UO.StealthProfilePath](API-UO-StealthProfilePath) — [Profiles & Configuration](UO-Topic-profiles-configuration)
+- [UO.ClientInfo](API-UO-ClientInfo) — [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
+- [UO.ClientPath](API-UO-ClientPath) — [Profiles & Configuration](UO-Topic-profiles-configuration)
+- [UO.ClientProfilePath](API-UO-ClientProfilePath) — [Profiles & Configuration](UO-Topic-profiles-configuration)
 - [UO.Step](API-UO-Step) — [Movement](UO-Topic-movement)
 - [UO.StepQ](API-UO-StepQ) — [Movement](UO-Topic-movement)
 - [UO.StopAllScripts](API-UO-StopAllScripts) — [Scripts & Runtime](UO-Topic-scripts-runtime)

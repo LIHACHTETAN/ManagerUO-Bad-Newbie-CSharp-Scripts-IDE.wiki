@@ -33,13 +33,13 @@ Integer >= 0: число активных запусков, включая пр�
 
 Ниже указаны реальные методы клиента. В примерах Basic приведены полные вызываемые функции; имена внутренних методов C# не являются дополнительными командами скрипта.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime вызывает зарегистрированную UO-команду и упаковывает ответ моста как Integer, String или Array.
 
 Integer >= 0: число активных запусков, включая приостановленные. Это количество, а не Boolean и не индекс скрипта.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptsCount
 

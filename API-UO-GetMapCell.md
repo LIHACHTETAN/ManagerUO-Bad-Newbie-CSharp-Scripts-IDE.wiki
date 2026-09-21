@@ -35,13 +35,13 @@ Array из трёх Integer: [0] graphic/type земли, [1] мировая Z �
 
 Это цепочка настоящих C#-методов клиента. Имена внутренних методов не являются дополнительными UO-командами. Запускаемый код и все вспомогательные процедуры приведены ниже.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Ветка GetMapCell принимает три аргумента X/Y/WorldNum и преобразует их в Integer.
 
 Копирует int[] из bridge.GetLandscapeTile в Array значений скрипта, сохраняя порядок всех трёх полей.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. GetLandscapeTile
 

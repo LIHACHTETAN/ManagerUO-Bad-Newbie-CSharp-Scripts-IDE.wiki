@@ -33,13 +33,13 @@ String: gespeicherter Quelldateipfad oder "" bei fehlendem Index. Dateiausführu
 
 Es folgen tatsächliche Clientmethoden. Die Basic-Beispiele enthalten vollständige Helfer; interne C#-Methodennamen sind keine zusätzlichen Skriptbefehle.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Die Runtime ruft den registrierten UO-Befehl auf und verpackt das Brückenergebnis als Integer, String oder Array.
 
 String: gespeicherter Quelldateipfad oder "" bei fehlendem Index. Dateiausführungen haben normalerweise einen vollständigen Pfad; Befehle oder Quelltext im Speicher müssen keine gewöhnliche Datei besitzen.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteStealthCompatibility`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

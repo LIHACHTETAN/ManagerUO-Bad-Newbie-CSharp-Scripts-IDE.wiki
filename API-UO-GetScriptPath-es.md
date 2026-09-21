@@ -33,13 +33,13 @@ String: ruta fuente guardada, o "" si falta el índice. Al iniciar un archivo su
 
 Estos son métodos reales del cliente. Los ejemplos Basic incluyen auxiliares completos; los nombres internos C# no son comandos de script adicionales.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 El runtime llama al comando UO registrado y envuelve la respuesta del puente como Integer, String o Array.
 
 String: ruta fuente guardada, o "" si falta el índice. Al iniciar un archivo suele ser completa; un comando o código en memoria puede no tener un archivo normal.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteStealthCompatibility`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

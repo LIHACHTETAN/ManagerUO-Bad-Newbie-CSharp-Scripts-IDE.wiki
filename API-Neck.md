@@ -30,27 +30,35 @@ String "Neck" при чтении без скобок. Соответствую�
 - UO.ObjAtLayer со строковым именем возвращает hex-строку serial при наличии предмета и Integer 0 при отсутствии. Числовая форма и UO.ObjAtLayerEx возвращают Integer serial/0. Это ID содержимого слота, не его graphic/type и не номер слоя.
 - Чтение использует уже полученные клиентом данные. Оно не экипирует предмет, не открывает банк/магазин и не запрашивает содержимое контейнера. Ноль может означать пустой слот, неизвестного персонажа или ещё не загруженный слой.
 
-### Как это выполняется внутри
+### Внутренние функции: последовательность выполнения
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-#### 1. AddLayerValue / layerNameToNumber
+#### 1. AddLayerValue
 
-При регистрации создаётся чтение имени слоя как строки. Таблица отдельно связывает имена с числами.
+При регистрации создаётся чтение имени слоя как строки. Таблица layerNameToNumber отдельно связывает имена с числами.
 
 Для Neck таблица содержит 10, но само bare-значение остаётся String.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `AddLayerValue / layerNameToNumber`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `AddLayerValue`.
 
-#### 2. ObjAtLayer / ConvertLayer
+#### 2. ConvertLayer
 
-Строковая форма ObjAtLayer ищет имя в таблице без учёта регистра. Числовая форма использует номер непосредственно.
+Строковая форма ищет имя в таблице без учёта регистра.
 
-Bridge читает слот self. Строковая форма оформляет найденный serial как hex; пустой слот возвращает Integer 0.
+Возвращает числовой номер слоя или ошибку для неизвестного имени.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ObjAtLayer / ConvertLayer`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertLayer`.
 
-#### 3. ObjAtLayerEx
+#### 3. ObjAtLayer
+
+Для строки вызывает ConvertLayer, затем читает слот self через bridge. Числовая форма в диспетчере использует номер непосредственно.
+
+Строковая форма оформляет найденный serial как hex; пустой слот возвращает Integer 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ObjAtLayer`.
+
+#### 4. ObjAtLayerEx
 
 Получает числовой layer и mobileId. Проверяет диапазон 1..29 и ищет слой у загруженного Mobile.
 

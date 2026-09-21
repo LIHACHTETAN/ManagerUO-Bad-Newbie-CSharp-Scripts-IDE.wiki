@@ -27,7 +27,7 @@ UO.LOSOptions(value:Any) -> Any
 
 ## Ограничения
 
-This is a **Basic / ClassicUO adaptation** of the historical Stealth LOS options, not a byte-for-byte reimplementation of the external Stealth Sphere/RunUO/POL engines. Checks are limited to the **currently loaded ClassicUO map/facet**. If `value` contains an unknown algorithm number in the low byte, the ClassicUO implementation falls back to RunUO-style handling.
+These are line-of-sight options implemented by ClassicUO. Checks are limited to the **currently loaded ClassicUO map/facet**. If `value` contains an unknown algorithm number in the low byte, the ClassicUO implementation falls back to RunUO-style handling.
 
 `LOSOptions(0)` disables the additional tile-option pass and leaves `CheckLOS` using the portable movement/world-step visibility path.
 
@@ -108,7 +108,7 @@ END SUB
 <details>
 <summary>Реализация и проверка контракта </summary>
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
 
 Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
 

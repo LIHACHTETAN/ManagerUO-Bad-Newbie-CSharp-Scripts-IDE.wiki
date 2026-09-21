@@ -33,13 +33,13 @@ Integer 的 Array：索引 0..N-1，或空陣列。元素是數字，不是名�
 
 以下列出客戶端的實際方法。Basic 範例包含完整輔助函式；內部 C# 方法名稱不是額外的腳本指令。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime 呼叫已註冊的 UO 指令，將橋接結果包裝為 Integer、String 或 Array。
 
 Integer 的 Array：索引 0..N-1，或空陣列。元素是數字，不是名稱或文字記錄。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptsList
 

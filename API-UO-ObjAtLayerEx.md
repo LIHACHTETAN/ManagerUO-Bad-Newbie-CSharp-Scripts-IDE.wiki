@@ -29,27 +29,27 @@ Integer: serial предмета/контейнера на слое либо 0 �
 - Проверяется диапазон 1..29. Конвертация неподходящего строкового параметра может вызвать ошибку; произвольное имя слоя не следует передавать вместо числа.
 - Для собственного персонажа со строковым именем слоя доступна отдельная UO.ObjAtLayer. Не путайте layer с world Z, индексом статики или координатой гампа.
 
-### Как это выполняется внутри
+### Внутренние функции: последовательность выполнения
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-#### 1. ExecuteStealthCompatibility / Arg
+#### 1. ExecuteClientApiCompatibility
 
-Разрешает PlayerID и числовой LayerType.
+Через локальную Arg разрешает PlayerID и числовой LayerType.
 
 Это общий преобразователь числа/serial, а не ConvertLayer.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility / Arg`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
-#### 2. ObjAtLayerEx / FindItemByLayer
+#### 2. ObjAtLayerEx
 
-На игровом потоке проверяет слой 1..29 и ищет Mobile по ID.
+На игровом потоке проверяет слой 1..29 и ищет Mobile по ID. FindItemByLayer читает слот этого mobile.
 
 Возвращает serial из слота, иначе 0.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ObjAtLayerEx / FindItemByLayer`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ObjAtLayerEx`.
 
-В примерах показаны два разных владельца слоя и безопасная обработка отсутствующего результата.
+В примерах показаны разные магазинные слои и безопасная обработка отсутствующего результата.
 
 
 ## Примеры

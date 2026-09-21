@@ -11,14 +11,14 @@
 
 [Journal](UO-Topic-journal)
 
-Печатает переданный текст через SystemMessage/клиентский bridge. В этой реализации перечисленные команды идут по одному пути и не создают отдельный внешний журнал Stealth.
+Печатает переданный текст через SystemMessage/клиентский bridge. В ClassicUO перечисленные команды используют один клиентский журнал.
 
 <a id="api-uo-addtosystemjournal"></a>
 ### [UO.AddToSystemJournal](API-UO-AddToSystemJournal)
 
 [Journal](UO-Topic-journal)
 
-Печатает переданный текст через SystemMessage/клиентский bridge. В этой реализации перечисленные команды идут по одному пути и не создают отдельный внешний журнал Stealth.
+Печатает переданный текст через SystemMessage/клиентский bridge. В ClassicUO перечисленные команды используют один клиентский журнал.
 
 <a id="api-uo-addtosystemjournalex"></a>
 ### [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx)
@@ -53,7 +53,7 @@ Reads, filters or emits speech/journal data through the registered ClassicUO run
 
 [Client UI](UO-Topic-client-ui)
 
-Печатает переданный текст через SystemMessage/клиентский bridge. В этой реализации перечисленные команды идут по одному пути и не создают отдельный внешний журнал Stealth.
+Печатает переданный текст через SystemMessage/клиентский bridge. В ClassicUO перечисленные команды используют один клиентский журнал.
 
 <a id="api-uo-colorprint"></a>
 ### [UO.ColorPrint](API-UO-ColorPrint)

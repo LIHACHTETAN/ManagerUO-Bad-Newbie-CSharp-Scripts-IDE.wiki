@@ -31,13 +31,13 @@ String : nom reçu avec l’échange ; chaîne vide sans fenêtre/nom. Aucune de
 
 Le chemin C# est expliqué ci-dessous, suivi d’exemples Basic exécutables. Les scripts ne réimplémentent pas le protocole réseau.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La signature est choisie selon le nombre d’arguments ; NumberConversions convertit les nombres. TradeCheck à deux arguments valide 1/2 puis les transforme en 0/1 pour le bridge. ToHex formate les serials historiques.
 
 String : nom reçu avec l’échange ; chaîne vide sans fenêtre/nom. Aucune demande de mise à jour.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponentName
 

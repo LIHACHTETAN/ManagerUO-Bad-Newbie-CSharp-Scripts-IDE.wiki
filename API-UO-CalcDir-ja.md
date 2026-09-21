@@ -34,13 +34,13 @@ Integer 方向コード：0=北、1=北東、2=東、3=南東、4=南、5=南西
 
 第三例は通常のスクリプト関数でアルゴリズムを再現します。エンジンがこのサンプル関数を呼ぶという意味ではありません。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 アダプターが位置 0..3 を Xfrom,Yfrom,Xto,Yto の順に整数として読み、計算関数に渡します。
 
 Integer 方向コード：0=北、1=北東、2=東、3=南東、4=南、5=南西、6=西、7=北西。同一地点は 100 です。Boolean ではありません。0 は失敗ではなく北、1 は成功ではなく北東です。100 を歩行方向として渡さないでください。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteStealthCompatibility`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteClientApiCompatibility`.
 
 #### 2. CalculateDirection
 

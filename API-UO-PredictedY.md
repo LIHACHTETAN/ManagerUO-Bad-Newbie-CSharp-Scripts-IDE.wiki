@@ -37,13 +37,13 @@ Integer Y в клетках карты. 0 — допустимая коорди�
 
 Реальные внутренние этапы чтения. PredictionEquals — полностью объявленная пользовательская BASIC-функция, не встроенная команда и не процедура движения.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Зарегистрированная нативная функция вызывает ReadPredictedCoordinate, который выбирает свойство IPredictedMovementBridge. NewMoveXY и поиск маршрута не запускаются.
 
 Только показанная в синтаксисе функция UO без аргументов. Нет параметров target, serial, type, цели, дистанции или timeout. Число не Boolean, ID или запись tile: 1 не означает достижение цели.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. ReadPredictedCoordinate
 

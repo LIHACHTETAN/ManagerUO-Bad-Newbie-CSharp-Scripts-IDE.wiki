@@ -33,13 +33,13 @@ String: percorso sorgente memorizzato, oppure "" se manca l’indice. Per un avv
 
 Seguono i metodi reali del client. Gli esempi Basic contengono funzioni complete; i nomi interni C# non sono comandi di script aggiuntivi.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Il runtime invoca il comando UO registrato e converte il risultato del ponte in Integer, String o Array.
 
 String: percorso sorgente memorizzato, oppure "" se manca l’indice. Per un avvio da file è normalmente completo; un comando o codice in memoria può non avere un file ordinario.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteStealthCompatibility`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

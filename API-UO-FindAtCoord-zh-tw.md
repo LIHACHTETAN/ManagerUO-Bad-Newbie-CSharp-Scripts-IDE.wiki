@@ -27,19 +27,19 @@ Integer：此客戶端結果清單中第一個符合物件的 serial。找不到
 - 檢查未移除的地面 Item 與 Mobile，也包含位於該格的玩家。排除容器內容及已裝備物品：它們儲存的 X/Y 不能當作世界座標。Ignore 清單中的 serial 也會被排除。
 - 精確 X/Y 上所有 Z 高度都符合。FindDistance 和 FindVertical 不限制此查詢。只讀取目前世界已載入的物件，不載入地形、靜態圖塊或其他地圖。不送出封包、不開啟目標游標、不移動物品。
 - 每次呼叫先清除上次搜尋。FindCount() 計算物件數，FindFullQuantity() 加總堆疊單位數（Mobile 加一），GetFoundItems() 提供符合的 serial。先查 Item，再查 Mobile；各集合使用目前列舉順序。下次搜尋會取代結果，請先儲存清單。
-- 參考：[Stealth FindAtCoord](https://stealth.od.ua/api/FindAtCoord/)。上述順序與篩選規則說明的是此客戶端的實作。
+- 上述順序與篩選規則說明的是此客戶端的實作。
 
 ### 內部函式：從呼叫到結果
 
 以下是實際內部步驟。CountGraphicAt 是完整定義的腳本輔助函式，不是額外內建指令。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 已註冊的執行路徑轉換兩個位置或具名 X/Y 引數，將橋接層的 Integer 作為結果。
 
 Integer：此客戶端結果清單中第一個符合物件的 serial。找不到、角色不存在或已移除、座標超出 0..65535 時回傳 0。這是物件 ID，不是類型、數量或 Boolean。保留完整 32 位元；請以 <> 0 檢查，不要用 = TRUE 或 > 0。相同 ID 會成為 FindItem()。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. FindAtCoord
 

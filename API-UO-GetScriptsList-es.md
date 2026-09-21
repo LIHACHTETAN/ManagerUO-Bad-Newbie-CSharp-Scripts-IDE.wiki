@@ -33,13 +33,13 @@ Array de Integer: índices 0..N-1 o una matriz vacía. Sus elementos son número
 
 Estos son métodos reales del cliente. Los ejemplos Basic incluyen auxiliares completos; los nombres internos C# no son comandos de script adicionales.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 El runtime llama al comando UO registrado y envuelve la respuesta del puente como Integer, String o Array.
 
 Array de Integer: índices 0..N-1 o una matriz vacía. Sus elementos son números, no nombres ni registros de texto.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteStealthCompatibility`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptsList
 

@@ -4,7 +4,7 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
 
-Добавляет регистронезависимый текстовый фильтр в JournalManager самого ClassicUO. Утверждение исторической справки, будто фильтр действует только во внешнем Stealth, к этой реализации не относится.
+Добавляет регистронезависимый текстовый фильтр в JournalManager самого ClassicUO.
 
 ## Синтаксис
 
@@ -61,7 +61,7 @@ END SUB
 <details>
 <summary>Реализация и проверка контракта </summary>
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
 
 Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
 

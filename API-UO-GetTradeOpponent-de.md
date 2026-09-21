@@ -31,13 +31,13 @@ Integer: Charakter-Serial aus LocalSerial des Fensters; 0 bei fehlendem Fenster.
 
 Unten stehen der C#-Aufrufpfad und danach ausführbare Basic-Beispiele. Die Skripte implementieren kein eigenes Netzwerkprotokoll.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Die Registrierung wählt nach Argumentanzahl; NumberConversions wandelt Zahlen. Zweistelliges TradeCheck prüft Seiten 1/2 und bildet sie auf Bridge-Indizes 0/1 ab. ToHex formatiert Legacy-Serials.
 
 Integer: Charakter-Serial aus LocalSerial des Fensters; 0 bei fehlendem Fenster. Kein Behälter oder Boolean; <> 0 testen.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteStealthCompatibility`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponent
 

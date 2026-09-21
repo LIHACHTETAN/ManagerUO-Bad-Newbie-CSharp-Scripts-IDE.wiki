@@ -28,19 +28,19 @@ UO.FindVertical(value:Any) -> Unit
 - 儲存在目前腳本的 runtime，其程序共用此值；獨立 runtime 各有設定。讀寫不執行搜尋、不清除 FindItem/FindCount/GetFoundItems、不傳送封包、不移動角色，也不載入遠方物件。
 - FindTypeEx 與 FindTypesArrayEx 只在地面搜尋套用這些限制，容器內容不受影響。type、hue、Ignore 與已載入物件仍決定結果。FindAtCoord 忽略兩個限制。延伸指令的明確 distance/maxZ 可以覆寫預設值；其中 -1 表示使用預設，與把本設定設為 -1 不同。FindList 在容器搜尋也套用 Z 篩選，不適用上述容器例外。
 - 暫時搜尋前儲存原值，在 Finally 還原；設定不會自動回復。Finally 適用正常結束與可攔截的腳本錯誤，緊急停止不能作為清理機制。
-- 參考：[Stealth FindVertical](https://stealth.od.ua/api/FindVertical/)。此客戶端保留自己的初始值與範圍：FindDistance 18 / 0..255；FindVertical 2 / 0..120。以上 Basic 語法與延伸篩選描述本專案。
+- 此客戶端保留自己的初始值與範圍：FindDistance 18 / 0..255；FindVertical 2 / 0..120。以上 Basic 語法與延伸篩選描述本專案。
 
 ### 內部函式：從呼叫到結果
 
 以下是真正的內部步驟。CountGroundInRange 是完整定義的使用者函式，不是隱藏的內建指令。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 零參數選擇讀取；一個參數轉換 value 後寫入。中繼資料區分 Integer 與 Unit。
 
 無參數：Integer，目前的限制（以世界 Z 單位表示的高度差），不是物件 ID、數量或 Boolean。0 代表零範圍，不代表失敗。有 value：Unit，沒有回傳值，也不是 TRUE/FALSE 或舊設定。設定後可呼叫 FindVertical() 讀取儲存值。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. GetFindVertical
 

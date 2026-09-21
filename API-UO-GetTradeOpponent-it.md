@@ -31,13 +31,13 @@ Integer: serial del personaggio da LocalSerial; 0 se manca la finestra. Non cont
 
 Seguono percorso C# ed esempi Basic eseguibili. Gli script non reimplementano il protocollo di rete.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La registrazione seleziona per numero di argomenti; NumberConversions converte i numeri. TradeCheck con due argomenti valida 1/2 e li mappa su 0/1 del bridge. ToHex formatta i serial legacy.
 
 Integer: serial del personaggio da LocalSerial; 0 se manca la finestra. Non contenitore né Boolean; verificare <> 0.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteStealthCompatibility`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponent
 

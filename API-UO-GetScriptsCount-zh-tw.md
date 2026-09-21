@@ -33,13 +33,13 @@ Integer >= 0：有效執行數，包含暫停者。這是數量，不是 Boolean
 
 以下列出客戶端的實際方法。Basic 範例包含完整輔助函式；內部 C# 方法名稱不是額外的腳本指令。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime 呼叫已註冊的 UO 指令，將橋接結果包裝為 Integer、String 或 Array。
 
 Integer >= 0：有效執行數，包含暫停者。這是數量，不是 Boolean 或索引。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptsCount
 

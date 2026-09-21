@@ -33,13 +33,13 @@ Integer状態コード：0＝存在しない／不明、1＝実行中、2＝一�
 
 以下はクライアントの実際のメソッドです。上のBasic例には完全な補助関数があります。内部C#メソッド名は追加のスクリプトコマンドではありません。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtimeは登録されたUO呼び出しを実行し、ブリッジの結果をInteger、String、Arrayとして包みます。
 
 Integer状態コード：0＝存在しない／不明、1＝実行中、2＝一時停止。Booleanではないので、1や2と明示的に比較します。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteStealthCompatibility`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptState
 

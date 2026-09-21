@@ -27,19 +27,19 @@ Integer: serial del primo oggetto corrispondente nell’elenco di questo client.
 - Esamina Items non rimossi a terra e Mobiles, incluso il personaggio presente nella cella. Esclude contenuto dei contenitori ed equipaggiamento: i loro X/Y non sono coordinate del mondo. Esclude i serial ignorati.
 - Sono ammesse tutte le altezze Z agli X/Y esatti. FindDistance e FindVertical non limitano questa ricerca. Vede solo oggetti caricati del mondo corrente; non carica terreno, elementi statici o altre mappe. Non invia pacchetti, apre target o sposta oggetti.
 - Ogni chiamata cancella prima la ricerca precedente. FindCount() conta gli oggetti, FindFullQuantity() somma le unità nelle pile (un Mobile vale uno), GetFoundItems() fornisce i serial. Prima Items, poi Mobiles, nell’ordine corrente delle collezioni. Salvare l’elenco prima di un’altra ricerca.
-- Riferimento: [Stealth FindAtCoord](https://stealth.od.ua/api/FindAtCoord/). Ordine e filtri descritti sopra si riferiscono a questo client.
+- Ordine e filtri descritti sopra si riferiscono a questo client.
 
 ### Funzioni interne: dalla chiamata al risultato
 
 Questi sono i passaggi interni reali. CountGraphicAt è una funzione di script definita per intero, non un altro comando integrato.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Il percorso registrato converte i due argomenti X/Y posizionali o nominati e restituisce l’Integer del bridge.
 
 Integer: serial del primo oggetto corrispondente nell’elenco di questo client. 0 indica nessun risultato, personaggio assente/rimosso o coordinate fuori da 0..65535. È un ID, non un tipo, una quantità o un Boolean. Conserva tutti i 32 bit: verificare <> 0, non = TRUE o > 0. Lo stesso ID diventa FindItem().
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteStealthCompatibility`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteClientApiCompatibility`.
 
 #### 2. FindAtCoord
 

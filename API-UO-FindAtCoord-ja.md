@@ -27,19 +27,19 @@ Integer：このクライアントの結果一覧で最初に一致したオブ�
 - 削除されていない地面の Item と Mobile を調べます。そのセルのプレイヤーも含みます。コンテナ内容と装備品は除外します。それらの X/Y はワールド座標として使えません。Ignore に登録された serial も除外します。
 - 同じ X/Y のすべての Z 高度が対象です。FindDistance と FindVertical はこの完全一致検索を制限しません。現在のワールドで読み込み済みの物体だけを調べ、地形・静的タイル・別マップは読み込みません。パケット送信、ターゲット表示、物品移動は行いません。
 - 呼び出しごとに前の検索結果を消去します。FindCount() は物体数、FindFullQuantity() はスタック内の数量合計（Mobile は一つ）、GetFoundItems() は serial 一覧です。Item の後に Mobile を、それぞれ現在の列挙順で調べます。次の検索前に一覧を保存してください。
-- 参照：[Stealth FindAtCoord](https://stealth.od.ua/api/FindAtCoord/)。上記の順序とフィルターはこのクライアントの実装を説明しています。
+- 上記の順序とフィルターはこのクライアントの実装を説明しています。
 
 ### 内部関数：呼び出しから結果まで
 
 以下は実際の内部処理です。CountGraphicAt は完全に定義したスクリプト関数であり、追加の組み込みコマンドではありません。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 登録された実行経路が二つの位置引数または名前付き X/Y 引数を変換し、ブリッジの Integer を返します。
 
 Integer：このクライアントの結果一覧で最初に一致したオブジェクトの serial。一致なし、プレイヤー不在・削除済み、座標が 0..65535 の範囲外の場合は 0。タイプ、数量、Boolean ではなく ID です。32 ビットすべてを保持するため、= TRUE や > 0 ではなく <> 0 で確認します。同じ ID が FindItem() になります。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteStealthCompatibility`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteClientApiCompatibility`.
 
 #### 2. FindAtCoord
 

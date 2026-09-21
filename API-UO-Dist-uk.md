@@ -34,13 +34,13 @@ Integer — невід’ємна відстань у клітинках для 
 
 Третій приклад відтворює алгоритм скриптовою функцією; це навчальна реалізація, а не реальна внутрішня назва команди.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Адаптер читає аргументи 0..3 як цілі Xfrom,Yfrom,Xto,Yto та передає їх обчислювальній функції.
 
 Integer — невід’ємна відстань у клітинках для допустимих координат. 0 означає однакові XY, 1 — одну клітинку. Це кількість, не Boolean. Окреме порівняння distance<=2 повертає 1/True чи 0/False.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. GetDistance
 

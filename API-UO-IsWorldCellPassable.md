@@ -40,13 +40,13 @@ Array из двух Integer: [0] — проходимость, 1 = TRUE, 0 = FAL
 
 Ниже реальные внутренние C#-этапы. IsCellOpen — полностью определённая вспомогательная функция примера, а не скрытая встроенная команда.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Выбирает ветку совместимости, читает семь аргументов как Integer. DestZ используется только если альтернативный bridge не вернул высоту. Возвращает массив, не изменяет аргумент.
 
 Array из двух Integer: [0] — проходимость, 1 = TRUE, 0 = FALSE; [1] — рассчитанная Z. Только первый элемент логический. Сам массив нельзя сравнивать с TRUE. Высота 0/отрицательная допустима; при [0]=0 высота не доказывает достижимость. Отклонение аргументов возвращает [0, CurrZ].
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. CheckWorldStep
 

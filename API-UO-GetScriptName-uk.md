@@ -33,13 +33,13 @@ String: відображуване ім’я або "", якщо індексу 
 
 Нижче наведено справжні методи клієнта. Приклади Basic вище містять повні допоміжні функції; назви внутрішніх методів C# не є додатковими командами скрипта.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime викликає зареєстровану UO-команду й обгортає результат моста як Integer, String або Array.
 
 String: відображуване ім’я або "", якщо індексу немає. Існуючому запуску також можна явно задати порожнє ім’я.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptName
 

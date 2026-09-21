@@ -33,13 +33,13 @@ Integer — код стану: 0 = немає/невідомо, 1 = викону
 
 Нижче наведено справжні методи клієнта. Приклади Basic вище містять повні допоміжні функції; назви внутрішніх методів C# не є додатковими командами скрипта.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime викликає зареєстровану UO-команду й обгортає результат моста як Integer, String або Array.
 
 Integer — код стану: 0 = немає/невідомо, 1 = виконується, 2 = пауза. Це не Boolean: явно порівнюйте з 1 або 2.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptState
 

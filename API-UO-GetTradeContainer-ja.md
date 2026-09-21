@@ -32,13 +32,13 @@ Integer：コンテナ serial の32ビット。ウィンドウがない場合や
 
 以下に C# の呼び出し経路、その後に実行可能な Basic 例を示します。ネットワークプロトコルをスクリプトで再実装するものではありません。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 登録は引数数で形式を選び、NumberConversions が数値変換します。2引数 TradeCheck は側 1/2 を検証して bridge の 0/1 に変換。従来の serial 表記は ToHex が作ります。
 
 Integer：コンテナ serial の32ビット。ウィンドウがない場合や Num が無効なら 0。描画 type ではありません。最上位ビットを保持するため、> 0 や = TRUE ではなく <> 0 を使います。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteStealthCompatibility`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 関数 `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeContainer
 

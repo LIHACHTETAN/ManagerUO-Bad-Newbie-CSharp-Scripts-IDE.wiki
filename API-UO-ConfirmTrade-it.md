@@ -33,13 +33,13 @@ Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF 
 
 Seguono percorso C# ed esempi Basic eseguibili. Gli script non reimplementano il protocollo di rete.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La registrazione seleziona per numero di argomenti; NumberConversions converte i numeri. TradeCheck con due argomenti valida 1/2 e li mappa su 0/1 del bridge. ToHex formatta i serial legacy.
 
 Integer: 1 = TRUE con finestra presente e consenso proprio impostato/già impostato; altrimenti 0 = FALSE. Non prova la conclusione sul server. Ripetere non toglie il consenso.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteStealthCompatibility`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteClientApiCompatibility`.
 
 #### 2. ConfirmTrade
 

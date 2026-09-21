@@ -33,13 +33,13 @@ Integer: Anzahl aktiver Ausführungen nach angenommener Startanforderung; 65535 
 
 Es folgen tatsächliche Clientmethoden. Die Basic-Beispiele enthalten vollständige Helfer; interne C#-Methodennamen sind keine zusätzlichen Skriptbefehle.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Die Runtime ruft den registrierten UO-Befehl auf und verpackt das Brückenergebnis als Integer, String oder Array.
 
 Integer: Anzahl aktiver Ausführungen nach angenommener Startanforderung; 65535 (0xFFFF) = Startfehler. Kein neuer Skriptindex, Boolean oder Abschlussnachweis.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteStealthCompatibility`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteClientApiCompatibility`.
 
 #### 2. StartScript
 

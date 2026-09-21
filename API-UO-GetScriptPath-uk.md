@@ -33,13 +33,13 @@ String: збережений шлях вихідного файла або "", �
 
 Нижче наведено справжні методи клієнта. Приклади Basic вище містять повні допоміжні функції; назви внутрішніх методів C# не є додатковими командами скрипта.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Runtime викликає зареєстровану UO-команду й обгортає результат моста як Integer, String або Array.
 
 String: збережений шлях вихідного файла або "", якщо індексу немає. Для файлового запуску це зазвичай повний шлях; команда чи код у пам’яті можуть не мати звичайного файла.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

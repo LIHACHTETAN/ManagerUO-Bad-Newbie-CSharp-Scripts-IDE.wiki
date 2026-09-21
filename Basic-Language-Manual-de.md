@@ -27,6 +27,7 @@ Referenz der Basic-Sprache dieser Skript-Engine. Der Abschnitt wächst mit der I
 - [Do / Loop / While / Until / Repeat](API-Basic-Do-de)
 - [Continue For / Do / While](API-Basic-Continue-de)
 - [Sub / Call / Exit Sub / End Sub](API-Basic-Sub-de)
+- [Safe Call](API-Basic-SafeCall-de)
 - [Function / Return / Exit Function / End Function](API-Basic-Function-de)
 - [Option Explicit](API-Basic-OptionExplicit-de)
 - [Include](API-Basic-Include-de)

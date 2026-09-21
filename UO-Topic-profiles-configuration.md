@@ -28,7 +28,7 @@
 ### Profiles
 
 
-[UO.GetProfile](API-UO-GetProfile) · [UO.ProfileName](API-UO-ProfileName) · [UO.ProfileShardName](API-UO-ProfileShardName) · [UO.ChangeProfile](API-UO-ChangeProfile) · [UO.ExtChangeProfile](API-UO-ExtChangeProfile) · [UO.ResetProfile](API-UO-ResetProfile) · [UO.SaveConfig](API-UO-SaveConfig) · [UO.ReqProfile](API-UO-ReqProfile) · [UO.StealthProfilePath](API-UO-StealthProfilePath) · [UO.StealthPath](API-UO-StealthPath) · [UO.SetMulPath](API-UO-SetMulPath)
+[UO.GetProfile](API-UO-GetProfile) · [UO.ProfileName](API-UO-ProfileName) · [UO.ProfileShardName](API-UO-ProfileShardName) · [UO.ChangeProfile](API-UO-ChangeProfile) · [UO.ExtChangeProfile](API-UO-ExtChangeProfile) · [UO.ResetProfile](API-UO-ResetProfile) · [UO.SaveConfig](API-UO-SaveConfig) · [UO.ReqProfile](API-UO-ReqProfile) · [UO.ClientProfilePath](API-UO-ClientProfilePath) · [UO.ClientPath](API-UO-ClientPath) · [UO.SetMulPath](API-UO-SetMulPath)
 
 
 ### Global Variables

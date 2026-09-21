@@ -33,13 +33,13 @@ Integer-Zustand: 0 = fehlt/unbekannt, 1 = läuft, 2 = pausiert. Kein Boolean: au
 
 Es folgen tatsächliche Clientmethoden. Die Basic-Beispiele enthalten vollständige Helfer; interne C#-Methodennamen sind keine zusätzlichen Skriptbefehle.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Die Runtime ruft den registrierten UO-Befehl auf und verpackt das Brückenergebnis als Integer, String oder Array.
 
 Integer-Zustand: 0 = fehlt/unbekannt, 1 = läuft, 2 = pausiert. Kein Boolean: ausdrücklich mit 1 oder 2 vergleichen.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteStealthCompatibility`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptState
 

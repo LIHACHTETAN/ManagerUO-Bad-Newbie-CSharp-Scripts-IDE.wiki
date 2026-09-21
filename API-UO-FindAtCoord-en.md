@@ -27,19 +27,19 @@ Integer serial of the first matching object in this client’s result list, or 0
 - Searches non-destroyed ground Items and Mobiles, including the player when present at that cell. Items inside containers or equipped on a mobile are excluded: their stored X/Y must not be interpreted as world coordinates. Ignored serials are excluded.
 - All Z levels at the exact X/Y are eligible. FindDistance and FindVertical do not restrict this exact-cell query. It sees only loaded objects of the current world; no terrain tile/static record or remote map is loaded. It sends no packet, opens no target, and does not move anything.
 - Each call first clears the preceding search. FindCount() counts objects, FindFullQuantity() sums stack units (a mobile contributes one), and GetFoundItems() exposes matching serials. Items are scanned before mobiles; within each collection the current enumeration order applies. Save the returned list before another search overwrites it.
-- Reference: [Stealth FindAtCoord](https://stealth.od.ua/api/FindAtCoord/). The ordering and filters above describe this client’s implementation.
+- The ordering and filters above describe this client’s implementation.
 
 ### Internal functions: from call to result
 
 These are actual internal stages. CountGraphicAt is a fully defined script helper, not an additional built-in command.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 The two positional or named X/Y values are converted by the registered runtime route; the bridge integer becomes the result.
 
 Integer serial of the first matching object in this client’s result list, or 0 when none exists, the player is absent/destroyed, or coordinates are outside 0..65535. It is an object ID, not a type, quantity or Boolean. Preserve all 32 bits; compare <> 0, not = TRUE or > 0. The same ID becomes FindItem().
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. FindAtCoord
 

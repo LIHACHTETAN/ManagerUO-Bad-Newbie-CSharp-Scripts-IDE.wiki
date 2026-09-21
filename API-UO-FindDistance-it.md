@@ -28,19 +28,19 @@ Senza argomenti: Integer, limite corrente (distanza in caselle), non ID, contegg
 - Memorizzato nel runtime dello script, condiviso dalle sue procedure; runtime indipendenti hanno valori separati. Leggere/scrivere non cerca, non cancella FindItem/FindCount/GetFoundItems, non invia pacchetti, non muove il personaggio e non carica oggetti lontani.
 - FindTypeEx e FindTypesArrayEx applicano questi limiti a terra, non nei contenitori. Restano tipo, colore, Ignore e oggetti caricati. FindAtCoord ignora entrambi. distance/maxZ espliciti dei comandi estesi possono sostituirli; -1 in quei parametri usa il predefinito, diversamente da assegnare -1 all’impostazione. FindList filtra Z anche nei contenitori; l’eccezione precedente non vale per esso.
 - Salvare prima della ricerca temporanea e ripristinare in Finally; nessun annullamento automatico. Finally copre fine normale ed errori intercettabili; non usare l’arresto d’emergenza per la pulizia.
-- Riferimento: [Stealth FindDistance](https://stealth.od.ua/api/FindDistance/). Questo client conserva valori iniziali/intervalli propri: FindDistance 18 / 0..255; FindVertical 2 / 0..120. Sintassi Basic e filtri estesi descrivono questo progetto.
+- Questo client conserva valori iniziali/intervalli propri: FindDistance 18 / 0..255; FindVertical 2 / 0..120. Sintassi Basic e filtri estesi descrivono questo progetto.
 
 ### Funzioni interne: dalla chiamata al risultato
 
 Passaggi interni reali. CountGroundInRange è una funzione utente completa, non un comando integrato nascosto.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Senza argomenti legge; con uno converte value e scrive. I metadati distinguono Integer da Unit.
 
 Senza argomenti: Integer, limite corrente (distanza in caselle), non ID, conteggio o Boolean. 0 indica limite zero, non fallimento. Con value: Unit, nessun valore, né TRUE/FALSE né valore precedente. Rileggere FindDistance() dopo la modifica.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteStealthCompatibility`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteClientApiCompatibility`.
 
 #### 2. GetFindDistance
 

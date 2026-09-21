@@ -33,13 +33,13 @@ Integer：視窗存在且自己的同意已設定或原本已設定時為 1 = TR
 
 以下說明 C# 呼叫路徑，之後提供可執行的 Basic 範例。腳本不會重新實作網路協定。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 註冊依參數數量選擇形式，NumberConversions 轉換數字。兩參數 TradeCheck 驗證 1/2 側別後映射到 bridge 的 0/1。舊形式 serial 由 ToHex 格式化。
 
 Integer：視窗存在且自己的同意已設定或原本已設定時為 1 = TRUE；否則 0 = FALSE。不證明伺服器已完成交易。重複呼叫不會取消同意。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. ConfirmTrade
 

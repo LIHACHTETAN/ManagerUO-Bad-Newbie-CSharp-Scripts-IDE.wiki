@@ -31,13 +31,13 @@ String: name from the trade-opening packet; empty if no window/name. Does not re
 
 The C# call path is explained below, followed by executable Basic helpers. The scripts do not reimplement the network protocol.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Registration selects by argument count and NumberConversions converts numbers. The two-argument TradeCheck validates sides 1/2 and maps them to bridge indices 0/1. Legacy serials pass through ToHex.
 
 String: name from the trade-opening packet; empty if no window/name. Does not request a fresh name.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteStealthCompatibility`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeOpponentName
 

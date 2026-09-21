@@ -164,7 +164,7 @@ END SUB
 <details>
 <summary>Реализация и проверка контракта </summary>
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
 - `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_18`
 - `InjectionScript.Runtime.InjectionApiUO.UseType`
 

@@ -60,13 +60,13 @@ Integer — serial/ID, не type и не Boolean. 0 означает отсут�
 
 Исходник проекта: `src/ClassicUO.Client/Game/Managers/TargetManager.cs`; функция `SetStatic`.
 
-#### 4. ExecuteStealthCompatibility
+#### 4. ExecuteClientApiCompatibility
 
 Команда читает bridge; LastTargetX/LastTargetY используют ITargetSnapshotBridge. Старый сторонний bridge без интерфейса сохраняет чтение GetX/GetY. Invoke выполняет чтение на игровом потоке с отменой.
 
 Integer — serial/ID, не type и не Boolean. 0 означает отсутствие цели-объекта; земля и статика тоже имеют serial 0, хотя координаты могут быть сохранены. Все 32 бита сохраняются. Для проверки ненулевого ID используйте <> 0, не > 0 или = TRUE.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 5. Invoke
 

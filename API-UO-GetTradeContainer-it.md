@@ -32,13 +32,13 @@ Integer: 32 bit del serial del contenitore; 0 senza finestra o con Num errato. N
 
 Seguono percorso C# ed esempi Basic eseguibili. Gli script non reimplementano il protocollo di rete.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La registrazione seleziona per numero di argomenti; NumberConversions converte i numeri. TradeCheck con due argomenti valida 1/2 e li mappa su 0/1 del bridge. ToHex formatta i serial legacy.
 
 Integer: 32 bit del serial del contenitore; 0 senza finestra o con Num errato. Non graphic/type. Bit alto conservato: verificare <> 0, non > 0 o = TRUE.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteStealthCompatibility`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeContainer
 

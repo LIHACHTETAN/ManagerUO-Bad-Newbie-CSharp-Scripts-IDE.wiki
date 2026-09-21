@@ -35,18 +35,18 @@
 Возвращает путь в файловой системе к каталогу данных приложения для шарда.
 
 <a id="api-uo-stealthpath"></a>
-### [UO.StealthPath](API-UO-StealthPath)
+### [UO.ClientPath](API-UO-ClientPath)
 
 [Profiles & Configuration](UO-Topic-profiles-configuration)
 
-Совместимое имя для пути установки текущего клиента ClassicUO (bridge.ClientPath). Внешний процесс Stealth для этого не используется.
+Совместимое имя для пути установки текущего клиента ClassicUO (bridge.ClientPath). Путь читается из текущего клиента.
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.StealthProfilePath](API-UO-StealthProfilePath)
+### [UO.ClientProfilePath](API-UO-ClientProfilePath)
 
 [Profiles & Configuration](UO-Topic-profiles-configuration)
 
-Совместимое имя для каталога текущего профиля ClassicUO (bridge.CurrentProfilePath). Это не папка чужой установки Stealth.
+Совместимое имя для каталога текущего профиля ClassicUO (bridge.CurrentProfilePath). Путь относится к активному профилю ClassicUO.
 
 <a id="api-uo-track"></a>
 ### [UO.Track](API-UO-Track)

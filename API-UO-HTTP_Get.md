@@ -103,7 +103,7 @@ END SUB
 <details>
 <summary>Реализация и проверка контракта </summary>
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
 
 Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
 
@@ -134,7 +134,7 @@ END SUB
                     else
                         throw new NativeSubrutineException("UO.HTTP_Get: LStream object must be MemoryStream() or File(path).");
 
-                    // Stealth writes the raw payload to LStream instead of its internal
+                    // This overload writes the raw payload to LStream instead of its internal
                     // string buffer when a stream is supplied.
                     state.HttpBody = string.Empty;
                     return InjectionValue.Unit;

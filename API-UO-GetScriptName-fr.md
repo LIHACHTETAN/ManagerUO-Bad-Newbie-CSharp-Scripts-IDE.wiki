@@ -33,13 +33,13 @@ String : nom affiché, ou "" si l’indice manque. Une exécution existante peut
 
 Voici les véritables méthodes du client. Les exemples Basic contiennent des auxiliaires complets ; les noms internes C# ne sont pas des commandes de script supplémentaires.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Le runtime appelle la commande UO enregistrée et enveloppe le résultat du pont en Integer, String ou Array.
 
 String : nom affiché, ou "" si l’indice manque. Une exécution existante peut aussi avoir un nom explicitement vide.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptName
 

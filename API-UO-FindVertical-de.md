@@ -28,19 +28,19 @@ Ohne Argument: Integer, aktuelle Grenze (Differenz in Welt-Z-Einheiten), keine O
 - Im aktuellen Skript-Runtime gespeichert und von dessen Prozeduren geteilt; unabhängige Runtimes besitzen eigene Werte. Lesen/Schreiben sucht nicht, löscht FindItem/FindCount/GetFoundItems nicht, sendet keine Pakete, bewegt niemanden und lädt keine entfernten Objekte.
 - FindTypeEx und FindTypesArrayEx nutzen die Grenzen am Boden, nicht im Behälter. Typ, Farbe, Ignore und geladene Objekte begrenzen weiterhin die Suche. FindAtCoord ignoriert beide Werte. Explizite distance/maxZ erweiterter Befehle können sie überschreiben; -1 dort nutzt den Standard, während -1 als Einstellung zu 0 wird. FindList filtert Z auch bei Behältern; die Behälterausnahme gilt dafür nicht.
 - Vor einer temporären Suche speichern und in Finally wiederherstellen; kein automatisches Zurücksetzen. Finally gilt bei normalem Ende und abfangbaren Skriptfehlern. Notabbruch ist kein Aufräumverfahren.
-- Referenz: [Stealth FindVertical](https://stealth.od.ua/api/FindVertical/). Dieser Client behält eigene Standardwerte/Grenzen: FindDistance 18 / 0..255; FindVertical 2 / 0..120. Basic-Syntax und erweiterte Filter beschreiben dieses Projekt.
+- Dieser Client behält eigene Standardwerte/Grenzen: FindDistance 18 / 0..255; FindVertical 2 / 0..120. Basic-Syntax und erweiterte Filter beschreiben dieses Projekt.
 
 ### Interne Funktionen: vom Aufruf zum Ergebnis
 
 Tatsächliche interne Schritte. CountGroundInRange ist eine vollständig definierte Benutzerfunktion, kein versteckter eingebauter Befehl.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Ohne Argument wird gelesen; mit einem Argument wird value konvertiert und geschrieben. Metadaten unterscheiden Integer und Unit.
 
 Ohne Argument: Integer, aktuelle Grenze (Differenz in Welt-Z-Einheiten), keine Objekt-ID, Anzahl oder Boolean. 0 bedeutet eine Grenze von null, keinen Fehler. Mit value: Unit, kein Rückgabewert; weder TRUE/FALSE noch vorheriger Wert. Mit FindVertical() anschließend den gespeicherten Wert lesen.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteStealthCompatibility`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `ExecuteClientApiCompatibility`.
 
 #### 2. GetFindVertical
 

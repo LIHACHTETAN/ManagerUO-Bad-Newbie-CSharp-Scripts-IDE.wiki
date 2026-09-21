@@ -32,7 +32,7 @@ Creates a persistent client-side overlay entry used by the actual ClassicUO `Wor
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
-Печатает в клиентский журнал строку "Alarm" либо переданный текст, если такая форма зарегистрирована. Эта реализация не включает красное мигание иконки внешнего Stealth.
+Печатает слово Alarm в локальный системный журнал ClassicUO. Используйте как заметку о наступившем условии в скрипте.
 
 <a id="api-uo-alwaysrun"></a>
 ### [UO.AlwaysRun](API-UO-AlwaysRun)
@@ -1218,7 +1218,7 @@ Controls automatic diagnostic output to the Info Window. When silent mode is dis
 Возвращает количество шагов, которые сделал персонаж в скрытном (Stealth) режиме.
 
 <a id="api-uo-stealthinfo"></a>
-### [UO.StealthInfo](API-UO-StealthInfo)
+### [UO.ClientInfo](API-UO-ClientInfo)
 
 [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
 

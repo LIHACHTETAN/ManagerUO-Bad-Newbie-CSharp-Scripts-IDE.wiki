@@ -43,13 +43,13 @@ Integer — 32 бита serial, не type и не логический резу�
 
 Исходник проекта: `src/ClassicUO.Client/Network/PacketHandlers.cs`; функция `CharacterStatus`.
 
-#### 2. ExecuteStealthCompatibility
+#### 2. ExecuteClientApiCompatibility
 
-ExecuteStealthCompatibility возвращает serial bridge в Integer. LastStatusX/LastStatusY используют IStatusSnapshotBridge для сохранённых координат; старый сторонний bridge без этого интерфейса сохраняет прежнее чтение GetX/GetY.
+ExecuteClientApiCompatibility возвращает serial bridge в Integer. LastStatusX/LastStatusY используют IStatusSnapshotBridge для сохранённых координат; старый сторонний bridge без этого интерфейса сохраняет прежнее чтение GetX/GetY.
 
 Integer — 32 бита serial, не type и не логический результат. 0: ещё нет принятого статуса либо мир очищен. Старший бит сохраняется; отрицательное число тоже может представлять serial. Проверяйте <> 0, а не > 0 и не = TRUE.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 3. Invoke
 

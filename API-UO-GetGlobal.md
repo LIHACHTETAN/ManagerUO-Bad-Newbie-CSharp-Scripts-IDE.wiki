@@ -27,7 +27,7 @@ UO.GetGlobal(GlobalRegion:Any, VarName:Any) -> Any
 
 ## Допустимые значения
 
-`GlobalRegion` — Global scope selector: 0/'stealth' for runtime-wide globals, 1/'char' for current-character globals.
+`GlobalRegion` — Global scope selector: 0 for runtime-wide globals, 1 for current-character globals.
 - `VarName` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 - `name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
 
@@ -100,7 +100,7 @@ END SUB
 <details>
 <summary>Реализация и проверка контракта </summary>
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterStealthCompatibility>b__0`
+- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
 - `InjectionScript.Runtime.State.Globals.GetGlobal`
 
 Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.

@@ -32,13 +32,13 @@ Integer: 컨테이너 serial의 32비트이며 창이 없거나 Num이 잘못되
 
 아래에서 C# 호출 경로를 설명한 뒤 실행 가능한 Basic 예제를 제공합니다. 스크립트가 네트워크 프로토콜을 다시 구현하지는 않습니다.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 등록은 인수 수로 형식을 선택하고 NumberConversions는 숫자를 변환합니다. 인수 2개 TradeCheck는 측 1/2를 검사하여 bridge의 0/1로 매핑합니다. 기존 serial은 ToHex로 형식화합니다.
 
 Integer: 컨테이너 serial의 32비트이며 창이 없거나 Num이 잘못되면 0입니다. graphic/type이 아닙니다. 최상위 비트를 유지하므로 > 0이나 = TRUE 대신 <> 0을 사용합니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteStealthCompatibility`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `ExecuteClientApiCompatibility`.
 
 #### 2. GetTradeContainer
 

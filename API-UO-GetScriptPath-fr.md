@@ -33,13 +33,13 @@ String : chemin source enregistré, ou "" si l’indice manque. Un lancement de 
 
 Voici les véritables méthodes du client. Les exemples Basic contiennent des auxiliaires complets ; les noms internes C# ne sont pas des commandes de script supplémentaires.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Le runtime appelle la commande UO enregistrée et enveloppe le résultat du pont en Integer, String ou Array.
 
 String : chemin source enregistré, ou "" si l’indice manque. Un lancement de fichier possède normalement un chemin complet ; une commande ou un texte en mémoire peut ne pas avoir de fichier ordinaire.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. GetScriptPath
 

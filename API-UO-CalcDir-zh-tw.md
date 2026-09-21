@@ -34,13 +34,13 @@ Integer 方向碼：0=北、1=東北、2=東、3=東南、4=南、5=西南、6=�
 
 第三個範例用一般指令碼函式重建演算法；不表示引擎內部呼叫此範例函式。
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 轉接器按 Xfrom,Yfrom,Xto,Yto 順序將位置 0..3 讀為整數，再呼叫純計算函式。
 
 Integer 方向碼：0=北、1=東北、2=東、3=東南、4=南、5=西南、6=西、7=西北。相同點傳回 100。不是 Boolean：0 是北而非失敗，1 是東北而非成功。不可將 100 當成移動方向。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteStealthCompatibility`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `ExecuteClientApiCompatibility`.
 
 #### 2. CalculateDirection
 

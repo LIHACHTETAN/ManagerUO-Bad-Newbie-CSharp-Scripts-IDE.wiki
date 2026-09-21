@@ -34,13 +34,13 @@ Distance Integer non négative pour des coordonnées valides. 0 signifie mêmes 
 
 Le troisième exemple reconstruit l’algorithme avec une fonction du script, sans prétendre être une fonction interne appelée par le moteur.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 L’adaptateur lit les positions 0..3 comme entiers Xfrom,Yfrom,Xto,Yto puis appelle le calcul.
 
 Distance Integer non négative pour des coordonnées valides. 0 signifie mêmes XY, 1 une case. Ce nombre n’est pas un indicateur de réussite. La comparaison séparée distance<=2 produit 1/True ou 0/False.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. GetDistance
 

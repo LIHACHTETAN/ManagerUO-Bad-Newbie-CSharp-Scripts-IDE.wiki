@@ -3362,15 +3362,15 @@
       "section": "Profiles",
       "page": "API-UO-ReqProfile"
     },
-    "UO.StealthProfilePath": {
+    "UO.ClientProfilePath": {
       "topic": "Profiles & Configuration",
       "section": "Profiles",
-      "page": "API-UO-StealthProfilePath"
+      "page": "API-UO-ClientProfilePath"
     },
-    "UO.StealthPath": {
+    "UO.ClientPath": {
       "topic": "Profiles & Configuration",
       "section": "Profiles",
-      "page": "API-UO-StealthPath"
+      "page": "API-UO-ClientPath"
     },
     "UO.SetMulPath": {
       "topic": "Profiles & Configuration",
@@ -3737,10 +3737,10 @@
       "section": "Inspection",
       "page": "API-UO-Version"
     },
-    "UO.StealthInfo": {
+    "UO.ClientInfo": {
       "topic": "Diagnostics & Introspection",
       "section": "Inspection",
-      "page": "API-UO-StealthInfo"
+      "page": "API-UO-ClientInfo"
     },
     "UO.ActivateHandle": {
       "topic": "Client UI",
@@ -3781,6 +3781,11 @@
       "topic": "Files / JSON / Data",
       "section": "Random Values",
       "page": "API-UO-Random"
+    },
+    "UO.Follow": {
+      "topic": "Movement",
+      "section": "Movement",
+      "page": "API-UO-Follow"
     }
   },
   "structure": [
@@ -5045,7 +5050,7 @@
               "children": []
             },
             {
-              "label": "StealthPath",
+              "label": "ClientPath",
               "children": []
             },
             {
@@ -7593,7 +7598,8 @@
       ],
       "page": "UO-Topic-movement",
       "commands": [
-        "uo.move"
+        "uo.move",
+        "uo.follow"
       ]
     },
     {
@@ -7734,7 +7740,7 @@
       "path": [
         "UO API by Topic",
         "Movement",
-        "StealthPath"
+        "ClientPath"
       ],
       "page": "UO-Topic-movement",
       "commands": [
@@ -11433,9 +11439,9 @@
     "API-UO-StartScript-uk",
     "API-UO-StartScript-zh-tw",
     "API-UO-StealthCnt",
-    "API-UO-StealthInfo",
-    "API-UO-StealthPath",
-    "API-UO-StealthProfilePath",
+    "API-UO-ClientInfo",
+    "API-UO-ClientPath",
+    "API-UO-ClientProfilePath",
     "API-UO-Step",
     "API-UO-StepQ",
     "API-UO-StopAllScripts",

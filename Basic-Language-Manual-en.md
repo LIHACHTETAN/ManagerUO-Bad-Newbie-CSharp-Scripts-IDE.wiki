@@ -27,6 +27,7 @@ Reference for the Basic language of this script engine. This section is being ex
 - [Do / Loop / While / Until / Repeat](API-Basic-Do-en)
 - [Continue For / Do / While](API-Basic-Continue-en)
 - [Sub / Call / Exit Sub / End Sub](API-Basic-Sub-en)
+- [Safe Call](API-Basic-SafeCall-en)
 - [Function / Return / Exit Function / End Function](API-Basic-Function-en)
 - [Option Explicit](API-Basic-OptionExplicit-en)
 - [Include](API-Basic-Include-en)

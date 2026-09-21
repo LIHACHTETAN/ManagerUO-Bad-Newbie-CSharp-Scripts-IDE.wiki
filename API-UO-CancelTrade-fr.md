@@ -33,13 +33,13 @@ Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), util
 
 Le chemin C# est expliqué ci-dessous, suivi d’exemples Basic exécutables. Les scripts ne réimplémentent pas le protocole réseau.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 La signature est choisie selon le nombre d’arguments ; NumberConversions convertit les nombres. TradeCheck à deux arguments valide 1/2 puis les transforme en 0/1 pour le bridge. ToHex formate les serials historiques.
 
 Integer : 1 = TRUE si la fenêtre a été trouvée, fermée et son annulation envoyée ; 0 = FALSE si absente. N’attend pas de réponse serveur. Une nouvelle fermeture n’envoie pas un second paquet.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteStealthCompatibility`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `ExecuteClientApiCompatibility`.
 
 #### 2. CancelTrade
 

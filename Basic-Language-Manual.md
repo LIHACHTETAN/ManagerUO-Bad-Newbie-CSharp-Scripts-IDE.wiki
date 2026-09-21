@@ -82,7 +82,7 @@
 Темы: `SUB`, `CALL`, `Parameters`, `BYVAL`, `BYREF`, `OPTIONAL`, `PARAMARRAY`.
 
 
-[Sub](API-Basic-Sub) · [Parameters](API-Basic-Parameters) · [ByVal](API-Basic-ByVal) · [ByRef](API-Basic-ByRef) · [Optional](API-Basic-Optional) · [ParamArray](API-Basic-ParamArray) · [NamedArguments](API-Basic-NamedArguments)
+[Sub](API-Basic-Sub) · [Safe Call](API-Basic-SafeCall) · [Parameters](API-Basic-Parameters) · [ByVal](API-Basic-ByVal) · [ByRef](API-Basic-ByRef) · [Optional](API-Basic-Optional) · [ParamArray](API-Basic-ParamArray) · [NamedArguments](API-Basic-NamedArguments)
 
 <a id="functions"></a>
 ## Functions

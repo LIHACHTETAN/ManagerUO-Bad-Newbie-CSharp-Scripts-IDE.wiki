@@ -5395,24 +5395,24 @@ UO.StealthCnt() -> Integer
 ```
 
 
-### [UO.StealthInfo](API-UO-StealthInfo)
+### [UO.ClientInfo](API-UO-ClientInfo)
 
 ```text
-UO.StealthInfo() -> Any
+UO.ClientInfo() -> Array
 ```
 
 
-### [UO.StealthPath](API-UO-StealthPath)
+### [UO.ClientPath](API-UO-ClientPath)
 
 ```text
-UO.StealthPath() -> Any
+UO.ClientPath() -> String
 ```
 
 
-### [UO.StealthProfilePath](API-UO-StealthProfilePath)
+### [UO.ClientProfilePath](API-UO-ClientProfilePath)
 
 ```text
-UO.StealthProfilePath() -> Any
+UO.ClientProfilePath() -> String
 ```
 
 
@@ -6178,4 +6178,13 @@ UO.Y() -> Integer
 
 ```text
 UO.Z() -> Integer
+```
+
+### [UO.Follow](API-UO-Follow)
+
+```text
+UO.Follow() -> Integer
+UO.Follow(target:Any) -> Integer
+UO.Follow(target:Any, distance:Any) -> Integer
+UO.Follow(target:Any, distance:Any, running:Any) -> Integer
 ```

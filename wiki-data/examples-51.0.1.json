@@ -20214,58 +20214,58 @@
     "code": "FUNCTION ReadResult()\n    VAR result = UO.StealthCnt()\n    RETURN result\nEND FUNCTION\nVAR answer = ReadResult()\nUO.Print(CStr(answer))"
   },
   {
-    "page": "API-UO-StealthInfo",
-    "symbol": "UO.StealthInfo",
+    "page": "API-UO-ClientInfo",
+    "symbol": "UO.ClientInfo",
     "title": "Прямой вызов",
-    "code": "VAR result = UO.StealthInfo()\nUO.Print(CStr(result))"
+    "code": "VAR result = UO.ClientInfo()\nUO.Print(CStr(result))"
   },
   {
-    "page": "API-UO-StealthInfo",
-    "symbol": "UO.StealthInfo",
+    "page": "API-UO-ClientInfo",
+    "symbol": "UO.ClientInfo",
     "title": "Явные аргументы и сохранение результата",
-    "code": "VAR result = UO.StealthInfo()\nUO.Print(CStr(result))"
+    "code": "VAR result = UO.ClientInfo()\nUO.Print(CStr(result))"
   },
   {
-    "page": "API-UO-StealthInfo",
-    "symbol": "UO.StealthInfo",
+    "page": "API-UO-ClientInfo",
+    "symbol": "UO.ClientInfo",
     "title": "Получение результата внутри процедуры",
-    "code": "SUB ReadResult()\n    VAR result = UO.StealthInfo()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
+    "code": "SUB ReadResult()\n    VAR result = UO.ClientInfo()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
   },
   {
-    "page": "API-UO-StealthPath",
-    "symbol": "UO.StealthPath",
+    "page": "API-UO-ClientPath",
+    "symbol": "UO.ClientPath",
     "title": "Прямой вызов",
-    "code": "VAR result = UO.StealthPath()\nUO.Print(CStr(result))"
+    "code": "VAR result = UO.ClientPath()\nUO.Print(CStr(result))"
   },
   {
-    "page": "API-UO-StealthPath",
-    "symbol": "UO.StealthPath",
+    "page": "API-UO-ClientPath",
+    "symbol": "UO.ClientPath",
     "title": "Явные аргументы и сохранение результата",
-    "code": "VAR result = UO.StealthPath()\nUO.Print(CStr(result))"
+    "code": "VAR result = UO.ClientPath()\nUO.Print(CStr(result))"
   },
   {
-    "page": "API-UO-StealthPath",
-    "symbol": "UO.StealthPath",
+    "page": "API-UO-ClientPath",
+    "symbol": "UO.ClientPath",
     "title": "Получение результата внутри процедуры",
-    "code": "SUB ReadResult()\n    VAR result = UO.StealthPath()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
+    "code": "SUB ReadResult()\n    VAR result = UO.ClientPath()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
   },
   {
-    "page": "API-UO-StealthProfilePath",
-    "symbol": "UO.StealthProfilePath",
+    "page": "API-UO-ClientProfilePath",
+    "symbol": "UO.ClientProfilePath",
     "title": "Прямой вызов",
-    "code": "VAR result = UO.StealthProfilePath()\nUO.Print(CStr(result))"
+    "code": "VAR result = UO.ClientProfilePath()\nUO.Print(CStr(result))"
   },
   {
-    "page": "API-UO-StealthProfilePath",
-    "symbol": "UO.StealthProfilePath",
+    "page": "API-UO-ClientProfilePath",
+    "symbol": "UO.ClientProfilePath",
     "title": "Явные аргументы и сохранение результата",
-    "code": "VAR result = UO.StealthProfilePath()\nUO.Print(CStr(result))"
+    "code": "VAR result = UO.ClientProfilePath()\nUO.Print(CStr(result))"
   },
   {
-    "page": "API-UO-StealthProfilePath",
-    "symbol": "UO.StealthProfilePath",
+    "page": "API-UO-ClientProfilePath",
+    "symbol": "UO.ClientProfilePath",
     "title": "Получение результата внутри процедуры",
-    "code": "SUB ReadResult()\n    VAR result = UO.StealthProfilePath()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
+    "code": "SUB ReadResult()\n    VAR result = UO.ClientProfilePath()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
   },
   {
     "page": "API-UO-Step",

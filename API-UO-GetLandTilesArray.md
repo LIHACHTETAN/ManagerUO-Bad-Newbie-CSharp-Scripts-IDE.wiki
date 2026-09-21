@@ -39,13 +39,13 @@ Array записей [graphic, X, Y, Z]; все поля Integer. graphic — ty
 
 Реальные C#-этапы. Это пояснение реализации; вызываемые процедуры примеров полностью определены ниже.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Принимает шесть аргументов. Обычная форма передаёт один type; Ex преобразует Array или скаляр в список type.
 
 Вызывает FindPortableTiles с флагом land/static; возвращает Array записей напрямую.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteStealthCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. FindPortableTiles
 

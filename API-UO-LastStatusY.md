@@ -45,7 +45,7 @@ Integer — сохранённая координата Y, не пиксель �
 
 #### 2. LastStatusY
 
-ExecuteStealthCompatibility возвращает serial bridge в Integer. LastStatusX/LastStatusY используют IStatusSnapshotBridge для сохранённых координат; старый сторонний bridge без этого интерфейса сохраняет прежнее чтение GetX/GetY.
+ExecuteClientApiCompatibility возвращает serial bridge в Integer. LastStatusX/LastStatusY используют IStatusSnapshotBridge для сохранённых координат; старый сторонний bridge без этого интерфейса сохраняет прежнее чтение GetX/GetY.
 
 Integer — сохранённая координата Y, не пиксель окна статуса и не Boolean. До первого статуса или после очистки мира — 0; сама координата 0 тоже допустима. Проверяйте UO.LastStatus() для отличия отсутствия записи.
 

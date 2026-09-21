@@ -9,6 +9,7 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
+| Follow | [UO.Follow](API-UO-Follow) — фоновое следование, дистанция и остановка. |
 | Move | [UO.Move](API-UO-Move) |
 | MoveXY | [UO.MoveXY](API-UO-MoveXY) |
 | MoveXYZ | [UO.MoveXYZ](API-UO-MoveXYZ) |
@@ -22,7 +23,7 @@
 | Pathfinding | [UO.GetPathArray](API-UO-GetPathArray) · [UO.GetPathArray3D](API-UO-GetPathArray3D) · [UO.NewMoveXY](API-UO-NewMoveXY) |
 | GetPathArray | [UO.GetPathArray](API-UO-GetPathArray) |
 | GetPathArray3D | [UO.GetPathArray3D](API-UO-GetPathArray3D) |
-| StealthPath | [UO.StealthPath](API-UO-StealthPath) — путь к папке клиента, не игровой маршрут; см. Profiles & Configuration. |
+| ClientPath | [UO.ClientPath](API-UO-ClientPath) — путь к папке клиента, не игровой маршрут; см. Profiles & Configuration. |
 | Doors | [UO.OpenDoor](API-UO-OpenDoor) · [UO.LastStepQUsedDoor](API-UO-LastStepQUsedDoor) · [UO.moveOpenDoor](API-UO-moveOpenDoor) |
 | Obstacles | [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable) · [UO.SetBadLocation](API-UO-SetBadLocation) · [UO.moveThroughNPC](API-UO-moveThroughNPC) · [UO.moveThroughCorner](API-UO-moveThroughCorner) |
 | Movement Settings | [UO.moveCheckStamina](API-UO-moveCheckStamina) · [UO.moveExitOnDisconnect](API-UO-moveExitOnDisconnect) · [UO.moveHeuristicMult](API-UO-moveHeuristicMult) · [UO.moveTurnCost](API-UO-moveTurnCost) · [UO.moveBetweenTwoCorners](API-UO-moveBetweenTwoCorners) |

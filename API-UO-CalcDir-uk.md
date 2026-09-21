@@ -34,13 +34,13 @@ Integer — код: 0=північ, 1=північний схід, 2=схід, 3
 
 Третій приклад відтворює алгоритм скриптовою функцією; це навчальна реалізація, а не реальна внутрішня назва команди.
 
-#### 1. ExecuteStealthCompatibility
+#### 1. ExecuteClientApiCompatibility
 
 Адаптер читає аргументи 0..3 як цілі Xfrom,Yfrom,Xto,Yto та передає їх обчислювальній функції.
 
 Integer — код: 0=північ, 1=північний схід, 2=схід, 3=південний схід, 4=південь, 5=південний захід, 6=захід, 7=північний захід. Однакові точки дають 100. Це не Boolean: 0 є північчю, не невдачею, а 1 є напрямком, не успіхом. Не передавайте 100 команді кроку.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteStealthCompatibility`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `ExecuteClientApiCompatibility`.
 
 #### 2. CalculateDirection
 
