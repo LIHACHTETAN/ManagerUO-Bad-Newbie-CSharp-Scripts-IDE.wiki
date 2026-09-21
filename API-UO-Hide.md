@@ -44,29 +44,45 @@ Unit — возвращаемого значения нет. Результат 
 
 Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Hide`.
 
-#### 2. ClientHide / RequestInteractiveHideTarget
+#### 2. ClientHide
 
 На игровом потоке проверяет существование объекта и запрет self.
 
 Устанавливает IsLocallyHiddenByScript; объект остаётся в World.Items/World.Mobiles.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClientHide / RequestInteractiveHideTarget`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClientHide`.
 
-#### 3. Contains / AddToRenderLists
+#### 3. RequestInteractiveHideTarget
 
-Окно контейнера читает флаг текущего объекта при рисовании и попадании мыши.
+Создаёт локальный прицел с обработчиком выбора.
 
-При скрытии прекращает рисование, выбор, double-click и захват; мировое отсечение AllowedToDraw не используется как фильтр контейнера.
+После выбора проверяет объект и устанавливает тот же флаг; сам вызов не блокирует скрипт.
 
-Исходник проекта: `src/ClassicUO.Client/Game/UI/Controls/ItemGump.cs`; функция `Contains / AddToRenderLists`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `RequestInteractiveHideTarget`.
 
-#### 4. GridLootItem
+#### 4. Contains
 
-Сетка добычи проверяет тот же флаг и существование предмета.
+Окно контейнера читает флаг текущего объекта при проверке попадания мыши.
 
-Скрытый или удалённый объект не рисуется и не принимает клики.
+Скрытый предмет не выбирается. Отдельные обработчики также отклоняют поздний double-click и захват.
 
-Исходник проекта: `src/ClassicUO.Client/Game/UI/Gumps/GridLootGump.cs`; функция `GridLootItem`.
+Исходник проекта: `src/ClassicUO.Client/Game/UI/Controls/ItemGump.cs`; функция `Contains`.
+
+#### 5. AddToRenderLists
+
+Перед созданием команд рисования проверяет локальное скрытие.
+
+При скрытии возвращает false; мировое отсечение AllowedToDraw не используется как фильтр контейнера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/UI/Controls/ItemGump.cs`; функция `AddToRenderLists`.
+
+#### 6. Contains
+
+Элемент сетки добычи проверяет тот же флаг и существование предмета.
+
+Скрытый или удалённый объект не принимает клики; AddToRenderLists использует ту же проверку для отрисовки.
+
+Исходник проекта: `src/ClassicUO.Client/Game/UI/Gumps/GridLootGump.cs`; функция `Contains`.
 
 Окна не сохраняют отдельный устаревающий список скрытых serial. Флаг читается из объекта при каждом обращении.
 

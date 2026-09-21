@@ -41,13 +41,13 @@ Integer 1 (true) — режим следования принят клиенто
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-#### 1. UO.Follow
+#### 1. InjectionApiUO
 
-Разрешает target в serial; выбирает distance=1 и running=true при отсутствии аргументов.
+Конструктор регистрирует четыре формы UO.Follow. Обработчик разрешает target в serial; выбирает distance=1 и running=true при отсутствии аргументов.
 
 Через IApiFollowBridge передаёт запрос клиенту и возвращает Integer 1/0.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UO.Follow`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InjectionApiUO`.
 
 #### 2. Follow
 
@@ -57,13 +57,29 @@ Integer 1 (true) — режим следования принят клиенто
 
 Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Follow`.
 
-#### 3. Start / Update / Stop
+#### 3. Start
 
-Хранит цель, карту, владельца и номер принадлежащего ему маршрута. Update проверяет потерю цели и дистанцию.
+Проверяет цель и дистанцию, запоминает карту, игрока и владельца.
 
-Запускает incremental WalkTo; остановка старого владельца не отменяет новый чужой маршрут.
+Заменяет прежний режим только после успешной проверки.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `Start / Update / Stop`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `Start`.
+
+#### 4. Update
+
+Проверяет отмену, потерю цели, карту и дистанцию. При необходимости запускает incremental WalkTo с ограничением частоты.
+
+Возле цели останавливает путь и ждёт её следующего перемещения, сохраняя режим.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `Update`.
+
+#### 5. Stop
+
+Вызывает StopOwnedPath и очищает цель/владельца.
+
+Номер маршрута защищает новый чужой путь от отмены старым владельцем.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `Stop`.
 
 Новые потоки или циклы ожидания на каждый Follow не создаются. Контроллер обновляется вместе с менеджером скриптов, независимо от открытого окна IDE.
 

@@ -35,39 +35,39 @@ Integer 1 после передачи команды bridge. Историчес�
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-#### 1. Hide
+#### 1. ExecuteClientApiCompatibility
 
-Без аргумента вызывает RequestInteractiveHideTarget; с serial вызывает ClientHide.
+Ветка clienthide преобразует ObjID и вызывает bridge.ClientHide.
 
-Возвращает Unit. Команда не вызывает навык Hiding.
+После передачи запроса возвращает Integer 1 независимо от отказа bridge; это не подтверждение скрытия.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Hide`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
-#### 2. ClientHide / RequestInteractiveHideTarget
+#### 2. ClientHide
 
-На игровом потоке проверяет существование объекта и запрет self.
+Проверяет загруженный объект и запрещает скрывать собственного персонажа.
 
-Устанавливает IsLocallyHiddenByScript; объект остаётся в World.Items/World.Mobiles.
+Для подходящего объекта устанавливает локальный флаг; данные предмета остаются в мире клиента.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClientHide / RequestInteractiveHideTarget`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClientHide`.
 
-#### 3. Contains / AddToRenderLists
+#### 3. Contains
 
-Окно контейнера читает флаг текущего объекта при рисовании и попадании мыши.
+Проверяет флаг при выборе предмета мышью.
 
-При скрытии прекращает рисование, выбор, double-click и захват; мировое отсечение AllowedToDraw не используется как фильтр контейнера.
+Скрытый предмет не перехватывает клики внутри контейнера.
 
-Исходник проекта: `src/ClassicUO.Client/Game/UI/Controls/ItemGump.cs`; функция `Contains / AddToRenderLists`.
+Исходник проекта: `src/ClassicUO.Client/Game/UI/Controls/ItemGump.cs`; функция `Contains`.
 
-#### 4. GridLootItem
+#### 4. AddToRenderLists
 
-Сетка добычи проверяет тот же флаг и существование предмета.
+Читает флаг перед рисованием предмета.
 
-Скрытый или удалённый объект не рисуется и не принимает клики.
+Скрытый предмет не добавляется в команды рисования.
 
-Исходник проекта: `src/ClassicUO.Client/Game/UI/Gumps/GridLootGump.cs`; функция `GridLootItem`.
+Исходник проекта: `src/ClassicUO.Client/Game/UI/Controls/ItemGump.cs`; функция `AddToRenderLists`.
 
-Окна не сохраняют отдельный устаревающий список скрытых serial. Флаг читается из объекта при каждом обращении.
+Наблюдаемое действие совпадает с Hide(serial), но контракт возвращаемого значения отличается: Hide возвращает Unit, ClientHide — Integer 1 после передачи запроса.
 
 
 ## Примеры
