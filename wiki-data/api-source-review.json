@@ -886,6 +886,36 @@
     },
     "uo.useskill": {
       "status": "reviewed-project-extension"
+    },
+    "uo.autobuy": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.autobuyex": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.autosell": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.buy": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.closeclientuiwindow": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.equipt": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.moveitems": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.sell": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.usefromground": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.usetype": {
+      "status": "reviewed-project-extension"
     }
   }
 }

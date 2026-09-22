@@ -1,6 +1,8 @@
 # UO.Attack
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands)
+**ClassicUO / Basic IDE**
+
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
 
 <!-- yoko-manual: 1 -->
 

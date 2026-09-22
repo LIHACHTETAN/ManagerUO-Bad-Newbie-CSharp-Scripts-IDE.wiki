@@ -5,7 +5,7 @@
 <!-- V51-API-NOTICE:START -->
 ## API Manual
 
-현재 참조 문서에는 1103개 기호와 호출 가능한 모든 1037개 명령 이름이 있으며, 각 명령에 여러 예제가 있습니다. 클라이언트는 외부 `API Manual` 폴더의 편집 가능한 파일을 읽습니다. 수정 후에는 Theia에서 매뉴얼을 다시 여세요. 공통 상세 페이지는 러시아어와 일부 영어로 작성되며, 명령 식별자는 번역되지 않습니다.
+현재 참조 문서에는 880개 기호와 호출 가능한 모든 812개 명령 이름이 있으며, 각 명령에 여러 예제가 있습니다. 클라이언트는 외부 `API Manual` 폴더의 편집 가능한 파일을 읽습니다. 수정 후에는 Theia에서 매뉴얼을 다시 여세요. 공통 상세 페이지는 러시아어와 일부 영어로 작성되며, 명령 식별자는 번역되지 않습니다.
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
 <!-- V51-API-NOTICE:END -->
@@ -52,8 +52,10 @@ API Inspector는 “이 명령의 정의와 사용법은 무엇인가”를 보�
 실제 반환값을 확인하는 예:
 
 ```vb
-VAR item = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
-UO.Print('Result: ' + CStr(item))
+SUB Main()
+    VAR item = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
+    UO.Print('Result: ' + CStr(item))
+END SUB
 ```
 
 또는 결과를 변수에 저장하고 다음 줄에 breakpoint를 둔 뒤 멈춘 상태에서 Variables/Watch로 확인합니다. Local, global, constant, frame 및 call stack의 런타임 정보는 debugger panels에서 확인합니다.

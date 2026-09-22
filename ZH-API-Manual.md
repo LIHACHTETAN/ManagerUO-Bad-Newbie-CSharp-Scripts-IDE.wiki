@@ -5,7 +5,7 @@
 <!-- V51-API-NOTICE:START -->
 ## API Manual
 
-目前的參考手冊包含 1103 個符號及全部 1037 個可呼叫的命令名稱，每個命令都有多個範例。客戶端從外部 `API Manual` 資料夾讀取可編輯的檔案；修改後請在 Theia 中重新開啟手冊。共用的詳細說明以俄文及部分英文撰寫，命令識別名稱不會隨介面語言改變。
+目前的參考手冊包含 880 個符號及全部 812 個可呼叫的命令名稱，每個命令都有多個範例。客戶端從外部 `API Manual` 資料夾讀取可編輯的檔案；修改後請在 Theia 中重新開啟手冊。共用的詳細說明以俄文及部分英文撰寫，命令識別名稱不會隨介面語言改變。
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
 <!-- V51-API-NOTICE:END -->
@@ -52,8 +52,10 @@ API Inspector 用來回答「這個命令的定義與用法是什麼」，會顯
 查看實際回傳值的方法：
 
 ```vb
-VAR item = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
-UO.Print('Result: ' + CStr(item))
+SUB Main()
+    VAR item = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
+    UO.Print('Result: ' + CStr(item))
+END SUB
 ```
 
 也可以把值存入變數，在呼叫後一行設 breakpoint，等除錯器停止後於 Variables 或 Watch 查看。Local、global、constant、frame 與 call stack 的執行期資訊屬於 debugger panels。

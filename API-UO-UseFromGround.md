@@ -2,117 +2,126 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
 
-Ищет объект указанного типа и цвета на земле, затем использует (double-click) его.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Ищет объект заданного graphic на земле/в мире и сразу вызывает его применение. Обычно используется для лежащих рядом предметов, например для открытия рюкзака. Важная особенность этого runtime: поиск основан на FindType и может найти также mobile с таким body; это не строго item-only выборка. Для предметов с явным радиусом и выбором ближайшего используйте UseType(..., ground, ...).
+
+## Точный синтаксис
 
 ```text
 UO.UseFromGround(type:Any) -> Integer
 UO.UseFromGround(type:Any, color:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `type` | Graphic/body/tile ID. Use a decimal or 0x-prefixed hexadecimal value; wildcard -1/0xFFFF is valid only for overloads whose behavior documents wildcard matching. |
-| `color` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
+- `type` — Обязательный graphic. Например 0x0E75 — рюкзак. Число или числовая hex-строка; отрицательное число/0xFFFF — любой graphic. Значения тела, например 0x0190 (мужчина) и 0x0191 (женщина), могут выбрать mobile; не подставляйте их вместо type предмета. Одновременно два типа этой формой не передаются.
+- `color` — Необязательный hue, по умолчанию -1 (любой). Отрицательное число/0xFFFF — любой, 0 — только hue 0. Других параметров нет: container, distance, nearest и maxZ в эту команду не добавляют.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer — serial первого найденного объекта, переданного UseObject, либо 0. Это не число объектов, не graphic и не TRUE/FALSE. Объект может быть найден, но сервер может запретить применение. Проверяйте id <> 0 и отдельно ожидаемый игровой эффект.
 
-`ObjType` — Decimal or 0x-prefixed graphic/body/tile ID; -1/0xFFFF is wildcard only where Behavior explicitly allows it.
-- `Color` — Decimal or 0x-prefixed hue; -1 is any/default only where Behavior explicitly allows it.
-- `type` — Decimal or 0x-prefixed graphic/body/tile ID; -1/0xFFFF is wildcard only where Behavior explicitly allows it.
+## Поведение
+
+- Использует текущие FindDistance и FindVertical, учитывает Ignore. Контейнер поиска фиксирован как ground, вложенное содержимое не обходится. Mobiles исключают self; по жизни/видимости/notoriety отдельного ограничения нет.
+- Обновляет FindItem/FindCount/GetFoundItems всеми совпадениями поиска, но применяет только первый результат. Ближайший не гарантирован; предметы мира проверяются раньше mobiles.
+- Не подбирает предмет в рюкзак, не перемещает персонажа, не ждёт ответа сервера или окончания target. При отсутствии совпадения печатает сообщение. Для поиска без действия используйте [UO.FindType](API-UO-FindType).
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. UseFromGround
+
+Передаёт type, color, ground=1, default range и recursive=false в bridge.FindType.
+
+Для ненулевого serial вызывает UseObject и возвращает этот serial.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UseFromGround`.
+
+#### 2. FindType
+
+Сбрасывает Find*, обходит предметы мира, затем mobiles с тем же фильтром.
+
+Регистрирует все совпадения и возвращает первый ID.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindType`.
+
+Следующие помощники временно меняют настройки поиска и восстанавливают их в Finally.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Открыть лежащий рюкзак стандартного типа
 
 ```vb
 SUB Main()
-    VAR result = UO.UseFromGround(0x0190, -1)
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    VAR result = UO.UseFromGround(0)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    VAR result = UO.UseFromGround(0x0EED)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 0x0EED # type
-    VAR arg2 = -1 # color
-    VAR result = UO.UseFromGround(arg1, arg2)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR arg1 = 0x0EED # type
-    VAR result = UO.UseFromGround(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    VAR bag = UO.UseFromGround(0x0E75)
+    IF bag <> 0 THEN
+        UO.AddObject("ground_bag", bag)
+    ELSE
+        UO.Print("No loaded ground backpack matches the search settings")
     END IF
 END SUB
 ```
 
-### Пример 6
+**Разбор параметров и выполнения:**
+
+- Только type; любой hue. Используются текущие FindDistance/FindVertical. bag — ID первого результата, а не обязательно ближайшего. Содержимое откроется только если сервер разрешит.
+
+### Пример 2. Применить рюкзак нужной окраски рядом на той же высоте
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 0x0EED # type
-    VAR result = UO.UseFromGround(arg1)
-    RETURN result
-END FUNCTION
-
 SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
+    VAR oldDistance = UO.FindDistance()
+    VAR oldZ = UO.FindVertical()
+    TRY
+        UO.FindDistance(2)
+        UO.FindVertical(0)
+        # 0x0044 — конкретный hue, а не количество и не расстояние.
+        VAR bag = UO.UseFromGround(0x0E75, 0x0044)
+        IF bag <> 0 THEN
+            UO.AddObject("colored_ground_bag", bag)
+        END IF
+    FINALLY
+        UO.FindDistance(oldDistance)
+        UO.FindVertical(oldZ)
+    END TRY
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.UseFromGround`
+- Поиск ограничен двумя клетками и одинаковой Z. Цвет 0x0044 дан для примера: замените на hue своей вещи. Настройки восстанавливаются даже при ошибке.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 3. Полная функция с явным радиусом поиска
 
-```csharp
-{
-                        int found = bridge.FindType(Arg(0), arguments.Length > 1 ? Arg(1) : -1, 1, -1, false);
-                        if (found != 0) bridge.UseObject(found);
-                        return new InjectionValue(found);
-                    }
+```vb
+FUNCTION OpenGroundBagWithin(radius)
+    VAR previous = UO.FindDistance()
+    TRY
+        UO.FindDistance(radius)
+        RETURN UO.UseFromGround(0x0E75, -1)
+    FINALLY
+        UO.FindDistance(previous)
+    END TRY
+END FUNCTION
+
+SUB Main()
+    VAR selected = OpenGroundBagWithin(2)
+    IF selected <> 0 THEN
+        # Убрать именно окно этого рюкзака после просмотра, не другой контейнер.
+        WAIT(3000)
+        UO.CloseClientUIWindow(3, selected)
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- radius задаёт FindDistance, а не третий аргумент UseFromGround. 3000 мс — время просмотра примера, не подтверждение открытия; тип окна 3 — контейнер. В Find* остаются результаты этого поиска.

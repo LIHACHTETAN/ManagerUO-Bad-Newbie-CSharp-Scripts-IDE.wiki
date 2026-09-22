@@ -5,7 +5,7 @@
 <!-- V51-API-NOTICE:START -->
 ## API Manual
 
-Die aktuelle Referenz enthält 1103 Symbole und alle 1037 aufrufbaren Befehlsnamen mit mehreren Beispielen pro Befehl. Der Client liest bearbeitbare Dateien aus dem externen Ordner `API Manual`; öffnen Sie das Handbuch in Theia erneut, um Änderungen zu laden. Die gemeinsamen Detailseiten sind auf Russisch und teilweise auf Englisch. Befehlsnamen werden nicht übersetzt.
+Die aktuelle Referenz enthält 880 Symbole und alle 812 aufrufbaren Befehlsnamen mit mehreren Beispielen pro Befehl. Der Client liest bearbeitbare Dateien aus dem externen Ordner `API Manual`; öffnen Sie das Handbuch in Theia erneut, um Änderungen zu laden. Die gemeinsamen Detailseiten sind auf Russisch und teilweise auf Englisch. Befehlsnamen werden nicht übersetzt.
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
 <!-- V51-API-NOTICE:END -->

@@ -8,16 +8,16 @@
     "registeredOverloads": 1298,
     "registeredValues": 191,
     "uniqueCommandAndValueCards": 880,
-    "cardsWithStructuralFindings": 340,
+    "cardsWithStructuralFindings": 330,
     "guideLocalePages": 520,
     "missingGuideLocalePages": 0,
     "objectMemberRegistrations": 34,
     "unmentionedObjectMembers": 0,
-    "pagesContainingGenericText": 269,
-    "genericParameterOrBehaviorText": 269,
-    "examplesAssignUnitResult": 37,
-    "missingReturnExplanation": 124,
-    "identicalExamples": 109
+    "pagesContainingGenericText": 261,
+    "genericParameterOrBehaviorText": 261,
+    "examplesAssignUnitResult": 35,
+    "missingReturnExplanation": 120,
+    "identicalExamples": 108
   },
   "cards": [
     {
@@ -1694,13 +1694,7 @@
         "ItemType",
         "Quantity"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.AutoBuyEx",
@@ -1714,13 +1708,7 @@
         "Price",
         "Quantity"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.AutoMenu",
@@ -1750,13 +1738,7 @@
         "ItemType",
         "Quantity"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.Backpack",
@@ -1912,14 +1894,7 @@
         "quantity",
         "type"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.CalcDir",
@@ -2623,13 +2598,7 @@
         "ID",
         "UIWindowType"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.CloseHandle",
@@ -3414,13 +3383,7 @@
         "layer",
         "type"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.EUO2ID",
@@ -7587,9 +7550,7 @@
         "Y",
         "Z"
       ],
-      "findings": {
-        "missingReturnExplanation": true
-      }
+      "findings": {}
     },
     {
       "name": "UO.MoveOff",
@@ -8820,14 +8781,7 @@
         "quantity",
         "type"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.SendGumpSelect",
@@ -10336,9 +10290,7 @@
         "color",
         "type"
       ],
-      "findings": {
-        "missingReturnExplanation": true
-      }
+      "findings": {}
     },
     {
       "name": "UO.UseItemOnMobile",
@@ -10528,19 +10480,7 @@
         "nearest",
         "type"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ],
-        "identicalExamples": [
-          [
-            2,
-            3
-          ]
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.UseVirtue",
@@ -15112,10 +15052,7 @@
     "api-uo-adduserstatic",
     "api-uo-alwaysrun",
     "api-uo-arm",
-    "api-uo-autobuy",
-    "api-uo-autobuyex",
     "api-uo-automenu",
-    "api-uo-autosell",
     "api-uo-bandageself",
     "api-uo-bookcleartext",
     "api-uo-bookgetpagetext",
@@ -15124,7 +15061,6 @@
     "api-uo-booksettext",
     "api-uo-bow",
     "api-uo-boxhack",
-    "api-uo-buy",
     "api-uo-callsub",
     "api-uo-cancelallmenuhooks",
     "api-uo-cancelgump",
@@ -15152,7 +15088,6 @@
     "api-uo-clientprint",
     "api-uo-clientprintex",
     "api-uo-closeclientgump",
-    "api-uo-closeclientuiwindow",
     "api-uo-closehandle",
     "api-uo-closemenu",
     "api-uo-closeuo",
@@ -15175,7 +15110,6 @@
     "api-uo-equip",
     "api-uo-equipitems",
     "api-uo-equiplastweapon",
-    "api-uo-equipt",
     "api-uo-euo2id",
     "api-uo-euo2inj",
     "api-uo-euo2type",
@@ -15274,7 +15208,6 @@
     "api-uo-scanint",
     "api-uo-selectgump",
     "api-uo-selectignorelist",
-    "api-uo-sell",
     "api-uo-sendshopreply",
     "api-uo-serverprint",
     "api-uo-set",
@@ -15341,7 +15274,6 @@
     "api-uo-userobject",
     "api-uo-usesecondaryability",
     "api-uo-useselfpaperdollscroll",
-    "api-uo-usetype",
     "api-uo-usevirtue",
     "api-uo-useworldobject",
     "api-uo-vendormenu",

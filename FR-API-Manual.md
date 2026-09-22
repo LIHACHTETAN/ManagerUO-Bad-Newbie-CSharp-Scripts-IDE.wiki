@@ -5,7 +5,7 @@
 <!-- V51-API-NOTICE:START -->
 ## API Manual
 
-La référence actuelle contient 1103 symboles et les 1037 noms de commandes appelables, avec plusieurs exemples par commande. Le client lit les fichiers modifiables du dossier externe `API Manual` ; rouvrez le manuel dans Theia après modification. Les fiches détaillées communes sont en russe et partiellement en anglais. Les identifiants des commandes ne sont pas traduits.
+La référence actuelle contient 880 symboles et les 812 noms de commandes appelables, avec plusieurs exemples par commande. Le client lit les fichiers modifiables du dossier externe `API Manual` ; rouvrez le manuel dans Theia après modification. Les fiches détaillées communes sont en russe et partiellement en anglais. Les identifiants des commandes ne sont pas traduits.
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
 <!-- V51-API-NOTICE:END -->

@@ -5,7 +5,7 @@
 <!-- V51-API-NOTICE:START -->
 ## API Manual
 
-現在のリファレンスには1103個のシンボルと、呼び出し可能な1037個すべてのコマンド名が含まれ、各コマンドに複数の例があります。クライアントは外部の `API Manual` フォルダーから編集可能なファイルを読み込みます。変更後はTheiaでマニュアルを開き直してください。共通の詳細ページはロシア語と一部英語で、コマンド識別子は翻訳されません。
+現在のリファレンスには880個のシンボルと、呼び出し可能な812個すべてのコマンド名が含まれ、各コマンドに複数の例があります。クライアントは外部の `API Manual` フォルダーから編集可能なファイルを読み込みます。変更後はTheiaでマニュアルを開き直してください。共通の詳細ページはロシア語と一部英語で、コマンド識別子は翻訳されません。
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
 <!-- V51-API-NOTICE:END -->
@@ -52,8 +52,10 @@ API Inspector は「このコマンドの定義と使い方」を示し、signat
 実際の戻り値を確認する例：
 
 ```vb
-VAR item = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
-UO.Print('Result: ' + CStr(item))
+SUB Main()
+    VAR item = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
+    UO.Print('Result: ' + CStr(item))
+END SUB
 ```
 
 または結果を変数へ保存し、次の行に breakpoint を置き、停止後に Variables／Watch で確認します。Local、global、constant、frame、call stack の実行時情報は debugger panels の担当です。

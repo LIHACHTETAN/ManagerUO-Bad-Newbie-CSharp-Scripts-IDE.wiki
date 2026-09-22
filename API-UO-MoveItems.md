@@ -2,103 +2,138 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
 
-Перемещает все предметы с указанным типом и цветом из контейнера-источника в контейнер-получатель.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Перекладывает все подходящие предметы непосредственно из одного контейнера в другой либо на землю. Предметы выбираются по graphic и hue; каждая стопка переносится целиком. Это перенос вещей, а не ходьба персонажа и не интерактивное включение MassMove.
+
+## Точный синтаксис
 
 ```text
 UO.MoveItems(Container:Any, ItemsType:Any, ItemsColor:Any, MoveIntoID:Any, X:Any, Y:Any, Z:Any, DelayMS:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Container` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `ItemsType` | Object/mobile/item serial. Use 0 only when the command explicitly documents 0 as a sentinel. |
-| `ItemsColor` | Object/mobile/item serial. Use 0 only when the command explicitly documents 0 as a sentinel. |
-| `MoveIntoID` | Container/object destination. Use backpack/ground/self/saved object name or a valid hexadecimal/decimal serial where that overload permits it. |
-| `X` | World/tile X coordinate. |
-| `Y` | World/tile Y coordinate. |
-| `Z` | World/tile Z coordinate. |
-| `DelayMS` | Delay/timeout in milliseconds; use a non-negative integer (for example 3000 = 3 seconds). |
+- `Container` — Serial исходного контейнера, например backpack, "backpack", имя AddObject или hex-ID. Содержимое должно быть уже загружено. 0 не является допустимым источником; ground не выбирает вещи вокруг персонажа. Для рюкзака указывайте backpack, а не self.
+- `ItemsType` — Graphic предмета, например 0x0EED — золото. Не ID вещи и не тело mobile. Отрицательное число или 0xFFFF — все типы. Массив/маска типов не принимается.
+- `ItemsColor` — Hue вещи. -1 (либо другое отрицательное число) и 0xFFFF — любой; 0 — только hue 0. Не serial и не notoriety.
+- `MoveIntoID` — Serial контейнера назначения или объектный алиас. Для своего рюкзака — backpack. Для земли — число 0 (также ground/"ground"/UO.Ground()). Источник и назначение должны различаться. -1 не является сокращением backpack в этой команде. Self — serial mobile, а не автоматическая подстановка его рюкзака.
+- `X, Y` — При ненулевом контейнере — позиция ВНУТРИ его гампа; -1,-1 оставляют размещение серверу. При земле — мировые координаты 0..65535, обе обязательны и неотрицательны. Не экранные пиксели игрового мира и не конечная точка маршрута.
+- `Z` — Высота мира при выкладывании на землю; используйте реальную высоту места (протокольный диапазон -128..127). В контейнерном примере указывают 0. Это не индекс слоя экипировки.
+- `DelayMS` — Задержка между принятыми запросами в миллисекундах. Реально применяется max(GrabDelay, max(0, DelayMS)); ожидание есть также после последнего отправленного переноса. 350 не означает 350 предметов и не гарантирует подтверждение за 350 мс.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Регистрация Any фактически возвращает Integer 1/TRUE, если принят хотя бы один запрос переноса, иначе 0/FALSE. Это не количество предметов и не гарантия переноса ВСЕХ совпадений. Проверяйте содержимое после ответа сервера. Аварийная отмена прерывает процедуру и не обязана возвращать FALSE.
+
+## Поведение
+
+- Все восемь аргументов обязательны. Однократно создаётся список прямых дочерних предметов исходного контейнера; рекурсивного обхода нет. Попавший в список вложенный мешок перемещается как один предмет вместе с содержимым, а не распаковывается.
+- Берёт всю текущую стопку каждого совпадения. Предел количества предметов или единиц этой командой не задаётся; для таких сценариев смотрите [UO.MassMove](API-UO-MassMove). Ignore не используется как дополнительный фильтр этой выборки.
+- Перед каждым действием повторно проверяет, что предмет ещё в исходном контейнере. Запрет вложить контейнер в себя/потомка и недоступность предмета могут привести к пропуску. Очередь не является транзакцией: уже отправленные действия не откатываются.
+- При source=0, одинаковых source/destination или земле с отрицательными X/Y возвращает 0 и сообщает ошибку. Сервер определяет разрешение, дальность, вместимость и окончательный результат. Не выполняйте одновременно другие операции с поднятыми вещами.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. ExecuteClientApiCompatibility
+
+В ветке MoveItems преобразует восемь аргументов и вызывает bridge.MoveItems.
+
+Сам скрипт не строит маршрут и не шагает.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. MoveContainerItems
+
+Выбирает прямое содержимое по type/hue; для каждого доступного предмета запрашивает перенос и выдерживает задержку.
+
+Считает выбранные и отправленные предметы; наружу MoveItems возвращает только Sent > 0 как 1/0.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `MoveContainerItems`.
+
+#### 3. TryMoveItemRequest
+
+Проверяет предмет/назначение, поднимает всю стопку и отправляет DropItem.
+
+Координаты зависят от того, задан serial контейнера или ground=0.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TryMoveItemRequest`.
+
+Примеры задают существующие контейнеры и явные координаты; окончательное содержимое подтверждается серверными обновлениями.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Собрать золото из выбранного сундука в рюкзак
 
 ```vb
 SUB Main()
-    VAR result = UO.MoveItems(backpack, 0x0190, -1, self, UO.GetX(self), UO.GetY(self), UO.GetZ(self), 1000)
+    # Заранее откройте исходный сундук и выберите его target.
+    VAR source = ASC(UO.GetSerial("lasttarget"), 0)
+    IF source = 0 OrElse source = backpack OrElse NOT UO.Exists(source) THEN
+        RETURN
+    END IF
+    # source, gold type, any hue, backpack, auto X/Y, Z, delay ms.
+    VAR sent = UO.MoveItems(source, 0x0EED, -1, backpack, -1, -1, 0, 350)
+    IF sent = FALSE THEN
+        UO.Print("No gold transfer request was accepted")
+    END IF
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- 0x0EED — type золота; -1 в ItemsColor — любой hue. -1,-1 после backpack — автоматическое положение в гампе, а не земля. 350 мс — минимальная желаемая задержка, с учётом GrabDelay. Все прямые стопки золота берутся целиком.
+
+### Пример 2. Положить бинты в заданное место гампа сундука
 
 ```vb
 SUB Main()
-    VAR result = UO.MoveItems(backpack, 2, 3, 4, UO.GetX(), UO.GetY(), UO.GetZ(), 100)
-    UO.Print(CStr(result))
+    # Откройте сундук назначения и выберите его target перед запуском.
+    VAR destination = ASC(UO.GetSerial("lasttarget"), 0)
+    IF destination = 0 OrElse destination = backpack OrElse NOT UO.Exists(destination) THEN
+        RETURN
+    END IF
+    # 30,40 — координаты ВНУТРИ окна destination.
+    VAR sent = UO.MoveItems(backpack, 0x0E21, -1, destination, 30, 40, 0, 350)
+    IF sent <> 0 THEN
+        UO.Print("Transfer requested; verify the destination contents")
+    END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- 0x0E21 — бинты, не тело человека. backpack — источник, destination — serial сундука. Все совпадения направляются в одну точку 30,40; сервер может объединить стопки или скорректировать положение.
+
+### Пример 3. Выложить все прямые стопки выбранного type рядом на землю
 
 ```vb
-SUB Main()
-    VAR arg1 = backpack # Container
-    VAR arg2 = 2 # ItemsType
-    VAR arg3 = 3 # ItemsColor
-    VAR arg4 = 4 # MoveIntoID
-    VAR arg5 = UO.GetX() # X
-    VAR arg6 = UO.GetY() # Y
-    VAR arg7 = UO.GetZ() # Z
-    VAR arg8 = 100 # DelayMS
-    VAR result = UO.MoveItems(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = backpack # Container
-    VAR arg2 = 2 # ItemsType
-    VAR arg3 = 3 # ItemsColor
-    VAR arg4 = 4 # MoveIntoID
-    VAR arg5 = UO.GetX() # X
-    VAR arg6 = UO.GetY() # Y
-    VAR arg7 = UO.GetZ() # Z
-    VAR arg8 = 100 # DelayMS
-    VAR result = UO.MoveItems(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8)
-    UO.Print(CStr(result))
-END SUB
+FUNCTION DropTypeBesideMe(itemType)
+    IF NOT UO.Connected() OrElse UO.Dead() THEN
+        RETURN FALSE
+    END IF
+    VAR x = UO.GetX() + 1
+    VAR y = UO.GetY()
+    VAR z = UO.GetZ()
+    # 0 — земля. X/Y/Z — координаты мира, а не гампа.
+    RETURN UO.MoveItems(backpack, itemType, -1, 0, x, y, z, 350)
+END FUNCTION
 
 SUB Main()
-    ReadResult()
+    # Пример выкладывает золото. До запуска проверьте свободную клетку X+1/Y.
+    IF NOT DropTypeBesideMe(0x0EED) THEN
+        UO.Print("No ground drop request was accepted")
+    END IF
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.MoveItems(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6), Arg(7)));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- itemType задаёт тип, не количество; переносятся все его прямые стопки в рюкзаке. X+1/Y/Z — пример соседней точки на одной высоте: при склоне/стене выберите правильную координату. 0 назначения обязателен для мирового режима. TRUE говорит только о принятом запросе, не об освобождённом рюкзаке.

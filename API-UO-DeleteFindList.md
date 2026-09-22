@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
 
 <!-- yoko-manual: 1 -->
 
@@ -108,6 +108,7 @@ SUB Main()
     UO.DeleteFindList("OLD")
     # Больше не вызываем FindList("old"): это уже неизвестное имя.
     UO.AddFindList("new_watch", 0x0190, -1)
+    UO.AddFindList("new_watch", 0x0191, -1)
     UO.InfoFindList()
 END SUB
 ```

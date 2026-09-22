@@ -24,32 +24,38 @@
 **Подготовить автоматическую цель до действия:**
 
 ```vb
-UO.WaitTargetObject('self')
-UO.Cast('Heal')
+SUB Main()
+    UO.WaitTargetObject('self')
+    UO.Cast('Heal')
+END SUB
 ```
 
 **Дождаться уже запрошенного сервером прицела и ответить:**
 
 ```vb
-IF UO.WaitForTarget(3000) THEN
-    UO.TargetToObject(self)
-ELSE
-    UO.CancelTarget()
-END IF
+SUB Main()
+    IF UO.WaitForTarget(3000) THEN
+        UO.TargetToObject(self)
+    ELSE
+        UO.CancelTarget()
+    END IF
+END SUB
 ```
 
 **Попросить пользователя выбрать объект в клиенте:**
 
 ```vb
-UO.ClientRequestObjectTarget()
-IF UO.WaitForClientTargetResponse(10000) THEN
-    VAR response = UO.ClientTargetResponse()
-    IF GetArrayLength(response) = 5 THEN
-        UO.Info(response[0])
-    ELSE
-        UO.Print('Selection canceled or invalid')
+SUB Main()
+    UO.ClientRequestObjectTarget()
+    IF UO.WaitForClientTargetResponse(10000) THEN
+        VAR response = UO.ClientTargetResponse()
+        IF GetArrayLength(response) = 5 THEN
+            UO.Info(response[0])
+        ELSE
+            UO.Print('Selection canceled or invalid')
+        END IF
     END IF
-END IF
+END SUB
 ```
 
 ClientTargetResponse — массив `[serial, graphic, x, y, z]`. Завершившийся запрос может содержать пустой массив: это отмена или неподходящий выбор. Старый callback не заменяет ответ нового запроса.
@@ -59,10 +65,12 @@ ClientTargetResponse — массив `[serial, graphic, x, y, z]`. Заверш
 `UO.Info()` включает выбор предмета/персонажа и затем показывает окно информации. `UO.Info(serial)` выводит сведения сразу в журнал. `InfoTile()` предназначен для земли и статики. `InfoGumps()` показывает список серверных окон, `InfoGump()` — подробный инспектор одного окна.
 
 ```vb
-UO.InfoGumps()
-IF UO.GetGumpCount() > 0 THEN
-    UO.InfoGump(0)
-END IF
+SUB Main()
+    UO.InfoGumps()
+    IF UO.GetGumpCount() > 0 THEN
+        UO.InfoGump(0)
+    END IF
+END SUB
 ```
 
 InfoCounsel, InfoCom, PortTarget и WaitForTile не являются зарегистрированными именами этой версии. Если они встречаются в пользовательском AutoLoad, это отдельные процедуры. Команда управления окном называется `UO.ActivateHandle()`; для применения предмета служит `UO.UseObject`.
@@ -74,40 +82,46 @@ InfoCounsel, InfoCom, PortTarget и WaitForTile не являются зарег
 `UO.Move()` сообщает состояние движения. Для маршрута используйте MoveXY, NewMoveXY или MoveXYZ. Возврат 1 означает, что конечная точка достигнута с заданными допусками; возврат 0 нужно обрабатывать.
 
 ```vb
-# Пример точки рядом с персонажем; проверьте геометрию карты.
-VAR destinationX = UO.GetX() + 3
-VAR destinationY = UO.GetY()
-# callback=0, timeout=5000 мс, maxSteps=20
-VAR arrived = UO.NewMoveXY(destinationX, destinationY, 1, 0, 0, 0, 5000, 20)
-IF arrived = 0 THEN
-    UO.Print('Route was not completed')
-END IF
+SUB Main()
+    # Пример точки рядом с персонажем; проверьте геометрию карты.
+    VAR destinationX = UO.GetX() + 3
+    VAR destinationY = UO.GetY()
+    # callback=0, timeout=5000 мс, maxSteps=20
+    VAR arrived = UO.NewMoveXY(destinationX, destinationY, 1, 0, 0, 0, 5000, 20)
+    IF arrived = 0 THEN
+        UO.Print('Route was not completed')
+    END IF
+END SUB
 ```
 
-Ползунки Bad Newbie (обход 1–5 и просмотр вперёд 0–5) относятся к ручному движению мышью. Скриптовые MoveXY/NewMoveXY используют собственный A*. Optimized включает четырёхклеточную проверку запланированного пути. PMove является старым пошаговым маршрутом; его третий аргумент z в  не используется.
+Ползунки Bad Newbie (обход 1–5 и просмотр вперёд 0–5) относятся к ручному движению мышью. Скриптовые MoveXY/NewMoveXY используют собственный A*. Optimized включает четырёхклеточную проверку запланированного пути. PMove является старым пошаговым маршрутом; его третий аргумент z не используется.
 
 ## Поиск и массивы
 
 В этой реализации FindAnyType ищет **персонажей**, а не предметы. Для предметов используйте соответствующие FindType/FindTypeEx/FindTypesArrayEx. FindAnyType возвращает один serial, а не массив.
 
 ```vb
-DIM bodies(2)
-bodies[0] = 0x0190
-bodies[1] = 0x0191
-VAR mobile = UO.FindAnyType(10, bodies)
-IF mobile <> 0 THEN
-    UO.Info(mobile)
-END IF
+SUB Main()
+    DIM bodies(2)
+    bodies[0] = 0x0190 # Male human / мужчина-человек
+    bodies[1] = 0x0191 # Female human / женщина-человек
+    VAR mobile = UO.FindAnyType(10, bodies)
+    IF mobile <> 0 THEN
+        UO.Info(mobile)
+    END IF
+END SUB
 ```
 
 ```vb
-DIM values(3)
-values[0] = 10
-values[1] = 20
-values[2] = 30
-IF ArrayContains(values, 20) THEN
-    UO.Print('20 is present')
-END IF
+SUB Main()
+    DIM values(3)
+    values[0] = 10
+    values[1] = 20
+    values[2] = 30
+    IF ArrayContains(values, 20) THEN
+        UO.Print('20 is present')
+    END IF
+END SUB
 ```
 
 ArrayContains возвращает 1/0. Нельзя передавать его числовой результат в GetArrayLength как массив. GetMultis тоже требует внимания: возвращает массив serial multi-объектов, а не Pascal-записи TMultiItem.

@@ -1,8 +1,8 @@
 {
   "AuditApiManualExamples": {
     "commands": 812,
-    "withReviewedCommentedExamples": 471,
-    "pending": 341,
+    "withReviewedCommentedExamples": 479,
+    "pending": 333,
     "complete": false,
     "scope": "Structure and comment presence, not proof that gameplay examples work on every server.",
     "entries": [
@@ -704,24 +704,14 @@
       {
         "name": "UO.AutoBuy",
         "examples": 3,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code."
-        ]
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.AutoBuyEx",
         "examples": 3,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code."
-        ]
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.AutoMenu",
@@ -737,13 +727,8 @@
       {
         "name": "UO.AutoSell",
         "examples": 3,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code."
-        ]
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.Backpack",
@@ -846,19 +831,9 @@
       },
       {
         "name": "UO.Buy",
-        "examples": 9,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 8: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.CalcDir",
@@ -1331,15 +1306,9 @@
       },
       {
         "name": "UO.CloseClientUIWindow",
-        "examples": 4,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.CloseHandle",
@@ -1856,12 +1825,9 @@
       },
       {
         "name": "UO.EquipT",
-        "examples": 4,
+        "examples": 3,
         "complete": false,
         "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
           "Example 3: no explanation comments in copied code."
         ]
       },
@@ -4499,15 +4465,9 @@
       },
       {
         "name": "UO.MoveItems",
-        "examples": 4,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.MoveOff",
@@ -5322,17 +5282,9 @@
       },
       {
         "name": "UO.Sell",
-        "examples": 7,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.SendGumpSelect",
@@ -6357,15 +6309,10 @@
       },
       {
         "name": "UO.UseFromGround",
-        "examples": 6,
+        "examples": 3,
         "complete": false,
         "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code."
+          "Example 1: no explanation comments in copied code."
         ]
       },
       {
@@ -6491,21 +6438,9 @@
       },
       {
         "name": "UO.UseType",
-        "examples": 11,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 8: no explanation comments in copied code.",
-          "Example 9: no explanation comments in copied code.",
-          "Example 11: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.UseVirtue",
@@ -6855,8 +6790,8 @@
   },
   "AuditApiManualInternals": {
     "commands": 812,
-    "withInternalWalkthrough": 193,
-    "pending": 619,
+    "withInternalWalkthrough": 201,
+    "pending": 611,
     "complete": false,
     "scope": "Tracks reviewed internal-function sections and source references. Not proof that every transitive framework call is documented or that gameplay was executed.",
     "entries": [
@@ -7432,14 +7367,14 @@
       },
       {
         "name": "UO.AutoBuy",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
         "name": "UO.AutoBuyEx",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -7450,8 +7385,8 @@
       },
       {
         "name": "UO.AutoSell",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -7510,8 +7445,8 @@
       },
       {
         "name": "UO.Buy",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -7823,8 +7758,10 @@
       {
         "name": "UO.CloseClientUIWindow",
         "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
-        "problems": []
+        "documentedFunctionReferences": 2,
+        "problems": [
+          "Missing method: external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:ExecuteClientApiCompatibility / CloseClientUIWindow"
+        ]
       },
       {
         "name": "UO.CloseHandle",
@@ -8159,8 +8096,10 @@
       {
         "name": "UO.Equipt",
         "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
-        "problems": []
+        "documentedFunctionReferences": 3,
+        "problems": [
+          "Missing method: external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:ExecuteLegacyManualAlias / equipt"
+        ]
       },
       {
         "name": "UO.EUO2ID",
@@ -10258,8 +10197,8 @@
       },
       {
         "name": "UO.MoveItems",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -10798,8 +10737,8 @@
       },
       {
         "name": "UO.Sell",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -11434,8 +11373,8 @@
       },
       {
         "name": "UO.UseFromGround",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 2,
         "problems": []
       },
       {
@@ -11506,8 +11445,8 @@
       },
       {
         "name": "UO.UseType",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 4,
         "problems": []
       },
       {
@@ -11736,7 +11675,7 @@
   },
   "AuditApiManualReturns": {
     "commands": 812,
-    "explicitSemanticReturnSections": 413,
+    "explicitSemanticReturnSections": 417,
     "explicitNoValueSections": 275,
     "missing": [
       "UO.AddFigure",
@@ -11761,7 +11700,6 @@
       "UO.Equip",
       "UO.EquipDressSet",
       "UO.EquipItems",
-      "UO.EquipT",
       "UO.EUO2ID",
       "UO.EUO2Inj",
       "UO.EUO2Type",
@@ -11823,7 +11761,6 @@
       "UO.LOSOptions",
       "UO.MenuHookPresent",
       "UO.MenuPresent",
-      "UO.MoveItems",
       "UO.PartyMembersList",
       "UO.PlayWav",
       "UO.PrivateGetTile",
@@ -11853,10 +11790,8 @@
       "UO.UnequipItems",
       "UO.UpdateFigure",
       "UO.UseAbility",
-      "UO.UseFromGround",
       "UO.UseProxy",
       "UO.UserStaticExists",
-      "UO.UseType",
       "UO.UseVirtue",
       "UO.WaitingForMenu",
       "UO.WaitingMenu",
@@ -12506,7 +12441,7 @@
         "invalid": []
       },
       "ru": {
-        "completeCards": 472,
+        "completeCards": 482,
         "missing": [
           "UO.ActivateHandle",
           "UO.AddChatUserIgnore",
@@ -12527,10 +12462,7 @@
           "UO.AddUserStatic",
           "UO.AlwaysRun",
           "UO.Arm",
-          "UO.AutoBuy",
-          "UO.AutoBuyEx",
           "UO.AutoMenu",
-          "UO.AutoSell",
           "UO.BandageSelf",
           "UO.BookClearText",
           "UO.BookGetPageText",
@@ -12539,7 +12471,6 @@
           "UO.BookSetText",
           "UO.Bow",
           "UO.BoxHack",
-          "UO.Buy",
           "UO.CallSub",
           "UO.CancelAllMenuHooks",
           "UO.CancelGump",
@@ -12568,7 +12499,6 @@
           "UO.ClientPrint",
           "UO.ClientPrintEx",
           "UO.CloseClientGump",
-          "UO.CloseClientUIWindow",
           "UO.CloseHandle",
           "UO.CloseMenu",
           "UO.CloseUO",
@@ -12603,7 +12533,6 @@
           "UO.EquipDressSet",
           "UO.EquipItems",
           "UO.EquipLastWeapon",
-          "UO.EquipT",
           "UO.Exec",
           "UO.ExtChangeProfile",
           "UO.ExtendedInfo",
@@ -12694,7 +12623,6 @@
           "UO.MenuPresent",
           "UO.Morph",
           "UO.MoveBoat",
-          "UO.MoveItems",
           "UO.Msg",
           "UO.OpenContainer",
           "UO.OpenDoor",
@@ -12744,7 +12672,6 @@
           "UO.ScanInt",
           "UO.SelectGump",
           "UO.SelectIgnoreList",
-          "UO.Sell",
           "UO.SendShopReply",
           "UO.ServerPrint",
           "UO.Set",
@@ -12814,7 +12741,6 @@
           "UO.UpdateFigure",
           "UO.UpdateObject",
           "UO.UseAbility",
-          "UO.UseFromGround",
           "UO.UseItemOnMobile",
           "UO.UseObject",
           "UO.UseOtherPaperdollScroll",
@@ -12823,7 +12749,6 @@
           "UO.UseRec",
           "UO.UseSecondaryAbility",
           "UO.UseSelfPaperdollScroll",
-          "UO.UseType",
           "UO.UseVirtue",
           "UO.UseWorldObject",
           "UO.UserObject",
@@ -17930,8 +17855,8 @@
   "AuditApiManualSources": {
     "schemaVersion": 1,
     "commands": 812,
-    "reviewed": 295,
-    "pending": 517,
+    "reviewed": 305,
+    "pending": 507,
     "complete": false,
     "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
     "entries": [
@@ -18413,12 +18338,12 @@
       {
         "name": "UO.AutoBuy",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.AutoBuyEx",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.AutoMenu",
@@ -18428,7 +18353,7 @@
       {
         "name": "UO.AutoSell",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.Backpack",
@@ -18478,7 +18403,7 @@
       {
         "name": "UO.Buy",
         "overloads": 5,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.CalcDir",
@@ -18738,7 +18663,7 @@
       {
         "name": "UO.CloseClientUIWindow",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.CloseHandle",
@@ -19018,7 +18943,7 @@
       {
         "name": "UO.EquipT",
         "overloads": 2,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.EUO2ID",
@@ -20768,7 +20693,7 @@
       {
         "name": "UO.MoveItems",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.MoveOff",
@@ -21218,7 +21143,7 @@
       {
         "name": "UO.Sell",
         "overloads": 3,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.SendGumpSelect",
@@ -21748,7 +21673,7 @@
       {
         "name": "UO.UseFromGround",
         "overloads": 2,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.UseItemOnMobile",
@@ -21808,7 +21733,7 @@
       {
         "name": "UO.UseType",
         "overloads": 11,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.UseVirtue",

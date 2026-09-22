@@ -1,6 +1,8 @@
 # UO.FindMobile
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Constants & Special Values](Constants-and-Special-Values)
+**ClassicUO / Basic IDE**
+
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
 
 <!-- yoko-manual: 1 -->
 
@@ -13,8 +15,8 @@ UO.FindMobile() -> Integer
 UO.FindMobile(stateFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any) -> Integer
-UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionOrKind:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionFilter:Any, kindFilter:Any) -> Integer
+UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionOrKind:Any) -> Integer
 ```
 
 Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
@@ -26,7 +28,7 @@ UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionFil
 - `verticalFilter` — all / above / below. above: candidate.Z > self.Z, below: candidate.Z < self.Z. Это не этаж и не числовой допуск Z.
 - `directionOrKind` — Четвёртая позиция формы с четырьмя аргументами: all, north/south/east/west или human/npc/mob. Может быть составной строкой.
 - `directionFilter` — Четвёртая позиция формы с пятью аргументами: all или сравнение X/Y north/south/east/west. Это расположение относительно self, а не направление взгляда.
-- `kindFilter` — Пятая позиция: all / human / npc / mob. human определяется списком graphic тела; npc — IsNpc и human; mob — IsNpc и НЕ human. Слово monster не принимается.
+- `kindFilter` — Пятая позиция: all / human / npc / mob. human включает мужские И женские тела: 0x0190 — мужчина-человек, 0x0191 — женщина-человек, а также стандартные тела эльфов/горгулий и призраков. Полный список: [human](API-human). npc — IsNpc и human; mob — IsNpc и НЕ human. Слова monster и female не принимаются.
 
 ## Возвращает
 
@@ -185,5 +187,3 @@ END SUB
 
 - alive/all/all/all/mob — пять поддерживаемых позиций. Дистанция 2 проверяется после получения ближайшего результата.
 - Такой скрипт не проверяет путь до существа и не начинает движение.
-
-Проверка примеров: скрипты загружены и выполнены в тестовом окружении движка с известными объектами и без выбранной цели/слоя. Отдельно проверены границы расстояния и высоты. Это не тест торговли на игровом сервере.

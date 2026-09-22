@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
 
 <!-- yoko-manual: 1 -->
 
@@ -103,6 +103,7 @@ END SUB
 SUB Main()
     UO.AddFindList("old_loot", 0x0EED)
     UO.AddFindList("old_watch", 0x0190)
+    UO.AddFindList("old_watch", 0x0191)
     # Без аргумента: намеренно удаляем оба набора.
     UO.ClearFindList()
     UO.AddFindList("current", 0x0F7A, -1)

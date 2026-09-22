@@ -5,7 +5,7 @@
 <!-- V51-API-NOTICE:START -->
 ## API Manual
 
-Il riferimento aggiornato contiene 1103 simboli e tutti i 1037 nomi dei comandi richiamabili, con più esempi per comando. Il client legge i file modificabili dalla cartella esterna `API Manual`; riaprire il manuale in Theia per caricare le modifiche. Le schede dettagliate comuni sono in russo e in parte in inglese. I nomi dei comandi non vengono tradotti.
+Il riferimento aggiornato contiene 880 simboli e tutti i 812 nomi dei comandi richiamabili, con più esempi per comando. Il client legge i file modificabili dalla cartella esterna `API Manual`; riaprire il manuale in Theia per caricare le modifiche. Le schede dettagliate comuni sono in russo e in parte in inglese. I nomi dei comandi non vengono tradotti.
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Runtime-API-Usage) · [Audit](Runtime-API-Audit)
 <!-- V51-API-NOTICE:END -->

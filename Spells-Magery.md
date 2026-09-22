@@ -1,6 +1,6 @@
 # Magery
 
-[Home](Home) · [Каталоги](Reference-Catalogs) · [API по задачам](UO-API-by-Topic)
+[Home](Home) · [Каталоги](Reference-Catalogs)
 
 [All spells / Все заклинания](Spell-Catalog) · [UO.Cast](API-UO-Cast)
 
@@ -72,3 +72,12 @@
 | `Earth Elemental` | 62 | 8 | Kal Vas Xen Ylem | Neutral | — / — / — | Bloodmoss, MandrakeRoot, SpidersSilk |
 | `Fire Elemental` | 63 | 8 | Kal Vas Xen Flam | Neutral | — / — / — | Bloodmoss, MandrakeRoot, SpidersSilk, SulfurousAsh |
 | `Water Elemental` | 64 | 8 | Kal Vas Xen An Flam | Neutral | — / — / — | Bloodmoss, MandrakeRoot, SpidersSilk |
+
+## Индикатор каста
+
+В редакции Full индикатор предусмотрен для 64 из 64 записей этого списка. Настройки Bad Newbie позволяют задать время по школе и отдельно по заклинанию. Это оценка длительности полоски; она не меняет серверную скорость каста и не отсчитывает длительность эффекта/баффа. В Classic без Bad Newbie индикатор отключён.
+
+Свой каст распознаётся по отправляемому номеру заклинания; чужой — по полученному названию или словам. Анимация без точных слов позволяет показать только общий Casting, а не угадать заклинание. Если сервер не передал подходящий сигнал, чужой каст не распознаётся. Заданные времена требуют настройки под свой сервер.
+
+
+Эти записи остаются в каталоге, но фиктивную полоску и поле времени для них клиент не показывает. Например, Confidence имеет короткую фазу активации, тогда как Lightning Strike готовит удар: одна школа не означает одинаковую механику.
