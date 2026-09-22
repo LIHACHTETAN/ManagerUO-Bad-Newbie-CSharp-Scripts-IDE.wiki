@@ -3,19 +3,19 @@
   "complete": false,
   "scope": "All published primary command/value cards against the current compiled registry; structural findings require source review. No gameplay certification.",
   "counts": {
-    "wikiPagesScanned": 2240,
+    "wikiPagesScanned": 2312,
     "commandNames": 812,
     "registeredOverloads": 1298,
     "registeredValues": 191,
     "uniqueCommandAndValueCards": 880,
-    "cardsWithStructuralFindings": 330,
+    "cardsWithStructuralFindings": 325,
     "guideLocalePages": 520,
     "missingGuideLocalePages": 0,
     "objectMemberRegistrations": 34,
     "unmentionedObjectMembers": 0,
-    "pagesContainingGenericText": 261,
-    "genericParameterOrBehaviorText": 261,
-    "examplesAssignUnitResult": 35,
+    "pagesContainingGenericText": 256,
+    "genericParameterOrBehaviorText": 256,
+    "examplesAssignUnitResult": 31,
     "missingReturnExplanation": 120,
     "identicalExamples": 108
   },
@@ -1389,17 +1389,7 @@
         "list",
         "type"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Fixed keywords/enums, when present",
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.AddJournalIgnore",
@@ -2319,17 +2309,7 @@
       "parameterNames": [
         "list"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Fixed keywords/enums, when present",
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.ClearInfoWindow",
@@ -2927,17 +2907,7 @@
         "list",
         "type"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Fixed keywords/enums, when present",
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.DeleteJournal",
@@ -8751,17 +8721,7 @@
       "parameterNames": [
         "list"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Fixed keywords/enums, when present",
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.Self",
@@ -9088,13 +9048,7 @@
         "Eventname",
         "Procname"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.SetGlobal",
@@ -15040,7 +14994,6 @@
     "api-uo-addgate",
     "api-uo-addgumpignorebyid",
     "api-uo-addgumpignorebyserial",
-    "api-uo-addignorelist",
     "api-uo-addjournalignore",
     "api-uo-addobject",
     "api-uo-addrecall",
@@ -15077,7 +15030,6 @@
     "api-uo-clearcontextmenu",
     "api-uo-clearfigures",
     "api-uo-cleargumpsignore",
-    "api-uo-clearignorelist",
     "api-uo-clearinfowindow",
     "api-uo-clearjournalignore",
     "api-uo-clearshoplist",
@@ -15099,7 +15051,6 @@
     "api-uo-consoleprint",
     "api-uo-containeroff",
     "api-uo-convertintegertoflags",
-    "api-uo-deleteignorelist",
     "api-uo-deleteobject",
     "api-uo-disconnect",
     "api-uo-dress",
@@ -15207,7 +15158,6 @@
     "api-uo-sayu",
     "api-uo-scanint",
     "api-uo-selectgump",
-    "api-uo-selectignorelist",
     "api-uo-sendshopreply",
     "api-uo-serverprint",
     "api-uo-set",
@@ -15220,7 +15170,6 @@
     "api-uo-setdressspeed",
     "api-uo-seteasyuo",
     "api-uo-setevent",
-    "api-uo-seteventproc",
     "api-uo-setglobal",
     "api-uo-setgump",
     "api-uo-setmulpath",

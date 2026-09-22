@@ -654,28 +654,28 @@
       "status": "reviewed-adaptation"
     },
     "uo.petscurrent": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.followers": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.getpetscurrent": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.getfollowers": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.petsmax": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.followersmax": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.getpetsmax": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.getfollowersmax": {
-      "status": "reviewed-adaptation"
+      "status": "reviewed-project-extension"
     },
     "uo.predictedx": {
       "status": "reviewed-adaptation"
@@ -915,6 +915,21 @@
       "status": "reviewed-project-extension"
     },
     "uo.usetype": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.addignorelist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.clearignorelist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.deleteignorelist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.selectignorelist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.seteventproc": {
       "status": "reviewed-project-extension"
     }
   }

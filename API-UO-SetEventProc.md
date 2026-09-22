@@ -2,111 +2,196 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
 
-Registers a repeating handler through the same live-state event engine as `UO.SetEvent`. `Procname=''` unregisters the event. Registration does not execute the handler immediately; the handler is evaluated on subsequent `UO.Wait` yields when the documented event transition occurs.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Назначает процедуру, которую клиент будет запускать при изменении наблюдаемого состояния: например, при потере здоровья, изменении маны или появлении нового mobile. Позволяет отделить реакцию от основного цикла. Регистрация сама ничего не запускает: основной скрипт должен продолжать выполнять UO.Wait, чтобы движок сравнивал состояния.
+
+## Точный синтаксис
 
 ```text
 UO.SetEventProc(Eventname:Any, Procname:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Eventname` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Procname` | Loaded Basic SUB name to execute; an empty string unregisters the handler. |
+- `Eventname` — Строка с одним из пяти имён: ChangeHitPoints, ChangeMana, ChangeStamina, Death, SeeNewPlayer. Регистр не важен; допустим префикс ev, например evChangeMana. Пробелы по краям удаляются. Числового каталога событий нет; произвольное имя не создаёт новое событие.
+- `Procname` — Строка — имя загруженной доступной процедуры SUB без обязательных аргументов, например "OnHealthChanged". Передаётся имя, а не вызов со скобками. Пустая/пробельная строка снимает эту подписку. Допустимые совместимые префиксы "exec " и "_exec " удаляются; предпочтительнее простое имя. Процедура должна присутствовать в загруженном скрипте, не быть Private и успешно проходить проверку.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой, без VAR result = и без сравнения с True/1. Завершение регистрации не подтверждает, что обработчик найден, запущен или что сервер совершил действие. Если имя процедуры не найдено при событии, вызов не происходит.
 
-`Eventname` — Current Basic compatibility events: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina; optional leading ev; other historical TPacketEvent names are rejected.
-- `Procname` — Loaded zero-argument Basic SUB name; empty string unregisters the handler.
+## Поведение
 
-## Пропущенные аргументы
+- Оба аргумента обязательны. Подписка повторяющаяся: новые обнаруженные изменения вызывают новые попытки запуска. В одном выполняющемся скрипте на одно нормализованное имя события назначается один обработчик; повторная регистрация заменяет его и обновляет начальный снимок. SetEventProc(event, "") снимает подписку в этом же скрипте. Для одноразовой реакции используйте SetEvent(event, True, False, "Handler").
+- ChangeHitPoints сравнивает текущее HP self с предыдущим снимком; срабатывает и при потере, и при восстановлении здоровья. ChangeMana и ChangeStamina аналогично реагируют в обе стороны. Это не только урон, расход маны или усталость.
+- Death срабатывает при переходе живой → мёртвый. Регистрация уже мёртвого персонажа не вызывает обработчик сразу; повторная смерть после воскрешения может вызвать его снова.
+- SeeNewPlayer сравнивает набор загруженных mobiles, исключая 0 и self. Название не означает проверку реального игрока: сюда входят NPC и существа. Один или несколько новых serial за одну проверку вызывают одну попытку запуска. Возврат ушедшего из загруженного набора mobile также может считаться новым появлением. ID не передаётся обработчику — нужные объекты надо найти отдельно.
+- UO.Wait делит ожидание на интервалы до 25 мс и после каждого проверяет события; Wait(0) тоже выполняет проверку. Это опрос доступного состояния, а не перехват каждого сетевого пакета: быстрое изменение и возврат между проверками может быть пропущено. В вычислительном цикле без UO.Wait или после завершения Main постоянного наблюдения нет.
+- Обработчик запускается через менеджер процедур, отдельно от ожидающего Main. Не рассчитывайте на его синхронное завершение или общий локальный VAR. Повторный запуск уже работающей процедуры и настройка запрета наложения процедур могут блокировать запуск. Держите обработчики короткими; при включённом запрете параллельных процедур проверяйте состояние прямо в основном цикле.
+- Подписка относится к экземпляру выполняющегося скрипта. Снимайте её в Main, который её создал: одноимённая команда внутри отдельно запущенного обработчика изменит его собственные подписки. Отмена регистрации не останавливает уже запущенный обработчик. Используйте TRY/FINALLY для обычного выхода или обрабатываемой ошибки; принудительная остановка также прекращает дальнейший опрос этого скрипта.
+- Неизвестное непустое имя события при регистрации отклоняется с системным сообщением. Пустое имя ничего не делает. Наличие обработчика проверяется только при срабатывании; ошибку в его имени лучше обнаружить заранее через SubExists и проверку скрипта в IDE.
 
-Both parameters are required. Procname='' unregisters the handler; a non-empty Procname registers a repeating handler for a supported current Basic event.
+### Внутренние функции: последовательность выполнения
 
-## Ограничения
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-The current supported event names are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina` (case-insensitive; optional leading `ev` is accepted). Unsupported names are rejected with a system message instead of being silently registered. The handler must be a loaded zero-argument Basic SUB.
+#### 1. ExecuteClientApiCompatibility
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Пустой Procname вызывает отключение через SetEvent. Непустой включает повторяющуюся подписку.
+
+Возвращает Unit и не вызывает обработчик во время регистрации.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. SetEvent
+
+Нормализует имена и сохраняет начальный снимок состояния через CaptureLegacyEventSnapshot.
+
+Неподдерживаемое событие не остаётся активным; новый обработчик заменяет прежний для этого имени.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SetEvent`.
+
+#### 3. CaptureLegacyEventSnapshot
+
+Читает HP, mana, stamina, dead и загруженные mobiles, исключая self и 0.
+
+Создаёт начальные значения для обнаружения последующих изменений.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CaptureLegacyEventSnapshot`.
+
+#### 4. WaitWithEvents
+
+Разбивает ожидание на интервалы до 25 мс. После каждого вызывает DispatchLegacyEvents; нулевое ожидание также выполняет проверку.
+
+Скрипт даёт клиенту возможность обновить состояние и обработать отмену.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitWithEvents`.
+
+#### 5. DispatchLegacyEvents
+
+Сравнивает новый снимок с предыдущим. Для группы новых mobiles хватает одного нового serial. Обновляет снимок и проверяет наличие процедуры.
+
+При обнаруженном изменении вызывает bridge.Exec(handler). Параметры события не передаются; повторяющаяся подписка остаётся.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `DispatchLegacyEvents`.
+
+#### 6. Exec
+
+Находит загруженную процедуру и передаёт её менеджеру.
+
+Если процедура не найдена, запуск не происходит.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Exec`.
+
+#### 7. RunProcedure
+
+Проверяет доступность, параметры, отмену и ограничения одновременных запусков.
+
+Запуск асинхронный; Unit не является подтверждением завершения обработчика.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; функция `RunProcedure`.
+
+Ниже показаны самостоятельные скрипты с полным телом обработчиков, временем наблюдения и очисткой. Загружайте один пример целиком; обработчики должны быть видны в списке процедур IDE.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Следить за изменениями здоровья в течение 10 секунд
 
 ```vb
-SUB Main()
-    UO.SetEventProc('ChangeHitPoints', 'OnHpChange')
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    UO.SetEventProc('ChangeHitPoints', '')
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.SetEventProc(1, 2)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 1 # Eventname
-    VAR arg2 = 2 # Procname
-    UO.SetEventProc(arg1, arg2)
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Eventname
-    VAR arg2 = 2 # Procname
-    UO.SetEventProc(arg1, arg2)
+SUB OnHealthChanged()
+    # Выполняется отдельно. Читаем HP заново, аргументы не поступают.
+    VAR hp = UO.HP()
+    IF hp < 40 THEN
+        UO.Print("Low health: " + CStr(hp) + ". Check healing or retreat.")
+    ELSE
+        UO.Print("Health changed: " + CStr(hp))
+    END IF
 END SUB
 
 SUB Main()
-    ReadResult()
+    # 40 в обработчике — выбранный нами порог, не параметр события.
+    UO.SetEventProc("ChangeHitPoints", "OnHealthChanged")
+    TRY
+        # 40 * 250 мс = 10 секунд наблюдения.
+        FOR tick = 1 TO 40
+            UO.Wait(250)
+        NEXT
+    FINALLY
+        UO.SetEventProc("ChangeHitPoints", "")
+    END TRY
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- ChangeHitPoints наблюдает HP своего персонажа. OnHealthChanged — имя SUB ниже/выше Main в том же загруженном файле. UO.Wait обслуживает события; пустой второй аргумент отключает повторения.
+- Обработчик только предупреждает и не выбирает лечение автоматически. При изменении HP 60 → 50 → 70 выполняются две реакции; это не счётчик ударов.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 2. Следить за маной и выносливостью во время подготовки
 
-```csharp
-{
-                    if (string.IsNullOrWhiteSpace(Text(1)))
-                        SetEvent(arguments[0], InjectionValue.False);
-                    else
-                        SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1]);
-                    return InjectionValue.Unit;
-                }
+```vb
+SUB OnManaChanged()
+    # Собственный порог скрипта, не гарантия возможности любого каста.
+    IF UO.Mana() < 20 THEN
+        UO.Print("Mana below 20: postpone expensive spells")
+    END IF
+END SUB
+
+SUB OnStaminaChanged()
+    IF UO.Stamina() < 10 THEN
+        UO.Print("Stamina below 10: consider a movement break")
+    END IF
+END SUB
+
+SUB Main()
+    UO.SetEventProc("evChangeMana", "OnManaChanged")
+    UO.SetEventProc("ChangeStamina", "OnStaminaChanged")
+    TRY
+        FOR tick = 1 TO 20
+            UO.Wait(250)
+        NEXT
+    FINALLY
+        # Снимаем обе подписки из того же Main.
+        UO.SetEventProc("ChangeMana", "")
+        UO.SetEventProc("ChangeStamina", "")
+    END TRY
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- evChangeMana и ChangeMana — одно событие. Здесь две независимые подписки и два разных обработчика, а не два обработчика на одно имя. Пороги 20 и 10 можно изменить.
+- Ожидание длится 5 секунд. Восстановление ресурсов тоже обнаруживается, но IF не выдаёт предупреждение, когда значение уже выше порога.
+
+### Пример 3. Замечать новые mobiles, затем отключить наблюдение
+
+```vb
+SUB OnMobileAppeared()
+    # Это не обязательно игрок и не обязательно противник.
+    # Получаем актуальный список; он не является списком только новых.
+    VAR mobiles = UO.GetMobiles()
+    UO.Print("Loaded mobiles now: " + CStr(GetArrayLength(mobiles)))
+END SUB
+
+SUB Main()
+    UO.SetEventProc("SeeNewPlayer", "OnMobileAppeared")
+    TRY
+        UO.Wait(5000)
+    FINALLY
+        UO.SetEventProc("SeeNewPlayer", "")
+    END TRY
+    # Ждём ещё секунду: эта подписка уже не запускает обработчик.
+    UO.Wait(1000)
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- SeeNewPlayer обнаруживает появление serial в загруженном наборе mobiles, включая NPC. Одновременная загрузка пяти существ не гарантирует пять вызовов.
+- GetMobiles() — отдельное чтение актуального набора, не ID из события. Чтобы выбрать врага, нужны явные условия; пример намеренно никого не атакует.

@@ -1,8 +1,8 @@
 {
   "AuditApiManualExamples": {
     "commands": 812,
-    "withReviewedCommentedExamples": 479,
-    "pending": 333,
+    "withReviewedCommentedExamples": 487,
+    "pending": 325,
     "complete": false,
     "scope": "Structure and comment presence, not proof that gameplay examples work on every server.",
     "entries": [
@@ -503,16 +503,9 @@
       },
       {
         "name": "UO.AddIgnoreList",
-        "examples": 6,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.AddJournalIgnore",
@@ -924,10 +917,8 @@
       {
         "name": "UO.Cast",
         "examples": 3,
-        "complete": false,
-        "problems": [
-          "Example 1: no explanation comments in copied code."
-        ]
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.CastAbility",
@@ -1118,16 +1109,9 @@
       },
       {
         "name": "UO.ClearIgnoreList",
-        "examples": 6,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.ClearInfoWindow",
@@ -1521,17 +1505,9 @@
       },
       {
         "name": "UO.DeleteIgnoreList",
-        "examples": 7,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.DeleteJournal",
@@ -1826,10 +1802,8 @@
       {
         "name": "UO.EquipT",
         "examples": 3,
-        "complete": false,
-        "problems": [
-          "Example 3: no explanation comments in copied code."
-        ]
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.EUO2ID",
@@ -5264,15 +5238,9 @@
       },
       {
         "name": "UO.SelectIgnoreList",
-        "examples": 5,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.Self",
@@ -5476,16 +5444,9 @@
       },
       {
         "name": "UO.SetEventProc",
-        "examples": 5,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.SetGlobal",
@@ -6310,10 +6271,8 @@
       {
         "name": "UO.UseFromGround",
         "examples": 3,
-        "complete": false,
-        "problems": [
-          "Example 1: no explanation comments in copied code."
-        ]
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.UseItemOnMobile",
@@ -6790,8 +6749,8 @@
   },
   "AuditApiManualInternals": {
     "commands": 812,
-    "withInternalWalkthrough": 201,
-    "pending": 611,
+    "withInternalWalkthrough": 206,
+    "pending": 606,
     "complete": false,
     "scope": "Tracks reviewed internal-function sections and source references. Not proof that every transitive framework call is documented or that gameplay was executed.",
     "entries": [
@@ -7241,8 +7200,8 @@
       },
       {
         "name": "UO.AddIgnoreList",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -7631,8 +7590,8 @@
       },
       {
         "name": "UO.ClearIgnoreList",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -7903,8 +7862,8 @@
       },
       {
         "name": "UO.DeleteIgnoreList",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -10725,8 +10684,8 @@
       },
       {
         "name": "UO.SelectIgnoreList",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -10857,8 +10816,8 @@
       },
       {
         "name": "UO.SetEventProc",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 7,
         "problems": []
       },
       {
@@ -12441,7 +12400,7 @@
         "invalid": []
       },
       "ru": {
-        "completeCards": 482,
+        "completeCards": 487,
         "missing": [
           "UO.ActivateHandle",
           "UO.AddChatUserIgnore",
@@ -12450,7 +12409,6 @@
           "UO.AddGate",
           "UO.AddGumpIgnoreByID",
           "UO.AddGumpIgnoreBySerial",
-          "UO.AddIgnoreList",
           "UO.AddJournalIgnore",
           "UO.AddObject",
           "UO.AddRecall",
@@ -12488,7 +12446,6 @@
           "UO.ClearContextMenu",
           "UO.ClearFigures",
           "UO.ClearGumpsIgnore",
-          "UO.ClearIgnoreList",
           "UO.ClearInfoWindow",
           "UO.ClearJournalIgnore",
           "UO.ClearShopList",
@@ -12512,7 +12469,6 @@
           "UO.ContainerOff",
           "UO.ConvertIntegerToFlags",
           "UO.Date",
-          "UO.DeleteIgnoreList",
           "UO.DeleteObject",
           "UO.Disarm",
           "UO.Disconnect",
@@ -12671,7 +12627,6 @@
           "UO.SayU",
           "UO.ScanInt",
           "UO.SelectGump",
-          "UO.SelectIgnoreList",
           "UO.SendShopReply",
           "UO.ServerPrint",
           "UO.Set",
@@ -12684,7 +12639,6 @@
           "UO.SetDressSpeed",
           "UO.SetEasyUO",
           "UO.SetEvent",
-          "UO.SetEventProc",
           "UO.SetGlobal",
           "UO.SetGump",
           "UO.SetMulPath",
@@ -17855,8 +17809,8 @@
   "AuditApiManualSources": {
     "schemaVersion": 1,
     "commands": 812,
-    "reviewed": 305,
-    "pending": 507,
+    "reviewed": 310,
+    "pending": 502,
     "complete": false,
     "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
     "entries": [
@@ -18233,7 +18187,7 @@
       {
         "name": "UO.AddIgnoreList",
         "overloads": 2,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.AddJournalIgnore",
@@ -18558,7 +18512,7 @@
       {
         "name": "UO.ClearIgnoreList",
         "overloads": 2,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.ClearInfoWindow",
@@ -18783,7 +18737,7 @@
       {
         "name": "UO.DeleteIgnoreList",
         "overloads": 3,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.DeleteJournal",
@@ -19108,12 +19062,12 @@
       {
         "name": "UO.Followers",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.FollowersMax",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.FontColor",
@@ -19303,12 +19257,12 @@
       {
         "name": "UO.GetFollowers",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetFollowersMax",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetFoundedText",
@@ -19643,12 +19597,12 @@
       {
         "name": "UO.GetPetsCurrent",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetPetsMax",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetPhysicalResist",
@@ -20863,12 +20817,12 @@
       {
         "name": "UO.PetsCurrent",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.PetsMax",
         "overloads": 1,
-        "status": "reviewed-adaptation"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.PhysicalResist",
@@ -21133,7 +21087,7 @@
       {
         "name": "UO.SelectIgnoreList",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.Self",
@@ -21243,7 +21197,7 @@
       {
         "name": "UO.SetEventProc",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.SetGlobal",

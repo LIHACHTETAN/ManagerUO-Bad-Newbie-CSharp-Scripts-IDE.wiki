@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
 
 <!-- yoko-manual: 1 -->
 
@@ -62,7 +62,8 @@ Unit — значения нет. Пишите UO.Attack(enemy) отдельно
 
 ```vb
 SUB Main()
-    VAR selected = UO.GetSerial("lasttarget")
+    VAR selected = UO.LastTarget()
+    # LastTarget returns an Integer, matching the IDs in the array below.
     # Ищем этот ID среди живых видимых mobiles, разрешённых по notoriety.
     VAR allowed = UO.GetMobiles(10, "5|6", -1, 8, false, false, true, true)
     VAR i = 0
