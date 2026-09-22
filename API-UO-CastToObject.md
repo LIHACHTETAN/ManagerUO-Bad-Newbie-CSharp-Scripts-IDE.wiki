@@ -104,3 +104,7 @@ if (arguments[0].Kind == InjectionValueKind.String)
 [Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
 
 </details>
+
+## Spells / Заклинания
+
+[Spells / Заклинания](Spell-Catalog)

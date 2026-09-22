@@ -4,154 +4,145 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
 
-Отправляет запрос на применение заклинания/навыка. Строковая форма с одним аргументом возвращает 1 при принятии запроса клиентом и 0 при неизвестном имени или отказе. Это не подтверждение успешного эффекта на сервере. Форма с target сначала ставит цель в очередь, затем отправляет действие. Компактные формы с target=0/-1 ищут персонажа по фильтрам; явный serial используется напрямую. Последний флаг wait/waitTarget включает ожидание расходования очереди target до 1000 мс; при тайм-ауте возвращается 0 и очередь очищается. Флаг не является длительностью в миллисекундах.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Просит сервер применить навык по названию. Ровно один параметр: skillName. UO.UseSkill("Hiding") пытается скрыть собственного персонажа. Если навыку нужна цель, выберите её игровым прицелом или заранее отдельной командой WaitTargetObject.
+
+## Точный синтаксис
 
 ```text
 UO.UseSkill(skillName:String) -> Integer
-UO.UseSkill(SkillName:Any) -> Any
-UO.UseSkill(skillName:Any, target:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, waitTarget:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Единственная форма вызова: ровно одно название в кавычках. Дополнительных параметров нет.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `skillName` | Named runtime value (String); use the exact registered/saved name expected by UseSkill. |
-| `SkillName` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `target` | Object/mobile serial or a supported Basic object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
-| `skill` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `distance` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `nearest` | Логический флаг: 0 — выключено, 1 — включено. Значение при пропуске зависит от перегрузки. |
-| `maxZ` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `waitTarget` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `skillName` — Обязательная строка — точное английское имя навыка, например "Hiding", "Anatomy" или "Meditation". Регистр не важен; пробелы и подчёркивания автоматически не исправляются. Номер навыка, serial, self, расстояние, notoriety, maxZ и ожидание сюда не передаются. [Все имена](Skill-Catalog).
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer: 1/TRUE — клиент принял запрос; 0/FALSE — неизвестное имя либо локальный отказ. Это не успешный результат навыка, рост навыка или признак скрытности. Для скрытности читайте Hidden(). Можно писать IF UO.UseSkill("Hiding") THEN либо сравнивать с 1/TRUE. Отсутствующий или лишний аргумент — ошибка вызова.
+
+## Поведение
+
+- Единственная форма: UO.UseSkill(skillName). Второго и последующих параметров нет. Поиск, цель и ожидание выполняются другими командами.
+- Hiding и Meditation не требуют выбора другого объекта. Не готовьте для них WaitTargetObject: оставшаяся очередь может ответить следующему постороннему прицелу.
+- Anatomy использует прицел. Вызовите UseSkill("Anatomy") и выберите персонажа мышкой. Для автоматического ответа сначала выполните WaitTargetObject, затем UseSkill: так не пропустите быстрый ответ сервера.
+- UseSkill не создаёт и не очищает очередь target. Если вы подготовили ответ, очистите его CancelWaitTarget при отказе/тайм-ауте. Другие сценарии с прицелом одновременно не запускайте.
+- Poisoning, Provocation и другие многошаговые навыки требуют отдельной обработки дополнительных целей/инструментов. Один заранее выбранный объект не завершает любой навык.
+- Название в словаре не гарантирует применение без инструмента. Для добычи нужен инструмент; заклинания вызываются Cast. Правила и успешность определяет сервер.
+- Принятый запрос обновляет TicksSkill. Команда не ждёт скрытность, эффект, повышение навыка или расходование очереди.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. ConvertSkillName
+
+Ищет имя без учёта регистра во встроенном словаре.
+
+Не преобразует номер в название.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertSkillName`.
+
+#### 2. UseSkillCore
+
+Разрешает имя, вызывает bridge и при принятии обновляет TicksSkill.
+
+Не ищет персонажа и не меняет target.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UseSkillCore`.
+
+#### 3. UseSkill
+
+Проверяет соединение и передаёт запрос GameActions.UseSkill на игровой поток.
+
+Принятие не доказывает успех на сервере.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseSkill`.
+
+Ниже самостоятельные сценарии. UseSkill всегда получает только название.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Скрыться через Hiding
 
 ```vb
 SUB Main()
-    VAR accepted = UO.UseSkill('Hiding')
-    UO.Print(CStr(accepted))
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    VAR arg1 = 'Hiding' # skill
-    VAR arg2 = self # target
-    VAR arg3 = 5 # distance
-    VAR arg4 = -1 # notoriety
-    VAR arg5 = 1 # nearest
-    VAR arg6 = 6 # maxZ
-    VAR arg7 = 7 # waitTarget
-    VAR result = UO.UseSkill(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    VAR result = UO.UseSkill('Hiding', self)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR result = UO.UseSkill('Hiding', self, 5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.UseSkill('Hiding', self, 5, -1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.UseSkill('Hiding', self, 5, -1, 1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    VAR result = UO.UseSkill('Hiding', self, 5, -1, 1, 6)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    VAR arg1 = 'Hiding' # skillName
-    VAR result = UO.UseSkill(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    IF NOT UO.Connected() OrElse UO.Dead() OrElse UO.Hidden() THEN
+        RETURN
+    END IF
+    IF NOT UO.UseSkill("Hiding") THEN
+        UO.Print("Hiding request rejected")
+        RETURN
+    END IF
+    # Пауза примера, а не параметр навыка.
+    WAIT(1000)
+    IF UO.Hidden() THEN
+        UO.Print("Character is hidden")
+    ELSE
+        UO.Print("Not hidden yet; check the game journal")
     END IF
 END SUB
 ```
 
-### Пример 9
+**Разбор параметров и выполнения:**
+
+- Hiding — единственный аргумент. WAIT(1000) даёт время для ответа; Hidden читает полученный флаг. Возврат 1 у UseSkill ещё не означает, что вы скрылись.
+
+### Пример 2. Anatomy с отдельно подготовленной целью
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'Hiding' # skillName
-    VAR result = UO.UseSkill(arg1)
-    RETURN result
-END FUNCTION
-
 SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
+    # Сначала выберите нужного персонажа игровым прицелом.
+    VAR mobile = ASC(UO.GetSerial("lasttarget"), 0)
+    IF mobile <= 0 OrElse mobile >= 0x40000000 OrElse NOT UO.Exists(mobile) THEN
+        RETURN
+    END IF
+    UO.CancelWaitTarget()
+    TRY
+        UO.WaitTargetObject(mobile)
+        IF UO.UseSkill("Anatomy") THEN
+            WAIT(1500)
+        END IF
+    FINALLY
+        UO.CancelWaitTarget()
+    END TRY
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_24`
-- `InjectionScript.Runtime.InjectionApiUO.UseSkill`
+- Anatomy — единственный параметр UseSkill; mobile относится к WaitTargetObject. ASC переводит hex-строку GetSerial в число для проверки диапазона. 1500 — миллисекунды ожидания в примере. Finally убирает оставшуюся очередь; результат Anatomy смотрите в игре.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 3. Meditation и наблюдение за маной
 
-```csharp
-return new InjectionValue(arguments[0].Kind == InjectionValueKind.String ? UseSkill(Text(0)) : bridge.UseSkill(Arg(0)));
+```vb
+SUB Main()
+    IF NOT UO.Connected() OrElse UO.Dead() THEN
+        RETURN
+    END IF
+    VAR before = UO.Mana()
+    IF NOT UO.UseSkill("Meditation") THEN
+        UO.Print("Meditation request rejected")
+        RETURN
+    END IF
+    # Не мешайте медитации движением и другими действиями.
+    WAIT(2000)
+    IF UO.Mana() > before THEN
+        UO.Print("Mana increased")
+    ELSE
+        UO.Print("No mana increase observed yet")
+    END IF
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Meditation вызывается без цели. before хранит прежнюю ману, 2000 — период наблюдения. Рост маны может иметь другие причины; это не доказательство медитации и не обещание фиксированной скорости восстановления.
+
+## Skills / Навыки
+
+[Skills / Навыки](Skill-Catalog)

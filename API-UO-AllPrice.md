@@ -1,8 +1,8 @@
 # UO.AllPrice
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index)
+**ClassicUO / Basic IDE**
 
-ClassicUO • Runtime API
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index)
 
 <!-- yoko-manual: 1 -->
 
@@ -154,3 +154,7 @@ END SUB
 
 - Аргументов нет: выключается режим и удаляются ожидающие ответы.
 - Уже установленная сервером цена не меняется. Следующий запрос цены пользователь заполняет сам.
+
+## Shop lists / Списки покупки и продажи
+
+[Shop lists / Списки покупки и продажи](Shop-Lists)

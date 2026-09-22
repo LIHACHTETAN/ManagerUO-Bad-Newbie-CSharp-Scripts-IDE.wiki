@@ -70,3 +70,7 @@ bridge.ClearAutoShopRules(); return InjectionValue.Unit;
 [Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
 
 </details>
+
+## Shop lists / Списки покупки и продажи
+
+[Shop lists / Списки покупки и продажи](Shop-Lists)

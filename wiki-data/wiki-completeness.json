@@ -3,21 +3,21 @@
   "complete": false,
   "scope": "All published primary command/value cards against the current compiled registry; structural findings require source review. No gameplay certification.",
   "counts": {
-    "wikiPagesScanned": 2131,
+    "wikiPagesScanned": 2215,
     "commandNames": 814,
-    "registeredOverloads": 1316,
+    "registeredOverloads": 1302,
     "registeredValues": 191,
     "uniqueCommandAndValueCards": 882,
-    "cardsWithStructuralFindings": 348,
+    "cardsWithStructuralFindings": 341,
     "guideLocalePages": 520,
     "missingGuideLocalePages": 0,
     "objectMemberRegistrations": 34,
     "unmentionedObjectMembers": 0,
-    "pagesContainingGenericText": 277,
-    "genericParameterOrBehaviorText": 277,
-    "examplesAssignUnitResult": 39,
-    "missingReturnExplanation": 129,
-    "identicalExamples": 110
+    "pagesContainingGenericText": 270,
+    "genericParameterOrBehaviorText": 270,
+    "examplesAssignUnitResult": 38,
+    "missingReturnExplanation": 124,
+    "identicalExamples": 109
   },
   "cards": [
     {
@@ -2057,26 +2057,12 @@
     {
       "name": "UO.Cast",
       "page": "API-UO-Cast",
-      "overloads": 8,
+      "overloads": 1,
       "runtimeValue": false,
       "parameterNames": [
-        "SpellID",
-        "distance",
-        "maxZ",
-        "nearest",
-        "notoriety",
-        "spell",
-        "spellName",
-        "target",
-        "wait"
+        "spellName"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.CastAbility",
@@ -3663,13 +3649,7 @@
         "type8",
         "type9"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.FindAtCoord",
@@ -3721,13 +3701,7 @@
         "notoriety8",
         "notoriety9"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.FindCount",
@@ -3826,14 +3800,7 @@
         "notoriety",
         "type"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "according to the command",
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.FindQuantity",
@@ -4070,14 +4037,7 @@
       "parameterNames": [
         "target"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.GetAbilityID",
@@ -10117,18 +10077,7 @@
       "overloads": 1,
       "runtimeValue": false,
       "parameterNames": [],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Эффект и ограничения зависят от команды"
-        ],
-        "identicalExamples": [
-          [
-            1,
-            2,
-            3
-          ]
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.Track",
@@ -10584,26 +10533,12 @@
     {
       "name": "UO.UseSkill",
       "page": "API-UO-UseSkill",
-      "overloads": 8,
+      "overloads": 1,
       "runtimeValue": false,
       "parameterNames": [
-        "SkillName",
-        "distance",
-        "maxZ",
-        "nearest",
-        "notoriety",
-        "skill",
-        "skillName",
-        "target",
-        "waitTarget"
+        "skillName"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.UseType",
@@ -15222,7 +15157,6 @@
     "api-uo-cancelgump",
     "api-uo-cancelmenu",
     "api-uo-cancelmove",
-    "api-uo-cast",
     "api-uo-castability",
     "api-uo-changejournallength",
     "api-uo-changeprofile",
@@ -15278,14 +15212,10 @@
     "api-uo-fillnewwindow",
     "api-uo-filterspeech",
     "api-uo-filterweather",
-    "api-uo-findanytype",
-    "api-uo-findbynotoriety",
-    "api-uo-findnotoriety",
     "api-uo-fixtalk",
     "api-uo-fixwalk",
     "api-uo-forget",
     "api-uo-funrunning",
-    "api-uo-gate",
     "api-uo-getabilityid",
     "api-uo-getabilityname",
     "api-uo-geteasyuo",
@@ -15419,7 +15349,6 @@
     "api-uo-textclose",
     "api-uo-textopen",
     "api-uo-textprint",
-    "api-uo-togglefly",
     "api-uo-track",
     "api-uo-unequip",
     "api-uo-unequipitems",
@@ -15440,7 +15369,6 @@
     "api-uo-userobject",
     "api-uo-usesecondaryability",
     "api-uo-useselfpaperdollscroll",
-    "api-uo-useskill",
     "api-uo-usetype",
     "api-uo-usevirtue",
     "api-uo-useworldobject",

@@ -38,3 +38,10 @@
 - [Движение и путь](UO-Topic-movement)
 - [Гампы](UO-Topic-gumps)
 - [Возвращаемые значения](Runtime-API-Return-Values)
+
+### Каталоги значений
+
+- [Каталоги значений](Reference-Catalogs)
+- [Все заклинания](Spell-Catalog)
+- [Навыки](Skill-Catalog)
+- [Списки покупки и продажи](Shop-Lists)

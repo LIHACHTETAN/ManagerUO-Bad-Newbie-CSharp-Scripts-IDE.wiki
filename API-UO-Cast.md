@@ -4,154 +4,148 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Magic](UO-Topic-magic)
 
-Отправляет запрос на применение заклинания/навыка. Строковая форма с одним аргументом возвращает 1 при принятии запроса клиентом и 0 при неизвестном имени или отказе. Это не подтверждение успешного эффекта на сервере. Форма с target сначала ставит цель в очередь, затем отправляет действие. Компактные формы с target=0/-1 ищут персонажа по фильтрам; явный serial используется напрямую. Последний флаг wait/waitTarget включает ожидание расходования очереди target до 1000 мс; при тайм-ауте возвращается 0 и очередь очищается. Флаг не является длительностью в миллисекундах.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Запрашивает применение заклинания по названию. Ровно один параметр: spellName, например UO.Cast("Heal"). Цель выбирается отдельно: мышкой появившимся прицелом либо через WaitTargetObject перед Cast. Принятие запроса не подтверждает успешный эффект.
+
+## Точный синтаксис
 
 ```text
 UO.Cast(spellName:String) -> Integer
-UO.Cast(SpellID:Any) -> Any
-UO.Cast(spellName:Any, target:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any, nearest:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, wait:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Единственная форма вызова: ровно одно название в кавычках. Дополнительных параметров нет.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `spellName` | Named runtime value (Spell); use the exact registered/saved name expected by Cast. |
-| `SpellID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `target` | Object/mobile serial or a supported Basic object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
-| `spell` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `distance` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `nearest` | Логический флаг: 0 — выключено, 1 — включено. Значение при пропуске зависит от перегрузки. |
-| `maxZ` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `wait` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `spellName` — Обязательная строка — английское название заклинания в кавычках: "Heal", "Cure", "Greater Heal". Имена не переводятся вместе с интерфейсом. Словарь также распознаёт встроенные алиасы и слова заклинаний. Числовой ID, включая строку "29", target, расстояние, notoriety, maxZ и ожидание не являются параметрами Cast. [Все имена и школы](Spell-Catalog).
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer: 1/TRUE — клиент принял запрос; 0/FALSE — название не распознано либо запрос локально отклонён. Можно писать IF UO.Cast("Heal") THEN либо сравнивать с 1/TRUE. Это не ID заклинания и не подтверждение лечения/урона. Отсутствующий или лишний аргумент вызывает ошибку. Прицел и завершение заклинания команда не ожидает.
+
+## Поведение
+
+- Единственная форма: UO.Cast(spellName). Второго и следующих аргументов нет. Поиск цели, подготовка ответа, ожидание и очистка выполняются отдельными командами.
+- Для ручного выбора очистите свою прежнюю очередь CancelWaitTarget, вызовите Cast и щёлкните нужный объект прицелом. Сам Cast очередь не очищает: сценарий мог подготовить её заранее.
+- Для автоматической цели сначала вызовите WaitTargetObject(serial/алиас), затем Cast(name). Такой порядок позволяет ответить на быстрый прицел сервера. Для заклинаний без прицела ответ не подготавливайте.
+- Сервер определяет доступность заклинания, ресурсы, допустимую цель, дальность и эффект. Положительный результат подтверждает только локальное принятие запроса.
+- Подготовленная очередь может остаться при отказе сервера без прицела. Удалите её CancelWaitTarget после ограниченного ожидания или локального отказа. Не запускайте параллельно другие сценарии с target.
+- Принятый запрос обновляет TicksSpell. Cast не ждёт анимацию, лечение или изменение HP. Каталожный ID объясняет внутренний протокол, но не заменяет название в аргументе.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. Cast
+
+Отвергает числовое обозначение вместо названия и вызывает CastCore.
+
+Возвращает 1/0; параметры target не зарегистрированы.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Cast`.
+
+#### 2. ConvertSpellName
+
+Разрешает имя/алиас по книгам клиента и встроенному словарю.
+
+Внутренний ID используется при отправке.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertSpellName`.
+
+#### 3. CastCore
+
+Вызывает bridge.Cast и обновляет TicksSpell при принятии.
+
+Очередь цели не изменяет.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CastCore`.
+
+#### 4. Cast
+
+Проверяет ID, соединение и смерть, передаёт CastSpell на игровой поток.
+
+Принятие запроса не подтверждает эффект.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Cast`.
+
+CastAtObject ниже — полностью приведённая пользовательская функция. У неё собственные параметры, а UO.Cast внутри получает только одно название.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Cure: выбрать цель мышкой
 
 ```vb
 SUB Main()
-    VAR accepted = UO.Cast('Heal', self)
-    UO.Print(CStr(accepted))
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    VAR arg1 = 'Heal' # spell
-    VAR arg2 = self # target
-    VAR arg3 = 5 # distance
-    VAR arg4 = -1 # notoriety
-    VAR arg5 = 1 # nearest
-    VAR arg6 = 6 # maxZ
-    VAR arg7 = 7 # wait
-    VAR result = UO.Cast(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    VAR result = UO.Cast('Heal', self)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR result = UO.Cast('Heal', self, 5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.Cast('Heal', self, 5, -1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.Cast('Heal', self, 5, -1, 1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    VAR result = UO.Cast('Heal', self, 5, -1, 1, 6)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    VAR arg1 = 'Heal' # spellName
-    VAR result = UO.Cast(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    UO.CancelWaitTarget()
+    IF UO.Cast("Cure") THEN
+        UO.Print("Choose the character with the spell cursor")
+    ELSE
+        UO.Print("Cure request rejected")
     END IF
 END SUB
 ```
 
-### Пример 9
+**Разбор параметров и выполнения:**
+
+- Cure — единственный аргумент Cast. После запуска выберите персонажа игровым прицелом. Серверный отказ и результат проверяйте в игре.
+
+### Пример 2. Heal: отдельная цель на себя
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'Heal' # spellName
-    VAR result = UO.Cast(arg1)
-    RETURN result
-END FUNCTION
-
 SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
+    UO.CancelWaitTarget()
+    TRY
+        # Цель задаётся другой командой до запроса каста.
+        UO.WaitTargetObject("self")
+        IF UO.Cast("Heal") THEN
+            WAIT(3000)
+        END IF
+    FINALLY
+        UO.CancelWaitTarget()
+    END TRY
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_25`
-- `InjectionScript.Runtime.InjectionApiUO.Cast`
+- self — аргумент WaitTargetObject; Heal — единственный аргумент Cast. 3000 — три секунды для прицела в этом примере, не гарантия завершения лечения. Finally удаляет оставшийся ответ и при отказе.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 3. Полная функция для выбранного союзника
 
-```csharp
-return new InjectionValue(arguments[0].Kind == InjectionValueKind.String ? Cast(Text(0)) : bridge.Cast(Arg(0)));
+```vb
+SUB Main()
+    # Сначала выберите персонажа, которого собираетесь лечить.
+    VAR target = ASC(UO.GetSerial("lasttarget"), 0)
+    IF CastAtObject("Greater Heal", target, 4000) THEN
+        UO.Print("Request sent; verify healing in the game")
+    END IF
+END SUB
+
+FUNCTION CastAtObject(spellName, target, cleanupDelayMs)
+    IF NOT UO.Connected() OrElse UO.Dead() OrElse target <= 0 OrElse NOT UO.Exists(target) THEN
+        RETURN FALSE
+    END IF
+    VAR accepted = FALSE
+    UO.CancelWaitTarget()
+    TRY
+        UO.WaitTargetObject(target)
+        accepted = UO.Cast(spellName)
+        IF accepted THEN
+            WAIT(cleanupDelayMs)
+        END IF
+    FINALLY
+        UO.CancelWaitTarget()
+    END TRY
+    RETURN accepted
+END FUNCTION
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- spellName, target, cleanupDelayMs — параметры вашей функции CastAtObject, не перегрузка UO.Cast. Внутри Cast принимает только spellName. ASC переводит строковый ID в число; 4000 — задержка очистки очереди. TRUE означает принятие запроса, не успех лечения.
+
+## Spells / Заклинания
+
+[Spells / Заклинания](Spell-Catalog)

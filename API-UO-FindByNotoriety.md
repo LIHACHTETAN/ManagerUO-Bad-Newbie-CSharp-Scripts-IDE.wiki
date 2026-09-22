@@ -4,9 +4,11 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
-Ищет загруженного персонажа по расстоянию и маске notoriety. Возвращает serial или 0. Принимает от 2 до 32 аргументов: distance и до 31 значения notoriety. Маска может передаваться также строкой или массивом; применяются общие фильтры поиска.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Находит ближайшего другого персонажа/NPC с одним из указанных статусов notoriety. Полезна, когда нужно сначала выбрать противника, союзника или наблюдаемую цель, а уже потом отдельно решать, атаковать ли её или следовать за ней.
+
+## Точный синтаксис
 
 ```text
 UO.FindByNotoriety(distance:Any, notoriety:Any) -> Integer
@@ -42,419 +44,162 @@ UO.FindByNotoriety(distance:Any, notoriety:Any, notoriety2:Any, notoriety3:Any, 
 UO.FindByNotoriety(distance:Any, notoriety:Any, notoriety2:Any, notoriety3:Any, notoriety4:Any, notoriety5:Any, notoriety6:Any, notoriety7:Any, notoriety8:Any, notoriety9:Any, notoriety10:Any, notoriety11:Any, notoriety12:Any, notoriety13:Any, notoriety14:Any, notoriety15:Any, notoriety16:Any, notoriety17:Any, notoriety18:Any, notoriety19:Any, notoriety20:Any, notoriety21:Any, notoriety22:Any, notoriety23:Any, notoriety24:Any, notoriety25:Any, notoriety26:Any, notoriety27:Any, notoriety28:Any, notoriety29:Any, notoriety30:Any, notoriety31:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `distance` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety` | Notoriety code: 0 unknown, 1 blue, 2 green, 3 attackable grey, 4 criminal grey, 5 orange enemy, 6 red murderer, 7 invulnerable yellow. |
-| `notoriety2` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety3` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety4` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety5` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety6` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety7` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety8` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety9` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety10` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety11` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety12` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety13` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety14` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety15` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety16` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety17` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety18` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety19` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety20` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety21` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety22` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety23` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety24` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety25` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety26` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety27` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety28` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety29` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety30` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `notoriety31` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `distance` — Горизонтальный радиус в клетках включительно: 5 допускает расстояние 0..5. Расстояние — max(abs(dx),abs(dy)), поэтому соседняя диагональ тоже 1. По умолчанию или при отрицательном числе берётся UO.FindDistance(), а не безлимитный поиск. 0 оставляет ту же клетку X/Y. Не длина маршрута; препятствия и этажи этим параметром не проверяются.
+- `notoriety` — Статус отношения к персонажу, полученный от сервера: 0 — неизвестный, 1 — Innocent, 2 — Ally, 3 — Gray, 4 — Criminal, 5 — Enemy, 6 — Murderer, 7 — Invulnerable. Число означает один статус; "5|6" или массив чисел — любой из перечисленных. Это не цвет одежды и не класс. Отрицательное число (обычно -1), 0xFFFF, "any", пустая строка или пустой массив отдельно отключают этот фильтр. Некорректная строка без допустимых чисел не находит никого. Порядок статусов приоритет не задаёт. Фильтр 5 выбирает Enemy, а не автоматически любого NPC/монстра; реальные значения зависят от сервера.Несколько значений объединяются как OR: число 5, строка "5|6" либо плоский массив чисел/числовых строк. Можно смешать плоский массив и отдельные аргументы. Порядок значений приоритет не задаёт. Нечисловые токены исключаются; полностью ошибочная маска не находит ничего. Вложенные массивы не являются числами и игнорируются как ошибочные элементы; многомерные маски не поддерживаются.
+- `notoriety2` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety3` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety4` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety5` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety6` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety7` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety8` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety9` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety10` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety11` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety12` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety13` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety14` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety15` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety16` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety17` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety18` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety19` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety20` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety21` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety22` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety23` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety24` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety25` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety26` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety27` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety28` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety29` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety30` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
+- `notoriety31` — Необязательная дополнительная маска notoriety; те же формы, что у notoriety. Объединяется с предыдущими через OR, не задаёт отдельный радиус, hue, Z или приоритет.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer — serial выбранного mobile или 0, если подходящего нет. Это ID, а не graphic/type, число найденных объектов или TRUE/FALSE: используйте IF found <> 0 THEN, не found = TRUE. Найденный ID можно передать UO.AddObject, UO.Attack или UO.Follow, но каждое игровое действие вызывается отдельно.
+
+## Поведение
+
+- Поиск читает только mobiles, уже загруженные клиентом; уничтоженные записи и Ignore исключены. Сам вызов не открывает target, не атакует, не идёт к цели и не запрашивает у сервера удалённые объекты.
+- Расстояние — геометрическое max(abs(dx),abs(dy)), не длина маршрута. Близость не гарантирует отсутствие стены или доступность другого этажа. Состояние может измениться после возврата.
+- Жизнь, скрытность и линия обзора автоматически не проверяются. Если они важны, используйте GetMobiles с aliveOnly/visibleOnly либо свои проверки. Наличие у сервера статуса Enemy не делает любого NPC подходящим.
+- Не изменяет FindItem, FindCount или GetFoundItems. Эти поля могут содержать результаты предыдущей другой команды: используйте непосредственно возвращённый ID.
+- Минимум два аргумента: distance, notoriety. Максимум 32: радиус и до 31 маски. Для большего числа значений передайте плоский массив одним аргументом. Удаление фильтра: -1/any/0xFFFF/пустая строка или пустой массив отдельно. Если рядом указаны конкретные коды, они сохраняют ограничение.
+- Исключает self. Соблюдает UO.FindVertical() как предел разности Z; параметра maxZ в этой команде нет. Всегда выбирает ближайшего, при равенстве — меньший serial. Аргумент после notoriety — ещё notoriety, не nearest и не body.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. RegisterCompactSearchApi
+
+Регистрирует точное число аргументов и имена параметров.
+
+Параметры не превращаются в параметры другой команды с похожим названием.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCompactSearchApi`.
+
+#### 2. FindFilteredMobileSerial
+
+Подготавливает маску и ограничения запроса.
+
+Возвращает первый подходящий serial или Integer 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindFilteredMobileSerial`.
+
+#### 3. ParseIntMask
+
+Преобразует скаляры и элементы плоской маски в множество целых чисел.
+
+Полностью ошибочная маска получает маркер отсутствия совпадений; вложенный массив не превращается в 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ParseIntMask`.
+
+#### 4. CombineMask
+
+Объединяет отдельные аргументы и элементы переданных плоских массивов.
+
+Первый distance не включается в маску.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CombineMask`.
+
+#### 5. FilterMobiles
+
+Исключает self/Ignore, проверяет расстояние, Z и разрешённые notoriety.
+
+Результат сортируется по расстоянию, затем serial; FindItem не обновляется.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FilterMobiles`.
+
+Примеры показывают готовые процедуры и полные пользовательские функции; внутренние C#-методы отдельно из BASIC не вызываются.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Выбрать ближайшую цель и сохранить её имя
 
 ```vb
 SUB Main()
-    VAR found = UO.FindByNotoriety(10, 6)
-    UO.Print(CStr(found))
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    VAR found = UO.FindByNotoriety(10, 3, 6)
-    UO.Print(CStr(found))
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    VAR found = UO.FindByNotoriety(5, 6)
-    IF found = 0 THEN
-        UO.Print('No matching mobile')
-    ELSE
-        UO.Info(found)
+    # 12 — радиус, 5|6 — Enemy или Murderer, а не body.
+    VAR found = UO.FindByNotoriety(12, "5|6")
+    IF found <> 0 THEN
+        UO.AddObject("opponent", found)
+        UO.Print("Selected: " + UO.GetName(found))
     END IF
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Сохранённый opponent можно использовать позже; этот пример не атакует. Также действует текущий FindVertical, даже если цель близка по X/Y.
+
+### Пример 2. Список статусов из массива плюс отдельный код
 
 ```vb
 SUB Main()
-    VAR arg1 = 5 # distance
-    VAR arg2 = -1 # notoriety
-    VAR arg3 = 3 # notoriety2
-    VAR arg4 = 4 # notoriety3
-    VAR arg5 = 5 # notoriety4
-    VAR arg6 = 6 # notoriety5
-    VAR arg7 = 7 # notoriety6
-    VAR arg8 = 8 # notoriety7
-    VAR arg9 = 9 # notoriety8
-    VAR arg10 = 10 # notoriety9
-    VAR arg11 = 11 # notoriety10
-    VAR arg12 = 12 # notoriety11
-    VAR arg13 = 13 # notoriety12
-    VAR arg14 = 14 # notoriety13
-    VAR arg15 = 15 # notoriety14
-    VAR arg16 = 16 # notoriety15
-    VAR arg17 = 17 # notoriety16
-    VAR arg18 = 18 # notoriety17
-    VAR arg19 = 19 # notoriety18
-    VAR arg20 = 20 # notoriety19
-    VAR arg21 = 21 # notoriety20
-    VAR arg22 = 22 # notoriety21
-    VAR arg23 = 23 # notoriety22
-    VAR arg24 = 24 # notoriety23
-    VAR arg25 = 25 # notoriety24
-    VAR arg26 = 26 # notoriety25
-    VAR arg27 = 27 # notoriety26
-    VAR arg28 = 28 # notoriety27
-    VAR arg29 = 29 # notoriety28
-    VAR arg30 = 30 # notoriety29
-    VAR arg31 = 31 # notoriety30
-    VAR arg32 = 32 # notoriety31
-    VAR result = UO.FindByNotoriety(arg1, arg2, arg3, arg4, arg5, arg6, arg7, arg8, arg9, arg10, arg11, arg12, arg13, arg14, arg15, arg16, arg17, arg18, arg19, arg20, arg21, arg22, arg23, arg24, arg25, arg26, arg27, arg28, arg29, arg30, arg31, arg32)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 9
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 10
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 11
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 12
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 13
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 14
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 15
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 16
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 17
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 18
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 19
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 20
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 21
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 22
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 23
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 24
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 25
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 26
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 27
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 28
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 29
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 30
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 31
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 32
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 33
-
-```vb
-SUB Main()
-    VAR result = UO.FindByNotoriety(5, -1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 34
-
-```vb
-SUB Main()
-    VAR arg1 = 5 # distance
-    VAR arg2 = -1 # notoriety
-    VAR result = UO.FindByNotoriety(arg1, arg2)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    DIM allowed[0]
+    allowed[0] = 5
+    VAR found = UO.FindByNotoriety(8, allowed, 6)
+    # Это уже отдельное игровое действие, а не часть поиска.
+    IF found <> 0 AndAlso NOT UO.IsDead(found) THEN
+        UO.Attack(found)
     END IF
 END SUB
 ```
 
-### Пример 35
+**Разбор параметров и выполнения:**
+
+- allowed содержит Enemy, отдельный 6 добавляет Murderer. Статусы объединяются, а не сортируются по приоритету. Пример запрашивает атаку одного найденного живого mobile; правила сервера определяют допустимость.
+
+### Пример 3. Полная функция поиска на одинаковой высоте
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 5 # distance
-    VAR arg2 = -1 # notoriety
-    VAR result = UO.FindByNotoriety(arg1, arg2)
-    RETURN result
+SUB Main()
+    VAR found = FindOpponentAtSameLevel(10)
+    IF found <> 0 THEN
+        UO.AddObject("same_level", found)
+    END IF
+END SUB
+
+FUNCTION FindOpponentAtSameLevel(radius)
+    # Сохраняем настройку этого runtime и восстанавливаем её после поиска.
+    VAR previous = UO.FindVertical()
+    TRY
+        UO.FindVertical(0)
+        RETURN UO.FindByNotoriety(radius, "5|6")
+    FINALLY
+        UO.FindVertical(previous)
+    END TRY
 END FUNCTION
-
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__341_6`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- radius — радиус X/Y в клетках. FindVertical(0) требует одинаковую Z; это не проверка этажа или стен. Функция возвращает ID/0, а Finally сохраняет настройку других частей скрипта.

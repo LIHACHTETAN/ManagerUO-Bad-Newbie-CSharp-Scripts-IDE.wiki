@@ -4,6 +4,10 @@
 
 Заклинания, способности и перемещение магией. Для направленного действия заранее настройте цель и проверьте условия применения.
 
+## Заклинания: все названия и номера
+
+[Открыть полный каталог и примеры](Spell-Catalog)
+
 ## Разделы
 
 
@@ -43,7 +47,8 @@
 
 ```vb
 SUB Main()
-    VAR accepted = UO.Cast('Heal', self)
+    UO.WaitTargetObject('self')
+    VAR accepted = UO.Cast('Heal')
     UO.Print(CStr(accepted))
 END SUB
 ```

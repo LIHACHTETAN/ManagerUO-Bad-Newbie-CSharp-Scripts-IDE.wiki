@@ -4,77 +4,141 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
 
-Переключает режим полёта для персонажа-Гаргульи.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Запрашивает переключение полёта собственного Gargoyle: с земли — в полёт, из полёта — на землю. Это действие, а UO.Flying() только проверяет состояние. Команда пригодится перед маршрутом, требующим определённого режима.
+
+## Точный синтаксис
 
 ```text
 UO.ToggleFly() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Unit — значения нет. Это не TRUE/FALSE и не подтверждение сервера. Фактический результат проверяйте через UO.Flying() после обработки серверного ответа.
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+## Поведение
+
+- Единственная форма — UO.ToggleFly(), без ID, координат и параметра TRUE/FALSE. Относится к своему персонажу; полёт другого mobile изменить нельзя.
+- Отправляет запрос 0xBF с подкомандой 0x0032. Сам вызов не проверяет расу, версию протокола, разрешения сервера и текущий режим; выбирайте его для собственного Gargoyle на сервере с поддержкой полёта.
+- Сервер может отказать, а обновление состояния приходит позже. Не вызывайте ToggleFly в цикле ожидания: повторный запрос может отменить предыдущее переключение. Отправьте один запрос и читайте Flying до тайм-аута.
+- Высота Z и признак полёта — разные данные. UO.Flying() возвращает Integer 1/TRUE либо 0/FALSE; FALSE также возможен при отсутствии персонажа или старом протоколе.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. ExecuteClientApiCompatibility
+
+Ветка togglefly вызывает bridge.ToggleFly.
+
+Немедленно возвращает Unit, не ожидая подтверждения режима.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ToggleFly
+
+Через Invoke выполняет отправку на игровом потоке.
+
+Не присваивает новый флаг Flying локально.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ToggleFly`.
+
+#### 3. Send_ToggleGargoyleFlying
+
+Формирует пакет 0xBF / 0x0032.
+
+Принятие и новый статус определяет сервер; API не возвращает подтверждение.
+
+Исходник проекта: `src/ClassicUO.Client/Network/OutgoingPackets.cs`; функция `Send_ToggleGargoyleFlying`.
+
+EnsureFlight ниже — полностью приведённая функция BASIC: проверяет исходный режим, отправляет одну команду и ждёт состояние ограниченное время.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Включить полёт при необходимости и проверить результат
 
 ```vb
 SUB Main()
-    UO.ToggleFly()
+    # timeoutMs = 2000; poll interval = 50 ms; at most one toggle request.
+    IF EnsureFlight(2000) THEN
+        UO.Print("Flight confirmed; ready for the next stage")
+    ELSE
+        UO.Print("Flight not confirmed; route was not started")
+    END IF
 END SUB
+
+FUNCTION EnsureFlight(timeoutMs)
+    IF NOT UO.Connected() OrElse UO.Dead() THEN
+        RETURN FALSE
+    END IF
+    IF UO.Flying() THEN
+        RETURN TRUE
+    END IF
+    UO.ToggleFly()
+    VAR waited = 0
+    WHILE waited < timeoutMs
+        IF NOT UO.Connected() THEN
+            RETURN FALSE
+        END IF
+        IF UO.Flying() THEN
+            RETURN TRUE
+        END IF
+        WAIT(50)
+        waited += 50
+    WEND
+    RETURN UO.Flying()
+END FUNCTION
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Пример предназначен для своего Gargoyle на поддерживающем полёт сервере. EnsureFlight(timeoutMs) возвращает 1/TRUE, если наблюдён полёт, иначе 0/FALSE. 2000 — предел ожидания в миллисекундах; проверки каждые 50 мс. Если уже летите, ToggleFly не вызывается. Отправляется не больше одного запроса, затем проверяется ответное состояние. Пауза скрипта/задержка планировщика могут увеличить реальное время.
+
+### Пример 2. Запросить посадку только во время полёта
 
 ```vb
 SUB Main()
-    UO.ToggleFly()
+    # Не меняем режим, если полёт уже выключен или персонаж отсутствует.
+    IF UO.Connected() AndAlso UO.Flying() THEN
+        UO.ToggleFly()
+        VAR checks = 0
+        WHILE UO.Connected() AndAlso UO.Flying() AndAlso checks < 40
+            WAIT(50)
+            checks += 1
+        WEND
+        IF UO.Connected() AndAlso NOT UO.Flying() THEN
+            UO.Print("Landing state observed")
+        ELSE
+            UO.Print("Landing not confirmed")
+        END IF
+    END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- До 40 ожиданий по 50 мс, только один запрос. Проверка Connected не даёт принять отключение за успешную посадку. Пауза скрипта может увеличить реальное время.
+
+### Пример 3. Команда ручного переключения для горячей клавиши
 
 ```vb
 SUB Main()
-    UO.ToggleFly()
+    # Осознанный toggle: состояние меняется в противоположную сторону.
+    IF UO.Connected() AndAlso NOT UO.Dead() THEN
+        UO.ToggleFly()
+    END IF
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.ToggleFly()
-END SUB
-
-SUB Main()
-    ReadResult()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.ToggleFly(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Назначьте Main на клавишу для одного запроса переключения. Это не EnsureFlight: повторное нажатие во время полёта запрашивает посадку. Повтор клавиши или два параллельных скрипта могут послать несколько запросов; ограничитель здесь не устанавливается.

@@ -402,19 +402,19 @@
       "status": "project-extension"
     },
     "uo.flying": {
-      "status": "project-extension"
+      "status": "reviewed-project-extension"
     },
     "isflying": {
       "status": "project-extension"
     },
     "uo.isflying": {
-      "status": "project-extension"
+      "status": "reviewed-project-extension"
     },
     "getflying": {
       "status": "project-extension"
     },
     "uo.getflying": {
-      "status": "project-extension"
+      "status": "reviewed-project-extension"
     },
     "life": {
       "status": "project-extension"
@@ -1143,6 +1143,27 @@
       "status": "reviewed-project-extension"
     },
     "uo.uoamessage": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.cast": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.findanytype": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.findbynotoriety": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.findnotoriety": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.gate": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.togglefly": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.useskill": {
       "status": "reviewed-project-extension"
     }
   }

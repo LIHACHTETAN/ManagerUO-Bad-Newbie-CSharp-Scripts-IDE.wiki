@@ -4,9 +4,11 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
-Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Ищет другого mobile по одному body/type и разрешённой notoriety. Подходит, когда нужен определённый вид персонажа с нужным отношением; расширенные формы позволяют ограничить радиус, высоту и hue. Это только выбор объекта, не атака.
+
+## Точный синтаксис
 
 ```text
 UO.FindNotoriety(type:Any, notoriety:Any) -> Any
@@ -17,144 +19,129 @@ UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any, c
 UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any, color:Any, container:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `type` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
-| `notoriety` | Actual ClassicUO Mobile.Notoriety value or supported mask/string form; it is not inferred from hue/name/body. |
-| `distance` | Distance/radius in tiles. Explicit distance overrides the shared FindDistance state for overloads that provide it. |
-| `nearest` | Boolean ordering flag. TRUE selects/orders nearest matches first; FALSE preserves the runtime search order. |
-| `maxZ` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `color` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
-| `container` | Container serial or a runtime container sentinel such as backpack/ground, according to the command contract. |
+- `type` — Один числовой graphic тела или hex-строка; не serial, не type надетой вещи и не массив. -1 или 0xFFFF — любое тело.
+- `notoriety` — Статус отношения к персонажу, полученный от сервера: 0 — неизвестный, 1 — Innocent, 2 — Ally, 3 — Gray, 4 — Criminal, 5 — Enemy, 6 — Murderer, 7 — Invulnerable. Число означает один статус; "5|6" или массив чисел — любой из перечисленных. Это не цвет одежды и не класс. Отрицательное число (обычно -1), 0xFFFF, "any", пустая строка или пустой массив отдельно отключают этот фильтр. Некорректная строка без допустимых чисел не находит никого. Порядок статусов приоритет не задаёт. Фильтр 5 выбирает Enemy, а не автоматически любого NPC/монстра; реальные значения зависят от сервера. Несколько значений объединяются как OR: число 5, строка "5|6" либо плоский массив чисел/числовых строк. Можно смешать плоский массив и отдельные аргументы. Порядок значений приоритет не задаёт. Нечисловые токены исключаются; полностью ошибочная маска не находит ничего. Вложенные массивы не являются числами и игнорируются как ошибочные элементы; многомерные маски не поддерживаются. Особенность двухаргументной числовой формы: только отрицательный код отключает фильтр, числовой 0xFFFF считается буквальным кодом и обычно не находит никого.
+- `distance` — Горизонтальный радиус в клетках включительно: 5 допускает расстояние 0..5. Расстояние — max(abs(dx),abs(dy)), поэтому соседняя диагональ тоже 1. По умолчанию или при отрицательном числе берётся UO.FindDistance(), а не безлимитный поиск. 0 оставляет ту же клетку X/Y. Не длина маршрута; препятствия и этажи этим параметром не проверяются.
+- `nearest` — FALSE/0 по умолчанию: первый подходящий в порядке перечисления мира, без гарантии ближайшего или меньшего ID. TRUE/1: ближайший, при равенстве меньший serial.
+- `maxZ` — Максимум abs(Z цели - Z своего персонажа) включительно, в единицах Z мира. Это не число этажей и не клетки X/Y. maxZ=4 при Z игрока 10 допускает Z цели 6..14; 0 требует ровно одинаковую высоту. По умолчанию/при отрицательном числе берётся UO.FindVertical(). На лестнице равная Z может исключить нужную цель. Даже малая разность Z не доказывает доступность этажа.
+- `color` — Hue самого mobile: Integer или числовая/hex-строка. Отрицательное число (-1 по умолчанию) и 0xFFFF — любой hue; 0 — именно hue 0, а не любое значение. Не цвет полоски notoriety и не оттенок одежды. Цвет надетой вещи этот параметр не проверяет.
+- `container` — Отсутствует по умолчанию: мир. При указании допустимы ground/"ground"/UO.Ground(), числа 0/1, а также -1/"my" как совместимые обозначения мира именно в этой команде. Явный serial контейнера или "backpack" возвращает 0: внутри контейнера нет mobiles. Не добавляет поиск вещей.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Integer — serial выбранного mobile или 0, если подходящего нет. Это ID, а не graphic/type, число найденных объектов или TRUE/FALSE: используйте IF found <> 0 THEN, не found = TRUE. Найденный ID можно передать UO.AddObject, UO.Attack или UO.Follow, но каждое игровое действие вызывается отдельно.
 
-Uses real notoriety values; do not treat hue, body or name as substitutes. 0 means no matching mobile.
+## Поведение
+
+- Поиск читает только mobiles, уже загруженные клиентом; уничтоженные записи и Ignore исключены. Сам вызов не открывает target, не атакует, не идёт к цели и не запрашивает у сервера удалённые объекты.
+- Расстояние — геометрическое max(abs(dx),abs(dy)), не длина маршрута. Близость не гарантирует отсутствие стены или доступность другого этажа. Состояние может измениться после возврата.
+- Жизнь, скрытность и линия обзора автоматически не проверяются. Если они важны, используйте GetMobiles с aliveOnly/visibleOnly либо свои проверки. Наличие у сервера статуса Enemy не делает любого NPC подходящим.
+- От 2 до 7 аргументов. Для передачи maxZ нужно указать предыдущие distance и nearest. Для нескольких notoriety в этой команде используйте одну маску "5|6" или плоский массив во втором аргументе; третий аргумент — distance, не второй статус.
+- Важное различие форм: два аргумента с ЧИСЛОВОЙ notoriety вызывают bridge.FindNotoriety, сбрасывают старые FindItem/FindCount/GetFoundItems и записывают все совпадения. Два аргумента со СТРОКОЙ/МАССИВОМ, а также любые формы с 3..7 аргументами возвращают только ID, сохраняя прежние поля Find*. Не читайте FindCount как итог расширенного запроса.
+- Все формы исключают self и Ignore, используют предел Z; фильтры жив/видим и линия обзора отсутствуют. Отсутствие совпадений возвращает 0. Нечитаемый type/distance/maxZ/color вызывает ошибку преобразования.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. RegisterCompactSearchApi
+
+Регистрирует точное число аргументов и имена параметров.
+
+Параметры не превращаются в параметры другой команды с похожим названием.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCompactSearchApi`.
+
+#### 2. CompactFindNotoriety
+
+Подготавливает маску и ограничения запроса.
+
+Возвращает первый подходящий serial или Integer 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactFindNotoriety`.
+
+#### 3. ParseIntMask
+
+Преобразует скаляры и элементы плоской маски в множество целых чисел.
+
+Полностью ошибочная маска получает маркер отсутствия совпадений; вложенный массив не превращается в 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ParseIntMask`.
+
+#### 4. FindNotoriety
+
+Для двух аргументов с числовой notoriety сбрасывает Find* и регистрирует все подходящие mobiles.
+
+Возвращает первый найденный ID; учитывает FindDistance и FindVertical.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindNotoriety`.
+
+#### 5. FindFilteredMobileSerial
+
+Строка/массив notoriety или расширенная форма используют FilterMobiles и необязательную сортировку.
+
+Возвращает ID/0, не меняя общие Find* результаты.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindFilteredMobileSerial`.
+
+Примеры показывают готовые процедуры и полные пользовательские функции; внутренние C#-методы отдельно из BASIC не вызываются.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Простой поиск и число найденных персонажей
 
 ```vb
 SUB Main()
-    VAR result = UO.FindNotoriety(0x0190, 5)
+    # Числовая notoriety=5: эта форма заполняет Find*.
+    VAR found = UO.FindNotoriety(0x0190, 5)
+    IF found <> 0 THEN
+        UO.Print("Matching mobiles: " + CStr(UO.FindCount()))
+        UO.AddObject("first_match", found)
+    END IF
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- 0x0190 — один body, 5 — Enemy. Используются текущие FindDistance/FindVertical. Первый не обязательно ближайший; для ближайшего используйте расширенную форму.
+
+### Пример 2. Ближайший из двух статусов с ограничением высоты
 
 ```vb
 SUB Main()
-    VAR result = UO.FindNotoriety(0x0190, 5, 18, TRUE, 12, -1, backpack)
+    # Любой body; Enemy/Murderer; радиус 12; ближайший; |dZ|<=4.
+    VAR found = UO.FindNotoriety(-1, "5|6", 12, TRUE, 4, -1, ground)
+    IF found <> 0 THEN
+        UO.AddObject("near_enemy", found)
+    END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- -1 в первом параметре — любое тело; -1 в шестом — любой hue. ground — мир. FindCount после этой формы не обновлён; используйте found.
+
+### Пример 3. Массив статусов во втором параметре
 
 ```vb
 SUB Main()
-    VAR result = UO.FindNotoriety(0x0EED, -1)
-    UO.Print(CStr(result))
+    DIM allowed[1]
+    allowed[0] = 5
+    allowed[1] = 6
+    VAR found = UO.FindNotoriety(0x0191, allowed)
+    # Этот вариант возвращает ID, но не заменяет общий набор Find*.
+    IF found <> 0 THEN
+        UO.AddObject("allowed_mobile", found)
+        UO.Print("Selected ID: " + CStr(found))
+    END IF
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = 0x0EED # type
-    VAR arg2 = -1 # notoriety
-    VAR arg3 = 5 # distance
-    VAR arg4 = 1 # nearest
-    VAR arg5 = 5 # maxZ
-    VAR arg6 = -1 # color
-    VAR arg7 = backpack # container
-    VAR result = UO.FindNotoriety(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.FindNotoriety(0x0EED, -1, 5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1, 5)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    VAR result = UO.FindNotoriety(0x0EED, -1, 5, 1, 5, -1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 9
-
-```vb
-SUB Main()
-    VAR arg1 = 0x0EED # type
-    VAR arg2 = -1 # notoriety
-    VAR result = UO.FindNotoriety(arg1, arg2)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 10
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 0x0EED # type
-    VAR arg2 = -1 # notoriety
-    VAR result = UO.FindNotoriety(arg1, arg2)
-    UO.Print(CStr(result))
-END SUB
-
-SUB Main()
-    ReadResult()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.<RegisterCompactSearchApi>b__341_0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.FindNotoriety(Arg(0), Arg(1)));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Массив содержит два кода. Отсутствующие хвостовые аргументы означают текущий радиус/Z, nearest=FALSE и любой hue. Это не запись UO.FindNotoriety(type,5,6): там 6 было бы радиусом.

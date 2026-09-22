@@ -1,8 +1,8 @@
 # UO.GetSkillCurrentValue
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
+**ClassicUO / Basic IDE**
 
-ClassicUO • Runtime API
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
 
 <!-- yoko-manual: 1 -->
 
@@ -157,3 +157,7 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Весь код помощника приведён ниже Main. selector выбирает навык/характеристику, mode задаёт режим записи. ReadValue/ReadMode возвращают исходное число; ApplyMode проверяет аргументы, выполняет действие и не возвращает значение. WAIT(1000) в примере чтения разделяет два снимка.
+
+## Skills / Навыки
+
+[Skills / Навыки](Skill-Catalog)

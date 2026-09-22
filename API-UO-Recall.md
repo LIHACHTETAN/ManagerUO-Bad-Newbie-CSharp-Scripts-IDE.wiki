@@ -101,3 +101,7 @@ if (arguments.Length > 0) Cast(new InjectionValue("Recall"), arguments[0]);
 [Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
 
 </details>
+
+## Spells / Заклинания
+
+[Spells / Заклинания](Spell-Catalog)

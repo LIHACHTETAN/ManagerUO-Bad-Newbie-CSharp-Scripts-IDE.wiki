@@ -1,8 +1,8 @@
 {
   "AuditApiManualExamples": {
     "commands": 814,
-    "withReviewedCommentedExamples": 466,
-    "pending": 348,
+    "withReviewedCommentedExamples": 472,
+    "pending": 342,
     "complete": false,
     "scope": "Structure and comment presence, not proof that gameplay examples work on every server.",
     "entries": [
@@ -948,18 +948,10 @@
       },
       {
         "name": "UO.Cast",
-        "examples": 9,
+        "examples": 3,
         "complete": false,
         "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 9: no explanation comments in copied code."
+          "Example 1: no explanation comments in copied code."
         ]
       },
       {
@@ -2001,45 +1993,9 @@
       },
       {
         "name": "UO.FindAnyType",
-        "examples": 35,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 8: no explanation comments in copied code.",
-          "Example 9: no explanation comments in copied code.",
-          "Example 10: no explanation comments in copied code.",
-          "Example 11: no explanation comments in copied code.",
-          "Example 12: no explanation comments in copied code.",
-          "Example 13: no explanation comments in copied code.",
-          "Example 14: no explanation comments in copied code.",
-          "Example 15: no explanation comments in copied code.",
-          "Example 16: no explanation comments in copied code.",
-          "Example 17: no explanation comments in copied code.",
-          "Example 18: no explanation comments in copied code.",
-          "Example 19: no explanation comments in copied code.",
-          "Example 20: no explanation comments in copied code.",
-          "Example 21: no explanation comments in copied code.",
-          "Example 22: no explanation comments in copied code.",
-          "Example 23: no explanation comments in copied code.",
-          "Example 24: no explanation comments in copied code.",
-          "Example 25: no explanation comments in copied code.",
-          "Example 26: no explanation comments in copied code.",
-          "Example 27: no explanation comments in copied code.",
-          "Example 28: no explanation comments in copied code.",
-          "Example 29: no explanation comments in copied code.",
-          "Example 30: no explanation comments in copied code.",
-          "Example 31: no explanation comments in copied code.",
-          "Example 32: no explanation comments in copied code.",
-          "Example 33: no explanation comments in copied code.",
-          "Example 35: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.FindAtCoord",
@@ -2049,45 +2005,9 @@
       },
       {
         "name": "UO.FindByNotoriety",
-        "examples": 35,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 8: no explanation comments in copied code.",
-          "Example 9: no explanation comments in copied code.",
-          "Example 10: no explanation comments in copied code.",
-          "Example 11: no explanation comments in copied code.",
-          "Example 12: no explanation comments in copied code.",
-          "Example 13: no explanation comments in copied code.",
-          "Example 14: no explanation comments in copied code.",
-          "Example 15: no explanation comments in copied code.",
-          "Example 16: no explanation comments in copied code.",
-          "Example 17: no explanation comments in copied code.",
-          "Example 18: no explanation comments in copied code.",
-          "Example 19: no explanation comments in copied code.",
-          "Example 20: no explanation comments in copied code.",
-          "Example 21: no explanation comments in copied code.",
-          "Example 22: no explanation comments in copied code.",
-          "Example 23: no explanation comments in copied code.",
-          "Example 24: no explanation comments in copied code.",
-          "Example 25: no explanation comments in copied code.",
-          "Example 26: no explanation comments in copied code.",
-          "Example 27: no explanation comments in copied code.",
-          "Example 28: no explanation comments in copied code.",
-          "Example 29: no explanation comments in copied code.",
-          "Example 30: no explanation comments in copied code.",
-          "Example 31: no explanation comments in copied code.",
-          "Example 32: no explanation comments in copied code.",
-          "Example 33: no explanation comments in copied code.",
-          "Example 35: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.FindCount",
@@ -2133,21 +2053,9 @@
       },
       {
         "name": "UO.FindNotoriety",
-        "examples": 10,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 8: no explanation comments in copied code.",
-          "Example 9: no explanation comments in copied code.",
-          "Example 10: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.FindQuantity",
@@ -2283,16 +2191,9 @@
       },
       {
         "name": "UO.Gate",
-        "examples": 6,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.GetAbilityID",
@@ -6284,15 +6185,9 @@
       },
       {
         "name": "UO.ToggleFly",
-        "examples": 4,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.Track",
@@ -6609,19 +6504,9 @@
       },
       {
         "name": "UO.UseSkill",
-        "examples": 9,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code.",
-          "Example 9: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.UseType",
@@ -6989,8 +6874,8 @@
   },
   "AuditApiManualInternals": {
     "commands": 814,
-    "withInternalWalkthrough": 187,
-    "pending": 627,
+    "withInternalWalkthrough": 194,
+    "pending": 620,
     "complete": false,
     "scope": "Tracks reviewed internal-function sections and source references. Not proof that every transitive framework call is documented or that gameplay was executed.",
     "entries": [
@@ -7710,8 +7595,8 @@
       },
       {
         "name": "UO.Cast",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 4,
         "problems": []
       },
       {
@@ -8364,8 +8249,8 @@
       },
       {
         "name": "UO.FindAnyType",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -8376,8 +8261,8 @@
       },
       {
         "name": "UO.FindByNotoriety",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -8424,8 +8309,8 @@
       },
       {
         "name": "UO.FindNotoriety",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -8538,8 +8423,8 @@
       },
       {
         "name": "UO.Gate",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 4,
         "problems": []
       },
       {
@@ -11460,8 +11345,8 @@
       },
       {
         "name": "UO.ToggleFly",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -11646,8 +11531,8 @@
       },
       {
         "name": "UO.UseSkill",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -11882,14 +11767,13 @@
   },
   "AuditApiManualReturns": {
     "commands": 814,
-    "explicitSemanticReturnSections": 408,
+    "explicitSemanticReturnSections": 413,
     "explicitNoValueSections": 277,
     "missing": [
       "UO.AddFigure",
       "UO.AddUserStatic",
       "UO.AlwaysRun",
       "UO.BookGetPageText",
-      "UO.Cast",
       "UO.CastAbility",
       "UO.CastToObject",
       "UO.ChangeProfile",
@@ -11914,9 +11798,6 @@
       "UO.EUO2Type",
       "UO.ExtChangeProfile",
       "UO.ExtendedInfo",
-      "UO.FindAnyType",
-      "UO.FindByNotoriety",
-      "UO.FindNotoriety",
       "UO.FunRunning",
       "UO.GameServerIPString",
       "UO.GetAbilityID",
@@ -12006,7 +11887,6 @@
       "UO.UseFromGround",
       "UO.UseProxy",
       "UO.UserStaticExists",
-      "UO.UseSkill",
       "UO.UseType",
       "UO.UseVirtue",
       "UO.WaitingForMenu",
@@ -12659,7 +12539,7 @@
         "invalid": []
       },
       "ru": {
-        "completeCards": 466,
+        "completeCards": 473,
         "missing": [
           "UO.ActivateHandle",
           "UO.AddChatUserIgnore",
@@ -12698,7 +12578,6 @@
           "UO.CancelGump",
           "UO.CancelMenu",
           "UO.CancelMove",
-          "UO.Cast",
           "UO.CastAbility",
           "UO.CastToObject",
           "UO.ChangeJournalLength",
@@ -12765,9 +12644,6 @@
           "UO.FillNewWindow",
           "UO.FilterSpeech",
           "UO.FilterWeather",
-          "UO.FindAnyType",
-          "UO.FindByNotoriety",
-          "UO.FindNotoriety",
           "UO.FixTalk",
           "UO.FixWalk",
           "UO.Forget",
@@ -12779,7 +12655,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -12960,7 +12835,6 @@
           "UO.TicksUse",
           "UO.Time",
           "UO.Timer",
-          "UO.ToggleFly",
           "UO.Track",
           "UO.UOSay",
           "UO.UOSayColor",
@@ -12983,7 +12857,6 @@
           "UO.UseRec",
           "UO.UseSecondaryAbility",
           "UO.UseSelfPaperdollScroll",
-          "UO.UseSkill",
           "UO.UseType",
           "UO.UseVirtue",
           "UO.UseWorldObject",
@@ -18107,8 +17980,8 @@
   "AuditApiManualSources": {
     "schemaVersion": 1,
     "commands": 814,
-    "reviewed": 289,
-    "pending": 525,
+    "reviewed": 296,
+    "pending": 518,
     "complete": false,
     "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
     "entries": [
@@ -18709,8 +18582,8 @@
       },
       {
         "name": "UO.Cast",
-        "overloads": 8,
-        "status": "pending"
+        "overloads": 1,
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.CastAbility",
@@ -19255,7 +19128,7 @@
       {
         "name": "UO.FindAnyType",
         "overloads": 31,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.FindAtCoord",
@@ -19265,7 +19138,7 @@
       {
         "name": "UO.FindByNotoriety",
         "overloads": 31,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.FindCount",
@@ -19305,7 +19178,7 @@
       {
         "name": "UO.FindNotoriety",
         "overloads": 6,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.FindQuantity",
@@ -19350,7 +19223,7 @@
       {
         "name": "UO.Flying",
         "overloads": 2,
-        "status": "project-extension"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.Follow",
@@ -19400,7 +19273,7 @@
       {
         "name": "UO.Gate",
         "overloads": 2,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetAbilityID",
@@ -19555,7 +19428,7 @@
       {
         "name": "UO.GetFlying",
         "overloads": 2,
-        "status": "project-extension"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetFollowers",
@@ -20535,7 +20408,7 @@
       {
         "name": "UO.IsFlying",
         "overloads": 2,
-        "status": "project-extension"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.IsFrozen",
@@ -21835,7 +21708,7 @@
       {
         "name": "UO.ToggleFly",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.Track",
@@ -21989,8 +21862,8 @@
       },
       {
         "name": "UO.UseSkill",
-        "overloads": 8,
-        "status": "pending"
+        "overloads": 1,
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.UseType",

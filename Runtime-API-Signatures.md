@@ -903,13 +903,6 @@ UO.CanChangeName(id:Any) -> Integer
 
 ```text
 UO.Cast(spellName:String) -> Integer
-UO.Cast(SpellID:Any) -> Any
-UO.Cast(spellName:Any, target:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any, nearest:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Integer
-UO.Cast(spell:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, wait:Any) -> Integer
 ```
 
 
@@ -5863,13 +5856,6 @@ UO.UseSelfPaperdollScroll() -> Unit
 
 ```text
 UO.UseSkill(skillName:String) -> Integer
-UO.UseSkill(SkillName:Any) -> Any
-UO.UseSkill(skillName:Any, target:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Integer
-UO.UseSkill(skill:Any, target:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, waitTarget:Any) -> Integer
 ```
 
 
