@@ -25,6 +25,3 @@
 
 
 [English](Manual-EU) · [Русский](Manual-RU) · [Українська](Manual-UA) · [Français](Manual-FR) · [Deutsch](Manual-DE) · [Italiano](Manual-IT) · [Español](Manual-ES) · [繁體中文](Manual-ZH) · [日本語](Manual-JA) · [한국어](Manual-KO)
-
-
-Полное описание каждой команды хранится в одной карточке на язык. Темы и сценарии ссылаются на неё; серверный справочник Age of Power отделён от API клиента.
