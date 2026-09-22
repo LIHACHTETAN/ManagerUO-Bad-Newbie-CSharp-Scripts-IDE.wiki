@@ -1,6 +1,8 @@
 # UO.Follow
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
+**ClassicUO / Basic IDE**
+
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index)
 
 <!-- yoko-manual: 1 -->
 
@@ -120,13 +122,21 @@ Integer 1 (true) — режим следования принят клиенто
 
 Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `CheckStopConditions`.
 
-#### 8. StartAt / Update
+#### 8. StartAt
 
-Проверяет координаты, допуск, состояние игрока и совместимость условий; сохраняет точку текущей карты. В Update проверяет условия перед планированием и во время активного пути.
+Проверяет координаты, допуск, состояние игрока и совместимость условий; сохраняет точку текущей карты.
 
-Передаёт Pathfinder точный Z и допуск X/Y. При достижении, условии остановки или отказе пути очищает задачу; номер пути защищает новое движение.
+Возвращает признак принятия задачи; это ещё не прибытие к точке.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `StartAt / Update`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `StartAt`.
+
+#### 9. Update
+
+Проверяет условия перед планированием и во время активного пути. Передаёт Pathfinder точный Z и допуск X/Y.
+
+При достижении, условии остановки или отказе пути очищает задачу; номер пути защищает новое движение.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/BasicFollowController.cs`; функция `Update`.
 
 Новые потоки или циклы ожидания на каждый Follow не создаются. Контроллер обновляется вместе с менеджером скриптов, независимо от открытого окна IDE.
 

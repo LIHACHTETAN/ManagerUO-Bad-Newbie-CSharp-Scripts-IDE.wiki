@@ -4,94 +4,120 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Печатает локальное сообщение в ClassicUO с hue, установленным UO.FontColor. Подходит для уведомлений скрипта о запасах, состоянии маршрута или завершении этапа.
+
+## Точный синтаксис
 
 ```text
 UO.UOAMessage(text:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `text` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `text` — Обязательный текст; Any преобразуется в строку. Для составного сообщения используйте строки и CStr(number). Нет параметров получателя или сетевого канала; пустая строка не сообщает об успехе операции.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit: не возвращает текст, индекс журнала или TRUE/FALSE. Вызов выполняет локальный вывод; возвращаемого подтверждения отображения нет.
 
-`text` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Использует state.FontColor текущего runtime, изначально 0x03B2. Запись проходит через нижнюю область сообщений и журнал клиента, а также вывод IDE.
+- Не отправляет речь на сервер, не вызывает всплывающее окно, не отправляет сообщение другому игроку. Обычный UO.Print имеет собственный цвет.
+- Для цвета одного сообщения без смены state.FontColor можно использовать UO.Print(text,color).
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. ExecuteLegacyManualAlias
+
+FontColor сохраняет числовое значение в state.FontColor; UOAMessage читает его и передаёт текст в bridge.Print.
+
+Настройка принадлежит текущему runtime; результат обеих команд Unit.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. Print
+
+Перегрузка Print(color,msg) приводит цвет к 16-битному hue.
+
+Это локальный вывод клиента, не серверная речь персонажа.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Print`.
+
+#### 3. PrintClientMessage
+
+Передаёт текст в штатную нижнюю строку/журнал и дублирует сообщение в вывод IDE.
+
+Наличие записи в IDE само по себе не проверяет фактический цвет отрисовки.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PrintClientMessage`.
+
+Для одного сообщения без изменения состояния можно использовать UO.Print(text,color).
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Выделить предупреждение о запасах
 
 ```vb
 SUB Main()
-    VAR result = UO.UOAMessage(0)
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    UO.UOAMessage('example text')
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.UOAMessage('example')
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'example' # text
-        UO.UOAMessage(arg1)
+    # Hue используется следующими UOAMessage только в этом скрипте.
+    UO.FontColor(0x0021)
+    VAR first = UO.FindList("0x0EED", "backpack")
+    IF first = "" THEN
+        UO.UOAMessage("No gold in the loaded backpack")
+    ELSE
+        UO.UOAMessage("Gold units: " + CStr(UO.FindFullQuantity()))
     END IF
 END SUB
 ```
 
-### Пример 5
+**Разбор параметров и выполнения:**
+
+- 0x0021 — индекс hue; итоговый оттенок зависит от файлов hues клиента. Сообщение видно локально; его не произносит персонаж.
+
+### Пример 2. Общая процедура цветного уведомления
 
 ```vb
-SUB RunAction()
-    VAR arg1 = 'example' # text
-    UO.UOAMessage(arg1)
-END SUB
-
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    Notice("Supplies checked", 0x0044)
+    Notice("Restock needed", 0x0021)
+END SUB
+
+SUB Notice(text, hue)
+    # hue — индекс цвета, text — локальное сообщение, не речь на сервере.
+    UO.FontColor(hue)
+    UO.UOAMessage(text)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Полная Notice принимает текст и hue. Последний установленный hue остаётся для следующего UOAMessage этого runtime. Встроенного FontColor() для чтения здесь нет.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Пример 3. Вернуться к известному базовому цвету
 
-```csharp
-bridge.Print(state.FontColor, Text(0)); break;
+```vb
+SUB Main()
+    VAR baseHue = 0x03B2
+    TRY
+        UO.FontColor(0x0021)
+        UO.UOAMessage("Check the route before moving")
+    FINALLY
+        # Это заданная базовая настройка, а не чтение предыдущего цвета.
+        UO.FontColor(baseHue)
+    END TRY
+    UO.UOAMessage("Ready")
+    UO.Print("Regular Print keeps its own color")
+END SUB
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- 0x03B2 — начальное значение FontColor нового runtime. Finally возвращает именно выбранную базу при обычном завершении/обрабатываемой ошибке; оно не восстанавливает неизвестное прежнее значение.

@@ -1123,6 +1123,27 @@
     },
     "uo.findman": {
       "status": "reviewed-project-extension"
+    },
+    "uo.addfindlist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.clearfindlist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.deletefindlist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.findlist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.fontcolor": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.infofindlist": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.uoamessage": {
+      "status": "reviewed-project-extension"
     }
   }
 }

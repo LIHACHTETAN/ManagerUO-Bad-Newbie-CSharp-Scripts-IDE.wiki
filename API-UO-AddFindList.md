@@ -4,113 +4,126 @@
 
 [Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
 
-Добавляет свойства предмета для поиска в указанный список.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Добавляет правило type/hue в именованный набор для UO.FindList. Набор позволяет повторно искать несколько видов предметов или тел mobiles и задавать приоритет типов порядком добавления.
+
+## Точный синтаксис
 
 ```text
 UO.AddFindList(list:Any, type:Any) -> Unit
 UO.AddFindList(list:Any, type:Any, color:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `list` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `type` | Item/mobile/tile type (graphic/body ID). -1/0xFFFF may mean wildcard only for commands that document it. |
-| `color` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
+- `list` — Имя набора правил, например "loot". Передавайте строку без |: этот знак используется внутри записи как разделитель. Регистр имени не учитывается. Это не serial контейнера и не массив найденных предметов.
+- `type` — Graphic/type предмета либо body mobile, а не его serial. Обычно Integer 0..65535, включая 0x0EED; -1 или 0xFFFF означают любой type при поиске. Указывайте одно значение на запись. Несколько типов добавляются отдельными вызовами.
+- `color` — Hue предмета/тела, не RGB. Integer 0..65535; 0 — обычный hue 0, -1 или 0xFFFF — любой. В AddFindList пропуск color означает любой hue при поиске.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit: возвращаемого значения нет. Не присваивайте вызов переменной и не проверяйте его на TRUE/1. Состояние определений можно вывести UO.InfoFindList(); сам поиск запускается отдельно через UO.FindList().
 
-`list` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `type` — Decimal or 0x-prefixed graphic/body/tile ID; -1/0xFFFF is wildcard only where Behavior explicitly allows it.
-- `color` — Decimal or 0x-prefixed hue; -1 is any/default only where Behavior explicitly allows it.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Определения находятся в состоянии данного скриптового runtime. Самостоятельный другой runtime имеет свой набор; закрытие окна IDE не является очисткой этих правил. Это не файл настроек и не список глобальных объектов игры.
+- AddFindList дописывает запись в конец; повторения не удаляются. Для повторной подготовки своего набора сначала вызывайте ClearFindList("имя"). Изменение определений не очищает уже полученные FindItem/FindCount/GetFoundItems.
+- Запись хранит текстовые поля. Числовой литерал 0x0EED сохраняется как "3821", строка "0x0EED" — как "0x0EED". Поиск преобразует оба варианта в число, а DeleteFindList сравнивает именно сохранённый текст. Используйте одинаковую форму при добавлении и удалении.
+- Неизвестное имя в FindList не является пустым зарегистрированным набором: движок пытается разобрать его как список числовых типов. Нечисловое имя вызывает ошибку преобразования. После удаления последней записи создайте новый набор до поиска по этому имени.
+- Аргументы сохраняются сразу; проверка числового type/hue выполняется при FindList. AddFindList не ищет, не переносит предметы и не добавляет serial в Ignore.
+
+### Внутренние функции: последовательность выполнения
+
+Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
+
+#### 1. RegisterLegacyManualAliases
+
+Регистрирует имя и допустимое число аргументов.
+
+Все формы этой команды возвращают Unit.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterLegacyManualAliases`.
+
+#### 2. ExecuteLegacyManualAlias
+
+В ветви addfindlist соединяет переданные поля через | и добавляет запись в конец списка.
+
+Работает с группой AddFindList в state.LegacyLists текущего runtime; не отправляет игровые пакеты.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+Примеры ниже показывают реальное использование определений. Внутренние имена C# не вызываются из BASIC.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. Подготовить собственный набор добычи и получить результаты
 
 ```vb
+SUB BuildLoot()
+    # Очистка только нашего набора предотвращает дубликаты при повторном вызове.
+    UO.ClearFindList("loot")
+    UO.AddFindList("loot", 0x0EED, -1)
+    UO.AddFindList("loot", 0x0F7A, -1)
+END SUB
+
 SUB Main()
-    VAR result = UO.AddFindList(0, 0)
+    BuildLoot()
+    # ground: загруженные объекты мира; 2: радиус, -1: любая notoriety.
+    # FALSE: сначала золото, затем второй type; maxZ=5; Ignore действует.
+    VAR first = UO.FindList("loot", ground, 2, -1, FALSE, 5, FALSE)
+    IF first = "" THEN
+        UO.Print("No matching loot nearby")
+        RETURN
+    END IF
+    VAR items = UO.GetFoundItems()
+    FOR EACH item IN items
+        UO.Print(UO.GetName(item) + " | stack: " + CStr(UO.FindCount(item)))
+    NEXT
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- 0x0EED — золото, 0x0F7A — второй graphic набора. При других данных сервера замените graphics. Полная процедура BuildLoot приведена выше.
+- FindCount(item) читает количество единиц конкретного стека; GetFoundItems содержит distinct serial. Никакого переноса этот пример не выполняет.
+
+### Пример 2. Искать только предмет нужной окраски в рюкзаке
 
 ```vb
 SUB Main()
-    UO.AddFindList(0, 0x0190, -1)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.AddFindList(1, 0x0EED)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 1 # list
-    VAR arg2 = 0x0EED # type
-    VAR arg3 = -1 # color
-    UO.AddFindList(arg1, arg2, arg3)
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 1 # list
-        VAR arg2 = 0x0EED # type
-        UO.AddFindList(arg1, arg2)
+    UO.ClearFindList("colored")
+    # Замените type и hue на значения своей вещи.
+    UO.AddFindList("colored", 0x0EED, 0x0044)
+    VAR first = UO.FindList("colored", "backpack")
+    IF first <> "" THEN
+        UO.AddObject("colored_item", first)
     END IF
 END SUB
 ```
 
-### Пример 6
+**Разбор параметров и выполнения:**
+
+- 0x0044 фильтрует hue; это не serial. backpack ищет прямое содержимое рюкзака. AddObject сохраняет выбранный объект под именем в этом runtime.
+
+### Пример 3. Типы тел и несколько значений notoriety
 
 ```vb
-SUB RunAction()
-    VAR arg1 = 1 # list
-    VAR arg2 = 0x0EED # type
-    UO.AddFindList(arg1, arg2)
-END SUB
-
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    UO.ClearFindList("watch")
+    UO.AddFindList("watch", 0x0190)
+    UO.AddFindList("watch", 0x0191)
+    # TRUE: расстояние важнее очередности двух body.
+    VAR nearby = UO.FindList("watch", ground, 12, "5|6", TRUE, 10)
+    IF nearby <> "" THEN
+        UO.AddObject("watched_mobile", nearby)
+    END IF
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-LegacyList(name).Add(string.Join("|", arguments.Select(value => value.ToString())));
-                    break;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- В каждой записи отсутствующий color означает любой hue. Строка "5|6" разрешает два кода notoriety; этот фильтр исключает обычные Item. Поиск не атакует и не запускает Follow.
