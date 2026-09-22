@@ -1,8 +1,8 @@
 {
   "AuditApiManualExamples": {
-    "commands": 814,
-    "withReviewedCommentedExamples": 472,
-    "pending": 342,
+    "commands": 812,
+    "withReviewedCommentedExamples": 471,
+    "pending": 341,
     "complete": false,
     "scope": "Structure and comment presence, not proof that gameplay examples work on every server.",
     "entries": [
@@ -2188,12 +2188,6 @@
           "Example 3: no explanation comments in copied code.",
           "Example 4: no explanation comments in copied code."
         ]
-      },
-      {
-        "name": "UO.Gate",
-        "examples": 3,
-        "complete": true,
-        "problems": []
       },
       {
         "name": "UO.GetAbilityID",
@@ -5015,19 +5009,6 @@
         ]
       },
       {
-        "name": "UO.Recall",
-        "examples": 6,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code."
-        ]
-      },
-      {
         "name": "UO.ReceiveObjectName",
         "examples": 4,
         "complete": false,
@@ -6873,9 +6854,9 @@
     ]
   },
   "AuditApiManualInternals": {
-    "commands": 814,
-    "withInternalWalkthrough": 194,
-    "pending": 620,
+    "commands": 812,
+    "withInternalWalkthrough": 193,
+    "pending": 619,
     "complete": false,
     "scope": "Tracks reviewed internal-function sections and source references. Not proof that every transitive framework call is documented or that gameplay was executed.",
     "entries": [
@@ -8419,12 +8400,6 @@
         "name": "UO.GameServerIPString",
         "hasWalkthrough": false,
         "documentedFunctionReferences": 0,
-        "problems": []
-      },
-      {
-        "name": "UO.Gate",
-        "hasWalkthrough": true,
-        "documentedFunctionReferences": 4,
         "problems": []
       },
       {
@@ -10642,12 +10617,6 @@
         "problems": []
       },
       {
-        "name": "UO.Recall",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
-        "problems": []
-      },
-      {
         "name": "UO.ReceiveObjectName",
         "hasWalkthrough": false,
         "documentedFunctionReferences": 0,
@@ -11766,9 +11735,9 @@
     ]
   },
   "AuditApiManualReturns": {
-    "commands": 814,
+    "commands": 812,
     "explicitSemanticReturnSections": 413,
-    "explicitNoValueSections": 277,
+    "explicitNoValueSections": 275,
     "missing": [
       "UO.AddFigure",
       "UO.AddUserStatic",
@@ -11900,7 +11869,7 @@
     "scope": "Presence/placeholder gate; implementation semantics and all ten translations still require review."
   },
   "AuditApiManualTranslations": {
-    "commandNames": 814,
+    "commandNames": 812,
     "languages": {
       "en": {
         "completeCards": 184,
@@ -12107,7 +12076,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -12353,7 +12321,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -12539,7 +12506,7 @@
         "invalid": []
       },
       "ru": {
-        "completeCards": 473,
+        "completeCards": 472,
         "missing": [
           "UO.ActivateHandle",
           "UO.AddChatUserIgnore",
@@ -12753,7 +12720,6 @@
           "UO.RClick",
           "UO.RDblClick",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -13090,7 +13056,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -13336,7 +13301,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -13726,7 +13690,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -13972,7 +13935,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -14362,7 +14324,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -14608,7 +14569,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -14998,7 +14958,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -15244,7 +15203,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -15634,7 +15592,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -15880,7 +15837,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -16270,7 +16226,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -16516,7 +16471,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -16906,7 +16860,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -17152,7 +17105,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -17542,7 +17494,6 @@
           "UO.GListSet",
           "UO.GListSize",
           "UO.GameServerIPString",
-          "UO.Gate",
           "UO.GetARStatus",
           "UO.GetAbilityID",
           "UO.GetAbilityName",
@@ -17788,7 +17739,6 @@
           "UO.RDblClick",
           "UO.Race",
           "UO.ReadStaticsXY",
-          "UO.Recall",
           "UO.ReceiveObjectName",
           "UO.RemoveEarrings",
           "UO.RemoveFigure",
@@ -17979,9 +17929,9 @@
   },
   "AuditApiManualSources": {
     "schemaVersion": 1,
-    "commands": 814,
-    "reviewed": 296,
-    "pending": 518,
+    "commands": 812,
+    "reviewed": 295,
+    "pending": 517,
     "complete": false,
     "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
     "entries": [
@@ -19269,11 +19219,6 @@
         "name": "UO.GameServerIPString",
         "overloads": 1,
         "status": "pending"
-      },
-      {
-        "name": "UO.Gate",
-        "overloads": 2,
-        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetAbilityID",
@@ -21118,11 +21063,6 @@
       {
         "name": "UO.ReadStaticsXY",
         "overloads": 1,
-        "status": "pending"
-      },
-      {
-        "name": "UO.Recall",
-        "overloads": 2,
         "status": "pending"
       },
       {

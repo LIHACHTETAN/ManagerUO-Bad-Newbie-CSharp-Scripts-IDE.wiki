@@ -2112,20 +2112,10 @@
       "section": "Casting",
       "page": "API-UO-TicksSpell"
     },
-    "UO.Recall": {
-      "topic": "Magic",
-      "section": "Travel",
-      "page": "API-UO-Recall"
-    },
     "UO.AddRecall": {
       "topic": "Magic",
       "section": "Travel",
       "page": "API-UO-AddRecall"
-    },
-    "UO.Gate": {
-      "topic": "Magic",
-      "section": "Travel",
-      "page": "API-UO-Gate"
     },
     "UO.AddGate": {
       "topic": "Magic",
@@ -10898,7 +10888,6 @@
     "API-UO-GListSet",
     "API-UO-GListSize",
     "API-UO-GameServerIPString",
-    "API-UO-Gate",
     "API-UO-GetARStatus",
     "API-UO-GetAbilityID",
     "API-UO-GetAbilityName",
@@ -11344,7 +11333,6 @@
     "API-UO-Race",
     "API-UO-Random",
     "API-UO-ReadStaticsXY",
-    "API-UO-Recall",
     "API-UO-ReceiveObjectName",
     "API-UO-RemoveEarrings",
     "API-UO-RemoveFigure",

@@ -377,13 +377,6 @@ Compatibility alias for the pattern-selection state used by journal searches. Fo
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
-<a id="api-uo-gate"></a>
-### [UO.Gate](API-UO-Gate)
-
-[Magic](UO-Topic-magic)
-
-Команда служит для установки гейта по руне runenumber в стандартном рунбуке.
-
 <a id="api-uo-getaltname"></a>
 ### [UO.GetAltName](API-UO-GetAltName)
 

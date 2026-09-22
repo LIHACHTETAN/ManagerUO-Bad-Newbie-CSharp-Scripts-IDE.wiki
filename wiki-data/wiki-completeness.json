@@ -3,19 +3,19 @@
   "complete": false,
   "scope": "All published primary command/value cards against the current compiled registry; structural findings require source review. No gameplay certification.",
   "counts": {
-    "wikiPagesScanned": 2215,
-    "commandNames": 814,
-    "registeredOverloads": 1302,
+    "wikiPagesScanned": 2214,
+    "commandNames": 812,
+    "registeredOverloads": 1298,
     "registeredValues": 191,
-    "uniqueCommandAndValueCards": 882,
-    "cardsWithStructuralFindings": 341,
+    "uniqueCommandAndValueCards": 880,
+    "cardsWithStructuralFindings": 340,
     "guideLocalePages": 520,
     "missingGuideLocalePages": 0,
     "objectMemberRegistrations": 34,
     "unmentionedObjectMembers": 0,
-    "pagesContainingGenericText": 270,
-    "genericParameterOrBehaviorText": 270,
-    "examplesAssignUnitResult": 38,
+    "pagesContainingGenericText": 269,
+    "genericParameterOrBehaviorText": 269,
+    "examplesAssignUnitResult": 37,
     "missingReturnExplanation": 124,
     "identicalExamples": 109
   },
@@ -4028,16 +4028,6 @@
           ]
         ]
       }
-    },
-    {
-      "name": "UO.Gate",
-      "page": "API-UO-Gate",
-      "overloads": 2,
-      "runtimeValue": false,
-      "parameterNames": [
-        "target"
-      ],
-      "findings": {}
     },
     {
       "name": "UO.GetAbilityID",
@@ -8367,23 +8357,6 @@
       ],
       "findings": {
         "missingReturnExplanation": true
-      }
-    },
-    {
-      "name": "UO.Recall",
-      "page": "API-UO-Recall",
-      "overloads": 2,
-      "runtimeValue": false,
-      "parameterNames": [
-        "target"
-      ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
       }
     },
     {
@@ -15278,7 +15251,6 @@
     "api-uo-questrequest",
     "api-uo-rclick",
     "api-uo-rdblclick",
-    "api-uo-recall",
     "api-uo-receiveobjectname",
     "api-uo-removeearrings",
     "api-uo-removefigure",

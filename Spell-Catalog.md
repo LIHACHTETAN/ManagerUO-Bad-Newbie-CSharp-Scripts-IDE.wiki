@@ -4,7 +4,7 @@
 
 Полный встроенный список: **182 записей, 8 школ**. Это справочник значений параметра заклинания, а не новые команды.
 
-[UO.Cast](API-UO-Cast) · [UO.Gate](API-UO-Gate) · [UO.Recall](API-UO-Recall) · [UO.WaitForTarget](API-UO-WaitForTarget) · [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
+[UO.Cast](API-UO-Cast) · [UO.WaitForTarget](API-UO-WaitForTarget) · [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
 
 ## Как выбрать и вызвать
 
@@ -315,4 +315,4 @@ SUB Main()
 END SUB
 ```
 
-Здесь используется имя Bushido из таблицы. Способность требует поддержки сервера и подходящих условий; 1 не подтверждает полученный эффект. Для путешествия по руне смотрите отдельный пошаговый разбор [UO.Gate](API-UO-Gate).
+Здесь используется имя Bushido из таблицы. Способность требует поддержки сервера и подходящих условий; 1 не подтверждает полученный эффект. Заклинания перемещения также вызываются по имени через [UO.Cast](API-UO-Cast); цель задаётся отдельно через [UO.WaitTargetObject](API-UO-WaitTargetObject).

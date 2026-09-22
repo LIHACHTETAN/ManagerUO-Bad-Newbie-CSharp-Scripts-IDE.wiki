@@ -1,47 +1,40 @@
-# Basic IDE & API
+**ClassicUO**<br>Bad Newbie & Basic IDE
 
-[Home](Home) · [A–Z API](Runtime-API-Alphabetical-Index) · [Languages](Languages)
+[Главная](Home) · [Как пользоваться](Wiki-Navigation)
 
-- [1. Getting Started](Getting-Started)
+---
 
-- [2. BASIC Language](Basic-Language-Manual)
+**Найти в справочнике**
 
-- [3. UO API by Topic](UO-API-by-Topic)
+- [Команды A–Z](Runtime-API-Alphabetical-Index)
+- [API по игровой задаче](UO-API-by-Topic)
+- [Примеры и рецепты](Examples-and-Recipes)
+- [Параметры и синтаксис](Runtime-API-Parameters)
+- [Что возвращает команда](Runtime-API-Return-Values)
 
-- [4. Constants & Special Values](Constants-and-Special-Values)
+**Клиент и скрипты**
 
-- [5. Runtime API Reference](Runtime-API-Reference)
+- [Начать работу](Getting-Started)
+- [Язык BASIC](Basic-Language-Manual)
+- [Bad Newbie](Bad-Newbie-Features)
+- [BASIC IDE и API Manual](Basic-IDE)
+- [AutoLoad и макросы](AutoLoad-and-Macros)
 
-- [6. Examples & Recipes](Examples-and-Recipes)
+**Каталоги значений**
 
-- [7. BASIC IDE](Basic-IDE)
-
-- [8. AutoLoad & Macros](AutoLoad-and-Macros)
-
-- [9. Project Architecture](Project-Architecture)
-
-- [10. Development & Build](Build-from-Source)
-
-- [11. Testing & Verification](Testing-and-Verification)
-
-- [12. Age of Power](Age-of-Power)
-
-- [13. Troubleshooting](Troubleshooting)
-
-
-### Частые задачи
-
-
-- [Предметы и перенос](UO-Topic-items)
-- [Поиск](UO-Topic-search)
-- [Цели](UO-Topic-targeting)
-- [Движение и путь](UO-Topic-movement)
-- [Гампы](UO-Topic-gumps)
-- [Возвращаемые значения](Runtime-API-Return-Values)
-
-### Каталоги значений
-
-- [Каталоги значений](Reference-Catalogs)
-- [Все заклинания](Spell-Catalog)
-- [Навыки](Skill-Catalog)
+- [Все каталоги](Reference-Catalogs)
+- [Заклинания](Spell-Catalog) · [Навыки](Skill-Catalog)
+- [Константы и слои](Constants-and-Special-Values)
 - [Списки покупки и продажи](Shop-Lists)
+
+**Разработка и помощь**
+
+- [Архитектура](Project-Architecture) · [Сборка](Build-from-Source)
+- [Тестирование](Testing-and-Verification)
+- [Решение проблем](Troubleshooting)
+- [Статус документации](Runtime-API-Documentation-Gaps)
+
+---
+
+[Age of Power — справочник сервера](Age-of-Power)<br>
+[Языки / Languages](Languages)

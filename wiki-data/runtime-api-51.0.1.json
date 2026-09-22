@@ -17767,34 +17767,6 @@
       ]
     },
     {
-      "name": "UO.Gate",
-      "parameters": [],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1",
-      "dependencies": [
-        "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Gate\"]",
-        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -> Unit/void; inspect the documented client effect"
-      ]
-    },
-    {
-      "name": "UO.Gate",
-      "parameters": [
-        {
-          "name": "target",
-          "kind": "Any"
-        }
-      ],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1",
-      "dependencies": [
-        "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Gate\"]",
-        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -> Unit/void; inspect the documented client effect",
-        "ARGUMENT -> position 1 target: consumed by the Gate branch"
-      ]
-    },
-    {
       "name": "UO.GetAbilityID",
       "parameters": [
         {
@@ -27352,34 +27324,6 @@
         "BRIDGE CONTRACT -> IApiBridge.GetStaticTiles",
         "RESULT -> new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value => new InjectionValue(value)).ToArray())",
         "BRANCH LOGIC -> return new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value => new InjectionValue(value)).ToArray());"
-      ]
-    },
-    {
-      "name": "UO.Recall",
-      "parameters": [],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1",
-      "dependencies": [
-        "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Recall\"]",
-        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -> Unit/void; inspect the documented client effect"
-      ]
-    },
-    {
-      "name": "UO.Recall",
-      "parameters": [
-        {
-          "name": "target",
-          "kind": "Any"
-        }
-      ],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1",
-      "dependencies": [
-        "DISPATCH -> InjectionApiUO.ExecuteLegacyManualAlias[\"Recall\"]",
-        "DATA -> ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -> Unit/void; inspect the documented client effect",
-        "ARGUMENT -> position 1 target: consumed by the Recall branch"
       ]
     },
     {

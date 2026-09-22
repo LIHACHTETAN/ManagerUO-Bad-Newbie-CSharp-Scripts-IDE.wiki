@@ -125,13 +125,6 @@ Operates on the active Basic/ClassicUO runtime, network or profile state through
 
 Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
 
-<a id="api-uo-recall"></a>
-### [UO.Recall](API-UO-Recall)
-
-[Magic](UO-Topic-magic)
-
-Команда служит для рекола по руне runenumber в стандартном рунбуке.
-
 <a id="api-uo-setrunmounttimer"></a>
 ### [UO.SetRunMountTimer](API-UO-SetRunMountTimer)
 

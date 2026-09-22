@@ -1971,14 +1971,6 @@ UO.GameServerIPString() -> Any
 ```
 
 
-### [UO.Gate](API-UO-Gate)
-
-```text
-UO.Gate() -> Unit
-UO.Gate(target:Any) -> Unit
-```
-
-
 ### [UO.GetAbilityID](API-UO-GetAbilityID)
 
 ```text
@@ -4752,14 +4744,6 @@ UO.RDblClick(x:Integer, y:Integer) -> Unit
 
 ```text
 UO.ReadStaticsXY(X:Any, Y:Any, WorldNum:Any) -> Any
-```
-
-
-### [UO.Recall](API-UO-Recall)
-
-```text
-UO.Recall() -> Unit
-UO.Recall(target:Any) -> Unit
 ```
 
 

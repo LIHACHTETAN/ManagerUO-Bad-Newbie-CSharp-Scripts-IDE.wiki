@@ -2822,13 +2822,13 @@
         "ARGUMENT -\u003E position 2 ObjID; read by arguments[]",
         "BRIDGE CONTRACT -\u003E IApiBridge.CancelTarget",
         "BRIDGE CONTRACT -\u003E IApiBridge.Cast",
-        "CALL -\u003E InjectionApiUO.Cast",
+        "CALL -\u003E InjectionApiUO.CastAtTarget",
         "CALL -\u003E InjectionApiUO.Timer",
         "CALL -\u003E InjectionApiUO.WaitTargetObject",
-        "RESULT -\u003E Cast(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False",
+        "RESULT -\u003E CastAtTarget(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False",
         "RESULT -\u003E InjectionValue.True",
         "RESULT -\u003E InjectionValue.False",
-        "BRANCH LOGIC -\u003E if (arguments[0].Kind == InjectionValueKind.String) return Cast(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False; WaitTargetObject(Arg(1)); int castAccepted = bridge.Cast(Arg(0)); if (castAccepted != 0) { ticksSpell = Timer(); return InjectionValue.True; } bridge.CancelTarget(); return InjectionValue.False;"
+        "BRANCH LOGIC -\u003E if (arguments[0].Kind == InjectionValueKind.String) return CastAtTarget(arguments[0], arguments[1]) != 0 ? InjectionValue.True : InjectionValue.False; WaitTargetObject(Arg(1)); int castAccepted = bridge.Cast(Arg(0)); if (castAccepted != 0) { ticksSpell = Timer(); return InjectionValue.True; } bridge.CancelTarget(); return InjectionValue.False;"
       ]
     },
     {
@@ -13269,34 +13269,6 @@
       ]
     },
     {
-      "name": "UO.Gate",
-      "parameters": [],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO\u002B\u003C\u003Ec__DisplayClass78_0.\u003CRegisterLegacyManualAliases\u003Eb__1",
-      "dependencies": [
-        "DISPATCH -\u003E InjectionApiUO.ExecuteLegacyManualAlias[\u0022Gate\u0022]",
-        "DATA -\u003E ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -\u003E Unit/void; inspect the documented client effect"
-      ]
-    },
-    {
-      "name": "UO.Gate",
-      "parameters": [
-        {
-          "name": "target",
-          "kind": "Any"
-        }
-      ],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO\u002B\u003C\u003Ec__DisplayClass78_0.\u003CRegisterLegacyManualAliases\u003Eb__1",
-      "dependencies": [
-        "DISPATCH -\u003E InjectionApiUO.ExecuteLegacyManualAlias[\u0022Gate\u0022]",
-        "DATA -\u003E ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -\u003E Unit/void; inspect the documented client effect",
-        "ARGUMENT -\u003E position 1 target: consumed by the Gate branch"
-      ]
-    },
-    {
       "name": "UO.GetAbilityID",
       "parameters": [
         {
@@ -23026,34 +22998,6 @@
         "BRIDGE CONTRACT -\u003E IApiBridge.GetStaticTiles",
         "RESULT -\u003E new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value =\u003E new InjectionValue(value)).ToArray())",
         "BRANCH LOGIC -\u003E return new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value =\u003E new InjectionValue(value)).ToArray());"
-      ]
-    },
-    {
-      "name": "UO.Recall",
-      "parameters": [],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO\u002B\u003C\u003Ec__DisplayClass78_0.\u003CRegisterLegacyManualAliases\u003Eb__1",
-      "dependencies": [
-        "DISPATCH -\u003E InjectionApiUO.ExecuteLegacyManualAlias[\u0022Recall\u0022]",
-        "DATA -\u003E ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -\u003E Unit/void; inspect the documented client effect"
-      ]
-    },
-    {
-      "name": "UO.Recall",
-      "parameters": [
-        {
-          "name": "target",
-          "kind": "Any"
-        }
-      ],
-      "returns": "Unit",
-      "implementation": "InjectionScript.Runtime.InjectionApiUO\u002B\u003C\u003Ec__DisplayClass78_0.\u003CRegisterLegacyManualAliases\u003Eb__1",
-      "dependencies": [
-        "DISPATCH -\u003E InjectionApiUO.ExecuteLegacyManualAlias[\u0022Recall\u0022]",
-        "DATA -\u003E ClassicUO client bridge and Basic persistent runtime state",
-        "RESULT -\u003E Unit/void; inspect the documented client effect",
-        "ARGUMENT -\u003E position 1 target: consumed by the Recall branch"
       ]
     },
     {

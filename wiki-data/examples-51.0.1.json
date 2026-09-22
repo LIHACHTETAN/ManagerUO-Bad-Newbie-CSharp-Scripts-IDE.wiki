@@ -10806,30 +10806,6 @@
     "code": "SUB ReadResult()\n    VAR result = UO.GameServerIPString()\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
   },
   {
-    "page": "API-UO-Gate",
-    "symbol": "UO.Gate",
-    "title": "Прямой вызов",
-    "code": "UO.Gate()"
-  },
-  {
-    "page": "API-UO-Gate",
-    "symbol": "UO.Gate",
-    "title": "Расширенная перегрузка: 1 аргументов",
-    "code": "VAR arg1 = self # target\nUO.Gate(arg1)"
-  },
-  {
-    "page": "API-UO-Gate",
-    "symbol": "UO.Gate",
-    "title": "Условный вызов из игрового скрипта",
-    "code": "IF UO.Connected THEN\n    UO.Gate()\nEND IF"
-  },
-  {
-    "page": "API-UO-Gate",
-    "symbol": "UO.Gate",
-    "title": "Повторное использование через процедуру",
-    "code": "SUB RunAction()\n    UO.Gate()\nEND SUB\n# Запуск процедуры выполняет действие:\nRunAction()"
-  },
-  {
     "page": "API-UO-GetAbilityID",
     "symbol": "UO.GetAbilityID",
     "title": "Прямой вызов",
@@ -18502,30 +18478,6 @@
     "symbol": "UO.ReadStaticsXY",
     "title": "Получение результата внутри процедуры",
     "code": "SUB ReadResult()\n    VAR arg1 = UO.GetX() # X\n    VAR arg2 = UO.GetY() # Y\n    VAR arg3 = 3 # WorldNum\n    VAR result = UO.ReadStaticsXY(arg1, arg2, arg3)\n    UO.Print(CStr(result))\nEND SUB\nReadResult()"
-  },
-  {
-    "page": "API-UO-Recall",
-    "symbol": "UO.Recall",
-    "title": "Прямой вызов",
-    "code": "UO.Recall()"
-  },
-  {
-    "page": "API-UO-Recall",
-    "symbol": "UO.Recall",
-    "title": "Расширенная перегрузка: 1 аргументов",
-    "code": "VAR arg1 = self # target\nUO.Recall(arg1)"
-  },
-  {
-    "page": "API-UO-Recall",
-    "symbol": "UO.Recall",
-    "title": "Условный вызов из игрового скрипта",
-    "code": "IF UO.Connected THEN\n    UO.Recall()\nEND IF"
-  },
-  {
-    "page": "API-UO-Recall",
-    "symbol": "UO.Recall",
-    "title": "Повторное использование через процедуру",
-    "code": "SUB RunAction()\n    UO.Recall()\nEND SUB\n# Запуск процедуры выполняет действие:\nRunAction()"
   },
   {
     "page": "API-UO-ReceiveObjectName",

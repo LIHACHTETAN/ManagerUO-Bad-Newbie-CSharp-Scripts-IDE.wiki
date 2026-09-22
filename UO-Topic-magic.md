@@ -33,7 +33,7 @@
 ### Travel
 
 
-[UO.Recall](API-UO-Recall) · [UO.AddRecall](API-UO-AddRecall) · [UO.Gate](API-UO-Gate) · [UO.AddGate](API-UO-AddGate)
+[UO.AddRecall](API-UO-AddRecall) · [UO.AddGate](API-UO-AddGate)
 
 
 <a id="examples"></a>

@@ -1,6 +1,6 @@
 # All Commands
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
-Зарегистрировано **814 имён** и **1316 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
+Зарегистрировано **812 имён** и **1298 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
 ## BASIC built-ins
 
 - [Abs](API-Abs)
@@ -260,7 +260,6 @@
 - [UO.Frozen](API-UO-Frozen) — [Character](UO-Topic-character)
 - [UO.FunRunning](API-UO-FunRunning) — [Scripts & Runtime](UO-Topic-scripts-runtime)
 - [UO.GameServerIPString](API-UO-GameServerIPString) — [Client & Connection](UO-Topic-client-connection)
-- [UO.Gate](API-UO-Gate) — [Magic](UO-Topic-magic)
 - [UO.GetAbilityID](API-UO-GetAbilityID) — [Combat](UO-Topic-combat)
 - [UO.GetAbilityName](API-UO-GetAbilityName) — [Combat](UO-Topic-combat)
 - [UO.GetActiveAbility](API-UO-GetActiveAbility) — [Combat](UO-Topic-combat)
@@ -630,7 +629,6 @@
 - [UO.RClick](API-UO-RClick) — [Mouse & Keyboard](UO-Topic-mouse-keyboard)
 - [UO.RDblClick](API-UO-RDblClick) — [Mouse & Keyboard](UO-Topic-mouse-keyboard)
 - [UO.ReadStaticsXY](API-UO-ReadStaticsXY) — [World & Geometry](UO-Topic-world-geometry)
-- [UO.Recall](API-UO-Recall) — [Magic](UO-Topic-magic)
 - [UO.ReceiveObjectName](API-UO-ReceiveObjectName) — [Items](UO-Topic-items)
 - [UO.RemoveEarrings](API-UO-RemoveEarrings) — [Character](UO-Topic-character)
 - [UO.RemoveFigure](API-UO-RemoveFigure) — [Client UI](UO-Topic-client-ui)
