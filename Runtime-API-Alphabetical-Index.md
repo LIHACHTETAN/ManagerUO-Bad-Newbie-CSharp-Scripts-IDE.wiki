@@ -9,7 +9,7 @@
 <a id="alphabet"></a>
 ## Перейти к букве
 
-[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [Q](#letter-q) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [W](#letter-w) · [X](#letter-x) · [Y](#letter-y) · [Z](#letter-z)
+[A](API-Index-A) · [B](API-Index-B) · [C](API-Index-C) · [D](API-Index-D) · [E](API-Index-E) · [F](API-Index-F) · [G](API-Index-G) · [H](API-Index-H) · [I](API-Index-I) · [J](API-Index-J) · [K](API-Index-K) · [L](API-Index-L) · [M](API-Index-M) · [N](API-Index-N) · [O](API-Index-O) · [P](API-Index-P) · [Q](API-Index-Q) · [R](API-Index-R) · [S](API-Index-S) · [T](API-Index-T) · [U](API-Index-U) · [V](API-Index-V) · [W](API-Index-W) · [X](API-Index-X) · [Y](API-Index-Y) · [Z](API-Index-Z)
 
 [По игровой задаче](UO-API-by-Topic) · [Только команды](Runtime-API-All-Commands) · [Константы](Constants-and-Special-Values)
 
@@ -58,7 +58,7 @@
 - [UO.AutoMenu](API-UO-AutoMenu)
 - [UO.AutoSell](API-UO-AutoSell)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: A →](API-Index-A)
 
 <a id="letter-b"></a>
 ## B
@@ -84,7 +84,7 @@
 - [Bracelet](API-Bracelet)
 - [UO.Buy](API-UO-Buy)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: B →](API-Index-B)
 
 <a id="letter-c"></a>
 ## C
@@ -173,7 +173,7 @@
 - [CSng](API-CSng)
 - [CStr](API-CStr)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: C →](API-Index-C)
 
 <a id="letter-d"></a>
 ## D
@@ -209,7 +209,7 @@
 - [UO.Dump](API-UO-Dump)
 - [UO.Dye](API-UO-Dye)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: D →](API-Index-D)
 
 <a id="letter-e"></a>
 ## E
@@ -235,7 +235,7 @@
 - [UO.ExtChangeProfile](API-UO-ExtChangeProfile)
 - [UO.ExtendedInfo](API-UO-ExtendedInfo)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: E →](API-Index-E)
 
 <a id="letter-f"></a>
 ## F
@@ -279,7 +279,7 @@
 - [UO.Frozen](API-UO-Frozen)
 - [UO.FunRunning](API-UO-FunRunning)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: F →](API-Index-F)
 
 <a id="letter-g"></a>
 ## G
@@ -484,7 +484,7 @@
 - [UO.GumpExists](API-UO-GumpExists)
 - [UO.GumpObject](API-UO-GumpObject)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: G →](API-Index-G)
 
 <a id="letter-h"></a>
 ## H
@@ -506,7 +506,7 @@
 - [UO.HTTP_Post](API-UO-HTTP_Post)
 - [human](API-human)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: H →](API-Index-H)
 
 <a id="letter-i"></a>
 ## I
@@ -562,7 +562,7 @@
 - [UO.IsWorldCellPassable](API-UO-IsWorldCellPassable)
 - [UO.IsYellowHits](API-UO-IsYellowHits)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: I →](API-Index-I)
 
 <a id="letter-j"></a>
 ## J
@@ -579,14 +579,14 @@
 - [JsonSave](API-JsonSave)
 - [JsonStringify](API-JsonStringify)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: J →](API-Index-J)
 
 <a id="letter-k"></a>
 ## K
 
 - [UO.KeyPress](API-UO-KeyPress)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: K →](API-Index-K)
 
 <a id="letter-l"></a>
 ## L
@@ -637,7 +637,7 @@
 - [LTrim](API-LTrim)
 - [UO.Luck](API-UO-Luck)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: L →](API-Index-L)
 
 <a id="letter-m"></a>
 ## M
@@ -686,7 +686,7 @@
 - [UO.Msg](API-UO-Msg)
 - [my](API-my)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: M →](API-Index-M)
 
 <a id="letter-n"></a>
 ## N
@@ -706,7 +706,7 @@
 - [UO.NumGumpRadiobutton](API-UO-NumGumpRadiobutton)
 - [UO.NumGumpTextEntry](API-UO-NumGumpTextEntry)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: N →](API-Index-N)
 
 <a id="letter-o"></a>
 ## O
@@ -719,7 +719,7 @@
 - [UO.OpenDoor](API-UO-OpenDoor)
 - [UO.OpenIDE](API-UO-OpenIDE)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: O →](API-Index-O)
 
 <a id="letter-p"></a>
 ## P
@@ -755,14 +755,14 @@
 - [UO.ProxyIP](API-UO-ProxyIP)
 - [UO.ProxyPort](API-UO-ProxyPort)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: P →](API-Index-P)
 
 <a id="letter-q"></a>
 ## Q
 
 - [UO.QuestRequest](API-UO-QuestRequest)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: Q →](API-Index-Q)
 
 <a id="letter-r"></a>
 ## R
@@ -806,7 +806,7 @@
 - [Rstk](API-Rstk)
 - [RTrim](API-RTrim)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: R →](API-Index-R)
 
 <a id="letter-s"></a>
 ## S
@@ -902,7 +902,7 @@
 - [String](API-String)
 - [UO.SubExists](API-UO-SubExists)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: S →](API-Index-S)
 
 <a id="letter-t"></a>
 ## T
@@ -945,7 +945,7 @@
 - [Tunic](API-Tunic)
 - [TwoHanded](API-TwoHanded)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: T →](API-Index-T)
 
 <a id="letter-u"></a>
 ## U
@@ -980,7 +980,7 @@
 - [UO.UseVirtue](API-UO-UseVirtue)
 - [UO.UseWorldObject](API-UO-UseWorldObject)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: U →](API-Index-U)
 
 <a id="letter-v"></a>
 ## V
@@ -989,7 +989,7 @@
 - [UO.VendorMenu](API-UO-VendorMenu)
 - [UO.Version](API-UO-Version)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: V →](API-Index-V)
 
 <a id="letter-w"></a>
 ## W
@@ -1026,25 +1026,25 @@
 - [west](API-west)
 - [UO.WorldNum](API-UO-WorldNum)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: W →](API-Index-W)
 
 <a id="letter-x"></a>
 ## X
 
 - [UO.X](API-UO-X)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: X →](API-Index-X)
 
 <a id="letter-y"></a>
 ## Y
 
 - [UO.Y](API-UO-Y)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: Y →](API-Index-Y)
 
 <a id="letter-z"></a>
 ## Z
 
 - [UO.Z](API-UO-Z)
 
-[К буквам ↑](#alphabet)
+[Открыть отдельно: Z →](API-Index-Z)

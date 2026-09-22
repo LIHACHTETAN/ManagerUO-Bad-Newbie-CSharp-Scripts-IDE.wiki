@@ -3,7 +3,7 @@
   "complete": false,
   "scope": "All published primary command/value cards against the current compiled registry; structural findings require source review. No gameplay certification.",
   "counts": {
-    "wikiPagesScanned": 2214,
+    "wikiPagesScanned": 2240,
     "commandNames": 812,
     "registeredOverloads": 1298,
     "registeredValues": 191,

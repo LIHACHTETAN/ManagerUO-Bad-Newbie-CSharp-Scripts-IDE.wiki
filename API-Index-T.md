@@ -1,0 +1,47 @@
+# Команды и значения · T
+
+[Главная](Home) › [Все команды A–Z](Runtime-API-Alphabetical-Index) › T
+
+[A](API-Index-A) · [B](API-Index-B) · [C](API-Index-C) · [D](API-Index-D) · [E](API-Index-E) · [F](API-Index-F) · [G](API-Index-G) · [H](API-Index-H) · [I](API-Index-I) · [J](API-Index-J) · [K](API-Index-K) · [L](API-Index-L) · [M](API-Index-M) · [N](API-Index-N) · [O](API-Index-O) · [P](API-Index-P) · [Q](API-Index-Q) · [R](API-Index-R) · [S](API-Index-S) · **T** · [U](API-Index-U) · [V](API-Index-V) · [W](API-Index-W) · [X](API-Index-X) · [Y](API-Index-Y) · [Z](API-Index-Z)
+
+**37 имён.** Откройте карточку, чтобы посмотреть назначение, параметры, результат и примеры. Префикс `UO.` при сортировке не учитывается.
+
+- [Talisman](API-Talisman)
+- [Tan](API-Tan)
+- [UO.Target](API-UO-Target)
+- [UO.TargetByResource](API-UO-TargetByResource)
+- [UO.TargetID](API-UO-TargetID)
+- [UO.Targeting](API-UO-Targeting)
+- [UO.TargetPresent](API-UO-TargetPresent)
+- [UO.TargetToObject](API-UO-TargetToObject)
+- [UO.TargetToTile](API-UO-TargetToTile)
+- [UO.TargetToXYZ](API-UO-TargetToXYZ)
+- [UO.Terminate](API-UO-Terminate)
+- [UO.TerminateAll](API-UO-TerminateAll)
+- [UO.TextClear](API-UO-TextClear)
+- [UO.TextClose](API-UO-TextClose)
+- [UO.TextOpen](API-UO-TextOpen)
+- [UO.TextPrint](API-UO-TextPrint)
+- [UO.TicksAnim](API-UO-TicksAnim)
+- [UO.TicksDead](API-UO-TicksDead)
+- [UO.TicksSkill](API-UO-TicksSkill)
+- [UO.TicksSpell](API-UO-TicksSpell)
+- [UO.TicksTarget](API-UO-TicksTarget)
+- [UO.TicksUse](API-UO-TicksUse)
+- [UO.Time](API-UO-Time)
+- [Timer](API-Timer)
+- [UO.Timer](API-UO-Timer)
+- [UO.ToggleFly](API-UO-ToggleFly)
+- [Torso](API-Torso)
+- [UO.Track](API-UO-Track)
+- [UO.TradeCheck](API-UO-TradeCheck)
+- [UO.TradeContainer](API-UO-TradeContainer)
+- [UO.TradeCount](API-UO-TradeCount)
+- [UO.TradeName](API-UO-TradeName)
+- [UO.TradeOpponent](API-UO-TradeOpponent)
+- [Trim](API-Trim)
+- [true](API-true)
+- [Tunic](API-Tunic)
+- [TwoHanded](API-TwoHanded)
+
+[Полный указатель A–Z](Runtime-API-Alphabetical-Index) · [По игровой задаче](UO-API-by-Topic)
