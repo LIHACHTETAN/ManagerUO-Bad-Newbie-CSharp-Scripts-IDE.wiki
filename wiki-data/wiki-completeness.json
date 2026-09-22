@@ -8,15 +8,15 @@
     "registeredOverloads": 1298,
     "registeredValues": 191,
     "uniqueCommandAndValueCards": 880,
-    "cardsWithStructuralFindings": 324,
+    "cardsWithStructuralFindings": 322,
     "guideLocalePages": 520,
     "missingGuideLocalePages": 0,
     "objectMemberRegistrations": 34,
     "unmentionedObjectMembers": 0,
-    "pagesContainingGenericText": 255,
-    "genericParameterOrBehaviorText": 255,
-    "examplesAssignUnitResult": 31,
-    "missingReturnExplanation": 120,
+    "pagesContainingGenericText": 253,
+    "genericParameterOrBehaviorText": 253,
+    "examplesAssignUnitResult": 30,
+    "missingReturnExplanation": 119,
     "identicalExamples": 108
   },
   "cards": [
@@ -1513,15 +1513,7 @@
         "name",
         "type"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Fixed keywords/enums, when present",
-          "Эффект и ограничения зависят от команды"
-        ],
-        "examplesAssignUnitResult": [
-          1
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.AddUserStatic",
@@ -5411,13 +5403,7 @@
         "Hue",
         "ObjType"
       ],
-      "findings": {
-        "missingReturnExplanation": true,
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.GetStaticTileAt",
@@ -14995,7 +14981,6 @@
     "api-uo-addtojournal",
     "api-uo-addtosystemjournal",
     "api-uo-addtosystemjournalex",
-    "api-uo-addtype",
     "api-uo-adduserstatic",
     "api-uo-alwaysrun",
     "api-uo-arm",
@@ -15077,7 +15062,6 @@
     "api-uo-getmenuitemsex",
     "api-uo-getprice",
     "api-uo-getquestarrow",
-    "api-uo-getstaticart",
     "api-uo-getstatus",
     "api-uo-gettilexym",
     "api-uo-glistclear",

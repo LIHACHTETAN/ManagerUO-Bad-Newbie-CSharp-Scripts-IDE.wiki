@@ -1,8 +1,8 @@
 {
   "AuditApiManualExamples": {
     "commands": 812,
-    "withReviewedCommentedExamples": 488,
-    "pending": 324,
+    "withReviewedCommentedExamples": 490,
+    "pending": 322,
     "complete": false,
     "scope": "Structure and comment presence, not proof that gameplay examples work on every server.",
     "entries": [
@@ -591,16 +591,9 @@
       },
       {
         "name": "UO.AddType",
-        "examples": 6,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.AddUserStatic",
@@ -3057,15 +3050,9 @@
       },
       {
         "name": "UO.GetStaticArt",
-        "examples": 4,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.GetStaticTileAt",
@@ -6740,8 +6727,8 @@
   },
   "AuditApiManualInternals": {
     "commands": 812,
-    "withInternalWalkthrough": 207,
-    "pending": 605,
+    "withInternalWalkthrough": 209,
+    "pending": 603,
     "complete": false,
     "scope": "Tracks reviewed internal-function sections and source references. Not proof that every transitive framework call is documented or that gameplay was executed.",
     "entries": [
@@ -7239,8 +7226,8 @@
       },
       {
         "name": "UO.AddType",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 5,
         "problems": []
       },
       {
@@ -9097,8 +9084,8 @@
       },
       {
         "name": "UO.GetStaticArt",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 3,
         "problems": []
       },
       {
@@ -11625,7 +11612,7 @@
   },
   "AuditApiManualReturns": {
     "commands": 812,
-    "explicitSemanticReturnSections": 417,
+    "explicitSemanticReturnSections": 418,
     "explicitNoValueSections": 275,
     "missing": [
       "UO.AddFigure",
@@ -11678,7 +11665,6 @@
       "UO.GetRunMountTimer",
       "UO.GetRunUnMountTimer",
       "UO.GetShopList",
-      "UO.GetStaticArt",
       "UO.GetTileXYM",
       "UO.GetUserCodepage",
       "UO.GetUserStatic",
@@ -12391,7 +12377,7 @@
         "invalid": []
       },
       "ru": {
-        "completeCards": 488,
+        "completeCards": 490,
         "missing": [
           "UO.ActivateHandle",
           "UO.AddChatUserIgnore",
@@ -12407,7 +12393,6 @@
           "UO.AddToJournal",
           "UO.AddToSystemJournal",
           "UO.AddToSystemJournalEx",
-          "UO.AddType",
           "UO.AddUserStatic",
           "UO.AlwaysRun",
           "UO.Arm",
@@ -12519,7 +12504,6 @@
           "UO.GetRunMountTimer",
           "UO.GetRunUnMountTimer",
           "UO.GetShopList",
-          "UO.GetStaticArt",
           "UO.GetStatus",
           "UO.GetTileXYM",
           "UO.GetUserCodepage",
@@ -17799,8 +17783,8 @@
   "AuditApiManualSources": {
     "schemaVersion": 1,
     "commands": 812,
-    "reviewed": 311,
-    "pending": 501,
+    "reviewed": 313,
+    "pending": 499,
     "complete": false,
     "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
     "entries": [
@@ -18217,7 +18201,7 @@
       {
         "name": "UO.AddType",
         "overloads": 2,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.AddUserStatic",
@@ -19762,7 +19746,7 @@
       {
         "name": "UO.GetStaticArt",
         "overloads": 1,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.GetStaticTileAt",

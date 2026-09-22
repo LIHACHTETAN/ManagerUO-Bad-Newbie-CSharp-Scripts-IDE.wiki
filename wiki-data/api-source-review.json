@@ -934,6 +934,12 @@
     },
     "uo.setevent": {
       "status": "reviewed-project-extension"
+    },
+    "uo.addtype": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.getstaticart": {
+      "status": "reviewed-project-extension"
     }
   }
 }
