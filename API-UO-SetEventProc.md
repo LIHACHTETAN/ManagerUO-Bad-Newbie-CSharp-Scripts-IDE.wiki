@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+[Оглавление](Runtime-API-Manual) · [Все команды](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
 
 <!-- yoko-manual: 1 -->
 

@@ -1,8 +1,8 @@
 {
   "AuditApiManualExamples": {
     "commands": 812,
-    "withReviewedCommentedExamples": 487,
-    "pending": 325,
+    "withReviewedCommentedExamples": 488,
+    "pending": 324,
     "complete": false,
     "scope": "Structure and comment presence, not proof that gameplay examples work on every server.",
     "entries": [
@@ -5429,18 +5429,9 @@
       },
       {
         "name": "UO.SetEvent",
-        "examples": 8,
-        "complete": false,
-        "problems": [
-          "A reviewed detailed card is missing.",
-          "Example 1: no explanation comments in copied code.",
-          "Example 2: no explanation comments in copied code.",
-          "Example 3: no explanation comments in copied code.",
-          "Example 4: no explanation comments in copied code.",
-          "Example 5: no explanation comments in copied code.",
-          "Example 6: no explanation comments in copied code.",
-          "Example 7: no explanation comments in copied code."
-        ]
+        "examples": 3,
+        "complete": true,
+        "problems": []
       },
       {
         "name": "UO.SetEventProc",
@@ -6749,8 +6740,8 @@
   },
   "AuditApiManualInternals": {
     "commands": 812,
-    "withInternalWalkthrough": 206,
-    "pending": 606,
+    "withInternalWalkthrough": 207,
+    "pending": 605,
     "complete": false,
     "scope": "Tracks reviewed internal-function sections and source references. Not proof that every transitive framework call is documented or that gameplay was executed.",
     "entries": [
@@ -10810,8 +10801,8 @@
       },
       {
         "name": "UO.SetEvent",
-        "hasWalkthrough": false,
-        "documentedFunctionReferences": 0,
+        "hasWalkthrough": true,
+        "documentedFunctionReferences": 6,
         "problems": []
       },
       {
@@ -12400,7 +12391,7 @@
         "invalid": []
       },
       "ru": {
-        "completeCards": 487,
+        "completeCards": 488,
         "missing": [
           "UO.ActivateHandle",
           "UO.AddChatUserIgnore",
@@ -12638,7 +12629,6 @@
           "UO.SetDress",
           "UO.SetDressSpeed",
           "UO.SetEasyUO",
-          "UO.SetEvent",
           "UO.SetGlobal",
           "UO.SetGump",
           "UO.SetMulPath",
@@ -17809,8 +17799,8 @@
   "AuditApiManualSources": {
     "schemaVersion": 1,
     "commands": 812,
-    "reviewed": 310,
-    "pending": 502,
+    "reviewed": 311,
+    "pending": 501,
     "complete": false,
     "scope": "Review of primary source and implementation; cached references alone do not count as reviewed.",
     "entries": [
@@ -21192,7 +21182,7 @@
       {
         "name": "UO.SetEvent",
         "overloads": 3,
-        "status": "pending"
+        "status": "reviewed-project-extension"
       },
       {
         "name": "UO.SetEventProc",

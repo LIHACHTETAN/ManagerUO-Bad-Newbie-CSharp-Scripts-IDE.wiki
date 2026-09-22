@@ -8,13 +8,13 @@
     "registeredOverloads": 1298,
     "registeredValues": 191,
     "uniqueCommandAndValueCards": 880,
-    "cardsWithStructuralFindings": 325,
+    "cardsWithStructuralFindings": 324,
     "guideLocalePages": 520,
     "missingGuideLocalePages": 0,
     "objectMemberRegistrations": 34,
     "unmentionedObjectMembers": 0,
-    "pagesContainingGenericText": 256,
-    "genericParameterOrBehaviorText": 256,
+    "pagesContainingGenericText": 255,
+    "genericParameterOrBehaviorText": 255,
     "examplesAssignUnitResult": 31,
     "missingReturnExplanation": 120,
     "identicalExamples": 108
@@ -9031,13 +9031,7 @@
         "stateValue",
         "subNameValue"
       ],
-      "findings": {
-        "genericParameterOrBehaviorText": [
-          "Подробности использования указаны в описании/фактической ветви",
-          "Позиционный аргумент этой перегрузки",
-          "Эффект и ограничения зависят от команды"
-        ]
-      }
+      "findings": {}
     },
     {
       "name": "UO.SetEventProc",
@@ -15169,7 +15163,6 @@
     "api-uo-setdress",
     "api-uo-setdressspeed",
     "api-uo-seteasyuo",
-    "api-uo-setevent",
     "api-uo-setglobal",
     "api-uo-setgump",
     "api-uo-setmulpath",

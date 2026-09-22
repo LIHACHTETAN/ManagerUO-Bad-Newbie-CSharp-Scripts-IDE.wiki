@@ -931,6 +931,9 @@
     },
     "uo.seteventproc": {
       "status": "reviewed-project-extension"
+    },
+    "uo.setevent": {
+      "status": "reviewed-project-extension"
     }
   }
 }
