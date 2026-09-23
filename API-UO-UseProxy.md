@@ -2,86 +2,142 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Proxy](UO-Topic-proxy)
+[Home](Home) · [API](Runtime-API-Alphabetical-Index) · [Proxy](UO-Topic-proxy)
 
-Compatibility query for proxy mode. The current ClassicUO/Basic embedded runtime does not expose a separate proxy transport, so this returns `0` rather than pretending the normal game connection is a proxy.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Проверяет, настроено ли подключение этого сеанса через прокси.
+
+## Точный синтаксис
 
 ```text
 UO.UseProxy() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
-## Допустимые значения
+## Параметры
 
-None; this command's registered overload takes no positional arguments.
+Параметров нет.
 
-## Пропущенные аргументы
+## Возвращает
 
-No parameters; no argument defaults apply.
+Integer 1 (True), если прокси настроен, иначе 0 (False). Можно писать IF result, result = True или result = 1. Единица не подтверждает доступность прокси или успешную авторизацию.
 
-## Ограничения
+## Поведение
 
-This command is retained for script compatibility. A future real proxy implementation must update `UseProxy`, `ProxyIP`, and `ProxyPort` together.
+- Параметров нет. Читает настройки владельца этого сеанса, в том числе без соединения. Не включает и не отключает прокси, не обращается к нему, не переподключает и не раскрывает пароль. Обычный Full без управляемого прокси возвращает значения прямого соединения. Чтобы применить изменения подключения, измените профиль и перезапустите его сеанс. Профиль используется и для входа, и для игрового соединения.
+
+### Внутренние функции: от вызова до результата
+
+Параметров нет. Читает настройки владельца этого сеанса, в том числе без соединения. Не включает и не отключает прокси, не обращается к нему, не переподключает и не раскрывает пароль. Обычный Full без управляемого прокси возвращает значения прямого соединения. Чтобы применить изменения подключения, измените профиль и перезапустите его сеанс. Профиль используется и для входа, и для игрового соединения.
+
+#### 1. ExecuteLegacyManualAlias
+
+Проверяет, настроено ли подключение этого сеанса через прокси.
+
+Integer 1 (True), если прокси настроен, иначе 0 (False). Можно писать IF result, result = True или result = 1. Единица не подтверждает доступность прокси или успешную авторизацию.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. UsesProxy
+
+Параметров нет. Читает настройки владельца этого сеанса, в том числе без соединения. Не включает и не отключает прокси, не обращается к нему, не переподключает и не раскрывает пароль. Обычный Full без управляемого прокси возвращает значения прямого соединения. Чтобы применить изменения подключения, измените профиль и перезапустите его сеанс. Профиль используется и для входа, и для игрового соединения.
+
+Integer 1 (True), если прокси настроен, иначе 0 (False). Можно писать IF result, result = True или result = 1. Единица не подтверждает доступность прокси или успешную авторизацию.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UsesProxy`.
+
+
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. UO.UseProxy — 1
 
 ```vb
+# UO.UseProxy — 1
+#
+# Проверяет, настроено ли подключение этого сеанса через прокси.
+#
+# Integer 1 (True), если прокси настроен, иначе 0 (False). Можно писать IF result, result = True
+# или result = 1. Единица не подтверждает доступность прокси или успешную авторизацию.
+
 SUB Main()
-    IF UO.UseProxy() = 0 THEN
-        UO.Print('Proxy disabled')
+    # Main возвращает текущую настройку. Для proxy.example.invalid:1080 адрес равен
+    # "proxy.example.invalid", порт 1080, UseProxy = 1. Для прямого соединения соответственно "", 0,
+    # 0. Домен примера — заглушка, а не работающий прокси.
+
+    RETURN UO.UseProxy()
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Main возвращает текущую настройку. Для proxy.example.invalid:1080 адрес равен "proxy.example.invalid", порт 1080, UseProxy = 1. Для прямого соединения соответственно "", 0, 0. Домен примера — заглушка, а не работающий прокси.
+
+### Пример 2. UO.UseProxy — 2
+
+```vb
+# UO.UseProxy — 2
+#
+# Проверяет, настроено ли подключение этого сеанса через прокси.
+#
+# Integer 1 (True), если прокси настроен, иначе 0 (False). Можно писать IF result, result = True
+# или result = 1. Единица не подтверждает доступность прокси или успешную авторизацию.
+
+SUB Main()
+    # RouteLabel строит подпись настроенного маршрута: адрес:порт либо "direct" для прямого
+    # соединения. Логин и пароль не читаются.
+
+    RETURN RouteLabel()
+END SUB
+
+SUB RouteLabel()
+    IF UO.UseProxy() THEN
+        RETURN UO.ProxyIP() + ":" + CStr(UO.ProxyPort())
     END IF
+    RETURN "direct"
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- RouteLabel строит подпись настроенного маршрута: адрес:порт либо "direct" для прямого соединения. Логин и пароль не читаются.
+
+### Пример 3. UO.UseProxy — 3
 
 ```vb
-SUB Main()
-    VAR result = UO.UseProxy()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    VAR result = UO.UseProxy()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR result = UO.UseProxy()
-    UO.Print(CStr(result))
-END SUB
+# UO.UseProxy — 3
+#
+# Проверяет, настроено ли подключение этого сеанса через прокси.
+#
+# Integer 1 (True), если прокси настроен, иначе 0 (False). Можно писать IF result, result = True
+# или result = 1. Единица не подтверждает доступность прокси или успешную авторизацию.
 
 SUB Main()
-    ReadResult()
+    # RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки
+    # до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт
+    # 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте
+    # отдельно.
+
+    RETURN RequireRoute("proxy.example.invalid",1080)
+END SUB
+
+SUB RequireRoute(address,port)
+    IF NOT UO.UseProxy() THEN
+        RETURN 0
+    END IF
+    IF UO.ProxyIP() <> address OR UO.ProxyPort() <> port THEN
+        RETURN 0
+    END IF
+    UO.Connect()
+    RETURN 1
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(0);
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[Русский](API-UO-UseProxy) · [English](API-UO-UseProxy-en) · [Українська](API-UO-UseProxy-uk) · [Français](API-UO-UseProxy-fr) · [Deutsch](API-UO-UseProxy-de) · [Italiano](API-UO-UseProxy-it) · [Español](API-UO-UseProxy-es) · [繁體中文](API-UO-UseProxy-zh-tw) · [日本語](API-UO-UseProxy-ja) · [한국어](API-UO-UseProxy-ko)
