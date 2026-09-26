@@ -159,6 +159,6 @@ END FUNCTION
 
 ## Shop lists / Списки покупки и продажи
 
-[Shop lists / Списки покупки и продажи](API-Catalog-Shops)
+[Shop lists / Списки покупки и продажи](Shop-Lists)
 
 [Русский](API-UO-GetShopList) · [English](API-UO-GetShopList-en) · [Українська](API-UO-GetShopList-uk) · [Deutsch](API-UO-GetShopList-de) · [Français](API-UO-GetShopList-fr) · [Italiano](API-UO-GetShopList-it) · [Español](API-UO-GetShopList-es) · [繁體中文](API-UO-GetShopList-zh-tw) · [日本語](API-UO-GetShopList-ja) · [한국어](API-UO-GetShopList-ko)

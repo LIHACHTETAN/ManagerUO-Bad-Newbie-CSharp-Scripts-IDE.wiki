@@ -180,6 +180,6 @@ END SUB
 
 ## Shop lists / Списки покупки и продажи
 
-[Shop lists / Списки покупки и продажи](API-Catalog-Shops)
+[Shop lists / Списки покупки и продажи](Shop-Lists)
 
 [Русский](API-UO-SendShopReply) · [English](API-UO-SendShopReply-en) · [Українська](API-UO-SendShopReply-uk) · [Deutsch](API-UO-SendShopReply-de) · [Français](API-UO-SendShopReply-fr) · [Italiano](API-UO-SendShopReply-it) · [Español](API-UO-SendShopReply-es) · [繁體中文](API-UO-SendShopReply-zh-tw) · [日本語](API-UO-SendShopReply-ja) · [한국어](API-UO-SendShopReply-ko)
