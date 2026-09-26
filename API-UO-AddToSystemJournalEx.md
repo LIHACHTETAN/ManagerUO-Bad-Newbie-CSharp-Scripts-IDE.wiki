@@ -2,93 +2,151 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
+[Home](Home) · [API](Runtime-API-Alphabetical-Index)
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+<!-- yoko-manual: 1 -->
 
-## Синтаксис
+Выводит локальную строку в игровое окно и журнал с приближённым отображением заданного оформления. Полезно для различимых диагностических сообщений скрипта.
+
+## Точный синтаксис
 
 ```text
 UO.AddToSystemJournalEx(Text:Any, TextColor:Any, BGColor:Any, FontSize:Any, FontName:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Text` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `TextColor` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
-| `BGColor` | Hue/color filter. -1 commonly means any hue where the overload supports wildcard filtering. |
-| `FontSize` | Font identifier/name. Exact support depends on the client UI route documented for the command. |
-| `FontName` | Named runtime value (String); use the exact registered/saved name expected by AddToSystemJournalEx. |
+- `Text` — Текст сообщения. Числа явно соединяйте через CStr; имена и координаты сами не подставляются. Кавычки ограничивают строку и не входят в передаваемый текст.
+- `TextColor` — Цвет текста в формате 0xRRGGBB, не UO hue. Альфа-канал не используется. Пример 0xFF8800 — оранжевый; движок выбирает ближайший цвет из палитры UO.
+- `BGColor` — Отрицательное число — фон по умолчанию; неотрицательное — RGB 0xRRGGBB. Запрошенный фон записывается в вывод IDE, но отдельный цветной прямоугольник за строкой в игровом окне не рисуется.
+- `FontSize` — Запрошенный размер в пунктах: значение <= 0 заменяется на 10, затем применяется диапазон 4..72. Игровой номер шрифта вычисляется целочисленно как (размер + 1) / 3; точного настольного размера в окне игры нет.
+- `FontName` — Название шрифта для записи сведений об оформлении в вывод IDE. Пробелы по краям удаляются; пустое значение означает Consolas. Произвольный Windows-шрифт в игровое окно эта команда не загружает.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
+
+## Поведение
+
+- Все пять аргументов обязательны: Text, TextColor, BGColor, FontSize, FontName. Текст виден локально, в IDE дополнительно сохраняется запрошенное оформление. Цвет фона и имя шрифта являются сведениями об оформлении, а не гарантией их точного воспроизведения. ConColor не меняет явно переданный RGB.
+- [UO.Print](API-UO-Print) · [UO.CharPrint](API-UO-CharPrint) · [UO.ClientPrintEx](API-UO-ClientPrintEx) · [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx)
+
+### Внутренние функции: от вызова до результата
+
+Выводит локальную строку в игровое окно и журнал с приближённым отображением заданного оформления. Полезно для различимых диагностических сообщений скрипта.
+
+#### 1. ExecuteClientApiCompatibility
+
+Все пять аргументов обязательны: Text, TextColor, BGColor, FontSize, FontName. Текст виден локально, в IDE дополнительно сохраняется запрошенное оформление. Цвет фона и имя шрифта являются сведениями об оформлении, а не гарантией их точного воспроизведения. ConColor не меняет явно переданный RGB.
+
+Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. PrintFormattedJournal
+
+Цвет текста в формате 0xRRGGBB, не UO hue. Альфа-канал не используется. Пример 0xFF8800 — оранжевый; движок выбирает ближайший цвет из палитры UO. Отрицательное число — фон по умолчанию; неотрицательное — RGB 0xRRGGBB. Запрошенный фон записывается в вывод IDE, но отдельный цветной прямоугольник за строкой в игровом окне не рисуется. Запрошенный размер в пунктах: значение <= 0 заменяется на 10, затем применяется диапазон 4..72. Игровой номер шрифта вычисляется целочисленно как (размер + 1) / 3; точного настольного размера в окне игры нет. Название шрифта для записи сведений об оформлении в вывод IDE. Пробелы по краям удаляются; пустое значение означает Consolas. Произвольный Windows-шрифт в игровое окно эта команда не загружает.
+
+Все пять аргументов обязательны: Text, TextColor, BGColor, FontSize, FontName. Текст виден локально, в IDE дополнительно сохраняется запрошенное оформление. Цвет фона и имя шрифта являются сведениями об оформлении, а не гарантией их точного воспроизведения. ConColor не меняет явно переданный RGB.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PrintFormattedJournal`.
+
+#### 3. Print
+
+Текст сообщения. Числа явно соединяйте через CStr; имена и координаты сами не подставляются. Кавычки ограничивают строку и не входят в передаваемый текст.
+
+Выводит локальную строку в игровое окно и журнал с приближённым отображением заданного оформления. Полезно для различимых диагностических сообщений скрипта.
+
+Исходник проекта: `src/ClassicUO.Client/Game/GameActions.cs`; функция `Print`.
+
+
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Пример 1. UO.AddToSystemJournalEx — 1
 
 ```vb
+# UO.AddToSystemJournalEx — 1
+#
+# Выводит локальную строку в игровое окно и журнал с приближённым отображением заданного
+# оформления. Полезно для различимых диагностических сообщений скрипта.
+#
+# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как
+# True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
+
 SUB Main()
-    UO.AddToSystemJournalEx('example text', -1, -1, 0, 'example')
+    # Оранжевое сообщение, фон -1 по умолчанию, размер 12: получается игровой шрифт 4. Consolas
+    # сохраняется в сведениях IDE. Цвет может отличаться от точного RGB из-за палитры игры.
+
+    UO.AddToSystemJournalEx("Route started", 0xFF8800, -1, 12, "Consolas")
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Оранжевое сообщение, фон -1 по умолчанию, размер 12: получается игровой шрифт 4. Consolas сохраняется в сведениях IDE. Цвет может отличаться от точного RGB из-за палитры игры.
+
+### Пример 2. UO.AddToSystemJournalEx — 2
 
 ```vb
+# UO.AddToSystemJournalEx — 2
+#
+# Выводит локальную строку в игровое окно и журнал с приближённым отображением заданного
+# оформления. Полезно для различимых диагностических сообщений скрипта.
+#
+# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как
+# True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
+
 SUB Main()
-    UO.AddToSystemJournalEx('example', 2, 3, 4, 5)
+    # Положительное значение BGColor 0x112233 сохраняет запрос фона в IDE. Для FontSize=0
+    # используется 10, пустой FontName становится Consolas. В игровом окне фон по этому параметру не
+    # закрашивается.
+
+    UO.AddToSystemJournalEx("Formatting details", 0x33AAFF, 0x112233, 0, "")
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Положительное значение BGColor 0x112233 сохраняет запрос фона в IDE. Для FontSize=0 используется 10, пустой FontName становится Consolas. В игровом окне фон по этому параметру не закрашивается.
+
+### Пример 3. UO.AddToSystemJournalEx — 3
 
 ```vb
-SUB Main()
-    VAR arg1 = 'example' # Text
-    VAR arg2 = 2 # TextColor
-    VAR arg3 = 3 # BGColor
-    VAR arg4 = 4 # FontSize
-    VAR arg5 = 5 # FontName
-    UO.AddToSystemJournalEx(arg1, arg2, arg3, arg4, arg5)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 'example' # Text
-    VAR arg2 = 2 # TextColor
-    VAR arg3 = 3 # BGColor
-    VAR arg4 = 4 # FontSize
-    VAR arg5 = 5 # FontName
-    UO.AddToSystemJournalEx(arg1, arg2, arg3, arg4, arg5)
-END SUB
+# UO.AddToSystemJournalEx — 3
+#
+# Выводит локальную строку в игровое окно и журнал с приближённым отображением заданного
+# оформления. Полезно для различимых диагностических сообщений скрипта.
+#
+# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как
+# True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
 
 SUB Main()
-    ReadResult()
+    # ReportCount — полностью объявленная процедура. Она сообщает только об изменении количества,
+    # выбирая зелёный RGB при росте и красный при уменьшении. Возвращает новое количество для
+    # следующего сравнения; результат принадлежит ReportCount, а не AddToSystemJournalEx.
+
+    VAR previous = 10
+    previous = ReportCount(previous, 12)
+END SUB
+
+SUB ReportCount(previous, current)
+    IF previous <> current THEN
+        VAR textColor = 0xCC3333
+        IF current > previous THEN
+            textColor = 0x33AA66
+        END IF
+        UO.AddToSystemJournalEx("Count: " + CStr(current), textColor, -1, 10, "Consolas")
+    END IF
+    RETURN current
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- ReportCount — полностью объявленная процедура. Она сообщает только об изменении количества, выбирая зелёный RGB при росте и красный при уменьшении. Возвращает новое количество для следующего сравнения; результат принадлежит ReportCount, а не AddToSystemJournalEx.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.PrintFormattedJournal(Text(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[ru](API-UO-AddToSystemJournalEx) · [en](API-UO-AddToSystemJournalEx-en) · [uk](API-UO-AddToSystemJournalEx-uk) · [de](API-UO-AddToSystemJournalEx-de) · [fr](API-UO-AddToSystemJournalEx-fr) · [it](API-UO-AddToSystemJournalEx-it) · [es](API-UO-AddToSystemJournalEx-es) · [zh-tw](API-UO-AddToSystemJournalEx-zh-tw) · [ja](API-UO-AddToSystemJournalEx-ja) · [ko](API-UO-AddToSystemJournalEx-ko)

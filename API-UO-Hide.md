@@ -1,6 +1,8 @@
 # UO.Hide
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
+**ClassicUO / Basic IDE**
+
+[Home](Home) · [API](Runtime-API-Alphabetical-Index)
 
 <!-- yoko-manual: 1 -->
 
@@ -131,9 +133,9 @@ SUB Main()
     # Unit от Hide нельзя сравнивать с true/false.
 
     # 0x0EED — graphic золота; -1 — любой цвет; backpack — область поиска.
-    # FindType возвращает serial найденной стопки, который нужен Hide.
+    # FindType возвращает serial как строку; пустая строка означает «не найдено».
     VAR item = UO.FindType(0x0EED, -1, "backpack")
-    IF item = 0 THEN
+    IF item = "" THEN
         UO.Print("No loaded matching item")
         RETURN
     END IF

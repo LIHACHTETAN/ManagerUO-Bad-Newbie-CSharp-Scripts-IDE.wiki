@@ -1,0 +1,160 @@
+# UO.CharPrint
+
+**ClassicUO / Basic IDE**
+
+[Home](Home) · [API](Runtime-API-Alphabetical-Index)
+
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: it -->
+
+Mostra una scritta visibile solo a te sopra un oggetto caricato, per indicare un bersaglio o avvisare il personaggio. Non è parlato né un messaggio in basso nella finestra.
+
+## Sintassi esatta
+
+```text
+UO.CharPrint(color:Integer, msg:String) -> Unit
+UO.CharPrint(color:String, msg:String) -> Unit
+UO.CharPrint(id:Any, color:Any, msg:Any) -> Unit
+UO.CharPrint(id:Integer, color:Integer, msg:String) -> Unit
+```
+
+## Parametri
+
+- `id` — Serial dell’oggetto, non graphic/type o coordinate. UO.CharPrint con tre argomenti risolve anche self, lasttarget e nomi di oggetti salvati. SenderID di UO.ClientPrintEx richiede un numero, per esempio UO.Hex2Int(UO.GetSerial("self")); non risolve alias testuali.
+- `color` — Hue UO, non RGB. Usa i 16 bit meno significativi, per esempio 0x0044. -1 diventa 0xFFFF, non «qualsiasi colore». ConColor non viene usato.
+- `msg` — Testo del messaggio. Unire i numeri esplicitamente con CStr; nomi e coordinate non vengono sostituiti automaticamente. Le virgolette delimitano la stringa e non vengono inviate.
+
+## Restituisce
+
+Unit: nessun valore restituito. Chiamare su una riga separata; il risultato non è True/False, un serial o un conteggio. Il ritorno dalla chiamata non conferma una risposta del server.
+
+## Comportamento
+
+- L’oggetto deve esistere nel mondo caricato e non essere distrutto. Testo vuoto o bersaglio assente non vengono disegnati. Il comando non carica oggetti dal server. Server e altri giocatori non ricevono la scritta. Senza finestra grafica non è visibile nel mondo; per la diagnostica usa il registro di sistema del gestore.
+- UO.CharPrint(color, msg) sceglie il tuo personaggio; UO.CharPrint(id, color, msg) l’oggetto indicato. Entrambi usano font 3. UO.ClientPrintEx richiede SenderID, Color, Font, Text, tutti e quattro.
+- Indice del font UO, non punti tipografici o nome Windows. Limitato a 0..255; i font disponibili dipendono dai file del gioco. Gli esempi usano 3.
+- GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+- [UO.Print](API-UO-Print) · [UO.CharPrint](API-UO-CharPrint) · [UO.ClientPrintEx](API-UO-ClientPrintEx) · [UO.AddToSystemJournalEx](API-UO-AddToSystemJournalEx)
+
+### Funzioni interne: dalla chiamata al risultato
+
+Mostra una scritta visibile solo a te sopra un oggetto caricato, per indicare un bersaglio o avvisare il personaggio. Non è parlato né un messaggio in basso nella finestra.
+
+#### 1. CharPrint
+
+Serial dell’oggetto, non graphic/type o coordinate. UO.CharPrint con tre argomenti risolve anche self, lasttarget e nomi di oggetti salvati. SenderID di UO.ClientPrintEx richiede un numero, per esempio UO.Hex2Int(UO.GetSerial("self")); non risolve alias testuali.
+
+UO.CharPrint(color, msg) sceglie il tuo personaggio; UO.CharPrint(id, color, msg) l’oggetto indicato. Entrambi usano font 3. UO.ClientPrintEx richiede SenderID, Color, Font, Text, tutti e quattro.
+
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `CharPrint`.
+
+#### 2. CharPrintEx
+
+Hue UO, non RGB. Usa i 16 bit meno significativi, per esempio 0x0044. -1 diventa 0xFFFF, non «qualsiasi colore». ConColor non viene usato. Indice del font UO, non punti tipografici o nome Windows. Limitato a 0..255; i font disponibili dipendono dai file del gioco. Gli esempi usano 3.
+
+L’oggetto deve esistere nel mondo caricato e non essere distrutto. Testo vuoto o bersaglio assente non vengono disegnati. Il comando non carica oggetti dal server. Server e altri giocatori non ricevono la scritta. Senza finestra grafica non è visibile nel mondo; per la diagnostica usa il registro di sistema del gestore.
+
+Sorgente del progetto: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; funzione `CharPrintEx`.
+
+#### 3. Print
+
+Testo del messaggio. Unire i numeri esplicitamente con CStr; nomi e coordinate non vengono sostituiti automaticamente. Le virgolette delimitano la stringa e non vengono inviate.
+
+Mostra una scritta visibile solo a te sopra un oggetto caricato, per indicare un bersaglio o avvisare il personaggio. Non è parlato né un messaggio in basso nella finestra.
+
+Sorgente del progetto: `src/ClassicUO.Client/Game/GameActions.cs`; funzione `Print`.
+
+
+
+
+## Esempi
+
+### UO.CharPrint — 1
+
+```vb
+# UO.CharPrint — 1
+#
+# Mostra una scritta visibile solo a te sopra un oggetto caricato, per indicare un bersaglio o
+# avvisare il personaggio. Non è parlato né un messaggio in basso nella finestra.
+#
+# Unit: nessun valore restituito. Chiamare su una riga separata; il risultato non è True/False,
+# un serial o un conteggio. Il ritorno dalla chiamata non conferma una risposta del server.
+
+SUB Main()
+    # La forma breve scrive Ready sopra di te. ClientPrintEx ottiene il serial con
+    # UO.Hex2Int(UO.GetSerial("self")) e indica font 3. Non attiva una modalità di gioco.
+    # GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto
+    # con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+
+    UO.CharPrint(0x0044, "Ready")
+END SUB
+```
+
+**Spiegazione dei parametri e dell’esecuzione:**
+
+- La forma breve scrive Ready sopra di te. ClientPrintEx ottiene il serial con UO.Hex2Int(UO.GetSerial("self")) e indica font 3. Non attiva una modalità di gioco.
+- GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+
+### UO.CharPrint — 2
+
+```vb
+# UO.CharPrint — 2
+#
+# Mostra una scritta visibile solo a te sopra un oggetto caricato, per indicare un bersaglio o
+# avvisare il personaggio. Non è parlato né un messaggio in basso nella finestra.
+#
+# Unit: nessun valore restituito. Chiamare su una riga separata; il risultato non è True/False,
+# un serial o un conteggio. Il ritorno dalla chiamata non conferma una risposta del server.
+
+SUB Main()
+    # target è il serial dell’ultimo bersaglio. Zero significa che qui non c’è nulla da etichettare.
+    # Selected target è solo una didascalia locale, senza attacco né risposta al cursore del server.
+    # GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto
+    # con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+
+    VAR target = UO.Hex2Int(UO.GetSerial("lasttarget"))
+    IF target <> 0 THEN
+        UO.CharPrint(target, 0x0044, "Selected target")
+    END IF
+END SUB
+```
+
+**Spiegazione dei parametri e dell’esecuzione:**
+
+- target è il serial dell’ultimo bersaglio. Zero significa che qui non c’è nulla da etichettare. Selected target è solo una didascalia locale, senza attacco né risposta al cursore del server.
+- GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+
+### UO.CharPrint — 3
+
+```vb
+# UO.CharPrint — 3
+#
+# Mostra una scritta visibile solo a te sopra un oggetto caricato, per indicare un bersaglio o
+# avvisare il personaggio. Non è parlato né un messaggio in basso nella finestra.
+#
+# Unit: nessun valore restituito. Chiamare su una riga separata; il risultato non è True/False,
+# un serial o un conteggio. Il ritorno dalla chiamata non conferma una risposta del server.
+
+SUB Main()
+    # ShowWeightWarning è definita interamente sotto. Confronta il peso con un limite positivo noto
+    # e avvisa sopra il personaggio solo in sovraccarico. Non getta oggetti; CStr converte il peso
+    # in testo.
+    # GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto
+    # con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+
+    ShowWeightWarning(UO.Weight(), UO.MaxWeight())
+END SUB
+
+SUB ShowWeightWarning(weight, maximum)
+    IF maximum > 0 AND weight >= maximum THEN
+        UO.CharPrint(UO.Hex2Int(UO.GetSerial("self")), 0x0044, "Too heavy: " + CStr(weight))
+    END IF
+END SUB
+```
+
+**Spiegazione dei parametri e dell’esecuzione:**
+
+- ShowWeightWarning è definita interamente sotto. Confronta il peso con un limite positivo noto e avvisa sopra il personaggio solo in sovraccarico. Non getta oggetti; CStr converte il peso in testo.
+- GetSerial restituisce testo esadecimale. Hex2Int lo converte in Integer prima del confronto con 0 numerico. Non confrontare direttamente la stringa "0x00000000" con l’intero 0.
+
+[ru](API-UO-CharPrint) · [en](API-UO-CharPrint-en) · [uk](API-UO-CharPrint-uk) · [de](API-UO-CharPrint-de) · [fr](API-UO-CharPrint-fr) · [it](API-UO-CharPrint-it) · [es](API-UO-CharPrint-es) · [zh-tw](API-UO-CharPrint-zh-tw) · [ja](API-UO-CharPrint-ja) · [ko](API-UO-CharPrint-ko)

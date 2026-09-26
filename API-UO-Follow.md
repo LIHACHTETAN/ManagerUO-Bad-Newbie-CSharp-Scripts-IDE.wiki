@@ -2,7 +2,7 @@
 
 **ClassicUO / Basic IDE**
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index)
+[Home](Home) · [API](Runtime-API-Alphabetical-Index)
 
 <!-- yoko-manual: 1 -->
 
@@ -348,7 +348,8 @@ SUB Main()
     VAR leader = UO.GetSerial("lasttarget")
     VAR startedAt = Now() # Миллисекунды; не UO.Timer().
     # Проверяем также до первого шага/ожидания.
-    IF leader = 0 OrElse StopEscort(leader, startedAt) THEN
+    # GetSerial возвращает hex-строку, поэтому сравниваем со строковым нулём.
+    IF leader = "0x00000000" OrElse StopEscort(leader, startedAt) THEN
         RETURN
     END IF
     IF UO.Follow(leader, 2, true) = 0 THEN

@@ -1,6 +1,8 @@
 # UO.FindTypeEx
 
-ClassicUO • Runtime API
+**ClassicUO / Basic IDE**
+
+[Home](Home) · [API](Runtime-API-Alphabetical-Index)
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: es -->
@@ -185,7 +187,7 @@ SUB Main()
     # comprueba cada ID otra vez.
 
     VAR bag = UO.GetSerial('backpack')
-    IF bag <> 0 THEN
+    IF bag <> '0x00000000' THEN
         UO.AddObject('search_bag', bag)
         UO.FindTypeEx(0x0EED, -1, 'search_bag', TRUE)
         VAR items = UO.GetFoundItems()
@@ -202,8 +204,4 @@ END SUB
 
 - GetSerial resuelve backpack; comprobar cero evita elegir suelo accidentalmente. AddObject guarda search_bag. TRUE incluye bolsas anidadas. GetFoundItems copia la lista; IsObjectExists comprueba cada ID otra vez.
 
----
-
-[en](API-UO-FindTypeEx-en) · [ru](API-UO-FindTypeEx) · [uk](API-UO-FindTypeEx-uk) · [fr](API-UO-FindTypeEx-fr) · [de](API-UO-FindTypeEx-de) · [it](API-UO-FindTypeEx-it) · [es](API-UO-FindTypeEx-es) · [zh-tw](API-UO-FindTypeEx-zh-tw) · [ja](API-UO-FindTypeEx-ja) · [ko](API-UO-FindTypeEx-ko)
-
-[Basic](Basic-Language-Manual-es)
+[ru](API-UO-FindTypeEx) · [en](API-UO-FindTypeEx-en) · [uk](API-UO-FindTypeEx-uk) · [de](API-UO-FindTypeEx-de) · [fr](API-UO-FindTypeEx-fr) · [it](API-UO-FindTypeEx-it) · [es](API-UO-FindTypeEx-es) · [zh-tw](API-UO-FindTypeEx-zh-tw) · [ja](API-UO-FindTypeEx-ja) · [ko](API-UO-FindTypeEx-ko)

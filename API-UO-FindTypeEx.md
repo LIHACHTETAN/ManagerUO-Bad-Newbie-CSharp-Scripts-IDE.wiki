@@ -1,9 +1,10 @@
 # UO.FindTypeEx
 
-ClassicUO • Runtime API
+**ClassicUO / Basic IDE**
+
+[Home](Home) · [API](Runtime-API-Alphabetical-Index)
 
 <!-- yoko-manual: 1 -->
-<!-- yoko-locale: ru -->
 
 Ищет одну графику и цвет в контейнере либо на земле и возвращает один найденный ID.
 
@@ -12,6 +13,8 @@ ClassicUO • Runtime API
 ```text
 UO.FindTypeEx(ObjType:Any, Color:Any, Container:Any, InSub:Any) -> Integer
 ```
+
+Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -98,7 +101,7 @@ Integer: serial первого совпадения в локальном пор
 
 ## Примеры
 
-### Прямое содержимое рюкзака
+### Пример 1. Прямое содержимое рюкзака
 
 ```vb
 # Прямое содержимое рюкзака
@@ -126,7 +129,7 @@ END SUB
 
 - 0x0EED — золото, -1 — любой hue; backpack/FALSE исключает вложенные сумки. Три строки выводят первый ID в hex без 0x, число объектов и сумму единиц. Две стопки по 20 и 50: объектов 2, единиц 70.
 
-### Полная функция временного поиска на земле
+### Пример 2. Полная функция временного поиска на земле
 
 ```vb
 # Полная функция временного поиска на земле
@@ -169,7 +172,7 @@ END FUNCTION
 
 - radius=5 и height=10 действуют внутри FindGoldNearSelf. Finally восстанавливает оба предела даже при Return или ошибке. Функция возвращает serial золота либо 0; Main проверяет <> 0 перед выводом.
 
-### Имя контейнера и вложенные сумки
+### Пример 3. Имя контейнера и вложенные сумки
 
 ```vb
 # Имя контейнера и вложенные сумки
@@ -187,7 +190,7 @@ SUB Main()
     # массив; IsObjectExists повторно проверяет каждый ID.
 
     VAR bag = UO.GetSerial('backpack')
-    IF bag <> 0 THEN
+    IF bag <> '0x00000000' THEN
         UO.AddObject('search_bag', bag)
         UO.FindTypeEx(0x0EED, -1, 'search_bag', TRUE)
         VAR items = UO.GetFoundItems()
@@ -204,8 +207,4 @@ END SUB
 
 - GetSerial разрешает backpack; проверка на ноль не позволяет случайно выбрать землю. AddObject сохраняет ID как search_bag. TRUE включает вложенные сумки. GetFoundItems сохраняет отдельный массив; IsObjectExists повторно проверяет каждый ID.
 
----
-
-[en](API-UO-FindTypeEx-en) · [ru](API-UO-FindTypeEx) · [uk](API-UO-FindTypeEx-uk) · [fr](API-UO-FindTypeEx-fr) · [de](API-UO-FindTypeEx-de) · [it](API-UO-FindTypeEx-it) · [es](API-UO-FindTypeEx-es) · [zh-tw](API-UO-FindTypeEx-zh-tw) · [ja](API-UO-FindTypeEx-ja) · [ko](API-UO-FindTypeEx-ko)
-
-[Basic](Basic-Language-Manual)
+[ru](API-UO-FindTypeEx) · [en](API-UO-FindTypeEx-en) · [uk](API-UO-FindTypeEx-uk) · [de](API-UO-FindTypeEx-de) · [fr](API-UO-FindTypeEx-fr) · [it](API-UO-FindTypeEx-it) · [es](API-UO-FindTypeEx-es) · [zh-tw](API-UO-FindTypeEx-zh-tw) · [ja](API-UO-FindTypeEx-ja) · [ko](API-UO-FindTypeEx-ko)

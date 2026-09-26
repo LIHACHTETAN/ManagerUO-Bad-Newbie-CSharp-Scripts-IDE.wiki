@@ -1333,6 +1333,15 @@
     },
     "uo.wait": {
       "status": "reviewed-project-extension"
+    },
+    "uo.charprint": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.clientprintex": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.addtosystemjournalex": {
+      "status": "reviewed-project-extension"
     }
   }
 }

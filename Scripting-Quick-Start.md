@@ -22,7 +22,8 @@ END SUB
 SUB Main()
     VAR axe = UO.FindType(0x0F43, -1, backpack, -1, TRUE)
 
-    IF axe <> 0 THEN
+    # FindType: hex-строка при успехе, пустая строка при отсутствии предмета.
+    IF axe <> "" THEN
         UO.Print('Axe found: ' + CStr(axe))
     ELSE
         UO.Print('Axe not found')
