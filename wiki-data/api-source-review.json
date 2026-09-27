@@ -1342,6 +1342,27 @@
     },
     "uo.addtosystemjournalex": {
       "status": "reviewed-project-extension"
+    },
+    "getword": {
+      "status": "reviewed-project-extension"
+    },
+    "getwordcount": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.getword": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.getwordcount": {
+      "status": "reviewed-project-extension"
+    },
+    "instr": {
+      "status": "reviewed-project-extension"
+    },
+    "instrrev": {
+      "status": "reviewed-project-extension"
+    },
+    "mid": {
+      "status": "reviewed-project-extension"
     }
   }
 }
