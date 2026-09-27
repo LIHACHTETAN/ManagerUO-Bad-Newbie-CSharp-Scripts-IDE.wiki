@@ -326,253 +326,127 @@
     "uo.getstatictilesarrayex": {
       "status": "corrected"
     },
-    "dead": {
-      "status": "corrected"
-    },
     "uo.dead": {
-      "status": "corrected"
-    },
-    "isdead": {
       "status": "corrected"
     },
     "uo.isdead": {
       "status": "corrected"
     },
-    "getdead": {
-      "status": "corrected"
-    },
     "uo.getdead": {
       "status": "corrected"
     },
-    "alive": {
-      "status": "project-extension"
-    },
     "uo.alive": {
-      "status": "project-extension"
-    },
-    "isalive": {
       "status": "project-extension"
     },
     "uo.isalive": {
       "status": "project-extension"
     },
-    "getalive": {
-      "status": "project-extension"
-    },
     "uo.getalive": {
       "status": "project-extension"
     },
-    "hidden": {
-      "status": "corrected"
-    },
     "uo.hidden": {
-      "status": "corrected"
-    },
-    "ishidden": {
       "status": "corrected"
     },
     "uo.ishidden": {
       "status": "corrected"
     },
-    "gethidden": {
-      "status": "corrected"
-    },
     "uo.gethidden": {
-      "status": "corrected"
-    },
-    "poisoned": {
       "status": "corrected"
     },
     "uo.poisoned": {
       "status": "corrected"
     },
-    "ispoisoned": {
-      "status": "corrected"
-    },
     "uo.ispoisoned": {
-      "status": "corrected"
-    },
-    "getpoisoned": {
       "status": "corrected"
     },
     "uo.getpoisoned": {
       "status": "corrected"
     },
-    "flying": {
-      "status": "project-extension"
-    },
     "uo.flying": {
       "status": "reviewed-project-extension"
-    },
-    "isflying": {
-      "status": "project-extension"
     },
     "uo.isflying": {
       "status": "reviewed-project-extension"
     },
-    "getflying": {
-      "status": "project-extension"
-    },
     "uo.getflying": {
       "status": "reviewed-project-extension"
     },
-    "life": {
-      "status": "project-extension"
-    },
     "uo.life": {
-      "status": "project-extension"
-    },
-    "hp": {
       "status": "project-extension"
     },
     "uo.hp": {
       "status": "project-extension"
     },
-    "getlife": {
-      "status": "project-extension"
-    },
     "uo.getlife": {
-      "status": "project-extension"
-    },
-    "gethp": {
       "status": "project-extension"
     },
     "uo.gethp": {
       "status": "project-extension"
     },
-    "maxlife": {
-      "status": "project-extension"
-    },
     "uo.maxlife": {
-      "status": "project-extension"
-    },
-    "maxhp": {
       "status": "project-extension"
     },
     "uo.maxhp": {
       "status": "project-extension"
     },
-    "getmaxlife": {
-      "status": "project-extension"
-    },
     "uo.getmaxlife": {
-      "status": "project-extension"
-    },
-    "getmaxhp": {
       "status": "project-extension"
     },
     "uo.getmaxhp": {
       "status": "project-extension"
     },
-    "mana": {
-      "status": "project-extension"
-    },
     "uo.mana": {
-      "status": "project-extension"
-    },
-    "getmana": {
       "status": "project-extension"
     },
     "uo.getmana": {
       "status": "project-extension"
     },
-    "maxmana": {
-      "status": "project-extension"
-    },
     "uo.maxmana": {
-      "status": "project-extension"
-    },
-    "getmaxmana": {
       "status": "project-extension"
     },
     "uo.getmaxmana": {
       "status": "project-extension"
     },
-    "stamina": {
-      "status": "project-extension"
-    },
     "uo.stamina": {
-      "status": "project-extension"
-    },
-    "stam": {
       "status": "project-extension"
     },
     "uo.stam": {
       "status": "project-extension"
     },
-    "getstamina": {
-      "status": "project-extension"
-    },
     "uo.getstamina": {
-      "status": "project-extension"
-    },
-    "getstam": {
       "status": "project-extension"
     },
     "uo.getstam": {
       "status": "project-extension"
     },
-    "maxstamina": {
-      "status": "project-extension"
-    },
     "uo.maxstamina": {
-      "status": "project-extension"
-    },
-    "maxstam": {
       "status": "project-extension"
     },
     "uo.maxstam": {
       "status": "project-extension"
     },
-    "getmaxstamina": {
-      "status": "project-extension"
-    },
     "uo.getmaxstamina": {
-      "status": "project-extension"
-    },
-    "getmaxstam": {
       "status": "project-extension"
     },
     "uo.getmaxstam": {
       "status": "project-extension"
     },
-    "getdir": {
-      "status": "corrected"
-    },
     "uo.getdir": {
-      "status": "corrected"
-    },
-    "getdirection": {
       "status": "corrected"
     },
     "uo.getdirection": {
       "status": "corrected"
     },
-    "getnotoriety": {
-      "status": "corrected"
-    },
     "uo.getnotoriety": {
       "status": "corrected"
     },
-    "getskillvalue": {
-      "status": "reviewed-project-extension"
-    },
     "uo.getskillvalue": {
-      "status": "reviewed-project-extension"
-    },
-    "getskillcurrentvalue": {
       "status": "reviewed-project-extension"
     },
     "uo.getskillcurrentvalue": {
       "status": "reviewed-project-extension"
     },
-    "getskillcap": {
-      "status": "reviewed-project-extension"
-    },
     "uo.getskillcap": {
-      "status": "reviewed-project-extension"
-    },
-    "getskilllockstate": {
       "status": "reviewed-project-extension"
     },
     "uo.getskilllockstate": {
@@ -582,9 +456,6 @@
       "status": "reviewed-project-extension"
     },
     "uo.skilllockstate": {
-      "status": "reviewed-project-extension"
-    },
-    "getstatlockstate": {
       "status": "reviewed-project-extension"
     },
     "uo.getstatlockstate": {
@@ -656,19 +527,10 @@
     "uo.str": {
       "status": "reviewed-project-extension"
     },
-    "strength": {
-      "status": "reviewed-project-extension"
-    },
     "uo.strength": {
       "status": "reviewed-project-extension"
     },
-    "getstr": {
-      "status": "reviewed-project-extension"
-    },
     "uo.getstr": {
-      "status": "reviewed-project-extension"
-    },
-    "getstrength": {
       "status": "reviewed-project-extension"
     },
     "uo.getstrength": {
@@ -677,52 +539,25 @@
     "uo.int": {
       "status": "reviewed-project-extension"
     },
-    "intelligence": {
-      "status": "reviewed-project-extension"
-    },
     "uo.intelligence": {
-      "status": "reviewed-project-extension"
-    },
-    "getint": {
       "status": "reviewed-project-extension"
     },
     "uo.getint": {
       "status": "reviewed-project-extension"
     },
-    "getintelligence": {
-      "status": "reviewed-project-extension"
-    },
     "uo.getintelligence": {
-      "status": "reviewed-project-extension"
-    },
-    "dex": {
       "status": "reviewed-project-extension"
     },
     "uo.dex": {
       "status": "reviewed-project-extension"
     },
-    "dexterity": {
-      "status": "reviewed-project-extension"
-    },
     "uo.dexterity": {
-      "status": "reviewed-project-extension"
-    },
-    "getdex": {
       "status": "reviewed-project-extension"
     },
     "uo.getdex": {
       "status": "reviewed-project-extension"
     },
-    "getdexterity": {
-      "status": "reviewed-project-extension"
-    },
     "uo.getdexterity": {
-      "status": "reviewed-project-extension"
-    },
-    "gold": {
-      "status": "reviewed-project-extension"
-    },
-    "getgold": {
       "status": "reviewed-project-extension"
     },
     "uo.gold": {
@@ -731,224 +566,113 @@
     "uo.getgold": {
       "status": "reviewed-project-extension"
     },
-    "armor": {
-      "status": "reviewed-adaptation"
-    },
     "uo.armor": {
-      "status": "reviewed-adaptation"
-    },
-    "physicalresist": {
       "status": "reviewed-adaptation"
     },
     "uo.physicalresist": {
       "status": "reviewed-adaptation"
     },
-    "resistphysical": {
-      "status": "reviewed-adaptation"
-    },
     "uo.resistphysical": {
-      "status": "reviewed-adaptation"
-    },
-    "getarmor": {
       "status": "reviewed-adaptation"
     },
     "uo.getarmor": {
       "status": "reviewed-adaptation"
     },
-    "getphysicalresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getphysicalresist": {
-      "status": "reviewed-adaptation"
-    },
-    "getresistphysical": {
       "status": "reviewed-adaptation"
     },
     "uo.getresistphysical": {
       "status": "reviewed-adaptation"
     },
-    "fireresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.fireresist": {
-      "status": "reviewed-adaptation"
-    },
-    "resistfire": {
       "status": "reviewed-adaptation"
     },
     "uo.resistfire": {
       "status": "reviewed-adaptation"
     },
-    "getfireresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getfireresist": {
-      "status": "reviewed-adaptation"
-    },
-    "getresistfire": {
       "status": "reviewed-adaptation"
     },
     "uo.getresistfire": {
       "status": "reviewed-adaptation"
     },
-    "coldresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.coldresist": {
-      "status": "reviewed-adaptation"
-    },
-    "resistcold": {
       "status": "reviewed-adaptation"
     },
     "uo.resistcold": {
       "status": "reviewed-adaptation"
     },
-    "getcoldresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getcoldresist": {
-      "status": "reviewed-adaptation"
-    },
-    "getresistcold": {
       "status": "reviewed-adaptation"
     },
     "uo.getresistcold": {
       "status": "reviewed-adaptation"
     },
-    "poisonresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.poisonresist": {
-      "status": "reviewed-adaptation"
-    },
-    "resistpoison": {
       "status": "reviewed-adaptation"
     },
     "uo.resistpoison": {
       "status": "reviewed-adaptation"
     },
-    "getpoisonresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getpoisonresist": {
-      "status": "reviewed-adaptation"
-    },
-    "getresistpoison": {
       "status": "reviewed-adaptation"
     },
     "uo.getresistpoison": {
       "status": "reviewed-adaptation"
     },
-    "energyresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.energyresist": {
-      "status": "reviewed-adaptation"
-    },
-    "resistenergy": {
       "status": "reviewed-adaptation"
     },
     "uo.resistenergy": {
       "status": "reviewed-adaptation"
     },
-    "getenergyresist": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getenergyresist": {
-      "status": "reviewed-adaptation"
-    },
-    "getresistenergy": {
       "status": "reviewed-adaptation"
     },
     "uo.getresistenergy": {
       "status": "reviewed-adaptation"
     },
-    "getresist": {
-      "status": "reviewed-project-extension"
-    },
     "uo.getresist": {
       "status": "reviewed-project-extension"
     },
-    "weight": {
-      "status": "reviewed-adaptation"
-    },
     "uo.weight": {
-      "status": "reviewed-adaptation"
-    },
-    "getweight": {
       "status": "reviewed-adaptation"
     },
     "uo.getweight": {
       "status": "reviewed-adaptation"
     },
-    "maxweight": {
-      "status": "reviewed-adaptation"
-    },
     "uo.maxweight": {
-      "status": "reviewed-adaptation"
-    },
-    "getmaxweight": {
       "status": "reviewed-adaptation"
     },
     "uo.getmaxweight": {
       "status": "reviewed-adaptation"
     },
-    "luck": {
-      "status": "reviewed-adaptation"
-    },
     "uo.luck": {
-      "status": "reviewed-adaptation"
-    },
-    "getluck": {
       "status": "reviewed-adaptation"
     },
     "uo.getluck": {
       "status": "reviewed-adaptation"
     },
-    "petscurrent": {
-      "status": "reviewed-adaptation"
-    },
     "uo.petscurrent": {
       "status": "reviewed-project-extension"
-    },
-    "followers": {
-      "status": "reviewed-adaptation"
     },
     "uo.followers": {
       "status": "reviewed-project-extension"
     },
-    "getpetscurrent": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getpetscurrent": {
       "status": "reviewed-project-extension"
-    },
-    "getfollowers": {
-      "status": "reviewed-adaptation"
     },
     "uo.getfollowers": {
       "status": "reviewed-project-extension"
     },
-    "petsmax": {
-      "status": "reviewed-adaptation"
-    },
     "uo.petsmax": {
       "status": "reviewed-project-extension"
-    },
-    "followersmax": {
-      "status": "reviewed-adaptation"
     },
     "uo.followersmax": {
       "status": "reviewed-project-extension"
     },
-    "getpetsmax": {
-      "status": "reviewed-adaptation"
-    },
     "uo.getpetsmax": {
       "status": "reviewed-project-extension"
-    },
-    "getfollowersmax": {
-      "status": "reviewed-adaptation"
     },
     "uo.getfollowersmax": {
       "status": "reviewed-project-extension"
@@ -1133,52 +857,34 @@
     "uo.deletefindlist": {
       "status": "reviewed-project-extension"
     },
-    "uo.infofindlist": {
-      "status": "reviewed-project-extension"
-    },
     "uo.findlist": {
       "status": "reviewed-project-extension"
     },
     "uo.fontcolor": {
       "status": "reviewed-project-extension"
     },
+    "uo.infofindlist": {
+      "status": "reviewed-project-extension"
+    },
     "uo.uoamessage": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.togglefly": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.findbynotoriety": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.findanytype": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.findnotoriety": {
       "status": "reviewed-project-extension"
     },
     "uo.cast": {
       "status": "reviewed-project-extension"
     },
+    "uo.findanytype": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.findbynotoriety": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.findnotoriety": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.togglefly": {
+      "status": "reviewed-project-extension"
+    },
     "uo.useskill": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.equipt": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.closeclientuiwindow": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.usetype": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.usefromground": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.moveitems": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.buy": {
       "status": "reviewed-project-extension"
     },
     "uo.autobuy": {
@@ -1187,22 +893,40 @@
     "uo.autobuyex": {
       "status": "reviewed-project-extension"
     },
+    "uo.autosell": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.buy": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.closeclientuiwindow": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.equipt": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.moveitems": {
+      "status": "reviewed-project-extension"
+    },
     "uo.sell": {
       "status": "reviewed-project-extension"
     },
-    "uo.autosell": {
+    "uo.usefromground": {
+      "status": "reviewed-project-extension"
+    },
+    "uo.usetype": {
       "status": "reviewed-project-extension"
     },
     "uo.addignorelist": {
       "status": "reviewed-project-extension"
     },
-    "uo.selectignorelist": {
+    "uo.clearignorelist": {
       "status": "reviewed-project-extension"
     },
     "uo.deleteignorelist": {
       "status": "reviewed-project-extension"
     },
-    "uo.clearignorelist": {
+    "uo.selectignorelist": {
       "status": "reviewed-project-extension"
     },
     "uo.seteventproc": {
@@ -1215,153 +939,6 @@
       "status": "reviewed-project-extension"
     },
     "uo.getstaticart": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.bookcleartext": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.bookgetpagetext": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.booksetheader": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.booksetpagetext": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.booksettext": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.getshoplist": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.sendshopreply": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.getprofile": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.getquestarrow": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.track": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.isactivespellability": {
-      "status": "corrected"
-    },
-    "cint": {
-      "status": "reviewed-project-extension"
-    },
-    "clng": {
-      "status": "reviewed-project-extension"
-    },
-    "cbool": {
-      "status": "reviewed-project-extension"
-    },
-    "cdbl": {
-      "status": "reviewed-project-extension"
-    },
-    "csng": {
-      "status": "reviewed-project-extension"
-    },
-    "isnumeric": {
-      "status": "reviewed-project-extension"
-    },
-    "round": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.proxyip": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.proxyport": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.useproxy": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.print": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.colorprint": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.consoleprint": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.msg": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.serverprint": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.clientprint": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.addtojournal": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.addtosystemjournal": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.say": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.sayu": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.uosay": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.uosaycolor": {
-      "status": "reviewed-project-extension"
-    },
-    "message": {
-      "status": "reviewed-project-extension"
-    },
-    "messagebox": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.concolor": {
-      "status": "reviewed-project-extension"
-    },
-    "wait": {
-      "status": "reviewed-project-extension"
-    },
-    "sleep": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.wait": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.charprint": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.clientprintex": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.addtosystemjournalex": {
-      "status": "reviewed-project-extension"
-    },
-    "getword": {
-      "status": "reviewed-project-extension"
-    },
-    "getwordcount": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.getword": {
-      "status": "reviewed-project-extension"
-    },
-    "uo.getwordcount": {
-      "status": "reviewed-project-extension"
-    },
-    "instr": {
-      "status": "reviewed-project-extension"
-    },
-    "instrrev": {
-      "status": "reviewed-project-extension"
-    },
-    "mid": {
       "status": "reviewed-project-extension"
     }
   }

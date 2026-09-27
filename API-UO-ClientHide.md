@@ -1,8 +1,6 @@
 # UO.ClientHide
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API](Runtime-API-Alphabetical-Index)
+[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
 
 <!-- yoko-manual: 1 -->
 
@@ -121,7 +119,7 @@ SUB Main()
     # serial; вся стопка скрывается целиком.
 
     VAR item = UO.FindType(0x0EED, -1, "backpack")
-    IF item <> "" THEN
+    IF item <> 0 THEN
         UO.ClientHide(item)
         UO.Print("Amount is still: " + CStr(UO.GetQuantity(item)))
     END IF

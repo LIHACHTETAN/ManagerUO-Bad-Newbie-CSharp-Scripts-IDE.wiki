@@ -1,8 +1,6 @@
 # UO.Alarm
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API](Runtime-API-Alphabetical-Index)
+[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
 
 <!-- yoko-manual: 1 -->
 
@@ -111,7 +109,7 @@ SUB Main()
     # serial; не ставьте такой вызов в цикл без задержки.
 
     VAR item = UO.FindType(0x0EED, -1, "backpack")
-    IF item <> "" THEN
+    IF item <> 0 THEN
         UO.Alarm()
         UO.Print("Gold stack found: " + CStr(item))
     ELSE

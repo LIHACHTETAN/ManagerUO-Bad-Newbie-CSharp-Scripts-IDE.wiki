@@ -2,133 +2,82 @@
 
 **ClassicUO / Basic IDE**
 
-[Home](Home) · [API](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
+[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
 
-<!-- yoko-manual: 1 -->
+Меняет цвет текста, который пишет Injection в консоли.
 
-Задаёт UO hue для последующих системных сообщений данного скриптового runtime.
-
-## Точный синтаксис
+## Синтаксис
 
 ```text
 UO.ConColor(color:Any) -> Unit
 ```
 
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
+Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-- `color` — UO hue, не RGB. Число или hex-строка; мост использует младшие 16 бит. Не путайте с graphic/type. 0x0044 в примере — выбранный hue.
+| Имя | Назначение |
+| --- | --- |
+| `color` | Графика/цвет объекта: десятичное или 0x-число. Маску -1 используйте только в поисковых перегрузках, где она поддерживается. |
 
-## Возвращает
+Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
 
-Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
+## Допустимые значения
 
-## Поведение
+`color` — Decimal or 0x-prefixed hue; -1 is any/default only where Behavior explicitly allows it.
 
-- Влияет на последующие UO.ClientPrint, UO.AddToJournal и UO.AddToSystemJournal. Не перекрашивает прежние строки, не меняет SpeechHue профиля и не меняет цвет UO.Print без аргумента цвета. Getter прежнего цвета здесь отсутствует: храните выбранный обычный hue в своей переменной.
-- [UO.Print](API-UO-Print) · [UO.CharPrint](API-UO-CharPrint) · [UO.Say](API-UO-Say) · [UO.ConColor](API-UO-ConColor)
-
-### Внутренние функции: от вызова до результата
-
-Задаёт UO hue для последующих системных сообщений данного скриптового runtime.
-
-#### 1. ConColor
-
-UO hue, не RGB. Число или hex-строка; мост использует младшие 16 бит. Не путайте с graphic/type. 0x0044 в примере — выбранный hue.
-
-Влияет на последующие UO.ClientPrint, UO.AddToJournal и UO.AddToSystemJournal. Не перекрашивает прежние строки, не меняет SpeechHue профиля и не меняет цвет UO.Print без аргумента цвета. Getter прежнего цвета здесь отсутствует: храните выбранный обычный hue в своей переменной.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConColor`.
-
-#### 2. SystemMessage
-
-Влияет на последующие UO.ClientPrint, UO.AddToJournal и UO.AddToSystemJournal. Не перекрашивает прежние строки, не меняет SpeechHue профиля и не меняет цвет UO.Print без аргумента цвета. Getter прежнего цвета здесь отсутствует: храните выбранный обычный hue в своей переменной.
-
-Используется цвет системных сообщений данного скриптового runtime: первоначально 0x0440, изменяется UO.ConColor. Это локальная запись; имя команды не означает отправку серверу.
-
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SystemMessage`.
-
-
-
+**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
 
 ## Примеры
 
-### Пример 1. UO.ConColor — 1
+Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
+
+### Пример 1
 
 ```vb
-# UO.ConColor — 1
-#
-# Задаёт UO hue для последующих системных сообщений данного скриптового runtime.
-#
-# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как
-# True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
-
 SUB Main()
-    # 0x0044 становится цветом следующей системной строки. Сам ConColor ничего не печатает.
-
-    UO.ConColor(0x0044)
-    UO.AddToSystemJournal("Notice")
+    UO.ConColor(0)
 END SUB
 ```
 
-**Разбор параметров и выполнения:**
-
-- 0x0044 становится цветом следующей системной строки. Сам ConColor ничего не печатает.
-
-### Пример 2. UO.ConColor — 2
+### Пример 2
 
 ```vb
-# UO.ConColor — 2
-#
-# Задаёт UO hue для последующих системных сообщений данного скриптового runtime.
-#
-# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как
-# True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
-
 SUB Main()
-    # Обычный Print сохраняет свой цвет 0x03B2, а AddToJournal использует заданный 0x0044. Оба
-    # сообщения локальные.
-
-    UO.ConColor(0x0044)
-    UO.Print("Normal Print color")
-    UO.AddToJournal("System color")
+    UO.ConColor(-1)
 END SUB
 ```
 
-**Разбор параметров и выполнения:**
-
-- Обычный Print сохраняет свой цвет 0x03B2, а AddToJournal использует заданный 0x0044. Оба сообщения локальные.
-
-### Пример 3. UO.ConColor — 3
+### Пример 3
 
 ```vb
-# UO.ConColor — 3
-#
-# Задаёт UO hue для последующих системных сообщений данного скриптового runtime.
-#
-# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как
-# True/False, serial или количество. Окончание вызова не подтверждает ответ сервера.
-
 SUB Main()
-    # usualHue=0x0440 — явно выбранный обычный цвет, а не прочитанное старое значение. В TRY
-    # используется временный 0x0035; FINALLY возвращает usualHue, затем следующая строка снова
-    # печатается обычным цветом.
-
-    VAR usualHue = 0x0440
-    UO.ConColor(usualHue)
-    TRY
-        UO.ConColor(0x0035)
-        UO.AddToSystemJournal("Temporary warning")
-    FINALLY
-        UO.ConColor(usualHue)
-    END TRY
-    UO.AddToSystemJournal("Normal messages again")
+    IF UO.Connected THEN
+        VAR arg1 = -1 # color
+        UO.ConColor(arg1)
+    END IF
 END SUB
 ```
 
-**Разбор параметров и выполнения:**
+### Пример 4
 
-- usualHue=0x0440 — явно выбранный обычный цвет, а не прочитанное старое значение. В TRY используется временный 0x0035; FINALLY возвращает usualHue, затем следующая строка снова печатается обычным цветом.
+```vb
+SUB RunAction()
+    VAR arg1 = -1 # color
+    UO.ConColor(arg1)
+END SUB
 
-[Русский](API-UO-ConColor) · [English](API-UO-ConColor-en) · [Українська](API-UO-ConColor-uk) · [Deutsch](API-UO-ConColor-de) · [Français](API-UO-ConColor-fr) · [Italiano](API-UO-ConColor-it) · [Español](API-UO-ConColor-es) · [繁體中文](API-UO-ConColor-zh-tw) · [日本語](API-UO-ConColor-ja) · [한국어](API-UO-ConColor-ko)
+SUB Main()
+    # Запуск процедуры выполняет действие:
+    RunAction()
+END SUB
+```
+
+<details>
+<summary>Реализация и проверка контракта </summary>
+
+- `InjectionScript.Runtime.InjectionApiUO.ConColor`
+
+[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+
+</details>
