@@ -1,146 +1,166 @@
 # UO.HTTP_Get
 
-**ClassicUO / Basic IDE**
+[Русский](API-UO-HTTP_Get) · [English](API-UO-HTTP_Get-en) · [Українська](API-UO-HTTP_Get-uk) · [Deutsch](API-UO-HTTP_Get-de) · [Français](API-UO-HTTP_Get-fr) · [Italiano](API-UO-HTTP_Get-it) · [Español](API-UO-HTTP_Get-es) · [繁體中文](API-UO-HTTP_Get-zh-tw) · [日本語](API-UO-HTTP_Get-ja) · [한국어](API-UO-HTTP_Get-ko)
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [HTTP](UO-Topic-http)
+[UO.HTTP_Get](API-UO-HTTP_Get) · [UO.HTTP_Post](API-UO-HTTP_Post) · [UO.HTTP_Body](API-UO-HTTP_Body) · [UO.HTTP_Header](API-UO-HTTP_Header)
 
-Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported Basic MemoryStream/File target.
+ClassicUO • Runtime API
 
-## Синтаксис
+
+Загружает данные по HTTP/HTTPS. Подходит для чтения настроек со своего сервиса или получения файла; не управляет игровым подключением и не запускает загруженный код.
+
+## Точный синтаксис
 
 ```text
 UO.HTTP_Get(URL:Any) -> Unit
 UO.HTTP_Get(URL:Any, LStream:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `URL` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `LStream` | Basic MemoryStream/File-compatible output target for raw response bytes. |
+- `URL` — Обязательная String: полный адрес http:// или https://. Замените example.com адресом своего сервиса. Игра и игровой сервер для этого запроса не нужны; используется обычное сетевое подключение процесса, а не игровой прокси профиля.
+- `LStream` — Необязательный объект MemoryStream() или File(path). Без него либо с 0/Nothing текст читается через HTTP_Body(). Поток получает исходные байты: прежнее содержимое заменяется целиком, позиция MemoryStream становится 0. File(path) перезаписывает указанный файл; родительская папка должна существовать. Другой тип аргумента вызывает ошибку до отправки запроса.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя использовать как Boolean, ID или количество байтов. Текст после обычного запроса читается HTTP_Body(), двоичные данные — из переданного потока.
 
-`URL` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `LStream` — MemoryStream(), File(path), or 0/omitted only where the signature permits it.
+## Поведение
 
-## Пропущенные аргументы
+- Последний ответ хранится только в текущем runtime скрипта. Следующий GET/POST этого runtime заменяет его; другие одновременно работающие скрипты его не меняют. Ответ не сохраняется в профиль. Если он нужен после следующего запроса, заранее скопируйте тело и заголовки в переменные.
+- GET/POST ждут ответа в потоке выполняющегося скрипта. Общий срок запроса и чтения тела — 20 секунд. Остановка скрипта отменяет ожидание; HTTP_Body/HTTP_Header ничего не ждут. Всё тело загружается в память даже при передаче File; это не потоковая загрузка больших файлов.
+- Текст декодируется по charset ответа, при отсутствии/неизвестной кодировке — UTF-8. Ответы HTTP 4xx/5xx тоже читаются. При сетевой ошибке или таймауте клиент пишет ошибку, тело и заголовки становятся пустыми; Try/Catch не заменяет проверку ожидаемого ответа. Отмена скрипта распространяется дальше. Ошибка локальной записи файла или неправильного аргумента может быть перехвачена Try/Catch.
+- GET без потока обновляет текст и заголовки. GET с потоком записывает байты, очищает HTTP_Body и сохраняет заголовки. Даже пустой ответ/сетевая ошибка заменяют содержимое потока пустыми данными: для сохранения прежнего файла сначала скачайте в MemoryStream и проверьте данные.
 
-Omitting LStream stores the response body in the runtime HTTP body buffer; supplying a stream writes raw response bytes to it.
+### Внутренние функции: от вызова до результата
 
-## Ограничения
+Показаны реальные этапы клиента, а не дополнительные UO-команды. GET/POST вызывают HttpRequest; HTTP_Body/HTTP_Header только читают его результат в своём runtime.
 
-Network errors/timeouts remain runtime failures. For binary payloads use LStream/MemoryStream rather than converting bytes through UTF-8 text.
+#### 1. ExecuteClientApiCompatibility
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+GET без потока обновляет текст и заголовки. GET с потоком записывает байты, очищает HTTP_Body и сохраняет заголовки. Даже пустой ответ/сетевая ошибка заменяют содержимое потока пустыми данными: для сохранения прежнего файла сначала скачайте в MemoryStream и проверьте данные.
+
+Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя использовать как Boolean, ID или количество байтов. Текст после обычного запроса читается HTTP_Body(), двоичные данные — из переданного потока.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. HttpRequest
+
+GET/POST ждут ответа в потоке выполняющегося скрипта. Общий срок запроса и чтения тела — 20 секунд. Остановка скрипта отменяет ожидание; HTTP_Body/HTTP_Header ничего не ждут. Всё тело загружается в память даже при передаче File; это не потоковая загрузка больших файлов.
+
+Текст декодируется по charset ответа, при отсутствии/неизвестной кодировке — UTF-8. Ответы HTTP 4xx/5xx тоже читаются. При сетевой ошибке или таймауте клиент пишет ошибку, тело и заголовки становятся пустыми; Try/Catch не заменяет проверку ожидаемого ответа. Отмена скрипта распространяется дальше. Ошибка локальной записи файла или неправильного аргумента может быть перехвачена Try/Catch.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `HttpRequest`.
+
+Показаны реальные этапы клиента, а не дополнительные UO-команды. GET/POST вызывают HttpRequest; HTTP_Body/HTTP_Header только читают его результат в своём runtime.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прочитать порог маны из настроек
 
 ```vb
+# Прочитать порог маны из настроек
+#
+# Загружает данные по HTTP/HTTPS. Подходит для чтения настроек со своего сервиса или получения
+# файла; не управляет игровым подключением и не запускает загруженный код.
+#
+# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя использовать
+# как Boolean, ID или количество байтов. Текст после обычного запроса читается HTTP_Body(),
+# двоичные данные — из переданного потока.
+
 SUB Main()
-    UO.HTTP_Get('https://example.com/')
+    # Ожидается JSON-объект с minMana. Допустимое число 0..100 преобразуется в Integer; пустой,
+    # повреждённый ответ или неверное поле дают запасное значение 30. Это настройка скрипта, а не
+    # чтение маны персонажа.
+    # Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск
+    # примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
+
+    UO.HTTP_Get("https://example.com/basic-config.json")
+    Try
+        Dim config = JsonParse(UO.HTTP_Body())
+        Dim threshold = config.Get("minMana", 30)
+        If IsNumeric(threshold) Then
+            If threshold >= 0 AndAlso threshold <= 100 Then
+                Return CInt(threshold)
+            End If
+        End If
+    Catch problem
+    End Try
+    Return 30
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Ожидается JSON-объект с minMana. Допустимое число 0..100 преобразуется в Integer; пустой, повреждённый ответ или неверное поле дают запасное значение 30. Это настройка скрипта, а не чтение маны персонажа.
+- Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
+
+### Скачать байты перед сохранением
 
 ```vb
+# Скачать байты перед сохранением
+#
+# Загружает данные по HTTP/HTTPS. Подходит для чтения настроек со своего сервиса или получения
+# файла; не управляет игровым подключением и не запускает загруженный код.
+#
+# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя использовать
+# как Boolean, ID или количество байтов. Текст после обычного запроса читается HTTP_Body(),
+# двоичные данные — из переданного потока.
+
 SUB Main()
-    VAR stream = MemoryStream()
-    UO.HTTP_Get('https://example.com/file.bin', stream)
+    # MemoryStream получает байты без декодирования. Пустой результат не сохраняется; непустой
+    # перезаписывает download.bin в рабочем каталоге. True означает только локальное сохранение
+    # непустых данных, не проверку их формата. Для реального файла добавьте проверку ожидаемого
+    # содержимого.
+    # Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск
+    # примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
+
+    Dim data = MemoryStream()
+    Using data
+        UO.HTTP_Get("https://example.com/route-data.bin", data)
+        If data.Length() = 0 Then
+            Return False
+        End If
+        data.SaveToFile("download.bin")
+        Return True
+    End Using
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- MemoryStream получает байты без декодирования. Пустой результат не сохраняется; непустой перезаписывает download.bin в рабочем каталоге. True означает только локальное сохранение непустых данных, не проверку их формата. Для реального файла добавьте проверку ожидаемого содержимого.
+- Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
+
+### Записать ответ сразу в файл
 
 ```vb
-SUB Main()
-    UO.HTTP_Get('https://example.com/')
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 'https://example.com/' # URL
-    VAR arg2 = 2 # LStream
-    UO.HTTP_Get(arg1, arg2)
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR arg1 = 'https://example.com/' # URL
-    UO.HTTP_Get(arg1)
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 'https://example.com/' # URL
-    UO.HTTP_Get(arg1)
-END SUB
+# Записать ответ сразу в файл
+#
+# Загружает данные по HTTP/HTTPS. Подходит для чтения настроек со своего сервиса или получения
+# файла; не управляет игровым подключением и не запускает загруженный код.
+#
+# Unit — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя использовать
+# как Boolean, ID или количество байтов. Текст после обычного запроса читается HTTP_Body(),
+# двоичные данные — из переданного потока.
 
 SUB Main()
-    ReadResult()
+    # File указывает http-download.bin в рабочем каталоге. GET перезаписывает его даже при пустом
+    # ответе. Using освобождает объект; Main возвращает заголовки, а не подтверждение корректности
+    # файла.
+    # Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск
+    # примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
+
+    Dim output = File("http-download.bin")
+    Using output
+        UO.HTTP_Get("https://example.com/route-data.bin", output)
+    End Using
+    Return UO.HTTP_Header()
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-{
-                    string[] response = bridge.HttpRequest("GET", Text(0), string.Empty);
-                    state.HttpHeader = response.Length > 1 ? response[1] : string.Empty;
-
-                    bool hasStream = arguments.Length > 1
-                        && !(arguments[1].Kind == InjectionValueKind.Integer && arguments[1].Integer == 0)
-                        && arguments[1].Kind != InjectionValueKind.Unit;
-                    if (!hasStream)
-                    {
-                        state.HttpBody = response.Length > 0 ? response[0] : string.Empty;
-                        return InjectionValue.Unit;
-                    }
-
-                    if (arguments[1].Kind != InjectionValueKind.Object)
-                        throw new NativeSubrutineException("UO.HTTP_Get: LStream must be MemoryStream(), File(path), 0, or omitted.");
-
-                    byte[] raw = response.Length > 3 && !string.IsNullOrEmpty(response[3])
-                        ? Convert.FromBase64String(response[3])
- : Array.Empty<byte>();
-                    if (arguments[1].Object is MemoryStreamObject memoryStream)
-                        memoryStream.ReplaceBytes(raw);
-                    else if (arguments[1].Object is FileObject fileStream)
-                        fileStream.ReplaceBytes(raw);
-                    else
-                        throw new NativeSubrutineException("UO.HTTP_Get: LStream object must be MemoryStream() or File(path).");
-
-                    // This overload writes the raw payload to LStream instead of its internal
-                    // string buffer when a stream is supplied.
-                    state.HttpBody = string.Empty;
-                    return InjectionValue.Unit;
-                }
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- File указывает http-download.bin в рабочем каталоге. GET перезаписывает его даже при пустом ответе. Using освобождает объект; Main возвращает заголовки, а не подтверждение корректности файла.
+- Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
