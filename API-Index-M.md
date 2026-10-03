@@ -4,7 +4,7 @@
 
 [A](API-Index-A) · [B](API-Index-B) · [C](API-Index-C) · [D](API-Index-D) · [E](API-Index-E) · [F](API-Index-F) · [G](API-Index-G) · [H](API-Index-H) · [I](API-Index-I) · [J](API-Index-J) · [K](API-Index-K) · [L](API-Index-L) · **M** · [N](API-Index-N) · [O](API-Index-O) · [P](API-Index-P) · [Q](API-Index-Q) · [R](API-Index-R) · [S](API-Index-S) · [T](API-Index-T) · [U](API-Index-U) · [V](API-Index-V) · [W](API-Index-W) · [X](API-Index-X) · [Y](API-Index-Y) · [Z](API-Index-Z)
 
-**43 имён.** Откройте карточку, чтобы посмотреть назначение, параметры, результат и примеры. Префикс `UO.` при сортировке не учитывается.
+**44 имён.** Откройте карточку, чтобы посмотреть назначение, параметры, результат и примеры. Префикс `UO.` при сортировке не учитывается.
 
 - [UO.MakeFakeItem](API-UO-MakeFakeItem)
 - [UO.Mana](API-UO-Mana)
@@ -22,6 +22,7 @@
 - [UO.MenuPresent](API-UO-MenuPresent)
 - [message](API-message)
 - [messagebox](API-messagebox)
+- [UO.Messenger](API-UO-Messenger)
 - [UO.MFGI](API-UO-MFGI)
 - [mid](API-mid)
 - [mob](API-mob)

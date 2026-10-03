@@ -1,6 +1,6 @@
 # All Commands
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
-Зарегистрировано **812 имён** и **1298 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
+Зарегистрировано **813 имён** и **1300 перегрузок**. Константы перечислены отдельно в [Constants & Special Values](Constants-and-Special-Values).
 ## BASIC built-ins
 
 - [Abs](API-Abs)
@@ -558,6 +558,7 @@
 - [UO.MaxWeight](API-UO-MaxWeight) — [Character](UO-Topic-character)
 - [UO.MenuHookPresent](API-UO-MenuHookPresent) — [Menus & Context Menus](UO-Topic-menus-context-menus)
 - [UO.MenuPresent](API-UO-MenuPresent) — [Menus & Context Menus](UO-Topic-menus-context-menus)
+- [UO.Messenger](API-UO-Messenger) — текстовые сообщения Telegram, Discord и Viber.
 - [UO.MFGI](API-UO-MFGI) — [Search](UO-Topic-search)
 - [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed) — [Mobiles](UO-Topic-mobiles)
 - [UO.Morph](API-UO-Morph) — [Client UI](UO-Topic-client-ui)

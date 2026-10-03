@@ -4,7 +4,7 @@
 
 Выберите первую букву названия **без префикса UO.** Например, `UO.FindType` находится под **F**. Для поиска по тексту нажмите **Ctrl+F**.
 
-Вызываемых команд: **812**. В указатель также включены константы и специальные значения.
+Вызываемых команд: **813**. В указатель также включены константы и специальные значения.
 
 <a id="alphabet"></a>
 ## Перейти к букве
@@ -658,6 +658,7 @@
 - [UO.MenuPresent](API-UO-MenuPresent)
 - [message](API-message)
 - [messagebox](API-messagebox)
+- [UO.Messenger](API-UO-Messenger)
 - [UO.MFGI](API-UO-MFGI)
 - [mid](API-mid)
 - [mob](API-mob)

@@ -2797,7 +2797,8 @@ UO.GetQuantity(ObjID:Any) -> Any
 ### [UO.GetQuestArrow](API-UO-GetQuestArrow)
 
 ```text
-UO.GetQuestArrow(point:Any) -> Any
+UO.GetQuestArrow() -> Array
+UO.GetQuestArrow(point:Any) -> Array
 ```
 
 
@@ -4206,6 +4207,13 @@ UO.MenuHookPresent() -> Any
 
 ```text
 UO.MenuPresent() -> Any
+```
+
+
+### [UO.Messenger](API-UO-Messenger)
+
+```text
+UO.Messenger(provider:String) -> Object
 ```
 
 
