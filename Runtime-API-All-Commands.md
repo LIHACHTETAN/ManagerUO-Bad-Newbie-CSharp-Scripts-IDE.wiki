@@ -558,7 +558,7 @@
 - [UO.MaxWeight](API-UO-MaxWeight) — [Character](UO-Topic-character)
 - [UO.MenuHookPresent](API-UO-MenuHookPresent) — [Menus & Context Menus](UO-Topic-menus-context-menus)
 - [UO.MenuPresent](API-UO-MenuPresent) — [Menus & Context Menus](UO-Topic-menus-context-menus)
-- [UO.Messenger](API-UO-Messenger) — текстовые сообщения Telegram, Discord и Viber.
+- [UO.Messenger](API-UO-Messenger) — [HTTP](UO-Topic-http): текстовые сообщения Telegram, Discord и Viber.
 - [UO.MFGI](API-UO-MFGI) — [Search](UO-Topic-search)
 - [UO.MobileCanBeRenamed](API-UO-MobileCanBeRenamed) — [Mobiles](UO-Topic-mobiles)
 - [UO.Morph](API-UO-Morph) — [Client UI](UO-Topic-client-ui)
