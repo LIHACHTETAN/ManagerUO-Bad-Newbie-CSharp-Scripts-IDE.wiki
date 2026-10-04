@@ -78,3 +78,9 @@ Evite bucles activos infinitos, búsquedas síncronas grandes en cada iteración
 - La IDE no crea automáticamente nuevos AutoLoad en la raíz.
 - Basic Example se guarda en el perfil del personaje junto a las macros normales.
 - Haga copia de scripts y perfiles antes de sustituir el cliente.
+
+## Autoload seleccionado en Basic IDE
+
+En la fila **Autoload**, use **Elegir…**. La ruta completa identifica el archivo del perfil en la carpeta Autoload de esta sesión, no la pestaña activa. **Cargar** lee y valida el archivo e inicia una Main válida; cargar un archivo ya cargado no reinicia Main. **Descargar** detiene solo sus procedimientos y bloquea sus llamadas por nombre hasta cargarlo. **Recargar** detiene los anteriores, lee el archivo guardado e inicia Main de nuevo. No se borra el archivo.
+
+Se utiliza el contenido **del disco**. Los cambios sin guardar no lo sustituyen; Recargar los conserva en el editor. Guarde antes para ejecutarlos. Espere el estado y resultado junto a la ruta; “cargado” no significa que Main haya terminado ni que una acción del juego haya tenido éxito. CallSub/Exec también comprueban el archivo actual: vacío o eliminado nunca selecciona una copia silenciosamente.

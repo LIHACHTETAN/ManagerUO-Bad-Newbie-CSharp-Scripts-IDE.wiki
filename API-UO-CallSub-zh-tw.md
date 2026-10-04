@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: zh-tw -->
 
 要求管理員把已知程序啟動為獨立工作，適合從控制腳本啟動監看工作。這是非同步啟動，不是等待回傳結果的一般 Basic 呼叫。
 
@@ -25,7 +26,7 @@ Unit：沒有回傳值、函式結果或啟動成功確認。未知名稱不會�
 
 ## 行為
 
-- 只搜尋目前工作階段的目錄。同名時選第一筆，因此不同程序請使用唯一名稱。這三個命令不會載入未知檔案或搜尋磁碟。
+- 同名時優先使用已選 Autoload。該檔案內有多個定義時屬於歧義，會拒絕啟動；另行載入的輔助程序必須有唯一名稱。不會依檔案順序選取備份。 CallSub 與 UO.Exec("exec Name") 一樣，在啟動程序前從磁碟讀取已選 Autoload。替換檔案會影響下一次呼叫；空白或刪除的檔案會顯示錯誤，不會執行快取程式或備份。另行載入且名稱唯一的輔助程序保留獨立啟動途徑。呼叫會等待啟動准入結果，不會等待子工作完成。
 - CallSub 傳入零個引數。Private、語法錯誤、必要參數、停用 Basic 或單一程序限制都可能拒絕啟動；請查看 IDE 狀態與錯誤。再次呼叫有效工作不會複製或解除暫停。取消後的新啟動可能等待舊工作清理。控制腳本不等待工作完成。
 - FunRunning 使用原始程序名稱與鍵值，不使用重新命名的顯示標籤。暫停保留執行個體，因此回傳 1。取消後即使仍在清理也回傳 0。檢查與後續呼叫不是不可分割的操作，工作可能在其間結束。
 - Private 或無效定義也可能讓 SubExists 回傳 1。停止工作或關閉編輯器分頁不一定移除目錄項目。重新載入修改過的檔案會移除舊定義。只載入另一個 runtime 的本機函式不一定已登錄到管理員。
@@ -42,13 +43,13 @@ Unit：沒有回傳值、函式結果或啟動成功確認。未知名稱不會�
 
 專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `CallSub`.
 
-#### 2. FindProcedureByName
+#### 2. RunNamedProcedure
 
-只搜尋目前工作階段的目錄。同名時選第一筆，因此不同程序請使用唯一名稱。這三個命令不會載入未知檔案或搜尋磁碟。
+同名時優先使用已選 Autoload。該檔案內有多個定義時屬於歧義，會拒絕啟動；另行載入的輔助程序必須有唯一名稱。不會依檔案順序選取備份。 CallSub 與 UO.Exec("exec Name") 一樣，在啟動程序前從磁碟讀取已選 Autoload。替換檔案會影響下一次呼叫；空白或刪除的檔案會顯示錯誤，不會執行快取程式或備份。另行載入且名稱唯一的輔助程序保留獨立啟動途徑。呼叫會等待啟動准入結果，不會等待子工作完成。
 
 Private 或無效定義也可能讓 SubExists 回傳 1。停止工作或關閉編輯器分頁不一定移除目錄項目。重新載入修改過的檔案會移除舊定義。只載入另一個 runtime 的本機函式不一定已登錄到管理員。
 
-專案原始碼: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; 函式 `FindProcedureByName`.
+專案原始碼: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; 函式 `RunNamedProcedure`.
 
 #### 3. Exec
 

@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: de -->
 
 Fordert eine separate Aufgabe für eine im Manager bekannte Prozedur an, etwa einen unabhängigen Beobachter. Der Start ist asynchron, anders als ein normaler Basic-Aufruf mit Rückgabe.
 
@@ -25,7 +26,7 @@ Unit: kein Wert, Funktionsergebnis oder Startnachweis. Ein unbekannter Name star
 
 ## Verhalten
 
-- Nur der Katalog dieser Sitzung wird durchsucht. Bei gleichen Namen zählt der erste Treffer: eindeutige Namen verwenden. Diese Befehle laden keine unbekannte Datei und durchsuchen nicht den Datenträger.
+- Bei gleichen Namen hat das gewählte Autoload Vorrang. Mehrere Definitionen darin sind mehrdeutig; unabhängig geladene Helfer benötigen eindeutige Namen. Eine Sicherung wird nicht nach Dateireihenfolge gewählt. CallSub liest wie UO.Exec("exec Name") das gewählte Autoload vor dem Prozedurstart vom Datenträger. Ersetzen wirkt beim nächsten Aufruf; eine leere oder gelöschte Datei meldet einen Fehler statt alten Code oder eine Sicherung auszuführen. Eindeutige separat geladene Helfer behalten ihren eigenen Startweg. Der Aufruf wartet auf die Startentscheidung, nicht auf das Ende der Kindaufgabe.
 - CallSub übergibt null Argumente. Private, Syntaxfehler, Pflichtparameter, deaktiviertes Basic oder die Einzelprozedurregel können den Start ablehnen; IDE-Status/Fehler prüfen. Ein aktiver Lauf wird weder dupliziert noch fortgesetzt. Ein Start nach Abbruch kann auf Bereinigung warten. Der Controller wartet nicht auf das Aufgabenende.
 - FunRunning nutzt ursprünglichen Prozedurnamen und Schlüssel, keinen umbenannten Anzeigenamen. Pause behält den Lauf und ergibt 1. Abbruch ergibt bereits während der Bereinigung 0. Prüfung und Folgeaufruf sind nicht atomar; die Aufgabe kann dazwischen enden.
 - SubExists kann auch für Private oder fehlerhafte Definitionen 1 liefern. Stoppen oder Schließen des Editor-Tabs entfernt nicht zwingend den Katalogeintrag. Neuladen einer geänderten Datei entfernt überholte Definitionen. Eine nur in einer separaten Laufzeit geladene Funktion muss dem Manager nicht bekannt sein.
@@ -42,13 +43,13 @@ Unit: kein Wert, Funktionsergebnis oder Startnachweis. Ein unbekannter Name star
 
 Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `CallSub`.
 
-#### 2. FindProcedureByName
+#### 2. RunNamedProcedure
 
-Nur der Katalog dieser Sitzung wird durchsucht. Bei gleichen Namen zählt der erste Treffer: eindeutige Namen verwenden. Diese Befehle laden keine unbekannte Datei und durchsuchen nicht den Datenträger.
+Bei gleichen Namen hat das gewählte Autoload Vorrang. Mehrere Definitionen darin sind mehrdeutig; unabhängig geladene Helfer benötigen eindeutige Namen. Eine Sicherung wird nicht nach Dateireihenfolge gewählt. CallSub liest wie UO.Exec("exec Name") das gewählte Autoload vor dem Prozedurstart vom Datenträger. Ersetzen wirkt beim nächsten Aufruf; eine leere oder gelöschte Datei meldet einen Fehler statt alten Code oder eine Sicherung auszuführen. Eindeutige separat geladene Helfer behalten ihren eigenen Startweg. Der Aufruf wartet auf die Startentscheidung, nicht auf das Ende der Kindaufgabe.
 
 SubExists kann auch für Private oder fehlerhafte Definitionen 1 liefern. Stoppen oder Schließen des Editor-Tabs entfernt nicht zwingend den Katalogeintrag. Neuladen einer geänderten Datei entfernt überholte Definitionen. Eine nur in einer separaten Laufzeit geladene Funktion muss dem Manager nicht bekannt sein.
 
-Projektquelle: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; Funktion `FindProcedureByName`.
+Projektquelle: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; Funktion `RunNamedProcedure`.
 
 #### 3. Exec
 

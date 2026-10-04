@@ -75,3 +75,9 @@ END SUB
 ```
 
 `Main` démarre à l’entrée dans la scène. `PrintStatus` peut être choisi dans **Basic Auto Load** s’il figure dans la liste de procédures générée pour ce fichier.
+
+## Autoload sélectionné dans Basic IDE
+
+Dans la ligne **Autoload**, utilisez **Choisir…**. Le chemin complet désigne le fichier du profil dans le dossier Autoload de cette session, pas l’onglet actif. **Charger** lit et vérifie le fichier puis lance une Main admissible ; recharger par ce bouton un fichier déjà chargé ne relance pas Main. **Décharger** arrête seulement ses procédures et bloque leurs appels nommés jusqu’au chargement. **Recharger** arrête les anciennes procédures, relit le fichier enregistré et relance Main. Le fichier n’est pas supprimé.
+
+Ces actions utilisent le contenu **sur disque**. Les modifications non enregistrées ne le remplacent pas ; Recharger les conserve dans l’éditeur. Enregistrez d’abord pour les exécuter. Attendez l’état et le résultat près du chemin ; « chargé » ne signifie ni fin de Main ni succès en jeu. CallSub/Exec vérifient aussi le fichier actuel : suppression ou fichier vide ne sélectionne jamais une sauvegarde en silence.

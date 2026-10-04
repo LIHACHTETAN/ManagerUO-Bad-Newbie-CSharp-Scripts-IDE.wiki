@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: it -->
 
 Richiede un’attività separata per una procedura nota al gestore, ad esempio un monitor indipendente. L’avvio è asincrono, diverso da una normale chiamata Basic che attende il risultato.
 
@@ -25,7 +26,7 @@ Unit: nessun valore, risultato di funzione o conferma di avvio. Un nome sconosci
 
 ## Comportamento
 
-- Ricerca solo nel catalogo della sessione. Nomi duplicati selezionano la prima corrispondenza: usare nomi univoci. Questi comandi non caricano file sconosciuti e non cercano sul disco.
+- L’Autoload selezionato ha priorità per nomi uguali. Più definizioni nello stesso file sono ambigue; un helper caricato separatamente deve avere un nome univoco. Le copie di riserva non vengono scelte in ordine di file. CallSub, come UO.Exec("exec Nome"), legge l’Autoload selezionato dal disco prima dell’avvio. La sostituzione vale dalla chiamata successiva; un file vuoto o eliminato segnala un errore anziché eseguire codice memorizzato o una copia. Gli helper univoci caricati separatamente conservano un percorso di avvio distinto. La chiamata attende la decisione di avvio, non la fine della nuova attività.
 - CallSub fornisce zero argomenti. Private, errori di sintassi, parametri obbligatori, Basic disattivato o regola della singola procedura possono impedire l’avvio; controllare stato/errori IDE. Una nuova chiamata non duplica né riprende un’esecuzione attiva. Dopo annullamento può attendere la pulizia. Il controllore non attende la fine dell’attività.
 - FunRunning usa nome originale e chiave della procedura, non un’etichetta rinominata. La pausa conserva l’esecuzione e restituisce 1. L’annullamento restituisce 0 anche durante la pulizia. Controllo e chiamata successiva non sono atomici: l’attività può finire nel frattempo.
 - SubExists può dare 1 anche per definizioni Private o errate. Fermare l’attività o chiudere la scheda non elimina necessariamente la voce del catalogo. Ricaricare un file modificato rimuove le definizioni obsolete. Una funzione caricata solo in un runtime separato può non essere registrata nel gestore.
@@ -42,13 +43,13 @@ Unit: nessun valore, risultato di funzione o conferma di avvio. Un nome sconosci
 
 Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; funzione `CallSub`.
 
-#### 2. FindProcedureByName
+#### 2. RunNamedProcedure
 
-Ricerca solo nel catalogo della sessione. Nomi duplicati selezionano la prima corrispondenza: usare nomi univoci. Questi comandi non caricano file sconosciuti e non cercano sul disco.
+L’Autoload selezionato ha priorità per nomi uguali. Più definizioni nello stesso file sono ambigue; un helper caricato separatamente deve avere un nome univoco. Le copie di riserva non vengono scelte in ordine di file. CallSub, come UO.Exec("exec Nome"), legge l’Autoload selezionato dal disco prima dell’avvio. La sostituzione vale dalla chiamata successiva; un file vuoto o eliminato segnala un errore anziché eseguire codice memorizzato o una copia. Gli helper univoci caricati separatamente conservano un percorso di avvio distinto. La chiamata attende la decisione di avvio, non la fine della nuova attività.
 
 SubExists può dare 1 anche per definizioni Private o errate. Fermare l’attività o chiudere la scheda non elimina necessariamente la voce del catalogo. Ricaricare un file modificato rimuove le definizioni obsolete. Una funzione caricata solo in un runtime separato può non essere registrata nel gestore.
 
-Sorgente del progetto: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; funzione `FindProcedureByName`.
+Sorgente del progetto: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; funzione `RunNamedProcedure`.
 
 #### 3. Exec
 

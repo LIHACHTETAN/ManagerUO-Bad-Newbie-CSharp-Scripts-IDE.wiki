@@ -75,3 +75,9 @@ END SUB
 ```
 
 `Main` starts on entry to the game scene. `PrintStatus` can be selected by **Basic Auto Load** if it appears in the procedure list generated from this file.
+
+## Selected Autoload in Basic IDE
+
+In the **Autoload** row, use **Choose…**. The full path identifies the profile-selected file in this session’s Autoload directory, not the active editor tab. **Load** reads the file, validates declarations and starts an eligible Main; loading an already loaded file does not start Main again. **Unload** stops only that file’s procedures and blocks its named calls until loaded again. **Reload** stops its previous procedures, reads the saved file and starts Main again. The disk file is not deleted.
+
+Load and Reload use **disk contents**. Unsaved editor changes are not substituted; Reload preserves them in the editor. Save first to run those changes. Wait for the state and result beside the full path; “loaded” does not mean Main has finished or a game action succeeded. Named CallSub/Exec launches also check the current selected file: deletion or an empty file never silently selects a backup.

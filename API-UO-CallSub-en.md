@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: en -->
 
 Requests a separate task for a procedure already known to the manager. Use it to start a monitor or independent job from a controller. It is asynchronous, unlike an ordinary Basic call that waits for a result.
 
@@ -25,7 +26,7 @@ Unit: no value, function result or successful-start acknowledgement. An unknown 
 
 ## Behavior
 
-- Only this session's catalogue is searched. Duplicate names select the first match: give independent procedures unique names. These three commands neither load an unknown file nor search the disk.
+- The selected Autoload takes priority for duplicate names. Multiple definitions in that file are ambiguous; an independently loaded helper must have a unique name. Backups are not selected by file order. CallSub, like UO.Exec("exec Name"), reads the selected Autoload from disk before launching its procedure. Replacement affects the next call; an empty or deleted file reports an error instead of running cached code or a backup. Independently loaded unique helpers retain a separate launch path. The call waits for the admission decision, not for the child task to finish.
 - CallSub supplies zero arguments. Private access, syntax errors, required parameters, disabled Basic or the single-procedure rule can reject the launch; inspect IDE status/errors. Calling an active procedure again neither duplicates nor resumes it. A start after cancellation may wait for prior cleanup. The controller's next statement does not wait for completion.
 - FunRunning resolves the source procedure name/key, not a renamed display label. Pausing retains the run and returns 1. Cancellation returns 0 even while cleanup continues. A check and a subsequent call are not atomic: the task can finish between them.
 - SubExists can return 1 for a Private or invalid definition: existence is not launch permission. Stopping a run or closing its editor tab does not necessarily remove its catalogue entry. Reloading a changed file removes obsolete definitions. A function loaded only into a separate runtime need not be registered with the manager.
@@ -42,13 +43,13 @@ Unit: no value, function result or successful-start acknowledgement. An unknown 
 
 Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `CallSub`.
 
-#### 2. FindProcedureByName
+#### 2. RunNamedProcedure
 
-Only this session's catalogue is searched. Duplicate names select the first match: give independent procedures unique names. These three commands neither load an unknown file nor search the disk.
+The selected Autoload takes priority for duplicate names. Multiple definitions in that file are ambiguous; an independently loaded helper must have a unique name. Backups are not selected by file order. CallSub, like UO.Exec("exec Name"), reads the selected Autoload from disk before launching its procedure. Replacement affects the next call; an empty or deleted file reports an error instead of running cached code or a backup. Independently loaded unique helpers retain a separate launch path. The call waits for the admission decision, not for the child task to finish.
 
 SubExists can return 1 for a Private or invalid definition: existence is not launch permission. Stopping a run or closing its editor tab does not necessarily remove its catalogue entry. Reloading a changed file removes obsolete definitions. A function loaded only into a separate runtime need not be registered with the manager.
 
-Project source: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; function `FindProcedureByName`.
+Project source: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; function `RunNamedProcedure`.
 
 #### 3. Exec
 

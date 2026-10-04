@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: it -->
 
 Cerca una definizione nel catalogo del gestore prima di avviare un modulo facoltativo. La presenza non implica esecuzione né avviabilità senza argomenti.
 
@@ -25,7 +26,7 @@ Integer: 1 (True) se la definizione esiste, altrimenti 0 (False). Validi If UO.S
 
 ## Comportamento
 
-- Ricerca solo nel catalogo della sessione. Nomi duplicati selezionano la prima corrispondenza: usare nomi univoci. Questi comandi non caricano file sconosciuti e non cercano sul disco.
+- L’Autoload selezionato ha priorità per nomi uguali. Più definizioni nello stesso file sono ambigue; un helper caricato separatamente deve avere un nome univoco. Le copie di riserva non vengono scelte in ordine di file. SubExists e FunRunning usano il catalogo delle dichiarazioni della sessione, compresa la nuova istantanea dopo Load/Reload; non rileggono il disco a ogni chiamata. Una dichiarazione non prova che il file esista ancora o sia avviabile dopo l’eliminazione. FunRunning verifica anche l’esecuzione attiva della procedura trovata.
 - CallSub fornisce zero argomenti. Private, errori di sintassi, parametri obbligatori, Basic disattivato o regola della singola procedura possono impedire l’avvio; controllare stato/errori IDE. Una nuova chiamata non duplica né riprende un’esecuzione attiva. Dopo annullamento può attendere la pulizia. Il controllore non attende la fine dell’attività.
 - FunRunning usa nome originale e chiave della procedura, non un’etichetta rinominata. La pausa conserva l’esecuzione e restituisce 1. L’annullamento restituisce 0 anche durante la pulizia. Controllo e chiamata successiva non sono atomici: l’attività può finire nel frattempo.
 - SubExists può dare 1 anche per definizioni Private o errate. Fermare l’attività o chiudere la scheda non elimina necessariamente la voce del catalogo. Ricaricare un file modificato rimuove le definizioni obsolete. Una funzione caricata solo in un runtime separato può non essere registrata nel gestore.
@@ -44,7 +45,7 @@ Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/Inj
 
 #### 2. FindProcedureByName
 
-Ricerca solo nel catalogo della sessione. Nomi duplicati selezionano la prima corrispondenza: usare nomi univoci. Questi comandi non caricano file sconosciuti e non cercano sul disco.
+L’Autoload selezionato ha priorità per nomi uguali. Più definizioni nello stesso file sono ambigue; un helper caricato separatamente deve avere un nome univoco. Le copie di riserva non vengono scelte in ordine di file. SubExists e FunRunning usano il catalogo delle dichiarazioni della sessione, compresa la nuova istantanea dopo Load/Reload; non rileggono il disco a ogni chiamata. Una dichiarazione non prova che il file esista ancora o sia avviabile dopo l’eliminazione. FunRunning verifica anche l’esecuzione attiva della procedura trovata.
 
 SubExists può dare 1 anche per definizioni Private o errate. Fermare l’attività o chiudere la scheda non elimina necessariamente la voce del catalogo. Ricaricare un file modificato rimuove le definizioni obsolete. Una funzione caricata solo in un runtime separato può non essere registrata nel gestore.
 

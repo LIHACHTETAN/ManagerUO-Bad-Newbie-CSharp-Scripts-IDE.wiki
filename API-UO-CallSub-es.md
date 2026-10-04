@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: es -->
 
 Solicita una tarea separada para una rutina conocida por el gestor, por ejemplo un monitor independiente. El inicio es asíncrono, distinto de una llamada Basic normal que espera el resultado.
 
@@ -25,7 +26,7 @@ Unit: sin valor, resultado de función ni confirmación de inicio. Un nombre des
 
 ## Comportamiento
 
-- Solo busca en el catálogo de esta sesión. Los nombres duplicados eligen la primera coincidencia: usar nombres únicos. Estos comandos no cargan archivos desconocidos ni buscan en el disco.
+- El Autoload seleccionado tiene prioridad cuando hay nombres iguales. Varias definiciones en ese archivo son ambiguas; un auxiliar cargado por separado necesita un nombre único. No se elige una copia por el orden de los archivos. CallSub, como UO.Exec("exec Nombre"), lee del disco el Autoload seleccionado antes de iniciar su procedimiento. Reemplazarlo afecta a la siguiente llamada; un archivo vacío o eliminado muestra un error en vez de ejecutar código anterior o una copia. Los auxiliares únicos cargados por separado conservan su propia vía de inicio. La llamada espera la decisión de admisión, no el final de la tarea hija.
 - CallSub proporciona cero argumentos. Private, errores sintácticos, parámetros obligatorios, Basic desactivado o la regla de una sola rutina pueden rechazar el inicio; revisar estado/errores IDE. Repetir la llamada no duplica ni reanuda una ejecución activa. Tras cancelar puede esperar su limpieza. El controlador no espera a que termine la tarea.
 - FunRunning usa el nombre original y la clave, no una etiqueta renombrada. Pausar conserva la ejecución y devuelve 1. Cancelar devuelve 0 incluso durante la limpieza. Comprobación y llamada posterior no son atómicas: la tarea puede terminar entre ambas.
 - SubExists puede devolver 1 para una definición Private o inválida. Detener o cerrar la pestaña no necesariamente elimina la entrada. Recargar un archivo modificado elimina definiciones obsoletas. Una función cargada solo en otro runtime puede no estar registrada en el gestor.
@@ -42,13 +43,13 @@ Unit: sin valor, resultado de función ni confirmación de inicio. Un nombre des
 
 Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `CallSub`.
 
-#### 2. FindProcedureByName
+#### 2. RunNamedProcedure
 
-Solo busca en el catálogo de esta sesión. Los nombres duplicados eligen la primera coincidencia: usar nombres únicos. Estos comandos no cargan archivos desconocidos ni buscan en el disco.
+El Autoload seleccionado tiene prioridad cuando hay nombres iguales. Varias definiciones en ese archivo son ambiguas; un auxiliar cargado por separado necesita un nombre único. No se elige una copia por el orden de los archivos. CallSub, como UO.Exec("exec Nombre"), lee del disco el Autoload seleccionado antes de iniciar su procedimiento. Reemplazarlo afecta a la siguiente llamada; un archivo vacío o eliminado muestra un error en vez de ejecutar código anterior o una copia. Los auxiliares únicos cargados por separado conservan su propia vía de inicio. La llamada espera la decisión de admisión, no el final de la tarea hija.
 
 SubExists puede devolver 1 para una definición Private o inválida. Detener o cerrar la pestaña no necesariamente elimina la entrada. Recargar un archivo modificado elimina definiciones obsoletas. Una función cargada solo en otro runtime puede no estar registrada en el gestor.
 
-Código del proyecto: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; función `FindProcedureByName`.
+Código del proyecto: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; función `RunNamedProcedure`.
 
 #### 3. Exec
 

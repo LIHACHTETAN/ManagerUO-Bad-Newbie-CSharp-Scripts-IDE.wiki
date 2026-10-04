@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: en -->
 
 Checks for a procedure definition in the manager's current catalogue. Useful before launching an optional module; existence does not imply execution or eligibility for a zero-argument launch.
 
@@ -25,7 +26,7 @@ Integer: 1 (True) when a definition is found; 0 (False) otherwise. If UO.SubExis
 
 ## Behavior
 
-- Only this session's catalogue is searched. Duplicate names select the first match: give independent procedures unique names. These three commands neither load an unknown file nor search the disk.
+- The selected Autoload takes priority for duplicate names. Multiple definitions in that file are ambiguous; an independently loaded helper must have a unique name. Backups are not selected by file order. SubExists and FunRunning use this session’s declaration catalogue, including the fresh snapshot after Load/Reload; they do not reread disk on every call. A declaration does not prove that its file still exists or that a new launch will succeed after deletion. FunRunning additionally checks the active run of the resolved procedure.
 - CallSub supplies zero arguments. Private access, syntax errors, required parameters, disabled Basic or the single-procedure rule can reject the launch; inspect IDE status/errors. Calling an active procedure again neither duplicates nor resumes it. A start after cancellation may wait for prior cleanup. The controller's next statement does not wait for completion.
 - FunRunning resolves the source procedure name/key, not a renamed display label. Pausing retains the run and returns 1. Cancellation returns 0 even while cleanup continues. A check and a subsequent call are not atomic: the task can finish between them.
 - SubExists can return 1 for a Private or invalid definition: existence is not launch permission. Stopping a run or closing its editor tab does not necessarily remove its catalogue entry. Reloading a changed file removes obsolete definitions. A function loaded only into a separate runtime need not be registered with the manager.
@@ -44,7 +45,7 @@ Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionA
 
 #### 2. FindProcedureByName
 
-Only this session's catalogue is searched. Duplicate names select the first match: give independent procedures unique names. These three commands neither load an unknown file nor search the disk.
+The selected Autoload takes priority for duplicate names. Multiple definitions in that file are ambiguous; an independently loaded helper must have a unique name. Backups are not selected by file order. SubExists and FunRunning use this session’s declaration catalogue, including the fresh snapshot after Load/Reload; they do not reread disk on every call. A declaration does not prove that its file still exists or that a new launch will succeed after deletion. FunRunning additionally checks the active run of the resolved procedure.
 
 SubExists can return 1 for a Private or invalid definition: existence is not launch permission. Stopping a run or closing its editor tab does not necessarily remove its catalogue entry. Reloading a changed file removes obsolete definitions. A function loaded only into a separate runtime need not be registered with the manager.
 

@@ -78,3 +78,9 @@ Evitare busy loop infiniti, grandi ricerche sincrone a ogni iterazione e lavoro 
 - La IDE non crea automaticamente nuovi file AutoLoad nella radice.
 - Basic Example è salvato nel profilo del personaggio insieme alle normali macro.
 - Prima di sostituire il client, eseguire il backup di script e profili.
+
+## Autoload selezionato in Basic IDE
+
+Nella riga **Autoload**, usare **Scegli…**. Il percorso completo identifica il file del profilo nella cartella Autoload della sessione, non la scheda attiva. **Carica** legge e verifica il file e avvia una Main valida; un file già caricato non avvia di nuovo Main. **Scarica** ferma solo le sue procedure e ne blocca le chiamate per nome fino al caricamento. **Ricarica** ferma le procedure precedenti, legge il file salvato e riavvia Main. Il file non viene eliminato.
+
+Si usa il contenuto **su disco**. Le modifiche non salvate non lo sostituiscono e restano nell’editor durante Ricarica. Salvare prima per eseguirle. Attendere stato e risultato accanto al percorso; “caricato” non significa fine di Main o successo nel gioco. Anche CallSub/Exec controllano il file attuale: file vuoti o eliminati non causano il passaggio silenzioso a una copia.

@@ -6,6 +6,7 @@
 
 ClassicUO • Runtime API
 
+<!-- yoko-locale: de -->
 
 Sucht eine Prozedurdefinition im aktuellen Managerkatalog, etwa vor dem Start eines optionalen Moduls. Vorhandensein bedeutet weder Ausführung noch Startfähigkeit ohne Argumente.
 
@@ -25,7 +26,7 @@ Integer: 1 (True), wenn die Definition existiert, sonst 0 (False). If UO.SubExis
 
 ## Verhalten
 
-- Nur der Katalog dieser Sitzung wird durchsucht. Bei gleichen Namen zählt der erste Treffer: eindeutige Namen verwenden. Diese Befehle laden keine unbekannte Datei und durchsuchen nicht den Datenträger.
+- Bei gleichen Namen hat das gewählte Autoload Vorrang. Mehrere Definitionen darin sind mehrdeutig; unabhängig geladene Helfer benötigen eindeutige Namen. Eine Sicherung wird nicht nach Dateireihenfolge gewählt. SubExists und FunRunning verwenden den Deklarationskatalog der Sitzung einschließlich des neuen Standes nach Load/Reload; sie lesen nicht bei jedem Aufruf die Datei neu. Eine Deklaration beweist weder das Fortbestehen der Datei noch einen möglichen Neustart nach dem Löschen. FunRunning prüft zusätzlich die aktive Ausführung der gefundenen Prozedur.
 - CallSub übergibt null Argumente. Private, Syntaxfehler, Pflichtparameter, deaktiviertes Basic oder die Einzelprozedurregel können den Start ablehnen; IDE-Status/Fehler prüfen. Ein aktiver Lauf wird weder dupliziert noch fortgesetzt. Ein Start nach Abbruch kann auf Bereinigung warten. Der Controller wartet nicht auf das Aufgabenende.
 - FunRunning nutzt ursprünglichen Prozedurnamen und Schlüssel, keinen umbenannten Anzeigenamen. Pause behält den Lauf und ergibt 1. Abbruch ergibt bereits während der Bereinigung 0. Prüfung und Folgeaufruf sind nicht atomar; die Aufgabe kann dazwischen enden.
 - SubExists kann auch für Private oder fehlerhafte Definitionen 1 liefern. Stoppen oder Schließen des Editor-Tabs entfernt nicht zwingend den Katalogeintrag. Neuladen einer geänderten Datei entfernt überholte Definitionen. Eine nur in einer separaten Laufzeit geladene Funktion muss dem Manager nicht bekannt sein.
@@ -44,7 +45,7 @@ Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionAp
 
 #### 2. FindProcedureByName
 
-Nur der Katalog dieser Sitzung wird durchsucht. Bei gleichen Namen zählt der erste Treffer: eindeutige Namen verwenden. Diese Befehle laden keine unbekannte Datei und durchsuchen nicht den Datenträger.
+Bei gleichen Namen hat das gewählte Autoload Vorrang. Mehrere Definitionen darin sind mehrdeutig; unabhängig geladene Helfer benötigen eindeutige Namen. Eine Sicherung wird nicht nach Dateireihenfolge gewählt. SubExists und FunRunning verwenden den Deklarationskatalog der Sitzung einschließlich des neuen Standes nach Load/Reload; sie lesen nicht bei jedem Aufruf die Datei neu. Eine Deklaration beweist weder das Fortbestehen der Datei noch einen möglichen Neustart nach dem Löschen. FunRunning prüft zusätzlich die aktive Ausführung der gefundenen Prozedur.
 
 SubExists kann auch für Private oder fehlerhafte Definitionen 1 liefern. Stoppen oder Schließen des Editor-Tabs entfernt nicht zwingend den Katalogeintrag. Neuladen einer geänderten Datei entfernt überholte Definitionen. Eine nur in einer separaten Laufzeit geladene Funktion muss dem Manager nicht bekannt sein.
 

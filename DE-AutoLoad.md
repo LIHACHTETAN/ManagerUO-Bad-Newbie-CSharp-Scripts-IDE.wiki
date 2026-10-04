@@ -78,3 +78,9 @@ Vermeiden Sie aktive Endlosschleifen, große synchrone Suchen in jeder Iteration
 - Die IDE erstellt nicht automatisch neue AutoLoad-Dateien im obersten Ordner.
 - Basic Example liegt im Charakterprofil neben den normalen Makrobindungen.
 - Sichern Sie eigene Skripte und Profile vor dem Austausch des Clients.
+
+## Gewähltes Autoload in Basic IDE
+
+In der Zeile **Autoload** dient **Auswählen…** zur Dateiwahl. Der vollständige Pfad bezeichnet die Profildatei im Autoload-Ordner dieser Sitzung, nicht den aktiven Editor. **Laden** liest und prüft die Datei und startet eine geeignete Main; erneutes Laden einer geladenen Datei startet Main nicht nochmals. **Entladen** stoppt nur ihre Prozeduren und sperrt benannte Aufrufe bis zum Laden. **Neu laden** stoppt vorherige Prozeduren, liest die gespeicherte Datei und startet Main erneut. Die Datei wird nicht gelöscht.
+
+Es gilt der Inhalt **auf dem Datenträger**. Ungespeicherte Änderungen werden nicht eingesetzt und bleiben beim Neuladen im Editor erhalten. Speichern Sie zuerst, um diese Änderungen auszuführen. Warten Sie auf Status und Ergebnis neben dem Pfad; „geladen“ bedeutet weder das Ende von Main noch einen Spielerfolg. Auch CallSub/Exec prüfen die aktuelle Datei: leer oder gelöscht führt niemals stillschweigend zu einer Sicherung.
