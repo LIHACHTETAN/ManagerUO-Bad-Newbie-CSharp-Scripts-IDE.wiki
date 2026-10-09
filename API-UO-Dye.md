@@ -170,6 +170,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Dye) · [en](API-UO-Dye-en) · [uk](API-UO-Dye-uk) · [de](API-UO-Dye-de) · [fr](API-UO-Dye-fr) · [it](API-UO-Dye-it) · [es](API-UO-Dye-es) · [zh-tw](API-UO-Dye-zh-tw) · [ja](API-UO-Dye-ja) · [ko](API-UO-Dye-ko)
+[ru](API-UO-Dye)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

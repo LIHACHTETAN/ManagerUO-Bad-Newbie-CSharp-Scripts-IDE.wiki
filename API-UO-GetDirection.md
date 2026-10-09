@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetDirection) · [en](API-UO-GetDirection-en) · [uk](API-UO-GetDirection-uk) · [de](API-UO-GetDirection-de) · [fr](API-UO-GetDirection-fr) · [it](API-UO-GetDirection-it) · [es](API-UO-GetDirection-es) · [zh-tw](API-UO-GetDirection-zh-tw) · [ja](API-UO-GetDirection-ja) · [ko](API-UO-GetDirection-ko)
+[ru](API-UO-GetDirection)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

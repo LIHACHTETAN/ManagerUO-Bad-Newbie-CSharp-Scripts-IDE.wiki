@@ -187,6 +187,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DropItem) · [en](API-UO-DropItem-en) · [uk](API-UO-DropItem-uk) · [de](API-UO-DropItem-de) · [fr](API-UO-DropItem-fr) · [it](API-UO-DropItem-it) · [es](API-UO-DropItem-es) · [zh-tw](API-UO-DropItem-zh-tw) · [ja](API-UO-DropItem-ja) · [ko](API-UO-DropItem-ko)
+[ru](API-UO-DropItem)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

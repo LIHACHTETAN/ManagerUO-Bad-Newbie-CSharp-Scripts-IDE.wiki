@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-CDbl) · [en](API-CDbl-en) · [uk](API-CDbl-uk) · [de](API-CDbl-de) · [fr](API-CDbl-fr) · [it](API-CDbl-it) · [es](API-CDbl-es) · [zh-tw](API-CDbl-zh-tw) · [ja](API-CDbl-ja) · [ko](API-CDbl-ko)
+[ru](API-CDbl)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

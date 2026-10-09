@@ -127,6 +127,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SelectGump) · [en](API-UO-SelectGump-en) · [uk](API-UO-SelectGump-uk) · [de](API-UO-SelectGump-de) · [fr](API-UO-SelectGump-fr) · [it](API-UO-SelectGump-it) · [es](API-UO-SelectGump-es) · [zh-tw](API-UO-SelectGump-zh-tw) · [ja](API-UO-SelectGump-ja) · [ko](API-UO-SelectGump-ko)
+[ru](API-UO-SelectGump)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

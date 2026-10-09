@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FindItem) · [en](API-UO-FindItem-en) · [uk](API-UO-FindItem-uk) · [de](API-UO-FindItem-de) · [fr](API-UO-FindItem-fr) · [it](API-UO-FindItem-it) · [es](API-UO-FindItem-es) · [zh-tw](API-UO-FindItem-zh-tw) · [ja](API-UO-FindItem-ja) · [ko](API-UO-FindItem-ko)
+[ru](API-UO-FindItem)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

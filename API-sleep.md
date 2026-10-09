@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-sleep) · [en](API-sleep-en) · [uk](API-sleep-uk) · [de](API-sleep-de) · [fr](API-sleep-fr) · [it](API-sleep-it) · [es](API-sleep-es) · [zh-tw](API-sleep-zh-tw) · [ja](API-sleep-ja) · [ko](API-sleep-ko)
+[ru](API-sleep)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

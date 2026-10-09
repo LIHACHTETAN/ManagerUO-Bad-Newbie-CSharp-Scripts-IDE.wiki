@@ -135,6 +135,6 @@ END SUB
 
 ---
 
-[ru](API-UO-moveThroughNPC) · [en](API-UO-moveThroughNPC-en) · [uk](API-UO-moveThroughNPC-uk) · [de](API-UO-moveThroughNPC-de) · [fr](API-UO-moveThroughNPC-fr) · [it](API-UO-moveThroughNPC-it) · [es](API-UO-moveThroughNPC-es) · [zh-tw](API-UO-moveThroughNPC-zh-tw) · [ja](API-UO-moveThroughNPC-ja) · [ko](API-UO-moveThroughNPC-ko)
+[ru](API-UO-moveThroughNPC)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

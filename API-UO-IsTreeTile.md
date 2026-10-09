@@ -138,6 +138,6 @@ End Sub
 
 ---
 
-[ru](API-UO-IsTreeTile) · [en](API-UO-IsTreeTile-en) · [uk](API-UO-IsTreeTile-uk) · [de](API-UO-IsTreeTile-de) · [fr](API-UO-IsTreeTile-fr) · [it](API-UO-IsTreeTile-it) · [es](API-UO-IsTreeTile-es) · [zh-tw](API-UO-IsTreeTile-zh-tw) · [ja](API-UO-IsTreeTile-ja) · [ko](API-UO-IsTreeTile-ko)
+[ru](API-UO-IsTreeTile)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

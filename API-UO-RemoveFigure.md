@@ -148,6 +148,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RemoveFigure) · [en](API-UO-RemoveFigure-en) · [uk](API-UO-RemoveFigure-uk) · [de](API-UO-RemoveFigure-de) · [fr](API-UO-RemoveFigure-fr) · [it](API-UO-RemoveFigure-it) · [es](API-UO-RemoveFigure-es) · [zh-tw](API-UO-RemoveFigure-zh-tw) · [ja](API-UO-RemoveFigure-ja) · [ko](API-UO-RemoveFigure-ko)
+[ru](API-UO-RemoveFigure)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

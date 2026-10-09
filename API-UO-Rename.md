@@ -134,6 +134,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Rename) · [en](API-UO-Rename-en) · [uk](API-UO-Rename-uk) · [de](API-UO-Rename-de) · [fr](API-UO-Rename-fr) · [it](API-UO-Rename-it) · [es](API-UO-Rename-es) · [zh-tw](API-UO-Rename-zh-tw) · [ja](API-UO-Rename-ja) · [ko](API-UO-Rename-ko)
+[ru](API-UO-Rename)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

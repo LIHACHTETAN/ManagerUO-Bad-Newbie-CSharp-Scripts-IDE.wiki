@@ -283,6 +283,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Drop) · [en](API-UO-Drop-en) · [uk](API-UO-Drop-uk) · [de](API-UO-Drop-de) · [fr](API-UO-Drop-fr) · [it](API-UO-Drop-it) · [es](API-UO-Drop-es) · [zh-tw](API-UO-Drop-zh-tw) · [ja](API-UO-Drop-ja) · [ko](API-UO-Drop-ko)
+[ru](API-UO-Drop)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -156,6 +156,6 @@ END SUB
 
 ---
 
-[ru](API-InStr) · [en](API-InStr-en) · [uk](API-InStr-uk) · [de](API-InStr-de) · [fr](API-InStr-fr) · [it](API-InStr-it) · [es](API-InStr-es) · [zh-tw](API-InStr-zh-tw) · [ja](API-InStr-ja) · [ko](API-InStr-ko)
+[ru](API-InStr)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

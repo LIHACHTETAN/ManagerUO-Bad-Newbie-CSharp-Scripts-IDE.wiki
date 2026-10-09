@@ -118,6 +118,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Sell) · [en](API-UO-Sell-en) · [uk](API-UO-Sell-uk) · [de](API-UO-Sell-de) · [fr](API-UO-Sell-fr) · [it](API-UO-Sell-it) · [es](API-UO-Sell-es) · [zh-tw](API-UO-Sell-zh-tw) · [ja](API-UO-Sell-ja) · [ko](API-UO-Sell-ko)
+[ru](API-UO-Sell)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

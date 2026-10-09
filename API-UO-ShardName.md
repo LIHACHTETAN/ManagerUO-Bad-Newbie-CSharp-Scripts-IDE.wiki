@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-ShardName) · [en](API-UO-ShardName-en) · [uk](API-UO-ShardName-uk) · [de](API-UO-ShardName-de) · [fr](API-UO-ShardName-fr) · [it](API-UO-ShardName-it) · [es](API-UO-ShardName-es) · [zh-tw](API-UO-ShardName-zh-tw) · [ja](API-UO-ShardName-ja) · [ko](API-UO-ShardName-ko)
+[ru](API-UO-ShardName)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-TextOpen) · [en](API-UO-TextOpen-en) · [uk](API-UO-TextOpen-uk) · [de](API-UO-TextOpen-de) · [fr](API-UO-TextOpen-fr) · [it](API-UO-TextOpen-it) · [es](API-UO-TextOpen-es) · [zh-tw](API-UO-TextOpen-zh-tw) · [ja](API-UO-TextOpen-ja) · [ko](API-UO-TextOpen-ko)
+[ru](API-UO-TextOpen)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

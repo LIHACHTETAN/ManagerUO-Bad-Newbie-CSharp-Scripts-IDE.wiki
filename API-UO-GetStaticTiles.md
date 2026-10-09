@@ -170,6 +170,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStaticTiles) · [en](API-UO-GetStaticTiles-en) · [uk](API-UO-GetStaticTiles-uk) · [de](API-UO-GetStaticTiles-de) · [fr](API-UO-GetStaticTiles-fr) · [it](API-UO-GetStaticTiles-it) · [es](API-UO-GetStaticTiles-es) · [zh-tw](API-UO-GetStaticTiles-zh-tw) · [ja](API-UO-GetStaticTiles-ja) · [ko](API-UO-GetStaticTiles-ko)
+[ru](API-UO-GetStaticTiles)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

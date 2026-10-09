@@ -152,6 +152,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-BookSetPageText) · [en](API-UO-BookSetPageText-en) · [uk](API-UO-BookSetPageText-uk) · [de](API-UO-BookSetPageText-de) · [fr](API-UO-BookSetPageText-fr) · [it](API-UO-BookSetPageText-it) · [es](API-UO-BookSetPageText-es) · [zh-tw](API-UO-BookSetPageText-zh-tw) · [ja](API-UO-BookSetPageText-ja) · [ko](API-UO-BookSetPageText-ko)
+[ru](API-UO-BookSetPageText)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

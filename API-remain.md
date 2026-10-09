@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-remain) · [en](API-remain-en) · [uk](API-remain-uk) · [de](API-remain-de) · [fr](API-remain-fr) · [it](API-remain-it) · [es](API-remain-es) · [zh-tw](API-remain-zh-tw) · [ja](API-remain-ja) · [ko](API-remain-ko)
+[ru](API-remain)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

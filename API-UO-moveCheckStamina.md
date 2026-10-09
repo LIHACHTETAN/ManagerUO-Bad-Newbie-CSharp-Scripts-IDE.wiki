@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-UO-moveCheckStamina) · [en](API-UO-moveCheckStamina-en) · [uk](API-UO-moveCheckStamina-uk) · [de](API-UO-moveCheckStamina-de) · [fr](API-UO-moveCheckStamina-fr) · [it](API-UO-moveCheckStamina-it) · [es](API-UO-moveCheckStamina-es) · [zh-tw](API-UO-moveCheckStamina-zh-tw) · [ja](API-UO-moveCheckStamina-ja) · [ko](API-UO-moveCheckStamina-ko)
+[ru](API-UO-moveCheckStamina)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

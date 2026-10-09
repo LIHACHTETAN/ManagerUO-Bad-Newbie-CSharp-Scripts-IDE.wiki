@@ -188,6 +188,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetParalysed) · [en](API-UO-GetParalysed-en) · [uk](API-UO-GetParalysed-uk) · [de](API-UO-GetParalysed-de) · [fr](API-UO-GetParalysed-fr) · [it](API-UO-GetParalysed-it) · [es](API-UO-GetParalysed-es) · [zh-tw](API-UO-GetParalysed-zh-tw) · [ja](API-UO-GetParalysed-ja) · [ko](API-UO-GetParalysed-ko)
+[ru](API-UO-GetParalysed)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

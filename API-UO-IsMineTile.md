@@ -138,6 +138,6 @@ End Sub
 
 ---
 
-[ru](API-UO-IsMineTile) · [en](API-UO-IsMineTile-en) · [uk](API-UO-IsMineTile-uk) · [de](API-UO-IsMineTile-de) · [fr](API-UO-IsMineTile-fr) · [it](API-UO-IsMineTile-it) · [es](API-UO-IsMineTile-es) · [zh-tw](API-UO-IsMineTile-zh-tw) · [ja](API-UO-IsMineTile-ja) · [ko](API-UO-IsMineTile-ko)
+[ru](API-UO-IsMineTile)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

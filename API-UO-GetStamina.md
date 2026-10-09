@@ -141,6 +141,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStamina) · [en](API-UO-GetStamina-en) · [uk](API-UO-GetStamina-uk) · [de](API-UO-GetStamina-de) · [fr](API-UO-GetStamina-fr) · [it](API-UO-GetStamina-it) · [es](API-UO-GetStamina-es) · [zh-tw](API-UO-GetStamina-zh-tw) · [ja](API-UO-GetStamina-ja) · [ko](API-UO-GetStamina-ko)
+[ru](API-UO-GetStamina)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

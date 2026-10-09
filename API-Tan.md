@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-Tan) · [en](API-Tan-en) · [uk](API-Tan-uk) · [de](API-Tan-de) · [fr](API-Tan-fr) · [it](API-Tan-it) · [es](API-Tan-es) · [zh-tw](API-Tan-zh-tw) · [ja](API-Tan-ja) · [ko](API-Tan-ko)
+[ru](API-Tan)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-UO-EUO2ID) · [en](API-UO-EUO2ID-en) · [uk](API-UO-EUO2ID-uk) · [de](API-UO-EUO2ID-de) · [fr](API-UO-EUO2ID-fr) · [it](API-UO-EUO2ID-it) · [es](API-UO-EUO2ID-es) · [zh-tw](API-UO-EUO2ID-zh-tw) · [ja](API-UO-EUO2ID-ja) · [ko](API-UO-EUO2ID-ko)
+[ru](API-UO-EUO2ID)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

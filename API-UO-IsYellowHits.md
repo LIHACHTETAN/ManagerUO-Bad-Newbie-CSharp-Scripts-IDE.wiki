@@ -173,6 +173,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsYellowHits) · [en](API-UO-IsYellowHits-en) · [uk](API-UO-IsYellowHits-uk) · [de](API-UO-IsYellowHits-de) · [fr](API-UO-IsYellowHits-fr) · [it](API-UO-IsYellowHits-it) · [es](API-UO-IsYellowHits-es) · [zh-tw](API-UO-IsYellowHits-zh-tw) · [ja](API-UO-IsYellowHits-ja) · [ko](API-UO-IsYellowHits-ko)
+[ru](API-UO-IsYellowHits)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

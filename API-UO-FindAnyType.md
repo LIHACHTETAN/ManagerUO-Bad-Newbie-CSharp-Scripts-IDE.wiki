@@ -202,6 +202,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-FindAnyType) · [en](API-UO-FindAnyType-en) · [uk](API-UO-FindAnyType-uk) · [de](API-UO-FindAnyType-de) · [fr](API-UO-FindAnyType-fr) · [it](API-UO-FindAnyType-it) · [es](API-UO-FindAnyType-es) · [zh-tw](API-UO-FindAnyType-zh-tw) · [ja](API-UO-FindAnyType-ja) · [ko](API-UO-FindAnyType-ko)
+[ru](API-UO-FindAnyType)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

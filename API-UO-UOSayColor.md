@@ -147,6 +147,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UOSayColor) · [en](API-UO-UOSayColor-en) · [uk](API-UO-UOSayColor-uk) · [de](API-UO-UOSayColor-de) · [fr](API-UO-UOSayColor-fr) · [it](API-UO-UOSayColor-it) · [es](API-UO-UOSayColor-es) · [zh-tw](API-UO-UOSayColor-zh-tw) · [ja](API-UO-UOSayColor-ja) · [ko](API-UO-UOSayColor-ko)
+[ru](API-UO-UOSayColor)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -237,6 +237,6 @@ END SUB
 
 ---
 
-[ru](API-UO-WaitTargetObject) · [en](API-UO-WaitTargetObject-en) · [uk](API-UO-WaitTargetObject-uk) · [de](API-UO-WaitTargetObject-de) · [fr](API-UO-WaitTargetObject-fr) · [it](API-UO-WaitTargetObject-it) · [es](API-UO-WaitTargetObject-es) · [zh-tw](API-UO-WaitTargetObject-zh-tw) · [ja](API-UO-WaitTargetObject-ja) · [ko](API-UO-WaitTargetObject-ko)
+[ru](API-UO-WaitTargetObject)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

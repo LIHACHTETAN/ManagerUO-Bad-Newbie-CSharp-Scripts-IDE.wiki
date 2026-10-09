@@ -168,6 +168,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GumpExists) · [en](API-UO-GumpExists-en) · [uk](API-UO-GumpExists-uk) · [de](API-UO-GumpExists-de) · [fr](API-UO-GumpExists-fr) · [it](API-UO-GumpExists-it) · [es](API-UO-GumpExists-es) · [zh-tw](API-UO-GumpExists-zh-tw) · [ja](API-UO-GumpExists-ja) · [ko](API-UO-GumpExists-ko)
+[ru](API-UO-GumpExists)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LineType) · [en](API-UO-LineType-en) · [uk](API-UO-LineType-uk) · [de](API-UO-LineType-de) · [fr](API-UO-LineType-fr) · [it](API-UO-LineType-it) · [es](API-UO-LineType-es) · [zh-tw](API-UO-LineType-zh-tw) · [ja](API-UO-LineType-ja) · [ko](API-UO-LineType-ko)
+[ru](API-UO-LineType)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

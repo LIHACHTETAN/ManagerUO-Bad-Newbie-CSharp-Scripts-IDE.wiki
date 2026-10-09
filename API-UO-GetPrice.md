@@ -132,6 +132,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetPrice) · [en](API-UO-GetPrice-en) · [uk](API-UO-GetPrice-uk) · [de](API-UO-GetPrice-de) · [fr](API-UO-GetPrice-fr) · [it](API-UO-GetPrice-it) · [es](API-UO-GetPrice-es) · [zh-tw](API-UO-GetPrice-zh-tw) · [ja](API-UO-GetPrice-ja) · [ko](API-UO-GetPrice-ko)
+[ru](API-UO-GetPrice)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

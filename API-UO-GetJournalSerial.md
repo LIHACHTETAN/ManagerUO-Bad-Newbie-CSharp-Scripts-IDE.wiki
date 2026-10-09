@@ -135,6 +135,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetJournalSerial) · [en](API-UO-GetJournalSerial-en) · [uk](API-UO-GetJournalSerial-uk) · [de](API-UO-GetJournalSerial-de) · [fr](API-UO-GetJournalSerial-fr) · [it](API-UO-GetJournalSerial-it) · [es](API-UO-GetJournalSerial-es) · [zh-tw](API-UO-GetJournalSerial-zh-tw) · [ja](API-UO-GetJournalSerial-ja) · [ko](API-UO-GetJournalSerial-ko)
+[ru](API-UO-GetJournalSerial)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

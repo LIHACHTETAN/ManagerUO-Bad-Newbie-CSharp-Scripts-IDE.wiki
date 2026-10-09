@@ -173,6 +173,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetRunMountTimer) · [en](API-UO-SetRunMountTimer-en) · [uk](API-UO-SetRunMountTimer-uk) · [de](API-UO-SetRunMountTimer-de) · [fr](API-UO-SetRunMountTimer-fr) · [it](API-UO-SetRunMountTimer-it) · [es](API-UO-SetRunMountTimer-es) · [zh-tw](API-UO-SetRunMountTimer-zh-tw) · [ja](API-UO-SetRunMountTimer-ja) · [ko](API-UO-SetRunMountTimer-ko)
+[ru](API-UO-SetRunMountTimer)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

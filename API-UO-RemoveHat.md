@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RemoveHat) · [en](API-UO-RemoveHat-en) · [uk](API-UO-RemoveHat-uk) · [de](API-UO-RemoveHat-de) · [fr](API-UO-RemoveHat-fr) · [it](API-UO-RemoveHat-it) · [es](API-UO-RemoveHat-es) · [zh-tw](API-UO-RemoveHat-zh-tw) · [ja](API-UO-RemoveHat-ja) · [ko](API-UO-RemoveHat-ko)
+[ru](API-UO-RemoveHat)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

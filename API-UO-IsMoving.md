@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsMoving) · [en](API-UO-IsMoving-en) · [uk](API-UO-IsMoving-uk) · [de](API-UO-IsMoving-de) · [fr](API-UO-IsMoving-fr) · [it](API-UO-IsMoving-it) · [es](API-UO-IsMoving-es) · [zh-tw](API-UO-IsMoving-zh-tw) · [ja](API-UO-IsMoving-ja) · [ko](API-UO-IsMoving-ko)
+[ru](API-UO-IsMoving)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -207,6 +207,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsNpc) · [en](API-UO-IsNpc-en) · [uk](API-UO-IsNpc-uk) · [de](API-UO-IsNpc-de) · [fr](API-UO-IsNpc-fr) · [it](API-UO-IsNpc-it) · [es](API-UO-IsNpc-es) · [zh-tw](API-UO-IsNpc-zh-tw) · [ja](API-UO-IsNpc-ja) · [ko](API-UO-IsNpc-ko)
+[ru](API-UO-IsNpc)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

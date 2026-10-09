@@ -117,6 +117,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddRecall) · [en](API-UO-AddRecall-en) · [uk](API-UO-AddRecall-uk) · [de](API-UO-AddRecall-de) · [fr](API-UO-AddRecall-fr) · [it](API-UO-AddRecall-it) · [es](API-UO-AddRecall-es) · [zh-tw](API-UO-AddRecall-zh-tw) · [ja](API-UO-AddRecall-ja) · [ko](API-UO-AddRecall-ko)
+[ru](API-UO-AddRecall)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

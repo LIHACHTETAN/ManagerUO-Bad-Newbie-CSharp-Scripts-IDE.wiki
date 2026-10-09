@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetGumpCount) · [en](API-UO-GetGumpCount-en) · [uk](API-UO-GetGumpCount-uk) · [de](API-UO-GetGumpCount-de) · [fr](API-UO-GetGumpCount-fr) · [it](API-UO-GetGumpCount-it) · [es](API-UO-GetGumpCount-es) · [zh-tw](API-UO-GetGumpCount-zh-tw) · [ja](API-UO-GetGumpCount-ja) · [ko](API-UO-GetGumpCount-ko)
+[ru](API-UO-GetGumpCount)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

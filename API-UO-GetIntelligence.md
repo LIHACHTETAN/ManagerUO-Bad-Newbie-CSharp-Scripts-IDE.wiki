@@ -168,6 +168,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetIntelligence) · [en](API-UO-GetIntelligence-en) · [uk](API-UO-GetIntelligence-uk) · [de](API-UO-GetIntelligence-de) · [fr](API-UO-GetIntelligence-fr) · [it](API-UO-GetIntelligence-it) · [es](API-UO-GetIntelligence-es) · [zh-tw](API-UO-GetIntelligence-zh-tw) · [ja](API-UO-GetIntelligence-ja) · [ko](API-UO-GetIntelligence-ko)
+[ru](API-UO-GetIntelligence)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

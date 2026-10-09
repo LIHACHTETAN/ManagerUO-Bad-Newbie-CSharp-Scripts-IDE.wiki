@@ -154,6 +154,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddType) · [en](API-UO-AddType-en) · [uk](API-UO-AddType-uk) · [de](API-UO-AddType-de) · [fr](API-UO-AddType-fr) · [it](API-UO-AddType-it) · [es](API-UO-AddType-es) · [zh-tw](API-UO-AddType-zh-tw) · [ja](API-UO-AddType-ja) · [ko](API-UO-AddType-ko)
+[ru](API-UO-AddType)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

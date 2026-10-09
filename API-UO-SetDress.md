@@ -125,6 +125,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-SetDress) · [en](API-UO-SetDress-en) · [uk](API-UO-SetDress-uk) · [de](API-UO-SetDress-de) · [fr](API-UO-SetDress-fr) · [it](API-UO-SetDress-it) · [es](API-UO-SetDress-es) · [zh-tw](API-UO-SetDress-zh-tw) · [ja](API-UO-SetDress-ja) · [ko](API-UO-SetDress-ko)
+[ru](API-UO-SetDress)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

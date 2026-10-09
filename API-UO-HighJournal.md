@@ -148,6 +148,6 @@ END SUB
 
 ---
 
-[ru](API-UO-HighJournal) · [en](API-UO-HighJournal-en) · [uk](API-UO-HighJournal-uk) · [de](API-UO-HighJournal-de) · [fr](API-UO-HighJournal-fr) · [it](API-UO-HighJournal-it) · [es](API-UO-HighJournal-es) · [zh-tw](API-UO-HighJournal-zh-tw) · [ja](API-UO-HighJournal-ja) · [ko](API-UO-HighJournal-ko)
+[ru](API-UO-HighJournal)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

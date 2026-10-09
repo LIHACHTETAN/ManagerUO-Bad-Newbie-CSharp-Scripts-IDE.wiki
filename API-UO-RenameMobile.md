@@ -134,6 +134,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RenameMobile) · [en](API-UO-RenameMobile-en) · [uk](API-UO-RenameMobile-uk) · [de](API-UO-RenameMobile-de) · [fr](API-UO-RenameMobile-fr) · [it](API-UO-RenameMobile-it) · [es](API-UO-RenameMobile-es) · [zh-tw](API-UO-RenameMobile-zh-tw) · [ja](API-UO-RenameMobile-ja) · [ko](API-UO-RenameMobile-ko)
+[ru](API-UO-RenameMobile)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

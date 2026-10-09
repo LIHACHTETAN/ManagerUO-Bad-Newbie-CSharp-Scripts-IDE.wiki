@@ -142,6 +142,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Time) · [en](API-UO-Time-en) · [uk](API-UO-Time-uk) · [de](API-UO-Time-de) · [fr](API-UO-Time-fr) · [it](API-UO-Time-it) · [es](API-UO-Time-es) · [zh-tw](API-UO-Time-zh-tw) · [ja](API-UO-Time-ja) · [ko](API-UO-Time-ko)
+[ru](API-UO-Time)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

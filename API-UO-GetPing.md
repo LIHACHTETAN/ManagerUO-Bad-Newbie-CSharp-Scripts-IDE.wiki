@@ -179,6 +179,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-GetPing) · [en](API-UO-GetPing-en) · [uk](API-UO-GetPing-uk) · [de](API-UO-GetPing-de) · [fr](API-UO-GetPing-fr) · [it](API-UO-GetPing-it) · [es](API-UO-GetPing-es) · [zh-tw](API-UO-GetPing-zh-tw) · [ja](API-UO-GetPing-ja) · [ko](API-UO-GetPing-ko)
+[ru](API-UO-GetPing)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

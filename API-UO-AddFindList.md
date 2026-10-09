@@ -127,6 +127,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddFindList) · [en](API-UO-AddFindList-en) · [uk](API-UO-AddFindList-uk) · [de](API-UO-AddFindList-de) · [fr](API-UO-AddFindList-fr) · [it](API-UO-AddFindList-it) · [es](API-UO-AddFindList-es) · [zh-tw](API-UO-AddFindList-zh-tw) · [ja](API-UO-AddFindList-ja) · [ko](API-UO-AddFindList-ko)
+[ru](API-UO-AddFindList)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

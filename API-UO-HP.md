@@ -147,6 +147,6 @@ END SUB
 
 ---
 
-[ru](API-UO-HP) · [en](API-UO-HP-en) · [uk](API-UO-HP-uk) · [de](API-UO-HP-de) · [fr](API-UO-HP-fr) · [it](API-UO-HP-it) · [es](API-UO-HP-es) · [zh-tw](API-UO-HP-zh-tw) · [ja](API-UO-HP-ja) · [ko](API-UO-HP-ko)
+[ru](API-UO-HP)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

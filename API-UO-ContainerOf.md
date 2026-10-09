@@ -157,6 +157,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ContainerOf) · [en](API-UO-ContainerOf-en) · [uk](API-UO-ContainerOf-uk) · [de](API-UO-ContainerOf-de) · [fr](API-UO-ContainerOf-fr) · [it](API-UO-ContainerOf-it) · [es](API-UO-ContainerOf-es) · [zh-tw](API-UO-ContainerOf-zh-tw) · [ja](API-UO-ContainerOf-ja) · [ko](API-UO-ContainerOf-ko)
+[ru](API-UO-ContainerOf)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

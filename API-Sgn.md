@@ -142,6 +142,6 @@ END SUB
 
 ---
 
-[ru](API-Sgn) · [en](API-Sgn-en) · [uk](API-Sgn-uk) · [de](API-Sgn-de) · [fr](API-Sgn-fr) · [it](API-Sgn-it) · [es](API-Sgn-es) · [zh-tw](API-Sgn-zh-tw) · [ja](API-Sgn-ja) · [ko](API-Sgn-ko)
+[ru](API-Sgn)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

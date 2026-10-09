@@ -115,6 +115,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GameServerIPString) · [en](API-UO-GameServerIPString-en) · [uk](API-UO-GameServerIPString-uk) · [de](API-UO-GameServerIPString-de) · [fr](API-UO-GameServerIPString-fr) · [it](API-UO-GameServerIPString-it) · [es](API-UO-GameServerIPString-es) · [zh-tw](API-UO-GameServerIPString-zh-tw) · [ja](API-UO-GameServerIPString-ja) · [ko](API-UO-GameServerIPString-ko)
+[ru](API-UO-GameServerIPString)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

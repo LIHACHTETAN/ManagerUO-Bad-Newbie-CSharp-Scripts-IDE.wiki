@@ -181,6 +181,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetPoisoned) · [en](API-UO-GetPoisoned-en) · [uk](API-UO-GetPoisoned-uk) · [de](API-UO-GetPoisoned-de) · [fr](API-UO-GetPoisoned-fr) · [it](API-UO-GetPoisoned-it) · [es](API-UO-GetPoisoned-es) · [zh-tw](API-UO-GetPoisoned-zh-tw) · [ja](API-UO-GetPoisoned-ja) · [ko](API-UO-GetPoisoned-ko)
+[ru](API-UO-GetPoisoned)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -308,6 +308,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetDistance) · [en](API-UO-GetDistance-en) · [uk](API-UO-GetDistance-uk) · [de](API-UO-GetDistance-de) · [fr](API-UO-GetDistance-fr) · [it](API-UO-GetDistance-it) · [es](API-UO-GetDistance-es) · [zh-tw](API-UO-GetDistance-zh-tw) · [ja](API-UO-GetDistance-ja) · [ko](API-UO-GetDistance-ko)
+[ru](API-UO-GetDistance)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

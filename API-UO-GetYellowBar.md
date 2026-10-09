@@ -173,6 +173,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetYellowBar) · [en](API-UO-GetYellowBar-en) · [uk](API-UO-GetYellowBar-uk) · [de](API-UO-GetYellowBar-de) · [fr](API-UO-GetYellowBar-fr) · [it](API-UO-GetYellowBar-it) · [es](API-UO-GetYellowBar-es) · [zh-tw](API-UO-GetYellowBar-zh-tw) · [ja](API-UO-GetYellowBar-ja) · [ko](API-UO-GetYellowBar-ko)
+[ru](API-UO-GetYellowBar)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

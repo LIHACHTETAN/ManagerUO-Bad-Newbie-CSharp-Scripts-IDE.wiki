@@ -140,6 +140,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LineTextColor) · [en](API-UO-LineTextColor-en) · [uk](API-UO-LineTextColor-uk) · [de](API-UO-LineTextColor-de) · [fr](API-UO-LineTextColor-fr) · [it](API-UO-LineTextColor-it) · [es](API-UO-LineTextColor-es) · [zh-tw](API-UO-LineTextColor-zh-tw) · [ja](API-UO-LineTextColor-ja) · [ko](API-UO-LineTextColor-ko)
+[ru](API-UO-LineTextColor)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

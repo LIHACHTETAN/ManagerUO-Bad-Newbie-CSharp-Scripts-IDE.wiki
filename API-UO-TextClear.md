@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-TextClear) · [en](API-UO-TextClear-en) · [uk](API-UO-TextClear-uk) · [de](API-UO-TextClear-de) · [fr](API-UO-TextClear-fr) · [it](API-UO-TextClear-it) · [es](API-UO-TextClear-es) · [zh-tw](API-UO-TextClear-zh-tw) · [ja](API-UO-TextClear-ja) · [ko](API-UO-TextClear-ko)
+[ru](API-UO-TextClear)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

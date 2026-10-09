@@ -137,6 +137,6 @@ END SUB
 
 ---
 
-[ru](API-CBool) · [en](API-CBool-en) · [uk](API-CBool-uk) · [de](API-CBool-de) · [fr](API-CBool-fr) · [it](API-CBool-it) · [es](API-CBool-es) · [zh-tw](API-CBool-zh-tw) · [ja](API-CBool-ja) · [ko](API-CBool-ko)
+[ru](API-CBool)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

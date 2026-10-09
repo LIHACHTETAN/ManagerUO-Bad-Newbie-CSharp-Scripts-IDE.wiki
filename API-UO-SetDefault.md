@@ -117,6 +117,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetDefault) · [en](API-UO-SetDefault-en) · [uk](API-UO-SetDefault-uk) · [de](API-UO-SetDefault-de) · [fr](API-UO-SetDefault-fr) · [it](API-UO-SetDefault-it) · [es](API-UO-SetDefault-es) · [zh-tw](API-UO-SetDefault-zh-tw) · [ja](API-UO-SetDefault-ja) · [ko](API-UO-SetDefault-ko)
+[ru](API-UO-SetDefault)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

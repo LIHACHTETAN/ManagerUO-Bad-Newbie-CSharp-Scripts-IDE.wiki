@@ -133,6 +133,6 @@ End Sub
 
 ---
 
-[ru](API-UO-IgnoreOff) · [en](API-UO-IgnoreOff-en) · [uk](API-UO-IgnoreOff-uk) · [de](API-UO-IgnoreOff-de) · [fr](API-UO-IgnoreOff-fr) · [it](API-UO-IgnoreOff-it) · [es](API-UO-IgnoreOff-es) · [zh-tw](API-UO-IgnoreOff-zh-tw) · [ja](API-UO-IgnoreOff-ja) · [ko](API-UO-IgnoreOff-ko)
+[ru](API-UO-IgnoreOff)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClearContextMenu) · [en](API-UO-ClearContextMenu-en) · [uk](API-UO-ClearContextMenu-uk) · [de](API-UO-ClearContextMenu-de) · [fr](API-UO-ClearContextMenu-fr) · [it](API-UO-ClearContextMenu-it) · [es](API-UO-ClearContextMenu-es) · [zh-tw](API-UO-ClearContextMenu-zh-tw) · [ja](API-UO-ClearContextMenu-ja) · [ko](API-UO-ClearContextMenu-ko)
+[ru](API-UO-ClearContextMenu)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

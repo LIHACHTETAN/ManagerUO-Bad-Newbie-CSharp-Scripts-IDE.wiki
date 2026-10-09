@@ -240,6 +240,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Hide) · [en](API-UO-Hide-en) · [uk](API-UO-Hide-uk) · [de](API-UO-Hide-de) · [fr](API-UO-Hide-fr) · [it](API-UO-Hide-it) · [es](API-UO-Hide-es) · [zh-tw](API-UO-Hide-zh-tw) · [ja](API-UO-Hide-ja) · [ko](API-UO-Hide-ko)
+[ru](API-UO-Hide)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1195,6 +1195,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddFigure) · [en](API-UO-AddFigure-en) · [uk](API-UO-AddFigure-uk) · [de](API-UO-AddFigure-de) · [fr](API-UO-AddFigure-fr) · [it](API-UO-AddFigure-it) · [es](API-UO-AddFigure-es) · [zh-tw](API-UO-AddFigure-zh-tw) · [ja](API-UO-AddFigure-ja) · [ko](API-UO-AddFigure-ko)
+[ru](API-UO-AddFigure)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

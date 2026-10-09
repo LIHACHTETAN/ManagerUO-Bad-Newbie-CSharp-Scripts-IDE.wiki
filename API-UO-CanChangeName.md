@@ -185,6 +185,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CanChangeName) · [en](API-UO-CanChangeName-en) · [uk](API-UO-CanChangeName-uk) · [de](API-UO-CanChangeName-de) · [fr](API-UO-CanChangeName-fr) · [it](API-UO-CanChangeName-it) · [es](API-UO-CanChangeName-es) · [zh-tw](API-UO-CanChangeName-zh-tw) · [ja](API-UO-CanChangeName-ja) · [ko](API-UO-CanChangeName-ko)
+[ru](API-UO-CanChangeName)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CountGround) · [en](API-UO-CountGround-en) · [uk](API-UO-CountGround-uk) · [de](API-UO-CountGround-de) · [fr](API-UO-CountGround-fr) · [it](API-UO-CountGround-it) · [es](API-UO-CountGround-es) · [zh-tw](API-UO-CountGround-zh-tw) · [ja](API-UO-CountGround-ja) · [ko](API-UO-CountGround-ko)
+[ru](API-UO-CountGround)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

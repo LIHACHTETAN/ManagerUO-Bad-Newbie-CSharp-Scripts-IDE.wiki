@@ -175,6 +175,6 @@ END SUB
 
 ---
 
-[ru](API-UO-EquipT) · [en](API-UO-EquipT-en) · [uk](API-UO-EquipT-uk) · [de](API-UO-EquipT-de) · [fr](API-UO-EquipT-fr) · [it](API-UO-EquipT-it) · [es](API-UO-EquipT-es) · [zh-tw](API-UO-EquipT-zh-tw) · [ja](API-UO-EquipT-ja) · [ko](API-UO-EquipT-ko)
+[ru](API-UO-EquipT)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

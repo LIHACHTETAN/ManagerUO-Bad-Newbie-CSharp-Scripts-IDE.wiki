@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-CLng) · [en](API-CLng-en) · [uk](API-CLng-uk) · [de](API-CLng-de) · [fr](API-CLng-fr) · [it](API-CLng-it) · [es](API-CLng-es) · [zh-tw](API-CLng-zh-tw) · [ja](API-CLng-ja) · [ko](API-CLng-ko)
+[ru](API-CLng)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

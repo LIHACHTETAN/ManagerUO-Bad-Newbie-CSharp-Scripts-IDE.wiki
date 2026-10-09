@@ -174,6 +174,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-GetGlobal) · [en](API-UO-GetGlobal-en) · [uk](API-UO-GetGlobal-uk) · [de](API-UO-GetGlobal-de) · [fr](API-UO-GetGlobal-fr) · [it](API-UO-GetGlobal-it) · [es](API-UO-GetGlobal-es) · [zh-tw](API-UO-GetGlobal-zh-tw) · [ja](API-UO-GetGlobal-ja) · [ko](API-UO-GetGlobal-ko)
+[ru](API-UO-GetGlobal)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

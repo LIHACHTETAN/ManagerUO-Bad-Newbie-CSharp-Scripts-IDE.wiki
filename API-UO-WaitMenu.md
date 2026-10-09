@@ -158,6 +158,6 @@ End Sub
 
 ---
 
-[ru](API-UO-WaitMenu) · [en](API-UO-WaitMenu-en) · [uk](API-UO-WaitMenu-uk) · [de](API-UO-WaitMenu-de) · [fr](API-UO-WaitMenu-fr) · [it](API-UO-WaitMenu-it) · [es](API-UO-WaitMenu-es) · [zh-tw](API-UO-WaitMenu-zh-tw) · [ja](API-UO-WaitMenu-ja) · [ko](API-UO-WaitMenu-ko)
+[ru](API-UO-WaitMenu)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

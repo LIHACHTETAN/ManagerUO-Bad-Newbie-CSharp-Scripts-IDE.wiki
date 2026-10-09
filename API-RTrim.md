@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-RTrim) · [en](API-RTrim-en) · [uk](API-RTrim-uk) · [de](API-RTrim-de) · [fr](API-RTrim-fr) · [it](API-RTrim-it) · [es](API-RTrim-es) · [zh-tw](API-RTrim-zh-tw) · [ja](API-RTrim-ja) · [ko](API-RTrim-ko)
+[ru](API-RTrim)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

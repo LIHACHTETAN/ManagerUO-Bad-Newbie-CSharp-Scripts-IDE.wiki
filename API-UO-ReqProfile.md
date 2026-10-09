@@ -132,6 +132,6 @@ End Sub
 
 ---
 
-[ru](API-UO-ReqProfile) · [en](API-UO-ReqProfile-en) · [uk](API-UO-ReqProfile-uk) · [de](API-UO-ReqProfile-de) · [fr](API-UO-ReqProfile-fr) · [it](API-UO-ReqProfile-it) · [es](API-UO-ReqProfile-es) · [zh-tw](API-UO-ReqProfile-zh-tw) · [ja](API-UO-ReqProfile-ja) · [ko](API-UO-ReqProfile-ko)
+[ru](API-UO-ReqProfile)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClearUserStatics) · [en](API-UO-ClearUserStatics-en) · [uk](API-UO-ClearUserStatics-uk) · [de](API-UO-ClearUserStatics-de) · [fr](API-UO-ClearUserStatics-fr) · [it](API-UO-ClearUserStatics-it) · [es](API-UO-ClearUserStatics-es) · [zh-tw](API-UO-ClearUserStatics-zh-tw) · [ja](API-UO-ClearUserStatics-ja) · [ko](API-UO-ClearUserStatics-ko)
+[ru](API-UO-ClearUserStatics)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -225,6 +225,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DeleteJournal) · [en](API-UO-DeleteJournal-en) · [uk](API-UO-DeleteJournal-uk) · [de](API-UO-DeleteJournal-de) · [fr](API-UO-DeleteJournal-fr) · [it](API-UO-DeleteJournal-it) · [es](API-UO-DeleteJournal-es) · [zh-tw](API-UO-DeleteJournal-zh-tw) · [ja](API-UO-DeleteJournal-ja) · [ko](API-UO-DeleteJournal-ko)
+[ru](API-UO-DeleteJournal)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

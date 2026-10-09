@@ -213,6 +213,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DisconnectedTime) · [en](API-UO-DisconnectedTime-en) · [uk](API-UO-DisconnectedTime-uk) · [de](API-UO-DisconnectedTime-de) · [fr](API-UO-DisconnectedTime-fr) · [it](API-UO-DisconnectedTime-it) · [es](API-UO-DisconnectedTime-es) · [zh-tw](API-UO-DisconnectedTime-zh-tw) · [ja](API-UO-DisconnectedTime-ja) · [ko](API-UO-DisconnectedTime-ko)
+[ru](API-UO-DisconnectedTime)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

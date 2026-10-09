@@ -167,6 +167,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsMovable) · [en](API-UO-IsMovable-en) · [uk](API-UO-IsMovable-uk) · [de](API-UO-IsMovable-de) · [fr](API-UO-IsMovable-fr) · [it](API-UO-IsMovable-it) · [es](API-UO-IsMovable-es) · [zh-tw](API-UO-IsMovable-zh-tw) · [ja](API-UO-IsMovable-ja) · [ko](API-UO-IsMovable-ko)
+[ru](API-UO-IsMovable)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

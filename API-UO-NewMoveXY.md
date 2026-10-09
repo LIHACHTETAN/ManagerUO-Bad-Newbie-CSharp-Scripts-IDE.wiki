@@ -553,6 +553,6 @@ END SUB
 
 ---
 
-[ru](API-UO-NewMoveXY) · [en](API-UO-NewMoveXY-en) · [uk](API-UO-NewMoveXY-uk) · [de](API-UO-NewMoveXY-de) · [fr](API-UO-NewMoveXY-fr) · [it](API-UO-NewMoveXY-it) · [es](API-UO-NewMoveXY-es) · [zh-tw](API-UO-NewMoveXY-zh-tw) · [ja](API-UO-NewMoveXY-ja) · [ko](API-UO-NewMoveXY-ko)
+[ru](API-UO-NewMoveXY)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

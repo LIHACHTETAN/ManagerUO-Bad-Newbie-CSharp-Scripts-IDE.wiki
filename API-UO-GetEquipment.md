@@ -257,6 +257,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetEquipment) · [en](API-UO-GetEquipment-en) · [uk](API-UO-GetEquipment-uk) · [de](API-UO-GetEquipment-de) · [fr](API-UO-GetEquipment-fr) · [it](API-UO-GetEquipment-it) · [es](API-UO-GetEquipment-es) · [zh-tw](API-UO-GetEquipment-zh-tw) · [ja](API-UO-GetEquipment-ja) · [ko](API-UO-GetEquipment-ko)
+[ru](API-UO-GetEquipment)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

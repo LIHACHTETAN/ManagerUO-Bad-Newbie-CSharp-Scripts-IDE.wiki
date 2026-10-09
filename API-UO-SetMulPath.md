@@ -115,6 +115,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetMulPath) · [en](API-UO-SetMulPath-en) · [uk](API-UO-SetMulPath-uk) · [de](API-UO-SetMulPath-de) · [fr](API-UO-SetMulPath-fr) · [it](API-UO-SetMulPath-it) · [es](API-UO-SetMulPath-es) · [zh-tw](API-UO-SetMulPath-zh-tw) · [ja](API-UO-SetMulPath-ja) · [ko](API-UO-SetMulPath-ko)
+[ru](API-UO-SetMulPath)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

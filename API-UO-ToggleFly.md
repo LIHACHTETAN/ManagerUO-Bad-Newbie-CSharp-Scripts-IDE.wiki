@@ -142,6 +142,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ToggleFly) · [en](API-UO-ToggleFly-en) · [uk](API-UO-ToggleFly-uk) · [de](API-UO-ToggleFly-de) · [fr](API-UO-ToggleFly-fr) · [it](API-UO-ToggleFly-it) · [es](API-UO-ToggleFly-es) · [zh-tw](API-UO-ToggleFly-zh-tw) · [ja](API-UO-ToggleFly-ja) · [ko](API-UO-ToggleFly-ko)
+[ru](API-UO-ToggleFly)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

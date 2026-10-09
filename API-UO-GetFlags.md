@@ -128,6 +128,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetFlags) · [en](API-UO-GetFlags-en) · [uk](API-UO-GetFlags-uk) · [de](API-UO-GetFlags-de) · [fr](API-UO-GetFlags-fr) · [it](API-UO-GetFlags-it) · [es](API-UO-GetFlags-es) · [zh-tw](API-UO-GetFlags-zh-tw) · [ja](API-UO-GetFlags-ja) · [ko](API-UO-GetFlags-ko)
+[ru](API-UO-GetFlags)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

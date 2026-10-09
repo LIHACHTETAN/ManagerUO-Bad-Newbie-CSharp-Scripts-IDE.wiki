@@ -123,6 +123,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Buy) · [en](API-UO-Buy-en) · [uk](API-UO-Buy-uk) · [de](API-UO-Buy-de) · [fr](API-UO-Buy-fr) · [it](API-UO-Buy-it) · [es](API-UO-Buy-es) · [zh-tw](API-UO-Buy-zh-tw) · [ja](API-UO-Buy-ja) · [ko](API-UO-Buy-ko)
+[ru](API-UO-Buy)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

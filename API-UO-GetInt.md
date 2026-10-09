@@ -217,6 +217,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetInt) · [en](API-UO-GetInt-en) · [uk](API-UO-GetInt-uk) · [de](API-UO-GetInt-de) · [fr](API-UO-GetInt-fr) · [it](API-UO-GetInt-it) · [es](API-UO-GetInt-es) · [zh-tw](API-UO-GetInt-zh-tw) · [ja](API-UO-GetInt-ja) · [ko](API-UO-GetInt-ko)
+[ru](API-UO-GetInt)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -146,6 +146,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UseSkill) · [en](API-UO-UseSkill-en) · [uk](API-UO-UseSkill-uk) · [de](API-UO-UseSkill-de) · [fr](API-UO-UseSkill-fr) · [it](API-UO-UseSkill-it) · [es](API-UO-UseSkill-es) · [zh-tw](API-UO-UseSkill-zh-tw) · [ja](API-UO-UseSkill-ja) · [ko](API-UO-UseSkill-ko)
+[ru](API-UO-UseSkill)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -123,6 +123,6 @@ End Sub
 
 ---
 
-[ru](API-UO-HelpRequest) · [en](API-UO-HelpRequest-en) · [uk](API-UO-HelpRequest-uk) · [de](API-UO-HelpRequest-de) · [fr](API-UO-HelpRequest-fr) · [it](API-UO-HelpRequest-it) · [es](API-UO-HelpRequest-es) · [zh-tw](API-UO-HelpRequest-zh-tw) · [ja](API-UO-HelpRequest-ja) · [ko](API-UO-HelpRequest-ko)
+[ru](API-UO-HelpRequest)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

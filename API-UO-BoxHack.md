@@ -118,6 +118,6 @@ END SUB
 
 ---
 
-[ru](API-UO-BoxHack) · [en](API-UO-BoxHack-en) · [uk](API-UO-BoxHack-uk) · [de](API-UO-BoxHack-de) · [fr](API-UO-BoxHack-fr) · [it](API-UO-BoxHack-it) · [es](API-UO-BoxHack-es) · [zh-tw](API-UO-BoxHack-zh-tw) · [ja](API-UO-BoxHack-ja) · [ko](API-UO-BoxHack-ko)
+[ru](API-UO-BoxHack)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

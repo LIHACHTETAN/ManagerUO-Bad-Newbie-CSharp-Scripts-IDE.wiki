@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetEasyUO) · [en](API-UO-GetEasyUO-en) · [uk](API-UO-GetEasyUO-uk) · [de](API-UO-GetEasyUO-de) · [fr](API-UO-GetEasyUO-fr) · [it](API-UO-GetEasyUO-it) · [es](API-UO-GetEasyUO-es) · [zh-tw](API-UO-GetEasyUO-zh-tw) · [ja](API-UO-GetEasyUO-ja) · [ko](API-UO-GetEasyUO-ko)
+[ru](API-UO-GetEasyUO)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

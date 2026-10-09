@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-BasicMod) · [en](API-BasicMod-en) · [uk](API-BasicMod-uk) · [de](API-BasicMod-de) · [fr](API-BasicMod-fr) · [it](API-BasicMod-it) · [es](API-BasicMod-es) · [zh-tw](API-BasicMod-zh-tw) · [ja](API-BasicMod-ja) · [ko](API-BasicMod-ko)
+[ru](API-BasicMod)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -133,6 +133,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RemoveFromParty) · [en](API-UO-RemoveFromParty-en) · [uk](API-UO-RemoveFromParty-uk) · [de](API-UO-RemoveFromParty-de) · [fr](API-UO-RemoveFromParty-fr) · [it](API-UO-RemoveFromParty-it) · [es](API-UO-RemoveFromParty-es) · [zh-tw](API-UO-RemoveFromParty-zh-tw) · [ja](API-UO-RemoveFromParty-ja) · [ko](API-UO-RemoveFromParty-ko)
+[ru](API-UO-RemoveFromParty)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

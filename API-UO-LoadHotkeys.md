@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-LoadHotkeys) · [en](API-UO-LoadHotkeys-en) · [uk](API-UO-LoadHotkeys-uk) · [de](API-UO-LoadHotkeys-de) · [fr](API-UO-LoadHotkeys-fr) · [it](API-UO-LoadHotkeys-it) · [es](API-UO-LoadHotkeys-es) · [zh-tw](API-UO-LoadHotkeys-zh-tw) · [ja](API-UO-LoadHotkeys-ja) · [ko](API-UO-LoadHotkeys-ko)
+[ru](API-UO-LoadHotkeys)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

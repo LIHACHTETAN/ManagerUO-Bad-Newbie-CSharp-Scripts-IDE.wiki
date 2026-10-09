@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-CStr) · [en](API-CStr-en) · [uk](API-CStr-uk) · [de](API-CStr-de) · [fr](API-CStr-fr) · [it](API-CStr-it) · [es](API-CStr-es) · [zh-tw](API-CStr-zh-tw) · [ja](API-CStr-ja) · [ko](API-CStr-ko)
+[ru](API-CStr)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

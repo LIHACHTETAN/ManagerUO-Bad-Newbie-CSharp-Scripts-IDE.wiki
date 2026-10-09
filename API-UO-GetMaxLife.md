@@ -151,6 +151,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMaxLife) · [en](API-UO-GetMaxLife-en) · [uk](API-UO-GetMaxLife-uk) · [de](API-UO-GetMaxLife-de) · [fr](API-UO-GetMaxLife-fr) · [it](API-UO-GetMaxLife-it) · [es](API-UO-GetMaxLife-es) · [zh-tw](API-UO-GetMaxLife-zh-tw) · [ja](API-UO-GetMaxLife-ja) · [ko](API-UO-GetMaxLife-ko)
+[ru](API-UO-GetMaxLife)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

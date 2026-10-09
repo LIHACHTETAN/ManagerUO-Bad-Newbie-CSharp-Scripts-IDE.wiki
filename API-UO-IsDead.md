@@ -159,6 +159,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsDead) · [en](API-UO-IsDead-en) · [uk](API-UO-IsDead-uk) · [de](API-UO-IsDead-de) · [fr](API-UO-IsDead-fr) · [it](API-UO-IsDead-it) · [es](API-UO-IsDead-es) · [zh-tw](API-UO-IsDead-zh-tw) · [ja](API-UO-IsDead-ja) · [ko](API-UO-IsDead-ko)
+[ru](API-UO-IsDead)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

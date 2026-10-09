@@ -133,6 +133,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RequestStats) · [en](API-UO-RequestStats-en) · [uk](API-UO-RequestStats-uk) · [de](API-UO-RequestStats-de) · [fr](API-UO-RequestStats-fr) · [it](API-UO-RequestStats-it) · [es](API-UO-RequestStats-es) · [zh-tw](API-UO-RequestStats-zh-tw) · [ja](API-UO-RequestStats-ja) · [ko](API-UO-RequestStats-ko)
+[ru](API-UO-RequestStats)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

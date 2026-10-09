@@ -183,6 +183,6 @@ END SUB
 
 ---
 
-[ru](API-UO-InfoGumps) · [en](API-UO-InfoGumps-en) · [uk](API-UO-InfoGumps-uk) · [de](API-UO-InfoGumps-de) · [fr](API-UO-InfoGumps-fr) · [it](API-UO-InfoGumps-it) · [es](API-UO-InfoGumps-es) · [zh-tw](API-UO-InfoGumps-zh-tw) · [ja](API-UO-InfoGumps-ja) · [ko](API-UO-InfoGumps-ko)
+[ru](API-UO-InfoGumps)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

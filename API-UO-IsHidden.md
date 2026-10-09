@@ -159,6 +159,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsHidden) · [en](API-UO-IsHidden-en) · [uk](API-UO-IsHidden-uk) · [de](API-UO-IsHidden-de) · [fr](API-UO-IsHidden-fr) · [it](API-UO-IsHidden-it) · [es](API-UO-IsHidden-es) · [zh-tw](API-UO-IsHidden-zh-tw) · [ja](API-UO-IsHidden-ja) · [ko](API-UO-IsHidden-ko)
+[ru](API-UO-IsHidden)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

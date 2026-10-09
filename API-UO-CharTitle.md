@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CharTitle) · [en](API-UO-CharTitle-en) · [uk](API-UO-CharTitle-uk) · [de](API-UO-CharTitle-de) · [fr](API-UO-CharTitle-fr) · [it](API-UO-CharTitle-it) · [es](API-UO-CharTitle-es) · [zh-tw](API-UO-CharTitle-zh-tw) · [ja](API-UO-CharTitle-ja) · [ko](API-UO-CharTitle-ko)
+[ru](API-UO-CharTitle)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

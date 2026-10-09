@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ResistPoison) · [en](API-UO-ResistPoison-en) · [uk](API-UO-ResistPoison-uk) · [de](API-UO-ResistPoison-de) · [fr](API-UO-ResistPoison-fr) · [it](API-UO-ResistPoison-it) · [es](API-UO-ResistPoison-es) · [zh-tw](API-UO-ResistPoison-zh-tw) · [ja](API-UO-ResistPoison-ja) · [ko](API-UO-ResistPoison-ko)
+[ru](API-UO-ResistPoison)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

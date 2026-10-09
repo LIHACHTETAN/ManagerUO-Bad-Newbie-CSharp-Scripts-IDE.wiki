@@ -190,6 +190,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStaticTilesArrayEx) · [en](API-UO-GetStaticTilesArrayEx-en) · [uk](API-UO-GetStaticTilesArrayEx-uk) · [de](API-UO-GetStaticTilesArrayEx-de) · [fr](API-UO-GetStaticTilesArrayEx-fr) · [it](API-UO-GetStaticTilesArrayEx-it) · [es](API-UO-GetStaticTilesArrayEx-es) · [zh-tw](API-UO-GetStaticTilesArrayEx-zh-tw) · [ja](API-UO-GetStaticTilesArrayEx-ja) · [ko](API-UO-GetStaticTilesArrayEx-ko)
+[ru](API-UO-GetStaticTilesArrayEx)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

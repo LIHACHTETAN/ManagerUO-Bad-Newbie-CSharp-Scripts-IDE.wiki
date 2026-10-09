@@ -132,6 +132,6 @@ END SUB
 
 ---
 
-[ru](API-UO-EUO2Type) · [en](API-UO-EUO2Type-en) · [uk](API-UO-EUO2Type-uk) · [de](API-UO-EUO2Type-de) · [fr](API-UO-EUO2Type-fr) · [it](API-UO-EUO2Type-it) · [es](API-UO-EUO2Type-es) · [zh-tw](API-UO-EUO2Type-zh-tw) · [ja](API-UO-EUO2Type-ja) · [ko](API-UO-EUO2Type-ko)
+[ru](API-UO-EUO2Type)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

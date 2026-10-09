@@ -151,6 +151,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMobiles) · [en](API-UO-GetMobiles-en) · [uk](API-UO-GetMobiles-uk) · [de](API-UO-GetMobiles-de) · [fr](API-UO-GetMobiles-fr) · [it](API-UO-GetMobiles-it) · [es](API-UO-GetMobiles-es) · [zh-tw](API-UO-GetMobiles-zh-tw) · [ja](API-UO-GetMobiles-ja) · [ko](API-UO-GetMobiles-ko)
+[ru](API-UO-GetMobiles)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

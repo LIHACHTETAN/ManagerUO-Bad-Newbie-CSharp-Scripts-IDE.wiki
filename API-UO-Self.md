@@ -151,6 +151,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Self) · [en](API-UO-Self-en) · [uk](API-UO-Self-uk) · [de](API-UO-Self-de) · [fr](API-UO-Self-fr) · [it](API-UO-Self-it) · [es](API-UO-Self-es) · [zh-tw](API-UO-Self-zh-tw) · [ja](API-UO-Self-ja) · [ko](API-UO-Self-ko)
+[ru](API-UO-Self)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Journal) · [en](API-UO-Journal-en) · [uk](API-UO-Journal-uk) · [de](API-UO-Journal-de) · [fr](API-UO-Journal-fr) · [it](API-UO-Journal-it) · [es](API-UO-Journal-es) · [zh-tw](API-UO-Journal-zh-tw) · [ja](API-UO-Journal-ja) · [ko](API-UO-Journal-ko)
+[ru](API-UO-Journal)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

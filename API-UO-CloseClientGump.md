@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CloseClientGump) · [en](API-UO-CloseClientGump-en) · [uk](API-UO-CloseClientGump-uk) · [de](API-UO-CloseClientGump-de) · [fr](API-UO-CloseClientGump-fr) · [it](API-UO-CloseClientGump-it) · [es](API-UO-CloseClientGump-es) · [zh-tw](API-UO-CloseClientGump-zh-tw) · [ja](API-UO-CloseClientGump-ja) · [ko](API-UO-CloseClientGump-ko)
+[ru](API-UO-CloseClientGump)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

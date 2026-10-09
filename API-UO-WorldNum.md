@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-UO-WorldNum) · [en](API-UO-WorldNum-en) · [uk](API-UO-WorldNum-uk) · [de](API-UO-WorldNum-de) · [fr](API-UO-WorldNum-fr) · [it](API-UO-WorldNum-it) · [es](API-UO-WorldNum-es) · [zh-tw](API-UO-WorldNum-zh-tw) · [ja](API-UO-WorldNum-ja) · [ko](API-UO-WorldNum-ko)
+[ru](API-UO-WorldNum)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-GetWord) · [en](API-GetWord-en) · [uk](API-GetWord-uk) · [de](API-GetWord-de) · [fr](API-GetWord-fr) · [it](API-GetWord-it) · [es](API-GetWord-es) · [zh-tw](API-GetWord-zh-tw) · [ja](API-GetWord-ja) · [ko](API-GetWord-ko)
+[ru](API-GetWord)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

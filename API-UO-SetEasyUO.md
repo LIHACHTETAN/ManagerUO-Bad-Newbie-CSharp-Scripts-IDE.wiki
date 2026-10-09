@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetEasyUO) · [en](API-UO-SetEasyUO-en) · [uk](API-UO-SetEasyUO-uk) · [de](API-UO-SetEasyUO-de) · [fr](API-UO-SetEasyUO-fr) · [it](API-UO-SetEasyUO-it) · [es](API-UO-SetEasyUO-es) · [zh-tw](API-UO-SetEasyUO-zh-tw) · [ja](API-UO-SetEasyUO-ja) · [ko](API-UO-SetEasyUO-ko)
+[ru](API-UO-SetEasyUO)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

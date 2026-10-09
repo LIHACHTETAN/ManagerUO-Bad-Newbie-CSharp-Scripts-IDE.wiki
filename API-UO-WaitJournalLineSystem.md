@@ -1174,6 +1174,6 @@ END SUB
 
 ---
 
-[ru](API-UO-WaitJournalLineSystem) · [en](API-UO-WaitJournalLineSystem-en) · [uk](API-UO-WaitJournalLineSystem-uk) · [de](API-UO-WaitJournalLineSystem-de) · [fr](API-UO-WaitJournalLineSystem-fr) · [it](API-UO-WaitJournalLineSystem-it) · [es](API-UO-WaitJournalLineSystem-es) · [zh-tw](API-UO-WaitJournalLineSystem-zh-tw) · [ja](API-UO-WaitJournalLineSystem-ja) · [ko](API-UO-WaitJournalLineSystem-ko)
+[ru](API-UO-WaitJournalLineSystem)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

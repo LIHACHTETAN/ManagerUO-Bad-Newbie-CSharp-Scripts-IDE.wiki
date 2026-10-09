@@ -183,6 +183,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-WearItem) · [en](API-UO-WearItem-en) · [uk](API-UO-WearItem-uk) · [de](API-UO-WearItem-de) · [fr](API-UO-WearItem-fr) · [it](API-UO-WearItem-it) · [es](API-UO-WearItem-es) · [zh-tw](API-UO-WearItem-zh-tw) · [ja](API-UO-WearItem-ja) · [ko](API-UO-WearItem-ko)
+[ru](API-UO-WearItem)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

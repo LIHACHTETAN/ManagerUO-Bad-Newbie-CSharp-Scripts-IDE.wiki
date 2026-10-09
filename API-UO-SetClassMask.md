@@ -186,6 +186,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetClassMask) · [en](API-UO-SetClassMask-en) · [uk](API-UO-SetClassMask-uk) · [de](API-UO-SetClassMask-de) · [fr](API-UO-SetClassMask-fr) · [it](API-UO-SetClassMask-it) · [es](API-UO-SetClassMask-es) · [zh-tw](API-UO-SetClassMask-zh-tw) · [ja](API-UO-SetClassMask-ja) · [ko](API-UO-SetClassMask-ko)
+[ru](API-UO-SetClassMask)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

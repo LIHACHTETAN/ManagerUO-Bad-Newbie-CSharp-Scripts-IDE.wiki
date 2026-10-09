@@ -160,6 +160,6 @@ END SUB
 
 ---
 
-[ru](API-UO-StopAllScripts) · [en](API-UO-StopAllScripts-en) · [uk](API-UO-StopAllScripts-uk) · [de](API-UO-StopAllScripts-de) · [fr](API-UO-StopAllScripts-fr) · [it](API-UO-StopAllScripts-it) · [es](API-UO-StopAllScripts-es) · [zh-tw](API-UO-StopAllScripts-zh-tw) · [ja](API-UO-StopAllScripts-ja) · [ko](API-UO-StopAllScripts-ko)
+[ru](API-UO-StopAllScripts)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

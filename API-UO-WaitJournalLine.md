@@ -248,6 +248,6 @@ END SUB
 
 ---
 
-[ru](API-UO-WaitJournalLine) · [en](API-UO-WaitJournalLine-en) · [uk](API-UO-WaitJournalLine-uk) · [de](API-UO-WaitJournalLine-de) · [fr](API-UO-WaitJournalLine-fr) · [it](API-UO-WaitJournalLine-it) · [es](API-UO-WaitJournalLine-es) · [zh-tw](API-UO-WaitJournalLine-zh-tw) · [ja](API-UO-WaitJournalLine-ja) · [ko](API-UO-WaitJournalLine-ko)
+[ru](API-UO-WaitJournalLine)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

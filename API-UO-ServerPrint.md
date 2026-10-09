@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ServerPrint) · [en](API-UO-ServerPrint-en) · [uk](API-UO-ServerPrint-uk) · [de](API-UO-ServerPrint-de) · [fr](API-UO-ServerPrint-fr) · [it](API-UO-ServerPrint-it) · [es](API-UO-ServerPrint-es) · [zh-tw](API-UO-ServerPrint-zh-tw) · [ja](API-UO-ServerPrint-ja) · [ko](API-UO-ServerPrint-ko)
+[ru](API-UO-ServerPrint)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

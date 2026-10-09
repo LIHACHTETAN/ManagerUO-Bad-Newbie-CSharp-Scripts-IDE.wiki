@@ -124,6 +124,6 @@ End Sub
 
 ---
 
-[ru](API-UO-ScanInt) · [en](API-UO-ScanInt-en) · [uk](API-UO-ScanInt-uk) · [de](API-UO-ScanInt-de) · [fr](API-UO-ScanInt-fr) · [it](API-UO-ScanInt-it) · [es](API-UO-ScanInt-es) · [zh-tw](API-UO-ScanInt-zh-tw) · [ja](API-UO-ScanInt-ja) · [ko](API-UO-ScanInt-ko)
+[ru](API-UO-ScanInt)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

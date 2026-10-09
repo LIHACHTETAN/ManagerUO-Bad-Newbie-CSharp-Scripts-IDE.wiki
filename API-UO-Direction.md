@@ -154,6 +154,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Direction) · [en](API-UO-Direction-en) · [uk](API-UO-Direction-uk) · [de](API-UO-Direction-de) · [fr](API-UO-Direction-fr) · [it](API-UO-Direction-it) · [es](API-UO-Direction-es) · [zh-tw](API-UO-Direction-zh-tw) · [ja](API-UO-Direction-ja) · [ko](API-UO-Direction-ko)
+[ru](API-UO-Direction)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

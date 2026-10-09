@@ -140,6 +140,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddIgnoreList) · [en](API-UO-AddIgnoreList-en) · [uk](API-UO-AddIgnoreList-uk) · [de](API-UO-AddIgnoreList-de) · [fr](API-UO-AddIgnoreList-fr) · [it](API-UO-AddIgnoreList-it) · [es](API-UO-AddIgnoreList-es) · [zh-tw](API-UO-AddIgnoreList-zh-tw) · [ja](API-UO-AddIgnoreList-ja) · [ko](API-UO-AddIgnoreList-ko)
+[ru](API-UO-AddIgnoreList)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

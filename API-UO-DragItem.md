@@ -170,6 +170,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DragItem) · [en](API-UO-DragItem-en) · [uk](API-UO-DragItem-uk) · [de](API-UO-DragItem-de) · [fr](API-UO-DragItem-fr) · [it](API-UO-DragItem-it) · [es](API-UO-DragItem-es) · [zh-tw](API-UO-DragItem-zh-tw) · [ja](API-UO-DragItem-ja) · [ko](API-UO-DragItem-ko)
+[ru](API-UO-DragItem)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

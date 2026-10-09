@@ -104,6 +104,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClearClassMask) · [en](API-UO-ClearClassMask-en) · [uk](API-UO-ClearClassMask-uk) · [de](API-UO-ClearClassMask-de) · [fr](API-UO-ClearClassMask-fr) · [it](API-UO-ClearClassMask-it) · [es](API-UO-ClearClassMask-es) · [zh-tw](API-UO-ClearClassMask-zh-tw) · [ja](API-UO-ClearClassMask-ja) · [ko](API-UO-ClearClassMask-ko)
+[ru](API-UO-ClearClassMask)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -262,6 +262,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetGumpInfo) · [en](API-UO-GetGumpInfo-en) · [uk](API-UO-GetGumpInfo-uk) · [de](API-UO-GetGumpInfo-de) · [fr](API-UO-GetGumpInfo-fr) · [it](API-UO-GetGumpInfo-it) · [es](API-UO-GetGumpInfo-es) · [zh-tw](API-UO-GetGumpInfo-zh-tw) · [ja](API-UO-GetGumpInfo-ja) · [ko](API-UO-GetGumpInfo-ko)
+[ru](API-UO-GetGumpInfo)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

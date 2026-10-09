@@ -130,6 +130,6 @@ END SUB
 
 ---
 
-[ru](API-RGB) · [en](API-RGB-en) · [uk](API-RGB-uk) · [de](API-RGB-de) · [fr](API-RGB-fr) · [it](API-RGB-it) · [es](API-RGB-es) · [zh-tw](API-RGB-zh-tw) · [ja](API-RGB-ja) · [ko](API-RGB-ko)
+[ru](API-RGB)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

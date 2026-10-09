@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-Trim) · [en](API-Trim-en) · [uk](API-Trim-uk) · [de](API-Trim-de) · [fr](API-Trim-fr) · [it](API-Trim-it) · [es](API-Trim-es) · [zh-tw](API-Trim-zh-tw) · [ja](API-Trim-ja) · [ko](API-Trim-ko)
+[ru](API-Trim)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

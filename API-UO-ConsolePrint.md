@@ -152,6 +152,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ConsolePrint) · [en](API-UO-ConsolePrint-en) · [uk](API-UO-ConsolePrint-uk) · [de](API-UO-ConsolePrint-de) · [fr](API-UO-ConsolePrint-fr) · [it](API-UO-ConsolePrint-it) · [es](API-UO-ConsolePrint-es) · [zh-tw](API-UO-ConsolePrint-zh-tw) · [ja](API-UO-ConsolePrint-ja) · [ko](API-UO-ConsolePrint-ko)
+[ru](API-UO-ConsolePrint)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

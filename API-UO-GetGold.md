@@ -174,6 +174,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetGold) · [en](API-UO-GetGold-en) · [uk](API-UO-GetGold-uk) · [de](API-UO-GetGold-de) · [fr](API-UO-GetGold-fr) · [it](API-UO-GetGold-it) · [es](API-UO-GetGold-es) · [zh-tw](API-UO-GetGold-zh-tw) · [ja](API-UO-GetGold-ja) · [ko](API-UO-GetGold-ko)
+[ru](API-UO-GetGold)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

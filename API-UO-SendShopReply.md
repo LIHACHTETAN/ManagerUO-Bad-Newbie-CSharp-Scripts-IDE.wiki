@@ -189,6 +189,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SendShopReply) · [en](API-UO-SendShopReply-en) · [uk](API-UO-SendShopReply-uk) · [de](API-UO-SendShopReply-de) · [fr](API-UO-SendShopReply-fr) · [it](API-UO-SendShopReply-it) · [es](API-UO-SendShopReply-es) · [zh-tw](API-UO-SendShopReply-zh-tw) · [ja](API-UO-SendShopReply-ja) · [ko](API-UO-SendShopReply-ko)
+[ru](API-UO-SendShopReply)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

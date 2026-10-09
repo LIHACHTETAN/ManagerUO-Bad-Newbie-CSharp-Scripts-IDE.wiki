@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-Round) · [en](API-Round-en) · [uk](API-Round-uk) · [de](API-Round-de) · [fr](API-Round-fr) · [it](API-Round-it) · [es](API-Round-es) · [zh-tw](API-Round-zh-tw) · [ja](API-Round-ja) · [ko](API-Round-ko)
+[ru](API-Round)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -169,6 +169,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStaticArt) · [en](API-UO-GetStaticArt-en) · [uk](API-UO-GetStaticArt-uk) · [de](API-UO-GetStaticArt-de) · [fr](API-UO-GetStaticArt-fr) · [it](API-UO-GetStaticArt-it) · [es](API-UO-GetStaticArt-es) · [zh-tw](API-UO-GetStaticArt-zh-tw) · [ja](API-UO-GetStaticArt-ja) · [ko](API-UO-GetStaticArt-ko)
+[ru](API-UO-GetStaticArt)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

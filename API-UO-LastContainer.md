@@ -127,6 +127,6 @@ End Sub
 
 ---
 
-[ru](API-UO-LastContainer) · [en](API-UO-LastContainer-en) · [uk](API-UO-LastContainer-uk) · [de](API-UO-LastContainer-de) · [fr](API-UO-LastContainer-fr) · [it](API-UO-LastContainer-it) · [es](API-UO-LastContainer-es) · [zh-tw](API-UO-LastContainer-zh-tw) · [ja](API-UO-LastContainer-ja) · [ko](API-UO-LastContainer-ko)
+[ru](API-UO-LastContainer)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

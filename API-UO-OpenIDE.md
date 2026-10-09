@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-OpenIDE) · [en](API-UO-OpenIDE-en) · [uk](API-UO-OpenIDE-uk) · [de](API-UO-OpenIDE-de) · [fr](API-UO-OpenIDE-fr) · [it](API-UO-OpenIDE-it) · [es](API-UO-OpenIDE-es) · [zh-tw](API-UO-OpenIDE-zh-tw) · [ja](API-UO-OpenIDE-ja) · [ko](API-UO-OpenIDE-ko)
+[ru](API-UO-OpenIDE)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

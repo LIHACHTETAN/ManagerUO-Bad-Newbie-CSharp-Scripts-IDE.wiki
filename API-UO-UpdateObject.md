@@ -134,6 +134,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UpdateObject) · [en](API-UO-UpdateObject-en) · [uk](API-UO-UpdateObject-uk) · [de](API-UO-UpdateObject-de) · [fr](API-UO-UpdateObject-fr) · [it](API-UO-UpdateObject-it) · [es](API-UO-UpdateObject-es) · [zh-tw](API-UO-UpdateObject-zh-tw) · [ja](API-UO-UpdateObject-ja) · [ko](API-UO-UpdateObject-ko)
+[ru](API-UO-UpdateObject)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

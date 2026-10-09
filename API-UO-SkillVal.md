@@ -159,6 +159,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SkillVal) · [en](API-UO-SkillVal-en) · [uk](API-UO-SkillVal-uk) · [de](API-UO-SkillVal-de) · [fr](API-UO-SkillVal-fr) · [it](API-UO-SkillVal-it) · [es](API-UO-SkillVal-es) · [zh-tw](API-UO-SkillVal-zh-tw) · [ja](API-UO-SkillVal-ja) · [ko](API-UO-SkillVal-ko)
+[ru](API-UO-SkillVal)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -147,6 +147,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Targeting) · [en](API-UO-Targeting-en) · [uk](API-UO-Targeting-uk) · [de](API-UO-Targeting-de) · [fr](API-UO-Targeting-fr) · [it](API-UO-Targeting-it) · [es](API-UO-Targeting-es) · [zh-tw](API-UO-Targeting-zh-tw) · [ja](API-UO-Targeting-ja) · [ko](API-UO-Targeting-ko)
+[ru](API-UO-Targeting)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FireResist) · [en](API-UO-FireResist-en) · [uk](API-UO-FireResist-uk) · [de](API-UO-FireResist-de) · [fr](API-UO-FireResist-fr) · [it](API-UO-FireResist-it) · [es](API-UO-FireResist-es) · [zh-tw](API-UO-FireResist-zh-tw) · [ja](API-UO-FireResist-ja) · [ko](API-UO-FireResist-ko)
+[ru](API-UO-FireResist)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

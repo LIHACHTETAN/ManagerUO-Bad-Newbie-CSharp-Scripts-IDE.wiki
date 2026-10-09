@@ -376,6 +376,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MoveXY) · [en](API-UO-MoveXY-en) · [uk](API-UO-MoveXY-uk) · [de](API-UO-MoveXY-de) · [fr](API-UO-MoveXY-fr) · [it](API-UO-MoveXY-it) · [es](API-UO-MoveXY-es) · [zh-tw](API-UO-MoveXY-zh-tw) · [ja](API-UO-MoveXY-ja) · [ko](API-UO-MoveXY-ko)
+[ru](API-UO-MoveXY)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

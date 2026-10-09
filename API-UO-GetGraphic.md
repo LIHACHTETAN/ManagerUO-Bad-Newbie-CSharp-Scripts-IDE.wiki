@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetGraphic) · [en](API-UO-GetGraphic-en) · [uk](API-UO-GetGraphic-uk) · [de](API-UO-GetGraphic-de) · [fr](API-UO-GetGraphic-fr) · [it](API-UO-GetGraphic-it) · [es](API-UO-GetGraphic-es) · [zh-tw](API-UO-GetGraphic-zh-tw) · [ja](API-UO-GetGraphic-ja) · [ko](API-UO-GetGraphic-ko)
+[ru](API-UO-GetGraphic)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

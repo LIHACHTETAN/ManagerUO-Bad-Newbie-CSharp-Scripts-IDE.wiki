@@ -164,6 +164,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Mount) · [en](API-UO-Mount-en) · [uk](API-UO-Mount-uk) · [de](API-UO-Mount-de) · [fr](API-UO-Mount-fr) · [it](API-UO-Mount-it) · [es](API-UO-Mount-es) · [zh-tw](API-UO-Mount-zh-tw) · [ja](API-UO-Mount-ja) · [ko](API-UO-Mount-ko)
+[ru](API-UO-Mount)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

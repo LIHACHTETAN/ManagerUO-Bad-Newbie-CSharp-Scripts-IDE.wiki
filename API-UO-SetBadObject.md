@@ -258,6 +258,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetBadObject) · [en](API-UO-SetBadObject-en) · [uk](API-UO-SetBadObject-uk) · [de](API-UO-SetBadObject-de) · [fr](API-UO-SetBadObject-fr) · [it](API-UO-SetBadObject-it) · [es](API-UO-SetBadObject-es) · [zh-tw](API-UO-SetBadObject-zh-tw) · [ja](API-UO-SetBadObject-ja) · [ko](API-UO-SetBadObject-ko)
+[ru](API-UO-SetBadObject)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

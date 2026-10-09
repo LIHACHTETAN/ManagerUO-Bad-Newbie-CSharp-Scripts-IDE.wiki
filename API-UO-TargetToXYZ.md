@@ -159,6 +159,6 @@ END SUB
 
 ---
 
-[ru](API-UO-TargetToXYZ) · [en](API-UO-TargetToXYZ-en) · [uk](API-UO-TargetToXYZ-uk) · [de](API-UO-TargetToXYZ-de) · [fr](API-UO-TargetToXYZ-fr) · [it](API-UO-TargetToXYZ-it) · [es](API-UO-TargetToXYZ-es) · [zh-tw](API-UO-TargetToXYZ-zh-tw) · [ja](API-UO-TargetToXYZ-ja) · [ko](API-UO-TargetToXYZ-ko)
+[ru](API-UO-TargetToXYZ)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

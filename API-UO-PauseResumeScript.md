@@ -197,6 +197,6 @@ End Function
 
 ---
 
-[ru](API-UO-PauseResumeScript) · [en](API-UO-PauseResumeScript-en) · [uk](API-UO-PauseResumeScript-uk) · [de](API-UO-PauseResumeScript-de) · [fr](API-UO-PauseResumeScript-fr) · [it](API-UO-PauseResumeScript-it) · [es](API-UO-PauseResumeScript-es) · [zh-tw](API-UO-PauseResumeScript-zh-tw) · [ja](API-UO-PauseResumeScript-ja) · [ko](API-UO-PauseResumeScript-ko)
+[ru](API-UO-PauseResumeScript)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

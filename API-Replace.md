@@ -129,6 +129,6 @@ END SUB
 
 ---
 
-[ru](API-Replace) · [en](API-Replace-en) · [uk](API-Replace-uk) · [de](API-Replace-de) · [fr](API-Replace-fr) · [it](API-Replace-it) · [es](API-Replace-es) · [zh-tw](API-Replace-zh-tw) · [ja](API-Replace-ja) · [ko](API-Replace-ko)
+[ru](API-Replace)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

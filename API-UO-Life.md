@@ -147,6 +147,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Life) · [en](API-UO-Life-en) · [uk](API-UO-Life-uk) · [de](API-UO-Life-de) · [fr](API-UO-Life-fr) · [it](API-UO-Life-it) · [es](API-UO-Life-es) · [zh-tw](API-UO-Life-zh-tw) · [ja](API-UO-Life-ja) · [ko](API-UO-Life-ko)
+[ru](API-UO-Life)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

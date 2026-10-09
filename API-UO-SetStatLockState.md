@@ -156,6 +156,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetStatLockState) · [en](API-UO-SetStatLockState-en) · [uk](API-UO-SetStatLockState-uk) · [de](API-UO-SetStatLockState-de) · [fr](API-UO-SetStatLockState-fr) · [it](API-UO-SetStatLockState-it) · [es](API-UO-SetStatLockState-es) · [zh-tw](API-UO-SetStatLockState-zh-tw) · [ja](API-UO-SetStatLockState-ja) · [ko](API-UO-SetStatLockState-ko)
+[ru](API-UO-SetStatLockState)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

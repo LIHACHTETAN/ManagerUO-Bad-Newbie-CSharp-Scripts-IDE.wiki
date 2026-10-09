@@ -197,6 +197,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetX) · [en](API-UO-GetX-en) · [uk](API-UO-GetX-uk) · [de](API-UO-GetX-de) · [fr](API-UO-GetX-fr) · [it](API-UO-GetX-it) · [es](API-UO-GetX-es) · [zh-tw](API-UO-GetX-zh-tw) · [ja](API-UO-GetX-ja) · [ko](API-UO-GetX-ko)
+[ru](API-UO-GetX)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

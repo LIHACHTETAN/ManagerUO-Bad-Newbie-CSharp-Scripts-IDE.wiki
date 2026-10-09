@@ -119,6 +119,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UnsetDress) · [en](API-UO-UnsetDress-en) · [uk](API-UO-UnsetDress-uk) · [de](API-UO-UnsetDress-de) · [fr](API-UO-UnsetDress-fr) · [it](API-UO-UnsetDress-it) · [es](API-UO-UnsetDress-es) · [zh-tw](API-UO-UnsetDress-zh-tw) · [ja](API-UO-UnsetDress-ja) · [ko](API-UO-UnsetDress-ko)
+[ru](API-UO-UnsetDress)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

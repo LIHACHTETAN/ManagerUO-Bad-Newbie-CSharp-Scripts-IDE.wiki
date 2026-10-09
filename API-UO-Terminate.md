@@ -210,6 +210,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Terminate) · [en](API-UO-Terminate-en) · [uk](API-UO-Terminate-uk) · [de](API-UO-Terminate-de) · [fr](API-UO-Terminate-fr) · [it](API-UO-Terminate-it) · [es](API-UO-Terminate-es) · [zh-tw](API-UO-Terminate-zh-tw) · [ja](API-UO-Terminate-ja) · [ko](API-UO-Terminate-ko)
+[ru](API-UO-Terminate)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

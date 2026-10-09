@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CancelMenu) · [en](API-UO-CancelMenu-en) · [uk](API-UO-CancelMenu-uk) · [de](API-UO-CancelMenu-de) · [fr](API-UO-CancelMenu-fr) · [it](API-UO-CancelMenu-it) · [es](API-UO-CancelMenu-es) · [zh-tw](API-UO-CancelMenu-zh-tw) · [ja](API-UO-CancelMenu-ja) · [ko](API-UO-CancelMenu-ko)
+[ru](API-UO-CancelMenu)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

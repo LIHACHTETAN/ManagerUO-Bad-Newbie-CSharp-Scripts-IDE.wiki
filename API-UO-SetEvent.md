@@ -193,6 +193,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetEvent) · [en](API-UO-SetEvent-en) · [uk](API-UO-SetEvent-uk) · [de](API-UO-SetEvent-de) · [fr](API-UO-SetEvent-fr) · [it](API-UO-SetEvent-it) · [es](API-UO-SetEvent-es) · [zh-tw](API-UO-SetEvent-zh-tw) · [ja](API-UO-SetEvent-ja) · [ko](API-UO-SetEvent-ko)
+[ru](API-UO-SetEvent)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -191,6 +191,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LastTarget) · [en](API-UO-LastTarget-en) · [uk](API-UO-LastTarget-uk) · [de](API-UO-LastTarget-de) · [fr](API-UO-LastTarget-fr) · [it](API-UO-LastTarget-it) · [es](API-UO-LastTarget-es) · [zh-tw](API-UO-LastTarget-zh-tw) · [ja](API-UO-LastTarget-ja) · [ko](API-UO-LastTarget-ko)
+[ru](API-UO-LastTarget)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

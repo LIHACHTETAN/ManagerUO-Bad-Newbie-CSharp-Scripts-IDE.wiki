@@ -164,6 +164,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CancelGump) · [en](API-UO-CancelGump-en) · [uk](API-UO-CancelGump-uk) · [de](API-UO-CancelGump-de) · [fr](API-UO-CancelGump-fr) · [it](API-UO-CancelGump-it) · [es](API-UO-CancelGump-es) · [zh-tw](API-UO-CancelGump-zh-tw) · [ja](API-UO-CancelGump-ja) · [ko](API-UO-CancelGump-ko)
+[ru](API-UO-CancelGump)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

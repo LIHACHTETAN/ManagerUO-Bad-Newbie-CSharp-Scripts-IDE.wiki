@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-Log) · [en](API-Log-en) · [uk](API-Log-uk) · [de](API-Log-de) · [fr](API-Log-fr) · [it](API-Log-it) · [es](API-Log-es) · [zh-tw](API-Log-zh-tw) · [ja](API-Log-ja) · [ko](API-Log-ko)
+[ru](API-Log)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

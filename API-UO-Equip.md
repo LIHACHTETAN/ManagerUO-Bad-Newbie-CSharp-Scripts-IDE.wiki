@@ -206,6 +206,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Equip) · [en](API-UO-Equip-en) · [uk](API-UO-Equip-uk) · [de](API-UO-Equip-de) · [fr](API-UO-Equip-fr) · [it](API-UO-Equip-it) · [es](API-UO-Equip-es) · [zh-tw](API-UO-Equip-zh-tw) · [ja](API-UO-Equip-ja) · [ko](API-UO-Equip-ko)
+[ru](API-UO-Equip)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

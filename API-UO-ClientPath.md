@@ -143,6 +143,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ClientPath) · [en](API-UO-ClientPath-en) · [uk](API-UO-ClientPath-uk) · [de](API-UO-ClientPath-de) · [fr](API-UO-ClientPath-fr) · [it](API-UO-ClientPath-it) · [es](API-UO-ClientPath-es) · [zh-tw](API-UO-ClientPath-zh-tw) · [ja](API-UO-ClientPath-ja) · [ko](API-UO-ClientPath-ko)
+[ru](API-UO-ClientPath)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

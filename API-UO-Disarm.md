@@ -198,6 +198,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Disarm) · [en](API-UO-Disarm-en) · [uk](API-UO-Disarm-uk) · [de](API-UO-Disarm-de) · [fr](API-UO-Disarm-fr) · [it](API-UO-Disarm-it) · [es](API-UO-Disarm-es) · [zh-tw](API-UO-Disarm-zh-tw) · [ja](API-UO-Disarm-ja) · [ko](API-UO-Disarm-ko)
+[ru](API-UO-Disarm)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

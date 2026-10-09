@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ConColor) · [en](API-UO-ConColor-en) · [uk](API-UO-ConColor-uk) · [de](API-UO-ConColor-de) · [fr](API-UO-ConColor-fr) · [it](API-UO-ConColor-it) · [es](API-UO-ConColor-es) · [zh-tw](API-UO-ConColor-zh-tw) · [ja](API-UO-ConColor-ja) · [ko](API-UO-ConColor-ko)
+[ru](API-UO-ConColor)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

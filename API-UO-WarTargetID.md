@@ -119,6 +119,6 @@ End Sub
 
 ---
 
-[ru](API-UO-WarTargetID) · [en](API-UO-WarTargetID-en) · [uk](API-UO-WarTargetID-uk) · [de](API-UO-WarTargetID-de) · [fr](API-UO-WarTargetID-fr) · [it](API-UO-WarTargetID-it) · [es](API-UO-WarTargetID-es) · [zh-tw](API-UO-WarTargetID-zh-tw) · [ja](API-UO-WarTargetID-ja) · [ko](API-UO-WarTargetID-ko)
+[ru](API-UO-WarTargetID)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

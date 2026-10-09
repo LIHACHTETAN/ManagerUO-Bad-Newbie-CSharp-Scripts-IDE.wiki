@@ -153,6 +153,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetTitle) · [en](API-UO-GetTitle-en) · [uk](API-UO-GetTitle-uk) · [de](API-UO-GetTitle-de) · [fr](API-UO-GetTitle-fr) · [it](API-UO-GetTitle-it) · [es](API-UO-GetTitle-es) · [zh-tw](API-UO-GetTitle-zh-tw) · [ja](API-UO-GetTitle-ja) · [ko](API-UO-GetTitle-ko)
+[ru](API-UO-GetTitle)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

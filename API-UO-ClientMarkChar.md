@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClientMarkChar) · [en](API-UO-ClientMarkChar-en) · [uk](API-UO-ClientMarkChar-uk) · [de](API-UO-ClientMarkChar-de) · [fr](API-UO-ClientMarkChar-fr) · [it](API-UO-ClientMarkChar-it) · [es](API-UO-ClientMarkChar-es) · [zh-tw](API-UO-ClientMarkChar-zh-tw) · [ja](API-UO-ClientMarkChar-ja) · [ko](API-UO-ClientMarkChar-ko)
+[ru](API-UO-ClientMarkChar)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

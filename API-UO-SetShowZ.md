@@ -115,6 +115,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetShowZ) · [en](API-UO-SetShowZ-en) · [uk](API-UO-SetShowZ-uk) · [de](API-UO-SetShowZ-de) · [fr](API-UO-SetShowZ-fr) · [it](API-UO-SetShowZ-it) · [es](API-UO-SetShowZ-es) · [zh-tw](API-UO-SetShowZ-zh-tw) · [ja](API-UO-SetShowZ-ja) · [ko](API-UO-SetShowZ-ko)
+[ru](API-UO-SetShowZ)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

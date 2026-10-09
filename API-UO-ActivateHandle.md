@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ActivateHandle) · [en](API-UO-ActivateHandle-en) · [uk](API-UO-ActivateHandle-uk) · [de](API-UO-ActivateHandle-de) · [fr](API-UO-ActivateHandle-fr) · [it](API-UO-ActivateHandle-it) · [es](API-UO-ActivateHandle-es) · [zh-tw](API-UO-ActivateHandle-zh-tw) · [ja](API-UO-ActivateHandle-ja) · [ko](API-UO-ActivateHandle-ko)
+[ru](API-UO-ActivateHandle)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

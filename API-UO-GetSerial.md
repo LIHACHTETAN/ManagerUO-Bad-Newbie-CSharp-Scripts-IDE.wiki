@@ -140,6 +140,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetSerial) · [en](API-UO-GetSerial-en) · [uk](API-UO-GetSerial-uk) · [de](API-UO-GetSerial-de) · [fr](API-UO-GetSerial-fr) · [it](API-UO-GetSerial-it) · [es](API-UO-GetSerial-es) · [zh-tw](API-UO-GetSerial-zh-tw) · [ja](API-UO-GetSerial-ja) · [ko](API-UO-GetSerial-ko)
+[ru](API-UO-GetSerial)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -207,6 +207,6 @@ END SUB
 
 ---
 
-[ru](API-contains) · [en](API-contains-en) · [uk](API-contains-uk) · [de](API-contains-de) · [fr](API-contains-fr) · [it](API-contains-it) · [es](API-contains-es) · [zh-tw](API-contains-zh-tw) · [ja](API-contains-ja) · [ko](API-contains-ko)
+[ru](API-contains)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

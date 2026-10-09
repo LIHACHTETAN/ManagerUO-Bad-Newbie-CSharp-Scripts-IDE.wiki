@@ -366,6 +366,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetWorldNum) · [en](API-UO-GetWorldNum-en) · [uk](API-UO-GetWorldNum-uk) · [de](API-UO-GetWorldNum-de) · [fr](API-UO-GetWorldNum-fr) · [it](API-UO-GetWorldNum-it) · [es](API-UO-GetWorldNum-es) · [zh-tw](API-UO-GetWorldNum-zh-tw) · [ja](API-UO-GetWorldNum-ja) · [ko](API-UO-GetWorldNum-ko)
+[ru](API-UO-GetWorldNum)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

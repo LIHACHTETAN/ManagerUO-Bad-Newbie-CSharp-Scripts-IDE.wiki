@@ -143,6 +143,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CharName) · [en](API-UO-CharName-en) · [uk](API-UO-CharName-uk) · [de](API-UO-CharName-de) · [fr](API-UO-CharName-fr) · [it](API-UO-CharName-it) · [es](API-UO-CharName-es) · [zh-tw](API-UO-CharName-zh-tw) · [ja](API-UO-CharName-ja) · [ko](API-UO-CharName-ko)
+[ru](API-UO-CharName)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

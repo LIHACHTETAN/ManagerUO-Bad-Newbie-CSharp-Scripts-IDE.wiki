@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-EnergyResist) · [en](API-UO-EnergyResist-en) · [uk](API-UO-EnergyResist-uk) · [de](API-UO-EnergyResist-de) · [fr](API-UO-EnergyResist-fr) · [it](API-UO-EnergyResist-it) · [es](API-UO-EnergyResist-es) · [zh-tw](API-UO-EnergyResist-zh-tw) · [ja](API-UO-EnergyResist-ja) · [ko](API-UO-EnergyResist-ko)
+[ru](API-UO-EnergyResist)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

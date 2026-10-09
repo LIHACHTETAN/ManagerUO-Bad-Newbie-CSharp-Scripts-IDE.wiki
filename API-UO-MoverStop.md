@@ -147,6 +147,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MoverStop) · [en](API-UO-MoverStop-en) · [uk](API-UO-MoverStop-uk) · [de](API-UO-MoverStop-de) · [fr](API-UO-MoverStop-fr) · [it](API-UO-MoverStop-it) · [es](API-UO-MoverStop-es) · [zh-tw](API-UO-MoverStop-zh-tw) · [ja](API-UO-MoverStop-ja) · [ko](API-UO-MoverStop-ko)
+[ru](API-UO-MoverStop)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

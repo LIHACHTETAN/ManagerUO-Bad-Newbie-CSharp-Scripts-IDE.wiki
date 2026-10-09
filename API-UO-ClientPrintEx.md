@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClientPrintEx) · [en](API-UO-ClientPrintEx-en) · [uk](API-UO-ClientPrintEx-uk) · [de](API-UO-ClientPrintEx-de) · [fr](API-UO-ClientPrintEx-fr) · [it](API-UO-ClientPrintEx-it) · [es](API-UO-ClientPrintEx-es) · [zh-tw](API-UO-ClientPrintEx-zh-tw) · [ja](API-UO-ClientPrintEx-ja) · [ko](API-UO-ClientPrintEx-ko)
+[ru](API-UO-ClientPrintEx)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

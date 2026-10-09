@@ -189,6 +189,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetResist) · [en](API-UO-GetResist-en) · [uk](API-UO-GetResist-uk) · [de](API-UO-GetResist-de) · [fr](API-UO-GetResist-fr) · [it](API-UO-GetResist-it) · [es](API-UO-GetResist-es) · [zh-tw](API-UO-GetResist-zh-tw) · [ja](API-UO-GetResist-ja) · [ko](API-UO-GetResist-ko)
+[ru](API-UO-GetResist)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

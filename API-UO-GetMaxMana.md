@@ -158,6 +158,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMaxMana) · [en](API-UO-GetMaxMana-en) · [uk](API-UO-GetMaxMana-uk) · [de](API-UO-GetMaxMana-de) · [fr](API-UO-GetMaxMana-fr) · [it](API-UO-GetMaxMana-it) · [es](API-UO-GetMaxMana-es) · [zh-tw](API-UO-GetMaxMana-zh-tw) · [ja](API-UO-GetMaxMana-ja) · [ko](API-UO-GetMaxMana-ko)
+[ru](API-UO-GetMaxMana)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

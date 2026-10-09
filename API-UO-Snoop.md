@@ -126,6 +126,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Snoop) · [en](API-UO-Snoop-en) · [uk](API-UO-Snoop-uk) · [de](API-UO-Snoop-de) · [fr](API-UO-Snoop-fr) · [it](API-UO-Snoop-it) · [es](API-UO-Snoop-es) · [zh-tw](API-UO-Snoop-zh-tw) · [ja](API-UO-Snoop-ja) · [ko](API-UO-Snoop-ko)
+[ru](API-UO-Snoop)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

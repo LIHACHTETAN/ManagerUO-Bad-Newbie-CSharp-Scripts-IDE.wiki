@@ -112,6 +112,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Version) · [en](API-UO-Version-en) · [uk](API-UO-Version-uk) · [de](API-UO-Version-de) · [fr](API-UO-Version-fr) · [it](API-UO-Version-it) · [es](API-UO-Version-es) · [zh-tw](API-UO-Version-zh-tw) · [ja](API-UO-Version-ja) · [ko](API-UO-Version-ko)
+[ru](API-UO-Version)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

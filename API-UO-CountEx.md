@@ -283,6 +283,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CountEx) · [en](API-UO-CountEx-en) · [uk](API-UO-CountEx-uk) · [de](API-UO-CountEx-de) · [fr](API-UO-CountEx-fr) · [it](API-UO-CountEx-it) · [es](API-UO-CountEx-es) · [zh-tw](API-UO-CountEx-zh-tw) · [ja](API-UO-CountEx-ja) · [ko](API-UO-CountEx-ko)
+[ru](API-UO-CountEx)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

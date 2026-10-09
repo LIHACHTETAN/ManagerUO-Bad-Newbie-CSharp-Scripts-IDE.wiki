@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-UO-BookSetText) · [en](API-UO-BookSetText-en) · [uk](API-UO-BookSetText-uk) · [de](API-UO-BookSetText-de) · [fr](API-UO-BookSetText-fr) · [it](API-UO-BookSetText-it) · [es](API-UO-BookSetText-es) · [zh-tw](API-UO-BookSetText-zh-tw) · [ja](API-UO-BookSetText-ja) · [ko](API-UO-BookSetText-ko)
+[ru](API-UO-BookSetText)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

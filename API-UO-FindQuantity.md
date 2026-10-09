@@ -158,6 +158,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FindQuantity) · [en](API-UO-FindQuantity-en) · [uk](API-UO-FindQuantity-uk) · [de](API-UO-FindQuantity-de) · [fr](API-UO-FindQuantity-fr) · [it](API-UO-FindQuantity-it) · [es](API-UO-FindQuantity-es) · [zh-tw](API-UO-FindQuantity-zh-tw) · [ja](API-UO-FindQuantity-ja) · [ko](API-UO-FindQuantity-ko)
+[ru](API-UO-FindQuantity)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

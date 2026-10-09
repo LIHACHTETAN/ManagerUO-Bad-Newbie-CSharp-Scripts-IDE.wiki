@@ -158,6 +158,6 @@ END FUNCTION
 
 ---
 
-[ru](API-Now) · [en](API-Now-en) · [uk](API-Now-uk) · [de](API-Now-de) · [fr](API-Now-fr) · [it](API-Now-it) · [es](API-Now-es) · [zh-tw](API-Now-zh-tw) · [ja](API-Now-ja) · [ko](API-Now-ko)
+[ru](API-Now)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

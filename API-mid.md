@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-mid) · [en](API-mid-en) · [uk](API-mid-uk) · [de](API-mid-de) · [fr](API-mid-fr) · [it](API-mid-it) · [es](API-mid-es) · [zh-tw](API-mid-zh-tw) · [ja](API-mid-ja) · [ko](API-mid-ko)
+[ru](API-mid)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

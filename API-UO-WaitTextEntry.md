@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-WaitTextEntry) · [en](API-UO-WaitTextEntry-en) · [uk](API-UO-WaitTextEntry-uk) · [de](API-UO-WaitTextEntry-de) · [fr](API-UO-WaitTextEntry-fr) · [it](API-UO-WaitTextEntry-it) · [es](API-UO-WaitTextEntry-es) · [zh-tw](API-UO-WaitTextEntry-zh-tw) · [ja](API-UO-WaitTextEntry-ja) · [ko](API-UO-WaitTextEntry-ko)
+[ru](API-UO-WaitTextEntry)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

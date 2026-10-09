@@ -151,6 +151,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddToSystemJournal) · [en](API-UO-AddToSystemJournal-en) · [uk](API-UO-AddToSystemJournal-uk) · [de](API-UO-AddToSystemJournal-de) · [fr](API-UO-AddToSystemJournal-fr) · [it](API-UO-AddToSystemJournal-it) · [es](API-UO-AddToSystemJournal-es) · [zh-tw](API-UO-AddToSystemJournal-zh-tw) · [ja](API-UO-AddToSystemJournal-ja) · [ko](API-UO-AddToSystemJournal-ko)
+[ru](API-UO-AddToSystemJournal)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

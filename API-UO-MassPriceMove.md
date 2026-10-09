@@ -231,6 +231,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MassPriceMove) · [en](API-UO-MassPriceMove-en) · [uk](API-UO-MassPriceMove-uk) · [de](API-UO-MassPriceMove-de) · [fr](API-UO-MassPriceMove-fr) · [it](API-UO-MassPriceMove-it) · [es](API-UO-MassPriceMove-es) · [zh-tw](API-UO-MassPriceMove-zh-tw) · [ja](API-UO-MassPriceMove-ja) · [ko](API-UO-MassPriceMove-ko)
+[ru](API-UO-MassPriceMove)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

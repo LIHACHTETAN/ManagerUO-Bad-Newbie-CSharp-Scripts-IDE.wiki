@@ -123,6 +123,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetARStatus) · [en](API-UO-SetARStatus-en) · [uk](API-UO-SetARStatus-uk) · [de](API-UO-SetARStatus-de) · [fr](API-UO-SetARStatus-fr) · [it](API-UO-SetARStatus-it) · [es](API-UO-SetARStatus-es) · [zh-tw](API-UO-SetARStatus-zh-tw) · [ja](API-UO-SetARStatus-ja) · [ko](API-UO-SetARStatus-ko)
+[ru](API-UO-SetARStatus)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

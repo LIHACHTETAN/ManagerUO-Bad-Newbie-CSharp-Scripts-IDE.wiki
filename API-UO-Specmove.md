@@ -144,6 +144,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Specmove) · [en](API-UO-Specmove-en) · [uk](API-UO-Specmove-uk) · [de](API-UO-Specmove-de) · [fr](API-UO-Specmove-fr) · [it](API-UO-Specmove-it) · [es](API-UO-Specmove-es) · [zh-tw](API-UO-Specmove-zh-tw) · [ja](API-UO-Specmove-ja) · [ko](API-UO-Specmove-ko)
+[ru](API-UO-Specmove)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

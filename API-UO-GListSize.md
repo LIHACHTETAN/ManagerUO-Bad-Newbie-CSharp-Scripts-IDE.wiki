@@ -127,6 +127,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GListSize) · [en](API-UO-GListSize-en) · [uk](API-UO-GListSize-uk) · [de](API-UO-GListSize-de) · [fr](API-UO-GListSize-fr) · [it](API-UO-GListSize-it) · [es](API-UO-GListSize-es) · [zh-tw](API-UO-GListSize-zh-tw) · [ja](API-UO-GListSize-ja) · [ko](API-UO-GListSize-ko)
+[ru](API-UO-GListSize)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

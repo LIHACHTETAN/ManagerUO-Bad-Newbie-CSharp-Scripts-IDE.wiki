@@ -164,6 +164,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetDir) · [en](API-UO-GetDir-en) · [uk](API-UO-GetDir-uk) · [de](API-UO-GetDir-de) · [fr](API-UO-GetDir-fr) · [it](API-UO-GetDir-it) · [es](API-UO-GetDir-es) · [zh-tw](API-UO-GetDir-zh-tw) · [ja](API-UO-GetDir-ja) · [ko](API-UO-GetDir-ko)
+[ru](API-UO-GetDir)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

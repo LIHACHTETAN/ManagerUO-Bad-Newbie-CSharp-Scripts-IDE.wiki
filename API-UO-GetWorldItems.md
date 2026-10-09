@@ -206,6 +206,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetWorldItems) · [en](API-UO-GetWorldItems-en) · [uk](API-UO-GetWorldItems-uk) · [de](API-UO-GetWorldItems-de) · [fr](API-UO-GetWorldItems-fr) · [it](API-UO-GetWorldItems-it) · [es](API-UO-GetWorldItems-es) · [zh-tw](API-UO-GetWorldItems-zh-tw) · [ja](API-UO-GetWorldItems-ja) · [ko](API-UO-GetWorldItems-ko)
+[ru](API-UO-GetWorldItems)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

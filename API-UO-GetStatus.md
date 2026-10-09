@@ -136,6 +136,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStatus) · [en](API-UO-GetStatus-en) · [uk](API-UO-GetStatus-uk) · [de](API-UO-GetStatus-de) · [fr](API-UO-GetStatus-fr) · [it](API-UO-GetStatus-it) · [es](API-UO-GetStatus-es) · [zh-tw](API-UO-GetStatus-zh-tw) · [ja](API-UO-GetStatus-ja) · [ko](API-UO-GetStatus-ko)
+[ru](API-UO-GetStatus)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

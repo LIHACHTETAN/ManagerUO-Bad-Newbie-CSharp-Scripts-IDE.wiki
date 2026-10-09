@@ -173,6 +173,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsRunning) · [en](API-UO-IsRunning-en) · [uk](API-UO-IsRunning-uk) · [de](API-UO-IsRunning-de) · [fr](API-UO-IsRunning-fr) · [it](API-UO-IsRunning-it) · [es](API-UO-IsRunning-es) · [zh-tw](API-UO-IsRunning-zh-tw) · [ja](API-UO-IsRunning-ja) · [ko](API-UO-IsRunning-ko)
+[ru](API-UO-IsRunning)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

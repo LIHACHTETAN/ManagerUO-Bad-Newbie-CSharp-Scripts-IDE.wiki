@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetType) · [en](API-UO-GetType-en) · [uk](API-UO-GetType-uk) · [de](API-UO-GetType-de) · [fr](API-UO-GetType-fr) · [it](API-UO-GetType-it) · [es](API-UO-GetType-es) · [zh-tw](API-UO-GetType-zh-tw) · [ja](API-UO-GetType-ja) · [ko](API-UO-GetType-ko)
+[ru](API-UO-GetType)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

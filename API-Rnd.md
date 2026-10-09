@@ -180,6 +180,6 @@ END SUB
 
 ---
 
-[ru](API-Rnd) · [en](API-Rnd-en) · [uk](API-Rnd-uk) · [de](API-Rnd-de) · [fr](API-Rnd-fr) · [it](API-Rnd-it) · [es](API-Rnd-es) · [zh-tw](API-Rnd-zh-tw) · [ja](API-Rnd-ja) · [ko](API-Rnd-ko)
+[ru](API-Rnd)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

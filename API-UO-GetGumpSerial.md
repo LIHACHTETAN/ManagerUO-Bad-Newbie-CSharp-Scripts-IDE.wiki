@@ -136,6 +136,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetGumpSerial) · [en](API-UO-GetGumpSerial-en) · [uk](API-UO-GetGumpSerial-uk) · [de](API-UO-GetGumpSerial-de) · [fr](API-UO-GetGumpSerial-fr) · [it](API-UO-GetGumpSerial-it) · [es](API-UO-GetGumpSerial-es) · [zh-tw](API-UO-GetGumpSerial-zh-tw) · [ja](API-UO-GetGumpSerial-ja) · [ko](API-UO-GetGumpSerial-ko)
+[ru](API-UO-GetGumpSerial)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UOAMessage) · [en](API-UO-UOAMessage-en) · [uk](API-UO-UOAMessage-uk) · [de](API-UO-UOAMessage-de) · [fr](API-UO-UOAMessage-fr) · [it](API-UO-UOAMessage-it) · [es](API-UO-UOAMessage-es) · [zh-tw](API-UO-UOAMessage-zh-tw) · [ja](API-UO-UOAMessage-ja) · [ko](API-UO-UOAMessage-ko)
+[ru](API-UO-UOAMessage)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

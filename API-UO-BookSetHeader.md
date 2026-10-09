@@ -140,6 +140,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-BookSetHeader) · [en](API-UO-BookSetHeader-en) · [uk](API-UO-BookSetHeader-uk) · [de](API-UO-BookSetHeader-de) · [fr](API-UO-BookSetHeader-fr) · [it](API-UO-BookSetHeader-it) · [es](API-UO-BookSetHeader-es) · [zh-tw](API-UO-BookSetHeader-zh-tw) · [ja](API-UO-BookSetHeader-ja) · [ko](API-UO-BookSetHeader-ko)
+[ru](API-UO-BookSetHeader)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

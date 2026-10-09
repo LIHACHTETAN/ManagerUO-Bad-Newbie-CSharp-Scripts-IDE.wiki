@@ -150,6 +150,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Picking) · [en](API-UO-Picking-en) · [uk](API-UO-Picking-uk) · [de](API-UO-Picking-de) · [fr](API-UO-Picking-fr) · [it](API-UO-Picking-it) · [es](API-UO-Picking-es) · [zh-tw](API-UO-Picking-zh-tw) · [ja](API-UO-Picking-ja) · [ko](API-UO-Picking-ko)
+[ru](API-UO-Picking)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

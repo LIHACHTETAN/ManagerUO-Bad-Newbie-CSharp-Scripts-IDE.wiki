@@ -142,6 +142,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetBadLocation) · [en](API-UO-SetBadLocation-en) · [uk](API-UO-SetBadLocation-uk) · [de](API-UO-SetBadLocation-de) · [fr](API-UO-SetBadLocation-fr) · [it](API-UO-SetBadLocation-it) · [es](API-UO-SetBadLocation-es) · [zh-tw](API-UO-SetBadLocation-zh-tw) · [ja](API-UO-SetBadLocation-ja) · [ko](API-UO-SetBadLocation-ko)
+[ru](API-UO-SetBadLocation)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

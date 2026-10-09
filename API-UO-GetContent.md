@@ -285,6 +285,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetContent) · [en](API-UO-GetContent-en) · [uk](API-UO-GetContent-uk) · [de](API-UO-GetContent-de) · [fr](API-UO-GetContent-fr) · [it](API-UO-GetContent-it) · [es](API-UO-GetContent-es) · [zh-tw](API-UO-GetContent-zh-tw) · [ja](API-UO-GetContent-ja) · [ko](API-UO-GetContent-ko)
+[ru](API-UO-GetContent)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

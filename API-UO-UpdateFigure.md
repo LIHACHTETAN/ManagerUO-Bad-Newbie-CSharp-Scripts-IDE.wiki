@@ -198,6 +198,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UpdateFigure) · [en](API-UO-UpdateFigure-en) · [uk](API-UO-UpdateFigure-uk) · [de](API-UO-UpdateFigure-de) · [fr](API-UO-UpdateFigure-fr) · [it](API-UO-UpdateFigure-it) · [es](API-UO-UpdateFigure-es) · [zh-tw](API-UO-UpdateFigure-zh-tw) · [ja](API-UO-UpdateFigure-ja) · [ko](API-UO-UpdateFigure-ko)
+[ru](API-UO-UpdateFigure)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

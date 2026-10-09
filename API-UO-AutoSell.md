@@ -116,6 +116,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AutoSell) · [en](API-UO-AutoSell-en) · [uk](API-UO-AutoSell-uk) · [de](API-UO-AutoSell-de) · [fr](API-UO-AutoSell-fr) · [it](API-UO-AutoSell-it) · [es](API-UO-AutoSell-es) · [zh-tw](API-UO-AutoSell-zh-tw) · [ja](API-UO-AutoSell-ja) · [ko](API-UO-AutoSell-ko)
+[ru](API-UO-AutoSell)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

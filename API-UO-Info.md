@@ -201,6 +201,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Info) · [en](API-UO-Info-en) · [uk](API-UO-Info-uk) · [de](API-UO-Info-de) · [fr](API-UO-Info-fr) · [it](API-UO-Info-it) · [es](API-UO-Info-es) · [zh-tw](API-UO-Info-zh-tw) · [ja](API-UO-Info-ja) · [ko](API-UO-Info-ko)
+[ru](API-UO-Info)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

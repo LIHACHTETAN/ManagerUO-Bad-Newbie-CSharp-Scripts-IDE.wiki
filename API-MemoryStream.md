@@ -157,6 +157,6 @@ END SUB
 
 ---
 
-[ru](API-MemoryStream) · [en](API-MemoryStream-en) · [uk](API-MemoryStream-uk) · [de](API-MemoryStream-de) · [fr](API-MemoryStream-fr) · [it](API-MemoryStream-it) · [es](API-MemoryStream-es) · [zh-tw](API-MemoryStream-zh-tw) · [ja](API-MemoryStream-ja) · [ko](API-MemoryStream-ko)
+[ru](API-MemoryStream)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

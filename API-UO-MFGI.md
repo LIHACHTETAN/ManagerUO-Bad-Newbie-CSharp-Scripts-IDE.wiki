@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-MFGI) · [en](API-UO-MFGI-en) · [uk](API-UO-MFGI-uk) · [de](API-UO-MFGI-de) · [fr](API-UO-MFGI-fr) · [it](API-UO-MFGI-it) · [es](API-UO-MFGI-es) · [zh-tw](API-UO-MFGI-zh-tw) · [ja](API-UO-MFGI-ja) · [ko](API-UO-MFGI-ko)
+[ru](API-UO-MFGI)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

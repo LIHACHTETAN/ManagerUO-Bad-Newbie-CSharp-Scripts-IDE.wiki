@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Morph) · [en](API-UO-Morph-en) · [uk](API-UO-Morph-uk) · [de](API-UO-Morph-de) · [fr](API-UO-Morph-fr) · [it](API-UO-Morph-it) · [es](API-UO-Morph-es) · [zh-tw](API-UO-Morph-zh-tw) · [ja](API-UO-Morph-ja) · [ko](API-UO-Morph-ko)
+[ru](API-UO-Morph)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

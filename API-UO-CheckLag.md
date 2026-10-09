@@ -162,6 +162,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-CheckLag) · [en](API-UO-CheckLag-en) · [uk](API-UO-CheckLag-uk) · [de](API-UO-CheckLag-de) · [fr](API-UO-CheckLag-fr) · [it](API-UO-CheckLag-it) · [es](API-UO-CheckLag-es) · [zh-tw](API-UO-CheckLag-zh-tw) · [ja](API-UO-CheckLag-ja) · [ko](API-UO-CheckLag-ko)
+[ru](API-UO-CheckLag)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -171,6 +171,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Gold) · [en](API-UO-Gold-en) · [uk](API-UO-Gold-uk) · [de](API-UO-Gold-de) · [fr](API-UO-Gold-fr) · [it](API-UO-Gold-it) · [es](API-UO-Gold-es) · [zh-tw](API-UO-Gold-zh-tw) · [ja](API-UO-Gold-ja) · [ko](API-UO-Gold-ko)
+[ru](API-UO-Gold)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

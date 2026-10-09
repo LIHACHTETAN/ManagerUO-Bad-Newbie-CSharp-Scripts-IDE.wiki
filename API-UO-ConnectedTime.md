@@ -195,6 +195,6 @@ End Function
 
 ---
 
-[ru](API-UO-ConnectedTime) · [en](API-UO-ConnectedTime-en) · [uk](API-UO-ConnectedTime-uk) · [de](API-UO-ConnectedTime-de) · [fr](API-UO-ConnectedTime-fr) · [it](API-UO-ConnectedTime-it) · [es](API-UO-ConnectedTime-es) · [zh-tw](API-UO-ConnectedTime-zh-tw) · [ja](API-UO-ConnectedTime-ja) · [ko](API-UO-ConnectedTime-ko)
+[ru](API-UO-ConnectedTime)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -159,6 +159,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Dismount) · [en](API-UO-Dismount-en) · [uk](API-UO-Dismount-uk) · [de](API-UO-Dismount-de) · [fr](API-UO-Dismount-fr) · [it](API-UO-Dismount-it) · [es](API-UO-Dismount-es) · [zh-tw](API-UO-Dismount-zh-tw) · [ja](API-UO-Dismount-ja) · [ko](API-UO-Dismount-ko)
+[ru](API-UO-Dismount)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

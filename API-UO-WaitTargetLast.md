@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-UO-WaitTargetLast) · [en](API-UO-WaitTargetLast-en) · [uk](API-UO-WaitTargetLast-uk) · [de](API-UO-WaitTargetLast-de) · [fr](API-UO-WaitTargetLast-fr) · [it](API-UO-WaitTargetLast-it) · [es](API-UO-WaitTargetLast-es) · [zh-tw](API-UO-WaitTargetLast-zh-tw) · [ja](API-UO-WaitTargetLast-ja) · [ko](API-UO-WaitTargetLast-ko)
+[ru](API-UO-WaitTargetLast)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

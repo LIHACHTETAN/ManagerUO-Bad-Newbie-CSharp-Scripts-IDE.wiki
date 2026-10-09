@@ -155,6 +155,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Move) · [en](API-UO-Move-en) · [uk](API-UO-Move-uk) · [de](API-UO-Move-de) · [fr](API-UO-Move-fr) · [it](API-UO-Move-it) · [es](API-UO-Move-es) · [zh-tw](API-UO-Move-zh-tw) · [ja](API-UO-Move-ja) · [ko](API-UO-Move-ko)
+[ru](API-UO-Move)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

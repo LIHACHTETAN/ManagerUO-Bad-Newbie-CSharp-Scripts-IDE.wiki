@@ -135,6 +135,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GListSet) · [en](API-UO-GListSet-en) · [uk](API-UO-GListSet-uk) · [de](API-UO-GListSet-de) · [fr](API-UO-GListSet-fr) · [it](API-UO-GListSet-it) · [es](API-UO-GListSet-es) · [zh-tw](API-UO-GListSet-zh-tw) · [ja](API-UO-GListSet-ja) · [ko](API-UO-GListSet-ko)
+[ru](API-UO-GListSet)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

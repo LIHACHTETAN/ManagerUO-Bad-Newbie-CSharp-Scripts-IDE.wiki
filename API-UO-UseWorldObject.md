@@ -137,6 +137,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UseWorldObject) · [en](API-UO-UseWorldObject-en) · [uk](API-UO-UseWorldObject-uk) · [de](API-UO-UseWorldObject-de) · [fr](API-UO-UseWorldObject-fr) · [it](API-UO-UseWorldObject-it) · [es](API-UO-UseWorldObject-es) · [zh-tw](API-UO-UseWorldObject-zh-tw) · [ja](API-UO-UseWorldObject-ja) · [ko](API-UO-UseWorldObject-ko)
+[ru](API-UO-UseWorldObject)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

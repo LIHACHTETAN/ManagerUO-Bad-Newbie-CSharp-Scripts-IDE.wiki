@@ -188,6 +188,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Count) · [en](API-UO-Count-en) · [uk](API-UO-Count-uk) · [de](API-UO-Count-de) · [fr](API-UO-Count-fr) · [it](API-UO-Count-it) · [es](API-UO-Count-es) · [zh-tw](API-UO-Count-zh-tw) · [ja](API-UO-Count-ja) · [ko](API-UO-Count-ko)
+[ru](API-UO-Count)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

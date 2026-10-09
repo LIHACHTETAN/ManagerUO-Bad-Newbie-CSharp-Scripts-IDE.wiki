@@ -134,6 +134,6 @@ End Sub
 
 ---
 
-[ru](API-UO-TicksSpell) · [en](API-UO-TicksSpell-en) · [uk](API-UO-TicksSpell-uk) · [de](API-UO-TicksSpell-de) · [fr](API-UO-TicksSpell-fr) · [it](API-UO-TicksSpell-it) · [es](API-UO-TicksSpell-es) · [zh-tw](API-UO-TicksSpell-zh-tw) · [ja](API-UO-TicksSpell-ja) · [ko](API-UO-TicksSpell-ko)
+[ru](API-UO-TicksSpell)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

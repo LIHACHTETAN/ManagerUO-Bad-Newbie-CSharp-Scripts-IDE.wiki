@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MaxStamina) · [en](API-UO-MaxStamina-en) · [uk](API-UO-MaxStamina-uk) · [de](API-UO-MaxStamina-de) · [fr](API-UO-MaxStamina-fr) · [it](API-UO-MaxStamina-it) · [es](API-UO-MaxStamina-es) · [zh-tw](API-UO-MaxStamina-zh-tw) · [ja](API-UO-MaxStamina-ja) · [ko](API-UO-MaxStamina-ko)
+[ru](API-UO-MaxStamina)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

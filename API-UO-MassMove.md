@@ -383,6 +383,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MassMove) · [en](API-UO-MassMove-en) · [uk](API-UO-MassMove-uk) · [de](API-UO-MassMove-de) · [fr](API-UO-MassMove-fr) · [it](API-UO-MassMove-it) · [es](API-UO-MassMove-es) · [zh-tw](API-UO-MassMove-zh-tw) · [ja](API-UO-MassMove-ja) · [ko](API-UO-MassMove-ko)
+[ru](API-UO-MassMove)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

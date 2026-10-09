@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FindNotoriety) · [en](API-UO-FindNotoriety-en) · [uk](API-UO-FindNotoriety-uk) · [de](API-UO-FindNotoriety-de) · [fr](API-UO-FindNotoriety-fr) · [it](API-UO-FindNotoriety-it) · [es](API-UO-FindNotoriety-es) · [zh-tw](API-UO-FindNotoriety-zh-tw) · [ja](API-UO-FindNotoriety-ja) · [ko](API-UO-FindNotoriety-ko)
+[ru](API-UO-FindNotoriety)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

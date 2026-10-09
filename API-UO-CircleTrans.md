@@ -152,6 +152,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CircleTrans) · [en](API-UO-CircleTrans-en) · [uk](API-UO-CircleTrans-uk) · [de](API-UO-CircleTrans-de) · [fr](API-UO-CircleTrans-fr) · [it](API-UO-CircleTrans-it) · [es](API-UO-CircleTrans-es) · [zh-tw](API-UO-CircleTrans-zh-tw) · [ja](API-UO-CircleTrans-ja) · [ko](API-UO-CircleTrans-ko)
+[ru](API-UO-CircleTrans)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

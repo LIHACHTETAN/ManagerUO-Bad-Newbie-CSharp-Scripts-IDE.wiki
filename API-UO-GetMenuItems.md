@@ -184,6 +184,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMenuItems) · [en](API-UO-GetMenuItems-en) · [uk](API-UO-GetMenuItems-uk) · [de](API-UO-GetMenuItems-de) · [fr](API-UO-GetMenuItems-fr) · [it](API-UO-GetMenuItems-it) · [es](API-UO-GetMenuItems-es) · [zh-tw](API-UO-GetMenuItems-zh-tw) · [ja](API-UO-GetMenuItems-ja) · [ko](API-UO-GetMenuItems-ko)
+[ru](API-UO-GetMenuItems)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

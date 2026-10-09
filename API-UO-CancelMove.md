@@ -132,6 +132,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CancelMove) · [en](API-UO-CancelMove-en) · [uk](API-UO-CancelMove-uk) · [de](API-UO-CancelMove-de) · [fr](API-UO-CancelMove-fr) · [it](API-UO-CancelMove-it) · [es](API-UO-CancelMove-es) · [zh-tw](API-UO-CancelMove-zh-tw) · [ja](API-UO-CancelMove-ja) · [ko](API-UO-CancelMove-ko)
+[ru](API-UO-CancelMove)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

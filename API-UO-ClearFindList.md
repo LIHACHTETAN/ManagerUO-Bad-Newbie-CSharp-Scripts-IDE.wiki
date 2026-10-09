@@ -117,6 +117,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClearFindList) · [en](API-UO-ClearFindList-en) · [uk](API-UO-ClearFindList-uk) · [de](API-UO-ClearFindList-de) · [fr](API-UO-ClearFindList-fr) · [it](API-UO-ClearFindList-it) · [es](API-UO-ClearFindList-es) · [zh-tw](API-UO-ClearFindList-zh-tw) · [ja](API-UO-ClearFindList-ja) · [ko](API-UO-ClearFindList-ko)
+[ru](API-UO-ClearFindList)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

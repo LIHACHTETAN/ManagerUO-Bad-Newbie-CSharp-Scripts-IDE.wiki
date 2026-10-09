@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Luck) · [en](API-UO-Luck-en) · [uk](API-UO-Luck-uk) · [de](API-UO-Luck-de) · [fr](API-UO-Luck-fr) · [it](API-UO-Luck-it) · [es](API-UO-Luck-es) · [zh-tw](API-UO-Luck-zh-tw) · [ja](API-UO-Luck-ja) · [ko](API-UO-Luck-ko)
+[ru](API-UO-Luck)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

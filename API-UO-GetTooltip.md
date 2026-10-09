@@ -239,6 +239,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetTooltip) · [en](API-UO-GetTooltip-en) · [uk](API-UO-GetTooltip-uk) · [de](API-UO-GetTooltip-de) · [fr](API-UO-GetTooltip-fr) · [it](API-UO-GetTooltip-it) · [es](API-UO-GetTooltip-es) · [zh-tw](API-UO-GetTooltip-zh-tw) · [ja](API-UO-GetTooltip-ja) · [ko](API-UO-GetTooltip-ko)
+[ru](API-UO-GetTooltip)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

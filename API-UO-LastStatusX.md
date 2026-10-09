@@ -164,6 +164,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LastStatusX) · [en](API-UO-LastStatusX-en) · [uk](API-UO-LastStatusX-uk) · [de](API-UO-LastStatusX-de) · [fr](API-UO-LastStatusX-fr) · [it](API-UO-LastStatusX-it) · [es](API-UO-LastStatusX-es) · [zh-tw](API-UO-LastStatusX-zh-tw) · [ja](API-UO-LastStatusX-ja) · [ko](API-UO-LastStatusX-ko)
+[ru](API-UO-LastStatusX)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

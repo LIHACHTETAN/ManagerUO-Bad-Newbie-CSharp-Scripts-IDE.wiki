@@ -148,6 +148,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MaxHP) · [en](API-UO-MaxHP-en) · [uk](API-UO-MaxHP-uk) · [de](API-UO-MaxHP-de) · [fr](API-UO-MaxHP-fr) · [it](API-UO-MaxHP-it) · [es](API-UO-MaxHP-es) · [zh-tw](API-UO-MaxHP-zh-tw) · [ja](API-UO-MaxHP-ja) · [ko](API-UO-MaxHP-ko)
+[ru](API-UO-MaxHP)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

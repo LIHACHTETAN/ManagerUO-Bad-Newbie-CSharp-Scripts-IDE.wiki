@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-MoveBoat) · [en](API-UO-MoveBoat-en) · [uk](API-UO-MoveBoat-uk) · [de](API-UO-MoveBoat-de) · [fr](API-UO-MoveBoat-fr) · [it](API-UO-MoveBoat-it) · [es](API-UO-MoveBoat-es) · [zh-tw](API-UO-MoveBoat-zh-tw) · [ja](API-UO-MoveBoat-ja) · [ko](API-UO-MoveBoat-ko)
+[ru](API-UO-MoveBoat)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

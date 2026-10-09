@@ -297,6 +297,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Drag) · [en](API-UO-Drag-en) · [uk](API-UO-Drag-uk) · [de](API-UO-Drag-de) · [fr](API-UO-Drag-fr) · [it](API-UO-Drag-it) · [es](API-UO-Drag-es) · [zh-tw](API-UO-Drag-zh-tw) · [ja](API-UO-Drag-ja) · [ko](API-UO-Drag-ko)
+[ru](API-UO-Drag)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

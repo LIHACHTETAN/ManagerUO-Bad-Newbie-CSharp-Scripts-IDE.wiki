@@ -152,6 +152,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ColorPrint) · [en](API-UO-ColorPrint-en) · [uk](API-UO-ColorPrint-uk) · [de](API-UO-ColorPrint-de) · [fr](API-UO-ColorPrint-fr) · [it](API-UO-ColorPrint-it) · [es](API-UO-ColorPrint-es) · [zh-tw](API-UO-ColorPrint-zh-tw) · [ja](API-UO-ColorPrint-ja) · [ko](API-UO-ColorPrint-ko)
+[ru](API-UO-ColorPrint)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

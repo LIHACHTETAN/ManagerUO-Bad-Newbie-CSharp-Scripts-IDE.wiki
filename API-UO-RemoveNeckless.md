@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RemoveNeckless) · [en](API-UO-RemoveNeckless-en) · [uk](API-UO-RemoveNeckless-uk) · [de](API-UO-RemoveNeckless-de) · [fr](API-UO-RemoveNeckless-fr) · [it](API-UO-RemoveNeckless-it) · [es](API-UO-RemoveNeckless-es) · [zh-tw](API-UO-RemoveNeckless-zh-tw) · [ja](API-UO-RemoveNeckless-ja) · [ko](API-UO-RemoveNeckless-ko)
+[ru](API-UO-RemoveNeckless)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GListClear) · [en](API-UO-GListClear-en) · [uk](API-UO-GListClear-uk) · [de](API-UO-GListClear-de) · [fr](API-UO-GListClear-fr) · [it](API-UO-GListClear-it) · [es](API-UO-GListClear-es) · [zh-tw](API-UO-GListClear-zh-tw) · [ja](API-UO-GListClear-ja) · [ko](API-UO-GListClear-ko)
+[ru](API-UO-GListClear)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

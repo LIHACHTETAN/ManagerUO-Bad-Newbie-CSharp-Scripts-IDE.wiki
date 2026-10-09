@@ -143,6 +143,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LineTime) · [en](API-UO-LineTime-en) · [uk](API-UO-LineTime-uk) · [de](API-UO-LineTime-de) · [fr](API-UO-LineTime-fr) · [it](API-UO-LineTime-it) · [es](API-UO-LineTime-es) · [zh-tw](API-UO-LineTime-zh-tw) · [ja](API-UO-LineTime-ja) · [ko](API-UO-LineTime-ko)
+[ru](API-UO-LineTime)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

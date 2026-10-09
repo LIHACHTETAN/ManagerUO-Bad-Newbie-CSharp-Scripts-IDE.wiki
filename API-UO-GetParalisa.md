@@ -188,6 +188,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetParalisa) · [en](API-UO-GetParalisa-en) · [uk](API-UO-GetParalisa-uk) · [de](API-UO-GetParalisa-de) · [fr](API-UO-GetParalisa-fr) · [it](API-UO-GetParalisa-it) · [es](API-UO-GetParalisa-es) · [zh-tw](API-UO-GetParalisa-zh-tw) · [ja](API-UO-GetParalisa-ja) · [ko](API-UO-GetParalisa-ko)
+[ru](API-UO-GetParalisa)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -131,6 +131,6 @@ End Sub
 
 ---
 
-[ru](API-UO-WaitTargetGround) · [en](API-UO-WaitTargetGround-en) · [uk](API-UO-WaitTargetGround-uk) · [de](API-UO-WaitTargetGround-de) · [fr](API-UO-WaitTargetGround-fr) · [it](API-UO-WaitTargetGround-it) · [es](API-UO-WaitTargetGround-es) · [zh-tw](API-UO-WaitTargetGround-zh-tw) · [ja](API-UO-WaitTargetGround-ja) · [ko](API-UO-WaitTargetGround-ko)
+[ru](API-UO-WaitTargetGround)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

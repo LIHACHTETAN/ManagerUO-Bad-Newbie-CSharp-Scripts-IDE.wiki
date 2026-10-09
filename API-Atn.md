@@ -137,6 +137,6 @@ END SUB
 
 ---
 
-[ru](API-Atn) · [en](API-Atn-en) · [uk](API-Atn-uk) · [de](API-Atn-de) · [fr](API-Atn-fr) · [it](API-Atn-it) · [es](API-Atn-es) · [zh-tw](API-Atn-zh-tw) · [ja](API-Atn-ja) · [ko](API-Atn-ko)
+[ru](API-Atn)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

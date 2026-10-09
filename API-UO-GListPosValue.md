@@ -135,6 +135,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GListPosValue) · [en](API-UO-GListPosValue-en) · [uk](API-UO-GListPosValue-uk) · [de](API-UO-GListPosValue-de) · [fr](API-UO-GListPosValue-fr) · [it](API-UO-GListPosValue-it) · [es](API-UO-GListPosValue-es) · [zh-tw](API-UO-GListPosValue-zh-tw) · [ja](API-UO-GListPosValue-ja) · [ko](API-UO-GListPosValue-ko)
+[ru](API-UO-GListPosValue)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

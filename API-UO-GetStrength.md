@@ -168,6 +168,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStrength) · [en](API-UO-GetStrength-en) · [uk](API-UO-GetStrength-uk) · [de](API-UO-GetStrength-de) · [fr](API-UO-GetStrength-fr) · [it](API-UO-GetStrength-it) · [es](API-UO-GetStrength-es) · [zh-tw](API-UO-GetStrength-zh-tw) · [ja](API-UO-GetStrength-ja) · [ko](API-UO-GetStrength-ko)
+[ru](API-UO-GetStrength)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -180,6 +180,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetHidden) · [en](API-UO-GetHidden-en) · [uk](API-UO-GetHidden-uk) · [de](API-UO-GetHidden-de) · [fr](API-UO-GetHidden-fr) · [it](API-UO-GetHidden-it) · [es](API-UO-GetHidden-es) · [zh-tw](API-UO-GetHidden-zh-tw) · [ja](API-UO-GetHidden-ja) · [ko](API-UO-GetHidden-ko)
+[ru](API-UO-GetHidden)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

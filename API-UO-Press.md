@@ -140,6 +140,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Press) · [en](API-UO-Press-en) · [uk](API-UO-Press-uk) · [de](API-UO-Press-de) · [fr](API-UO-Press-fr) · [it](API-UO-Press-it) · [es](API-UO-Press-es) · [zh-tw](API-UO-Press-zh-tw) · [ja](API-UO-Press-ja) · [ko](API-UO-Press-ko)
+[ru](API-UO-Press)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

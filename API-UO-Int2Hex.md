@@ -132,6 +132,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Int2Hex) · [en](API-UO-Int2Hex-en) · [uk](API-UO-Int2Hex-uk) · [de](API-UO-Int2Hex-de) · [fr](API-UO-Int2Hex-fr) · [it](API-UO-Int2Hex-it) · [es](API-UO-Int2Hex-es) · [zh-tw](API-UO-Int2Hex-zh-tw) · [ja](API-UO-Int2Hex-ja) · [ko](API-UO-Int2Hex-ko)
+[ru](API-UO-Int2Hex)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

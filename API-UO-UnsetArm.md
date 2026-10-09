@@ -119,6 +119,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UnsetArm) · [en](API-UO-UnsetArm-en) · [uk](API-UO-UnsetArm-uk) · [de](API-UO-UnsetArm-de) · [fr](API-UO-UnsetArm-fr) · [it](API-UO-UnsetArm-it) · [es](API-UO-UnsetArm-es) · [zh-tw](API-UO-UnsetArm-zh-tw) · [ja](API-UO-UnsetArm-ja) · [ko](API-UO-UnsetArm-ko)
+[ru](API-UO-UnsetArm)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

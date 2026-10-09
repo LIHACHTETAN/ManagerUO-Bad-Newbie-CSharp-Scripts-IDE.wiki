@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SaveConfig) · [en](API-UO-SaveConfig-en) · [uk](API-UO-SaveConfig-uk) · [de](API-UO-SaveConfig-de) · [fr](API-UO-SaveConfig-fr) · [it](API-UO-SaveConfig-it) · [es](API-UO-SaveConfig-es) · [zh-tw](API-UO-SaveConfig-zh-tw) · [ja](API-UO-SaveConfig-ja) · [ko](API-UO-SaveConfig-ko)
+[ru](API-UO-SaveConfig)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

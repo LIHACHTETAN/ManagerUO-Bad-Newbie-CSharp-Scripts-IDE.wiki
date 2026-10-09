@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsGump) · [en](API-UO-IsGump-en) · [uk](API-UO-IsGump-uk) · [de](API-UO-IsGump-de) · [fr](API-UO-IsGump-fr) · [it](API-UO-IsGump-it) · [es](API-UO-IsGump-es) · [zh-tw](API-UO-IsGump-zh-tw) · [ja](API-UO-IsGump-ja) · [ko](API-UO-IsGump-ko)
+[ru](API-UO-IsGump)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

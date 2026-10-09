@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-IsNumeric) · [en](API-IsNumeric-en) · [uk](API-IsNumeric-uk) · [de](API-IsNumeric-de) · [fr](API-IsNumeric-fr) · [it](API-IsNumeric-it) · [es](API-IsNumeric-es) · [zh-tw](API-IsNumeric-zh-tw) · [ja](API-IsNumeric-ja) · [ko](API-IsNumeric-ko)
+[ru](API-IsNumeric)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

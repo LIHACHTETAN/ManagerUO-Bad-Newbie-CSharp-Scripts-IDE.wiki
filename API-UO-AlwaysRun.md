@@ -156,6 +156,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AlwaysRun) · [en](API-UO-AlwaysRun-en) · [uk](API-UO-AlwaysRun-uk) · [de](API-UO-AlwaysRun-de) · [fr](API-UO-AlwaysRun-fr) · [it](API-UO-AlwaysRun-it) · [es](API-UO-AlwaysRun-es) · [zh-tw](API-UO-AlwaysRun-zh-tw) · [ja](API-UO-AlwaysRun-ja) · [ko](API-UO-AlwaysRun-ko)
+[ru](API-UO-AlwaysRun)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

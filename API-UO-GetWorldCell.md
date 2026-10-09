@@ -249,6 +249,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetWorldCell) · [en](API-UO-GetWorldCell-en) · [uk](API-UO-GetWorldCell-uk) · [de](API-UO-GetWorldCell-de) · [fr](API-UO-GetWorldCell-fr) · [it](API-UO-GetWorldCell-it) · [es](API-UO-GetWorldCell-es) · [zh-tw](API-UO-GetWorldCell-zh-tw) · [ja](API-UO-GetWorldCell-ja) · [ko](API-UO-GetWorldCell-ko)
+[ru](API-UO-GetWorldCell)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

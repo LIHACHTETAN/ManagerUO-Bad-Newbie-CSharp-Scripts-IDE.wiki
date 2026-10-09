@@ -170,6 +170,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetQuantity) · [en](API-UO-GetQuantity-en) · [uk](API-UO-GetQuantity-uk) · [de](API-UO-GetQuantity-de) · [fr](API-UO-GetQuantity-fr) · [it](API-UO-GetQuantity-it) · [es](API-UO-GetQuantity-es) · [zh-tw](API-UO-GetQuantity-zh-tw) · [ja](API-UO-GetQuantity-ja) · [ko](API-UO-GetQuantity-ko)
+[ru](API-UO-GetQuantity)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

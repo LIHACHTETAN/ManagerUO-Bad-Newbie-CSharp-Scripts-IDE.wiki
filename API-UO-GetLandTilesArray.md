@@ -177,6 +177,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetLandTilesArray) · [en](API-UO-GetLandTilesArray-en) · [uk](API-UO-GetLandTilesArray-uk) · [de](API-UO-GetLandTilesArray-de) · [fr](API-UO-GetLandTilesArray-fr) · [it](API-UO-GetLandTilesArray-it) · [es](API-UO-GetLandTilesArray-es) · [zh-tw](API-UO-GetLandTilesArray-zh-tw) · [ja](API-UO-GetLandTilesArray-ja) · [ko](API-UO-GetLandTilesArray-ko)
+[ru](API-UO-GetLandTilesArray)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

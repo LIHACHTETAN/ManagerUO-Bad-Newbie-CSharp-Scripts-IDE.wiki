@@ -143,6 +143,6 @@ End Sub
 
 ---
 
-[ru](API-UO-LClick) · [en](API-UO-LClick-en) · [uk](API-UO-LClick-uk) · [de](API-UO-LClick-de) · [fr](API-UO-LClick-fr) · [it](API-UO-LClick-it) · [es](API-UO-LClick-es) · [zh-tw](API-UO-LClick-zh-tw) · [ja](API-UO-LClick-ja) · [ko](API-UO-LClick-ko)
+[ru](API-UO-LClick)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

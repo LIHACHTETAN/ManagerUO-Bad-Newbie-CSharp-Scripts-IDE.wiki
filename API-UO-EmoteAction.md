@@ -120,6 +120,6 @@ END SUB
 
 ---
 
-[ru](API-UO-EmoteAction) · [en](API-UO-EmoteAction-en) · [uk](API-UO-EmoteAction-uk) · [de](API-UO-EmoteAction-de) · [fr](API-UO-EmoteAction-fr) · [it](API-UO-EmoteAction-it) · [es](API-UO-EmoteAction-es) · [zh-tw](API-UO-EmoteAction-zh-tw) · [ja](API-UO-EmoteAction-ja) · [ko](API-UO-EmoteAction-ko)
+[ru](API-UO-EmoteAction)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -150,6 +150,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetLife) · [en](API-UO-GetLife-en) · [uk](API-UO-GetLife-uk) · [de](API-UO-GetLife-de) · [fr](API-UO-GetLife-fr) · [it](API-UO-GetLife-it) · [es](API-UO-GetLife-es) · [zh-tw](API-UO-GetLife-zh-tw) · [ja](API-UO-GetLife-ja) · [ko](API-UO-GetLife-ko)
+[ru](API-UO-GetLife)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

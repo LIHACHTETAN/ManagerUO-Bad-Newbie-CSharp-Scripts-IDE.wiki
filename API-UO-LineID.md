@@ -143,6 +143,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LineID) · [en](API-UO-LineID-en) · [uk](API-UO-LineID-uk) · [de](API-UO-LineID-de) · [fr](API-UO-LineID-fr) · [it](API-UO-LineID-it) · [es](API-UO-LineID-es) · [zh-tw](API-UO-LineID-zh-tw) · [ja](API-UO-LineID-ja) · [ko](API-UO-LineID-ko)
+[ru](API-UO-LineID)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

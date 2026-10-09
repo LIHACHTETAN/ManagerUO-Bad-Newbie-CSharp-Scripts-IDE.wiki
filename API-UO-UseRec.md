@@ -140,6 +140,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UseRec) · [en](API-UO-UseRec-en) · [uk](API-UO-UseRec-uk) · [de](API-UO-UseRec-de) · [fr](API-UO-UseRec-fr) · [it](API-UO-UseRec-it) · [es](API-UO-UseRec-es) · [zh-tw](API-UO-UseRec-zh-tw) · [ja](API-UO-UseRec-ja) · [ko](API-UO-UseRec-ko)
+[ru](API-UO-UseRec)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

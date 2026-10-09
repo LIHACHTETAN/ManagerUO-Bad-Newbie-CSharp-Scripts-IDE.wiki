@@ -144,6 +144,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Target) · [en](API-UO-Target-en) · [uk](API-UO-Target-uk) · [de](API-UO-Target-de) · [fr](API-UO-Target-fr) · [it](API-UO-Target-it) · [es](API-UO-Target-es) · [zh-tw](API-UO-Target-zh-tw) · [ja](API-UO-Target-ja) · [ko](API-UO-Target-ko)
+[ru](API-UO-Target)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

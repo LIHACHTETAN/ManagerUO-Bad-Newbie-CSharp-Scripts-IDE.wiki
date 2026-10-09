@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMapCell) · [en](API-UO-GetMapCell-en) · [uk](API-UO-GetMapCell-uk) · [de](API-UO-GetMapCell-de) · [fr](API-UO-GetMapCell-fr) · [it](API-UO-GetMapCell-it) · [es](API-UO-GetMapCell-es) · [zh-tw](API-UO-GetMapCell-zh-tw) · [ja](API-UO-GetMapCell-ja) · [ko](API-UO-GetMapCell-ko)
+[ru](API-UO-GetMapCell)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -145,6 +145,6 @@ END SUB
 
 ---
 
-[ru](API-UO-NumGumpButton) · [en](API-UO-NumGumpButton-en) · [uk](API-UO-NumGumpButton-uk) · [de](API-UO-NumGumpButton-de) · [fr](API-UO-NumGumpButton-fr) · [it](API-UO-NumGumpButton-it) · [es](API-UO-NumGumpButton-es) · [zh-tw](API-UO-NumGumpButton-zh-tw) · [ja](API-UO-NumGumpButton-ja) · [ko](API-UO-NumGumpButton-ko)
+[ru](API-UO-NumGumpButton)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

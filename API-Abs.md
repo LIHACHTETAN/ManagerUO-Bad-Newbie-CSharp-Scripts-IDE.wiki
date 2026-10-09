@@ -148,6 +148,6 @@ END SUB
 
 ---
 
-[ru](API-Abs) · [en](API-Abs-en) · [uk](API-Abs-uk) · [de](API-Abs-de) · [fr](API-Abs-fr) · [it](API-Abs-it) · [es](API-Abs-es) · [zh-tw](API-Abs-zh-tw) · [ja](API-Abs-ja) · [ko](API-Abs-ko)
+[ru](API-Abs)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

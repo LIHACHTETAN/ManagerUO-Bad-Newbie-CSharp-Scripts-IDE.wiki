@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Stamina) · [en](API-UO-Stamina-en) · [uk](API-UO-Stamina-uk) · [de](API-UO-Stamina-de) · [fr](API-UO-Stamina-fr) · [it](API-UO-Stamina-it) · [es](API-UO-Stamina-es) · [zh-tw](API-UO-Stamina-zh-tw) · [ja](API-UO-Stamina-ja) · [ko](API-UO-Stamina-ko)
+[ru](API-UO-Stamina)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

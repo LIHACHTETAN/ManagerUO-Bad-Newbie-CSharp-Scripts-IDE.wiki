@@ -123,6 +123,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-SetArm) · [en](API-UO-SetArm-en) · [uk](API-UO-SetArm-uk) · [de](API-UO-SetArm-de) · [fr](API-UO-SetArm-fr) · [it](API-UO-SetArm-it) · [es](API-UO-SetArm-es) · [zh-tw](API-UO-SetArm-zh-tw) · [ja](API-UO-SetArm-ja) · [ko](API-UO-SetArm-ko)
+[ru](API-UO-SetArm)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

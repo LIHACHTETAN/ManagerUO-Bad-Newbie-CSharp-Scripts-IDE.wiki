@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetHP) · [en](API-UO-GetHP-en) · [uk](API-UO-GetHP-uk) · [de](API-UO-GetHP-de) · [fr](API-UO-GetHP-fr) · [it](API-UO-GetHP-it) · [es](API-UO-GetHP-es) · [zh-tw](API-UO-GetHP-zh-tw) · [ja](API-UO-GetHP-ja) · [ko](API-UO-GetHP-ko)
+[ru](API-UO-GetHP)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

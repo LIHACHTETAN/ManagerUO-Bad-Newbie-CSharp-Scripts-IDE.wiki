@@ -128,6 +128,6 @@ End Sub
 
 ---
 
-[ru](API-UO-PartySay) · [en](API-UO-PartySay-en) · [uk](API-UO-PartySay-uk) · [de](API-UO-PartySay-de) · [fr](API-UO-PartySay-fr) · [it](API-UO-PartySay-it) · [es](API-UO-PartySay-es) · [zh-tw](API-UO-PartySay-zh-tw) · [ja](API-UO-PartySay-ja) · [ko](API-UO-PartySay-ko)
+[ru](API-UO-PartySay)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

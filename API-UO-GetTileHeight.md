@@ -168,6 +168,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetTileHeight) · [en](API-UO-GetTileHeight-en) · [uk](API-UO-GetTileHeight-uk) · [de](API-UO-GetTileHeight-de) · [fr](API-UO-GetTileHeight-fr) · [it](API-UO-GetTileHeight-it) · [es](API-UO-GetTileHeight-es) · [zh-tw](API-UO-GetTileHeight-zh-tw) · [ja](API-UO-GetTileHeight-ja) · [ko](API-UO-GetTileHeight-ko)
+[ru](API-UO-GetTileHeight)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

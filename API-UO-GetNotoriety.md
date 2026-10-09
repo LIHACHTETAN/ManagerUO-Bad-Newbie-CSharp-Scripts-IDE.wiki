@@ -188,6 +188,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetNotoriety) · [en](API-UO-GetNotoriety-en) · [uk](API-UO-GetNotoriety-uk) · [de](API-UO-GetNotoriety-de) · [fr](API-UO-GetNotoriety-fr) · [it](API-UO-GetNotoriety-it) · [es](API-UO-GetNotoriety-es) · [zh-tw](API-UO-GetNotoriety-zh-tw) · [ja](API-UO-GetNotoriety-ja) · [ko](API-UO-GetNotoriety-ko)
+[ru](API-UO-GetNotoriety)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

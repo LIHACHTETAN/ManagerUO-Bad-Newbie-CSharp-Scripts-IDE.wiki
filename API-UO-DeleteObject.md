@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DeleteObject) · [en](API-UO-DeleteObject-en) · [uk](API-UO-DeleteObject-uk) · [de](API-UO-DeleteObject-de) · [fr](API-UO-DeleteObject-fr) · [it](API-UO-DeleteObject-it) · [es](API-UO-DeleteObject-es) · [zh-tw](API-UO-DeleteObject-zh-tw) · [ja](API-UO-DeleteObject-ja) · [ko](API-UO-DeleteObject-ko)
+[ru](API-UO-DeleteObject)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

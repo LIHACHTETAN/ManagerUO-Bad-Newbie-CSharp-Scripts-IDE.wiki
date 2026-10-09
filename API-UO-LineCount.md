@@ -145,6 +145,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LineCount) · [en](API-UO-LineCount-en) · [uk](API-UO-LineCount-uk) · [de](API-UO-LineCount-de) · [fr](API-UO-LineCount-fr) · [it](API-UO-LineCount-it) · [es](API-UO-LineCount-es) · [zh-tw](API-UO-LineCount-zh-tw) · [ja](API-UO-LineCount-ja) · [ko](API-UO-LineCount-ko)
+[ru](API-UO-LineCount)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

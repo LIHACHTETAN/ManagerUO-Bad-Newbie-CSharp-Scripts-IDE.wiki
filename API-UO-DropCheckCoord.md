@@ -116,6 +116,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DropCheckCoord) · [en](API-UO-DropCheckCoord-en) · [uk](API-UO-DropCheckCoord-uk) · [de](API-UO-DropCheckCoord-de) · [fr](API-UO-DropCheckCoord-fr) · [it](API-UO-DropCheckCoord-it) · [es](API-UO-DropCheckCoord-es) · [zh-tw](API-UO-DropCheckCoord-zh-tw) · [ja](API-UO-DropCheckCoord-ja) · [ko](API-UO-DropCheckCoord-ko)
+[ru](API-UO-DropCheckCoord)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

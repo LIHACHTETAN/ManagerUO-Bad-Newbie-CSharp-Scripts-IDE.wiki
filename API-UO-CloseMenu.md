@@ -126,6 +126,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CloseMenu) · [en](API-UO-CloseMenu-en) · [uk](API-UO-CloseMenu-uk) · [de](API-UO-CloseMenu-de) · [fr](API-UO-CloseMenu-fr) · [it](API-UO-CloseMenu-it) · [es](API-UO-CloseMenu-es) · [zh-tw](API-UO-CloseMenu-zh-tw) · [ja](API-UO-CloseMenu-ja) · [ko](API-UO-CloseMenu-ko)
+[ru](API-UO-CloseMenu)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

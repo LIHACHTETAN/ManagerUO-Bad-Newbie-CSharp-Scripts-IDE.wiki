@@ -195,6 +195,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Undress) · [en](API-UO-Undress-en) · [uk](API-UO-Undress-uk) · [de](API-UO-Undress-de) · [fr](API-UO-Undress-fr) · [it](API-UO-Undress-it) · [es](API-UO-Undress-es) · [zh-tw](API-UO-Undress-zh-tw) · [ja](API-UO-Undress-ja) · [ko](API-UO-Undress-ko)
+[ru](API-UO-Undress)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

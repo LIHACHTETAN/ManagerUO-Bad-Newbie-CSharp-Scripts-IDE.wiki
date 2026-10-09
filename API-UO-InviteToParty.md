@@ -134,6 +134,6 @@ End Sub
 
 ---
 
-[ru](API-UO-InviteToParty) · [en](API-UO-InviteToParty-en) · [uk](API-UO-InviteToParty-uk) · [de](API-UO-InviteToParty-de) · [fr](API-UO-InviteToParty-fr) · [it](API-UO-InviteToParty-it) · [es](API-UO-InviteToParty-es) · [zh-tw](API-UO-InviteToParty-zh-tw) · [ja](API-UO-InviteToParty-ja) · [ko](API-UO-InviteToParty-ko)
+[ru](API-UO-InviteToParty)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -159,6 +159,6 @@ END SUB
 
 ---
 
-[ru](API-UO-WaitForTarget) · [en](API-UO-WaitForTarget-en) · [uk](API-UO-WaitForTarget-uk) · [de](API-UO-WaitForTarget-de) · [fr](API-UO-WaitForTarget-fr) · [it](API-UO-WaitForTarget-it) · [es](API-UO-WaitForTarget-es) · [zh-tw](API-UO-WaitForTarget-zh-tw) · [ja](API-UO-WaitForTarget-ja) · [ko](API-UO-WaitForTarget-ko)
+[ru](API-UO-WaitForTarget)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

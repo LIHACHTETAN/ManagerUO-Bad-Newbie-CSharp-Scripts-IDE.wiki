@@ -238,6 +238,6 @@ End Sub
 
 ---
 
-[ru](API-List) · [en](API-List-en) · [uk](API-List-uk) · [de](API-List-de) · [fr](API-List-fr) · [it](API-List-it) · [es](API-List-es) · [zh-tw](API-List-zh-tw) · [ja](API-List-ja) · [ko](API-List-ko)
+[ru](API-List)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CharPrint) · [en](API-UO-CharPrint-en) · [uk](API-UO-CharPrint-uk) · [de](API-UO-CharPrint-de) · [fr](API-UO-CharPrint-fr) · [it](API-UO-CharPrint-it) · [es](API-UO-CharPrint-es) · [zh-tw](API-UO-CharPrint-zh-tw) · [ja](API-UO-CharPrint-ja) · [ko](API-UO-CharPrint-ko)
+[ru](API-UO-CharPrint)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

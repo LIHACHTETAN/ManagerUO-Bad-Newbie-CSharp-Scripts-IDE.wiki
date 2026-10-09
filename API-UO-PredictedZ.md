@@ -174,6 +174,6 @@ END SUB
 
 ---
 
-[ru](API-UO-PredictedZ) · [en](API-UO-PredictedZ-en) · [uk](API-UO-PredictedZ-uk) · [de](API-UO-PredictedZ-de) · [fr](API-UO-PredictedZ-fr) · [it](API-UO-PredictedZ-it) · [es](API-UO-PredictedZ-es) · [zh-tw](API-UO-PredictedZ-zh-tw) · [ja](API-UO-PredictedZ-ja) · [ko](API-UO-PredictedZ-ko)
+[ru](API-UO-PredictedZ)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

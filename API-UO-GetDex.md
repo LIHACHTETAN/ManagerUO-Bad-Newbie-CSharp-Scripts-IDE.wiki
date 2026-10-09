@@ -217,6 +217,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetDex) · [en](API-UO-GetDex-en) · [uk](API-UO-GetDex-uk) · [de](API-UO-GetDex-de) · [fr](API-UO-GetDex-fr) · [it](API-UO-GetDex-it) · [es](API-UO-GetDex-es) · [zh-tw](API-UO-GetDex-zh-tw) · [ja](API-UO-GetDex-ja) · [ko](API-UO-GetDex-ko)
+[ru](API-UO-GetDex)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

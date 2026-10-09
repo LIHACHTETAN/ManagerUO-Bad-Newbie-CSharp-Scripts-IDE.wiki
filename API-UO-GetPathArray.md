@@ -469,6 +469,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetPathArray) · [en](API-UO-GetPathArray-en) · [uk](API-UO-GetPathArray-uk) · [de](API-UO-GetPathArray-de) · [fr](API-UO-GetPathArray-fr) · [it](API-UO-GetPathArray-it) · [es](API-UO-GetPathArray-es) · [zh-tw](API-UO-GetPathArray-zh-tw) · [ja](API-UO-GetPathArray-ja) · [ko](API-UO-GetPathArray-ko)
+[ru](API-UO-GetPathArray)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

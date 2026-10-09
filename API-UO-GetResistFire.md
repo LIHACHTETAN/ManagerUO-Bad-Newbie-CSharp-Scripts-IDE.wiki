@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetResistFire) · [en](API-UO-GetResistFire-en) · [uk](API-UO-GetResistFire-uk) · [de](API-UO-GetResistFire-de) · [fr](API-UO-GetResistFire-fr) · [it](API-UO-GetResistFire-it) · [es](API-UO-GetResistFire-es) · [zh-tw](API-UO-GetResistFire-zh-tw) · [ja](API-UO-GetResistFire-ja) · [ko](API-UO-GetResistFire-ko)
+[ru](API-UO-GetResistFire)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

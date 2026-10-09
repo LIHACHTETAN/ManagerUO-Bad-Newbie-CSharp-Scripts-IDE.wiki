@@ -160,6 +160,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Grab) · [en](API-UO-Grab-en) · [uk](API-UO-Grab-uk) · [de](API-UO-Grab-de) · [fr](API-UO-Grab-fr) · [it](API-UO-Grab-it) · [es](API-UO-Grab-es) · [zh-tw](API-UO-Grab-zh-tw) · [ja](API-UO-Grab-ja) · [ko](API-UO-Grab-ko)
+[ru](API-UO-Grab)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

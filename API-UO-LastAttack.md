@@ -119,6 +119,6 @@ End Sub
 
 ---
 
-[ru](API-UO-LastAttack) · [en](API-UO-LastAttack-en) · [uk](API-UO-LastAttack-uk) · [de](API-UO-LastAttack-de) · [fr](API-UO-LastAttack-fr) · [it](API-UO-LastAttack-it) · [es](API-UO-LastAttack-es) · [zh-tw](API-UO-LastAttack-zh-tw) · [ja](API-UO-LastAttack-ja) · [ko](API-UO-LastAttack-ko)
+[ru](API-UO-LastAttack)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

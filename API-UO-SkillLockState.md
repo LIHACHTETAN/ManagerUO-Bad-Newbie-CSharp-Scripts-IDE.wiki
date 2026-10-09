@@ -164,6 +164,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SkillLockState) · [en](API-UO-SkillLockState-en) · [uk](API-UO-SkillLockState-uk) · [de](API-UO-SkillLockState-de) · [fr](API-UO-SkillLockState-fr) · [it](API-UO-SkillLockState-it) · [es](API-UO-SkillLockState-es) · [zh-tw](API-UO-SkillLockState-zh-tw) · [ja](API-UO-SkillLockState-ja) · [ko](API-UO-SkillLockState-ko)
+[ru](API-UO-SkillLockState)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -114,6 +114,6 @@ End Sub
 
 ---
 
-[ru](API-UO-ShutdownWindows) · [en](API-UO-ShutdownWindows-en) · [uk](API-UO-ShutdownWindows-uk) · [de](API-UO-ShutdownWindows-de) · [fr](API-UO-ShutdownWindows-fr) · [it](API-UO-ShutdownWindows-it) · [es](API-UO-ShutdownWindows-es) · [zh-tw](API-UO-ShutdownWindows-zh-tw) · [ja](API-UO-ShutdownWindows-ja) · [ko](API-UO-ShutdownWindows-ko)
+[ru](API-UO-ShutdownWindows)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

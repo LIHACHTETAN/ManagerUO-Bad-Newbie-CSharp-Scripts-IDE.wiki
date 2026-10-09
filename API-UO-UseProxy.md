@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UseProxy) · [en](API-UO-UseProxy-en) · [uk](API-UO-UseProxy-uk) · [de](API-UO-UseProxy-de) · [fr](API-UO-UseProxy-fr) · [it](API-UO-UseProxy-it) · [es](API-UO-UseProxy-es) · [zh-tw](API-UO-UseProxy-zh-tw) · [ja](API-UO-UseProxy-ja) · [ko](API-UO-UseProxy-ko)
+[ru](API-UO-UseProxy)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

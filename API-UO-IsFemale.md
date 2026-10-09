@@ -171,6 +171,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsFemale) · [en](API-UO-IsFemale-en) · [uk](API-UO-IsFemale-uk) · [de](API-UO-IsFemale-de) · [fr](API-UO-IsFemale-fr) · [it](API-UO-IsFemale-it) · [es](API-UO-IsFemale-es) · [zh-tw](API-UO-IsFemale-zh-tw) · [ja](API-UO-IsFemale-ja) · [ko](API-UO-IsFemale-ko)
+[ru](API-UO-IsFemale)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

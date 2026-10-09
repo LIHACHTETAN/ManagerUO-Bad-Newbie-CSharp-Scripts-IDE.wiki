@@ -122,6 +122,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Resend) · [en](API-UO-Resend-en) · [uk](API-UO-Resend-uk) · [de](API-UO-Resend-de) · [fr](API-UO-Resend-fr) · [it](API-UO-Resend-it) · [es](API-UO-Resend-es) · [zh-tw](API-UO-Resend-zh-tw) · [ja](API-UO-Resend-ja) · [ko](API-UO-Resend-ko)
+[ru](API-UO-Resend)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

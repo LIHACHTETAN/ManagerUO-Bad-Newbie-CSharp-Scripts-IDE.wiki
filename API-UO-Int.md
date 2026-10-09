@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Int) · [en](API-UO-Int-en) · [uk](API-UO-Int-uk) · [de](API-UO-Int-de) · [fr](API-UO-Int-fr) · [it](API-UO-Int-it) · [es](API-UO-Int-es) · [zh-tw](API-UO-Int-zh-tw) · [ja](API-UO-Int-ja) · [ko](API-UO-Int-ko)
+[ru](API-UO-Int)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

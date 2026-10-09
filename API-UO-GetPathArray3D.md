@@ -180,6 +180,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetPathArray3D) · [en](API-UO-GetPathArray3D-en) · [uk](API-UO-GetPathArray3D-uk) · [de](API-UO-GetPathArray3D-de) · [fr](API-UO-GetPathArray3D-fr) · [it](API-UO-GetPathArray3D-it) · [es](API-UO-GetPathArray3D-es) · [zh-tw](API-UO-GetPathArray3D-zh-tw) · [ja](API-UO-GetPathArray3D-ja) · [ko](API-UO-GetPathArray3D-ko)
+[ru](API-UO-GetPathArray3D)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

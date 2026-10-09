@@ -171,6 +171,6 @@ END SUB
 
 ---
 
-[ru](API-UO-PredictedY) · [en](API-UO-PredictedY-en) · [uk](API-UO-PredictedY-uk) · [de](API-UO-PredictedY-de) · [fr](API-UO-PredictedY-fr) · [it](API-UO-PredictedY-it) · [es](API-UO-PredictedY-es) · [zh-tw](API-UO-PredictedY-zh-tw) · [ja](API-UO-PredictedY-ja) · [ko](API-UO-PredictedY-ko)
+[ru](API-UO-PredictedY)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

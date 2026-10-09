@@ -141,6 +141,6 @@ END SUB
 
 ---
 
-[ru](API-val) · [en](API-val-en) · [uk](API-val-uk) · [de](API-val-de) · [fr](API-val-fr) · [it](API-val-it) · [es](API-val-es) · [zh-tw](API-val-zh-tw) · [ja](API-val-ja) · [ko](API-val-ko)
+[ru](API-val)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

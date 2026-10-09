@@ -250,6 +250,6 @@ END SUB
 
 ---
 
-[ru](API-UO-PMove) · [en](API-UO-PMove-en) · [uk](API-UO-PMove-uk) · [de](API-UO-PMove-de) · [fr](API-UO-PMove-fr) · [it](API-UO-PMove-it) · [es](API-UO-PMove-es) · [zh-tw](API-UO-PMove-zh-tw) · [ja](API-UO-PMove-ja) · [ko](API-UO-PMove-ko)
+[ru](API-UO-PMove)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

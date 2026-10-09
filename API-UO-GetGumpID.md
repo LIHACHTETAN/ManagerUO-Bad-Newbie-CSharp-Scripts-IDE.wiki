@@ -136,6 +136,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetGumpID) · [en](API-UO-GetGumpID-en) · [uk](API-UO-GetGumpID-uk) · [de](API-UO-GetGumpID-de) · [fr](API-UO-GetGumpID-fr) · [it](API-UO-GetGumpID-it) · [es](API-UO-GetGumpID-es) · [zh-tw](API-UO-GetGumpID-zh-tw) · [ja](API-UO-GetGumpID-ja) · [ko](API-UO-GetGumpID-ko)
+[ru](API-UO-GetGumpID)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

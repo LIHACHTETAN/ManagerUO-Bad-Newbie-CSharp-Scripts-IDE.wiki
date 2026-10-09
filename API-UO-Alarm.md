@@ -125,6 +125,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Alarm) · [en](API-UO-Alarm-en) · [uk](API-UO-Alarm-uk) · [de](API-UO-Alarm-de) · [fr](API-UO-Alarm-fr) · [it](API-UO-Alarm-it) · [es](API-UO-Alarm-es) · [zh-tw](API-UO-Alarm-zh-tw) · [ja](API-UO-Alarm-ja) · [ko](API-UO-Alarm-ko)
+[ru](API-UO-Alarm)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

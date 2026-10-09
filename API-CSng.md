@@ -133,6 +133,6 @@ END SUB
 
 ---
 
-[ru](API-CSng) · [en](API-CSng-en) · [uk](API-CSng-uk) · [de](API-CSng-de) · [fr](API-CSng-fr) · [it](API-CSng-it) · [es](API-CSng-es) · [zh-tw](API-CSng-zh-tw) · [ja](API-CSng-ja) · [ko](API-CSng-ko)
+[ru](API-CSng)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

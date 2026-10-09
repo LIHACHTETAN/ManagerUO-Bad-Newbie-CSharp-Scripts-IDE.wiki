@@ -160,6 +160,6 @@ END SUB
 
 ---
 
-[ru](API-UO-TargetPresent) · [en](API-UO-TargetPresent-en) · [uk](API-UO-TargetPresent-uk) · [de](API-UO-TargetPresent-de) · [fr](API-UO-TargetPresent-fr) · [it](API-UO-TargetPresent-it) · [es](API-UO-TargetPresent-es) · [zh-tw](API-UO-TargetPresent-zh-tw) · [ja](API-UO-TargetPresent-ja) · [ko](API-UO-TargetPresent-ko)
+[ru](API-UO-TargetPresent)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

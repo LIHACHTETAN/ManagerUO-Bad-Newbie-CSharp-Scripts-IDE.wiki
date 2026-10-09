@@ -174,6 +174,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetNextStepZ) · [en](API-UO-GetNextStepZ-en) · [uk](API-UO-GetNextStepZ-uk) · [de](API-UO-GetNextStepZ-de) · [fr](API-UO-GetNextStepZ-fr) · [it](API-UO-GetNextStepZ-it) · [es](API-UO-GetNextStepZ-es) · [zh-tw](API-UO-GetNextStepZ-zh-tw) · [ja](API-UO-GetNextStepZ-ja) · [ko](API-UO-GetNextStepZ-ko)
+[ru](API-UO-GetNextStepZ)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -158,6 +158,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetSex) · [en](API-UO-GetSex-en) · [uk](API-UO-GetSex-uk) · [de](API-UO-GetSex-de) · [fr](API-UO-GetSex-fr) · [it](API-UO-GetSex-it) · [es](API-UO-GetSex-es) · [zh-tw](API-UO-GetSex-zh-tw) · [ja](API-UO-GetSex-ja) · [ko](API-UO-GetSex-ko)
+[ru](API-UO-GetSex)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

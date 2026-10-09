@@ -129,6 +129,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ClientInfo) · [en](API-UO-ClientInfo-en) · [uk](API-UO-ClientInfo-uk) · [de](API-UO-ClientInfo-de) · [fr](API-UO-ClientInfo-fr) · [it](API-UO-ClientInfo-it) · [es](API-UO-ClientInfo-es) · [zh-tw](API-UO-ClientInfo-zh-tw) · [ja](API-UO-ClientInfo-ja) · [ko](API-UO-ClientInfo-ko)
+[ru](API-UO-ClientInfo)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

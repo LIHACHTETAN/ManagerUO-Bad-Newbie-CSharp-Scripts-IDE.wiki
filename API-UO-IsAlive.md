@@ -159,6 +159,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsAlive) · [en](API-UO-IsAlive-en) · [uk](API-UO-IsAlive-uk) · [de](API-UO-IsAlive-de) · [fr](API-UO-IsAlive-fr) · [it](API-UO-IsAlive-it) · [es](API-UO-IsAlive-es) · [zh-tw](API-UO-IsAlive-zh-tw) · [ja](API-UO-IsAlive-ja) · [ko](API-UO-IsAlive-ko)
+[ru](API-UO-IsAlive)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

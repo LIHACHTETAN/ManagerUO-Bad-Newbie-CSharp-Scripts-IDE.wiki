@@ -181,6 +181,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-GetShopList) · [en](API-UO-GetShopList-en) · [uk](API-UO-GetShopList-uk) · [de](API-UO-GetShopList-de) · [fr](API-UO-GetShopList-fr) · [it](API-UO-GetShopList-it) · [es](API-UO-GetShopList-es) · [zh-tw](API-UO-GetShopList-zh-tw) · [ja](API-UO-GetShopList-ja) · [ko](API-UO-GetShopList-ko)
+[ru](API-UO-GetShopList)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

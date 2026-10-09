@@ -123,6 +123,6 @@ End Sub
 
 ---
 
-[ru](API-UO-MenuHookPresent) · [en](API-UO-MenuHookPresent-en) · [uk](API-UO-MenuHookPresent-uk) · [de](API-UO-MenuHookPresent-de) · [fr](API-UO-MenuHookPresent-fr) · [it](API-UO-MenuHookPresent-it) · [es](API-UO-MenuHookPresent-es) · [zh-tw](API-UO-MenuHookPresent-zh-tw) · [ja](API-UO-MenuHookPresent-ja) · [ko](API-UO-MenuHookPresent-ko)
+[ru](API-UO-MenuHookPresent)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

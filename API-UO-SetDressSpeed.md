@@ -113,6 +113,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetDressSpeed) · [en](API-UO-SetDressSpeed-en) · [uk](API-UO-SetDressSpeed-uk) · [de](API-UO-SetDressSpeed-de) · [fr](API-UO-SetDressSpeed-fr) · [it](API-UO-SetDressSpeed-it) · [es](API-UO-SetDressSpeed-es) · [zh-tw](API-UO-SetDressSpeed-zh-tw) · [ja](API-UO-SetDressSpeed-ja) · [ko](API-UO-SetDressSpeed-ko)
+[ru](API-UO-SetDressSpeed)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -135,6 +135,6 @@ END SUB
 
 ---
 
-[ru](API-UO-BookClearText) · [en](API-UO-BookClearText-en) · [uk](API-UO-BookClearText-uk) · [de](API-UO-BookClearText-de) · [fr](API-UO-BookClearText-fr) · [it](API-UO-BookClearText-it) · [es](API-UO-BookClearText-es) · [zh-tw](API-UO-BookClearText-zh-tw) · [ja](API-UO-BookClearText-ja) · [ko](API-UO-BookClearText-ko)
+[ru](API-UO-BookClearText)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

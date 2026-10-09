@@ -248,6 +248,6 @@ End Sub
 
 ---
 
-[ru](API-Dictionary) · [en](API-Dictionary-en) · [uk](API-Dictionary-uk) · [de](API-Dictionary-de) · [fr](API-Dictionary-fr) · [it](API-Dictionary-it) · [es](API-Dictionary-es) · [zh-tw](API-Dictionary-zh-tw) · [ja](API-Dictionary-ja) · [ko](API-Dictionary-ko)
+[ru](API-Dictionary)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

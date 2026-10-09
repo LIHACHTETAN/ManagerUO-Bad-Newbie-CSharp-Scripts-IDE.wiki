@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Msg) · [en](API-UO-Msg-en) · [uk](API-UO-Msg-uk) · [de](API-UO-Msg-de) · [fr](API-UO-Msg-fr) · [it](API-UO-Msg-it) · [es](API-UO-Msg-es) · [zh-tw](API-UO-Msg-zh-tw) · [ja](API-UO-Msg-ja) · [ko](API-UO-Msg-ko)
+[ru](API-UO-Msg)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

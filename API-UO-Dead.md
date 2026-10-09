@@ -180,6 +180,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Dead) · [en](API-UO-Dead-en) · [uk](API-UO-Dead-uk) · [de](API-UO-Dead-de) · [fr](API-UO-Dead-fr) · [it](API-UO-Dead-it) · [es](API-UO-Dead-es) · [zh-tw](API-UO-Dead-zh-tw) · [ja](API-UO-Dead-ja) · [ko](API-UO-Dead-ko)
+[ru](API-UO-Dead)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

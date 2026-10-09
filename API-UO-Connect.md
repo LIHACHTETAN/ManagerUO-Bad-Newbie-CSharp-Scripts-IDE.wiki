@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Connect) · [en](API-UO-Connect-en) · [uk](API-UO-Connect-uk) · [de](API-UO-Connect-de) · [fr](API-UO-Connect-fr) · [it](API-UO-Connect-it) · [es](API-UO-Connect-es) · [zh-tw](API-UO-Connect-zh-tw) · [ja](API-UO-Connect-ja) · [ko](API-UO-Connect-ko)
+[ru](API-UO-Connect)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

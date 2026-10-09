@@ -202,6 +202,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetJournalLine) · [en](API-UO-SetJournalLine-en) · [uk](API-UO-SetJournalLine-uk) · [de](API-UO-SetJournalLine-de) · [fr](API-UO-SetJournalLine-fr) · [it](API-UO-SetJournalLine-it) · [es](API-UO-SetJournalLine-es) · [zh-tw](API-UO-SetJournalLine-zh-tw) · [ja](API-UO-SetJournalLine-ja) · [ko](API-UO-SetJournalLine-ko)
+[ru](API-UO-SetJournalLine)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

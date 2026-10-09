@@ -158,6 +158,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStam) · [en](API-UO-GetStam-en) · [uk](API-UO-GetStam-uk) · [de](API-UO-GetStam-de) · [fr](API-UO-GetStam-fr) · [it](API-UO-GetStam-it) · [es](API-UO-GetStam-es) · [zh-tw](API-UO-GetStam-zh-tw) · [ja](API-UO-GetStam-ja) · [ko](API-UO-GetStam-ko)
+[ru](API-UO-GetStam)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

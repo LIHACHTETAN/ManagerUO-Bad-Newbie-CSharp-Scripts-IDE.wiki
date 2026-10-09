@@ -119,6 +119,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AutoBuyEx) · [en](API-UO-AutoBuyEx-en) · [uk](API-UO-AutoBuyEx-uk) · [de](API-UO-AutoBuyEx-de) · [fr](API-UO-AutoBuyEx-fr) · [it](API-UO-AutoBuyEx-it) · [es](API-UO-AutoBuyEx-es) · [zh-tw](API-UO-AutoBuyEx-zh-tw) · [ja](API-UO-AutoBuyEx-ja) · [ko](API-UO-AutoBuyEx-ko)
+[ru](API-UO-AutoBuyEx)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

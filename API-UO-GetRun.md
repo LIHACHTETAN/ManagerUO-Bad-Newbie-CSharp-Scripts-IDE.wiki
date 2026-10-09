@@ -194,6 +194,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetRun) · [en](API-UO-GetRun-en) · [uk](API-UO-GetRun-uk) · [de](API-UO-GetRun-de) · [fr](API-UO-GetRun-fr) · [it](API-UO-GetRun-it) · [es](API-UO-GetRun-es) · [zh-tw](API-UO-GetRun-zh-tw) · [ja](API-UO-GetRun-ja) · [ko](API-UO-GetRun-ko)
+[ru](API-UO-GetRun)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

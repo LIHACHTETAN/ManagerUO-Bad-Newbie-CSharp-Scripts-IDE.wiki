@@ -116,6 +116,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FixWalk) · [en](API-UO-FixWalk-en) · [uk](API-UO-FixWalk-uk) · [de](API-UO-FixWalk-de) · [fr](API-UO-FixWalk-fr) · [it](API-UO-FixWalk-it) · [es](API-UO-FixWalk-es) · [zh-tw](API-UO-FixWalk-zh-tw) · [ja](API-UO-FixWalk-ja) · [ko](API-UO-FixWalk-ko)
+[ru](API-UO-FixWalk)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

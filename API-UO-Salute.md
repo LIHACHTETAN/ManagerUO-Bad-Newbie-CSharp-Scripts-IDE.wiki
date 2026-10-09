@@ -122,6 +122,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Salute) · [en](API-UO-Salute-en) · [uk](API-UO-Salute-uk) · [de](API-UO-Salute-de) · [fr](API-UO-Salute-fr) · [it](API-UO-Salute-it) · [es](API-UO-Salute-es) · [zh-tw](API-UO-Salute-zh-tw) · [ja](API-UO-Salute-ja) · [ko](API-UO-Salute-ko)
+[ru](API-UO-Salute)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

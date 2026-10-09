@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FilterSpeech) · [en](API-UO-FilterSpeech-en) · [uk](API-UO-FilterSpeech-uk) · [de](API-UO-FilterSpeech-de) · [fr](API-UO-FilterSpeech-fr) · [it](API-UO-FilterSpeech-it) · [es](API-UO-FilterSpeech-es) · [zh-tw](API-UO-FilterSpeech-zh-tw) · [ja](API-UO-FilterSpeech-ja) · [ko](API-UO-FilterSpeech-ko)
+[ru](API-UO-FilterSpeech)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

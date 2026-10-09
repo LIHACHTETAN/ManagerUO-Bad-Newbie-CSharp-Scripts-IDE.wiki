@@ -160,6 +160,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UseAbility) · [en](API-UO-UseAbility-en) · [uk](API-UO-UseAbility-uk) · [de](API-UO-UseAbility-de) · [fr](API-UO-UseAbility-fr) · [it](API-UO-UseAbility-it) · [es](API-UO-UseAbility-es) · [zh-tw](API-UO-UseAbility-zh-tw) · [ja](API-UO-UseAbility-ja) · [ko](API-UO-UseAbility-ko)
+[ru](API-UO-UseAbility)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

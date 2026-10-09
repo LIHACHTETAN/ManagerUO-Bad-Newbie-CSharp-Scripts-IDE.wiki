@@ -140,6 +140,6 @@ END SUB
 
 ---
 
-[ru](API-String) · [en](API-String-en) · [uk](API-String-uk) · [de](API-String-de) · [fr](API-String-fr) · [it](API-String-it) · [es](API-String-es) · [zh-tw](API-String-zh-tw) · [ja](API-String-ja) · [ko](API-String-ko)
+[ru](API-String)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -143,6 +143,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GListGet) · [en](API-UO-GListGet-en) · [uk](API-UO-GListGet-uk) · [de](API-UO-GListGet-de) · [fr](API-UO-GListGet-fr) · [it](API-UO-GListGet-it) · [es](API-UO-GListGet-es) · [zh-tw](API-UO-GListGet-zh-tw) · [ja](API-UO-GListGet-ja) · [ko](API-UO-GListGet-ko)
+[ru](API-UO-GListGet)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

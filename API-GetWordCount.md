@@ -173,6 +173,6 @@ END SUB
 
 ---
 
-[ru](API-GetWordCount) · [en](API-GetWordCount-en) · [uk](API-GetWordCount-uk) · [de](API-GetWordCount-de) · [fr](API-GetWordCount-fr) · [it](API-GetWordCount-it) · [es](API-GetWordCount-es) · [zh-tw](API-GetWordCount-zh-tw) · [ja](API-GetWordCount-ja) · [ko](API-GetWordCount-ko)
+[ru](API-GetWordCount)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

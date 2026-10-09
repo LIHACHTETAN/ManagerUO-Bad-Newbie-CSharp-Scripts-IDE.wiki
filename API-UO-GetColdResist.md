@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetColdResist) · [en](API-UO-GetColdResist-en) · [uk](API-UO-GetColdResist-uk) · [de](API-UO-GetColdResist-de) · [fr](API-UO-GetColdResist-fr) · [it](API-UO-GetColdResist-it) · [es](API-UO-GetColdResist-es) · [zh-tw](API-UO-GetColdResist-zh-tw) · [ja](API-UO-GetColdResist-ja) · [ko](API-UO-GetColdResist-ko)
+[ru](API-UO-GetColdResist)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

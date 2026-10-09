@@ -126,6 +126,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddDir) · [en](API-UO-AddDir-en) · [uk](API-UO-AddDir-uk) · [de](API-UO-AddDir-de) · [fr](API-UO-AddDir-fr) · [it](API-UO-AddDir-it) · [es](API-UO-AddDir-es) · [zh-tw](API-UO-AddDir-zh-tw) · [ja](API-UO-AddDir-ja) · [ko](API-UO-AddDir-ko)
+[ru](API-UO-AddDir)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

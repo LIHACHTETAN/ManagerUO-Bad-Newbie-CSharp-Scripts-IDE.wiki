@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsHouse) · [en](API-UO-IsHouse-en) · [uk](API-UO-IsHouse-uk) · [de](API-UO-IsHouse-de) · [fr](API-UO-IsHouse-fr) · [it](API-UO-IsHouse-it) · [es](API-UO-IsHouse-es) · [zh-tw](API-UO-IsHouse-zh-tw) · [ja](API-UO-IsHouse-ja) · [ko](API-UO-IsHouse-ko)
+[ru](API-UO-IsHouse)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

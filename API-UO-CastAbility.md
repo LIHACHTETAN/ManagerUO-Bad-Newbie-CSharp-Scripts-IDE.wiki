@@ -272,6 +272,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CastAbility) · [en](API-UO-CastAbility-en) · [uk](API-UO-CastAbility-uk) · [de](API-UO-CastAbility-de) · [fr](API-UO-CastAbility-fr) · [it](API-UO-CastAbility-it) · [es](API-UO-CastAbility-es) · [zh-tw](API-UO-CastAbility-zh-tw) · [ja](API-UO-CastAbility-ja) · [ko](API-UO-CastAbility-ko)
+[ru](API-UO-CastAbility)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

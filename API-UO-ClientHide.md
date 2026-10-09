@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClientHide) · [en](API-UO-ClientHide-en) · [uk](API-UO-ClientHide-uk) · [de](API-UO-ClientHide-de) · [fr](API-UO-ClientHide-fr) · [it](API-UO-ClientHide-it) · [es](API-UO-ClientHide-es) · [zh-tw](API-UO-ClientHide-zh-tw) · [ja](API-UO-ClientHide-ja) · [ko](API-UO-ClientHide-ko)
+[ru](API-UO-ClientHide)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

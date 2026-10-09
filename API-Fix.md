@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-Fix) · [en](API-Fix-en) · [uk](API-Fix-uk) · [de](API-Fix-de) · [fr](API-Fix-fr) · [it](API-Fix-it) · [es](API-Fix-es) · [zh-tw](API-Fix-zh-tw) · [ja](API-Fix-ja) · [ko](API-Fix-ko)
+[ru](API-Fix)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

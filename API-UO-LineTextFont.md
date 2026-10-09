@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LineTextFont) · [en](API-UO-LineTextFont-en) · [uk](API-UO-LineTextFont-uk) · [de](API-UO-LineTextFont-de) · [fr](API-UO-LineTextFont-fr) · [it](API-UO-LineTextFont-it) · [es](API-UO-LineTextFont-es) · [zh-tw](API-UO-LineTextFont-zh-tw) · [ja](API-UO-LineTextFont-ja) · [ko](API-UO-LineTextFont-ko)
+[ru](API-UO-LineTextFont)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

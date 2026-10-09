@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-LCase) · [en](API-LCase-en) · [uk](API-LCase-uk) · [de](API-LCase-de) · [fr](API-LCase-fr) · [it](API-LCase-it) · [es](API-LCase-es) · [zh-tw](API-LCase-zh-tw) · [ja](API-LCase-ja) · [ko](API-LCase-ko)
+[ru](API-LCase)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

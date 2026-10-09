@@ -145,6 +145,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetRec) · [en](API-UO-SetRec-en) · [uk](API-UO-SetRec-uk) · [de](API-UO-SetRec-de) · [fr](API-UO-SetRec-fr) · [it](API-UO-SetRec-it) · [es](API-UO-SetRec-es) · [zh-tw](API-UO-SetRec-zh-tw) · [ja](API-UO-SetRec-ja) · [ko](API-UO-SetRec-ko)
+[ru](API-UO-SetRec)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -188,6 +188,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-UnequipItems) · [en](API-UO-UnequipItems-en) · [uk](API-UO-UnequipItems-uk) · [de](API-UO-UnequipItems-de) · [fr](API-UO-UnequipItems-fr) · [it](API-UO-UnequipItems-it) · [es](API-UO-UnequipItems-es) · [zh-tw](API-UO-UnequipItems-zh-tw) · [ja](API-UO-UnequipItems-ja) · [ko](API-UO-UnequipItems-ko)
+[ru](API-UO-UnequipItems)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

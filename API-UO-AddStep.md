@@ -116,6 +116,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddStep) · [en](API-UO-AddStep-en) · [uk](API-UO-AddStep-uk) · [de](API-UO-AddStep-de) · [fr](API-UO-AddStep-fr) · [it](API-UO-AddStep-it) · [es](API-UO-AddStep-es) · [zh-tw](API-UO-AddStep-zh-tw) · [ja](API-UO-AddStep-ja) · [ko](API-UO-AddStep-ko)
+[ru](API-UO-AddStep)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

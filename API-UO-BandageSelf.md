@@ -128,6 +128,6 @@ END SUB
 
 ---
 
-[ru](API-UO-BandageSelf) · [en](API-UO-BandageSelf-en) · [uk](API-UO-BandageSelf-uk) · [de](API-UO-BandageSelf-de) · [fr](API-UO-BandageSelf-fr) · [it](API-UO-BandageSelf-it) · [es](API-UO-BandageSelf-es) · [zh-tw](API-UO-BandageSelf-zh-tw) · [ja](API-UO-BandageSelf-ja) · [ko](API-UO-BandageSelf-ko)
+[ru](API-UO-BandageSelf)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

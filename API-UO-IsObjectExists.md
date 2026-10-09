@@ -157,6 +157,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsObjectExists) · [en](API-UO-IsObjectExists-en) · [uk](API-UO-IsObjectExists-uk) · [de](API-UO-IsObjectExists-de) · [fr](API-UO-IsObjectExists-fr) · [it](API-UO-IsObjectExists-it) · [es](API-UO-IsObjectExists-es) · [zh-tw](API-UO-IsObjectExists-zh-tw) · [ja](API-UO-IsObjectExists-ja) · [ko](API-UO-IsObjectExists-ko)
+[ru](API-UO-IsObjectExists)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -350,6 +350,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Random) · [en](API-UO-Random-en) · [uk](API-UO-Random-uk) · [de](API-UO-Random-de) · [fr](API-UO-Random-fr) · [it](API-UO-Random-it) · [es](API-UO-Random-es) · [zh-tw](API-UO-Random-zh-tw) · [ja](API-UO-Random-ja) · [ko](API-UO-Random-ko)
+[ru](API-UO-Random)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

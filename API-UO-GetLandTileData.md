@@ -302,6 +302,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetLandTileData) · [en](API-UO-GetLandTileData-en) · [uk](API-UO-GetLandTileData-uk) · [de](API-UO-GetLandTileData-de) · [fr](API-UO-GetLandTileData-fr) · [it](API-UO-GetLandTileData-it) · [es](API-UO-GetLandTileData-es) · [zh-tw](API-UO-GetLandTileData-zh-tw) · [ja](API-UO-GetLandTileData-ja) · [ko](API-UO-GetLandTileData-ko)
+[ru](API-UO-GetLandTileData)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

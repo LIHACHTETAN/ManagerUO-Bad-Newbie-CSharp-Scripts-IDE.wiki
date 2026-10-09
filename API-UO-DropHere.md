@@ -147,6 +147,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DropHere) · [en](API-UO-DropHere-en) · [uk](API-UO-DropHere-uk) · [de](API-UO-DropHere-de) · [fr](API-UO-DropHere-fr) · [it](API-UO-DropHere-it) · [es](API-UO-DropHere-es) · [zh-tw](API-UO-DropHere-zh-tw) · [ja](API-UO-DropHere-ja) · [ko](API-UO-DropHere-ko)
+[ru](API-UO-DropHere)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

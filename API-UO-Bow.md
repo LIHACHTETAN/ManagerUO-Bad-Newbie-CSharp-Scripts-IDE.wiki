@@ -125,6 +125,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Bow) · [en](API-UO-Bow-en) · [uk](API-UO-Bow-uk) · [de](API-UO-Bow-de) · [fr](API-UO-Bow-fr) · [it](API-UO-Bow-it) · [es](API-UO-Bow-es) · [zh-tw](API-UO-Bow-zh-tw) · [ja](API-UO-Bow-ja) · [ko](API-UO-Bow-ko)
+[ru](API-UO-Bow)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

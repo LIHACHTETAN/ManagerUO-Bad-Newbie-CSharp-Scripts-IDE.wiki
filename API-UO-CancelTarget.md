@@ -220,6 +220,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CancelTarget) · [en](API-UO-CancelTarget-en) · [uk](API-UO-CancelTarget-uk) · [de](API-UO-CancelTarget-de) · [fr](API-UO-CancelTarget-fr) · [it](API-UO-CancelTarget-it) · [es](API-UO-CancelTarget-es) · [zh-tw](API-UO-CancelTarget-zh-tw) · [ja](API-UO-CancelTarget-ja) · [ko](API-UO-CancelTarget-ko)
+[ru](API-UO-CancelTarget)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -117,6 +117,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FixTalk) · [en](API-UO-FixTalk-en) · [uk](API-UO-FixTalk-uk) · [de](API-UO-FixTalk-de) · [fr](API-UO-FixTalk-fr) · [it](API-UO-FixTalk-it) · [es](API-UO-FixTalk-es) · [zh-tw](API-UO-FixTalk-zh-tw) · [ja](API-UO-FixTalk-ja) · [ko](API-UO-FixTalk-ko)
+[ru](API-UO-FixTalk)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

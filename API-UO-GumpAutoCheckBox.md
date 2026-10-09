@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GumpAutoCheckBox) · [en](API-UO-GumpAutoCheckBox-en) · [uk](API-UO-GumpAutoCheckBox-uk) · [de](API-UO-GumpAutoCheckBox-de) · [fr](API-UO-GumpAutoCheckBox-fr) · [it](API-UO-GumpAutoCheckBox-it) · [es](API-UO-GumpAutoCheckBox-es) · [zh-tw](API-UO-GumpAutoCheckBox-zh-tw) · [ja](API-UO-GumpAutoCheckBox-ja) · [ko](API-UO-GumpAutoCheckBox-ko)
+[ru](API-UO-GumpAutoCheckBox)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -142,6 +142,6 @@ END SUB
 
 ---
 
-[ru](API-UO-BookGetPageText) · [en](API-UO-BookGetPageText-en) · [uk](API-UO-BookGetPageText-uk) · [de](API-UO-BookGetPageText-de) · [fr](API-UO-BookGetPageText-fr) · [it](API-UO-BookGetPageText-it) · [es](API-UO-BookGetPageText-es) · [zh-tw](API-UO-BookGetPageText-zh-tw) · [ja](API-UO-BookGetPageText-ja) · [ko](API-UO-BookGetPageText-ko)
+[ru](API-UO-BookGetPageText)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

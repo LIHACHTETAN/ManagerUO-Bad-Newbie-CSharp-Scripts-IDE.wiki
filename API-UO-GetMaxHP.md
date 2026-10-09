@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMaxHP) · [en](API-UO-GetMaxHP-en) · [uk](API-UO-GetMaxHP-uk) · [de](API-UO-GetMaxHP-de) · [fr](API-UO-GetMaxHP-fr) · [it](API-UO-GetMaxHP-it) · [es](API-UO-GetMaxHP-es) · [zh-tw](API-UO-GetMaxHP-zh-tw) · [ja](API-UO-GetMaxHP-ja) · [ko](API-UO-GetMaxHP-ko)
+[ru](API-UO-GetMaxHP)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

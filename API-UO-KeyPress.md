@@ -140,6 +140,6 @@ End Sub
 
 ---
 
-[ru](API-UO-KeyPress) · [en](API-UO-KeyPress-en) · [uk](API-UO-KeyPress-uk) · [de](API-UO-KeyPress-de) · [fr](API-UO-KeyPress-fr) · [it](API-UO-KeyPress-it) · [es](API-UO-KeyPress-es) · [zh-tw](API-UO-KeyPress-zh-tw) · [ja](API-UO-KeyPress-ja) · [ko](API-UO-KeyPress-ko)
+[ru](API-UO-KeyPress)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

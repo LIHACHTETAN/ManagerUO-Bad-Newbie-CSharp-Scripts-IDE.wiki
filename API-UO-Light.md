@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Light) · [en](API-UO-Light-en) · [uk](API-UO-Light-uk) · [de](API-UO-Light-de) · [fr](API-UO-Light-fr) · [it](API-UO-Light-it) · [es](API-UO-Light-es) · [zh-tw](API-UO-Light-zh-tw) · [ja](API-UO-Light-ja) · [ko](API-UO-Light-ko)
+[ru](API-UO-Light)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

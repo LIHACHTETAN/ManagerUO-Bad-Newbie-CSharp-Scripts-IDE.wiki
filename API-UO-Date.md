@@ -140,6 +140,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Date) · [en](API-UO-Date-en) · [uk](API-UO-Date-uk) · [de](API-UO-Date-de) · [fr](API-UO-Date-fr) · [it](API-UO-Date-it) · [es](API-UO-Date-es) · [zh-tw](API-UO-Date-zh-tw) · [ja](API-UO-Date-ja) · [ko](API-UO-Date-ko)
+[ru](API-UO-Date)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -129,6 +129,6 @@ END SUB
 
 ---
 
-[ru](API-Hex) · [en](API-Hex-en) · [uk](API-Hex-uk) · [de](API-Hex-de) · [fr](API-Hex-fr) · [it](API-Hex-it) · [es](API-Hex-es) · [zh-tw](API-Hex-zh-tw) · [ja](API-Hex-ja) · [ko](API-Hex-ko)
+[ru](API-Hex)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

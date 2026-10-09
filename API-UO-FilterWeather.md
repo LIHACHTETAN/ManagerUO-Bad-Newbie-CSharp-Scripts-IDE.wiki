@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FilterWeather) · [en](API-UO-FilterWeather-en) · [uk](API-UO-FilterWeather-uk) · [de](API-UO-FilterWeather-de) · [fr](API-UO-FilterWeather-fr) · [it](API-UO-FilterWeather-it) · [es](API-UO-FilterWeather-es) · [zh-tw](API-UO-FilterWeather-zh-tw) · [ja](API-UO-FilterWeather-ja) · [ko](API-UO-FilterWeather-ko)
+[ru](API-UO-FilterWeather)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

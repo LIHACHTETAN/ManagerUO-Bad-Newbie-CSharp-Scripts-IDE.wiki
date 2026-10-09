@@ -172,6 +172,6 @@ End Function
 
 ---
 
-[ru](API-UO-Online) · [en](API-UO-Online-en) · [uk](API-UO-Online-uk) · [de](API-UO-Online-de) · [fr](API-UO-Online-fr) · [it](API-UO-Online-it) · [es](API-UO-Online-es) · [zh-tw](API-UO-Online-zh-tw) · [ja](API-UO-Online-ja) · [ko](API-UO-Online-ko)
+[ru](API-UO-Online)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

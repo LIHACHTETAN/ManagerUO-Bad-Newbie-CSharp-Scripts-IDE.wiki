@@ -142,6 +142,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MoveOff) · [en](API-UO-MoveOff-en) · [uk](API-UO-MoveOff-uk) · [de](API-UO-MoveOff-de) · [fr](API-UO-MoveOff-fr) · [it](API-UO-MoveOff-it) · [es](API-UO-MoveOff-es) · [zh-tw](API-UO-MoveOff-zh-tw) · [ja](API-UO-MoveOff-ja) · [ko](API-UO-MoveOff-ko)
+[ru](API-UO-MoveOff)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

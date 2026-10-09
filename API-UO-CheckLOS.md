@@ -301,6 +301,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CheckLOS) · [en](API-UO-CheckLOS-en) · [uk](API-UO-CheckLOS-uk) · [de](API-UO-CheckLOS-de) · [fr](API-UO-CheckLOS-fr) · [it](API-UO-CheckLOS-it) · [es](API-UO-CheckLOS-es) · [zh-tw](API-UO-CheckLOS-zh-tw) · [ja](API-UO-CheckLOS-ja) · [ko](API-UO-CheckLOS-ko)
+[ru](API-UO-CheckLOS)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

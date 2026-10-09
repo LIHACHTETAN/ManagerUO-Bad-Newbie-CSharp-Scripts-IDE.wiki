@@ -168,6 +168,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetDexterity) · [en](API-UO-GetDexterity-en) · [uk](API-UO-GetDexterity-uk) · [de](API-UO-GetDexterity-de) · [fr](API-UO-GetDexterity-fr) · [it](API-UO-GetDexterity-it) · [es](API-UO-GetDexterity-es) · [zh-tw](API-UO-GetDexterity-zh-tw) · [ja](API-UO-GetDexterity-ja) · [ko](API-UO-GetDexterity-ko)
+[ru](API-UO-GetDexterity)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

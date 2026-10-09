@@ -171,6 +171,6 @@ END SUB
 
 ---
 
-[ru](API-UO-PredictedDirection) · [en](API-UO-PredictedDirection-en) · [uk](API-UO-PredictedDirection-uk) · [de](API-UO-PredictedDirection-de) · [fr](API-UO-PredictedDirection-fr) · [it](API-UO-PredictedDirection-it) · [es](API-UO-PredictedDirection-es) · [zh-tw](API-UO-PredictedDirection-zh-tw) · [ja](API-UO-PredictedDirection-ja) · [ko](API-UO-PredictedDirection-ko)
+[ru](API-UO-PredictedDirection)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

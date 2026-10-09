@@ -137,6 +137,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClearFigures) · [en](API-UO-ClearFigures-en) · [uk](API-UO-ClearFigures-uk) · [de](API-UO-ClearFigures-de) · [fr](API-UO-ClearFigures-fr) · [it](API-UO-ClearFigures-it) · [es](API-UO-ClearFigures-es) · [zh-tw](API-UO-ClearFigures-zh-tw) · [ja](API-UO-ClearFigures-ja) · [ko](API-UO-ClearFigures-ko)
+[ru](API-UO-ClearFigures)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -137,6 +137,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Snap) · [en](API-UO-Snap-en) · [uk](API-UO-Snap-uk) · [de](API-UO-Snap-de) · [fr](API-UO-Snap-fr) · [it](API-UO-Snap-it) · [es](API-UO-Snap-es) · [zh-tw](API-UO-Snap-zh-tw) · [ja](API-UO-Snap-ja) · [ko](API-UO-Snap-ko)
+[ru](API-UO-Snap)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

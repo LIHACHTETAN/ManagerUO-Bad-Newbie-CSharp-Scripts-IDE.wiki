@@ -178,6 +178,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Exists) · [en](API-UO-Exists-en) · [uk](API-UO-Exists-uk) · [de](API-UO-Exists-de) · [fr](API-UO-Exists-fr) · [it](API-UO-Exists-it) · [es](API-UO-Exists-es) · [zh-tw](API-UO-Exists-zh-tw) · [ja](API-UO-Exists-ja) · [ko](API-UO-Exists-ko)
+[ru](API-UO-Exists)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

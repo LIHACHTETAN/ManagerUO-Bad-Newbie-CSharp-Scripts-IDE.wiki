@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetArmor) · [en](API-UO-GetArmor-en) · [uk](API-UO-GetArmor-uk) · [de](API-UO-GetArmor-de) · [fr](API-UO-GetArmor-fr) · [it](API-UO-GetArmor-it) · [es](API-UO-GetArmor-es) · [zh-tw](API-UO-GetArmor-zh-tw) · [ja](API-UO-GetArmor-ja) · [ko](API-UO-GetArmor-ko)
+[ru](API-UO-GetArmor)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

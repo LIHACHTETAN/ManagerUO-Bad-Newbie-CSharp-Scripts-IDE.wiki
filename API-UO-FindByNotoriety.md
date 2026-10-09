@@ -203,6 +203,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-FindByNotoriety) · [en](API-UO-FindByNotoriety-en) · [uk](API-UO-FindByNotoriety-uk) · [de](API-UO-FindByNotoriety-de) · [fr](API-UO-FindByNotoriety-fr) · [it](API-UO-FindByNotoriety-it) · [es](API-UO-FindByNotoriety-es) · [zh-tw](API-UO-FindByNotoriety-zh-tw) · [ja](API-UO-FindByNotoriety-ja) · [ko](API-UO-FindByNotoriety-ko)
+[ru](API-UO-FindByNotoriety)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

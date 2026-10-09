@@ -171,6 +171,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ChangeProfile) · [en](API-UO-ChangeProfile-en) · [uk](API-UO-ChangeProfile-uk) · [de](API-UO-ChangeProfile-de) · [fr](API-UO-ChangeProfile-fr) · [it](API-UO-ChangeProfile-it) · [es](API-UO-ChangeProfile-es) · [zh-tw](API-UO-ChangeProfile-zh-tw) · [ja](API-UO-ChangeProfile-ja) · [ko](API-UO-ChangeProfile-ko)
+[ru](API-UO-ChangeProfile)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

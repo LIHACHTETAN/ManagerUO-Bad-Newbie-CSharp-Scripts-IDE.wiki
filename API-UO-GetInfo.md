@@ -121,6 +121,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetInfo) · [en](API-UO-GetInfo-en) · [uk](API-UO-GetInfo-uk) · [de](API-UO-GetInfo-de) · [fr](API-UO-GetInfo-fr) · [it](API-UO-GetInfo-it) · [es](API-UO-GetInfo-es) · [zh-tw](API-UO-GetInfo-zh-tw) · [ja](API-UO-GetInfo-ja) · [ko](API-UO-GetInfo-ko)
+[ru](API-UO-GetInfo)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

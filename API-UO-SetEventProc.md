@@ -195,6 +195,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetEventProc) · [en](API-UO-SetEventProc-en) · [uk](API-UO-SetEventProc-uk) · [de](API-UO-SetEventProc-de) · [fr](API-UO-SetEventProc-fr) · [it](API-UO-SetEventProc-it) · [es](API-UO-SetEventProc-es) · [zh-tw](API-UO-SetEventProc-zh-tw) · [ja](API-UO-SetEventProc-ja) · [ko](API-UO-SetEventProc-ko)
+[ru](API-UO-SetEventProc)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

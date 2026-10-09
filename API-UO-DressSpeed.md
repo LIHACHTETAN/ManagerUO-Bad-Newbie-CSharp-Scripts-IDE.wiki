@@ -128,6 +128,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-DressSpeed) · [en](API-UO-DressSpeed-en) · [uk](API-UO-DressSpeed-uk) · [de](API-UO-DressSpeed-de) · [fr](API-UO-DressSpeed-fr) · [it](API-UO-DressSpeed-it) · [es](API-UO-DressSpeed-es) · [zh-tw](API-UO-DressSpeed-zh-tw) · [ja](API-UO-DressSpeed-ja) · [ko](API-UO-DressSpeed-ko)
+[ru](API-UO-DressSpeed)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

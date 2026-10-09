@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-UO-DropDelay) · [en](API-UO-DropDelay-en) · [uk](API-UO-DropDelay-uk) · [de](API-UO-DropDelay-de) · [fr](API-UO-DropDelay-fr) · [it](API-UO-DropDelay-it) · [es](API-UO-DropDelay-es) · [zh-tw](API-UO-DropDelay-zh-tw) · [ja](API-UO-DropDelay-ja) · [ko](API-UO-DropDelay-ko)
+[ru](API-UO-DropDelay)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

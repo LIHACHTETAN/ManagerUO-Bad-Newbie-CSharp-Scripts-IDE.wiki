@@ -182,6 +182,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-EquipDressSet) · [en](API-UO-EquipDressSet-en) · [uk](API-UO-EquipDressSet-uk) · [de](API-UO-EquipDressSet-de) · [fr](API-UO-EquipDressSet-fr) · [it](API-UO-EquipDressSet-it) · [es](API-UO-EquipDressSet-es) · [zh-tw](API-UO-EquipDressSet-zh-tw) · [ja](API-UO-EquipDressSet-ja) · [ko](API-UO-EquipDressSet-ko)
+[ru](API-UO-EquipDressSet)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

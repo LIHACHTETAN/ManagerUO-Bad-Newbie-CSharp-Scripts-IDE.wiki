@@ -155,6 +155,6 @@ END SUB
 
 ---
 
-[ru](API-messagebox) · [en](API-messagebox-en) · [uk](API-messagebox-uk) · [de](API-messagebox-de) · [fr](API-messagebox-fr) · [it](API-messagebox-it) · [es](API-messagebox-es) · [zh-tw](API-messagebox-zh-tw) · [ja](API-messagebox-ja) · [ko](API-messagebox-ko)
+[ru](API-messagebox)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

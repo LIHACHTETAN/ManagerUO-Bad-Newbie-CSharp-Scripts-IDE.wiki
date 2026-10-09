@@ -119,6 +119,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetSeason) · [en](API-UO-SetSeason-en) · [uk](API-UO-SetSeason-uk) · [de](API-UO-SetSeason-de) · [fr](API-UO-SetSeason-fr) · [it](API-UO-SetSeason-it) · [es](API-UO-SetSeason-es) · [zh-tw](API-UO-SetSeason-zh-tw) · [ja](API-UO-SetSeason-ja) · [ko](API-UO-SetSeason-ko)
+[ru](API-UO-SetSeason)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -154,6 +154,6 @@ END SUB
 
 ---
 
-[ru](API-UO-InParty) · [en](API-UO-InParty-en) · [uk](API-UO-InParty-uk) · [de](API-UO-InParty-de) · [fr](API-UO-InParty-fr) · [it](API-UO-InParty-it) · [es](API-UO-InParty-es) · [zh-tw](API-UO-InParty-zh-tw) · [ja](API-UO-InParty-ja) · [ko](API-UO-InParty-ko)
+[ru](API-UO-InParty)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

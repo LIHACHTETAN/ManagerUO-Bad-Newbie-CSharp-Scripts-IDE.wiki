@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-Exp) · [en](API-Exp-en) · [uk](API-Exp-uk) · [de](API-Exp-de) · [fr](API-Exp-fr) · [it](API-Exp-it) · [es](API-Exp-es) · [zh-tw](API-Exp-zh-tw) · [ja](API-Exp-ja) · [ko](API-Exp-ko)
+[ru](API-Exp)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

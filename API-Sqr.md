@@ -136,6 +136,6 @@ END SUB
 
 ---
 
-[ru](API-Sqr) · [en](API-Sqr-en) · [uk](API-Sqr-uk) · [de](API-Sqr-de) · [fr](API-Sqr-fr) · [it](API-Sqr-it) · [es](API-Sqr-es) · [zh-tw](API-Sqr-zh-tw) · [ja](API-Sqr-ja) · [ko](API-Sqr-ko)
+[ru](API-Sqr)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

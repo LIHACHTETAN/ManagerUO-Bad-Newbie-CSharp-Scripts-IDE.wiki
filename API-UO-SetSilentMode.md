@@ -111,6 +111,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetSilentMode) · [en](API-UO-SetSilentMode-en) · [uk](API-UO-SetSilentMode-uk) · [de](API-UO-SetSilentMode-de) · [fr](API-UO-SetSilentMode-fr) · [it](API-UO-SetSilentMode-it) · [es](API-UO-SetSilentMode-es) · [zh-tw](API-UO-SetSilentMode-zh-tw) · [ja](API-UO-SetSilentMode-ja) · [ko](API-UO-SetSilentMode-ko)
+[ru](API-UO-SetSilentMode)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

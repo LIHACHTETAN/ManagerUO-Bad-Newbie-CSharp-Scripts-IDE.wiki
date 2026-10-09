@@ -158,6 +158,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetTileFlags) · [en](API-UO-GetTileFlags-en) · [uk](API-UO-GetTileFlags-uk) · [de](API-UO-GetTileFlags-de) · [fr](API-UO-GetTileFlags-fr) · [it](API-UO-GetTileFlags-it) · [es](API-UO-GetTileFlags-es) · [zh-tw](API-UO-GetTileFlags-zh-tw) · [ja](API-UO-GetTileFlags-ja) · [ko](API-UO-GetTileFlags-ko)
+[ru](API-UO-GetTileFlags)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

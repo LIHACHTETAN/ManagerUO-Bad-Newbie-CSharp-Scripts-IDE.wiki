@@ -189,6 +189,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AllPrice) · [en](API-UO-AllPrice-en) · [uk](API-UO-AllPrice-uk) · [de](API-UO-AllPrice-de) · [fr](API-UO-AllPrice-fr) · [it](API-UO-AllPrice-it) · [es](API-UO-AllPrice-es) · [zh-tw](API-UO-AllPrice-zh-tw) · [ja](API-UO-AllPrice-ja) · [ko](API-UO-AllPrice-ko)
+[ru](API-UO-AllPrice)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

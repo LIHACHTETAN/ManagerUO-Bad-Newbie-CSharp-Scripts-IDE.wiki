@@ -168,6 +168,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Dex) · [en](API-UO-Dex-en) · [uk](API-UO-Dex-uk) · [de](API-UO-Dex-de) · [fr](API-UO-Dex-fr) · [it](API-UO-Dex-it) · [es](API-UO-Dex-es) · [zh-tw](API-UO-Dex-zh-tw) · [ja](API-UO-Dex-ja) · [ko](API-UO-Dex-ko)
+[ru](API-UO-Dex)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

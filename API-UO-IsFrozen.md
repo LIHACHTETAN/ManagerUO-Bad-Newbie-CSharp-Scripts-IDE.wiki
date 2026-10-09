@@ -384,6 +384,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsFrozen) · [en](API-UO-IsFrozen-en) · [uk](API-UO-IsFrozen-uk) · [de](API-UO-IsFrozen-de) · [fr](API-UO-IsFrozen-fr) · [it](API-UO-IsFrozen-it) · [es](API-UO-IsFrozen-es) · [zh-tw](API-UO-IsFrozen-zh-tw) · [ja](API-UO-IsFrozen-ja) · [ko](API-UO-IsFrozen-ko)
+[ru](API-UO-IsFrozen)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

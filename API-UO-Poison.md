@@ -133,6 +133,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Poison) · [en](API-UO-Poison-en) · [uk](API-UO-Poison-uk) · [de](API-UO-Poison-de) · [fr](API-UO-Poison-fr) · [it](API-UO-Poison-it) · [es](API-UO-Poison-es) · [zh-tw](API-UO-Poison-zh-tw) · [ja](API-UO-Poison-ja) · [ko](API-UO-Poison-ko)
+[ru](API-UO-Poison)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

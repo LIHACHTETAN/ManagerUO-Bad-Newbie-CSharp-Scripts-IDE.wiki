@@ -167,6 +167,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CharacterTitle) · [en](API-UO-CharacterTitle-en) · [uk](API-UO-CharacterTitle-uk) · [de](API-UO-CharacterTitle-de) · [fr](API-UO-CharacterTitle-fr) · [it](API-UO-CharacterTitle-it) · [es](API-UO-CharacterTitle-es) · [zh-tw](API-UO-CharacterTitle-zh-tw) · [ja](API-UO-CharacterTitle-ja) · [ko](API-UO-CharacterTitle-ko)
+[ru](API-UO-CharacterTitle)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

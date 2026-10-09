@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-GetUserCodepage) · [en](API-UO-GetUserCodepage-en) · [uk](API-UO-GetUserCodepage-uk) · [de](API-UO-GetUserCodepage-de) · [fr](API-UO-GetUserCodepage-fr) · [it](API-UO-GetUserCodepage-it) · [es](API-UO-GetUserCodepage-es) · [zh-tw](API-UO-GetUserCodepage-zh-tw) · [ja](API-UO-GetUserCodepage-ja) · [ko](API-UO-GetUserCodepage-ko)
+[ru](API-UO-GetUserCodepage)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

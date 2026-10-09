@@ -124,6 +124,6 @@ END SUB
 
 ---
 
-[ru](API-Space) · [en](API-Space-en) · [uk](API-Space-uk) · [de](API-Space-de) · [fr](API-Space-fr) · [it](API-Space-it) · [es](API-Space-es) · [zh-tw](API-Space-zh-tw) · [ja](API-Space-ja) · [ko](API-Space-ko)
+[ru](API-Space)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

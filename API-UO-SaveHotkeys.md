@@ -120,6 +120,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SaveHotkeys) · [en](API-UO-SaveHotkeys-en) · [uk](API-UO-SaveHotkeys-uk) · [de](API-UO-SaveHotkeys-de) · [fr](API-UO-SaveHotkeys-fr) · [it](API-UO-SaveHotkeys-it) · [es](API-UO-SaveHotkeys-es) · [zh-tw](API-UO-SaveHotkeys-zh-tw) · [ja](API-UO-SaveHotkeys-ja) · [ko](API-UO-SaveHotkeys-ko)
+[ru](API-UO-SaveHotkeys)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

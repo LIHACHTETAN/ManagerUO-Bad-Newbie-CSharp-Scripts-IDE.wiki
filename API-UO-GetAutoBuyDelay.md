@@ -144,6 +144,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetAutoBuyDelay) · [en](API-UO-GetAutoBuyDelay-en) · [uk](API-UO-GetAutoBuyDelay-uk) · [de](API-UO-GetAutoBuyDelay-de) · [fr](API-UO-GetAutoBuyDelay-fr) · [it](API-UO-GetAutoBuyDelay-it) · [es](API-UO-GetAutoBuyDelay-es) · [zh-tw](API-UO-GetAutoBuyDelay-zh-tw) · [ja](API-UO-GetAutoBuyDelay-ja) · [ko](API-UO-GetAutoBuyDelay-ko)
+[ru](API-UO-GetAutoBuyDelay)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

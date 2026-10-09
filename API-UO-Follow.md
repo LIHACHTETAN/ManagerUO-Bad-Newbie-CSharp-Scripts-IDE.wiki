@@ -485,6 +485,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Follow) · [en](API-UO-Follow-en) · [uk](API-UO-Follow-uk) · [de](API-UO-Follow-de) · [fr](API-UO-Follow-fr) · [it](API-UO-Follow-it) · [es](API-UO-Follow-es) · [zh-tw](API-UO-Follow-zh-tw) · [ja](API-UO-Follow-ja) · [ko](API-UO-Follow-ko)
+[ru](API-UO-Follow)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

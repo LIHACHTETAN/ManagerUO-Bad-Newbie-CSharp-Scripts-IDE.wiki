@@ -146,6 +146,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UOSay) · [en](API-UO-UOSay-en) · [uk](API-UO-UOSay-uk) · [de](API-UO-UOSay-de) · [fr](API-UO-UOSay-fr) · [it](API-UO-UOSay-it) · [es](API-UO-UOSay-es) · [zh-tw](API-UO-UOSay-zh-tw) · [ja](API-UO-UOSay-ja) · [ko](API-UO-UOSay-ko)
+[ru](API-UO-UOSay)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

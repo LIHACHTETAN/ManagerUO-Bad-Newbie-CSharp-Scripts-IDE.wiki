@@ -160,6 +160,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Poisoned) · [en](API-UO-Poisoned-en) · [uk](API-UO-Poisoned-uk) · [de](API-UO-Poisoned-de) · [fr](API-UO-Poisoned-fr) · [it](API-UO-Poisoned-it) · [es](API-UO-Poisoned-es) · [zh-tw](API-UO-Poisoned-zh-tw) · [ja](API-UO-Poisoned-ja) · [ko](API-UO-Poisoned-ko)
+[ru](API-UO-Poisoned)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

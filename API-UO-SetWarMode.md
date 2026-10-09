@@ -123,6 +123,6 @@ End Sub
 
 ---
 
-[ru](API-UO-SetWarMode) · [en](API-UO-SetWarMode-en) · [uk](API-UO-SetWarMode-uk) · [de](API-UO-SetWarMode-de) · [fr](API-UO-SetWarMode-fr) · [it](API-UO-SetWarMode-it) · [es](API-UO-SetWarMode-es) · [zh-tw](API-UO-SetWarMode-zh-tw) · [ja](API-UO-SetWarMode-ja) · [ko](API-UO-SetWarMode-ko)
+[ru](API-UO-SetWarMode)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

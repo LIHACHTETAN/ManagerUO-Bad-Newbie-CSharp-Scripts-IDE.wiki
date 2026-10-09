@@ -126,6 +126,6 @@ End Sub
 
 ---
 
-[ru](API-UO-TicksDead) · [en](API-UO-TicksDead-en) · [uk](API-UO-TicksDead-uk) · [de](API-UO-TicksDead-de) · [fr](API-UO-TicksDead-fr) · [it](API-UO-TicksDead-it) · [es](API-UO-TicksDead-es) · [zh-tw](API-UO-TicksDead-zh-tw) · [ja](API-UO-TicksDead-ja) · [ko](API-UO-TicksDead-ko)
+[ru](API-UO-TicksDead)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RemoveRing) · [en](API-UO-RemoveRing-en) · [uk](API-UO-RemoveRing-uk) · [de](API-UO-RemoveRing-de) · [fr](API-UO-RemoveRing-fr) · [it](API-UO-RemoveRing-it) · [es](API-UO-RemoveRing-es) · [zh-tw](API-UO-RemoveRing-zh-tw) · [ja](API-UO-RemoveRing-ja) · [ko](API-UO-RemoveRing-ko)
+[ru](API-UO-RemoveRing)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

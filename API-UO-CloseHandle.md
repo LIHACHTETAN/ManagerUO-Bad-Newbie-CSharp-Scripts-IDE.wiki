@@ -128,6 +128,6 @@ END SUB
 
 ---
 
-[ru](API-UO-CloseHandle) · [en](API-UO-CloseHandle-en) · [uk](API-UO-CloseHandle-uk) · [de](API-UO-CloseHandle-de) · [fr](API-UO-CloseHandle-fr) · [it](API-UO-CloseHandle-it) · [es](API-UO-CloseHandle-es) · [zh-tw](API-UO-CloseHandle-zh-tw) · [ja](API-UO-CloseHandle-ja) · [ko](API-UO-CloseHandle-ko)
+[ru](API-UO-CloseHandle)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

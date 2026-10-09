@@ -137,6 +137,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Race) · [en](API-UO-Race-en) · [uk](API-UO-Race-uk) · [de](API-UO-Race-de) · [fr](API-UO-Race-fr) · [it](API-UO-Race-it) · [es](API-UO-Race-es) · [zh-tw](API-UO-Race-zh-tw) · [ja](API-UO-Race-ja) · [ko](API-UO-Race-ko)
+[ru](API-UO-Race)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

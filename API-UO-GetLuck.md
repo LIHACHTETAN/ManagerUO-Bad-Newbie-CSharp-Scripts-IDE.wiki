@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetLuck) · [en](API-UO-GetLuck-en) · [uk](API-UO-GetLuck-uk) · [de](API-UO-GetLuck-de) · [fr](API-UO-GetLuck-fr) · [it](API-UO-GetLuck-it) · [es](API-UO-GetLuck-es) · [zh-tw](API-UO-GetLuck-zh-tw) · [ja](API-UO-GetLuck-ja) · [ko](API-UO-GetLuck-ko)
+[ru](API-UO-GetLuck)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

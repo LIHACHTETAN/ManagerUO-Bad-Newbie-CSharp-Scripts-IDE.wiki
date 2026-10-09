@@ -182,6 +182,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-DressSavedSet) · [en](API-UO-DressSavedSet-en) · [uk](API-UO-DressSavedSet-uk) · [de](API-UO-DressSavedSet-de) · [fr](API-UO-DressSavedSet-fr) · [it](API-UO-DressSavedSet-it) · [es](API-UO-DressSavedSet-es) · [zh-tw](API-UO-DressSavedSet-zh-tw) · [ja](API-UO-DressSavedSet-ja) · [ko](API-UO-DressSavedSet-ko)
+[ru](API-UO-DressSavedSet)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

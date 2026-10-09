@@ -139,6 +139,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ProxyPort) · [en](API-UO-ProxyPort-en) · [uk](API-UO-ProxyPort-uk) · [de](API-UO-ProxyPort-de) · [fr](API-UO-ProxyPort-fr) · [it](API-UO-ProxyPort-it) · [es](API-UO-ProxyPort-es) · [zh-tw](API-UO-ProxyPort-zh-tw) · [ja](API-UO-ProxyPort-ja) · [ko](API-UO-ProxyPort-ko)
+[ru](API-UO-ProxyPort)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

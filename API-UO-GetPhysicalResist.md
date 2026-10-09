@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetPhysicalResist) · [en](API-UO-GetPhysicalResist-en) · [uk](API-UO-GetPhysicalResist-uk) · [de](API-UO-GetPhysicalResist-de) · [fr](API-UO-GetPhysicalResist-fr) · [it](API-UO-GetPhysicalResist-it) · [es](API-UO-GetPhysicalResist-es) · [zh-tw](API-UO-GetPhysicalResist-zh-tw) · [ja](API-UO-GetPhysicalResist-ja) · [ko](API-UO-GetPhysicalResist-ko)
+[ru](API-UO-GetPhysicalResist)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -148,6 +148,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MaxLife) · [en](API-UO-MaxLife-en) · [uk](API-UO-MaxLife-uk) · [de](API-UO-MaxLife-de) · [fr](API-UO-MaxLife-fr) · [it](API-UO-MaxLife-it) · [es](API-UO-MaxLife-es) · [zh-tw](API-UO-MaxLife-zh-tw) · [ja](API-UO-MaxLife-ja) · [ko](API-UO-MaxLife-ko)
+[ru](API-UO-MaxLife)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

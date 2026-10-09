@@ -124,6 +124,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddGate) · [en](API-UO-AddGate-en) · [uk](API-UO-AddGate-uk) · [de](API-UO-AddGate-de) · [fr](API-UO-AddGate-fr) · [it](API-UO-AddGate-it) · [es](API-UO-AddGate-es) · [zh-tw](API-UO-AddGate-zh-tw) · [ja](API-UO-AddGate-ja) · [ko](API-UO-AddGate-ko)
+[ru](API-UO-AddGate)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

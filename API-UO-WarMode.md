@@ -127,6 +127,6 @@ End Sub
 
 ---
 
-[ru](API-UO-WarMode) · [en](API-UO-WarMode-en) · [uk](API-UO-WarMode-uk) · [de](API-UO-WarMode-de) · [fr](API-UO-WarMode-fr) · [it](API-UO-WarMode-it) · [es](API-UO-WarMode-es) · [zh-tw](API-UO-WarMode-zh-tw) · [ja](API-UO-WarMode-ja) · [ko](API-UO-WarMode-ko)
+[ru](API-UO-WarMode)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

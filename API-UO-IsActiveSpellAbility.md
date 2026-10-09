@@ -161,6 +161,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-IsActiveSpellAbility) · [en](API-UO-IsActiveSpellAbility-en) · [uk](API-UO-IsActiveSpellAbility-uk) · [de](API-UO-IsActiveSpellAbility-de) · [fr](API-UO-IsActiveSpellAbility-fr) · [it](API-UO-IsActiveSpellAbility-it) · [es](API-UO-IsActiveSpellAbility-es) · [zh-tw](API-UO-IsActiveSpellAbility-zh-tw) · [ja](API-UO-IsActiveSpellAbility-ja) · [ko](API-UO-IsActiveSpellAbility-ko)
+[ru](API-UO-IsActiveSpellAbility)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

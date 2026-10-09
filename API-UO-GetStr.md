@@ -217,6 +217,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStr) · [en](API-UO-GetStr-en) · [uk](API-UO-GetStr-uk) · [de](API-UO-GetStr-de) · [fr](API-UO-GetStr-fr) · [it](API-UO-GetStr-it) · [es](API-UO-GetStr-es) · [zh-tw](API-UO-GetStr-zh-tw) · [ja](API-UO-GetStr-ja) · [ko](API-UO-GetStr-ko)
+[ru](API-UO-GetStr)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

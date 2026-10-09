@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetActiveAbility) · [en](API-UO-GetActiveAbility-en) · [uk](API-UO-GetActiveAbility-uk) · [de](API-UO-GetActiveAbility-de) · [fr](API-UO-GetActiveAbility-fr) · [it](API-UO-GetActiveAbility-it) · [es](API-UO-GetActiveAbility-es) · [zh-tw](API-UO-GetActiveAbility-zh-tw) · [ja](API-UO-GetActiveAbility-ja) · [ko](API-UO-GetActiveAbility-ko)
+[ru](API-UO-GetActiveAbility)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

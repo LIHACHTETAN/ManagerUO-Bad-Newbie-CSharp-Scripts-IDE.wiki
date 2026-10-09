@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ResistCold) · [en](API-UO-ResistCold-en) · [uk](API-UO-ResistCold-uk) · [de](API-UO-ResistCold-de) · [fr](API-UO-ResistCold-fr) · [it](API-UO-ResistCold-it) · [es](API-UO-ResistCold-es) · [zh-tw](API-UO-ResistCold-zh-tw) · [ja](API-UO-ResistCold-ja) · [ko](API-UO-ResistCold-ko)
+[ru](API-UO-ResistCold)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

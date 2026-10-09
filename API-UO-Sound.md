@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Sound) · [en](API-UO-Sound-en) · [uk](API-UO-Sound-uk) · [de](API-UO-Sound-de) · [fr](API-UO-Sound-fr) · [it](API-UO-Sound-it) · [es](API-UO-Sound-es) · [zh-tw](API-UO-Sound-zh-tw) · [ja](API-UO-Sound-ja) · [ko](API-UO-Sound-ko)
+[ru](API-UO-Sound)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

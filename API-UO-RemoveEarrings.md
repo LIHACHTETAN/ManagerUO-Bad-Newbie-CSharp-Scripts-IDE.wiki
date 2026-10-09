@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-RemoveEarrings) · [en](API-UO-RemoveEarrings-en) · [uk](API-UO-RemoveEarrings-uk) · [de](API-UO-RemoveEarrings-de) · [fr](API-UO-RemoveEarrings-fr) · [it](API-UO-RemoveEarrings-it) · [es](API-UO-RemoveEarrings-es) · [zh-tw](API-UO-RemoveEarrings-zh-tw) · [ja](API-UO-RemoveEarrings-ja) · [ko](API-UO-RemoveEarrings-ko)
+[ru](API-UO-RemoveEarrings)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -249,6 +249,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetLandTileAt) · [en](API-UO-GetLandTileAt-en) · [uk](API-UO-GetLandTileAt-uk) · [de](API-UO-GetLandTileAt-de) · [fr](API-UO-GetLandTileAt-fr) · [it](API-UO-GetLandTileAt-it) · [es](API-UO-GetLandTileAt-es) · [zh-tw](API-UO-GetLandTileAt-zh-tw) · [ja](API-UO-GetLandTileAt-ja) · [ko](API-UO-GetLandTileAt-ko)
+[ru](API-UO-GetLandTileAt)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Backpack) · [en](API-UO-Backpack-en) · [uk](API-UO-Backpack-uk) · [de](API-UO-Backpack-de) · [fr](API-UO-Backpack-fr) · [it](API-UO-Backpack-it) · [es](API-UO-Backpack-es) · [zh-tw](API-UO-Backpack-zh-tw) · [ja](API-UO-Backpack-ja) · [ko](API-UO-Backpack-ko)
+[ru](API-UO-Backpack)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

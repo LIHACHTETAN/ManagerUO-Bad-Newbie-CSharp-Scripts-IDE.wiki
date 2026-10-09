@@ -124,6 +124,6 @@ End Sub
 
 ---
 
-[ru](API-UO-GetUserStatics) · [en](API-UO-GetUserStatics-en) · [uk](API-UO-GetUserStatics-uk) · [de](API-UO-GetUserStatics-de) · [fr](API-UO-GetUserStatics-fr) · [it](API-UO-GetUserStatics-it) · [es](API-UO-GetUserStatics-es) · [zh-tw](API-UO-GetUserStatics-zh-tw) · [ja](API-UO-GetUserStatics-ja) · [ko](API-UO-GetUserStatics-ko)
+[ru](API-UO-GetUserStatics)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

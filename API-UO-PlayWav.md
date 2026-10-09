@@ -126,6 +126,6 @@ End Sub
 
 ---
 
-[ru](API-UO-PlayWav) · [en](API-UO-PlayWav-en) · [uk](API-UO-PlayWav-uk) · [de](API-UO-PlayWav-de) · [fr](API-UO-PlayWav-fr) · [it](API-UO-PlayWav-it) · [es](API-UO-PlayWav-es) · [zh-tw](API-UO-PlayWav-zh-tw) · [ja](API-UO-PlayWav-ja) · [ko](API-UO-PlayWav-ko)
+[ru](API-UO-PlayWav)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -154,6 +154,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Arm) · [en](API-UO-Arm-en) · [uk](API-UO-Arm-uk) · [de](API-UO-Arm-de) · [fr](API-UO-Arm-fr) · [it](API-UO-Arm-it) · [es](API-UO-Arm-es) · [zh-tw](API-UO-Arm-zh-tw) · [ja](API-UO-Arm-ja) · [ko](API-UO-Arm-ko)
+[ru](API-UO-Arm)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

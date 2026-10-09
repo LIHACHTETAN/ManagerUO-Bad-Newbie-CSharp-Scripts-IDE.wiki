@@ -124,6 +124,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Attack) · [en](API-UO-Attack-en) · [uk](API-UO-Attack-uk) · [de](API-UO-Attack-de) · [fr](API-UO-Attack-fr) · [it](API-UO-Attack-it) · [es](API-UO-Attack-es) · [zh-tw](API-UO-Attack-zh-tw) · [ja](API-UO-Attack-ja) · [ko](API-UO-Attack-ko)
+[ru](API-UO-Attack)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

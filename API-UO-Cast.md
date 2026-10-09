@@ -150,6 +150,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-Cast) · [en](API-UO-Cast-en) · [uk](API-UO-Cast-uk) · [de](API-UO-Cast-de) · [fr](API-UO-Cast-fr) · [it](API-UO-Cast-it) · [es](API-UO-Cast-es) · [zh-tw](API-UO-Cast-zh-tw) · [ja](API-UO-Cast-ja) · [ko](API-UO-Cast-ko)
+[ru](API-UO-Cast)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

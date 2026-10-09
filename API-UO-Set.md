@@ -131,6 +131,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Set) · [en](API-UO-Set-en) · [uk](API-UO-Set-uk) · [de](API-UO-Set-de) · [fr](API-UO-Set-fr) · [it](API-UO-Set-it) · [es](API-UO-Set-es) · [zh-tw](API-UO-Set-zh-tw) · [ja](API-UO-Set-ja) · [ko](API-UO-Set-ko)
+[ru](API-UO-Set)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

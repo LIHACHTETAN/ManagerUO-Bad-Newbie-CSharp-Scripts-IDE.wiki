@@ -149,6 +149,6 @@ END SUB
 
 ---
 
-[ru](API-UO-LastJournalMessage) · [en](API-UO-LastJournalMessage-en) · [uk](API-UO-LastJournalMessage-uk) · [de](API-UO-LastJournalMessage-de) · [fr](API-UO-LastJournalMessage-fr) · [it](API-UO-LastJournalMessage-it) · [es](API-UO-LastJournalMessage-es) · [zh-tw](API-UO-LastJournalMessage-zh-tw) · [ja](API-UO-LastJournalMessage-ja) · [ko](API-UO-LastJournalMessage-ko)
+[ru](API-UO-LastJournalMessage)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

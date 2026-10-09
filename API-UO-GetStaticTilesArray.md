@@ -181,6 +181,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStaticTilesArray) · [en](API-UO-GetStaticTilesArray-en) · [uk](API-UO-GetStaticTilesArray-uk) · [de](API-UO-GetStaticTilesArray-de) · [fr](API-UO-GetStaticTilesArray-fr) · [it](API-UO-GetStaticTilesArray-it) · [es](API-UO-GetStaticTilesArray-es) · [zh-tw](API-UO-GetStaticTilesArray-zh-tw) · [ja](API-UO-GetStaticTilesArray-ja) · [ko](API-UO-GetStaticTilesArray-ko)
+[ru](API-UO-GetStaticTilesArray)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

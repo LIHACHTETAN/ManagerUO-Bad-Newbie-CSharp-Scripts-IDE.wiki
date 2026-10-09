@@ -171,6 +171,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MaxWeight) · [en](API-UO-MaxWeight-en) · [uk](API-UO-MaxWeight-uk) · [de](API-UO-MaxWeight-de) · [fr](API-UO-MaxWeight-fr) · [it](API-UO-MaxWeight-it) · [es](API-UO-MaxWeight-es) · [zh-tw](API-UO-MaxWeight-zh-tw) · [ja](API-UO-MaxWeight-ja) · [ko](API-UO-MaxWeight-ko)
+[ru](API-UO-MaxWeight)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

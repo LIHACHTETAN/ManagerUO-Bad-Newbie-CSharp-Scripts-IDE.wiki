@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetWord) · [en](API-UO-GetWord-en) · [uk](API-UO-GetWord-uk) · [de](API-UO-GetWord-de) · [fr](API-UO-GetWord-fr) · [it](API-UO-GetWord-it) · [es](API-UO-GetWord-es) · [zh-tw](API-UO-GetWord-zh-tw) · [ja](API-UO-GetWord-ja) · [ko](API-UO-GetWord-ko)
+[ru](API-UO-GetWord)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

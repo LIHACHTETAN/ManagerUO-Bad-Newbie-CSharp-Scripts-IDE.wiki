@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-UO-moveTurnCost) · [en](API-UO-moveTurnCost-en) · [uk](API-UO-moveTurnCost-uk) · [de](API-UO-moveTurnCost-de) · [fr](API-UO-moveTurnCost-fr) · [it](API-UO-moveTurnCost-it) · [es](API-UO-moveTurnCost-es) · [zh-tw](API-UO-moveTurnCost-zh-tw) · [ja](API-UO-moveTurnCost-ja) · [ko](API-UO-moveTurnCost-ko)
+[ru](API-UO-moveTurnCost)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

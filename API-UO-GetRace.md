@@ -154,6 +154,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetRace) · [en](API-UO-GetRace-en) · [uk](API-UO-GetRace-uk) · [de](API-UO-GetRace-de) · [fr](API-UO-GetRace-fr) · [it](API-UO-GetRace-it) · [es](API-UO-GetRace-es) · [zh-tw](API-UO-GetRace-zh-tw) · [ja](API-UO-GetRace-ja) · [ko](API-UO-GetRace-ko)
+[ru](API-UO-GetRace)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

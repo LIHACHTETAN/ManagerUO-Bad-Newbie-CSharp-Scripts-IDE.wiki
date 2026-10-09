@@ -146,6 +146,6 @@ End Sub
 
 ---
 
-[ru](API-UO-LOSOptions) · [en](API-UO-LOSOptions-en) · [uk](API-UO-LOSOptions-uk) · [de](API-UO-LOSOptions-de) · [fr](API-UO-LOSOptions-fr) · [it](API-UO-LOSOptions-it) · [es](API-UO-LOSOptions-es) · [zh-tw](API-UO-LOSOptions-zh-tw) · [ja](API-UO-LOSOptions-ja) · [ko](API-UO-LOSOptions-ko)
+[ru](API-UO-LOSOptions)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

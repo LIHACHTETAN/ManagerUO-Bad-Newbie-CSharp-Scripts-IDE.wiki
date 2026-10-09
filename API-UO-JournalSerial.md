@@ -143,6 +143,6 @@ END SUB
 
 ---
 
-[ru](API-UO-JournalSerial) · [en](API-UO-JournalSerial-en) · [uk](API-UO-JournalSerial-uk) · [de](API-UO-JournalSerial-de) · [fr](API-UO-JournalSerial-fr) · [it](API-UO-JournalSerial-it) · [es](API-UO-JournalSerial-es) · [zh-tw](API-UO-JournalSerial-zh-tw) · [ja](API-UO-JournalSerial-ja) · [ko](API-UO-JournalSerial-ko)
+[ru](API-UO-JournalSerial)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

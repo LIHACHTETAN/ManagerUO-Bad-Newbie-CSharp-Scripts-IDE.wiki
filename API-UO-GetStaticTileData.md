@@ -352,6 +352,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetStaticTileData) · [en](API-UO-GetStaticTileData-en) · [uk](API-UO-GetStaticTileData-uk) · [de](API-UO-GetStaticTileData-de) · [fr](API-UO-GetStaticTileData-fr) · [it](API-UO-GetStaticTileData-it) · [es](API-UO-GetStaticTileData-es) · [zh-tw](API-UO-GetStaticTileData-zh-tw) · [ja](API-UO-GetStaticTileData-ja) · [ko](API-UO-GetStaticTileData-ko)
+[ru](API-UO-GetStaticTileData)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -122,6 +122,6 @@ End Sub
 
 ---
 
-[ru](API-UO-StopBoat) · [en](API-UO-StopBoat-en) · [uk](API-UO-StopBoat-uk) · [de](API-UO-StopBoat-de) · [fr](API-UO-StopBoat-fr) · [it](API-UO-StopBoat-it) · [es](API-UO-StopBoat-es) · [zh-tw](API-UO-StopBoat-zh-tw) · [ja](API-UO-StopBoat-ja) · [ko](API-UO-StopBoat-ko)
+[ru](API-UO-StopBoat)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

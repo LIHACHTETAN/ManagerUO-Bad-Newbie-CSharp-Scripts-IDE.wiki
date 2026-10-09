@@ -167,6 +167,6 @@ END SUB
 
 ---
 
-[ru](API-UO-NumGumpTextEntry) · [en](API-UO-NumGumpTextEntry-en) · [uk](API-UO-NumGumpTextEntry-uk) · [de](API-UO-NumGumpTextEntry-de) · [fr](API-UO-NumGumpTextEntry-fr) · [it](API-UO-NumGumpTextEntry-it) · [es](API-UO-NumGumpTextEntry-es) · [zh-tw](API-UO-NumGumpTextEntry-zh-tw) · [ja](API-UO-NumGumpTextEntry-ja) · [ko](API-UO-NumGumpTextEntry-ko)
+[ru](API-UO-NumGumpTextEntry)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

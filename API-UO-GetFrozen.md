@@ -188,6 +188,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetFrozen) · [en](API-UO-GetFrozen-en) · [uk](API-UO-GetFrozen-uk) · [de](API-UO-GetFrozen-de) · [fr](API-UO-GetFrozen-fr) · [it](API-UO-GetFrozen-it) · [es](API-UO-GetFrozen-es) · [zh-tw](API-UO-GetFrozen-zh-tw) · [ja](API-UO-GetFrozen-ja) · [ko](API-UO-GetFrozen-ko)
+[ru](API-UO-GetFrozen)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

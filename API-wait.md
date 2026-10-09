@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-wait) · [en](API-wait-en) · [uk](API-wait-uk) · [de](API-wait-de) · [fr](API-wait-fr) · [it](API-wait-it) · [es](API-wait-es) · [zh-tw](API-wait-zh-tw) · [ja](API-wait-ja) · [ko](API-wait-ko)
+[ru](API-wait)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -305,6 +305,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SendGumpSelect) · [en](API-UO-SendGumpSelect-en) · [uk](API-UO-SendGumpSelect-uk) · [de](API-UO-SendGumpSelect-de) · [fr](API-UO-SendGumpSelect-fr) · [it](API-UO-SendGumpSelect-it) · [es](API-UO-SendGumpSelect-es) · [zh-tw](API-UO-SendGumpSelect-zh-tw) · [ja](API-UO-SendGumpSelect-ja) · [ko](API-UO-SendGumpSelect-ko)
+[ru](API-UO-SendGumpSelect)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

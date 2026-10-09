@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Armor) · [en](API-UO-Armor-en) · [uk](API-UO-Armor-uk) · [de](API-UO-Armor-de) · [fr](API-UO-Armor-fr) · [it](API-UO-Armor-it) · [es](API-UO-Armor-es) · [zh-tw](API-UO-Armor-zh-tw) · [ja](API-UO-Armor-ja) · [ko](API-UO-Armor-ko)
+[ru](API-UO-Armor)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

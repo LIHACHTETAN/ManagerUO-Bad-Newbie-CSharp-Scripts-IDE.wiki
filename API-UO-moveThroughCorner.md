@@ -134,6 +134,6 @@ END SUB
 
 ---
 
-[ru](API-UO-moveThroughCorner) · [en](API-UO-moveThroughCorner-en) · [uk](API-UO-moveThroughCorner-uk) · [de](API-UO-moveThroughCorner-de) · [fr](API-UO-moveThroughCorner-fr) · [it](API-UO-moveThroughCorner-it) · [es](API-UO-moveThroughCorner-es) · [zh-tw](API-UO-moveThroughCorner-zh-tw) · [ja](API-UO-moveThroughCorner-ja) · [ko](API-UO-moveThroughCorner-ko)
+[ru](API-UO-moveThroughCorner)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

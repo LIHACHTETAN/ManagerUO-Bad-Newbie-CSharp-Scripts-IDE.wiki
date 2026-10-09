@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-CInt) · [en](API-CInt-en) · [uk](API-CInt-uk) · [de](API-CInt-de) · [fr](API-CInt-fr) · [it](API-CInt-it) · [es](API-CInt-es) · [zh-tw](API-CInt-zh-tw) · [ja](API-CInt-ja) · [ko](API-CInt-ko)
+[ru](API-CInt)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

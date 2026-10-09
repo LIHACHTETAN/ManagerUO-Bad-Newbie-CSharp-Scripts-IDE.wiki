@@ -162,6 +162,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetMultis) · [en](API-UO-GetMultis-en) · [uk](API-UO-GetMultis-uk) · [de](API-UO-GetMultis-de) · [fr](API-UO-GetMultis-fr) · [it](API-UO-GetMultis-it) · [es](API-UO-GetMultis-es) · [zh-tw](API-UO-GetMultis-zh-tw) · [ja](API-UO-GetMultis-ja) · [ko](API-UO-GetMultis-ko)
+[ru](API-UO-GetMultis)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -163,6 +163,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ResistEnergy) · [en](API-UO-ResistEnergy-en) · [uk](API-UO-ResistEnergy-uk) · [de](API-UO-ResistEnergy-de) · [fr](API-UO-ResistEnergy-fr) · [it](API-UO-ResistEnergy-it) · [es](API-UO-ResistEnergy-es) · [zh-tw](API-UO-ResistEnergy-zh-tw) · [ja](API-UO-ResistEnergy-ja) · [ko](API-UO-ResistEnergy-ko)
+[ru](API-UO-ResistEnergy)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

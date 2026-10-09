@@ -260,6 +260,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AttackNearest) · [en](API-UO-AttackNearest-en) · [uk](API-UO-AttackNearest-uk) · [de](API-UO-AttackNearest-de) · [fr](API-UO-AttackNearest-fr) · [it](API-UO-AttackNearest-it) · [es](API-UO-AttackNearest-es) · [zh-tw](API-UO-AttackNearest-zh-tw) · [ja](API-UO-AttackNearest-ja) · [ko](API-UO-AttackNearest-ko)
+[ru](API-UO-AttackNearest)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

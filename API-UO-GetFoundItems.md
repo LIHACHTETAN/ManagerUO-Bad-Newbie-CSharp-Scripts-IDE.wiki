@@ -154,6 +154,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetFoundItems) · [en](API-UO-GetFoundItems-en) · [uk](API-UO-GetFoundItems-uk) · [de](API-UO-GetFoundItems-de) · [fr](API-UO-GetFoundItems-fr) · [it](API-UO-GetFoundItems-it) · [es](API-UO-GetFoundItems-es) · [zh-tw](API-UO-GetFoundItems-zh-tw) · [ja](API-UO-GetFoundItems-ja) · [ko](API-UO-GetFoundItems-ko)
+[ru](API-UO-GetFoundItems)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

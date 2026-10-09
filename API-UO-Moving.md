@@ -375,6 +375,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Moving) · [en](API-UO-Moving-en) · [uk](API-UO-Moving-uk) · [de](API-UO-Moving-de) · [fr](API-UO-Moving-fr) · [it](API-UO-Moving-it) · [es](API-UO-Moving-es) · [zh-tw](API-UO-Moving-zh-tw) · [ja](API-UO-Moving-ja) · [ko](API-UO-Moving-ko)
+[ru](API-UO-Moving)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

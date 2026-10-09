@@ -150,6 +150,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Print) · [en](API-UO-Print-en) · [uk](API-UO-Print-uk) · [de](API-UO-Print-de) · [fr](API-UO-Print-fr) · [it](API-UO-Print-it) · [es](API-UO-Print-es) · [zh-tw](API-UO-Print-zh-tw) · [ja](API-UO-Print-ja) · [ko](API-UO-Print-ko)
+[ru](API-UO-Print)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -183,6 +183,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetLocked) · [en](API-UO-GetLocked-en) · [uk](API-UO-GetLocked-uk) · [de](API-UO-GetLocked-de) · [fr](API-UO-GetLocked-fr) · [it](API-UO-GetLocked-it) · [es](API-UO-GetLocked-es) · [zh-tw](API-UO-GetLocked-zh-tw) · [ja](API-UO-GetLocked-ja) · [ko](API-UO-GetLocked-ko)
+[ru](API-UO-GetLocked)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

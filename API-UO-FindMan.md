@@ -131,6 +131,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FindMan) · [en](API-UO-FindMan-en) · [uk](API-UO-FindMan-uk) · [de](API-UO-FindMan-de) · [fr](API-UO-FindMan-fr) · [it](API-UO-FindMan-it) · [es](API-UO-FindMan-es) · [zh-tw](API-UO-FindMan-zh-tw) · [ja](API-UO-FindMan-ja) · [ko](API-UO-FindMan-ko)
+[ru](API-UO-FindMan)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

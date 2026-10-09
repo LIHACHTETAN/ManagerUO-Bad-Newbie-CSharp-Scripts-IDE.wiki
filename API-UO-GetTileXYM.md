@@ -152,6 +152,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetTileXYM) · [en](API-UO-GetTileXYM-en) · [uk](API-UO-GetTileXYM-uk) · [de](API-UO-GetTileXYM-de) · [fr](API-UO-GetTileXYM-fr) · [it](API-UO-GetTileXYM-it) · [es](API-UO-GetTileXYM-es) · [zh-tw](API-UO-GetTileXYM-zh-tw) · [ja](API-UO-GetTileXYM-ja) · [ko](API-UO-GetTileXYM-ko)
+[ru](API-UO-GetTileXYM)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

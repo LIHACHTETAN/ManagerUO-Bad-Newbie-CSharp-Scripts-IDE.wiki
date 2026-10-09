@@ -135,6 +135,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Click) · [en](API-UO-Click-en) · [uk](API-UO-Click-uk) · [de](API-UO-Click-de) · [fr](API-UO-Click-fr) · [it](API-UO-Click-it) · [es](API-UO-Click-es) · [zh-tw](API-UO-Click-zh-tw) · [ja](API-UO-Click-ja) · [ko](API-UO-Click-ko)
+[ru](API-UO-Click)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

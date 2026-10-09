@@ -193,6 +193,6 @@ End Function
 
 ---
 
-[ru](API-UO-Connected) · [en](API-UO-Connected-en) · [uk](API-UO-Connected-uk) · [de](API-UO-Connected-de) · [fr](API-UO-Connected-fr) · [it](API-UO-Connected-it) · [es](API-UO-Connected-es) · [zh-tw](API-UO-Connected-zh-tw) · [ja](API-UO-Connected-ja) · [ko](API-UO-Connected-ko)
+[ru](API-UO-Connected)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

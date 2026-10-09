@@ -140,6 +140,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetFoundedTextID) · [en](API-UO-GetFoundedTextID-en) · [uk](API-UO-GetFoundedTextID-uk) · [de](API-UO-GetFoundedTextID-de) · [fr](API-UO-GetFoundedTextID-fr) · [it](API-UO-GetFoundedTextID-it) · [es](API-UO-GetFoundedTextID-es) · [zh-tw](API-UO-GetFoundedTextID-zh-tw) · [ja](API-UO-GetFoundedTextID-ja) · [ko](API-UO-GetFoundedTextID-ko)
+[ru](API-UO-GetFoundedTextID)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

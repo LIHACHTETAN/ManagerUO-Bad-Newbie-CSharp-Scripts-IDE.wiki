@@ -180,6 +180,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ClientRequestTileTarget) · [en](API-UO-ClientRequestTileTarget-en) · [uk](API-UO-ClientRequestTileTarget-uk) · [de](API-UO-ClientRequestTileTarget-de) · [fr](API-UO-ClientRequestTileTarget-fr) · [it](API-UO-ClientRequestTileTarget-it) · [es](API-UO-ClientRequestTileTarget-es) · [zh-tw](API-UO-ClientRequestTileTarget-zh-tw) · [ja](API-UO-ClientRequestTileTarget-ja) · [ko](API-UO-ClientRequestTileTarget-ko)
+[ru](API-UO-ClientRequestTileTarget)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

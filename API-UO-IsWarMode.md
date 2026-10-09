@@ -230,6 +230,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsWarMode) · [en](API-UO-IsWarMode-en) · [uk](API-UO-IsWarMode-uk) · [de](API-UO-IsWarMode-de) · [fr](API-UO-IsWarMode-fr) · [it](API-UO-IsWarMode-it) · [es](API-UO-IsWarMode-es) · [zh-tw](API-UO-IsWarMode-zh-tw) · [ja](API-UO-IsWarMode-ja) · [ko](API-UO-IsWarMode-ko)
+[ru](API-UO-IsWarMode)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

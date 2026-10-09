@@ -232,6 +232,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetCliloc) · [en](API-UO-GetCliloc-en) · [uk](API-UO-GetCliloc-uk) · [de](API-UO-GetCliloc-de) · [fr](API-UO-GetCliloc-fr) · [it](API-UO-GetCliloc-it) · [es](API-UO-GetCliloc-es) · [zh-tw](API-UO-GetCliloc-zh-tw) · [ja](API-UO-GetCliloc-ja) · [ko](API-UO-GetCliloc-ko)
+[ru](API-UO-GetCliloc)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

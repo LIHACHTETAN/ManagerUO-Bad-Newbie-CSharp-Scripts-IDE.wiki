@@ -155,6 +155,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Disconnect) · [en](API-UO-Disconnect-en) · [uk](API-UO-Disconnect-uk) · [de](API-UO-Disconnect-de) · [fr](API-UO-Disconnect-fr) · [it](API-UO-Disconnect-it) · [es](API-UO-Disconnect-es) · [zh-tw](API-UO-Disconnect-zh-tw) · [ja](API-UO-Disconnect-ja) · [ko](API-UO-Disconnect-ko)
+[ru](API-UO-Disconnect)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

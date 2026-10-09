@@ -196,6 +196,6 @@ End Function
 
 ---
 
-[ru](API-UO-StopScript) · [en](API-UO-StopScript-en) · [uk](API-UO-StopScript-uk) · [de](API-UO-StopScript-de) · [fr](API-UO-StopScript-fr) · [it](API-UO-StopScript-it) · [es](API-UO-StopScript-es) · [zh-tw](API-UO-StopScript-zh-tw) · [ja](API-UO-StopScript-ja) · [ko](API-UO-StopScript-ko)
+[ru](API-UO-StopScript)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -145,6 +145,6 @@ END SUB
 
 ---
 
-[ru](API-UO-ProxyIP) · [en](API-UO-ProxyIP-en) · [uk](API-UO-ProxyIP-uk) · [de](API-UO-ProxyIP-de) · [fr](API-UO-ProxyIP-fr) · [it](API-UO-ProxyIP-it) · [es](API-UO-ProxyIP-es) · [zh-tw](API-UO-ProxyIP-zh-tw) · [ja](API-UO-ProxyIP-ja) · [ko](API-UO-ProxyIP-ko)
+[ru](API-UO-ProxyIP)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

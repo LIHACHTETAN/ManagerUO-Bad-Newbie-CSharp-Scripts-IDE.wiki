@@ -205,6 +205,6 @@ END SUB
 
 ---
 
-[ru](API-UO-IsWorldCellPassable) · [en](API-UO-IsWorldCellPassable-en) · [uk](API-UO-IsWorldCellPassable-uk) · [de](API-UO-IsWorldCellPassable-de) · [fr](API-UO-IsWorldCellPassable-fr) · [it](API-UO-IsWorldCellPassable-it) · [es](API-UO-IsWorldCellPassable-es) · [zh-tw](API-UO-IsWorldCellPassable-zh-tw) · [ja](API-UO-IsWorldCellPassable-ja) · [ko](API-UO-IsWorldCellPassable-ko)
+[ru](API-UO-IsWorldCellPassable)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

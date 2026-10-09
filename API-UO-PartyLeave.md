@@ -122,6 +122,6 @@ End Sub
 
 ---
 
-[ru](API-UO-PartyLeave) · [en](API-UO-PartyLeave-en) · [uk](API-UO-PartyLeave-uk) · [de](API-UO-PartyLeave-de) · [fr](API-UO-PartyLeave-fr) · [it](API-UO-PartyLeave-it) · [es](API-UO-PartyLeave-es) · [zh-tw](API-UO-PartyLeave-zh-tw) · [ja](API-UO-PartyLeave-ja) · [ko](API-UO-PartyLeave-ko)
+[ru](API-UO-PartyLeave)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

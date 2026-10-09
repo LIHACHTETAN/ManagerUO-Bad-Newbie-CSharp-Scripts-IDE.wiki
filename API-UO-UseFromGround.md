@@ -140,6 +140,6 @@ END SUB
 
 ---
 
-[ru](API-UO-UseFromGround) · [en](API-UO-UseFromGround-en) · [uk](API-UO-UseFromGround-uk) · [de](API-UO-UseFromGround-de) · [fr](API-UO-UseFromGround-fr) · [it](API-UO-UseFromGround-it) · [es](API-UO-UseFromGround-es) · [zh-tw](API-UO-UseFromGround-zh-tw) · [ja](API-UO-UseFromGround-ja) · [ko](API-UO-UseFromGround-ko)
+[ru](API-UO-UseFromGround)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

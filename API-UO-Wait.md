@@ -170,6 +170,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Wait) · [en](API-UO-Wait-en) · [uk](API-UO-Wait-uk) · [de](API-UO-Wait-de) · [fr](API-UO-Wait-fr) · [it](API-UO-Wait-it) · [es](API-UO-Wait-es) · [zh-tw](API-UO-Wait-zh-tw) · [ja](API-UO-Wait-ja) · [ko](API-UO-Wait-ko)
+[ru](API-UO-Wait)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

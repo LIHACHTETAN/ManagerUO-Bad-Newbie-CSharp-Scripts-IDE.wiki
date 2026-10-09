@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetCatchBag) · [en](API-UO-SetCatchBag-en) · [uk](API-UO-SetCatchBag-uk) · [de](API-UO-SetCatchBag-de) · [fr](API-UO-SetCatchBag-fr) · [it](API-UO-SetCatchBag-it) · [es](API-UO-SetCatchBag-es) · [zh-tw](API-UO-SetCatchBag-zh-tw) · [ja](API-UO-SetCatchBag-ja) · [ko](API-UO-SetCatchBag-ko)
+[ru](API-UO-SetCatchBag)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

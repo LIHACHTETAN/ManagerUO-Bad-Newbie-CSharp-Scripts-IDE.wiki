@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GetResistPoison) · [en](API-UO-GetResistPoison-en) · [uk](API-UO-GetResistPoison-uk) · [de](API-UO-GetResistPoison-de) · [fr](API-UO-GetResistPoison-fr) · [it](API-UO-GetResistPoison-it) · [es](API-UO-GetResistPoison-es) · [zh-tw](API-UO-GetResistPoison-zh-tw) · [ja](API-UO-GetResistPoison-ja) · [ko](API-UO-GetResistPoison-ko)
+[ru](API-UO-GetResistPoison)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

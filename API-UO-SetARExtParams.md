@@ -174,6 +174,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetARExtParams) · [en](API-UO-SetARExtParams-en) · [uk](API-UO-SetARExtParams-uk) · [de](API-UO-SetARExtParams-de) · [fr](API-UO-SetARExtParams-fr) · [it](API-UO-SetARExtParams-it) · [es](API-UO-SetARExtParams-es) · [zh-tw](API-UO-SetARExtParams-zh-tw) · [ja](API-UO-SetARExtParams-ja) · [ko](API-UO-SetARExtParams-ko)
+[ru](API-UO-SetARExtParams)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

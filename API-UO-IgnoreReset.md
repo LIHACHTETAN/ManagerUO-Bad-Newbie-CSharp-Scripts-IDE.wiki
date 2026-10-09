@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-IgnoreReset) · [en](API-UO-IgnoreReset-en) · [uk](API-UO-IgnoreReset-uk) · [de](API-UO-IgnoreReset-de) · [fr](API-UO-IgnoreReset-fr) · [it](API-UO-IgnoreReset-it) · [es](API-UO-IgnoreReset-es) · [zh-tw](API-UO-IgnoreReset-zh-tw) · [ja](API-UO-IgnoreReset-ja) · [ko](API-UO-IgnoreReset-ko)
+[ru](API-UO-IgnoreReset)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

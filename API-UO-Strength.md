@@ -165,6 +165,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Strength) · [en](API-UO-Strength-en) · [uk](API-UO-Strength-uk) · [de](API-UO-Strength-de) · [fr](API-UO-Strength-fr) · [it](API-UO-Strength-it) · [es](API-UO-Strength-es) · [zh-tw](API-UO-Strength-zh-tw) · [ja](API-UO-Strength-ja) · [ko](API-UO-Strength-ko)
+[ru](API-UO-Strength)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

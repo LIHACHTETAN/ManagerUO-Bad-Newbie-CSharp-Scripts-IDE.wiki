@@ -125,6 +125,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UseVirtue) · [en](API-UO-UseVirtue-en) · [uk](API-UO-UseVirtue-uk) · [de](API-UO-UseVirtue-de) · [fr](API-UO-UseVirtue-fr) · [it](API-UO-UseVirtue-it) · [es](API-UO-UseVirtue-es) · [zh-tw](API-UO-UseVirtue-zh-tw) · [ja](API-UO-UseVirtue-ja) · [ko](API-UO-UseVirtue-ko)
+[ru](API-UO-UseVirtue)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

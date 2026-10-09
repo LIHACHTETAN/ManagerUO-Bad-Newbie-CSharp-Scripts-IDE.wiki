@@ -173,6 +173,6 @@ END SUB
 
 ---
 
-[ru](API-UO-SetWalkMountTimer) · [en](API-UO-SetWalkMountTimer-en) · [uk](API-UO-SetWalkMountTimer-uk) · [de](API-UO-SetWalkMountTimer-de) · [fr](API-UO-SetWalkMountTimer-fr) · [it](API-UO-SetWalkMountTimer-it) · [es](API-UO-SetWalkMountTimer-es) · [zh-tw](API-UO-SetWalkMountTimer-zh-tw) · [ja](API-UO-SetWalkMountTimer-ja) · [ko](API-UO-SetWalkMountTimer-ko)
+[ru](API-UO-SetWalkMountTimer)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

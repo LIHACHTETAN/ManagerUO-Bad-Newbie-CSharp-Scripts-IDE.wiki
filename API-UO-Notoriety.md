@@ -364,6 +364,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Notoriety) · [en](API-UO-Notoriety-en) · [uk](API-UO-Notoriety-uk) · [de](API-UO-Notoriety-de) · [fr](API-UO-Notoriety-fr) · [it](API-UO-Notoriety-it) · [es](API-UO-Notoriety-es) · [zh-tw](API-UO-Notoriety-zh-tw) · [ja](API-UO-Notoriety-ja) · [ko](API-UO-Notoriety-ko)
+[ru](API-UO-Notoriety)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

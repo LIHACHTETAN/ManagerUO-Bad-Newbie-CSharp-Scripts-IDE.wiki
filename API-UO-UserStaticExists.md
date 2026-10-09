@@ -116,6 +116,6 @@ End Sub
 
 ---
 
-[ru](API-UO-UserStaticExists) · [en](API-UO-UserStaticExists-en) · [uk](API-UO-UserStaticExists-uk) · [de](API-UO-UserStaticExists-de) · [fr](API-UO-UserStaticExists-fr) · [it](API-UO-UserStaticExists-it) · [es](API-UO-UserStaticExists-es) · [zh-tw](API-UO-UserStaticExists-zh-tw) · [ja](API-UO-UserStaticExists-ja) · [ko](API-UO-UserStaticExists-ko)
+[ru](API-UO-UserStaticExists)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

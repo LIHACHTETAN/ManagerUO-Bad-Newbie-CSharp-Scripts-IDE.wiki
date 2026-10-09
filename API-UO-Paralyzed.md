@@ -397,6 +397,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Paralyzed) · [en](API-UO-Paralyzed-en) · [uk](API-UO-Paralyzed-uk) · [de](API-UO-Paralyzed-de) · [fr](API-UO-Paralyzed-fr) · [it](API-UO-Paralyzed-it) · [es](API-UO-Paralyzed-es) · [zh-tw](API-UO-Paralyzed-zh-tw) · [ja](API-UO-Paralyzed-ja) · [ko](API-UO-Paralyzed-ko)
+[ru](API-UO-Paralyzed)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -141,6 +141,6 @@ END SUB
 
 ---
 
-[ru](API-UO-FoundedParamId) · [en](API-UO-FoundedParamId-en) · [uk](API-UO-FoundedParamId-uk) · [de](API-UO-FoundedParamId-de) · [fr](API-UO-FoundedParamId-fr) · [it](API-UO-FoundedParamId-it) · [es](API-UO-FoundedParamId-es) · [zh-tw](API-UO-FoundedParamId-zh-tw) · [ja](API-UO-FoundedParamId-ja) · [ko](API-UO-FoundedParamId-ko)
+[ru](API-UO-FoundedParamId)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

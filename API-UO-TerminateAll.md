@@ -199,6 +199,6 @@ END SUB
 
 ---
 
-[ru](API-UO-TerminateAll) · [en](API-UO-TerminateAll-en) · [uk](API-UO-TerminateAll-uk) · [de](API-UO-TerminateAll-de) · [fr](API-UO-TerminateAll-fr) · [it](API-UO-TerminateAll-it) · [es](API-UO-TerminateAll-es) · [zh-tw](API-UO-TerminateAll-zh-tw) · [ja](API-UO-TerminateAll-ja) · [ko](API-UO-TerminateAll-ko)
+[ru](API-UO-TerminateAll)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

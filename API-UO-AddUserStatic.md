@@ -264,6 +264,6 @@ END SUB
 
 ---
 
-[ru](API-UO-AddUserStatic) · [en](API-UO-AddUserStatic-en) · [uk](API-UO-AddUserStatic-uk) · [de](API-UO-AddUserStatic-de) · [fr](API-UO-AddUserStatic-fr) · [it](API-UO-AddUserStatic-it) · [es](API-UO-AddUserStatic-es) · [zh-tw](API-UO-AddUserStatic-zh-tw) · [ja](API-UO-AddUserStatic-ja) · [ko](API-UO-AddUserStatic-ko)
+[ru](API-UO-AddUserStatic)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

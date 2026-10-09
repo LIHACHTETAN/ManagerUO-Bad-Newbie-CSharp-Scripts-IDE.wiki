@@ -166,6 +166,6 @@ END SUB
 
 ---
 
-[ru](API-UO-NumGumpCheckBox) · [en](API-UO-NumGumpCheckBox-en) · [uk](API-UO-NumGumpCheckBox-uk) · [de](API-UO-NumGumpCheckBox-de) · [fr](API-UO-NumGumpCheckBox-fr) · [it](API-UO-NumGumpCheckBox-it) · [es](API-UO-NumGumpCheckBox-es) · [zh-tw](API-UO-NumGumpCheckBox-zh-tw) · [ja](API-UO-NumGumpCheckBox-ja) · [ko](API-UO-NumGumpCheckBox-ko)
+[ru](API-UO-NumGumpCheckBox)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

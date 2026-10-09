@@ -211,6 +211,6 @@ END SUB
 
 ---
 
-[ru](API-UO-Step) · [en](API-UO-Step-en) · [uk](API-UO-Step-uk) · [de](API-UO-Step-de) · [fr](API-UO-Step-fr) · [it](API-UO-Step-it) · [es](API-UO-Step-es) · [zh-tw](API-UO-Step-zh-tw) · [ja](API-UO-Step-ja) · [ko](API-UO-Step-ko)
+[ru](API-UO-Step)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

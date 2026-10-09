@@ -122,6 +122,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Inj2EUO) · [en](API-UO-Inj2EUO-en) · [uk](API-UO-Inj2EUO-uk) · [de](API-UO-Inj2EUO-de) · [fr](API-UO-Inj2EUO-fr) · [it](API-UO-Inj2EUO-it) · [es](API-UO-Inj2EUO-es) · [zh-tw](API-UO-Inj2EUO-zh-tw) · [ja](API-UO-Inj2EUO-ja) · [ko](API-UO-Inj2EUO-ko)
+[ru](API-UO-Inj2EUO)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

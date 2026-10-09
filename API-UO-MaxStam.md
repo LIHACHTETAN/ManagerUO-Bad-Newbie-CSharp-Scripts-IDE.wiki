@@ -138,6 +138,6 @@ END SUB
 
 ---
 
-[ru](API-UO-MaxStam) · [en](API-UO-MaxStam-en) · [uk](API-UO-MaxStam-uk) · [de](API-UO-MaxStam-de) · [fr](API-UO-MaxStam-fr) · [it](API-UO-MaxStam-it) · [es](API-UO-MaxStam-es) · [zh-tw](API-UO-MaxStam-zh-tw) · [ja](API-UO-MaxStam-ja) · [ko](API-UO-MaxStam-ko)
+[ru](API-UO-MaxStam)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

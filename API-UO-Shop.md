@@ -121,6 +121,6 @@ End Sub
 
 ---
 
-[ru](API-UO-Shop) · [en](API-UO-Shop-en) · [uk](API-UO-Shop-uk) · [de](API-UO-Shop-de) · [fr](API-UO-Shop-fr) · [it](API-UO-Shop-it) · [es](API-UO-Shop-es) · [zh-tw](API-UO-Shop-zh-tw) · [ja](API-UO-Shop-ja) · [ko](API-UO-Shop-ko)
+[ru](API-UO-Shop)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

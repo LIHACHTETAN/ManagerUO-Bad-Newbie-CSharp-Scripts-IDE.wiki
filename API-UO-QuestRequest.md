@@ -122,6 +122,6 @@ End Sub
 
 ---
 
-[ru](API-UO-QuestRequest) · [en](API-UO-QuestRequest-en) · [uk](API-UO-QuestRequest-uk) · [de](API-UO-QuestRequest-de) · [fr](API-UO-QuestRequest-fr) · [it](API-UO-QuestRequest-it) · [es](API-UO-QuestRequest-es) · [zh-tw](API-UO-QuestRequest-zh-tw) · [ja](API-UO-QuestRequest-ja) · [ko](API-UO-QuestRequest-ko)
+[ru](API-UO-QuestRequest)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

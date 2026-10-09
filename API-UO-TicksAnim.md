@@ -130,6 +130,6 @@ End Sub
 
 ---
 
-[ru](API-UO-TicksAnim) · [en](API-UO-TicksAnim-en) · [uk](API-UO-TicksAnim-uk) · [de](API-UO-TicksAnim-de) · [fr](API-UO-TicksAnim-fr) · [it](API-UO-TicksAnim-it) · [es](API-UO-TicksAnim-es) · [zh-tw](API-UO-TicksAnim-zh-tw) · [ja](API-UO-TicksAnim-ja) · [ko](API-UO-TicksAnim-ko)
+[ru](API-UO-TicksAnim)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

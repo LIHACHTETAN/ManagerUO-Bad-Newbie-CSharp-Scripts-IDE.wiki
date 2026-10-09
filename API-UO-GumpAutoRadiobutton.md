@@ -161,6 +161,6 @@ END SUB
 
 ---
 
-[ru](API-UO-GumpAutoRadiobutton) · [en](API-UO-GumpAutoRadiobutton-en) · [uk](API-UO-GumpAutoRadiobutton-uk) · [de](API-UO-GumpAutoRadiobutton-de) · [fr](API-UO-GumpAutoRadiobutton-fr) · [it](API-UO-GumpAutoRadiobutton-it) · [es](API-UO-GumpAutoRadiobutton-es) · [zh-tw](API-UO-GumpAutoRadiobutton-zh-tw) · [ja](API-UO-GumpAutoRadiobutton-ja) · [ko](API-UO-GumpAutoRadiobutton-ko)
+[ru](API-UO-GumpAutoRadiobutton)
 
 [API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
