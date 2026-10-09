@@ -2,9 +2,9 @@
 
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-## 55.0.28 — подготовка релиза
+## 55.0.28 — финальный архив проверен локально
 
-[Изменения, ограничения и состояние проверок](Release-v55.0.28).
+[Изменения, SHA-256, состав и результаты проверок](Release-v55.0.28). GitHub Release пока остаётся черновиком; ZIP на GitHub не загружен.
 
 ## Производительность Basic
 
@@ -32,11 +32,8 @@
 
 ## Состав сборки
 
-- Full Project;
-- Full Client;
-- Bad Newbie Only Project;
-- Bad Newbie Only Client;
-- Open Font Pack;
-- Verification reports.
+- `Project_Manager`, `Project_Full`, `Project_Client` — исходники;
+- `Manager`, `Full_Client`, `Client` — готовые программы;
+- `SOURCE_MANIFEST.json`, `MANAGER_MANIFEST.json` и `START-HERE.txt` — манифесты и инструкция.
 
-Полные сведения о проверке: [Тестирование и проверка](Testing-and-Verification).
+Локальный отчёт `FINAL_VERIFICATION.json` сохранён рядом с финальным ZIP. Общие сведения о проверках: [Тестирование и проверка](Testing-and-Verification).
