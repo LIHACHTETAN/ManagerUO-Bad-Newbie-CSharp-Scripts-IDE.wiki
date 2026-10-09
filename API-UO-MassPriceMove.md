@@ -1,10 +1,9 @@
 # UO.MassPriceMove
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Shops & Vendors](UO-Topic-shops-vendors)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Включает массовый перенос предметов одного TYPE с автоматическим назначением цены в инвентаре своего вендора. Источник определяется первым ручным переносом. Каждый стек переносится целиком и считается одним item; после его запроса цены клиент отвечает и только затем продолжает очередь.
 
@@ -16,8 +15,6 @@ UO.MassPriceMove(delay:Any, quantity:Any, type:Any, price:Any) -> Unit
 UO.MassPriceMove(delay:Any, quantity:Any, type:Any, price:Any, destination:Any) -> Unit
 UO.MassPriceMove(delay:Any, quantity:Any, type:Any, price:Any, destination:Any, x:Any, y:Any, z:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -45,9 +42,64 @@ Unit: значения нет. Activate MassPriceMove включает ожид�
 - Если запрос цены не распознан, команда оставляет диалог для ручного ввода и прекращает дальнейшие переносы. Серверный отказ, смерть, смена карты и недоступный предмет/контейнер также прекращают работу.
 - Повторный корректный вызов этой же команды, пока режим ещё ждёт первого переноса мышью, выключает ожидание: Deactivate MassMove/MassPriceMove появляется прямо в игровом окне. Следующий вызов снова включает режим. После первого переноса для остановки оставшейся очереди используйте форму без аргументов. Уже отправленные запросы не откатываются.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Включает массовый перенос предметов одного TYPE с автоматическим назначением цены в инвентаре своего вендора. Источник определяется первым ручным переносом. Каждый стек переносится целиком и считается одним item; после его запроса цены клиент отвечает и только затем продолжает очередь.
+
+Зарегистрированные формы:
+```text
+UO.MassPriceMove() -> Unit
+UO.MassPriceMove(delay:Any, quantity:Any, type:Any, price:Any) -> Unit
+UO.MassPriceMove(delay:Any, quantity:Any, type:Any, price:Any, destination:Any) -> Unit
+UO.MassPriceMove(delay:Any, quantity:Any, type:Any, price:Any, destination:Any, x:Any, y:Any, z:Any) -> Unit
+```
+
+Формы с 0, 4, 5 или 8 аргументами. Точный порядок: delay, quantity, type, price, destination, x, y, z. Неполные тройки координат не поддерживаются.
+
+Проверенный фрагмент C#:
+```csharp
+case "masspricemove":
+                    if (arguments.Length == 0) bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0);
+                    else bridge.MassPriceMove(NumberConversions.ToInt(arguments[0]),
+                        NumberConversions.ToInt(arguments[1]), ResolveType(arguments[2]),
+                        NumberConversions.ToInt(arguments[3]),
+                        arguments.Length > 4 ? ResolveTransferDestination(arguments[4], true) : -1,
+                        arguments.Length > 5 ? NumberConversions.ToInt(arguments[5]) : -1,
+                        arguments.Length > 6 ? NumberConversions.ToInt(arguments[6]) : -1,
+                        arguments.Length > 7 ? NumberConversions.ToInt(arguments[7]) : 0);
+                    break;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. MassPriceMove
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Сначала вызовите команду, затем возьмите и перетащите подходящий предмет целиком. Тип 0 запоминает его TYPE; явный тип пропускает ручные переносы других типов. Источник всегда берётся из первого подходящего предмета.
+
+Проверенный фрагмент C#:
+```csharp
+public void MassPriceMove(int delayMs, int quantity, int type, int price, int destination, int x, int y, int z)
+            => Invoke(() =>
+            {
+                _manager.CancelVendorPrices();
+                _manager.MassMover.Configure(delayMs, quantity, type, destination, x, y, z, price);
+            });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `MassPriceMove`.
+
+Unit: значения нет. Activate MassPriceMove включает ожидание ручного образца. Сообщения о переносе и цене означают отправленные запросы, а не гарантию принятия сервером.
+
+
 ## Примеры
 
-### Пример 1. Перенести 50 стопок с ценой, определяя тип мышью
+### Перенести 50 стопок с ценой, определяя тип мышью
 
 ```vb
 # Перенести 50 стопок с ценой, определяя тип мышью
@@ -78,7 +130,7 @@ END SUB
 - destination и координаты отсутствуют: перетащите образец именно в инвентарь своего вендора.
 - Если исходных стопок 100, переносятся максимум 50 полных стопок. Каждая получает цену 125 после запроса сервера.
 
-### Пример 2. Все предметы известного типа в выбранную сумку вендора
+### Все предметы известного типа в выбранную сумку вендора
 
 ```vb
 # Все предметы известного типа в выбранную сумку вендора
@@ -110,7 +162,7 @@ END SUB
 - delay=500, quantity=0 без лимита, type=0x0F7A, price=250, destination=vendor_bag.
 - X/Y/Z отсутствуют: -1,-1,0. Для запуска очереди вручную перетащите один предмет соответствующего типа; из него определяется исходная сумка.
 
-### Пример 3. Указать все восемь параметров и место внутри сумки
+### Указать все восемь параметров и место внутри сумки
 
 ```vb
 # Указать все восемь параметров и место внутри сумки
@@ -145,7 +197,7 @@ END SUB
 - x=60, y=70 — место внутри этой сумки, z=0. Это не координаты персонажа на карте.
 - После вызова вручную перетащите соответствующий образец из источника. Если сервер отклонит размещение, дальнейшие запросы прекращаются.
 
-### Пример 4. Отменить очередь и ожидающий ответ цены
+### Отменить очередь и ожидающий ответ цены
 
 ```vb
 # Отменить очередь и ожидающий ответ цены
@@ -176,3 +228,9 @@ END SUB
 ## Shop lists / Списки покупки и продажи
 
 [Shop lists / Списки покупки и продажи](Shop-Lists)
+
+---
+
+[ru](API-UO-MassPriceMove) · [en](API-UO-MassPriceMove-en) · [uk](API-UO-MassPriceMove-uk) · [de](API-UO-MassPriceMove-de) · [fr](API-UO-MassPriceMove-fr) · [it](API-UO-MassPriceMove-it) · [es](API-UO-MassPriceMove-es) · [zh-tw](API-UO-MassPriceMove-zh-tw) · [ja](API-UO-MassPriceMove-ja) · [ko](API-UO-MassPriceMove-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

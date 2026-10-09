@@ -1,10 +1,9 @@
 # UO.HighJournal
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает максимальный доступный индекс журнала.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.HighJournal() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -28,9 +25,47 @@ Integer — количество строк минус 1 для непустог
 
 - Новые сообщения и очистка изменяют границы. Здесь действует порядок Journal(0) от новой записи к старой.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Возвращает максимальный доступный индекс журнала.
+
+Зарегистрированные формы:
+```text
+UO.HighJournal() -> Any
+```
+
+Новые сообщения и очистка изменяют границы. Здесь действует порядок Journal(0) от новой записи к старой.
+
+Проверенный фрагмент C#:
+```csharp
+case "highjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -1 : bridge.JournalEntryCount() - 1);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. JournalEntryCount
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Первичный справочник:  .
+
+Проверенный фрагмент C#:
+```csharp
+public int JournalEntryCount() => Invoke(() => JournalManager.Entries.Count);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `JournalEntryCount`.
+
+Integer — количество строк минус 1 для непустого журнала, -1 для пустого. В Basic индекс 0 — самая новая строка, максимальный индекс — самая старая. Это граница индексов, не количество совпадений.
+
+
 ## Примеры
 
-### Пример 1. Проверить наличие записей
+### Проверить наличие записей
 
 ```vb
 # Проверить наличие записей
@@ -57,7 +92,7 @@ END SUB
 - Отрицательная граница означает пустой буфер.
 - При непустом буфере Journal(0) читает новую запись.
 
-### Пример 2. Количество доступных строк
+### Количество доступных строк
 
 ```vb
 # Количество доступных строк
@@ -83,7 +118,7 @@ END SUB
 - HighJournal=-1 при пустом журнале, поэтому total=0. LowJournal описывает нижнюю границу, а не число строк.
 - Это общее количество локально сохранённых строк; LineCount относится к последнему поиску.
 
-### Пример 3. Прочитать строку на границе
+### Прочитать строку на границе
 
 ```vb
 # Прочитать строку на границе
@@ -110,3 +145,9 @@ END SUB
 
 - index передаётся непосредственно в Journal, без вычитания единицы.
 - Индекс может сдвинуться при входящих сообщениях; буфер не замораживается между вызовами.
+
+---
+
+[ru](API-UO-HighJournal) · [en](API-UO-HighJournal-en) · [uk](API-UO-HighJournal-uk) · [de](API-UO-HighJournal-de) · [fr](API-UO-HighJournal-fr) · [it](API-UO-HighJournal-it) · [es](API-UO-HighJournal-es) · [zh-tw](API-UO-HighJournal-zh-tw) · [ja](API-UO-HighJournal-ja) · [ko](API-UO-HighJournal-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,9 @@
 # UO.HTTP_Post
 
-[Русский](API-UO-HTTP_Post) · [English](API-UO-HTTP_Post-en) · [Українська](API-UO-HTTP_Post-uk) · [Deutsch](API-UO-HTTP_Post-de) · [Français](API-UO-HTTP_Post-fr) · [Italiano](API-UO-HTTP_Post-it) · [Español](API-UO-HTTP_Post-es) · [繁體中文](API-UO-HTTP_Post-zh-tw) · [日本語](API-UO-HTTP_Post-ja) · [한국어](API-UO-HTTP_Post-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-ja) · [UO.HTTP_Post](API-UO-HTTP_Post-ja) · [UO.HTTP_Body](API-UO-HTTP_Body-ja) · [UO.HTTP_Header](API-UO-HTTP_Header-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 自分の HTTP サービスへ POST で文字列を送り、応答を返します。Telegram/Discord には別途プロトコルと認証の対応が必要です。
 
@@ -135,3 +133,9 @@ END SUB
 
 - firstReply/firstHeaders は POST の結果を保存。次の GET は内部バッファーだけを置き換えます。
 - example.com はこのサービスを提供しません。自分の URL に変更してください。実行すると実際の HTTP 要求が発生しますが、ゲーム操作はありません。
+
+---
+
+[ru](API-UO-HTTP_Post) · [en](API-UO-HTTP_Post-en) · [uk](API-UO-HTTP_Post-uk) · [de](API-UO-HTTP_Post-de) · [fr](API-UO-HTTP_Post-fr) · [it](API-UO-HTTP_Post-it) · [es](API-UO-HTTP_Post-es) · [zh-tw](API-UO-HTTP_Post-zh-tw) · [ja](API-UO-HTTP_Post-ja) · [ko](API-UO-HTTP_Post-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

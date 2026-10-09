@@ -1,102 +1,137 @@
 # UO.ReqProfile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
+Печатает известный profile-текст персонажа.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ReqProfile() -> Unit
 UO.ReqProfile(mobile:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `mobile` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `mobile` — Необязательный serial/алиас. Без аргумента — "lasttarget". Это не локальный профиль настроек ClassicUO.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- ExecuteLegacyManualAlias вызывает GetProfile, затем SystemMessage. Bridge.GetProfile отправляет RequestProfile, затем до 3 секунд проверяет CharacterPanels.Profile.CurrentText с паузами 25 ms. Уже имеющийся текст может вернуться сразу; при timeout выводит сообщение и даёт пустую строку. Эта команда печатает текст, но не возвращает его.
+- Для значения String используйте UO.GetProfile. Наличие текста не является доказательством успешного переименования или статуса персонажа.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Печатает известный profile-текст персонажа.
+
+ExecuteLegacyManualAlias вызывает GetProfile, затем SystemMessage. Bridge.GetProfile отправляет RequestProfile, затем до 3 секунд проверяет CharacterPanels.Profile.CurrentText с паузами 25 ms. Уже имеющийся текст может вернуться сразу; при timeout выводит сообщение и даёт пустую строку. Эта команда печатает текст, но не возвращает его.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. GetProfile
+
+ExecuteLegacyManualAlias вызывает GetProfile, затем SystemMessage. Bridge.GetProfile отправляет RequestProfile, затем до 3 секунд проверяет CharacterPanels.Profile.CurrentText с паузами 25 ms. Уже имеющийся текст может вернуться сразу; при timeout выводит сообщение и даёт пустую строку. Эта команда печатает текст, но не возвращает его.
+
+Для значения String используйте UO.GetProfile. Наличие текста не является доказательством успешного переименования или статуса персонажа.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetProfile`.
+
+#### 3. GetProfile
+
+Для значения String используйте UO.GetProfile. Наличие текста не является доказательством успешного переименования или статуса персонажа.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetProfile`.
+
+Для значения String используйте UO.GetProfile. Наличие текста не является доказательством успешного переименования или статуса персонажа.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.ReqProfile()
-END SUB
-```
+# Прямой вызов
+#
+# Печатает известный profile-текст персонажа.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 2
+Sub Main()
+    # Печатает известный profile-текст персонажа.
 
-```vb
-SUB Main()
-    UO.ReqProfile(self)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
+    # Печатает известный profile-текст персонажа.
     UO.ReqProfile()
-END SUB
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Печатает известный profile-текст персонажа.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = self # mobile
-    UO.ReqProfile(arg1)
-END SUB
+# Явный вариант
+#
+# Печатает известный profile-текст персонажа.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # ExecuteLegacyManualAlias вызывает GetProfile, затем SystemMessage. Bridge.GetProfile
+    # отправляет RequestProfile, затем до 3 секунд проверяет CharacterPanels.Profile.CurrentText с
+    # паузами 25 ms. Уже имеющийся текст может вернуться сразу; при timeout выводит сообщение и даёт
+    # пустую строку. Эта команда печатает текст, но не возвращает его.
+
+    # ExecuteLegacyManualAlias вызывает GetProfile, затем SystemMessage. Bridge.GetProfile отправляет RequestProfile, затем до 3 секунд проверяет CharacterPanels.Profile.CurrentText с паузами 25 ms. Уже имеющийся текст может вернуться сразу; при timeout выводит сообщение и даёт пустую строку. Эта команда печатает текст, но не возвращает его.
+    UO.ReqProfile("self")
+End Sub
 ```
 
-### Пример 5
+**Разбор параметров и выполнения:**
+
+- ExecuteLegacyManualAlias вызывает GetProfile, затем SystemMessage. Bridge.GetProfile отправляет RequestProfile, затем до 3 секунд проверяет CharacterPanels.Profile.CurrentText с паузами 25 ms. Уже имеющийся текст может вернуться сразу; при timeout выводит сообщение и даёт пустую строку. Эта команда печатает текст, но не возвращает его.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.ReqProfile()
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Печатает известный profile-текст персонажа.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Для значения String используйте UO.GetProfile. Наличие текста не является доказательством
+    # успешного переименования или статуса персонажа.
+
+    # Для значения String используйте UO.GetProfile. Наличие текста не является доказательством успешного переименования или статуса персонажа.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.Exists(id) Then
+        UO.ReqProfile(id)
+    End If
+End Sub
 ```
 
-### Пример 6
+**Разбор параметров и выполнения:**
 
-```vb
-SUB RunAction()
-    UO.ReqProfile()
-END SUB
+- Для значения String используйте UO.GetProfile. Наличие текста не является доказательством успешного переименования или статуса персонажа.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ReqProfile) · [en](API-UO-ReqProfile-en) · [uk](API-UO-ReqProfile-uk) · [de](API-UO-ReqProfile-de) · [fr](API-UO-ReqProfile-fr) · [it](API-UO-ReqProfile-it) · [es](API-UO-ReqProfile-es) · [zh-tw](API-UO-ReqProfile-zh-tw) · [ja](API-UO-ReqProfile-ja) · [ko](API-UO-ReqProfile-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")));
-                    break;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

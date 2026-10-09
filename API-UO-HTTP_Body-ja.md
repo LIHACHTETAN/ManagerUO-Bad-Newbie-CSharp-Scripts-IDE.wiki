@@ -1,11 +1,9 @@
 # UO.HTTP_Body
 
-[Русский](API-UO-HTTP_Body) · [English](API-UO-HTTP_Body-en) · [Українська](API-UO-HTTP_Body-uk) · [Deutsch](API-UO-HTTP_Body-de) · [Français](API-UO-HTTP_Body-fr) · [Italiano](API-UO-HTTP_Body-it) · [Español](API-UO-HTTP_Body-es) · [繁體中文](API-UO-HTTP_Body-zh-tw) · [日本語](API-UO-HTTP_Body-ja) · [한국어](API-UO-HTTP_Body-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-ja) · [UO.HTTP_Post](API-UO-HTTP_Post-ja) · [UO.HTTP_Body](API-UO-HTTP_Body-ja) · [UO.HTTP_Header](API-UO-HTTP_Header-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 このスクリプトの最後の HTTP 応答文字列を読みます。JSON 設定の解析などに使い、新しい通信はしません。
 
@@ -121,3 +119,9 @@ END SUB
 
 - 3 バイトなら 3:。HTTP_Body は空で、data は Using 終了まで有効です。
 - example.com はこのサービスを提供しません。自分の URL に変更してください。実行すると実際の HTTP 要求が発生しますが、ゲーム操作はありません。
+
+---
+
+[ru](API-UO-HTTP_Body) · [en](API-UO-HTTP_Body-en) · [uk](API-UO-HTTP_Body-uk) · [de](API-UO-HTTP_Body-de) · [fr](API-UO-HTTP_Body-fr) · [it](API-UO-HTTP_Body-it) · [es](API-UO-HTTP_Body-es) · [zh-tw](API-UO-HTTP_Body-zh-tw) · [ja](API-UO-HTTP_Body-ja) · [ko](API-UO-HTTP_Body-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 Telegram, Discord 또는 Viber 텍스트 메시지 객체를 만듭니다. 채집 완료 알림을 보내거나 허용한 발신자의 중지 요청을 확인할 수 있습니다. 객체 생성만으로 봇을 연결하거나 메시지를 보내지는 않습니다.
 
@@ -169,3 +169,9 @@ END SUB
 
 - 스크립트 옆에 viber-token.txt와 viber-settings.json을 둡니다: {"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}. HTTPS 전달을 설정하고 trusted-subscriber-id를 바꾸세요. 텍스트 또는 빈 문자열을 반환합니다.
 - 자신의 봇을 설정하세요. 예제는 로컬 테스트 응답으로 실행했으며 실제 수신자에게 연락하지 않았습니다.
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

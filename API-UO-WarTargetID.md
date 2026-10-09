@@ -1,81 +1,124 @@
 # UO.WarTargetID
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает serial (ID) текущей боевой цели (мобайла, который сейчас атакуется).
+Читает serial последней цели атаки.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.WarTargetID() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не graphic/type; ненулевой ID может уже отсутствовать в мире.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Источник поля: bridge.LastAttack. Команда не выбирает, не использует и не атакует объект.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает serial последней цели атаки.
+
+Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.WarTargetID()
-END SUB
+# Прямой вызов
+#
+# Читает serial последней цели атаки.
+#
+# Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не
+# graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Sub Main()
+    # Читает serial последней цели атаки.
+
+    # Читает serial последней цели атаки.
+    Dim id = UO.WarTargetID()
+    UO.Print(Hex(id))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает serial последней цели атаки.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.WarTargetID()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает serial последней цели атаки.
+#
+# Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не
+# graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Sub Main()
+    # Источник поля: bridge.LastAttack. Команда не выбирает, не использует и не атакует объект.
+
+    # Источник поля: bridge.LastAttack. Команда не выбирает, не использует и не атакует объект.
+    Dim id = UO.WarTargetID()
+    If id <> 0 And UO.Exists(id) Then
+        UO.Print(UO.GetName(id))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Источник поля: bridge.LastAttack. Команда не выбирает, не использует и не атакует объект.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.WarTargetID()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает serial последней цели атаки.
+#
+# Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не
+# graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.WarTargetID()
+    UO.Wait(500)
+    Dim after = UO.WarTargetID()
+    UO.Print(before = after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.WarTargetID()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-WarTargetID) · [en](API-UO-WarTargetID-en) · [uk](API-UO-WarTargetID-uk) · [de](API-UO-WarTargetID-de) · [fr](API-UO-WarTargetID-fr) · [it](API-UO-WarTargetID-it) · [es](API-UO-WarTargetID-es) · [zh-tw](API-UO-WarTargetID-zh-tw) · [ja](API-UO-WarTargetID-ja) · [ko](API-UO-WarTargetID-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.LastAttack);
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

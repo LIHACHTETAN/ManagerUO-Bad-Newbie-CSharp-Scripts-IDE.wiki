@@ -27,6 +27,23 @@ String: sprachunabhängiger Zahlentext oder unveränderte Eingabe-String. Positi
 
 - Lokale Berechnung ohne Spielabfrage. Ein fehlendes Argument ist ein Fehler. Attribute werden durch UO.Int()/UO.Str() gelesen, nicht Int()/Str(). Int verwendet BasicDouble und Math.Floor; Str wählt InternalSubrutines.Str nach dem Typ und formatiert sprachunabhängig.
 
+### Interne Funktionen: Parameter, Status und tatsächliche Implementierung
+
+Nachfolgend finden Sie die tatsächlichen C#-Methoden und den ausführbaren Zweig dieses Befehls. Der BASIC-Aufruf verwendet den oben genannten Parametervertrag; C#-Namen dienen der Überprüfung der Implementierung und sind keine zusätzlichen UO-Befehle.
+
+#### 1. Str
+
+Str(value) wandelt den Skalarwert Basic in Text um. Beide Funktionen werden lokal ohne Bezug zum Spiel ausgewertet. Das Fehlen eines Arguments ist ein Fehler. Int() und Str() lesen keine Merkmale: Hierfür werden UO.Int() und UO.Str() verwendet. Int geht durch BasicDouble und Math.Floor; Str wählt den entsprechenden InternalSubrutines.Str mit sprachunabhängiger Formatierung aus.
+
+```csharp
+public int Str() => bridge.Strength;
+```
+
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `Str`.
+
+Ergebnis des externen Befehls: String: numerischer Text in einem sprachunabhängigen Format oder das Original String ohne Änderungen. Vor einer positiven Zahl wird kein Leerzeichen eingefügt. Es gibt keinen Parameter für die Anzahl der Zeichen.
+
+
 ## Beispiele
 
 ### Str — 1
@@ -103,6 +120,6 @@ END SUB
 
 ---
 
-[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [fr](API-Str-fr) · [de](API-Str-de) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
+[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [de](API-Str-de) · [fr](API-Str-fr) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

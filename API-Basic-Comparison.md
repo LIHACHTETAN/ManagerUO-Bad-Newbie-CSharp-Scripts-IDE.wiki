@@ -106,6 +106,6 @@ Runtime/InjectionValue.cs: Equals / comparison operators
 
 ---
 
-[en](API-Basic-Comparison-en) · [ru](API-Basic-Comparison) · [uk](API-Basic-Comparison-uk) · [fr](API-Basic-Comparison-fr) · [de](API-Basic-Comparison-de) · [it](API-Basic-Comparison-it) · [es](API-Basic-Comparison-es) · [zh-tw](API-Basic-Comparison-zh-tw) · [ja](API-Basic-Comparison-ja) · [ko](API-Basic-Comparison-ko)
+[ru](API-Basic-Comparison) · [en](API-Basic-Comparison-en) · [uk](API-Basic-Comparison-uk) · [de](API-Basic-Comparison-de) · [fr](API-Basic-Comparison-fr) · [it](API-Basic-Comparison-it) · [es](API-Basic-Comparison-es) · [zh-tw](API-Basic-Comparison-zh-tw) · [ja](API-Basic-Comparison-ja) · [ko](API-Basic-Comparison-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

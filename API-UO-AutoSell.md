@@ -1,10 +1,9 @@
 # UO.AutoSell
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Создаёт, обновляет либо удаляет правило автоматической продажи в основном списке Default текущего профиля Bad Newbie. Команда настраивает будущую обработку предложения NPC-продавца; сама не произносит buy/sell, не открывает магазин и не подтверждает сделку. Полный порядок действий: [списки магазина](Shop-Lists).
 
@@ -13,8 +12,6 @@
 ```text
 UO.AutoSell(ItemType:Any, ItemColor:Any, Quantity:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -67,7 +64,7 @@ Unit — значения нет. Вызывайте отдельной стро
 
 ## Примеры
 
-### Пример 1. Разрешить продажу одного кинжала
+### Разрешить продажу одного кинжала
 
 ```vb
 SUB Main()
@@ -81,7 +78,7 @@ END SUB
 
 - 0x0F51 — graphic кинжала, любой hue, 1 — единица за одно предложение. Команда не выбирает конкретный serial и не проверяет полезность/ценность вещи. Выберите точный type/color своего товара.
 
-### Пример 2. Продавать только робу определённой окраски
+### Продавать только робу определённой окраски
 
 ```vb
 SUB Main()
@@ -95,7 +92,7 @@ END SUB
 
 - 0x1F03 — пример стандартного graphic робы, 0x0044 — пример hue. Замените оба на свой товар. 5 — единицы, не цена; параметры минимальной цены и имени Sell/AutoSell не принимают. Сервер должен включить вещь в предложение продажи.
 
-### Пример 3. Отключить продажу двух типов перед походом к NPC
+### Отключить продажу двух типов перед походом к NPC
 
 ```vb
 SUB RemoveSaleRule(itemType, hue)
@@ -116,3 +113,9 @@ END SUB
 ## Shop lists / Списки покупки и продажи
 
 [Shop lists / Списки покупки и продажи](Shop-Lists)
+
+---
+
+[ru](API-UO-AutoSell) · [en](API-UO-AutoSell-en) · [uk](API-UO-AutoSell-uk) · [de](API-UO-AutoSell-de) · [fr](API-UO-AutoSell-fr) · [it](API-UO-AutoSell-it) · [es](API-UO-AutoSell-es) · [zh-tw](API-UO-AutoSell-zh-tw) · [ja](API-UO-AutoSell-ja) · [ko](API-UO-AutoSell-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

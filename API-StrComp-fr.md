@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC-fr) · [Chr](API-Chr-fr) · [len](API-len-fr) · [StrComp](API-StrComp-fr)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: fr -->
 
 Compare exactement des noms ou commandes et détermine leur ordre.
 
@@ -35,13 +31,13 @@ Integer -1/0/1 : avant/égal/après, ordre ordinal UTF-16 sensible à la casse. 
 
 String.Compare avec Ordinal, puis Math.Sign réduit le résultat à -1, 0 ou 1.
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 String.Compare avec Ordinal, puis Math.Sign réduit le résultat à -1, 0 ou 1.
 
 Integer -1/0/1 : avant/égal/après, ordre ordinal UTF-16 sensible à la casse. Pas un Boolean : l’égalité exige result = 0 ; If StrComp(...) est vrai pour des textes différents.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; fonction `BasicStrComp / String.Compare / Math.Sign`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; fonction `BasicStrComp`.
 
 Indépendant de la langue, sans tri linguistique. Pour ignorer la casse, appliquer explicitement LCase/UCase. Les entrées ne changent pas.
 
@@ -141,3 +137,9 @@ End Function
 
 - ContainsExact parcourt la liste séparée par |. Ore correspond exactement : True (1) ; ore ne correspondrait pas.
 - Traitement local de données d’exemple avec valeur de retour. Aucun message envoyé, arrêt de script, déplacement d’objet ni contact serveur.
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

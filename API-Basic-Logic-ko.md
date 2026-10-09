@@ -101,6 +101,6 @@ Runtime/InjectionValue.cs: operator & / operator | / Equals
 
 ---
 
-[en](API-Basic-Logic-en) · [ru](API-Basic-Logic) · [uk](API-Basic-Logic-uk) · [fr](API-Basic-Logic-fr) · [de](API-Basic-Logic-de) · [it](API-Basic-Logic-it) · [es](API-Basic-Logic-es) · [zh-tw](API-Basic-Logic-zh-tw) · [ja](API-Basic-Logic-ja) · [ko](API-Basic-Logic-ko)
+[ru](API-Basic-Logic) · [en](API-Basic-Logic-en) · [uk](API-Basic-Logic-uk) · [de](API-Basic-Logic-de) · [fr](API-Basic-Logic-fr) · [it](API-Basic-Logic-it) · [es](API-Basic-Logic-es) · [zh-tw](API-Basic-Logic-zh-tw) · [ja](API-Basic-Logic-ja) · [ko](API-Basic-Logic-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

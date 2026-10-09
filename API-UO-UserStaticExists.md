@@ -1,81 +1,121 @@
 # UO.UserStaticExists
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Проверяет наличие ID в пользовательских static-записях.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.UserStaticExists(id:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `id` — Integer ID AddUserStatic; не graphic/type и не serial.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer Boolean: 1 — ключ есть в state.UserStatics, 0 — отсутствует.
+
+## Поведение
+
+- Проверяется только ContainsKey в runtime-словаре. Видимость объекта на карте, успешное создание bridge-объекта и серверный мир не проверяются.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. UserStaticExists
+
+Проверяет наличие ID в пользовательских static-записях.
+
+Integer Boolean: 1 — ключ есть в state.UserStatics, 0 — отсутствует.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UserStaticExists`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.UserStaticExists(0)
-END SUB
+# Прямой вызов
+#
+# Проверяет наличие ID в пользовательских static-записях.
+#
+# Integer Boolean: 1 — ключ есть в state.UserStatics, 0 — отсутствует.
+
+Sub Main()
+    # Проверяет наличие ID в пользовательских static-записях.
+
+    # Проверяет наличие ID в пользовательских static-записях.
+    UO.Print(UO.UserStaticExists(1))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Проверяет наличие ID в пользовательских static-записях.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.UserStaticExists(self)
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Проверяет наличие ID в пользовательских static-записях.
+#
+# Integer Boolean: 1 — ключ есть в state.UserStatics, 0 — отсутствует.
+
+Sub Main()
+    # Проверяется только ContainsKey в runtime-словаре. Видимость объекта на карте, успешное
+    # создание bridge-объекта и серверный мир не проверяются.
+
+    # Проверяется только ContainsKey в runtime-словаре. Видимость объекта на карте, успешное создание bridge-объекта и серверный мир не проверяются.
+    If UO.UserStaticExists(1) Then
+        UO.Print(UO.GetUserStatic(1))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Проверяется только ContainsKey в runtime-словаре. Видимость объекта на карте, успешное создание bridge-объекта и серверный мир не проверяются.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = self # id
-    VAR result = UO.UserStaticExists(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Проверяет наличие ID в пользовательских static-записях.
+#
+# Integer Boolean: 1 — ключ есть в state.UserStatics, 0 — отсутствует.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim records = UO.GetUserStatics()
+    If UO.GetArrayLength(records) > 0 Then
+        UO.Print(UO.UserStaticExists(records[0][0]))
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = self # id
-    VAR result = UO.UserStaticExists(arg1)
-    RETURN result
-END FUNCTION
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-UserStaticExists) · [en](API-UO-UserStaticExists-en) · [uk](API-UO-UserStaticExists-uk) · [de](API-UO-UserStaticExists-de) · [fr](API-UO-UserStaticExists-fr) · [it](API-UO-UserStaticExists-it) · [es](API-UO-UserStaticExists-es) · [zh-tw](API-UO-UserStaticExists-zh-tw) · [ja](API-UO-UserStaticExists-ja) · [ko](API-UO-UserStaticExists-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.UserStaticExists`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

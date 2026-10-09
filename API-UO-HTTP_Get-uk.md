@@ -1,11 +1,9 @@
 # UO.HTTP_Get
 
-[Русский](API-UO-HTTP_Get) · [English](API-UO-HTTP_Get-en) · [Українська](API-UO-HTTP_Get-uk) · [Deutsch](API-UO-HTTP_Get-de) · [Français](API-UO-HTTP_Get-fr) · [Italiano](API-UO-HTTP_Get-it) · [Español](API-UO-HTTP_Get-es) · [繁體中文](API-UO-HTTP_Get-zh-tw) · [日本語](API-UO-HTTP_Get-ja) · [한국어](API-UO-HTTP_Get-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-uk) · [UO.HTTP_Post](API-UO-HTTP_Post-uk) · [UO.HTTP_Body](API-UO-HTTP_Body-uk) · [UO.HTTP_Header](API-UO-HTTP_Header-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Завантажує налаштування або файл через HTTP/HTTPS; не запускає завантажений код і не керує входом у гру.
 
@@ -157,3 +155,9 @@ END SUB
 
 - http-download.bin у робочій папці перезаписується навіть порожніми даними. Using звільняє об’єкт; повертаються заголовки.
 - example.com не надає показаного сервісу. Замініть URL власним: приклад робить справжній HTTP-запит, без ігрових дій.
+
+---
+
+[ru](API-UO-HTTP_Get) · [en](API-UO-HTTP_Get-en) · [uk](API-UO-HTTP_Get-uk) · [de](API-UO-HTTP_Get-de) · [fr](API-UO-HTTP_Get-fr) · [it](API-UO-HTTP_Get-it) · [es](API-UO-HTTP_Get-es) · [zh-tw](API-UO-HTTP_Get-zh-tw) · [ja](API-UO-HTTP_Get-ja) · [ko](API-UO-HTTP_Get-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

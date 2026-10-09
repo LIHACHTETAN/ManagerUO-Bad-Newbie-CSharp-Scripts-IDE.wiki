@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-ja) · [Chr](API-Chr-ja) · [len](API-len-ja) · [StrComp](API-StrComp-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 文字列や数値の文字列表現の長さを確認します。
 
@@ -36,13 +32,13 @@ UTF-16 コード単位数を Integer で返します。空文字列は 0。絵�
 
 String では Length、数値では固定カルチャで整形してから Length を読みます。元の値は変わりません。
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 String では Length、数値では固定カルチャで整形してから Length を読みます。元の値は変わりません。
 
 UTF-16 コード単位数を Integer で返します。空文字列は 0。絵文字は 2 の場合があり、結合文字も別に数えます。数値はメモリサイズではなく文字列長です。Array には GetArrayLength を使います。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; 関数 `InternalSubrutines.Len`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; 関数 `Len`.
 
 バイト、ピクセル、見た目の字形は数えません。切り詰めはサロゲートペアを分割する場合があるため、短縮例は ASCII を使います。
 
@@ -127,3 +123,9 @@ END SUB
 
 - 絵文字は 2、符号付き -125 は 4。結果は 2|4 です。
 - サンプルデータをローカルで処理して値を返します。チャット送信、スクリプト停止、アイテム移動、サーバー通信は行いません。
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

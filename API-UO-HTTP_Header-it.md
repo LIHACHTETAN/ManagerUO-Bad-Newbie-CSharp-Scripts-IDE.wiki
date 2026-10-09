@@ -1,11 +1,9 @@
 # UO.HTTP_Header
 
-[Русский](API-UO-HTTP_Header) · [English](API-UO-HTTP_Header-en) · [Українська](API-UO-HTTP_Header-uk) · [Deutsch](API-UO-HTTP_Header-de) · [Français](API-UO-HTTP_Header-fr) · [Italiano](API-UO-HTTP_Header-it) · [Español](API-UO-HTTP_Header-es) · [繁體中文](API-UO-HTTP_Header-zh-tw) · [日本語](API-UO-HTTP_Header-ja) · [한국어](API-UO-HTTP_Header-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-it) · [UO.HTTP_Post](API-UO-HTTP_Post-it) · [UO.HTTP_Body](API-UO-HTTP_Body-it) · [UO.HTTP_Header](API-UO-HTTP_Header-it)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: it -->
 
 Legge gli ultimi header HTTP di questo script, ad esempio Content-Type; non il corpo, gli header della richiesta o il codice HTTP.
 
@@ -146,3 +144,9 @@ END SUB
 
 - Il flusso non impedisce la lettura degli header: corpo in data, HTTP_Body vuoto.
 - example.com non offre questi servizi. Sostituire gli URL: gli esempi effettuano vere richieste HTTP, senza azioni di gioco.
+
+---
+
+[ru](API-UO-HTTP_Header) · [en](API-UO-HTTP_Header-en) · [uk](API-UO-HTTP_Header-uk) · [de](API-UO-HTTP_Header-de) · [fr](API-UO-HTTP_Header-fr) · [it](API-UO-HTTP_Header-it) · [es](API-UO-HTTP_Header-es) · [zh-tw](API-UO-HTTP_Header-zh-tw) · [ja](API-UO-HTTP_Header-ja) · [ko](API-UO-HTTP_Header-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

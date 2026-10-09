@@ -1,10 +1,9 @@
 # UO.GetTooltipRec
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает структурированные свойства: cliloc ID и параметры каждой записи OPL.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetTooltipRec(ObjID:Any) -> Array
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,40 @@ Array<Array> — отдельный снимок строк свойств. Ка
 - Начальные служебные табуляции пропускаются как в ClilocLoader. Пустые внутренние параметры сохраняют позиции; #число сохраняется строкой для последующей локализации. Неизвестные параметры дают пустой массив.
 - Изменение возвращённого массива не меняет кэш клиента. Для текста используйте GetTooltip/GetCliloc; для перевода одной строки — GetClilocByID(clilocID, parameters).
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает структурированные свойства: cliloc ID и параметры каждой записи OPL.
+
+Зарегистрированные формы:
+```text
+UO.GetTooltipRec(ObjID:Any) -> Array
+```
+
+Данные TClilocRec из внешнего справочника представлены средствами BASIC: массивом строк. Count соответствует GetArrayLength(rows), Items[i].ClilocID — rows[i][0], Items[i].Params — rows[i][1].
+
+Проверенный фрагмент C#:
+```csharp
+case "gettooltiprec":
+                    return new InjectionValue(bridge.GetTooltipRecords(Arg(0)).Select(entry =>
+                        new InjectionValue(new[]
+                        {
+                            new InjectionValue(entry.ClilocID),
+                            new InjectionValue(entry.Parameters.Select(value => new InjectionValue(value)).ToArray())
+                        })).ToArray());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Array<Array> — отдельный снимок строк свойств. Каждая строка равна [clilocID:Integer, parameters:Array<String>]. rows[i][0] — номер локализованного сообщения, rows[i][1] — массив параметров. GetArrayLength(rows) — число свойств; GetArrayLength(parameters) — число параметров одного свойства. Пустой массив при ObjID=0 или отсутствии полученных записей. Это не список ID предметов и не готовый текст.
+
+
 ## Примеры
 
-### Пример 1. Посмотреть номера всех свойств
+### Посмотреть номера всех свойств
 
 ```vb
 # Посмотреть номера всех свойств
@@ -66,7 +94,7 @@ END SUB
 - ObjID=lasttarget — объект. rows содержит свойства, i — индекс от 0. row[0] является cliloc, а не serial.
 - Цикл не выполняется для пустого массива. Каждая запись обрабатывается один раз.
 
-### Пример 2. Перевести каждую запись с её параметрами
+### Перевести каждую запись с её параметрами
 
 ```vb
 # Перевести каждую запись с её параметрами
@@ -99,7 +127,7 @@ END SUB
 - GetClilocByID получает clilocID=row[0] и массив подстановок=row[1].
 - Параметры сохраняют порядок. Не передавайте весь row вместо массива параметров.
 
-### Пример 3. Получить числовой параметр известного свойства
+### Получить числовой параметр известного свойства
 
 ```vb
 # Получить числовой параметр известного свойства
@@ -138,3 +166,9 @@ END SUB
 
 - wanted — пример ID свойства; замените нужным cliloc. args[0] — первый параметр, исходно String.
 - Перед Val проверяются число параметров и числовой формат. Параметр может быть текстом или ссылкой #cliloc.
+
+---
+
+[ru](API-UO-GetTooltipRec) · [en](API-UO-GetTooltipRec-en) · [uk](API-UO-GetTooltipRec-uk) · [de](API-UO-GetTooltipRec-de) · [fr](API-UO-GetTooltipRec-fr) · [it](API-UO-GetTooltipRec-it) · [es](API-UO-GetTooltipRec-es) · [zh-tw](API-UO-GetTooltipRec-zh-tw) · [ja](API-UO-GetTooltipRec-ja) · [ko](API-UO-GetTooltipRec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -83,6 +83,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Запускайте Sub Main. Число 0, где оно передано, обозначает индекс; пустые скобки означают отсутствие аргументов. Текст Print — только сообщение примера.
     Dim index=0
     Dim path=UO.GetScriptPath(index)
     If path<>"" Then
@@ -119,6 +120,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Это отдельный пример совместного использования команд. Индексация массива начинается с нуля; перед обращением проверяйте длину. Wait(250), где он используется, ждёт 250 миллисекунд.
     Dim indices=UO.GetScriptsList()
     For Each index In indices
         UO.Print(UO.GetScriptName(index) & " -> " & UO.GetScriptPath(index))
@@ -154,6 +156,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Под Main приведена функция целиком. Её параметры и результат объясняются отдельно от API-команды, которую она вызывает.
     UO.Print(ReadScriptPath(0, "path unavailable"))
 END SUB
 
@@ -175,6 +178,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptPath-en) · [ru](API-UO-GetScriptPath) · [uk](API-UO-GetScriptPath-uk) · [fr](API-UO-GetScriptPath-fr) · [de](API-UO-GetScriptPath-de) · [it](API-UO-GetScriptPath-it) · [es](API-UO-GetScriptPath-es) · [zh-tw](API-UO-GetScriptPath-zh-tw) · [ja](API-UO-GetScriptPath-ja) · [ko](API-UO-GetScriptPath-ko)
+[ru](API-UO-GetScriptPath) · [en](API-UO-GetScriptPath-en) · [uk](API-UO-GetScriptPath-uk) · [de](API-UO-GetScriptPath-de) · [fr](API-UO-GetScriptPath-fr) · [it](API-UO-GetScriptPath-it) · [es](API-UO-GetScriptPath-es) · [zh-tw](API-UO-GetScriptPath-zh-tw) · [ja](API-UO-GetScriptPath-ja) · [ko](API-UO-GetScriptPath-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

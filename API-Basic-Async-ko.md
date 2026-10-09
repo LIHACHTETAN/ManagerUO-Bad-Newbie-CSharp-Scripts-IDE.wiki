@@ -222,6 +222,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operato
 
 ---
 
-[en](API-Basic-Async-en) · [ru](API-Basic-Async) · [uk](API-Basic-Async-uk) · [fr](API-Basic-Async-fr) · [de](API-Basic-Async-de) · [it](API-Basic-Async-it) · [es](API-Basic-Async-es) · [zh-tw](API-Basic-Async-zh-tw) · [ja](API-Basic-Async-ja) · [ko](API-Basic-Async-ko)
+[ru](API-Basic-Async) · [en](API-Basic-Async-en) · [uk](API-Basic-Async-uk) · [de](API-Basic-Async-de) · [fr](API-Basic-Async-fr) · [it](API-Basic-Async-it) · [es](API-Basic-Async-es) · [zh-tw](API-Basic-Async-zh-tw) · [ja](API-Basic-Async-ja) · [ko](API-Basic-Async-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

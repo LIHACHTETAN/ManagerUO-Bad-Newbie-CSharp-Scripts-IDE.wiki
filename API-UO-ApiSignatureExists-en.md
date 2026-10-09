@@ -26,6 +26,24 @@ Integer 1 if the registration exists, otherwise 0. You may compare with TRUE/FAL
 
 - Names are case-insensitive. InjectionApi registers the bare Basic library; InjectionApiUO registers game calls with UO. The analyzer reports SC005 for a removed short call and suggests a registered UO. replacement. No fallback executes that old call. Character getter values also require UO. ApiNameExists, ApiSignatureExists and ApiParameterExists trim surrounding spaces and check the exact registered name without adding a prefix. They inspect metadata, not server state. The engine does not implement the VB.NET reflection operator GetType(TypeName).
 
+### Internal functions: parameters, state and actual implementation
+
+Below are the actual C# methods and the executable branch of this command. The BASIC call uses the parameters contract above; C#-names are given to check the implementation and are not additional UO-commands.
+
+#### 1. ApiSignatureExists
+
+Tests the registration of a name with the given number of arguments. The case of names is not important. InjectionApi registers the Basic library without a prefix, InjectionApiUO registers game calls with UO. With the old short call, the analyzer outputs SC005 and suggests the registered replacement UO.; there is no hidden execution of the old call. Character stat values ​​also require UO. ApiNameExists, ApiSignatureExists and ApiParameterExists remove spaces around the edges and check the exact registered name without adding a prefix. This is a check of metadata, not server state. The reflection operator VB.NET GetType(TypeName) is not implemented in the engine.
+
+```csharp
+public int ApiSignatureExists(string name, int argumentCount)
+            => metadata.NativeSubrutineExists(NormalizeApiName(name), argumentCount) ? 1 : 0;
+```
+
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ApiSignatureExists`.
+
+Result of external command: Integer 1 if registration exists, otherwise 0. Comparisons with TRUE/FALSE or 1/0 are acceptable. The result does not confirm the existence of the game object, the success of the action, or the resolution of the server.
+
+
 ## Examples
 
 ### UO.ApiSignatureExists — 1
@@ -102,6 +120,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiSignatureExists) · [en](API-UO-ApiSignatureExists-en) · [uk](API-UO-ApiSignatureExists-uk) · [fr](API-UO-ApiSignatureExists-fr) · [de](API-UO-ApiSignatureExists-de) · [it](API-UO-ApiSignatureExists-it) · [es](API-UO-ApiSignatureExists-es) · [zh-tw](API-UO-ApiSignatureExists-zh-tw) · [ja](API-UO-ApiSignatureExists-ja) · [ko](API-UO-ApiSignatureExists-ko)
+[ru](API-UO-ApiSignatureExists) · [en](API-UO-ApiSignatureExists-en) · [uk](API-UO-ApiSignatureExists-uk) · [de](API-UO-ApiSignatureExists-de) · [fr](API-UO-ApiSignatureExists-fr) · [it](API-UO-ApiSignatureExists-it) · [es](API-UO-ApiSignatureExists-es) · [zh-tw](API-UO-ApiSignatureExists-zh-tw) · [ja](API-UO-ApiSignatureExists-ja) · [ko](API-UO-ApiSignatureExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

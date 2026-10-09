@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 서버 Profile 창의 공개 인물 설명을 읽어 메모·텍스트 검색에 씁니다. 관리자 설정 프로필이 아닙니다.
 
@@ -39,13 +37,13 @@ String: 머리·꼬리말 없는 본문. 빈 본문은 유효하며 3초 무응�
 
 프로젝트 소스: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 함수 `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 본문·초안은 세션에 보관됩니다. 그래픽 닫기는 공개하지 않으며 다시 열면 Profile 복원. 자신의 Profile을 명시적으로 닫으면 변경을 한 번 보내고 다른 인물의 글은 갱신하지 않습니다. 새 응답은 대체, 연결 해제는 삭제합니다. GetProfile은 편집하지 않습니다.
 
 SessionCharacterPanels는 완전한 패킷을 검사해 세션 스레드에 저장합니다. bridge는 그래픽 없이 읽습니다. GetProfile은0xB8을 보내25ms 간격 최대3초 대기. Track은 별도 표시를 갱신. ProfileGump/QuestArrowGump는 같은 데이터를 표시하며 화살표는 GetGumpsCount에서 제외됩니다.
 
-프로젝트 소스: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 함수 `SessionCharacterPanels`.
+프로젝트 소스: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 함수 `Profile`.
 
 String: 머리·꼬리말 없는 본문. 빈 본문은 유효하며 3초 무응답 시에도 빈 값입니다. Boolean이 아닙니다. 매번 요청을 보내지만 보관된 본문·창 초안은 즉시 반환하므로 새 응답을 보장하지 않습니다.
 
@@ -133,3 +131,9 @@ END FUNCTION
 **매개변수 및 실행 설명:**
 
 - 전체 HasPublicNote는 존재·부분문자열을 확인해 true/false 반환. "Guild"는 예시이며 빈 결과가 서버 메모 부재를 증명하지 않습니다.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

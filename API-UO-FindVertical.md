@@ -96,6 +96,7 @@ SUB Main()
     # ограничение до 120. Print читает результат отдельным вызовом без аргумента. Finally
     # восстанавливает previous.
 
+    # previous сохраняет фактическую настройку. value:=10 задаёт обычный предел; 1000 показывает ограничение до 120. Print читает результат отдельным вызовом без аргумента. Finally восстанавливает previous.
     VAR previous = UO.FindVertical()
     TRY
         UO.FindVertical(value:=10)
@@ -130,6 +131,7 @@ SUB Main()
     # рекурсии контейнеров. id — один serial; <> 0 проверяет наличие. FindCount считает целые
     # объекты/стопки. Finally восстанавливает настройку, а не список результатов.
 
+    # previous сохраняет настройку вызывающего кода. 10 меняет только FindVertical; второй предел остаётся прежним. 0x0EED — графика золота, -1 — любой hue, Container=-1 — мир, FALSE — без рекурсии контейнеров. id — один serial; <> 0 проверяет наличие. FindCount считает целые объекты/стопки. Finally восстанавливает настройку, а не список результатов.
     VAR previous = UO.FindVertical()
     TRY
         UO.FindVertical(10)
@@ -167,6 +169,7 @@ SUB Main()
     # Полная функция приведена после Main. Finally восстанавливает оба предела даже при выходе через
     # Return; результат поиска остаётся доступен.
 
+    # CountGroundInRange(graphic, radius, height) сохраняет оба предела, задаёт radius=5 и height=10, ищет graphic=0x0EED и возвращает FindCount(). Стопка считается одним объектом. Полная функция приведена после Main. Finally восстанавливает оба предела даже при выходе через Return; результат поиска остаётся доступен.
     VAR count = CountGroundInRange(0x0EED, 5, 10)
     UO.Print(CStr(count))
 END SUB
@@ -192,6 +195,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindVertical-en) · [ru](API-UO-FindVertical) · [uk](API-UO-FindVertical-uk) · [fr](API-UO-FindVertical-fr) · [de](API-UO-FindVertical-de) · [it](API-UO-FindVertical-it) · [es](API-UO-FindVertical-es) · [zh-tw](API-UO-FindVertical-zh-tw) · [ja](API-UO-FindVertical-ja) · [ko](API-UO-FindVertical-ko)
+[ru](API-UO-FindVertical) · [en](API-UO-FindVertical-en) · [uk](API-UO-FindVertical-uk) · [de](API-UO-FindVertical-de) · [fr](API-UO-FindVertical-fr) · [it](API-UO-FindVertical-it) · [es](API-UO-FindVertical-es) · [zh-tw](API-UO-FindVertical-zh-tw) · [ja](API-UO-FindVertical-ja) · [ko](API-UO-FindVertical-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.LineCount
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает количество подходящих строк последнего поиска.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.LineCount() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -28,9 +25,47 @@ Integer — число совпавших записей в последней �
 
 - Поиск учитывает лимит, время, serial, hue и одноаргументный SetJournalLine. Прямое Journal/GetJournal не пересчитывает счётчик. Очистка сбрасывает его. Счётчик принадлежит мосту текущего скрипта.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает количество подходящих строк последнего поиска.
+
+Зарегистрированные формы:
+```text
+UO.LineCount() -> Any
+```
+
+Поиск учитывает лимит, время, serial, hue и одноаргументный SetJournalLine. Прямое Journal/GetJournal не пересчитывает счётчик. Очистка сбрасывает его. Счётчик принадлежит мосту текущего скрипта.
+
+Проверенный фрагмент C#:
+```csharp
+case "linecount": return new InjectionValue(bridge.JournalMatchCount());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. JournalMatchCount
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Первичный справочник:  .
+
+Проверенный фрагмент C#:
+```csharp
+public int JournalMatchCount() => _journalMatchCount;
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `JournalMatchCount`.
+
+Integer — число совпавших записей в последней проверенной области. 0 при отсутствии совпадений; при newestOnly=TRUE не больше 1. Это не число строк всего журнала, не число вхождений подстроки в одном сообщении и не позиция найденного текста.
+
+
 ## Примеры
 
-### Пример 1. Все совпадения
+### Все совпадения
 
 ```vb
 # Все совпадения
@@ -56,7 +91,7 @@ END SUB
 - Поиск без лимита и регистра. Считаются строки, а не количество ore внутри строки.
 - result — позиция плюс 1; matches — отдельное количество.
 
-### Пример 2. Совпадения среди последних десяти строк
+### Совпадения среди последних десяти строк
 
 ```vb
 # Совпадения среди последних десяти строк
@@ -81,7 +116,7 @@ END SUB
 - 10 — максимум проверяемых строк; регистр учитывается.
 - Количество может быть от 0 до 10, даже если более старых совпадений намного больше.
 
-### Пример 3. Поиск с ранним завершением
+### Поиск с ранним завершением
 
 ```vb
 # Поиск с ранним завершением
@@ -107,3 +142,9 @@ END SUB
 
 - serial/color=-1, время=0/0 — фильтры отключены. TRUE останавливает поиск на первой подходящей строке.
 - checkedMatches равен 0 или 1 и не показывает общее число совпадений во всём журнале.
+
+---
+
+[ru](API-UO-LineCount) · [en](API-UO-LineCount-en) · [uk](API-UO-LineCount-uk) · [de](API-UO-LineCount-de) · [fr](API-UO-LineCount-fr) · [it](API-UO-LineCount-it) · [es](API-UO-LineCount-es) · [zh-tw](API-UO-LineCount-zh-tw) · [ja](API-UO-LineCount-ja) · [ko](API-UO-LineCount-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

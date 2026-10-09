@@ -1,24 +1,21 @@
 # UO.SendGumpSelect
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Отправляет ButtonID для выбранного серверного гампа.
 
 ## Точный синтаксис
 
 ```text
-UO.SendGumpSelect(triggerId:Integer) -> Integer
-UO.SendGumpSelect(triggerId:String) -> Integer
 UO.SendGumpSelect(gumpIndex:Any, triggerId:Any) -> Integer
 UO.SendGumpSelect(serial:Any, gumpId:Any, triggerId:Any) -> Integer
 UO.SendGumpSelect(serial:Any, gumpId:Any, triggerId:Any, timeout:Any) -> Integer
+UO.SendGumpSelect(triggerId:Integer) -> Integer
+UO.SendGumpSelect(triggerId:String) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -38,9 +35,174 @@ Integer — 1, если найден живой серверный гамп и �
 - Один аргумент выбирает ранее выбранный этим скриптом гамп; если он закрыт/не выбран — последний элемент текущего списка. Два аргумента задают строгий индекс. Три/четыре — пару ID с фильтрами.
 - Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. SendGumpSelect
+
+Отправляет ButtonID для выбранного серверного гампа.
+
+Зарегистрированные формы:
+```text
+UO.SendGumpSelect(triggerId:Integer) -> Integer
+UO.SendGumpSelect(triggerId:String) -> Integer
+UO.SendGumpSelect(gumpIndex:Any, triggerId:Any) -> Integer
+UO.SendGumpSelect(serial:Any, gumpId:Any, triggerId:Any) -> Integer
+UO.SendGumpSelect(serial:Any, gumpId:Any, triggerId:Any, timeout:Any) -> Integer
+```
+
+Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(string triggerId) => SendGumpSelect(NumberConversions.ToInt(triggerId));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SendGumpSelect`.
+
+#### 2. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Один аргумент выбирает ранее выбранный этим скриптом гамп; если он закрыт/не выбран — последний элемент текущего списка. Два аргумента задают строгий индекс. Три/четыре — пару ID с фильтрами.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(int triggerId) => bridge.SendGumpSelect(triggerId);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SendGumpSelect`.
+
+#### 3. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(InjectionValue gumpIndex, InjectionValue triggerId)
+            => bridge.SendGumpSelect(NumberConversions.ToInt(gumpIndex), NumberConversions.ToInt(triggerId));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SendGumpSelect`.
+
+#### 4. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId)
+            => bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId), NumberConversions.ToInt(triggerId));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SendGumpSelect`.
+
+#### 5. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId, InjectionValue timeout)
+            => bridge.SendGumpSelect(NumberConversions.ToInt(serial), NumberConversions.ToInt(gumpId),
+                NumberConversions.ToInt(triggerId), Math.Max(0, NumberConversions.ToInt(timeout)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SendGumpSelect`.
+
+#### 6. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(int triggerId) => Invoke(() =>
+        {
+            Gump gump = _selectedServerGump != null && !_selectedServerGump.IsDisposed
+                ? _selectedServerGump : ServerGumpsUnsafe().LastOrDefault();
+            return SendGumpButtonUnsafe(gump, triggerId, "no active server gump");
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SendGumpSelect`.
+
+#### 7. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(int gumpIndex, int triggerId) => Invoke(() =>
+        {
+            Gump gump = ServerGumpsUnsafe().ElementAtOrDefault(gumpIndex);
+            return SendGumpButtonUnsafe(gump, triggerId, $"gump index {gumpIndex} was not found");
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SendGumpSelect`.
+
+#### 8. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(int serial, int gumpId, int triggerId)
+            => SendGumpSelect(serial, gumpId, triggerId, 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SendGumpSelect`.
+
+#### 9. SendGumpSelect
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Выбор и вызов ответа происходят в одном запросе игрового потока. Ожидание отменяется остановкой процедуры. Не путайте прямой серверный ответ со сменой страницы: для кнопки SwitchPage нужен NumGumpButton.
+
+Проверенный фрагмент C#:
+```csharp
+public int SendGumpSelect(int serial, int gumpId, int triggerId, int timeoutMs)
+        {
+            DateTime deadline = DateTime.UtcNow.AddMilliseconds(Math.Max(0, timeoutMs));
+            do
+            {
+                int sent = Invoke(() => SendGumpButtonUnsafe(ServerGumpsUnsafe().LastOrDefault(item =>
+                    (serial is 0 or -1 || item.LocalSerial == unchecked((uint)serial))
+                    && (gumpId is 0 or -1 || item.ServerSerial == unchecked((uint)gumpId))), triggerId, string.Empty));
+                if (sent != 0)
+                    return sent;
+                if (DateTime.UtcNow >= deadline)
+                    break;
+                Wait(20);
+            }
+            while (true);
+
+            Error($"UO.SendGumpSelect: gump serial=0x{serial:X8}, id=0x{gumpId:X8} was not found");
+            return 0;
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SendGumpSelect`.
+
+Integer — 1, если найден живой серверный гамп и выполнен вызов ответа; 0, если окно не найдено до истечения ожидания. Не возвращает выбранный ID и не ждёт подтверждения результата сервером.
+
+
 ## Примеры
 
-### Пример 1. Ответить выбранному окну
+### Ответить выбранному окну
 
 ```vb
 # Ответить выбранному окну
@@ -66,7 +228,7 @@ END SUB
 - SelectGump выбирает тип/serial 0x12345678 либо сообщает об отсутствии; 100 — ButtonID.
 - Если выбранного окна уже нет, одноаргументная форма использует последнее доступное окно. Для строгой идентичности применяйте форму с двумя ID.
 
-### Пример 2. Ответить первому элементу списка
+### Ответить первому элементу списка
 
 ```vb
 # Ответить первому элементу списка
@@ -90,7 +252,7 @@ END SUB
 
 - 0 — индекс, 100 — ButtonID. Это не serial=0 и не GumpID=100.
 
-### Пример 3. Ответить именно окну из снимка
+### Ответить именно окну из снимка
 
 ```vb
 # Ответить именно окну из снимка
@@ -118,7 +280,7 @@ END SUB
 - info[0] — serial, info[1] — GumpID, 100 — ButtonID. Изменение индекса не перенаправит ответ другому типу/владельцу.
 - Serial/GumpID со значениями 0/-1 являются фильтрами без ограничения; одинаковые пары не различают повторно открытые экземпляры.
 
-### Пример 4. Ожидать конкретный тип
+### Ожидать конкретный тип
 
 ```vb
 # Ожидать конкретный тип
@@ -140,3 +302,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - 0 отключает фильтр serial; 0x87654321 — точный ID со старшим битом; 100 — кнопка; 2000 — максимум ожидания в мс. Не используется как безусловный wildcard.
+
+---
+
+[ru](API-UO-SendGumpSelect) · [en](API-UO-SendGumpSelect-en) · [uk](API-UO-SendGumpSelect-uk) · [de](API-UO-SendGumpSelect-de) · [fr](API-UO-SendGumpSelect-fr) · [it](API-UO-SendGumpSelect-it) · [es](API-UO-SendGumpSelect-es) · [zh-tw](API-UO-SendGumpSelect-zh-tw) · [ja](API-UO-SendGumpSelect-ja) · [ko](API-UO-SendGumpSelect-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

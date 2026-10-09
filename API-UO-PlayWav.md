@@ -1,94 +1,131 @@
 # UO.PlayWav
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Sound & Visual Environment](UO-Topic-sound-visual-environment)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Воспроизводит WAV-файл асинхронно.
+Воспроизводит локальный звуковой файл.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.PlayWav(file:String) -> Integer
 UO.PlayWav(FileName:Any) -> Any
+UO.PlayWav(file:String) -> Integer
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `file` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `FileName` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `file` — Путь к аудиофайлу. Абсолютный путь сохраняется, относительный разрешается от CUOEnviroment.ExecutablePath. Расширение само не проверяется: файл читает SoundEffect.FromStream.
+- `FileName` — Путь к аудиофайлу. Абсолютный путь сохраняется, относительный разрешается от CUOEnviroment.ExecutablePath. Расширение само не проверяется: файл читает SoundEffect.FromStream.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer Boolean: 1 — sound.Play() принят, 0 — нет файла, отказ воспроизведения или пойманная ошибка. Это не завершение воспроизведения.
 
-`FileName` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
+
+- Bridge открывает файл для чтения, декодирует SoundEffect.FromStream, хранит принятые звуки в ограниченном _sounds списке и удаляет/Dispose старые при достижении лимита.
+- При несуществующем файле/ошибке выводится сообщение, результат 0. Команда не ждёт окончания звучания и не передаёт файл серверу.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. PlayWav
+
+Воспроизводит локальный звуковой файл.
+
+Bridge открывает файл для чтения, декодирует SoundEffect.FromStream, хранит принятые звуки в ограниченном _sounds списке и удаляет/Dispose старые при достижении лимита.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `PlayWav`.
+
+#### 2. PlayWav
+
+Bridge открывает файл для чтения, декодирует SoundEffect.FromStream, хранит принятые звуки в ограниченном _sounds списке и удаляет/Dispose старые при достижении лимита.
+
+Integer Boolean: 1 — sound.Play() принят, 0 — нет файла, отказ воспроизведения или пойманная ошибка. Это не завершение воспроизведения.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PlayWav`.
+
+При несуществующем файле/ошибке выводится сообщение, результат 0. Команда не ждёт окончания звучания и не передаёт файл серверу.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.PlayWav('example.txt')
-END SUB
+# Прямой вызов
+#
+# Воспроизводит локальный звуковой файл.
+#
+# Integer Boolean: 1 — sound.Play() принят, 0 — нет файла, отказ воспроизведения или пойманная
+# ошибка. Это не завершение воспроизведения.
+
+Sub Main()
+    # Воспроизводит локальный звуковой файл.
+
+    # Воспроизводит локальный звуковой файл.
+    UO.Print(UO.PlayWav("alert.wav"))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Воспроизводит локальный звуковой файл.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.PlayWav('example.txt')
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Воспроизводит локальный звуковой файл.
+#
+# Integer Boolean: 1 — sound.Play() принят, 0 — нет файла, отказ воспроизведения или пойманная
+# ошибка. Это не завершение воспроизведения.
+
+Sub Main()
+    # Bridge открывает файл для чтения, декодирует SoundEffect.FromStream, хранит принятые звуки в
+    # ограниченном _sounds списке и удаляет/Dispose старые при достижении лимита.
+
+    # Bridge открывает файл для чтения, декодирует SoundEffect.FromStream, хранит принятые звуки в ограниченном _sounds списке и удаляет/Dispose старые при достижении лимита.
+    UO.Print(UO.PlayWav("C:\UO Sounds\alert.wav"))
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge открывает файл для чтения, декодирует SoundEffect.FromStream, хранит принятые звуки в ограниченном _sounds списке и удаляет/Dispose старые при достижении лимита.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 'example.txt' # file
-    VAR result = UO.PlayWav(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Воспроизводит локальный звуковой файл.
+#
+# Integer Boolean: 1 — sound.Play() принят, 0 — нет файла, отказ воспроизведения или пойманная
+# ошибка. Это не завершение воспроизведения.
+
+Sub Main()
+    # При несуществующем файле/ошибке выводится сообщение, результат 0. Команда не ждёт окончания
+    # звучания и не передаёт файл серверу.
+
+    # При несуществующем файле/ошибке выводится сообщение, результат 0. Команда не ждёт окончания звучания и не передаёт файл серверу.
+    Dim accepted = UO.PlayWav("alert.wav")
+    If accepted = 0 Then
+        UO.Print("Audio file could not be played")
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'example.txt' # file
-    VAR result = UO.PlayWav(arg1)
-    RETURN result
-END FUNCTION
+- При несуществующем файле/ошибке выводится сообщение, результат 0. Команда не ждёт окончания звучания и не передаёт файл серверу.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-PlayWav) · [en](API-UO-PlayWav-en) · [uk](API-UO-PlayWav-uk) · [de](API-UO-PlayWav-de) · [fr](API-UO-PlayWav-fr) · [it](API-UO-PlayWav-it) · [es](API-UO-PlayWav-es) · [zh-tw](API-UO-PlayWav-zh-tw) · [ja](API-UO-PlayWav-ja) · [ko](API-UO-PlayWav-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.PlayWav`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.PlayWav(Text(0)));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

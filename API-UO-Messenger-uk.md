@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Створює об’єкт текстових повідомлень Telegram, Discord або Viber. Скрипт може повідомити про завершення збору ресурсів або перевірити запит зупинки від дозволеного відправника. Створення об’єкта не підключає бота й нічого не надсилає.
 
@@ -179,3 +179,9 @@ END SUB
 
 - Поруч потрібні viber-token.txt і viber-settings.json: {"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}. Налаштуйте HTTPS-проксі, замініть trusted-subscriber-id. Результат — текст або порожній рядок.
 - Налаштуйте власного бота. Приклади виконано з локальними тестовими відповідями без реальних одержувачів.
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

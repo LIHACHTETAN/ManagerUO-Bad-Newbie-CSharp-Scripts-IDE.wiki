@@ -1,83 +1,139 @@
 # UO.TicksSkill
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читает сохранённую отметку TicksSkill.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.TicksSkill() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer — отметка UO.Timer в десятых долях секунды от старта runtime. 0 — отметка ещё не установлена либо событие было в первую десятую секунды; это не миллисекунды и не календарное время.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Возвращает поле ticksSkill. Его обновляет успешно принятый UseSkill/UseSkillAtTarget; это не автоматическое наблюдение всех ручных/серверных действий. Сама команда отметку не меняет.
+- UO.Timer() - отметка вычисляет возраст в десятых секунды. Между разными runtime отметки не сравниваются.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. TicksSkill
+
+Читает сохранённую отметку TicksSkill.
+
+Возвращает поле ticksSkill. Его обновляет успешно принятый UseSkill/UseSkillAtTarget; это не автоматическое наблюдение всех ручных/серверных действий. Сама команда отметку не меняет.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `TicksSkill`.
+
+#### 2. Timer
+
+Возвращает поле ticksSkill. Его обновляет успешно принятый UseSkill/UseSkillAtTarget; это не автоматическое наблюдение всех ручных/серверных действий. Сама команда отметку не меняет.
+
+Integer — отметка UO.Timer в десятых долях секунды от старта runtime. 0 — отметка ещё не установлена либо событие было в первую десятую секунды; это не миллисекунды и не календарное время.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Timer`.
+
+UO.Timer() - отметка вычисляет возраст в десятых секунды. Между разными runtime отметки не сравниваются.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.TicksSkill()
-END SUB
+# Прямой вызов
+#
+# Читает сохранённую отметку TicksSkill.
+#
+# Integer — отметка UO.Timer в десятых долях секунды от старта runtime. 0 — отметка ещё не
+# установлена либо событие было в первую десятую секунды; это не миллисекунды и не календарное
+# время.
+
+Sub Main()
+    # Читает сохранённую отметку TicksSkill.
+
+    # Читает сохранённую отметку TicksSkill.
+    Dim stamp = UO.TicksSkill()
+    UO.Print(stamp)
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает сохранённую отметку TicksSkill.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.TicksSkill()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает сохранённую отметку TicksSkill.
+#
+# Integer — отметка UO.Timer в десятых долях секунды от старта runtime. 0 — отметка ещё не
+# установлена либо событие было в первую десятую секунды; это не миллисекунды и не календарное
+# время.
+
+Sub Main()
+    # Возвращает поле ticksSkill. Его обновляет успешно принятый UseSkill/UseSkillAtTarget; это не
+    # автоматическое наблюдение всех ручных/серверных действий. Сама команда отметку не меняет.
+
+    # Возвращает поле ticksSkill. Его обновляет успешно принятый UseSkill/UseSkillAtTarget; это не автоматическое наблюдение всех ручных/серверных действий. Сама команда отметку не меняет.
+    Dim stamp = UO.TicksSkill()
+    Dim ageTenths = UO.Timer() - stamp
+    UO.Print(ageTenths)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Возвращает поле ticksSkill. Его обновляет успешно принятый UseSkill/UseSkillAtTarget; это не автоматическое наблюдение всех ручных/серверных действий. Сама команда отметку не меняет.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.TicksSkill()
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Читает сохранённую отметку TicksSkill.
+#
+# Integer — отметка UO.Timer в десятых долях секунды от старта runtime. 0 — отметка ещё не
+# установлена либо событие было в первую десятую секунды; это не миллисекунды и не календарное
+# время.
+
+Sub Main()
+    # UO.Timer() - отметка вычисляет возраст в десятых секунды. Между разными runtime отметки не
+    # сравниваются.
+
+    # UO.Timer() - отметка вычисляет возраст в десятых секунды. Между разными runtime отметки не сравниваются.
+    Dim before = UO.TicksSkill()
+    UO.Wait(250)
+    Dim after = UO.TicksSkill()
+    UO.Print(before = after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR result = UO.TicksSkill()
-    RETURN result
-END FUNCTION
-
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.TicksSkill`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- UO.Timer() - отметка вычисляет возраст в десятых секунды. Между разными runtime отметки не сравниваются.
 
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-TicksSkill) · [en](API-UO-TicksSkill-en) · [uk](API-UO-TicksSkill-uk) · [de](API-UO-TicksSkill-de) · [fr](API-UO-TicksSkill-fr) · [it](API-UO-TicksSkill-it) · [es](API-UO-TicksSkill-es) · [zh-tw](API-UO-TicksSkill-zh-tw) · [ja](API-UO-TicksSkill-ja) · [ko](API-UO-TicksSkill-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,8 @@
 # GetArrayLength
 
-[Русский](API-GetArrayLength) · [English](API-GetArrayLength-en) · [Українська](API-GetArrayLength-uk) · [Deutsch](API-GetArrayLength-de) · [Français](API-GetArrayLength-fr) · [Italiano](API-GetArrayLength-it) · [Español](API-GetArrayLength-es) · [繁體中文](API-GetArrayLength-zh-tw) · [日本語](API-GetArrayLength-ja) · [한국어](API-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: zh-tw -->
 
 計算 Array 的直接欄位數，以便有限迴圈與安全索引存取。
@@ -135,3 +132,9 @@ END SUB
 
 - String 回傳 0，因此在索引存取前回傳 no route。空 Array 也受此保護，但無法區分兩者。
 - 這是本機查詢，不會向伺服器發送要求、移動物品或修改陣列。範例使用固定資料，並非即時背包。
+
+---
+
+[ru](API-GetArrayLength) · [en](API-GetArrayLength-en) · [uk](API-GetArrayLength-uk) · [de](API-GetArrayLength-de) · [fr](API-GetArrayLength-fr) · [it](API-GetArrayLength-it) · [es](API-GetArrayLength-es) · [zh-tw](API-GetArrayLength-zh-tw) · [ja](API-GetArrayLength-ja) · [ko](API-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

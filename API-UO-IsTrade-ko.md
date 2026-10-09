@@ -70,10 +70,6 @@ GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade
 # 열린 안전 거래 창이 있는지 확인합니다.
 #
 # Integer: 열린 거래가 있으면 1 = TRUE, 없으면 0 = FALSE.
-#
-# 논리 결과입니다: 1 = TRUE, 0 = FALSE. VAR result = command(...)로 저장한 뒤 IF result = TRUE THEN 또는 IF
-# result = 1 THEN을 사용합니다. 부정 결과는 IF result = FALSE THEN 또는 IF result = 0 THEN입니다. TRUE/FALSE에
-# 따옴표를 쓰지 않습니다. 한 번 호출하고 결과를 저장하세요. 다시 호출하면 동작을 반복하거나 바뀐 상태를 읽을 수 있습니다.
 
 SUB Main()
     # 한 번 호출하여 value/result에 저장합니다. 첫 인덱스는 0, 첫 번호는 1입니다(구문 참고). HEX는 숫자 serial, CStr은 수나 텍스트를
@@ -96,10 +92,6 @@ END SUB
 # 열린 안전 거래 창이 있는지 확인합니다.
 #
 # Integer: 열린 거래가 있으면 1 = TRUE, 없으면 0 = FALSE.
-#
-# 논리 결과입니다: 1 = TRUE, 0 = FALSE. VAR result = command(...)로 저장한 뒤 IF result = TRUE THEN 또는 IF
-# result = 1 THEN을 사용합니다. 부정 결과는 IF result = FALSE THEN 또는 IF result = 0 THEN입니다. TRUE/FALSE에
-# 따옴표를 쓰지 않습니다. 한 번 호출하고 결과를 저장하세요. 다시 호출하면 동작을 반복하거나 바뀐 상태를 읽을 수 있습니다.
 
 SUB Main()
     # before/after는 500밀리초 간격의 별도 스냅샷입니다. 특정 거래를 기다리지 않으며 중간 변경을 놓칠 수 있습니다.
@@ -123,10 +115,6 @@ END SUB
 # 열린 안전 거래 창이 있는지 확인합니다.
 #
 # Integer: 열린 거래가 있으면 1 = TRUE, 없으면 0 = FALSE.
-#
-# 논리 결과입니다: 1 = TRUE, 0 = FALSE. VAR result = command(...)로 저장한 뒤 IF result = TRUE THEN 또는 IF
-# result = 1 THEN을 사용합니다. 부정 결과는 IF result = FALSE THEN 또는 IF result = 0 THEN입니다. TRUE/FALSE에
-# 따옴표를 쓰지 않습니다. 한 번 호출하고 결과를 저장하세요. 다시 호출하면 동작을 반복하거나 바뀐 상태를 읽을 수 있습니다.
 
 SUB Main()
     # 보조 함수는 모두 정의되어 있으며 Main에서 호출합니다. 범위/ID 검사는 실수를 줄이지만 여러 호출은 원자적이지 않아 중간에 창이 바뀔 수 있습니다.
@@ -147,6 +135,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-IsTrade-en) · [ru](API-UO-IsTrade) · [uk](API-UO-IsTrade-uk) · [fr](API-UO-IsTrade-fr) · [de](API-UO-IsTrade-de) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
+[ru](API-UO-IsTrade) · [en](API-UO-IsTrade-en) · [uk](API-UO-IsTrade-uk) · [de](API-UO-IsTrade-de) · [fr](API-UO-IsTrade-fr) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

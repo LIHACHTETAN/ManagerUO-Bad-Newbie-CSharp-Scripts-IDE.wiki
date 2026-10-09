@@ -104,6 +104,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operato
 
 ---
 
-[en](API-Basic-ShortCircuit-en) · [ru](API-Basic-ShortCircuit) · [uk](API-Basic-ShortCircuit-uk) · [fr](API-Basic-ShortCircuit-fr) · [de](API-Basic-ShortCircuit-de) · [it](API-Basic-ShortCircuit-it) · [es](API-Basic-ShortCircuit-es) · [zh-tw](API-Basic-ShortCircuit-zh-tw) · [ja](API-Basic-ShortCircuit-ja) · [ko](API-Basic-ShortCircuit-ko)
+[ru](API-Basic-ShortCircuit) · [en](API-Basic-ShortCircuit-en) · [uk](API-Basic-ShortCircuit-uk) · [de](API-Basic-ShortCircuit-de) · [fr](API-Basic-ShortCircuit-fr) · [it](API-Basic-ShortCircuit-it) · [es](API-Basic-ShortCircuit-es) · [zh-tw](API-Basic-ShortCircuit-zh-tw) · [ja](API-Basic-ShortCircuit-ja) · [ko](API-Basic-ShortCircuit-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

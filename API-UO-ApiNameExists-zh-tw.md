@@ -25,6 +25,28 @@ UO.ApiNameExists(name:String) -> Integer
 
 - 名稱不分大小寫。InjectionApi 註冊不帶前綴的 Basic；InjectionApiUO 註冊帶 UO. 的遊戲呼叫。舊短名呼叫會產生 SC005 並建議已註冊的 UO. 名稱，不會自動執行替代呼叫。角色屬性值也需要 UO.。ApiNameExists、ApiSignatureExists、ApiParameterExists 去除前後空白後檢查確切的註冊名稱，不會補上前綴；它們檢查中繼資料而非伺服器狀態。未實作 VB.NET 反射運算子 GetType(TypeName)。
 
+### 內部函數：參數、狀態與實際實現
+
+下面是實際的 C# 方法和該指令的可執行分支。 BASIC呼叫使用上面的參數約定；C#-名稱用於檢查實作情況，不是附加的 UO-指令。
+
+#### 1. ApiNameExists
+
+檢查正在呼叫的本機函數名稱的註冊。名稱的大小寫並不重要。 InjectionApi 註冊沒有前綴的 Basic 函式庫，InjectionApiUO 註冊遊戲呼叫為 UO。對於舊的短調用，分析器輸出 SC005 並建議註冊的替換 UO。舊呼叫沒有隱藏執行。角色統計值也需要UO。 ApiNameExists、ApiSignatureExists 和 ApiParameterExists 刪除邊緣周圍的空格，並檢查確切的註冊名稱，而不添加前綴。這是對元資料的檢查，而不是對伺服器狀態的檢查。反射運算子 VB.NET GetType(TypeName) 未在引擎中實現。
+
+```csharp
+public int ApiNameExists(string name)
+        {
+            string normalized = NormalizeApiName(name);
+            return metadata.NativeSubrutines.Any(definition =>
+                definition.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase)) ? 1 : 0;
+        }
+```
+
+專案來源: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 功能 `ApiNameExists`.
+
+外部指令結果：若註冊存在則為Integer 1，否則為0。可與 TRUE/FALSE 或 1/0 進行比較。結果並不確認遊戲物件的存在、操作的成功或伺服器的解析。
+
+
 ## 範例
 
 ### UO.ApiNameExists — 1
@@ -94,6 +116,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [fr](API-UO-ApiNameExists-fr) · [de](API-UO-ApiNameExists-de) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
+[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [de](API-UO-ApiNameExists-de) · [fr](API-UO-ApiNameExists-fr) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

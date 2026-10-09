@@ -1,11 +1,8 @@
 # UO.GetArrayLength
 
-[Русский](API-UO-GetArrayLength) · [English](API-UO-GetArrayLength-en) · [Українська](API-UO-GetArrayLength-uk) · [Deutsch](API-UO-GetArrayLength-de) · [Français](API-UO-GetArrayLength-fr) · [Italiano](API-UO-GetArrayLength-it) · [Español](API-UO-GetArrayLength-es) · [繁體中文](API-UO-GetArrayLength-zh-tw) · [日本語](API-UO-GetArrayLength-ja) · [한국어](API-UO-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: de -->
 
 Zählt direkte Array-Plätze für begrenzte Schleifen und sichere Indexzugriffe.
@@ -143,3 +140,9 @@ END SUB
 
 - String liefert 0: no route wird vor dem Indexzugriff zurückgegeben. Derselbe Schutz gilt für ein leeres Array, unterscheidet beide Fälle jedoch nicht.
 - Lokale Abfrage ohne Serverzugriff, Gegenstandsbewegung oder Änderung des Arrays. Die Beispiele verwenden feste Beispieldaten, kein aktuelles Inventar.
+
+---
+
+[ru](API-UO-GetArrayLength) · [en](API-UO-GetArrayLength-en) · [uk](API-UO-GetArrayLength-uk) · [de](API-UO-GetArrayLength-de) · [fr](API-UO-GetArrayLength-fr) · [it](API-UO-GetArrayLength-it) · [es](API-UO-GetArrayLength-es) · [zh-tw](API-UO-GetArrayLength-zh-tw) · [ja](API-UO-GetArrayLength-ja) · [ko](API-UO-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

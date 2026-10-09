@@ -1,10 +1,9 @@
 # UO.SetSkillLockState
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Запрашивает изменение режима навыка.
 
@@ -13,8 +12,6 @@
 ```text
 UO.SetSkillLockState(SkillName:Any, skillState:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -80,7 +77,7 @@ Unit — возвращаемого значения нет. Нельзя исп
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести
+### Прочитать и вывести
 
 ```vb
 # Прочитать и вывести
@@ -105,7 +102,7 @@ END SUB
 
 - В примере явно заданы selector и, при записи, mode. Первая строка выбирает навык по имени или характеристику по номеру. Print только выводит результат.
 
-### Пример 2. Применить в условии или сравнении
+### Применить в условии или сравнении
 
 ```vb
 # Применить в условии или сравнении
@@ -132,7 +129,7 @@ END SUB
 
 - Порог 95.1 и режимы 0/1/2 заданы для примера. −1 проверяется до изменения режима. После записи читается только локальная копия; это не ожидание ответа сервера.
 
-### Пример 3. Полная вспомогательная функция
+### Полная вспомогательная функция
 
 ```vb
 # Полная вспомогательная функция
@@ -168,3 +165,9 @@ END SUB
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-SetSkillLockState) · [en](API-UO-SetSkillLockState-en) · [uk](API-UO-SetSkillLockState-uk) · [de](API-UO-SetSkillLockState-de) · [fr](API-UO-SetSkillLockState-fr) · [it](API-UO-SetSkillLockState-it) · [es](API-UO-SetSkillLockState-es) · [zh-tw](API-UO-SetSkillLockState-zh-tw) · [ja](API-UO-SetSkillLockState-ja) · [ko](API-UO-SetSkillLockState-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

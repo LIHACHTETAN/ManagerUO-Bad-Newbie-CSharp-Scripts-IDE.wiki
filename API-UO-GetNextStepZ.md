@@ -1,10 +1,9 @@
 # UO.GetNextStepZ
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Вычисляет предполагаемую высоту следующего шага в указанном направлении.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetNextStepZ(CurrX:Any, CurrY:Any, DestX:Any, DestY:Any, WorldNum:Any, CurrZ:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -76,7 +73,7 @@ CanWalkForQuery вычисляет соседнюю клетку и Z; возв�
 
 ## Примеры
 
-### Пример 1. Узнать предполагаемую высоту восточного шага
+### Узнать предполагаемую высоту восточного шага
 
 ```vb
 # Узнать предполагаемую высоту восточного шага
@@ -92,6 +89,7 @@ SUB Main()
     # Шесть параметров: исходные X/Y, соседние X/Y, карта и исходная Z. nextZ — высота, не
     # TRUE/FALSE.
 
+    # Шесть параметров: исходные X/Y, соседние X/Y, карта и исходная Z. nextZ — высота, не TRUE/FALSE.
     VAR x = UO.GetX()
     VAR y = UO.GetY()
     VAR z = UO.GetZ()
@@ -104,7 +102,7 @@ END SUB
 
 - Шесть параметров: исходные X/Y, соседние X/Y, карта и исходная Z. nextZ — высота, не TRUE/FALSE.
 
-### Пример 2. Получить флаг проходимости и высоту вместе
+### Получить флаг проходимости и высоту вместе
 
 ```vb
 # Получить флаг проходимости и высоту вместе
@@ -122,6 +120,7 @@ SUB Main()
     # Логическое 1/0 — только stepResult[0]. stepResult[1] и результат GetNextStepZ остаются
     # высотой.
 
+    # У IsWorldCellPassable другой порядок семи аргументов: CurrX,CurrY,CurrZ,DestX,DestY,DestZ,WorldNum.
     VAR x = UO.GetX()
     VAR y = UO.GetY()
     VAR z = UO.GetZ()
@@ -141,7 +140,7 @@ END SUB
 - У IsWorldCellPassable другой порядок семи аргументов: CurrX,CurrY,CurrZ,DestX,DestY,DestZ,WorldNum.
 - Логическое 1/0 — только stepResult[0]. stepResult[1] и результат GetNextStepZ остаются высотой.
 
-### Пример 3. Отделить отключение от настоящей высоты 0
+### Отделить отключение от настоящей высоты 0
 
 ```vb
 # Отделить отключение от настоящей высоты 0
@@ -157,6 +156,7 @@ SUB Main()
     # Вызов выполняется только при известном подключении. Между проверкой и чтением соединение может
     # пропасть; Z=0 всё равно не является кодом успеха.
 
+    # Вызов выполняется только при известном подключении. Между проверкой и чтением соединение может пропасть; Z=0 всё равно не является кодом успеха.
     IF UO.Connected() = TRUE THEN
         VAR x = UO.GetX()
         VAR y = UO.GetY()
@@ -171,3 +171,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Вызов выполняется только при известном подключении. Между проверкой и чтением соединение может пропасть; Z=0 всё равно не является кодом успеха.
+
+---
+
+[ru](API-UO-GetNextStepZ) · [en](API-UO-GetNextStepZ-en) · [uk](API-UO-GetNextStepZ-uk) · [de](API-UO-GetNextStepZ-de) · [fr](API-UO-GetNextStepZ-fr) · [it](API-UO-GetNextStepZ-it) · [es](API-UO-GetNextStepZ-es) · [zh-tw](API-UO-GetNextStepZ-zh-tw) · [ja](API-UO-GetNextStepZ-ja) · [ko](API-UO-GetNextStepZ-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

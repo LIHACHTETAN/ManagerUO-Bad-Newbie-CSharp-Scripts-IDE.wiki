@@ -1,8 +1,6 @@
 # UO.GetFollowersMax
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: zh-tw -->
@@ -185,4 +183,8 @@ END SUB
 
 - CanAddFollower 是範例完整定義的 BASIC 輔助函式。extraSlots 是新增生物所需欄位，不是 type/ID。依快取回傳 1/True 或 0/False；不會馴服或召喚。實際行動前應再次檢查。
 
-[Русский](API-UO-GetFollowersMax) · [English](API-UO-GetFollowersMax-en) · [Українська](API-UO-GetFollowersMax-uk) · [Deutsch](API-UO-GetFollowersMax-de) · [Français](API-UO-GetFollowersMax-fr) · [Italiano](API-UO-GetFollowersMax-it) · [Español](API-UO-GetFollowersMax-es) · [繁體中文](API-UO-GetFollowersMax-zh-tw) · [日本語](API-UO-GetFollowersMax-ja) · [한국어](API-UO-GetFollowersMax-ko)
+---
+
+[ru](API-UO-GetFollowersMax) · [en](API-UO-GetFollowersMax-en) · [uk](API-UO-GetFollowersMax-uk) · [de](API-UO-GetFollowersMax-de) · [fr](API-UO-GetFollowersMax-fr) · [it](API-UO-GetFollowersMax-it) · [es](API-UO-GetFollowersMax-es) · [zh-tw](API-UO-GetFollowersMax-zh-tw) · [ja](API-UO-GetFollowersMax-ja) · [ko](API-UO-GetFollowersMax-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

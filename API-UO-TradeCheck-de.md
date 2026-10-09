@@ -86,11 +86,6 @@ Die vollständige Hilfsfunktion wird von Main aufgerufen. Bereichs-/ID-Prüfunge
 # Integer: 1 = TRUE bei gesetztem gewähltem Häkchen; 0 = FALSE bei ungesetzt/fehlendem
 # Fenster/ungültiger Seite. Schreiben liefert den Zustand, keinen Handelserfolg: Entfernen
 # liefert 0.
-#
-# Logisches Ergebnis: 1 = TRUE, 0 = FALSE. Nach VAR result = Befehl(...) sind IF result = TRUE
-# THEN und IF result = 1 THEN gleichwertig; entsprechend IF result = FALSE THEN und IF result =
-# 0 THEN. TRUE/FALSE ohne Anführungszeichen. Einmal aufrufen und speichern: Ein weiterer Aufruf
-# kann die Aktion wiederholen oder einen geänderten Zustand lesen.
 
 SUB Main()
     # TradeCheck(0) und TradeCheck(0,1) lesen das eigene Häkchen des ersten Fensters,
@@ -117,11 +112,6 @@ END SUB
 # Integer: 1 = TRUE bei gesetztem gewähltem Häkchen; 0 = FALSE bei ungesetzt/fehlendem
 # Fenster/ungültiger Seite. Schreiben liefert den Zustand, keinen Handelserfolg: Entfernen
 # liefert 0.
-#
-# Logisches Ergebnis: 1 = TRUE, 0 = FALSE. Nach VAR result = Befehl(...) sind IF result = TRUE
-# THEN und IF result = 1 THEN gleichwertig; entsprechend IF result = FALSE THEN und IF result =
-# 0 THEN. TRUE/FALSE ohne Anführungszeichen. Einmal aufrufen und speichern: Ein weiterer Aufruf
-# kann die Aktion wiederholen oder einen geänderten Zustand lesen.
 
 SUB Main()
     # TradeCheck(0,0,FALSE) entfernt eigene Zustimmung. TradeCheck(0,1,FALSE) liest nur die fremde:
@@ -147,11 +137,6 @@ END SUB
 # Integer: 1 = TRUE bei gesetztem gewähltem Häkchen; 0 = FALSE bei ungesetzt/fehlendem
 # Fenster/ungültiger Seite. Schreiben liefert den Zustand, keinen Handelserfolg: Entfernen
 # liefert 0.
-#
-# Logisches Ergebnis: 1 = TRUE, 0 = FALSE. Nach VAR result = Befehl(...) sind IF result = TRUE
-# THEN und IF result = 1 THEN gleichwertig; entsprechend IF result = FALSE THEN und IF result =
-# 0 THEN. TRUE/FALSE ohne Anführungszeichen. Einmal aufrufen und speichern: Ein weiterer Aufruf
-# kann die Aktion wiederholen oder einen geänderten Zustand lesen.
 
 SUB Main()
     # Die vollständige Hilfsfunktion wird von Main aufgerufen. Bereichs-/ID-Prüfungen verringern
@@ -180,6 +165,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

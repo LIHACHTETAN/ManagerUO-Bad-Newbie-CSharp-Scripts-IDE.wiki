@@ -1,85 +1,142 @@
 # UO.UseItemOnMobile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Готовит цель персонажа и использует предмет.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.UseItemOnMobile(ItemSerial:Any, TargetSerial:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ItemSerial` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `TargetSerial` | Object/mobile/item serial. Use 0 only when the command explicitly documents 0 as a sentinel. |
+- `ItemSerial` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `TargetSerial` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- ExecuteClientApiCompatibility сначала вызывает bridge.WaitTargetObject(TargetSerial), затем bridge.UseObject(ItemSerial). Аргументы не переставляются. Эти прямые bridge-вызовы не обновляют runtime TicksTarget/TicksUse.
+- Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость действия.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Готовит цель персонажа и использует предмет.
+
+ExecuteClientApiCompatibility сначала вызывает bridge.WaitTargetObject(TargetSerial), затем bridge.UseObject(ItemSerial). Аргументы не переставляются. Эти прямые bridge-вызовы не обновляют runtime TicksTarget/TicksUse.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. WaitTargetObject
+
+ExecuteClientApiCompatibility сначала вызывает bridge.WaitTargetObject(TargetSerial), затем bridge.UseObject(ItemSerial). Аргументы не переставляются. Эти прямые bridge-вызовы не обновляют runtime TicksTarget/TicksUse.
+
+Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость действия.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitTargetObject`.
+
+#### 3. UseObject
+
+Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость действия.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseObject`.
+
+Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость действия.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.UseItemOnMobile(1000, self)
-END SUB
+# Прямой вызов
+#
+# Готовит цель персонажа и использует предмет.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Готовит цель персонажа и использует предмет.
+
+    # Готовит цель персонажа и использует предмет.
+    UO.UseItemOnMobile("0x40001234", "self")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Готовит цель персонажа и использует предмет.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.UseItemOnMobile(1, 2)
-END SUB
+# Явный вариант
+#
+# Готовит цель персонажа и использует предмет.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # ExecuteClientApiCompatibility сначала вызывает bridge.WaitTargetObject(TargetSerial), затем
+    # bridge.UseObject(ItemSerial). Аргументы не переставляются. Эти прямые bridge-вызовы не
+    # обновляют runtime TicksTarget/TicksUse.
+
+    # ExecuteClientApiCompatibility сначала вызывает bridge.WaitTargetObject(TargetSerial), затем bridge.UseObject(ItemSerial). Аргументы не переставляются. Эти прямые bridge-вызовы не обновляют runtime TicksTarget/TicksUse.
+    Dim item = UO.GetSerial("lastobject")
+    Dim mobile = UO.GetSerial("lasttarget")
+    If UO.Exists(item) And UO.Exists(mobile) Then
+        UO.UseItemOnMobile(item, mobile)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- ExecuteClientApiCompatibility сначала вызывает bridge.WaitTargetObject(TargetSerial), затем bridge.UseObject(ItemSerial). Аргументы не переставляются. Эти прямые bridge-вызовы не обновляют runtime TicksTarget/TicksUse.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # ItemSerial
-    VAR arg2 = 2 # TargetSerial
-    UO.UseItemOnMobile(arg1, arg2)
-END SUB
+# Полная вспомогательная функция
+#
+# Готовит цель персонажа и использует предмет.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования
+    # предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость
+    # действия.
+
+    # Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость действия.
+    Dim item = UO.GetSerial("lastobject")
+    If UO.Exists(item) Then
+        UO.UseItemOnMobile(item, "self")
+        UO.Print(UO.Waiting())
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # ItemSerial
-    VAR arg2 = 2 # TargetSerial
-    UO.UseItemOnMobile(arg1, arg2)
-END SUB
+- Не проверяет тип цели/предмета и не ждёт cursor. Подготовка цели раньше использования предотвращает пропуск быстро пришедшего target, но сервер всё равно определяет допустимость действия.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-UseItemOnMobile) · [en](API-UO-UseItemOnMobile-en) · [uk](API-UO-UseItemOnMobile-uk) · [de](API-UO-UseItemOnMobile-de) · [fr](API-UO-UseItemOnMobile-fr) · [it](API-UO-UseItemOnMobile-it) · [es](API-UO-UseItemOnMobile-es) · [zh-tw](API-UO-UseItemOnMobile-zh-tw) · [ja](API-UO-UseItemOnMobile-ja) · [ko](API-UO-UseItemOnMobile-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.WaitTargetObject(Arg(1)); bridge.UseObject(Arg(0)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

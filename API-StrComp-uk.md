@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC-uk) · [Chr](API-Chr-uk) · [len](API-len-uk) · [StrComp](API-StrComp-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Перевіряє точну рівність і порядок назв або команд.
 
@@ -35,13 +31,13 @@ Integer -1/0/1: раніше/рівні/пізніше, порядково за 
 
 String.Compare у режимі Ordinal, потім Math.Sign повертає -1, 0 або 1.
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 String.Compare у режимі Ordinal, потім Math.Sign повертає -1, 0 або 1.
 
 Integer -1/0/1: раніше/рівні/пізніше, порядково за UTF-16 з урахуванням регістру. Це не Boolean: рівність — result = 0; If StrComp(...) істинний для різних рядків.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функція `BasicStrComp / String.Compare / Math.Sign`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функція `BasicStrComp`.
 
 Не залежить від мови та не виконує мовного сортування. Для ігнорування регістру явно використовуйте LCase/UCase; аргументи не змінюються.
 
@@ -140,3 +136,9 @@ End Function
 
 - ContainsExact перебирає список через |. Ore знайдено точно, результат True (1); ore не дорівнює Ore.
 - Виконується локально. Приклади повертають результат обробки заданих даних, не надсилають чат, не зупиняють скрипти та не звертаються до сервера.
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

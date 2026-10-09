@@ -118,6 +118,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/modifie
 
 ---
 
-[en](API-Basic-ByRef-en) · [ru](API-Basic-ByRef) · [uk](API-Basic-ByRef-uk) · [fr](API-Basic-ByRef-fr) · [de](API-Basic-ByRef-de) · [it](API-Basic-ByRef-it) · [es](API-Basic-ByRef-es) · [zh-tw](API-Basic-ByRef-zh-tw) · [ja](API-Basic-ByRef-ja) · [ko](API-Basic-ByRef-ko)
+[ru](API-Basic-ByRef) · [en](API-Basic-ByRef-en) · [uk](API-Basic-ByRef-uk) · [de](API-Basic-ByRef-de) · [fr](API-Basic-ByRef-fr) · [it](API-Basic-ByRef-it) · [es](API-Basic-ByRef-es) · [zh-tw](API-Basic-ByRef-zh-tw) · [ja](API-Basic-ByRef-ja) · [ko](API-Basic-ByRef-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

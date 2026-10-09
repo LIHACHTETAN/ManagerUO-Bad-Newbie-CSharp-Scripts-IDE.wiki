@@ -1,10 +1,9 @@
 # UO.CanChangeName
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mobiles](UO-Topic-mobiles)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет известный клиенту признак возможности переименовать mobile.
 
@@ -14,11 +13,11 @@ ClassicUO • Runtime API
 UO.CanChangeName(id:Any) -> Integer
 ```
 
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
-
 ## Параметры
 
-- `id / ObjID / MobID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
+- `id` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
+- `ObjID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
+- `MobID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
 
 ## Возвращает
 
@@ -32,9 +31,36 @@ Integer 1 — загруженный mobile имеет признак IsRenamabl
 - Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться.
 - Это последнее серверное разрешение, например для питомца. Команда не переименовывает объект и не гарантирует, что последующий запрос будет принят сервером.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. CanChangeName
+
+Проверяет известный клиенту признак возможности переименовать mobile. В этой стадии вызываются `CanChangeName`. Читается локальная модель клиента; запросов серверу, ожидания и перемещения нет. Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться. Это последнее серверное разрешение, например для питомца. Команда не переименовывает объект и не гарантирует, что последующий запрос будет принят сервером.
+
+```csharp
+public int CanChangeName(InjectionValue id) => bridge.CanChangeName(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CanChangeName`.
+
+#### 2. CanChangeName
+
+Метод `CanChangeName` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int CanChangeName(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsRenamable == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CanChangeName`.
+
+Итог внешней команды: Integer 1 — загруженный mobile имеет признак IsRenamable. Integer 0 — признак отсутствует, объект не является mobile, неизвестен или удалён. Это последнее серверное разрешение, например для питомца. Команда не переименовывает объект и не гарантирует, что последующий запрос будет принят сервером.
+
+
 ## Примеры
 
-### Пример 1. Проверить собственное состояние
+### Проверить собственное состояние
 
 ```vb
 # Проверить собственное состояние
@@ -57,6 +83,7 @@ SUB Main()
     # Это последнее серверное разрешение, например для питомца. Команда не переименовывает объект и
     # не гарантирует, что последующий запрос будет принят сервером.
 
+    # Аргумент self явно выбирает своего персонажа. state — только 1/0.
     VAR state = UO.CanChangeName('self')
     IF state THEN
         UO.Print('Rename permission flag is present')
@@ -71,7 +98,7 @@ END SUB
 - Аргумент self явно выбирает своего персонажа. state — только 1/0.
 - Это последнее серверное разрешение, например для питомца. Команда не переименовывает объект и не гарантирует, что последующий запрос будет принят сервером.
 
-### Пример 2. Проверить выбранного mobile
+### Проверить выбранного mobile
 
 ```vb
 # Проверить выбранного mobile
@@ -95,6 +122,7 @@ SUB Main()
     # Результат относится к полю IsRenamable. Данные обновляются только после получения
     # соответствующего состояния клиентом.
 
+    # IsNpc исключает предмет и неизвестный объект. target сохраняет один serial, а не живую ссылку на меняющийся lasttarget.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR state = UO.CanChangeName(target)
@@ -110,7 +138,7 @@ END SUB
 - IsNpc исключает предмет и неизвестный объект. target сохраняет один serial, а не живую ссылку на меняющийся lasttarget.
 - Результат относится к полю IsRenamable. Данные обновляются только после получения соответствующего состояния клиентом.
 
-### Пример 3. Сравнить состояние до и после паузы
+### Сравнить состояние до и после паузы
 
 ```vb
 # Сравнить состояние до и после паузы
@@ -133,6 +161,7 @@ SUB Main()
     # Сравниваются два снимка. Промежуточные изменения могут быть пропущены, и это не непрерывная
     # подписка на серверные события.
 
+    # WAIT(500) — пауза в миллисекундах. После неё отдельно проверяется, что mobile ещё существует.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR before = UO.CanChangeName(target)
@@ -153,3 +182,9 @@ END SUB
 
 - WAIT(500) — пауза в миллисекундах. После неё отдельно проверяется, что mobile ещё существует.
 - Сравниваются два снимка. Промежуточные изменения могут быть пропущены, и это не непрерывная подписка на серверные события.
+
+---
+
+[ru](API-UO-CanChangeName) · [en](API-UO-CanChangeName-en) · [uk](API-UO-CanChangeName-uk) · [de](API-UO-CanChangeName-de) · [fr](API-UO-CanChangeName-fr) · [it](API-UO-CanChangeName-it) · [es](API-UO-CanChangeName-es) · [zh-tw](API-UO-CanChangeName-zh-tw) · [ja](API-UO-CanChangeName-ja) · [ko](API-UO-CanChangeName-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

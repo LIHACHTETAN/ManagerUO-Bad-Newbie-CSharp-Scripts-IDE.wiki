@@ -101,6 +101,6 @@ Runtime/InjectionApiUO.cs: TRUE / FALSE intrinsic values
 
 ---
 
-[en](API-Basic-Literals-en) · [ru](API-Basic-Literals) · [uk](API-Basic-Literals-uk) · [fr](API-Basic-Literals-fr) · [de](API-Basic-Literals-de) · [it](API-Basic-Literals-it) · [es](API-Basic-Literals-es) · [zh-tw](API-Basic-Literals-zh-tw) · [ja](API-Basic-Literals-ja) · [ko](API-Basic-Literals-ko)
+[ru](API-Basic-Literals) · [en](API-Basic-Literals-en) · [uk](API-Basic-Literals-uk) · [de](API-Basic-Literals-de) · [fr](API-Basic-Literals-fr) · [it](API-Basic-Literals-it) · [es](API-Basic-Literals-es) · [zh-tw](API-Basic-Literals-zh-tw) · [ja](API-Basic-Literals-ja) · [ko](API-Basic-Literals-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

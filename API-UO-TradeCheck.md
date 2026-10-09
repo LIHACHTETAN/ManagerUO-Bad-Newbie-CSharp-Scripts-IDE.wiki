@@ -10,8 +10,8 @@ ClassicUO • Runtime API
 ## Точный синтаксис
 
 ```text
-UO.TradeCheck(windowIndex:Any) -> Integer
 UO.TradeCheck(TradeNum:Any, Num:Any) -> Any
+UO.TradeCheck(windowIndex:Any) -> Integer
 UO.TradeCheck(windowIndex:Any, checkbox:Any, stateValue:Any) -> Integer
 ```
 
@@ -86,12 +86,6 @@ Integer: 1 = TRUE — выбранный флажок установлен; 0 = 
 # Integer: 1 = TRUE — выбранный флажок установлен; 0 = FALSE — снят, окно отсутствует либо
 # сторона неверна. В форме записи возвращается состояние, а не признак успешной сделки: снятие
 # флажка возвращает 0.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # UO.TradeCheck(0) и UO.TradeCheck(0,1) читают своё согласие первого окна; UO.TradeCheck(0,2) —
@@ -118,12 +112,6 @@ END SUB
 # Integer: 1 = TRUE — выбранный флажок установлен; 0 = FALSE — снят, окно отсутствует либо
 # сторона неверна. В форме записи возвращается состояние, а не признак успешной сделки: снятие
 # флажка возвращает 0.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # UO.TradeCheck(0,0,FALSE) снимает своё согласие. UO.TradeCheck(0,1,FALSE) только читает
@@ -149,12 +137,6 @@ END SUB
 # Integer: 1 = TRUE — выбранный флажок установлен; 0 = FALSE — снят, окно отсутствует либо
 # сторона неверна. В форме записи возвращается состояние, а не признак успешной сделки: снятие
 # флажка возвращает 0.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают
@@ -183,6 +165,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

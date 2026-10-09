@@ -1,11 +1,9 @@
 # UO.HTTP_Post
 
-[Русский](API-UO-HTTP_Post) · [English](API-UO-HTTP_Post-en) · [Українська](API-UO-HTTP_Post-uk) · [Deutsch](API-UO-HTTP_Post-de) · [Français](API-UO-HTTP_Post-fr) · [Italiano](API-UO-HTTP_Post-it) · [Español](API-UO-HTTP_Post-es) · [繁體中文](API-UO-HTTP_Post-zh-tw) · [日本語](API-UO-HTTP_Post-ja) · [한국어](API-UO-HTTP_Post-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-ko) · [UO.HTTP_Post](API-UO-HTTP_Post-ko) · [UO.HTTP_Body](API-UO-HTTP_Body-ko) · [UO.HTTP_Header](API-UO-HTTP_Header-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 자신의 HTTP 서비스에 POST로 텍스트를 보내고 응답을 반환합니다. Telegram/Discord는 별도의 프로토콜과 인증 지원이 필요합니다.
 
@@ -135,3 +133,9 @@ END SUB
 
 - firstReply/firstHeaders는 POST 응답을 보존하며 다음 GET은 내부 버퍼만 바꿉니다.
 - example.com은 이 서비스를 제공하지 않습니다. 실제 URL로 바꾸십시오. 예제는 실제 HTTP 요청을 보내지만 게임 동작은 하지 않습니다.
+
+---
+
+[ru](API-UO-HTTP_Post) · [en](API-UO-HTTP_Post-en) · [uk](API-UO-HTTP_Post-uk) · [de](API-UO-HTTP_Post-de) · [fr](API-UO-HTTP_Post-fr) · [it](API-UO-HTTP_Post-it) · [es](API-UO-HTTP_Post-es) · [zh-tw](API-UO-HTTP_Post-zh-tw) · [ja](API-UO-HTTP_Post-ja) · [ko](API-UO-HTTP_Post-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

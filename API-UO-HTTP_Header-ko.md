@@ -1,11 +1,9 @@
 # UO.HTTP_Header
 
-[Русский](API-UO-HTTP_Header) · [English](API-UO-HTTP_Header-en) · [Українська](API-UO-HTTP_Header-uk) · [Deutsch](API-UO-HTTP_Header-de) · [Français](API-UO-HTTP_Header-fr) · [Italiano](API-UO-HTTP_Header-it) · [Español](API-UO-HTTP_Header-es) · [繁體中文](API-UO-HTTP_Header-zh-tw) · [日本語](API-UO-HTTP_Header-ja) · [한국어](API-UO-HTTP_Header-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-ko) · [UO.HTTP_Post](API-UO-HTTP_Post-ko) · [UO.HTTP_Body](API-UO-HTTP_Body-ko) · [UO.HTTP_Header](API-UO-HTTP_Header-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 이 스크립트의 마지막 HTTP 응답 헤더를 읽습니다. Content-Type 같은 정보이며 본문, 요청 헤더 또는 HTTP 상태 코드는 아닙니다.
 
@@ -135,3 +133,9 @@ END SUB
 
 - 스트림을 사용해도 헤더를 읽을 수 있습니다. 본문은 data에 있고 HTTP_Body는 비어 있습니다.
 - example.com은 이 서비스를 제공하지 않습니다. 실제 URL로 바꾸십시오. 예제는 실제 HTTP 요청을 보내지만 게임 동작은 하지 않습니다.
+
+---
+
+[ru](API-UO-HTTP_Header) · [en](API-UO-HTTP_Header-en) · [uk](API-UO-HTTP_Header-uk) · [de](API-UO-HTTP_Header-de) · [fr](API-UO-HTTP_Header-fr) · [it](API-UO-HTTP_Header-it) · [es](API-UO-HTTP_Header-es) · [zh-tw](API-UO-HTTP_Header-zh-tw) · [ja](API-UO-HTTP_Header-ja) · [ko](API-UO-HTTP_Header-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

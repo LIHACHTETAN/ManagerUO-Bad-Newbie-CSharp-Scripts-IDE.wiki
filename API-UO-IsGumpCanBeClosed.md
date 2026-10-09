@@ -1,10 +1,9 @@
 # UO.IsGumpCanBeClosed
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет, разрешено ли локальное закрытие серверного гампа правой кнопкой.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.IsGumpCanBeClosed(GumpIndex:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,47 @@ Integer — 1, если окно существует и CanCloseWithRightClick 
 - Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
 - NoClose запрещает CloseSimpleGump; возможность отправить серверу ButtonID — отдельное действие.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Проверяет, разрешено ли локальное закрытие серверного гампа правой кнопкой.
+
+Зарегистрированные формы:
+```text
+UO.IsGumpCanBeClosed(GumpIndex:Any) -> Integer
+```
+
+Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
+
+Проверенный фрагмент C#:
+```csharp
+case "isgumpcanbeclosed": return new InjectionValue(bridge.IsGumpCanBeClosed(Arg(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. IsGumpCanBeClosed
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+NoClose запрещает CloseSimpleGump; возможность отправить серверу ButtonID — отдельное действие.
+
+Проверенный фрагмент C#:
+```csharp
+public int IsGumpCanBeClosed(int index) => Invoke(() => ServerGumpsUnsafe().ElementAtOrDefault(index)?.CanCloseWithRightClick == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsGumpCanBeClosed`.
+
+Integer — 1, если окно существует и CanCloseWithRightClick включён; иначе 0. Это не результат закрытия и не наличие кнопки Cancel.
+
+
 ## Примеры
 
-### Пример 1. Условное закрытие
+### Условное закрытие
 
 ```vb
 # Условное закрытие
@@ -54,7 +89,7 @@ END SUB
 
 - 0 — индекс окна. Проверка и закрытие — разные вызовы; индекс может измениться между ними.
 
-### Пример 2. Показать запрет закрытия
+### Показать запрет закрытия
 
 ```vb
 # Показать запрет закрытия
@@ -78,7 +113,7 @@ END SUB
 
 - closable=0 у существующего окна означает запрет закрытия, а не отсутствие окна.
 
-### Пример 3. Недействительный индекс
+### Недействительный индекс
 
 ```vb
 # Недействительный индекс
@@ -99,3 +134,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - -1 недействителен для этой индексной команды и даёт 0; это не выбор последнего окна.
+
+---
+
+[ru](API-UO-IsGumpCanBeClosed) · [en](API-UO-IsGumpCanBeClosed-en) · [uk](API-UO-IsGumpCanBeClosed-uk) · [de](API-UO-IsGumpCanBeClosed-de) · [fr](API-UO-IsGumpCanBeClosed-fr) · [it](API-UO-IsGumpCanBeClosed-it) · [es](API-UO-IsGumpCanBeClosed-es) · [zh-tw](API-UO-IsGumpCanBeClosed-zh-tw) · [ja](API-UO-IsGumpCanBeClosed-ja) · [ko](API-UO-IsGumpCanBeClosed-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -2,7 +2,7 @@
 
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-![Bad Newbie — настройки интерфейса](images/bad-newbie-settings-ukrainian.png)
+
 
 Раздел **Options → Bad Newbie** объединяет расширенные настройки интерфейса, отображения мира, движения и автоматизации. Изменения применяются через **Apply** и сохраняются в профиль.
 

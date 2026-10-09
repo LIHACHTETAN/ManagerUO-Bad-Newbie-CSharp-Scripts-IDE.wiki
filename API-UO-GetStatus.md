@@ -1,92 +1,141 @@
 # UO.GetStatus
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-p>Посылает запрос о состоянии существа.
+Отправляет серверный запрос статуса указанного mobile.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.GetStatus(id:String) -> Unit
 UO.GetStatus(id:Integer) -> Unit
+UO.GetStatus(id:String) -> Unit
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `id` — Serial объекта или поддерживаемое имя self/backpack/lasttarget/сохранённого объекта; числовые строки и 0x-строки разрешаются runtime.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — возвращаемого значения нет.
 
-`id` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- String-форма разрешает имя через GetObject; Integer-форма передаёт serial прямо. Bridge вызывает GameActions.RequestMobileStatus(world,serial,true). Команда не возвращает данные и не ждёт ответа. Читайте GetHP/GetMaxHP и другие getters отдельно после обновления мира.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetStatus
+
+Отправляет серверный запрос статуса указанного mobile. String-форма разрешает имя через GetObject; Integer-форма передаёт serial прямо. Bridge вызывает GameActions.RequestMobileStatus(world,serial,true). Команда не возвращает данные и не ждёт ответа. Читайте GetHP/GetMaxHP и другие getters отдельно после обновления мира.
+
+```csharp
+public void GetStatus(string id) => GetStatus(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetStatus`.
+
+#### 2. GetStatus
+
+Метод `GetStatus` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `GetStatus`.
+
+```csharp
+public void GetStatus(int id) => bridge.GetStatus(id);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetStatus`.
+
+#### 3. GetStatus
+
+Метод `GetStatus` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void GetStatus(int id)
+        {
+            Invoke(() => GameActions.RequestMobileStatus(_world, (uint)id, true));
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetStatus`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Запрос статуса себя
 
 ```vb
+# Запрос статуса себя
+#
+# Отправляет серверный запрос статуса указанного mobile.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.GetStatus(0)
-END SUB
-```
+    # Отправляется запрос статуса, без ожидания ответа.
 
-### Пример 2
-
-```vb
-SUB Main()
-    UO.GetStatus(0)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
+    # Отправляется запрос статуса, без ожидания ответа.
     UO.GetStatus('self')
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Отправляется запрос статуса, без ожидания ответа.
+
+### Запрос по serial
 
 ```vb
+# Запрос по serial
+#
+# Отправляет серверный запрос статуса указанного mobile.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'self' # id
-        UO.GetStatus(arg1)
-    END IF
+    # Integer-форма направляет тот же запрос.
+
+    # Integer-форма направляет тот же запрос.
+    VAR id = UO.Self()
+    UO.GetStatus(id)
 END SUB
 ```
 
-### Пример 5
+**Разбор параметров и выполнения:**
+
+- Integer-форма направляет тот же запрос.
+
+### Чтение после паузы
 
 ```vb
-SUB RunAction()
-    VAR arg1 = 'self' # id
-    UO.GetStatus(arg1)
-END SUB
+# Чтение после паузы
+#
+# Отправляет серверный запрос статуса указанного mobile.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Пауза не гарантирует новый ответ; getters возвращают текущую локальную модель.
+
+    # Пауза не гарантирует новый ответ; getters возвращают текущую локальную модель.
+    UO.GetStatus('self')
+    WAIT(500)
+    UO.Print(STR(UO.GetHP())+'/'+STR(UO.GetMaxHP()))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetStatus`
+- Пауза не гарантирует новый ответ; getters возвращают текущую локальную модель.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetStatus) · [en](API-UO-GetStatus-en) · [uk](API-UO-GetStatus-uk) · [de](API-UO-GetStatus-de) · [fr](API-UO-GetStatus-fr) · [it](API-UO-GetStatus-it) · [es](API-UO-GetStatus-es) · [zh-tw](API-UO-GetStatus-zh-tw) · [ja](API-UO-GetStatus-ja) · [ko](API-UO-GetStatus-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-zh-tw) · [Chr](API-Chr-zh-tw) · [len](API-len-zh-tw) · [StrComp](API-StrComp-zh-tw)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 檢查文字長度或數字文字表示的長度。
 
@@ -36,13 +32,13 @@ Integer，UTF-16 碼元數；空文字為 0。emoji 可能佔 2，組合標記�
 
 String 讀取 Length；數字先以固定文化設定格式化。原始值不變。
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 String 讀取 Length；數字先以固定文化設定格式化。原始值不變。
 
 Integer，UTF-16 碼元數；空文字為 0。emoji 可能佔 2，組合標記分開計算。數字計算文字長度而非記憶體大小；Array 請用 GetArrayLength。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; 函式 `InternalSubrutines.Len`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; 函式 `Len`.
 
 不計算位元組、像素或可見字形；截斷可能拆開代理對，因此縮短標籤範例使用 ASCII。
 
@@ -124,3 +120,9 @@ END SUB
 
 - emoji 長度 2，-125 含負號長度 4；結果為 2|4。
 - 僅在本機處理範例資料並傳回值；不傳送聊天、不停止腳本、不移動物品，也不連線至伺服器。
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

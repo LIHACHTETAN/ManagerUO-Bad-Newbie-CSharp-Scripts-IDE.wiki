@@ -1,11 +1,9 @@
 # UO.HTTP_Header
 
-[Русский](API-UO-HTTP_Header) · [English](API-UO-HTTP_Header-en) · [Українська](API-UO-HTTP_Header-uk) · [Deutsch](API-UO-HTTP_Header-de) · [Français](API-UO-HTTP_Header-fr) · [Italiano](API-UO-HTTP_Header-it) · [Español](API-UO-HTTP_Header-es) · [繁體中文](API-UO-HTTP_Header-zh-tw) · [日本語](API-UO-HTTP_Header-ja) · [한국어](API-UO-HTTP_Header-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get) · [UO.HTTP_Post](API-UO-HTTP_Post) · [UO.HTTP_Body](API-UO-HTTP_Body) · [UO.HTTP_Header](API-UO-HTTP_Header)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает заголовки последнего HTTP-ответа этого скрипта: например, Content-Type, чтобы узнать заявленный формат данных. Это не тело ответа, не заголовки запроса и не числовой код HTTP.
 
@@ -149,3 +147,9 @@ END SUB
 
 - Переданный поток не мешает чтению заголовков. Main возвращает их целиком; само тело находится в data, а HTTP_Body после этой формы GET пуст.
 - Адреса example.com иллюстративные и не предоставляют такой сервис. Замените их своими; запуск примера делает реальный HTTP-запрос. Игровых действий пример не выполняет.
+
+---
+
+[ru](API-UO-HTTP_Header) · [en](API-UO-HTTP_Header-en) · [uk](API-UO-HTTP_Header-uk) · [de](API-UO-HTTP_Header-de) · [fr](API-UO-HTTP_Header-fr) · [it](API-UO-HTTP_Header-it) · [es](API-UO-HTTP_Header-es) · [zh-tw](API-UO-HTTP_Header-zh-tw) · [ja](API-UO-HTTP_Header-ja) · [ko](API-UO-HTTP_Header-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -173,6 +173,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptName-en) · [ru](API-UO-GetScriptName) · [uk](API-UO-GetScriptName-uk) · [fr](API-UO-GetScriptName-fr) · [de](API-UO-GetScriptName-de) · [it](API-UO-GetScriptName-it) · [es](API-UO-GetScriptName-es) · [zh-tw](API-UO-GetScriptName-zh-tw) · [ja](API-UO-GetScriptName-ja) · [ko](API-UO-GetScriptName-ko)
+[ru](API-UO-GetScriptName) · [en](API-UO-GetScriptName-en) · [uk](API-UO-GetScriptName-uk) · [de](API-UO-GetScriptName-de) · [fr](API-UO-GetScriptName-fr) · [it](API-UO-GetScriptName-it) · [es](API-UO-GetScriptName-es) · [zh-tw](API-UO-GetScriptName-zh-tw) · [ja](API-UO-GetScriptName-ja) · [ko](API-UO-GetScriptName-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

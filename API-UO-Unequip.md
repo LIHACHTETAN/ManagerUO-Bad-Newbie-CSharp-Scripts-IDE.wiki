@@ -1,94 +1,183 @@
 # UO.Unequip
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Снимает свою вещь с указанного слоя в собственный рюкзак.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.Unequip(layer:String) -> Integer
 UO.Unequip(Layer:Any) -> Any
+UO.Unequip(layer:String) -> Integer
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `layer` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Layer` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `layer` — Номер слоя, например 1 — правая рука, 2 — левая. Equip и Unequip также принимают имя слоя, например "Rhand". WearItem использует числовой слой. Слой должен совпадать с wearable-слоем предмета; это не graphic и не ID.
+- `Layer` — Номер слоя, например 1 — правая рука, 2 — левая. Equip и Unequip также принимают имя слоя, например "Rhand". WearItem использует числовой слой. Слой должен совпадать с wearable-слоем предмета; это не graphic и не ID.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer Boolean: 1 = TRUE — локальная операция принята, 0 = FALSE — отказ. Это не подтверждение сервера, не ID и не количество. Сервер может отказать позже; проверяйте фактическую экипировку после ответа.
 
-`Layer` — Named layers: Rhand, Lhand, Shoes, Pants, Shirt, Hat, Gloves, Ring, Talisman, Neck, Hair, Waist, Torso, Brace, Face, Beard, Tunic, Ear, Arms, Cloak, BackpackLayer, Robe, Skirt, Legs, Mount, Bank; numeric layer where supported.
+Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся состояние.
+
+## Поведение
+
+- Нужны загруженные предметы и свободная рука перетаскивания. При снятии требуется настоящий рюкзак self: запасной GrabBag не используется. Неизвестные, уничтоженные и неподходящие вещи дают отказ. Чужие предметы нельзя снять через UnequipItems. Набор не является атомарной транзакцией.
+- EquipItems/UnequipItems применяют DressSpeed после принятой операции перед следующим элементом; Disarm/Undress — после каждого занятого слоя. Снятие дополнительно соблюдает DropDelay при принятом переносе. Одноимённые настройки других runtime не меняются; ускорение не отменяет ограничения сервера.
+- Неверная форма вызова, неизвестное имя слоя или непереводимое в число значение могут вызвать ошибку скрипта вместо 0. Снимок экипировки содержит только уже загруженные данные. В помощнике ChangeAndConfirm layer=1 — правая рука: для другой вещи передайте её реальный слой.
+- [UO.EquipItems](API-UO-EquipItems) · [UO.UnequipItems](API-UO-UnequipItems) · [UO.DressSpeed](API-UO-DressSpeed) · [UO.DropDelay](API-UO-DropDelay) · [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
+
+### Внутренние функции: от вызова до результата
+
+Runtime разбирает ID и вызывает bridge. Проверка предмета, слоя, владельца и отправка выполняются на игровом потоке. EquipItem берёт ItemData.Layer; GetLayer по-прежнему означает текущий слой. UnequipExpected сверяет точный serial с вещью self и настоящим рюкзаком. Отказ PickUp не должен бросить другой предмет из руки.
+
+#### 1. Unequip
+
+Снимает свою вещь с указанного слоя в собственный рюкзак.
+
+Integer Boolean: 1 = TRUE — локальная операция принята, 0 = FALSE — отказ. Это не подтверждение сервера, не ID и не количество. Сервер может отказать позже; проверяйте фактическую экипировку после ответа.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Unequip`.
+
+#### 2. UnequipExpected
+
+Runtime разбирает ID и вызывает bridge. Проверка предмета, слоя, владельца и отправка выполняются на игровом потоке. EquipItem берёт ItemData.Layer; GetLayer по-прежнему означает текущий слой. UnequipExpected сверяет точный serial с вещью self и настоящим рюкзаком. Отказ PickUp не должен бросить другой предмет из руки.
+
+Integer Boolean: 1 = TRUE — локальная операция принята, 0 = FALSE — отказ. Это не подтверждение сервера, не ID и не количество. Сервер может отказать позже; проверяйте фактическую экипировку после ответа.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UnequipExpected`.
+
+#### 3. PickUp
+
+В этой цепочке PickUp получает полное количество предмета, проверяет свободную руку, состояние персонажа и доступность вещи; затем отправляет запрос поднятия. В общем мышином пути PickUp также может открыть окно разделения стопки.
+
+C# bool: true — локальное поднятие принято (в общем мышином пути возможно открытие окна разделения), false — отказ; это не ответ сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/GameActions.cs`; функция `PickUp`.
+
+#### 4. DropItem
+
+DropItem проверяет удерживаемый serial и назначение, отправляет запрос переноса и выставляет ItemHold.Dropped. TryMoveItemRequest проверяет результат; UnequipExpected использует его для ответа 1/0.
+
+C# void: возвращаемого значения нет.
+
+Исходник проекта: `src/ClassicUO.Client/Game/GameActions.cs`; функция `DropItem`.
+
+
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Unequip — Один выбранный предмет или слой
 
 ```vb
+# Unequip — Один выбранный предмет или слой
+#
+# Снимает свою вещь с указанного слоя в собственный рюкзак.
+#
+# Integer Boolean: 1 = TRUE — локальная операция принята, 0 = FALSE — отказ. Это не
+# подтверждение сервера, не ID и не количество. Сервер может отказать позже; проверяйте
+# фактическую экипировку после ответа.
+
 SUB Main()
-    VAR result = UO.Unequip('Rhand')
+    # Сначала выберите подходящую вещь в игре: lasttarget — её ID. В примере Equip/WearItem слой 1
+    # требует оружие правой руки. Unequip(1) снимает правую руку; Disarm/Undress работают со своими
+    # фиксированными слоями. После отказа нет автоматических повторов.
+
+    RETURN UO.Unequip(1)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Сначала выберите подходящую вещь в игре: lasttarget — её ID. В примере Equip/WearItem слой 1 требует оружие правой руки. Unequip(1) снимает правую руку; Disarm/Undress работают со своими фиксированными слоями. После отказа нет автоматических повторов.
+
+### Unequip — Два предмета и сохранённые ID
 
 ```vb
-SUB Main()
-    VAR result = UO.Unequip('example')
-    UO.Print(CStr(result))
-END SUB
-```
+# Unequip — Два предмета и сохранённые ID
+#
+# Снимает свою вещь с указанного слоя в собственный рюкзак.
+#
+# Integer Boolean: 1 = TRUE — локальная операция принята, 0 = FALSE — отказ. Это не
+# подтверждение сервера, не ID и не количество. Сервер может отказать позже; проверяйте
+# фактическую экипировку после ответа.
 
-### Пример 3
-
-```vb
 SUB Main()
-    VAR arg1 = 'example' # layer
-    VAR result = UO.Unequip(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    # Для надевания 0x0F5E — пример меча, 0x1B76 — пример щита. FindType ищет их среди загруженных
+    # вещей рюкзака, ASC преобразует возвращённый hex-ID. Для снятия читаются собственные текущие
+    # слои. Если нужной вещи нет, сценарий завершается. Массив хранит два ID; каждый предмет
+    # переносится целиком.
+
+    VAR first = UO.ObjAtLayerEx(1, UO.Self())
+    VAR second = UO.ObjAtLayerEx(2, UO.Self())
+    IF first = 0 OrElse second = 0 THEN
+        RETURN 0
     END IF
+    UO.AddObject("saved_first", first)
+    UO.AddObject("saved_second", second)
+    VAR firstOk = UO.Unequip(1)
+    VAR secondOk = UO.Unequip(2)
+    RETURN firstOk AndAlso secondOk
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Для надевания 0x0F5E — пример меча, 0x1B76 — пример щита. FindType ищет их среди загруженных вещей рюкзака, ASC преобразует возвращённый hex-ID. Для снятия читаются собственные текущие слои. Если нужной вещи нет, сценарий завершается. Массив хранит два ID; каждый предмет переносится целиком.
+
+### Unequip — Полная функция с ограниченным ожиданием
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'example' # layer
-    VAR result = UO.Unequip(arg1)
-    RETURN result
-END FUNCTION
+# Unequip — Полная функция с ограниченным ожиданием
+#
+# Снимает свою вещь с указанного слоя в собственный рюкзак.
+#
+# Integer Boolean: 1 = TRUE — локальная операция принята, 0 = FALSE — отказ. Это не
+# подтверждение сервера, не ID и не количество. Сервер может отказать позже; проверяйте
+# фактическую экипировку после ответа.
 
 SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
+    # ChangeAndConfirm выполняет команду один раз. Затем до 20 раз проверяет фактическое состояние с
+    # паузой 100 мс. 1 — проверка увидела ожидаемое состояние, 0 — отказ или истёкшее ожидание. Это
+    # результат нашего помощника, не новая встроенная команда. Сам вызов операции тоже может занять
+    # время.
+
+    VAR item = UO.ObjAtLayerEx(1, UO.Self())
+    RETURN ChangeAndConfirm(1, item)
 END SUB
+
+FUNCTION ChangeAndConfirm(layer, item)
+    IF item = 0 THEN
+        RETURN 0
+    END IF
+    IF UO.ObjAtLayerEx(layer, UO.Self()) <> item THEN
+        RETURN 0
+    END IF
+    IF NOT UO.Unequip(layer) THEN
+        RETURN 0
+    END IF
+    FOR attempt = 1 TO 20
+        IF UO.ObjAtLayerEx(layer, UO.Self()) = 0 THEN
+            RETURN 1
+        END IF
+        UO.Wait(100)
+    NEXT
+    RETURN 0
+END FUNCTION
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.Unequip`
+- ChangeAndConfirm выполняет команду один раз. Затем до 20 раз проверяет фактическое состояние с паузой 100 мс. 1 — проверка увидела ожидаемое состояние, 0 — отказ или истёкшее ожидание. Это результат нашего помощника, не новая встроенная команда. Сам вызов операции тоже может занять время.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return new InjectionValue(arguments[0].Kind == InjectionValueKind.String ? Unequip(Text(0)) : bridge.Unequip(Arg(0)));
-```
+[ru](API-UO-Unequip) · [en](API-UO-Unequip-en) · [uk](API-UO-Unequip-uk) · [de](API-UO-Unequip-de) · [fr](API-UO-Unequip-fr) · [it](API-UO-Unequip-it) · [es](API-UO-Unequip-es) · [zh-tw](API-UO-Unequip-zh-tw) · [ja](API-UO-Unequip-ja) · [ko](API-UO-Unequip-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

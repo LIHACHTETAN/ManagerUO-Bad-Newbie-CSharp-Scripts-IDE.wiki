@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 Telegram、Discord、Viber のテキストメッセージ用オブジェクトを作成します。採集完了の通知や、許可した送信者からの停止要求の確認に使えます。作成だけではボットに接続せず、メッセージも送信しません。
 
@@ -168,3 +168,9 @@ END SUB
 
 - スクリプトの隣に viber-token.txt と viber-settings.json を置きます：{"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}。HTTPS 転送を設定し、trusted-subscriber-id を変更します。テキストか空文字列を返します。
 - 自分のボットを設定してください。例はローカルのテスト応答で実行し、実際の受信者には送信していません。
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

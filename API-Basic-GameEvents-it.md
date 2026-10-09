@@ -171,6 +171,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-GameEvents-en) · [ru](API-Basic-GameEvents) · [uk](API-Basic-GameEvents-uk) · [fr](API-Basic-GameEvents-fr) · [de](API-Basic-GameEvents-de) · [it](API-Basic-GameEvents-it) · [es](API-Basic-GameEvents-es) · [zh-tw](API-Basic-GameEvents-zh-tw) · [ja](API-Basic-GameEvents-ja) · [ko](API-Basic-GameEvents-ko)
+[ru](API-Basic-GameEvents) · [en](API-Basic-GameEvents-en) · [uk](API-Basic-GameEvents-uk) · [de](API-Basic-GameEvents-de) · [fr](API-Basic-GameEvents-fr) · [it](API-Basic-GameEvents-it) · [es](API-Basic-GameEvents-es) · [zh-tw](API-Basic-GameEvents-zh-tw) · [ja](API-Basic-GameEvents-ja) · [ko](API-Basic-GameEvents-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

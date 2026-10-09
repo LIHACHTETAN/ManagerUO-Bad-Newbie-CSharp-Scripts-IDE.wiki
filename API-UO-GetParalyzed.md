@@ -1,10 +1,9 @@
 # UO.GetParalyzed
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет известный клиенту флаг паралича персонажа.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.GetParalyzed() -> Integer
 UO.GetParalyzed(value:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,63 @@ Integer Boolean: 1 = TRUE — загруженный mobile имеет флаг 
 - Команда только читает локальные данные. Она не накладывает и не снимает паралич, не ждёт его окончания и не отправляет запрос обновления серверу.
 - Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. RegisterCharacterGetterAliases
+
+Проверяет известный клиенту флаг паралича персонажа. Используйте Paralyzed для проверки флага паралича. Варианты Is/Get, GetParalisa, Frozen и GetLocked читают тот же флаг. Команда только читает локальные данные. Она не накладывает и не снимает паралич, не ждёт его окончания и не отправляет запрос обновления серверу. Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+```csharp
+void AddInteger(Func<int> getter, params string[] names)
+            {
+                foreach (string shortName in names)
+                {
+                    string name = "UO." + shortName;
+                    if (!metadata.NativeSubrutineExists(name, 0))
+                        metadata.Add(new NativeSubrutineDefinition(name, getter));
+                    if (!metadata.IntrinsicVariableExists(name))
+                        metadata.AddIntrinsicVariable(new NativeSubrutineDefinition(name, getter));
+                }
+            }
+
+void AddState(Func<int, int> getter, params string[] names)
+            {
+                AddInteger(() => getter(bridge.Self), names);
+                foreach (string shortName in names)
+                {
+                    string name = "UO." + shortName;
+                    if (!metadata.NativeSubrutineExists(name, 1))
+                        metadata.Add(new NativeSubrutineDefinition(name,
+                            (Func<InjectionValue, int>)(value => getter(GetObject(value)))));
+                }
+            }
+
+AddState(serial => bridge.GetLocked(serial),
+                "Paralyzed", "IsParalyzed", "GetParalyzed",
+                "IsParalysed", "GetParalysed", "GetParalisa",
+                "Frozen", "IsFrozen", "GetFrozen");
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCharacterGetterAliases`.
+
+#### 2. GetLocked
+
+Метод `GetLocked` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int GetLocked(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsParalyzed == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLocked`.
+
+Итог внешней команды: Integer Boolean: 1 = TRUE — загруженный mobile имеет флаг IsParalyzed; 0 = FALSE — флага нет, mobile неизвестен, удалён либо объект является предметом. Это не время паралича и не гарантия возможности движения при результате 0.
+
+
 ## Примеры
 
-### Пример 1. Проверить себя через TRUE
+### Проверить себя через TRUE
 
 ```vb
 # Проверить себя через TRUE
@@ -48,6 +99,7 @@ SUB Main()
     # Пустые скобки выбирают self. state сохраняет один снимок флага; TRUE — числовая константа 1.
     # Результат FALSE не исключает стену, отсутствие выносливости или другую причину остановки.
 
+    # Пустые скобки выбирают self. state сохраняет один снимок флага; TRUE — числовая константа 1.
     VAR state = UO.GetParalyzed()
     IF state = TRUE THEN
         UO.Print('Paralysis flag is set')
@@ -62,7 +114,7 @@ END SUB
 - Пустые скобки выбирают self. state сохраняет один снимок флага; TRUE — числовая константа 1.
 - Результат FALSE не исключает стену, отсутствие выносливости или другую причину остановки.
 
-### Пример 2. Проверить выбранного mobile
+### Проверить выбранного mobile
 
 ```vb
 # Проверить выбранного mobile
@@ -79,6 +131,7 @@ SUB Main()
     # Команда с аргументом читает именно target. Она не выбирает нового персонажа и не меняет
     # lasttarget.
 
+    # target сохраняет hex-строку serial последней цели. IsNpc проверяет, что это загруженный mobile, включая игроков.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR state = UO.GetParalyzed(target)
@@ -94,7 +147,7 @@ END SUB
 - target сохраняет hex-строку serial последней цели. IsNpc проверяет, что это загруженный mobile, включая игроков.
 - Команда с аргументом читает именно target. Она не выбирает нового персонажа и не меняет lasttarget.
 
-### Пример 3. Ограниченно подождать снятия паралича
+### Ограниченно подождать снятия паралича
 
 ```vb
 # Ограниченно подождать снятия паралича
@@ -110,6 +163,7 @@ SUB Main()
     # После цикла отдельно проверяется наличие self. Это наблюдение примерно на секунду плюс
     # исполнение команд, а не гарантированное снятие паралича.
 
+    # Не больше 10 пауз по 100 мс. Каждый вызов без аргумента заново читает self.
     VAR attempts = 0
     WHILE UO.GetParalyzed() = TRUE AND attempts < 10
         WAIT(100)
@@ -131,3 +185,9 @@ END SUB
 
 - Не больше 10 пауз по 100 мс. Каждый вызов без аргумента заново читает self.
 - После цикла отдельно проверяется наличие self. Это наблюдение примерно на секунду плюс исполнение команд, а не гарантированное снятие паралича.
+
+---
+
+[ru](API-UO-GetParalyzed) · [en](API-UO-GetParalyzed-en) · [uk](API-UO-GetParalyzed-uk) · [de](API-UO-GetParalyzed-de) · [fr](API-UO-GetParalyzed-fr) · [it](API-UO-GetParalyzed-it) · [es](API-UO-GetParalyzed-es) · [zh-tw](API-UO-GetParalyzed-zh-tw) · [ja](API-UO-GetParalyzed-ja) · [ko](API-UO-GetParalyzed-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

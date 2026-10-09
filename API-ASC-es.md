@@ -1,13 +1,9 @@
 # ASC
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-ASC) · [English](API-ASC-en) · [Українська](API-ASC-uk) · [Deutsch](API-ASC-de) · [Français](API-ASC-fr) · [Italiano](API-ASC-it) · [Español](API-ASC-es) · [繁體中文](API-ASC-zh-tw) · [日本語](API-ASC-ja) · [한국어](API-ASC-ko)
-
-[ASC](API-ASC-es) · [Chr](API-Chr-es) · [len](API-len-es) · [StrComp](API-StrComp-es)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: es -->
 
 Lee un código de carácter o una configuración entera; la cantidad de argumentos decide la operación.
 
@@ -20,7 +16,8 @@ ASC(value:String) -> Integer
 
 ## Parámetros
 
-- `value / text` — String: un argumento lee la primera unidad UTF-16; dos analizan todo el texto decimal o hexadecimal 0x, con signo y espacios externos.
+- `value` — String: un argumento lee la primera unidad UTF-16; dos analizan todo el texto decimal o hexadecimal 0x, con signo y espacios externos.
+- `text` — String: un argumento lee la primera unidad UTF-16; dos analizan todo el texto decimal o hexadecimal 0x, con signo y espacios externos.
 - `defaultValue` — Integer alternativo si falla el análisis, obligatorio solo con dos argumentos.
 
 ## Devuelve
@@ -36,13 +33,13 @@ Integer: código 0..65535 o 0 para texto vacío; con dos argumentos, Int32 o alt
 
 Un argumento lee text[0] o cero; dos llaman a TryStr2Int y devuelven el número o la alternativa.
 
-#### 1. BasicAsc / Asc / NumberConversions.TryStr2Int
+#### 1. BasicAsc
 
 Un argumento lee text[0] o cero; dos llaman a TryStr2Int y devuelven el número o la alternativa.
 
 Integer: código 0..65535 o 0 para texto vacío; con dos argumentos, Int32 o alternativa. El desbordamiento decimal falla; hex hasta 0xFFFFFFFF se interpreta como 32 bits con signo: 0xFFFFFFFF devuelve -1. No admite fracciones ni sufijos.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; función `BasicAsc / Asc / NumberConversions.TryStr2Int`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; función `BasicAsc`.
 
 No es una bandera de éxito. Lee Unicode, no ANSI local; un emoji devuelve el primer sustituto. La alternativa puede coincidir con un valor válido: elíjala fuera del intervalo permitido.
 
@@ -144,3 +141,9 @@ End Function
 
 - ReadQuantity exige 1..100: "invalid" devuelve -1; "50" devolvería 50. No modifica ninguna pila.
 - Procesa datos de ejemplo localmente y devuelve un valor. No envía chat, no detiene scripts, no mueve objetos ni contacta con el servidor.
+
+---
+
+[ru](API-ASC) · [en](API-ASC-en) · [uk](API-ASC-uk) · [de](API-ASC-de) · [fr](API-ASC-fr) · [it](API-ASC-it) · [es](API-ASC-es) · [zh-tw](API-ASC-zh-tw) · [ja](API-ASC-ja) · [ko](API-ASC-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

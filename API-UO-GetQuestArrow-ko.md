@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 서버 퀘스트 화살표 좌표를 읽습니다. Track의 로컬 화살표와 다릅니다.
 
@@ -42,13 +40,13 @@ Array [exists,x,y], 정수 3개. [0]은 존재 시1/true, 없으면0/false; [1] 
 
 프로젝트 소스: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 함수 `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Track(0)은 서버 화살표를 지우지 않습니다. 그래픽 없이도 보관하고 열면 표시합니다. 그래픽 닫기는 보존, 연결 해제는 삭제. 서버는 자체 화살표를 옮기거나 지울 수 있습니다. 좌표는 도달 가능성 증명이 아닙니다.
 
 SessionCharacterPanels는 완전한 패킷을 검사해 세션 스레드에 저장합니다. bridge는 그래픽 없이 읽습니다. GetProfile은0xB8을 보내25ms 간격 최대3초 대기. Track은 별도 표시를 갱신. ProfileGump/QuestArrowGump는 같은 데이터를 표시하며 화살표는 GetGumpsCount에서 제외됩니다.
 
-프로젝트 소스: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 함수 `SessionCharacterPanels`.
+프로젝트 소스: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 함수 `QuestArrow`.
 
 Array [exists,x,y], 정수 3개. [0]은 존재 시1/true, 없으면0/false; [1] X, [2] Y. 없으면[0,0,0]. 논리값은 [0]만이며 배열 전체가 아닙니다. 여러 화살표면 첫 저장된 것을 읽고 ID 선택은 없습니다.
 
@@ -134,3 +132,9 @@ END FUNCTION
 **매개변수 및 실행 설명:**
 
 - ArrowDistance는 GetDistance(x,y), 화살표 없으면−1. 두 셀 이내이면 로컬 Track만 제거합니다.
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

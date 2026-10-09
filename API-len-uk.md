@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-uk) · [Chr](API-Chr-uk) · [len](API-len-uk) · [StrComp](API-StrComp-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Перевіряє довжину тексту або текстового запису числа.
 
@@ -36,13 +32,13 @@ Integer: кількість одиниць UTF-16, для порожнього �
 
 String читає Length; числові форми спочатку створюють текст у незмінній культурі. Вхід не змінюється.
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 String читає Length; числові форми спочатку створюють текст у незмінній культурі. Вхід не змінюється.
 
 Integer: кількість одиниць UTF-16, для порожнього тексту 0. Emoji може мати довжину 2; комбіновані знаки рахуються окремо. Для числа це довжина тексту, не розмір пам’яті; для Array потрібен GetArrayLength.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; функція `InternalSubrutines.Len`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; функція `Len`.
 
 Не рахує байти, пікселі або видимі знаки. Обрізання може розділити пару сурогатів; приклад скорочення використовує ASCII.
 
@@ -133,3 +129,9 @@ END SUB
 
 - Emoji дає 2, текст -125 дає 4 разом із мінусом. Результат — 2|4.
 - Виконується локально. Приклади повертають результат обробки заданих даних, не надсилають чат, не зупиняють скрипти та не звертаються до сервера.
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

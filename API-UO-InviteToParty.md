@@ -1,82 +1,139 @@
 # UO.InviteToParty
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Party](UO-Topic-party)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Запрашивает приглашение персонажа в группу.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.InviteToParty(ObjID:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ObjID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `id` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `ObjID` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `serialOrName` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- PartyInvite ставит serial через _manager.QueueTarget, затем вызывает RequestPartyInviteByTarget. Сначала готовится очередь цели, затем отправляется запрос приглашения.
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает приглашение персонажа в группу.
+
+PartyInvite ставит serial через _manager.QueueTarget, затем вызывает RequestPartyInviteByTarget. Сначала готовится очередь цели, затем отправляется запрос приглашения.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. PartyInvite
+
+PartyInvite ставит serial через _manager.QueueTarget, затем вызывает RequestPartyInviteByTarget. Сначала готовится очередь цели, затем отправляется запрос приглашения.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PartyInvite`.
+
+Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.InviteToParty(self)
-END SUB
+# Прямой вызов
+#
+# Запрашивает приглашение персонажа в группу.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает приглашение персонажа в группу.
+
+    # Запрашивает приглашение персонажа в группу.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.Exists(id) Then
+        UO.InviteToParty(id)
+    End If
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает приглашение персонажа в группу.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.InviteToParty(1)
-END SUB
+# Явный вариант
+#
+# Запрашивает приглашение персонажа в группу.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # PartyInvite ставит serial через _manager.QueueTarget, затем вызывает
+    # RequestPartyInviteByTarget. Сначала готовится очередь цели, затем отправляется запрос
+    # приглашения.
+
+    # PartyInvite ставит serial через _manager.QueueTarget, затем вызывает RequestPartyInviteByTarget. Сначала готовится очередь цели, затем отправляется запрос приглашения.
+    Dim id = UO.GetSerial("self")
+    If UO.Exists(id) Then
+        UO.InviteToParty(id)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- PartyInvite ставит serial через _manager.QueueTarget, затем вызывает RequestPartyInviteByTarget. Сначала готовится очередь цели, затем отправляется запрос приглашения.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # ObjID
-    UO.InviteToParty(arg1)
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает приглашение персонажа в группу.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
+    # подтверждения нет.
+
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+    ApplyToLoaded(UO.GetSerial("lasttarget"))
+End Sub
+
+Sub ApplyToLoaded(id)
+    # Exists проверяет только локальную загрузку объекта
+    If UO.Exists(id) Then
+        UO.InviteToParty(id)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # ObjID
-    UO.InviteToParty(arg1)
-END SUB
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-InviteToParty) · [en](API-UO-InviteToParty-en) · [uk](API-UO-InviteToParty-uk) · [de](API-UO-InviteToParty-de) · [fr](API-UO-InviteToParty-fr) · [it](API-UO-InviteToParty-it) · [es](API-UO-InviteToParty-es) · [zh-tw](API-UO-InviteToParty-zh-tw) · [ja](API-UO-InviteToParty-ja) · [ko](API-UO-InviteToParty-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.PartyInvite(Arg(0)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

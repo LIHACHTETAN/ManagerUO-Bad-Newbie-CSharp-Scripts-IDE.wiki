@@ -1,10 +1,9 @@
 # UO.GetFoundedTextIndex
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает текущий индекс выбранной записи, если она ещё хранится в журнале.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetFoundedTextIndex() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,27 @@ Integer — текущий индекс от 0 (самая новая строк
 - Индекс пересчитывается по идентичности записи. Новые сообщения увеличивают его. Старый сохранённый индекс не является постоянным ID; для текста безопаснее GetFoundedText.
 - порядок индексов адаптирован к Basic: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetFoundedTextIndex
+
+Возвращает текущий индекс выбранной записи, если она ещё хранится в журнале. Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор. Индекс пересчитывается по идентичности записи. Новые сообщения увеличивают его. Старый сохранённый индекс не является постоянным ID; для текста безопаснее GetFoundedText. Первичный справочник:  ; порядок индексов адаптирован к Basic: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
+
+```csharp
+public int GetFoundedTextIndex() => selectedJournalEntry != null && bridge is IApiJournalReader reader
+            ? reader.FindJournalEntryIndex(selectedJournalEntry.Identity) : foundedTextIndex;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetFoundedTextIndex`.
+
+Итог внешней команды: Integer — текущий индекс от 0 (самая новая строка). -1 означает, что выбора нет либо выбранная запись уже удалена/вытеснена. Это не результат InJournal: из индекса не нужно вычитать 1.
+
+
 ## Примеры
 
-### Пример 1. Индекс найденной записи
+### Индекс найденной записи
 
 ```vb
 # Индекс найденной записи
@@ -47,6 +62,7 @@ SUB Main()
     # текущем буфере.
     # Текст берётся из сохранённой записи, чтобы новые сообщения не подменили его.
 
+    # Getter без аргументов читает выбор текущего скрипта. 0 — новая строка, -1 — нет строки в текущем буфере.
     IF UO.InJournal('notice') > 0 THEN
         VAR index = UO.GetFoundedTextIndex()
         VAR text = UO.GetFoundedText()
@@ -60,7 +76,7 @@ END SUB
 - Getter без аргументов читает выбор текущего скрипта. 0 — новая строка, -1 — нет строки в текущем буфере.
 - Текст берётся из сохранённой записи, чтобы новые сообщения не подменили его.
 
-### Пример 2. Проверить прямое чтение
+### Проверить прямое чтение
 
 ```vb
 # Проверить прямое чтение
@@ -74,6 +90,7 @@ SUB Main()
     # Journal(0) выбирает последнюю запись; проверка исключает пустой журнал.
     # Пустой text допускается у действующей записи.
 
+    # Journal(0) выбирает последнюю запись; проверка исключает пустой журнал.
     VAR text = UO.Journal(0)
     IF UO.GetFoundedTextIndex() >= 0 THEN
         UO.Print(text)
@@ -86,7 +103,7 @@ END SUB
 - Journal(0) выбирает последнюю запись; проверка исключает пустой журнал.
 - Пустой text допускается у действующей записи.
 
-### Пример 3. Обновить индекс после ожидания
+### Обновить индекс после ожидания
 
 ```vb
 # Обновить индекс после ожидания
@@ -101,6 +118,7 @@ SUB Main()
     # after может увеличиться или стать -1 при удалении; GetFoundedText всё ещё содержит сохранённый
     # текст.
 
+    # Ожидание 100 мс позволяет прийти новым сообщениям. after заново находит ту же запись.
     IF UO.InJournal('needle') > 0 THEN
         VAR before = UO.GetFoundedTextIndex()
         UO.Wait(100)
@@ -114,3 +132,9 @@ END SUB
 
 - Ожидание 100 мс позволяет прийти новым сообщениям. after заново находит ту же запись.
 - after может увеличиться или стать -1 при удалении; GetFoundedText всё ещё содержит сохранённый текст.
+
+---
+
+[ru](API-UO-GetFoundedTextIndex) · [en](API-UO-GetFoundedTextIndex-en) · [uk](API-UO-GetFoundedTextIndex-uk) · [de](API-UO-GetFoundedTextIndex-de) · [fr](API-UO-GetFoundedTextIndex-fr) · [it](API-UO-GetFoundedTextIndex-it) · [es](API-UO-GetFoundedTextIndex-es) · [zh-tw](API-UO-GetFoundedTextIndex-zh-tw) · [ja](API-UO-GetFoundedTextIndex-ja) · [ko](API-UO-GetFoundedTextIndex-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

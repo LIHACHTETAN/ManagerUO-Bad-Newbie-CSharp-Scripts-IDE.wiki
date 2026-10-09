@@ -1,11 +1,9 @@
 # UO.HTTP_Get
 
-[Русский](API-UO-HTTP_Get) · [English](API-UO-HTTP_Get-en) · [Українська](API-UO-HTTP_Get-uk) · [Deutsch](API-UO-HTTP_Get-de) · [Français](API-UO-HTTP_Get-fr) · [Italiano](API-UO-HTTP_Get-it) · [Español](API-UO-HTTP_Get-es) · [繁體中文](API-UO-HTTP_Get-zh-tw) · [日本語](API-UO-HTTP_Get-ja) · [한국어](API-UO-HTTP_Get-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-zh-tw) · [UO.HTTP_Post](API-UO-HTTP_Post-zh-tw) · [UO.HTTP_Body](API-UO-HTTP_Body-zh-tw) · [UO.HTTP_Header](API-UO-HTTP_Header-zh-tw)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 透過 HTTP/HTTPS 下載設定或檔案，不執行下載的程式碼，也不控制遊戲連線。
 
@@ -145,3 +143,9 @@ END SUB
 
 - 即使回應為空也會覆寫工作目錄的 http-download.bin。Using 釋放物件；Main 傳回標頭。
 - example.com 未提供這些示範服務，請換成自己的 URL。執行會發出真正的 HTTP 請求，不會執行遊戲動作。
+
+---
+
+[ru](API-UO-HTTP_Get) · [en](API-UO-HTTP_Get-en) · [uk](API-UO-HTTP_Get-uk) · [de](API-UO-HTTP_Get-de) · [fr](API-UO-HTTP_Get-fr) · [it](API-UO-HTTP_Get-it) · [es](API-UO-HTTP_Get-es) · [zh-tw](API-UO-HTTP_Get-zh-tw) · [ja](API-UO-HTTP_Get-ja) · [ko](API-UO-HTTP_Get-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

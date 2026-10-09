@@ -1,11 +1,8 @@
 # UO.SubExists
 
-[Русский](API-UO-SubExists) · [English](API-UO-SubExists-en) · [Українська](API-UO-SubExists-uk) · [Deutsch](API-UO-SubExists-de) · [Français](API-UO-SubExists-fr) · [Italiano](API-UO-SubExists-it) · [Español](API-UO-SubExists-es) · [繁體中文](API-UO-SubExists-zh-tw) · [日本語](API-UO-SubExists-ja) · [한국어](API-UO-SubExists-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: de -->
 
 Sucht eine Prozedurdefinition im aktuellen Managerkatalog, etwa vor dem Start eines optionalen Moduls. Vorhandensein bedeutet weder Ausführung noch Startfähigkeit ohne Argumente.
@@ -203,3 +200,9 @@ End Sub
 
 - HaveMonitors prüft beide Namen mit AndAlso. Fehlt einer, startet Main keinen. Dies garantiert keinen erfolgreichen parallelen Start.
 - Jedes Beispiel separat speichern, in IDE/Manager laden und Main starten, damit die Prozeduren registriert sind. WeightWatch/ManaWatch sind vollständig definiert: drei Gewichts-/Manamessungen, Wait(1000) = 1000 ms, Ausgabe nur in der Welt. Endliche Beobachtung; Pausen verlängern die Dauer. Für zwei Aufgaben parallele Prozeduren erlauben.
+
+---
+
+[ru](API-UO-SubExists) · [en](API-UO-SubExists-en) · [uk](API-UO-SubExists-uk) · [de](API-UO-SubExists-de) · [fr](API-UO-SubExists-fr) · [it](API-UO-SubExists-it) · [es](API-UO-SubExists-es) · [zh-tw](API-UO-SubExists-zh-tw) · [ja](API-UO-SubExists-ja) · [ko](API-UO-SubExists-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

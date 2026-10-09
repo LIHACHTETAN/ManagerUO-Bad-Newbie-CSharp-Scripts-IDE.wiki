@@ -1,26 +1,24 @@
 # String
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Повторяет один символ заданное число раз.
 
 ## Точный синтаксис
 
 ```text
-String(count:Integer, value:String) -> String
 String(count:Integer, characterCode:Integer) -> String
+String(count:Integer, value:String) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
 - `count` — Количество повторений; <=0 даёт пустую строку. Очень большие числа требуют много памяти.
-- `value / characterCode` — Строковая форма берёт только первую единицу UTF-16 из value, пустая строка выбирает NUL. Числовая форма ограничивает characterCode диапазоном 0..65535; это один UTF-16 char, в отличие от Chr с полным Unicode-кодом.
+- `value` — Строковая форма берёт только первую единицу UTF-16 из value, пустая строка выбирает NUL. Числовая форма ограничивает characterCode диапазоном 0..65535; это один UTF-16 char, в отличие от Chr с полным Unicode-кодом.
+- `characterCode` — Строковая форма берёт только первую единицу UTF-16 из value, пустая строка выбирает NUL. Числовая форма ограничивает characterCode диапазоном 0..65535; это один UTF-16 char, в отличие от Chr с полным Unicode-кодом.
 
 ## Возвращает
 
@@ -31,9 +29,38 @@ String — count повторений одного char. Строка "abc" по
 - Выполняется локально и не обращается к игровому серверу. Исходная строка не изменяется: результат нужно сохранить или передать дальше.
 - Позиции и длины строк считаются в единицах UTF-16. Символ за пределами BMP, например emoji, занимает две единицы. Это не количество байтов UTF-8.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. BasicString
+
+Повторяет один символ заданное число раз. Выполняется локально и не обращается к игровому серверу. Исходная строка не изменяется: результат нужно сохранить или передать дальше. Позиции и длины строк считаются в единицах UTF-16. Символ за пределами BMP, например emoji, занимает две единицы. Это не количество байтов UTF-8.
+
+```csharp
+private static string BasicString(int count, string value)
+            => new string(string.IsNullOrEmpty(value) ? '\0' : value[0], Math.Max(0, count));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicString`.
+
+#### 2. BasicString
+
+Метод `BasicString` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+private static string BasicString(int count, int characterCode)
+            => new string((char)Math.Max(char.MinValue, Math.Min(char.MaxValue, characterCode)), Math.Max(0, count));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicString`.
+
+Итог внешней команды: String — count повторений одного char. Строка "abc" повторяет только "a", не весь текст. Для полного Unicode-символа вне BMP эта команда не является заменой Chr.
+
+
 ## Примеры
 
-### Пример 1. Разделительная линия
+### Разделительная линия
 
 ```vb
 # Разделительная линия
@@ -48,6 +75,7 @@ SUB Main()
     # Ожидаемый результат: строка -----. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # count=5, value="-".
     VAR result = String(5, '-')
     UO.Print(CStr(result))
 END SUB
@@ -58,7 +86,7 @@ END SUB
 - count=5, value="-".
 - Ожидаемый результат: строка -----. В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 2. Числовой код символа
+### Числовой код символа
 
 ```vb
 # Числовой код символа
@@ -73,6 +101,7 @@ SUB Main()
     # Ожидаемый результат: строка AAA. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # characterCode=65 означает A, count=3.
     VAR result = String(3, 65)
     UO.Print(CStr(result))
 END SUB
@@ -83,7 +112,7 @@ END SUB
 - characterCode=65 означает A, count=3.
 - Ожидаемый результат: строка AAA. В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 3. Строка из нескольких символов
+### Строка из нескольких символов
 
 ```vb
 # Строка из нескольких символов
@@ -98,6 +127,7 @@ SUB Main()
     # Ожидаемый результат: строка aaa. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # Берётся только первая единица UTF-16 из value.
     VAR result = String(3, 'abc')
     UO.Print(CStr(result))
 END SUB
@@ -107,3 +137,9 @@ END SUB
 
 - Берётся только первая единица UTF-16 из value.
 - Ожидаемый результат: строка aaa. В result сохраняется результат выражения; Print только показывает его.
+
+---
+
+[ru](API-String) · [en](API-String-en) · [uk](API-String-uk) · [de](API-String-de) · [fr](API-String-fr) · [it](API-String-it) · [es](API-String-es) · [zh-tw](API-String-zh-tw) · [ja](API-String-ja) · [ko](API-String-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

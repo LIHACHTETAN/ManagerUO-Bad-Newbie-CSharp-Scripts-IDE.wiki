@@ -1,11 +1,8 @@
 # GetArrayLength
 
-[Русский](API-GetArrayLength) · [English](API-GetArrayLength-en) · [Українська](API-GetArrayLength-uk) · [Deutsch](API-GetArrayLength-de) · [Français](API-GetArrayLength-fr) · [Italiano](API-GetArrayLength-it) · [Español](API-GetArrayLength-es) · [繁體中文](API-GetArrayLength-zh-tw) · [日本語](API-GetArrayLength-ja) · [한국어](API-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: en -->
 
 Counts the direct slots of an Array for bounded iteration or safe indexing.
@@ -144,3 +141,9 @@ END SUB
 
 - A String returns 0; Main returns no route before indexing. The same guard handles an empty Array but cannot distinguish these two cases.
 - Local query: no server request, item movement or modification of the array. Examples use sample data, not a live inventory.
+
+---
+
+[ru](API-GetArrayLength) · [en](API-GetArrayLength-en) · [uk](API-GetArrayLength-uk) · [de](API-GetArrayLength-de) · [fr](API-GetArrayLength-fr) · [it](API-GetArrayLength-it) · [es](API-GetArrayLength-es) · [zh-tw](API-GetArrayLength-zh-tw) · [ja](API-GetArrayLength-ja) · [ko](API-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

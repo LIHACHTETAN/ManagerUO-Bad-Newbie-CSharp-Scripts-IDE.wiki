@@ -1,11 +1,8 @@
 # ArrayContains
 
-[Русский](API-ArrayContains) · [English](API-ArrayContains-en) · [Українська](API-ArrayContains-uk) · [Deutsch](API-ArrayContains-de) · [Français](API-ArrayContains-fr) · [Italiano](API-ArrayContains-it) · [Español](API-ArrayContains-es) · [繁體中文](API-ArrayContains-zh-tw) · [日本語](API-ArrayContains-ja) · [한국어](API-ArrayContains-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ko -->
 
 허용되거나 이미 처리한 값의 배열에 특정 값이 있는지 확인합니다.
@@ -158,3 +155,9 @@ END SUB
 
 - route에는 point가 있고 sameCoordinates는 없습니다. 같은 좌표라도 서로 다른 배열이므로 결과는 1|0입니다.
 - 서버 요청, 아이템 이동, 배열 수정이 없는 로컬 조회입니다. 예제는 현재 가방 대신 고정된 데이터를 사용합니다.
+
+---
+
+[ru](API-ArrayContains) · [en](API-ArrayContains-en) · [uk](API-ArrayContains-uk) · [de](API-ArrayContains-de) · [fr](API-ArrayContains-fr) · [it](API-ArrayContains-it) · [es](API-ArrayContains-es) · [zh-tw](API-ArrayContains-zh-tw) · [ja](API-ArrayContains-ja) · [ko](API-ArrayContains-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

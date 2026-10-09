@@ -1,8 +1,9 @@
 # UO.SetClassMask
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Создаёт или заменяет собственный класс экипировки для classMask в UO.AttackNearest. Вы выбираете имя и graphic/type вещей; встроенные названия профессий не требуются.
 
@@ -12,8 +13,6 @@
 UO.SetClassMask(name:Any, required:Any) -> Integer
 UO.SetClassMask(name:Any, required:Any, forbidden:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -68,7 +67,7 @@ Integer 1 — правило проверено и записано. Ошибо�
 
 ## Примеры
 
-### Пример 1. DTMH: своя кожа без chain
+### DTMH: своя кожа без chain
 
 ```vb
 FUNCTION Gear(ParamArray values())
@@ -92,7 +91,7 @@ END SUB
 
 - DTMH — только ваше имя. Значения в myLeather/forbiddenChain — примеры: замените/дополните реальными graphic вашего сервера. Плоский список означает OR, а не полный комплект.
 
-### Пример 2. Свои названия, свои вещи и порядок атаки
+### Свои названия, свои вещи и порядок атаки
 
 ```vb
 FUNCTION Gear(ParamArray values())
@@ -139,7 +138,7 @@ END SUB
 - Сначала выбирается DTMH; только если подходящих DTMH нет — тяжёлый, затем охотник. DTMH на 10 клетках имеет приоритет над тяжёлым на 2 клетках. Для обратного порядка поменяйте строку classMask. Из двух DTMH выбирается ближайший.
 - Gear — полностью приведённая пользовательская функция BASIC, не отдельная команда UO. Два массива в Gear(leather, staves) образуют две обязательные группы. Добавление типа в leather расширяет альтернативы; не требует надевать две кожаные вещи.
 
-### Пример 3. Полный набор обязательных типов через DIM
+### Полный набор обязательных типов через DIM
 
 ```vb
 SUB Main()
@@ -164,7 +163,7 @@ END SUB
 
 - DIM required[1] создаёт два элемента с индексами 0 и 1. Две вложенные группы требуют torso И weapon; плоский [torsoType,weaponType] означал бы torso ИЛИ weapon.
 
-### Пример 4. Изменить одежду в правиле перед следующей атакой
+### Изменить одежду в правиле перед следующей атакой
 
 ```vb
 SUB Main()
@@ -184,3 +183,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Повторная регистрация заменяет копию правила. Старое имя остаётся тем же, поэтому строку приоритетов переписывать не нужно.
+
+---
+
+[ru](API-UO-SetClassMask) · [en](API-UO-SetClassMask-en) · [uk](API-UO-SetClassMask-uk) · [de](API-UO-SetClassMask-de) · [fr](API-UO-SetClassMask-fr) · [it](API-UO-SetClassMask-it) · [es](API-UO-SetClassMask-es) · [zh-tw](API-UO-SetClassMask-zh-tw) · [ja](API-UO-SetClassMask-ja) · [ko](API-UO-SetClassMask-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

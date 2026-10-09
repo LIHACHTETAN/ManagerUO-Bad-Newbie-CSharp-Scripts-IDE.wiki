@@ -85,11 +85,6 @@ La función está completa y Main la llama. Comprobar límites/ID reduce errores
 #
 # Integer: 1 = TRUE si la casilla elegida está marcada; 0 = FALSE si no, o si ventana/lado
 # inválido. Escribir devuelve el estado, no el éxito del intercambio: desmarcar devuelve 0.
-#
-# Resultado lógico: 1 = TRUE, 0 = FALSE. Tras VAR result = comando(...), use IF result = TRUE
-# THEN o IF result = 1 THEN; para el resultado negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE sin comillas. Llame una vez y guarde el resultado: otra llamada puede repetir
-# la acción o leer un estado cambiado.
 
 SUB Main()
     # TradeCheck(0) y TradeCheck(0,1) leen su casilla de la primera ventana; TradeCheck(0,2) lee la
@@ -115,11 +110,6 @@ END SUB
 #
 # Integer: 1 = TRUE si la casilla elegida está marcada; 0 = FALSE si no, o si ventana/lado
 # inválido. Escribir devuelve el estado, no el éxito del intercambio: desmarcar devuelve 0.
-#
-# Resultado lógico: 1 = TRUE, 0 = FALSE. Tras VAR result = comando(...), use IF result = TRUE
-# THEN o IF result = 1 THEN; para el resultado negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE sin comillas. Llame una vez y guarde el resultado: otra llamada puede repetir
-# la acción o leer un estado cambiado.
 
 SUB Main()
     # TradeCheck(0,0,FALSE) retira su aceptación. TradeCheck(0,1,FALSE) solo lee la ajena: FALSE no
@@ -144,11 +134,6 @@ END SUB
 #
 # Integer: 1 = TRUE si la casilla elegida está marcada; 0 = FALSE si no, o si ventana/lado
 # inválido. Escribir devuelve el estado, no el éxito del intercambio: desmarcar devuelve 0.
-#
-# Resultado lógico: 1 = TRUE, 0 = FALSE. Tras VAR result = comando(...), use IF result = TRUE
-# THEN o IF result = 1 THEN; para el resultado negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE sin comillas. Llame una vez y guarde el resultado: otra llamada puede repetir
-# la acción o leer un estado cambiado.
 
 SUB Main()
     # La función está completa y Main la llama. Comprobar límites/ID reduce errores pero las
@@ -177,6 +162,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-es)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

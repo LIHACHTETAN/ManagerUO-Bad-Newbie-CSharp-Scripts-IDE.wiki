@@ -1,11 +1,9 @@
 # UO.HTTP_Body
 
-[Русский](API-UO-HTTP_Body) · [English](API-UO-HTTP_Body-en) · [Українська](API-UO-HTTP_Body-uk) · [Deutsch](API-UO-HTTP_Body-de) · [Français](API-UO-HTTP_Body-fr) · [Italiano](API-UO-HTTP_Body-it) · [Español](API-UO-HTTP_Body-es) · [繁體中文](API-UO-HTTP_Body-zh-tw) · [日本語](API-UO-HTTP_Body-ja) · [한국어](API-UO-HTTP_Body-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-en) · [UO.HTTP_Post](API-UO-HTTP_Post-en) · [UO.HTTP_Body](API-UO-HTTP_Body-en) · [UO.HTTP_Header](API-UO-HTTP_Header-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Reads this script's last HTTP response text, for example to parse downloaded JSON settings or compare a service response. Reading does not contact the network.
 
@@ -136,3 +134,9 @@ END SUB
 
 - After GET into MemoryStream, the text buffer is empty. Three downloaded bytes produce the string 3:; the bytes remain in data until Using ends.
 - The example.com URLs are illustrative and do not provide this service. Replace them with your endpoints; running an example performs real HTTP requests. No game actions are performed.
+
+---
+
+[ru](API-UO-HTTP_Body) · [en](API-UO-HTTP_Body-en) · [uk](API-UO-HTTP_Body-uk) · [de](API-UO-HTTP_Body-de) · [fr](API-UO-HTTP_Body-fr) · [it](API-UO-HTTP_Body-it) · [es](API-UO-HTTP_Body-es) · [zh-tw](API-UO-HTTP_Body-zh-tw) · [ja](API-UO-HTTP_Body-ja) · [ko](API-UO-HTTP_Body-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

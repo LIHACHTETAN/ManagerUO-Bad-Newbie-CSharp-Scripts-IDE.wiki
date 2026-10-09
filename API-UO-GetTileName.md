@@ -1,10 +1,9 @@
 # UO.GetTileName
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает название graphic из записи tiledata.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetTileName(group:Any, tileId:Any) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,44 @@ String — название из игровых файлов tiledata. Пуст�
 - Эта команда читает справочную запись graphic; координаты мира не нужны. group=0 и group=1 выбирают разные таблицы даже при одинаковом tileId.
 - Свойство читается из данных graphic, а не из текущего состояния конкретного предмета.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetTileName
+
+Читает название graphic из записи tiledata. В этой стадии вызываются `GetTileDataName`. Эта команда читает справочную запись graphic; координаты мира не нужны. group=0 и group=1 выбирают разные таблицы даже при одинаковом tileId. Свойство читается из данных graphic, а не из текущего состояния конкретного предмета.
+
+```csharp
+public string GetTileName(InjectionValue group, InjectionValue tileId)
+            => bridge.GetTileDataName(NumberConversions.ToInt(group), NumberConversions.ToInt(tileId));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetTileName`.
+
+#### 2. GetTileDataName
+
+Метод `GetTileDataName` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string GetTileDataName(int group, int tileId) => Invoke(() =>
+        {
+            if (group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandData.Length)
+                return Client.UO.FileManager.TileData.LandData[tileId].Name ?? string.Empty;
+            if (group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticData.Length)
+                return Client.UO.FileManager.TileData.StaticData[tileId].Name ?? string.Empty;
+            return string.Empty;
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetTileDataName`.
+
+Итог внешней команды: String — название из игровых файлов tiledata. Пустая строка означает пустое имя или недопустимый tileId. Название берётся из ресурсов игры и не переводится автоматически на язык интерфейса IDE. Это не имя конкретного предмета от сервера.
+
+
 ## Примеры
 
-### Пример 1. Прочитать свойство известного static graphic
+### Прочитать свойство известного static graphic
 
 ```vb
 # Прочитать свойство известного static graphic
@@ -47,6 +79,7 @@ SUB Main()
     # group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
     # value содержит результат, описанный в разделе «Возвращает»; его смысл не совпадает с serial.
 
+    # group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
     VAR value = UO.GetTileName(1, 0x0CCA)
     IF value <> '' THEN
         UO.Print(value)
@@ -61,7 +94,7 @@ END SUB
 - group=1 выбирает static tiledata; tileId=0x0CCA — graphic дерева.
 - value содержит результат, описанный в разделе «Возвращает»; его смысл не совпадает с serial.
 
-### Пример 2. Прочитать свойство graphic найденного предмета
+### Прочитать свойство graphic найденного предмета
 
 ```vb
 # Прочитать свойство graphic найденного предмета
@@ -76,6 +109,7 @@ SUB Main()
     # FindType возвращает serial. GetType превращает его в числовой graphic.
     # group=1 используется для предметов; в tileId передаётся graphic, не item.
 
+    # FindType возвращает serial. GetType превращает его в числовой graphic.
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR graphic = UO.GetType(item)
@@ -90,7 +124,7 @@ END SUB
 - FindType возвращает serial. GetType превращает его в числовой graphic.
 - group=1 используется для предметов; в tileId передаётся graphic, не item.
 
-### Пример 3. Прочитать свойство земли под персонажем
+### Прочитать свойство земли под персонажем
 
 ```vb
 # Прочитать свойство земли под персонажем
@@ -106,6 +140,7 @@ SUB Main()
     # land[0] содержит graphic земли. group=0 выбирает land tiledata. Для GetTileLayer/GetTileHeight
     # земля даёт 0.
 
+    # Первые два аргумента GetLandscapeTile — текущие мировые X/Y; третий — текущая карта.
     VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
     IF GetArrayLength(land) >= 3 THEN
         VAR graphic = land[0]
@@ -119,3 +154,9 @@ END SUB
 
 - Первые два аргумента GetLandscapeTile — текущие мировые X/Y; третий — текущая карта.
 - land[0] содержит graphic земли. group=0 выбирает land tiledata. Для GetTileLayer/GetTileHeight земля даёт 0.
+
+---
+
+[ru](API-UO-GetTileName) · [en](API-UO-GetTileName-en) · [uk](API-UO-GetTileName-uk) · [de](API-UO-GetTileName-de) · [fr](API-UO-GetTileName-fr) · [it](API-UO-GetTileName-it) · [es](API-UO-GetTileName-es) · [zh-tw](API-UO-GetTileName-zh-tw) · [ja](API-UO-GetTileName-ja) · [ko](API-UO-GetTileName-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

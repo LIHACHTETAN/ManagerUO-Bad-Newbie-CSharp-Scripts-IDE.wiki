@@ -1,11 +1,8 @@
 # UO.CallSub
 
-[Русский](API-UO-CallSub) · [English](API-UO-CallSub-en) · [Українська](API-UO-CallSub-uk) · [Deutsch](API-UO-CallSub-de) · [Français](API-UO-CallSub-fr) · [Italiano](API-UO-CallSub-it) · [Español](API-UO-CallSub-es) · [繁體中文](API-UO-CallSub-zh-tw) · [日本語](API-UO-CallSub-ja) · [한국어](API-UO-CallSub-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: de -->
 
 Fordert eine separate Aufgabe für eine im Manager bekannte Prozedur an, etwa einen unabhängigen Beobachter. Der Start ist asynchron, anders als ein normaler Basic-Aufruf mit Rückgabe.
@@ -203,3 +200,9 @@ End Sub
 
 - WeightWatch und ManaWatch laufen unabhängig, ohne gemeinsame lokale Variablen. Die Ausgabereihenfolge ist nicht garantiert.
 - Jedes Beispiel separat speichern, in IDE/Manager laden und Main starten, damit die Prozeduren registriert sind. WeightWatch/ManaWatch sind vollständig definiert: drei Gewichts-/Manamessungen, Wait(1000) = 1000 ms, Ausgabe nur in der Welt. Endliche Beobachtung; Pausen verlängern die Dauer. Für zwei Aufgaben parallele Prozeduren erlauben.
+
+---
+
+[ru](API-UO-CallSub) · [en](API-UO-CallSub-en) · [uk](API-UO-CallSub-uk) · [de](API-UO-CallSub-de) · [fr](API-UO-CallSub-fr) · [it](API-UO-CallSub-it) · [es](API-UO-CallSub-es) · [zh-tw](API-UO-CallSub-zh-tw) · [ja](API-UO-CallSub-ja) · [ko](API-UO-CallSub-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

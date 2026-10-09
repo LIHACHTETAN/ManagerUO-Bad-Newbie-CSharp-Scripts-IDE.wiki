@@ -138,6 +138,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeOpponent-en) · [ru](API-UO-TradeOpponent) · [uk](API-UO-TradeOpponent-uk) · [fr](API-UO-TradeOpponent-fr) · [de](API-UO-TradeOpponent-de) · [it](API-UO-TradeOpponent-it) · [es](API-UO-TradeOpponent-es) · [zh-tw](API-UO-TradeOpponent-zh-tw) · [ja](API-UO-TradeOpponent-ja) · [ko](API-UO-TradeOpponent-ko)
+[ru](API-UO-TradeOpponent) · [en](API-UO-TradeOpponent-en) · [uk](API-UO-TradeOpponent-uk) · [de](API-UO-TradeOpponent-de) · [fr](API-UO-TradeOpponent-fr) · [it](API-UO-TradeOpponent-it) · [es](API-UO-TradeOpponent-es) · [zh-tw](API-UO-TradeOpponent-zh-tw) · [ja](API-UO-TradeOpponent-ja) · [ko](API-UO-TradeOpponent-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

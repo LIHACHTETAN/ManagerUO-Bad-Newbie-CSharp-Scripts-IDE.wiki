@@ -1,10 +1,9 @@
 # UO.FontColor
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Устанавливает hue последующих локальных UO.UOAMessage данного скрипта. Не меняет цвет речи персонажа, обычного UO.Print, InfoFindList или тему IDE.
 
@@ -13,8 +12,6 @@
 ```text
 UO.FontColor(color:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -62,7 +59,7 @@ FontColor сохраняет числовое значение в state.FontColo
 
 ## Примеры
 
-### Пример 1. Выделить предупреждение о запасах
+### Выделить предупреждение о запасах
 
 ```vb
 SUB Main()
@@ -81,7 +78,7 @@ END SUB
 
 - 0x0021 — индекс hue; итоговый оттенок зависит от файлов hues клиента. Сообщение видно локально; его не произносит персонаж.
 
-### Пример 2. Общая процедура цветного уведомления
+### Общая процедура цветного уведомления
 
 ```vb
 SUB Main()
@@ -100,7 +97,7 @@ END SUB
 
 - Полная Notice принимает текст и hue. Последний установленный hue остаётся для следующего UOAMessage этого runtime. Встроенного FontColor() для чтения здесь нет.
 
-### Пример 3. Вернуться к известному базовому цвету
+### Вернуться к известному базовому цвету
 
 ```vb
 SUB Main()
@@ -120,3 +117,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - 0x03B2 — начальное значение FontColor нового runtime. Finally возвращает именно выбранную базу при обычном завершении/обрабатываемой ошибке; оно не восстанавливает неизвестное прежнее значение.
+
+---
+
+[ru](API-UO-FontColor) · [en](API-UO-FontColor-en) · [uk](API-UO-FontColor-uk) · [de](API-UO-FontColor-de) · [fr](API-UO-FontColor-fr) · [it](API-UO-FontColor-it) · [es](API-UO-FontColor-es) · [zh-tw](API-UO-FontColor-zh-tw) · [ja](API-UO-FontColor-ja) · [ko](API-UO-FontColor-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

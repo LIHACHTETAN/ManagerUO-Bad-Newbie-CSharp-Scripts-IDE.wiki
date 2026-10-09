@@ -1,80 +1,126 @@
 # UO.ClearContextMenu
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Удаляет текущую локальную модель контекстного меню.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ClearContextMenu() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Вызывает Dispose у ServerMenus.Context, если модель есть; новое серверное меню может появиться после следующего запроса. Это не CloseMenu.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Удаляет текущую локальную модель контекстного меню. В этой стадии вызываются `ClearContextMenu`. Вызывает Dispose у ServerMenus.Context, если модель есть; новое серверное меню может появиться после следующего запроса. Это не CloseMenu.
+
+```csharp
+case "clearcontextmenu": bridge.ClearContextMenu(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ClearContextMenu
+
+Метод `ClearContextMenu` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.Dispose());
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearContextMenu`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Очистить состояние
 
 ```vb
+# Очистить состояние
+#
+# Удаляет текущую локальную модель контекстного меню.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Удаляет текущую локальную модель контекстного меню.
+
+    # Удаляет текущую локальную модель контекстного меню.
     UO.ClearContextMenu()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаляет текущую локальную модель контекстного меню.
+
+### Очистить после настройки
 
 ```vb
+# Очистить после настройки
+#
+# Удаляет текущую локальную модель контекстного меню.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Снять локальное контекстное меню после чтения снимка.
+
+    # Снять локальное контекстное меню после чтения снимка.
+    VAR entries = UO.GetContextMenu()
     UO.ClearContextMenu()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Снять локальное контекстное меню после чтения снимка.
+
+### Повторная очистка
 
 ```vb
+# Повторная очистка
+#
+# Удаляет текущую локальную модель контекстного меню.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+    UO.ClearContextMenu()
     UO.ClearContextMenu()
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.ClearContextMenu()
-END SUB
+- Очистка пустого набора допустима и не создаёт новую настройку.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ClearContextMenu) · [en](API-UO-ClearContextMenu-en) · [uk](API-UO-ClearContextMenu-uk) · [de](API-UO-ClearContextMenu-de) · [fr](API-UO-ClearContextMenu-fr) · [it](API-UO-ClearContextMenu-it) · [es](API-UO-ClearContextMenu-es) · [zh-tw](API-UO-ClearContextMenu-zh-tw) · [ja](API-UO-ClearContextMenu-ja) · [ko](API-UO-ClearContextMenu-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.ClearContextMenu(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

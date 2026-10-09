@@ -1,80 +1,139 @@
 # UO.Rename
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mobiles](UO-Topic-mobiles)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Посылает запрос переименования персонажа mobile в newName. Сервер решает, разрешено ли переименование. Команда ничего не возвращает.
+Запрашивает изменение имени персонажа/питомца.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Rename(mobile:Any, newName:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `mobile` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `newName` | Text/String value (String); pass literal text as a quoted BASIC string. |
+- `mobile` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `MobID` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `newName` — Текст через ToString; сохраняется как передан.
+- `NewName` — Текст через ToString; сохраняется как передан.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- Порядок — serial, затем новое имя. Bridge.RenameMobile вызывает GameActions.Rename(serial, name). API не проверяет CanChangeName и не меняет локальное Name сам.
+- Сервер проверяет право переименования. Для питомца сначала проверьте MobileCanBeRenamed; запрос не гарантирует принятия имени.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Запрашивает изменение имени персонажа/питомца.
+
+Порядок — serial, затем новое имя. Bridge.RenameMobile вызывает GameActions.Rename(serial, name). API не проверяет CanChangeName и не меняет локальное Name сам.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. RenameMobile
+
+Порядок — serial, затем новое имя. Bridge.RenameMobile вызывает GameActions.Rename(serial, name). API не проверяет CanChangeName и не меняет локальное Name сам.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `RenameMobile`.
+
+Сервер проверяет право переименования. Для питомца сначала проверьте MobileCanBeRenamed; запрос не гарантирует принятия имени.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.Rename(self, 2)
-END SUB
+# Прямой вызов
+#
+# Запрашивает изменение имени персонажа/питомца.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает изменение имени персонажа/питомца.
+
+    # Запрашивает изменение имени персонажа/питомца.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.MobileCanBeRenamed(id) Then
+        UO.Rename(id, "Companion")
+    End If
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает изменение имени персонажа/питомца.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = self # mobile
-        VAR arg2 = 2 # newName
-        UO.Rename(arg1, arg2)
-    END IF
-END SUB
+# Явный вариант
+#
+# Запрашивает изменение имени персонажа/питомца.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Порядок — serial, затем новое имя. Bridge.RenameMobile вызывает GameActions.Rename(serial,
+    # name). API не проверяет CanChangeName и не меняет локальное Name сам.
+
+    # Порядок — serial, затем новое имя. Bridge.RenameMobile вызывает GameActions.Rename(serial, name). API не проверяет CanChangeName и не меняет локальное Name сам.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.Exists(id) And UO.MobileCanBeRenamed(id) Then
+        UO.Rename(id, "Guardian")
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Порядок — serial, затем новое имя. Bridge.RenameMobile вызывает GameActions.Rename(serial, name). API не проверяет CanChangeName и не меняет локальное Name сам.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB RunAction()
-    VAR arg1 = self # mobile
-    VAR arg2 = 2 # newName
-    UO.Rename(arg1, arg2)
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает изменение имени персонажа/питомца.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
+Sub Main()
+    # Сервер проверяет право переименования. Для питомца сначала проверьте MobileCanBeRenamed;
+    # запрос не гарантирует принятия имени.
+
+    # Сервер проверяет право переименования. Для питомца сначала проверьте MobileCanBeRenamed; запрос не гарантирует принятия имени.
+    RenamePet(UO.GetSerial("lasttarget"), "Companion")
+End Sub
+
+Sub RenamePet(id, name)
+    # Проверка локального признака допускает отправку запроса
+    If UO.MobileCanBeRenamed(id) And Len(name) > 0 Then
+        UO.Rename(id, name)
+    End If
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Сервер проверяет право переименования. Для питомца сначала проверьте MobileCanBeRenamed; запрос не гарантирует принятия имени.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1)); break;
-```
+[ru](API-UO-Rename) · [en](API-UO-Rename-en) · [uk](API-UO-Rename-uk) · [de](API-UO-Rename-de) · [fr](API-UO-Rename-fr) · [it](API-UO-Rename-it) · [es](API-UO-Rename-es) · [zh-tw](API-UO-Rename-zh-tw) · [ja](API-UO-Rename-ja) · [ko](API-UO-Rename-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

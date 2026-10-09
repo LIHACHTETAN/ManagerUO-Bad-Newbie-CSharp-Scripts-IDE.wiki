@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-fr) · [UO.Launch](API-UO-Launch-fr) · [UO.CallSub](API-UO-CallSub-fr) · [UO.FunRunning](API-UO-FunRunning-fr) · [UO.SubExists](API-UO-SubExists-fr)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: fr -->
 
 Exécute une commande sous forme de texte de console, utile pour composer son nom ou ses arguments. Un appel direct UO.UseSkill("Hiding") est généralement plus lisible. Exec n’évalue pas du code Basic arbitraire.
 
@@ -42,13 +40,13 @@ Les antislashs Windows/UNC sont conservés. Doubler un antislash final juste ava
 
 Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; fonction `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 La recherche privilégie un gestionnaire UO correspondant, puis une Sub/Function locale du runtime avec le bon nombre d’arguments. L’appel local est synchrone. La forme spéciale exec NomProcedure demande au gestionnaire une tâche séparée sans arguments ; un nom inconnu dans cette forme ne lance rien. Le nom n’est pas un chemin de fichier.
 
 Unit : aucune valeur. Le résultat de la commande ou Function locale est ignoré ; utiliser un appel direct pour le récupérer. Le retour ne confirme pas une action du serveur.
 
-Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; fonction `Exec / CallNativeSubrutine`.
+Source du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; fonction `Exec`.
 
 Étapes de l’implémentation du client, et non commandes Basic supplémentaires. Les procédures auxiliaires sont définies intégralement.
 
@@ -167,3 +165,9 @@ END SUB
 **Explication des paramètres et du déroulement:**
 
 - Remplacer par un fichier Basic existant contenant Main. startscript charge le fichier et demande Main. Les guillemets internes appartiennent à la commande console. Vérifier les erreurs dans l’IDE : Exec ne confirme pas le démarrage.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

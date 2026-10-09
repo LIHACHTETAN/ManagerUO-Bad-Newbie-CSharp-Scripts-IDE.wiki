@@ -1,10 +1,9 @@
 # UO.GetMultis
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Multis & Houses](UO-Topic-multis-houses)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Список загруженных объектов, распознанных клиентом как дома/multi.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetMultis() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,49 @@ Array<Integer> — serial предметов мира, для которых IsH
 - Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
 - Данные читаются из загруженных предметов мира. Для компонент одного дома используйте GetMultiAllParts(serial).
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Список загруженных объектов, распознанных клиентом как дома/multi. В этой стадии вызываются `GetWorldItems`, `IsHouse`. Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера. Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial). Данные читаются из загруженных предметов мира. Для компонент одного дома используйте GetMultiAllParts(serial).
+
+```csharp
+case "getmultis":
+                    return new InjectionValue(bridge.GetWorldItems().Where(id => bridge.IsHouse(id) != 0).Select(id => new InjectionValue(id)).ToArray());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetWorldItems
+
+Метод `GetWorldItems` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int[] GetWorldItems() => Invoke(() => _world.Items.Values
+            .Where(item => !item.IsDestroyed && item.OnGround)
+            .Select(item => (int)item.Serial).ToArray());
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetWorldItems`.
+
+#### 3. IsHouse
+
+Метод `IsHouse` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int IsHouse(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Item)?.IsMulti == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsHouse`.
+
+Итог внешней команды: Array<Integer> — serial предметов мира, для которых IsHouse возвращает 1. Пустой Array, если таких объектов нет. Это ID домов, не список компонент графики, не координаты и не список всех домов сервера.
+
+
 ## Примеры
 
-### Пример 1. Получить размер списка
+### Получить размер списка
 
 ```vb
 # Получить размер списка
@@ -47,6 +84,7 @@ SUB Main()
     # Параметров нет; выбираются загруженные предметы домов/multi.
     # Длина — число записей/ID. Это не сумма Amount в стопках. Пустой список даёт 0.
 
+    # Параметров нет; выбираются загруженные предметы домов/multi.
     VAR items = UO.GetMultis()
     UO.Print(STR(GetArrayLength(items)))
 END SUB
@@ -57,7 +95,7 @@ END SUB
 - Параметров нет; выбираются загруженные предметы домов/multi.
 - Длина — число записей/ID. Это не сумма Amount в стопках. Пустой список даёт 0.
 
-### Пример 2. Обойти все найденные ID
+### Обойти все найденные ID
 
 ```vb
 # Обойти все найденные ID
@@ -73,6 +111,7 @@ SUB Main()
     # items[i] — числовой serial. Hex используется только для вывода. Цикл не обращается за
     # последним индексом.
 
+    # Параметров нет; выбираются загруженные предметы домов/multi.
     VAR items = UO.GetMultis()
     VAR i = 0
     WHILE i < GetArrayLength(items)
@@ -87,7 +126,7 @@ END SUB
 - Параметров нет; выбираются загруженные предметы домов/multi.
 - items[i] — числовой serial. Hex используется только для вывода. Цикл не обращается за последним индексом.
 
-### Пример 3. Проверить первую запись перед чтением
+### Проверить первую запись перед чтением
 
 ```vb
 # Проверить первую запись перед чтением
@@ -103,6 +142,7 @@ SUB Main()
     # Проверяются две разные вещи: запись в снимке и существование объекта сейчас. Порядок без явной
     # сортировки не означает близость.
 
+    # Параметров нет; выбираются загруженные предметы домов/multi.
     VAR items = UO.GetMultis()
     IF GetArrayLength(items) > 0 THEN
         VAR first = items[0]
@@ -119,3 +159,9 @@ END SUB
 
 - Параметров нет; выбираются загруженные предметы домов/multi.
 - Проверяются две разные вещи: запись в снимке и существование объекта сейчас. Порядок без явной сортировки не означает близость.
+
+---
+
+[ru](API-UO-GetMultis) · [en](API-UO-GetMultis-en) · [uk](API-UO-GetMultis-uk) · [de](API-UO-GetMultis-de) · [fr](API-UO-GetMultis-fr) · [it](API-UO-GetMultis-it) · [es](API-UO-GetMultis-es) · [zh-tw](API-UO-GetMultis-zh-tw) · [ja](API-UO-GetMultis-ja) · [ko](API-UO-GetMultis-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

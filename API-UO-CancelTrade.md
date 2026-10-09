@@ -91,6 +91,7 @@ SUB Main()
     # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер
     # (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
 
+    # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
     VAR result = UO.CancelTrade(1)
     IF result = TRUE THEN
         UO.Print("Local request processed")
@@ -125,6 +126,7 @@ SUB Main()
     # состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что
     # состав предметов не изменился.
 
+    # ConfirmTrade и запись своего TradeCheck отправляют пакет только при изменении согласия. Чужое согласие задаёт сервер. CancelTrade отправляет отмену один раз. 1/TRUE — локальное состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что состав предметов не изменился.
     VAR tradeNumber = 2
     IF UO.TradeCount() >= tradeNumber THEN
         VAR result = UO.CancelTrade(tradeNumber)
@@ -159,6 +161,7 @@ SUB Main()
     # риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия
     # expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
 
+    # Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
     VAR expectedPartner = UO.GetTradeOpponent(1)
     VAR result = ApplyToPartner(1, expectedPartner)
     UO.Print(CStr(result))
@@ -181,6 +184,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-CancelTrade-en) · [ru](API-UO-CancelTrade) · [uk](API-UO-CancelTrade-uk) · [fr](API-UO-CancelTrade-fr) · [de](API-UO-CancelTrade-de) · [it](API-UO-CancelTrade-it) · [es](API-UO-CancelTrade-es) · [zh-tw](API-UO-CancelTrade-zh-tw) · [ja](API-UO-CancelTrade-ja) · [ko](API-UO-CancelTrade-ko)
+[ru](API-UO-CancelTrade) · [en](API-UO-CancelTrade-en) · [uk](API-UO-CancelTrade-uk) · [de](API-UO-CancelTrade-de) · [fr](API-UO-CancelTrade-fr) · [it](API-UO-CancelTrade-it) · [es](API-UO-CancelTrade-es) · [zh-tw](API-UO-CancelTrade-zh-tw) · [ja](API-UO-CancelTrade-ja) · [ko](API-UO-CancelTrade-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

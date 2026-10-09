@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Читає публічний опис персонажа з серверного вікна Profile для нотаток і пошуку тексту. Це не профіль налаштувань менеджера.
 
@@ -39,13 +37,13 @@ String — текст без заголовка й підпису. Порожн�
 
 Код проєкту: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функція `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 Опис і чернетка зберігаються в сеансі. Закриття графіки не публікує текст, повторне відкриття відновлює Profile. Явне закриття власного Profile надсилає змінений текст один раз; чужий текст не змінюється. Нова відповідь замінює дані, розрив з’єднання очищає їх. GetProfile не редагує.
 
 SessionCharacterPanels повністю перевіряє пакети й зберігає записи на потоці сеансу. Bridge читає їх без графіки. GetProfile надсилає 0xB8 і чекає до 3 секунд із кроком 25 мс. Track змінює окремий маркер. ProfileGump і QuestArrowGump показують ці записи. Стрілки не входять у GetGumpsCount.
 
-Код проєкту: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функція `SessionCharacterPanels`.
+Код проєкту: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функція `Profile`.
 
 String — текст без заголовка й підпису. Порожній текст допустимий; порожньо також після 3 секунд без відповіді. Не Boolean. Кожен виклик надсилає запит, але збережений опис, включно з чернеткою вікна, повертається одразу; свіжість відповіді не гарантується.
 
@@ -140,3 +138,9 @@ END FUNCTION
 **Пояснення параметрів і виконання:**
 
 - Повна HasPublicNote перевіряє існування й підрядок, повертає true/false. "Guild" — приклад; порожній результат не доводить відсутності нотатки.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

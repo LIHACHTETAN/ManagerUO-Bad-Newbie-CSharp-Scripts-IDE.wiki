@@ -1,8 +1,6 @@
 # UO.IsFlying
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: uk -->
@@ -158,3 +156,9 @@ END FUNCTION
 **Пояснення параметрів і виконання:**
 
 - Для свого Gargoyle на сервері з польотом. EnsureFlight(timeoutMs) повертає 1/TRUE, якщо спостерігається політ, інакше 0/FALSE. 2000 — межа очікування в мс, крок 50 мс. Якщо вже летите, запит не надсилається; інакше надсилається лише один. Пауза або затримка планувальника можуть збільшити реальний час.
+
+---
+
+[ru](API-UO-IsFlying) · [en](API-UO-IsFlying-en) · [uk](API-UO-IsFlying-uk) · [de](API-UO-IsFlying-de) · [fr](API-UO-IsFlying-fr) · [it](API-UO-IsFlying-it) · [es](API-UO-IsFlying-es) · [zh-tw](API-UO-IsFlying-zh-tw) · [ja](API-UO-IsFlying-ja) · [ko](API-UO-IsFlying-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

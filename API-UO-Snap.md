@@ -1,108 +1,142 @@
 # UO.Snap
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Сохраняет снимок клиента через TakeScreenshot. Без аргументов выбираются стандартное имя, quality=100 и includeUi=1. quality ограничивается 1–100; includeUi определяет включение интерфейса. Возвращает результат клиентской операции сохранения.
+Сохраняет снимок графического окна клиента.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Snap() -> Integer
+UO.Snap(file:Any, quality:Any, includeUI:Any) -> Integer
 UO.Snap(name:String) -> Integer
 UO.Snap(name:String, quality:Integer) -> Integer
-UO.Snap(file:Any, quality:Any, includeUI:Any) -> Integer
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `name` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `quality` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `file` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `includeUI` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `name` — Необязательное имя файла. .jpg/.jpeg выбирает JPEG, прочее/отсутствие — PNG. Каталоги из имени удаляются; используется только базовое имя.
+- `file` — Необязательное имя файла. .jpg/.jpeg выбирает JPEG, прочее/отсутствие — PNG. Каталоги из имени удаляются; используется только базовое имя.
+- `quality` — Необязательный Integer, по умолчанию 100, ограничивается 1..100. Влияет на JPEG; PNG не использует lossy quality.
+- `includeUI` — Необязательный Boolean, по умолчанию TRUE. FALSE рисует мир/освещение без UI.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer Boolean: 1 — файл снимка сохранён, 0 — ошибка захвата/записи. Без графического окна RequireGameView бросает ошибку до TakeScreenshot.
+
+## Поведение
+
+- TakeScreenshot пишет в ExecutablePath/Data/Client/Screenshots, очищает недопустимые символы имени, выбирает автоматически имя по дате при пустом, добавляет _2/_3 при существующем файле. Произвольный абсолютный путь не используется.
+- С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot логируются и дают 0.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. Snap
+
+Сохраняет снимок графического окна клиента.
+
+TakeScreenshot пишет в ExecutablePath/Data/Client/Screenshots, очищает недопустимые символы имени, выбирает автоматически имя по дате при пустом, добавляет _2/_3 при существующем файле. Произвольный абсолютный путь не используется.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Snap`.
+
+#### 2. Snap
+
+TakeScreenshot пишет в ExecutablePath/Data/Client/Screenshots, очищает недопустимые символы имени, выбирает автоматически имя по дате при пустом, добавляет _2/_3 при существующем файле. Произвольный абсолютный путь не используется.
+
+С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot логируются и дают 0.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Snap`.
+
+#### 3. TakeScreenshot
+
+С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot логируются и дают 0.
+
+Integer Boolean: 1 — файл снимка сохранён, 0 — ошибка захвата/записи. Без графического окна RequireGameView бросает ошибку до TakeScreenshot.
+
+Исходник проекта: `src/ClassicUO.Client/GameController.cs`; функция `TakeScreenshot`.
+
+С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot логируются и дают 0.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.Snap()
-    UO.Print(CStr(result))
-END SUB
+# Прямой вызов
+#
+# Сохраняет снимок графического окна клиента.
+#
+# Integer Boolean: 1 — файл снимка сохранён, 0 — ошибка захвата/записи. Без графического окна
+# RequireGameView бросает ошибку до TakeScreenshot.
+
+Sub Main()
+    # Сохраняет снимок графического окна клиента.
+
+    # Сохраняет снимок графического окна клиента.
+    UO.Print(UO.Snap())
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Сохраняет снимок графического окна клиента.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 'example.txt' # file
-    VAR arg2 = 2 # quality
-    VAR arg3 = 3 # includeUI
-    VAR result = UO.Snap(arg1, arg2, arg3)
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Сохраняет снимок графического окна клиента.
+#
+# Integer Boolean: 1 — файл снимка сохранён, 0 — ошибка захвата/записи. Без графического окна
+# RequireGameView бросает ошибку до TakeScreenshot.
+
+Sub Main()
+    # TakeScreenshot пишет в ExecutablePath/Data/Client/Screenshots, очищает недопустимые символы
+    # имени, выбирает автоматически имя по дате при пустом, добавляет _2/_3 при существующем файле.
+    # Произвольный абсолютный путь не используется.
+
+    # TakeScreenshot пишет в ExecutablePath/Data/Client/Screenshots, очищает недопустимые символы имени, выбирает автоматически имя по дате при пустом, добавляет _2/_3 при существующем файле. Произвольный абсолютный путь не используется.
+    UO.Print(UO.Snap("manual-example.jpg", 85))
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- TakeScreenshot пишет в ExecutablePath/Data/Client/Screenshots, очищает недопустимые символы имени, выбирает автоматически имя по дате при пустом, добавляет _2/_3 при существующем файле. Произвольный абсолютный путь не используется.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.Snap('example')
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Сохраняет снимок графического окна клиента.
+#
+# Integer Boolean: 1 — файл снимка сохранён, 0 — ошибка захвата/записи. Без графического окна
+# RequireGameView бросает ошибку до TakeScreenshot.
+
+Sub Main()
+    # С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт
+    # FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot
+    # логируются и дают 0.
+
+    # С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot логируются и дают 0.
+    UO.Print(UO.Snap("manual-world.png", 100, False))
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR result = UO.Snap('example', 2)
-    UO.Print(CStr(result))
-END SUB
-```
+- С UI читает backbuffer; без UI создаёт RenderTarget2D и рендерит мир. JPEG временно задаёт FNA_GRAPHICS_JPEG_SAVE_QUALITY с восстановлением; PNG SaveAsPng. Ошибки внутри TakeScreenshot логируются и дают 0.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    VAR result = UO.Snap()
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
-```
+[ru](API-UO-Snap) · [en](API-UO-Snap-en) · [uk](API-UO-Snap-uk) · [de](API-UO-Snap-de) · [fr](API-UO-Snap-fr) · [it](API-UO-Snap-it) · [es](API-UO-Snap-es) · [zh-tw](API-UO-Snap-zh-tw) · [ja](API-UO-Snap-ja) · [ko](API-UO-Snap-ko)
 
-### Пример 6
-
-```vb
-FUNCTION ReadResult()
-    VAR result = UO.Snap()
-    RETURN result
-END FUNCTION
-
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_13`
-- `InjectionScript.Runtime.InjectionApiUO.Snap`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

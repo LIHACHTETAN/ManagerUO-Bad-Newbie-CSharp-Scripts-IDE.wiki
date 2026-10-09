@@ -1,92 +1,136 @@
 # UO.Set
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-В этой реализации изменяет только три именованные настройки: finddistance (расстояние поиска), grabdelay (задержка переноса в мс), equipfordress (режим экипировки при Dress). Имена сравниваются без учёта регистра. Числовая и строковая перегрузки используют один путь; строка поддерживает 0x/0X, неверное число превращается в 0. Неизвестное имя не меняет настройки и не вызывает ошибку. Это не универсальный setter всех 310 runtime-значений.
+Меняет одну из трёх legacy-настроек.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.Set(name:String, valueStr:String) -> Unit
 UO.Set(name:String, value:Integer) -> Unit
+UO.Set(name:String, valueStr:String) -> Unit
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `name` | finddistance, grabdelay или equipfordress. Другие имена этой командой не обрабатываются. |
-| `valueStr` | Строковое число: десятичное или 0x/0X. Неверная строка превращается в 0. |
-| `value` | Числовое значение соответствующей настройки. |
+- `name` — Строка без учёта регистра: "finddistance", "grabdelay" либо "equipfordress". Неизвестное имя молча игнорируется.
+- `value` — Integer либо decimal/0x-текст. Для строковой формы TryStr2Int; неверный текст превращается в 0, не ошибку.
+- `valueStr` — Integer либо decimal/0x-текст. Для строковой формы TryStr2Int; неверный текст превращается в 0, не ошибку.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- finddistance вызывает bridge.SetFindDistance, grabdelay — bridge.SetGrabDelay, equipfordress присваивает state.UseEquipForDress. Это три отдельных настройки; универсального setter произвольных свойств нет.
+- Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. Set
+
+Меняет одну из трёх legacy-настроек.
+
+finddistance вызывает bridge.SetFindDistance, grabdelay — bridge.SetGrabDelay, equipfordress присваивает state.UseEquipForDress. Это три отдельных настройки; универсального setter произвольных свойств нет.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Set`.
+
+#### 2. SetFindDistance
+
+finddistance вызывает bridge.SetFindDistance, grabdelay — bridge.SetGrabDelay, equipfordress присваивает state.UseEquipForDress. Это три отдельных настройки; универсального setter произвольных свойств нет.
+
+Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetFindDistance`.
+
+#### 3. SetGrabDelay
+
+Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetGrabDelay`.
+
+Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.Set('grabdelay', 250)
-END SUB
+# Прямой вызов
+#
+# Меняет одну из трёх legacy-настроек.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Меняет одну из трёх legacy-настроек.
+
+    # Меняет одну из трёх legacy-настроек.
+    UO.Set("finddistance", 10)
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Меняет одну из трёх legacy-настроек.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.Set('grabdelay', '0XFA')
-END SUB
+# Явный вариант
+#
+# Меняет одну из трёх legacy-настроек.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # finddistance вызывает bridge.SetFindDistance, grabdelay — bridge.SetGrabDelay, equipfordress
+    # присваивает state.UseEquipForDress. Это три отдельных настройки; универсального setter
+    # произвольных свойств нет.
+
+    # finddistance вызывает bridge.SetFindDistance, grabdelay — bridge.SetGrabDelay, equipfordress присваивает state.UseEquipForDress. Это три отдельных настройки; универсального setter произвольных свойств нет.
+    UO.Set("grabdelay", "250")
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- finddistance вызывает bridge.SetFindDistance, grabdelay — bridge.SetGrabDelay, equipfordress присваивает state.UseEquipForDress. Это три отдельных настройки; универсального setter произвольных свойств нет.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.Set('finddistance', 10)
-END SUB
+# Полная вспомогательная функция
+#
+# Меняет одну из трёх legacy-настроек.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может
+    # записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
+
+    # Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
+    UO.Set("equipfordress", 1)
+    UO.Print(UO.FindDistance())
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'example' # name
-        VAR arg2 = 'example' # valueStr
-        UO.Set(arg1, arg2)
-    END IF
-END SUB
-```
+- Строковое значение сначала преобразуется TryStr2Int с fallback=0. Поэтому опечатка может записать 0 в распознанную настройку. Сам Set не ищет предметы и не переодевает.
 
-### Пример 5
+---
 
-```vb
-SUB RunAction()
-    VAR arg1 = 'example' # name
-    VAR arg2 = 'example' # valueStr
-    UO.Set(arg1, arg2)
-END SUB
+[ru](API-UO-Set) · [en](API-UO-Set-en) · [uk](API-UO-Set-uk) · [de](API-UO-Set-de) · [fr](API-UO-Set-fr) · [it](API-UO-Set-it) · [es](API-UO-Set-es) · [zh-tw](API-UO-Set-zh-tw) · [ja](API-UO-Set-ja) · [ko](API-UO-Set-ko)
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.Set`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

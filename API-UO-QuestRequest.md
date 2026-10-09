@@ -1,80 +1,127 @@
 # UO.QuestRequest
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Quests & Virtues](UO-Topic-quests-virtues)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Запрашивает серверное меню заданий.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.QuestRequest() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- QuestRequest передаёт GameActions.RequestQuestMenu(_world) на игровой поток. Команда не читает и не создаёт задания.
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает серверное меню заданий.
+
+QuestRequest передаёт GameActions.RequestQuestMenu(_world) на игровой поток. Команда не читает и не создаёт задания.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. QuestRequest
+
+QuestRequest передаёт GameActions.RequestQuestMenu(_world) на игровой поток. Команда не читает и не создаёт задания.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `QuestRequest`.
+
+В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Запрашивает серверное меню заданий.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает серверное меню заданий.
+
+    # Запрашивает серверное меню заданий.
     UO.QuestRequest()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает серверное меню заданий.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.QuestRequest()
-END SUB
+# Явный вариант
+#
+# Запрашивает серверное меню заданий.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # QuestRequest передаёт GameActions.RequestQuestMenu(_world) на игровой поток. Команда не читает
+    # и не создаёт задания.
+
+    # QuestRequest передаёт GameActions.RequestQuestMenu(_world) на игровой поток. Команда не читает и не создаёт задания.
+    If UO.IsOnline() Then
+        UO.QuestRequest()
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- QuestRequest передаёт GameActions.RequestQuestMenu(_world) на игровой поток. Команда не читает и не создаёт задания.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
+# Полная вспомогательная функция
+#
+# Запрашивает серверное меню заданий.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса
+    # сервером.
+
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
     UO.QuestRequest()
-END SUB
+    UO.Wait(500)
+    UO.Print(UO.GetGumpsCount())
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.QuestRequest()
-END SUB
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-QuestRequest) · [en](API-UO-QuestRequest-en) · [uk](API-UO-QuestRequest-uk) · [de](API-UO-QuestRequest-de) · [fr](API-UO-QuestRequest-fr) · [it](API-UO-QuestRequest-it) · [es](API-UO-QuestRequest-es) · [zh-tw](API-UO-QuestRequest-zh-tw) · [ja](API-UO-QuestRequest-ja) · [ko](API-UO-QuestRequest-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.QuestRequest(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

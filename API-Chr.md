@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC) · [Chr](API-Chr) · [len](API-len) · [StrComp](API-StrComp)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Создаёт Unicode-символ или управляющий символ для составления текста.
 
@@ -34,13 +30,13 @@ String из одной или двух единиц UTF-16. Chr(0) содерж�
 
 BasicChr ограничивает Integer-код и вызывает ConvertFromUtf32. Суррогатные коды отклоняются; для допустимого кода выше 0xFFFF создаётся пара суррогатов.
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr ограничивает Integer-код и вызывает ConvertFromUtf32. Суррогатные коды отклоняются; для допустимого кода выше 0xFFFF создаётся пара суррогатов.
 
 String из одной или двух единиц UTF-16. Chr(0) содержит NUL, а не пустую строку. Chr(0x1F600) занимает две единицы; ASC этого результата не восстанавливает полный исходный код.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicChr / Char.ConvertFromUtf32`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicChr`.
 
 Передавайте Integer: эта типизированная форма напрямую не принимает Decimal. Табуляция и перенос строки — символы текста, а не нажатия клавиш. Их отображение зависит от окна, куда позже будет передан текст.
 
@@ -63,6 +59,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # Chr(9) вставляет одну табуляцию между ore и 50. Main возвращает ore<TAB>50 для дальнейшего сохранения или сообщения.
     Dim resource = "ore"
     Dim amount = 50
     Return resource & Chr(9) & CStr(amount)
@@ -90,6 +87,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # Chr(13) и Chr(10) создают CRLF между First и Second. Пример только составляет текст, не отправляет его.
     Dim summary = "First" & Chr(13) & Chr(10) & "Second"
     Return summary
 END SUB
@@ -116,6 +114,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # SafeCharacter перехватывает ошибку суррогатного кода и возвращает пустой текст. Для 0x1F600 ошибка не возникает: Len даёт 2 единицы UTF-16, хотя это один Unicode-символ.
     Dim symbol = SafeCharacter(0x1F600)
     Return Len(symbol)
 END SUB
@@ -133,3 +132,9 @@ End Function
 
 - SafeCharacter перехватывает ошибку суррогатного кода и возвращает пустой текст. Для 0x1F600 ошибка не возникает: Len даёт 2 единицы UTF-16, хотя это один Unicode-символ.
 - Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -124,6 +124,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-While-en) · [ru](API-Basic-While) · [uk](API-Basic-While-uk) · [fr](API-Basic-While-fr) · [de](API-Basic-While-de) · [it](API-Basic-While-it) · [es](API-Basic-While-es) · [zh-tw](API-Basic-While-zh-tw) · [ja](API-Basic-While-ja) · [ko](API-Basic-While-ko)
+[ru](API-Basic-While) · [en](API-Basic-While-en) · [uk](API-Basic-While-uk) · [de](API-Basic-While-de) · [fr](API-Basic-While-fr) · [it](API-Basic-While-it) · [es](API-Basic-While-es) · [zh-tw](API-Basic-While-zh-tw) · [ja](API-Basic-While-ja) · [ko](API-Basic-While-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

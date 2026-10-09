@@ -142,6 +142,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operato
 
 ---
 
-[en](API-Basic-Callbacks-en) · [ru](API-Basic-Callbacks) · [uk](API-Basic-Callbacks-uk) · [fr](API-Basic-Callbacks-fr) · [de](API-Basic-Callbacks-de) · [it](API-Basic-Callbacks-it) · [es](API-Basic-Callbacks-es) · [zh-tw](API-Basic-Callbacks-zh-tw) · [ja](API-Basic-Callbacks-ja) · [ko](API-Basic-Callbacks-ko)
+[ru](API-Basic-Callbacks) · [en](API-Basic-Callbacks-en) · [uk](API-Basic-Callbacks-uk) · [de](API-Basic-Callbacks-de) · [fr](API-Basic-Callbacks-fr) · [it](API-Basic-Callbacks-it) · [es](API-Basic-Callbacks-es) · [zh-tw](API-Basic-Callbacks-zh-tw) · [ja](API-Basic-Callbacks-ja) · [ko](API-Basic-Callbacks-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,8 @@
 # UO.SubExists
 
-[Русский](API-UO-SubExists) · [English](API-UO-SubExists-en) · [Українська](API-UO-SubExists-uk) · [Deutsch](API-UO-SubExists-de) · [Français](API-UO-SubExists-fr) · [Italiano](API-UO-SubExists-it) · [Español](API-UO-SubExists-es) · [繁體中文](API-UO-SubExists-zh-tw) · [日本語](API-UO-SubExists-ja) · [한국어](API-UO-SubExists-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: fr -->
 
 Cherche une définition dans le catalogue du gestionnaire avant de lancer un module facultatif. Sa présence ne prouve ni son exécution ni la possibilité de la lancer sans arguments.
@@ -203,3 +200,9 @@ End Sub
 
 - HaveMonitors utilise AndAlso. Si l’un des noms manque, Main ne lance rien. Ce n’est pas une garantie de lancement simultané réussi.
 - Enregistrer chaque exemple séparément, le charger dans IDE/gestionnaire et lancer Main pour enregistrer les procédures. WeightWatch/ManaWatch sont entièrement définies : trois mesures de poids/mana, Wait(1000) = 1000 ms, affichage uniquement en jeu. Observation finie ; les pauses prolongent la durée. Autoriser les procédures simultanées pour les deux tâches.
+
+---
+
+[ru](API-UO-SubExists) · [en](API-UO-SubExists-en) · [uk](API-UO-SubExists-uk) · [de](API-UO-SubExists-de) · [fr](API-UO-SubExists-fr) · [it](API-UO-SubExists-it) · [es](API-UO-SubExists-es) · [zh-tw](API-UO-SubExists-zh-tw) · [ja](API-UO-SubExists-ja) · [ko](API-UO-SubExists-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -112,6 +112,6 @@ Runtime/SemanticScope.cs: ValidateIndex / SetVar / Coerce
 
 ---
 
-[en](API-Basic-CompoundAssignment-en) · [ru](API-Basic-CompoundAssignment) · [uk](API-Basic-CompoundAssignment-uk) · [fr](API-Basic-CompoundAssignment-fr) · [de](API-Basic-CompoundAssignment-de) · [it](API-Basic-CompoundAssignment-it) · [es](API-Basic-CompoundAssignment-es) · [zh-tw](API-Basic-CompoundAssignment-zh-tw) · [ja](API-Basic-CompoundAssignment-ja) · [ko](API-Basic-CompoundAssignment-ko)
+[ru](API-Basic-CompoundAssignment) · [en](API-Basic-CompoundAssignment-en) · [uk](API-Basic-CompoundAssignment-uk) · [de](API-Basic-CompoundAssignment-de) · [fr](API-Basic-CompoundAssignment-fr) · [it](API-Basic-CompoundAssignment-it) · [es](API-Basic-CompoundAssignment-es) · [zh-tw](API-Basic-CompoundAssignment-zh-tw) · [ja](API-Basic-CompoundAssignment-ja) · [ko](API-Basic-CompoundAssignment-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

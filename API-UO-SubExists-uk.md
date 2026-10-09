@@ -1,11 +1,8 @@
 # UO.SubExists
 
-[Русский](API-UO-SubExists) · [English](API-UO-SubExists-en) · [Українська](API-UO-SubExists-uk) · [Deutsch](API-UO-SubExists-de) · [Français](API-UO-SubExists-fr) · [Italiano](API-UO-SubExists-it) · [Español](API-UO-SubExists-es) · [繁體中文](API-UO-SubExists-zh-tw) · [日本語](API-UO-SubExists-ja) · [한국어](API-UO-SubExists-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: uk -->
 
 Шукає визначення процедури в каталозі менеджера перед запуском необов’язкового модуля. Наявність не означає виконання чи можливість запуску без аргументів.
@@ -200,3 +197,9 @@ End Sub
 
 - HaveMonitors перевіряє імена через AndAlso. Якщо одного немає, Main не запускає жодного. Це не гарантія успішного одночасного виконання.
 - Збережіть кожен приклад окремим файлом, завантажте в IDE/менеджер і запускайте Main для реєстрації процедур. WeightWatch/ManaWatch повністю визначені: три виміри ваги/мани, Wait(1000) — 1000 мс, виведення лише у світі. Спостереження скінченне; пауза подовжує час. Для двох задач дозвольте одночасні процедури.
+
+---
+
+[ru](API-UO-SubExists) · [en](API-UO-SubExists-en) · [uk](API-UO-SubExists-uk) · [de](API-UO-SubExists-de) · [fr](API-UO-SubExists-fr) · [it](API-UO-SubExists-it) · [es](API-UO-SubExists-es) · [zh-tw](API-UO-SubExists-zh-tw) · [ja](API-UO-SubExists-ja) · [ko](API-UO-SubExists-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,8 @@
 # UO.FunRunning
 
-[Русский](API-UO-FunRunning) · [English](API-UO-FunRunning-en) · [Українська](API-UO-FunRunning-uk) · [Deutsch](API-UO-FunRunning-de) · [Français](API-UO-FunRunning-fr) · [Italiano](API-UO-FunRunning-it) · [Español](API-UO-FunRunning-es) · [繁體中文](API-UO-FunRunning-zh-tw) · [日本語](API-UO-FunRunning-ja) · [한국어](API-UO-FunRunning-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: zh-tw -->
 
 檢查所選程序是否仍有有效執行個體，包含暫停中的個體。可避免重複啟動已有的監看工作。
@@ -183,3 +180,9 @@ End Sub
 
 - Terminate 接收原始名稱 WeightWatch，取消該工作，包含暫停狀態；其他工作繼續。Main 必須作為另一個控制工作執行。
 - 每個範例各存成一個檔案，在 IDE/管理員載入後執行 Main，讓其他程序登錄到目錄。WeightWatch/ManaWatch 都有完整定義：量測重量/魔力三次，Wait(1000) 為 1000 毫秒，只在已進入世界時輸出。不是無限監看；暫停會延長時間。雙工作範例須允許並行程序。
+
+---
+
+[ru](API-UO-FunRunning) · [en](API-UO-FunRunning-en) · [uk](API-UO-FunRunning-uk) · [de](API-UO-FunRunning-de) · [fr](API-UO-FunRunning-fr) · [it](API-UO-FunRunning-it) · [es](API-UO-FunRunning-es) · [zh-tw](API-UO-FunRunning-zh-tw) · [ja](API-UO-FunRunning-ja) · [ko](API-UO-FunRunning-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

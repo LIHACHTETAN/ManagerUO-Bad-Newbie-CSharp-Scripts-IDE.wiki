@@ -1,10 +1,9 @@
 # UO.GetMobiles
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Получает массив ID подходящих загруженных персонажей/NPC. Нужен, когда скрипту надо проверить несколько целей, выбрать свою, посчитать окружение или добавить собственное условие перед действием.
 
@@ -21,8 +20,6 @@ UO.GetMobiles(distance:Any, notoriety:Any, body:Any, maxZ:Any, nearest:Any, incl
 UO.GetMobiles(distance:Any, notoriety:Any, body:Any, maxZ:Any, nearest:Any, includeSelf:Any, aliveOnly:Any) -> Any
 UO.GetMobiles(distance:Any, notoriety:Any, body:Any, maxZ:Any, nearest:Any, includeSelf:Any, aliveOnly:Any, visibleOnly:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -82,7 +79,7 @@ Array<Integer> — serial mobiles. Пустой массив означает о
 
 ## Примеры
 
-### Пример 1. Выбрать ближайшего союзника и включить следование
+### Выбрать ближайшего союзника и включить следование
 
 ```vb
 SUB Main()
@@ -108,7 +105,7 @@ END SUB
 
 - nearestFirst=true делает allies[0] ближайшим союзником. Follow включает фоновую ходьбу; останавливается UO.Follow(0). Название/класс союзника не определяются этой командой.
 
-### Пример 2. Посчитать опасные цели и выбрать действие по их числу
+### Посчитать опасные цели и выбрать действие по их числу
 
 ```vb
 SUB Main()
@@ -128,7 +125,7 @@ END SUB
 
 - Здесь nearest=false уместен: важен счётчик. GetArrayLength — число mobiles, не количество предметов в стопке. Alarm печатает уведомление в журнал.
 
-### Пример 3. Список на той же клетке и высоте с включением себя
+### Список на той же клетке и высоте с включением себя
 
 ```vb
 SUB Main()
@@ -151,3 +148,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - distance=0 — одинаковые X/Y, maxZ=0 — одинаковый Z. body ограничен двумя graphic. includeSelf=true разрешает self, но он по-прежнему должен подходить по body и aliveOnly. Пример сообщает о других персонажах на той же клетке.
+
+---
+
+[ru](API-UO-GetMobiles) · [en](API-UO-GetMobiles-en) · [uk](API-UO-GetMobiles-uk) · [de](API-UO-GetMobiles-de) · [fr](API-UO-GetMobiles-fr) · [it](API-UO-GetMobiles-it) · [es](API-UO-GetMobiles-es) · [zh-tw](API-UO-GetMobiles-zh-tw) · [ja](API-UO-GetMobiles-ja) · [ko](API-UO-GetMobiles-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

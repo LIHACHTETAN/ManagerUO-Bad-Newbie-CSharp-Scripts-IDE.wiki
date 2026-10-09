@@ -37,6 +37,7 @@ Integer bei ganzzahligem +, -, * und unärem Minus; Decimal, wenn ein beteiligte
 - Ganzzahliges +, -, * und Negieren laufen bei Überlauf innerhalb von 32 Bit um; der Typ wird nicht automatisch vergrößert. Vor großen Rechnungen einen Operanden in Decimal umwandeln, falls Näherungswerte ausreichen. Gleitkommazahlen unterliegen binären Rundungsfehlern.
 - Normale Zahlenoperatoren lesen Text nicht automatisch als Zahl. String+String verbindet Text, String+Integer schlägt fehl. Beispielsweise CDbl ausdrücklich verwenden. Der infixe MOD-Operator wandelt Ganzzahltext strenger um als die separate Funktion BasicMod.
 - Der Interpreter wertet Operanden in Ausdrucksreihenfolge aus, wählt das Operator-Token und erstellt eine InjectionValue. Geklammerte Ausdrücke werden zuerst abgeschlossen. Bewegung, Warten und Netzwerkzugriffe entstehen nur, wenn ein Operand eine entsprechende API aufruft.
+- MOD: Ein Gleitkommawert wird zunächst gegen null abgeschnitten. Das Ergebnis muss in -2147483648..2147483647 liegen; NaN, Unendlichkeit und Überlauf lösen einen mit TRY/CATCH abfangbaren Fehler aus. Die Prüfung erfolgt vor der Verwendung; der Wert wird nicht auf die nächste Grenze begrenzt.
 
 ## Beispiele
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

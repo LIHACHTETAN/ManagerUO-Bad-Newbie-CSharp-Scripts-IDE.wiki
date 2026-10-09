@@ -1,89 +1,144 @@
 # UO.UseObject
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет не ищется по type.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.UseObject(id:String) -> Unit
-UO.UseObject(id:Integer) -> Unit
 UO.UseObject(ObjID:Any) -> Unit
+UO.UseObject(id:Integer) -> Unit
+UO.UseObject(id:String) -> Unit
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `ObjID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `id` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `ObjID` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `serialOrName` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- GetObject разрешает алиас; неизвестное имя даёт -1. После вызова runtime обновляет TicksUse значением UO.Timer; это момент запроса, а не подтверждение сервера.
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. UseObject
+
+Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет не ищется по type.
+
+GetObject разрешает алиас; неизвестное имя даёт -1. После вызова runtime обновляет TicksUse значением UO.Timer; это момент запроса, а не подтверждение сервера.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UseObject`.
+
+#### 2. UseObject
+
+GetObject разрешает алиас; неизвестное имя даёт -1. После вызова runtime обновляет TicksUse значением UO.Timer; это момент запроса, а не подтверждение сервера.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseObject`.
+
+Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.UseObject(self)
-END SUB
+# Прямой вызов
+#
+# Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет
+# не ищется по type.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет
+    # не ищется по type.
+
+    # Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет не ищется по type.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.Exists(id) Then
+        UO.UseObject(id)
+    End If
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет не ищется по type.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.UseObject('self')
-END SUB
+# Явный вариант
+#
+# Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет
+# не ищется по type.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # GetObject разрешает алиас; неизвестное имя даёт -1. После вызова runtime обновляет TicksUse
+    # значением UO.Timer; это момент запроса, а не подтверждение сервера.
+
+    # GetObject разрешает алиас; неизвестное имя даёт -1. После вызова runtime обновляет TicksUse значением UO.Timer; это момент запроса, а не подтверждение сервера.
+    Dim id = UO.GetSerial("self")
+    If UO.Exists(id) Then
+        UO.UseObject(id)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- GetObject разрешает алиас; неизвестное имя даёт -1. После вызова runtime обновляет TicksUse значением UO.Timer; это момент запроса, а не подтверждение сервера.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'self' # id
-        UO.UseObject(arg1)
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает использование объекта по serial. Bridge вызывает GameActions.DoubleClick; предмет
+# не ищется по type.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
+    # подтверждения нет.
+
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+    ApplyToLoaded(UO.GetSerial("lasttarget"))
+End Sub
+
+Sub ApplyToLoaded(id)
+    # Exists проверяет только локальную загрузку объекта
+    If UO.Exists(id) Then
+        UO.UseObject(id)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB RunAction()
-    VAR arg1 = 'self' # id
-    UO.UseObject(arg1)
-END SUB
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-UseObject) · [en](API-UO-UseObject-en) · [uk](API-UO-UseObject-uk) · [de](API-UO-UseObject-de) · [fr](API-UO-UseObject-fr) · [it](API-UO-UseObject-it) · [es](API-UO-UseObject-es) · [zh-tw](API-UO-UseObject-zh-tw) · [ja](API-UO-UseObject-ja) · [ko](API-UO-UseObject-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.UseObject`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.UseObject(Arg(0)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

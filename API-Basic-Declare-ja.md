@@ -170,6 +170,6 @@ https://learn.microsoft.com/en-us/windows/win32/api/libloaderapi/nf-libloaderapi
 
 ---
 
-[en](API-Basic-Declare-en) · [ru](API-Basic-Declare) · [uk](API-Basic-Declare-uk) · [fr](API-Basic-Declare-fr) · [de](API-Basic-Declare-de) · [it](API-Basic-Declare-it) · [es](API-Basic-Declare-es) · [zh-tw](API-Basic-Declare-zh-tw) · [ja](API-Basic-Declare-ja) · [ko](API-Basic-Declare-ko)
+[ru](API-Basic-Declare) · [en](API-Basic-Declare-en) · [uk](API-Basic-Declare-uk) · [de](API-Basic-Declare-de) · [fr](API-Basic-Declare-fr) · [it](API-Basic-Declare-it) · [es](API-Basic-Declare-es) · [zh-tw](API-Basic-Declare-zh-tw) · [ja](API-Basic-Declare-ja) · [ko](API-Basic-Declare-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Reads the position of a server quest arrow. It reports where the server marker points, not the local Track marker.
 
@@ -42,13 +40,13 @@ Array [exists, x, y], exactly three integers. [0] is 1 (true) for an active serv
 
 Project source: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; function `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Server arrows and the local marker are separate. Track(0) does not remove a server arrow. Without graphics the marker is retained and displayed when the view opens. Closing graphics retains markers; disconnect clears them. The server can move or remove its arrow. Coordinates do not prove reachability.
 
 SessionCharacterPanels validates complete profile/arrow packets and stores records on the session thread. The bridge reads them without graphics. GetProfile sends 0xB8 and waits up to 3 seconds in 25 ms intervals for available text. Track updates its separate local marker. ProfileGump and QuestArrowGump display the same records. Arrows are excluded from GetGumpsCount server dialogs.
 
-Project source: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; function `SessionCharacterPanels`.
+Project source: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; function `QuestArrow`.
 
 Array [exists, x, y], exactly three integers. [0] is 1 (true) for an active server arrow or 0 (false); [1] is X and [2] is Y. No arrow returns [0, 0, 0]. Only [0] is a logical flag; the array is not Boolean. Multiple arrows return the first retained one; no ID selector is accepted.
 
@@ -145,3 +143,9 @@ END FUNCTION
 **Parameter and execution notes:**
 
 - ArrowDistance returns UO.GetDistance(x,y) to the server point, or −1 without an arrow. Within two tiles it removes only local Track, leaving the server arrow.
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.JournalColor
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает поле hue строки по текущему индексу, не меняя выбранную запись.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.JournalColor(index:Integer) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,47 @@ String — UO hue как 0x0044; при неверном индексе 0x0000. 
 - Каждый вызов читает текущую позицию. Для согласованного текста и полей одной записи сначала Journal(index), затем GetFoundedText/Line*. Нулевые значения могут быть настоящими данными.
 - Семейство Basic Journal: https://forum.yoko.com.ua/viewtopic.php?p=27633 . Миллисекундная метка — адаптация к Now() этого runtime.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. JournalColor
+
+Читает поле hue строки по текущему индексу, не меняя выбранную запись.
+
+Зарегистрированные формы:
+```text
+UO.JournalColor(index:Integer) -> String
+```
+
+Каждый вызов читает текущую позицию. Для согласованного текста и полей одной записи сначала Journal(index), затем GetFoundedText/Line*. Нулевые значения могут быть настоящими данными.
+
+Проверенный фрагмент C#:
+```csharp
+public string JournalColor(int index) => bridge.JournalColor(index);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `JournalColor`.
+
+#### 2. JournalColor
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Семейство Basic Journal: https://forum.yoko.com.ua/viewtopic.php?p=27633 . Миллисекундная метка — адаптация к Now() этого runtime.
+
+Проверенный фрагмент C#:
+```csharp
+public string JournalColor(int index) => GetJournalEntry(index) is JournalEntry entry ? $"0x{entry.Hue:X4}" : "0x0000";
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `JournalColor`.
+
+String — UO hue как 0x0044; при неверном индексе 0x0000. Это не RGB.
+
+
 ## Примеры
 
-### Пример 1. Поле новой записи
+### Поле новой записи
 
 ```vb
 # Поле новой записи
@@ -56,7 +91,7 @@ END SUB
 - 0 — индекс новой строки. Проверяется наличие буфера.
 - String — UO hue как 0x0044; при неверном индексе 0x0000. Это не RGB.
 
-### Пример 2. Поле предыдущей записи
+### Поле предыдущей записи
 
 ```vb
 # Поле предыдущей записи
@@ -81,7 +116,7 @@ END SUB
 - 1 — предыдущая строка, не serial=1.
 - Выбранная поиском запись GetFoundedText/Line* не изменяется.
 
-### Пример 3. Сохранить значение перед следующим действием
+### Сохранить значение перед следующим действием
 
 ```vb
 # Сохранить значение перед следующим действием
@@ -105,3 +140,9 @@ END SUB
 
 - value копирует поле на момент вызова. Ожидание не обновляет переменную.
 - Чтобы снова читать текущую строку 0, вызовите команду ещё раз; это уже может быть другая запись.
+
+---
+
+[ru](API-UO-JournalColor) · [en](API-UO-JournalColor-en) · [uk](API-UO-JournalColor-uk) · [de](API-UO-JournalColor-de) · [fr](API-UO-JournalColor-fr) · [it](API-UO-JournalColor-it) · [es](API-UO-JournalColor-es) · [zh-tw](API-UO-JournalColor-zh-tw) · [ja](API-UO-JournalColor-ja) · [ko](API-UO-JournalColor-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

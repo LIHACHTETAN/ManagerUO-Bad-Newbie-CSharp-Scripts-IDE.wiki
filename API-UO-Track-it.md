@@ -1,11 +1,9 @@
 # UO.Track
 
-[Русский](API-UO-Track) · [English](API-UO-Track-en) · [Українська](API-UO-Track-uk) · [Deutsch](API-UO-Track-de) · [Français](API-UO-Track-fr) · [Italiano](API-UO-Track-it) · [Español](API-UO-Track-es) · [繁體中文](API-UO-Track-zh-tw) · [日本語](API-UO-Track-ja) · [한국어](API-UO-Track-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: it -->
 
 Mostra o rimuove una freccia locale per il ritorno. Non usa Tracking, cerca creature o muove il personaggio.
 
@@ -19,8 +17,10 @@ UO.Track(flagRaw:Any, x:Any, y:Any) -> Unit
 
 ## Parametri
 
-- `flag / flagRaw` — 0 rimuove, altro intero mostra la freccia locale. Track()/Track(1) marca X/Y attuali; Track(1,x,y) il punto dato; Track(0,x,y) ignora coordinate. Nessuna forma registrata con due argomenti.
-- `x, y` — Coordinate di casella sulla mappa attuale, non pixel. Nessun Z o mappa. Scegliere un punto valido; non verifica passabilità, percorso né segue bersagli mobili.
+- `flag` — 0 rimuove, altro intero mostra la freccia locale. Track()/Track(1) marca X/Y attuali; Track(1,x,y) il punto dato; Track(0,x,y) ignora coordinate. Nessuna forma registrata con due argomenti.
+- `flagRaw` — 0 rimuove, altro intero mostra la freccia locale. Track()/Track(1) marca X/Y attuali; Track(1,x,y) il punto dato; Track(0,x,y) ignora coordinate. Nessuna forma registrata con due argomenti.
+- `x` — Coordinate di casella sulla mappa attuale, non pixel. Nessun Z o mappa. Scegliere un punto valido; non verifica passabilità, percorso né segue bersagli mobili.
+- `y` — Coordinate di casella sulla mappa attuale, non pixel. Nessun Z o mappa. Scegliere un punto valido; non verifica passabilità, percorso né segue bersagli mobili.
 
 ## Restituisce
 
@@ -132,3 +132,9 @@ END SUB
 **Spiegazione dei parametri e dell’esecuzione:**
 
 - MarkIfDistant marca oltre due caselle, altrimenti rimuove. Nessun movimento o attesa arrivo.
+
+---
+
+[ru](API-UO-Track) · [en](API-UO-Track-en) · [uk](API-UO-Track-uk) · [de](API-UO-Track-de) · [fr](API-UO-Track-fr) · [it](API-UO-Track-it) · [es](API-UO-Track-es) · [zh-tw](API-UO-Track-zh-tw) · [ja](API-UO-Track-ja) · [ko](API-UO-Track-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

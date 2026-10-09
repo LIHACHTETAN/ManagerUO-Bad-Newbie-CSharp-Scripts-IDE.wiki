@@ -1,10 +1,9 @@
 # UO.FindList
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Ищет загруженные предметы или mobiles по нескольким type/hue. Возвращает первый serial строкой и сохраняет весь упорядоченный результат для FindItem, FindCount и GetFoundItems.
 
@@ -19,8 +18,6 @@ UO.FindList(list:Any, container:Any, distance:Any, notoriety:Any, nearest:Any) -
 UO.FindList(list:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> String
 UO.FindList(list:Any, container:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any, includeIgnored:Any) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -96,7 +93,7 @@ BASIC-помощник ниже показывает настройку и ис�
 
 ## Примеры
 
-### Пример 1. Выбрать ресурс по приоритету и перенести одну стопку
+### Выбрать ресурс по приоритету и перенести одну стопку
 
 ```vb
 SUB BuildLoot()
@@ -125,7 +122,7 @@ END SUB
 - При FALSE золото имеет приоритет над вторым type даже при большей дистанции. Радиус 2 и maxZ=5 ограничивают кандидатов; они не гарантируют право поднять вещь.
 - Это реальное игровое действие: переносится только первый найденный объект. Результат MoveItem не означает подтверждение сервером всего перемещения.
 
-### Пример 2. Сохранить ближайшего mobile из двух notoriety
+### Сохранить ближайшего mobile из двух notoriety
 
 ```vb
 SUB Main()
@@ -142,7 +139,7 @@ END SUB
 
 - Семь параметров: два body, мир, радиус 12, коды 5 или 6, ближайший первым, разница Z не больше 10, игнорированные исключены. Здесь только выбор и сохранение; атакующий скрипт должен отдельно проверить подходящие условия.
 
-### Пример 3. Посчитать запасы нескольких типов из массива
+### Посчитать запасы нескольких типов из массива
 
 ```vb
 SUB Main()
@@ -167,3 +164,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - DIM types[1] создаёт индексы 0 и 1 в этом движке. Суммируются единицы двух видов, а не число стопок. backpack ограничен прямым содержимым; вложенные сумки сюда не входят.
+
+---
+
+[ru](API-UO-FindList) · [en](API-UO-FindList-en) · [uk](API-UO-FindList-uk) · [de](API-UO-FindList-de) · [fr](API-UO-FindList-fr) · [it](API-UO-FindList-it) · [es](API-UO-FindList-es) · [zh-tw](API-UO-FindList-zh-tw) · [ja](API-UO-FindList-ja) · [ko](API-UO-FindList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

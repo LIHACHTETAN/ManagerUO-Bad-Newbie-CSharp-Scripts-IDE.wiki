@@ -1,10 +1,9 @@
 # CStr
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Преобразует значение скрипта в текст.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 CStr(value:Any) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,30 @@ String: числа форматируются независимо от язык
 - Разделитель | внутри элементов массива не экранируется. Для хранения структурированных данных используйте явные поля, а не повторный разбор CStr(Array).
 - Циклический массив (прямо или косвенно содержащий себя) и вложенность более 256 уровней вызывают ошибку скрипта. Один и тот же вложенный массив в двух независимых элементах допустим.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. Register
+
+Преобразует значение скрипта в текст. Числовое форматирование не зависит от локализации. Для явного hex без префикса используйте Hex. Разделитель | внутри элементов массива не экранируется. Для хранения структурированных данных используйте явные поля, а не повторный разбор CStr(Array). Циклический массив (прямо или косвенно содержащий себя) и вложенность более 256 уровней вызывают ошибку скрипта. Один и тот же вложенный массив в двух независимых элементах допустим.
+
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("CLng", (Func<InjectionValue, int>)(value => BasicInteger(Math.Round(BasicDouble(value), MidpointRounding.AwayFromZero), "CLng"))));
+            metadata.Add(new NativeSubrutineDefinition("CStr", (Func<InjectionValue, string>)(value => value.ToString())));
+            metadata.Add(new NativeSubrutineDefinition("CBool", (Func<InjectionValue, int>)(value => BasicDouble(value) != 0 ? 1 : 0)));
+            metadata.Add(new NativeSubrutineDefinition("IsNumeric", (Func<InjectionValue, int>)BasicIsNumeric));
+            metadata.Add(new NativeSubrutineDefinition("Hex", (Func<int, string>)(value => value.ToString("X", CultureInfo.InvariantCulture))));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `Register`.
+
+Итог внешней команды: String: числа форматируются независимо от языка Windows, с точкой у дробей; строка сохраняется. Array соединяет текст элементов символом |, Object даёт имя типа объекта, Unit — текст <unit>. Это представление для вывода, не обратимая сериализация массивов.
+
+
 ## Примеры
 
-### Пример 1. Дробное число на любом языке интерфейса
+### Дробное число на любом языке интерфейса
 
 ```vb
 # Дробное число на любом языке интерфейса
@@ -48,6 +66,7 @@ SUB Main()
     # Ожидаемый результат: строка -1.25. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # value — Decimal. Десятичный разделитель всегда точка.
     VAR result = CStr(-1.25)
     UO.Print(CStr(result))
 END SUB
@@ -58,7 +77,7 @@ END SUB
 - value — Decimal. Десятичный разделитель всегда точка.
 - Ожидаемый результат: строка -1.25. В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 2. Составить сообщение с числом
+### Составить сообщение с числом
 
 ```vb
 # Составить сообщение с числом
@@ -74,6 +93,7 @@ SUB Main()
     # Ожидаемый результат: строка Amount: 50. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # CStr преобразует Integer для соединения с подписью.
     VAR result = 'Amount: ' + CStr(50)
     UO.Print(CStr(result))
 END SUB
@@ -84,7 +104,7 @@ END SUB
 - CStr преобразует Integer для соединения с подписью.
 - Ожидаемый результат: строка Amount: 50. В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 3. Сохранить строку без повторного разбора
+### Сохранить строку без повторного разбора
 
 ```vb
 # Сохранить строку без повторного разбора
@@ -100,6 +120,7 @@ SUB Main()
     # Ожидаемый результат: строка 0x0EED. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # Вход уже String: hex не преобразуется в десятичное число.
     VAR result = CStr('0x0EED')
     UO.Print(CStr(result))
 END SUB
@@ -109,3 +130,9 @@ END SUB
 
 - Вход уже String: hex не преобразуется в десятичное число.
 - Ожидаемый результат: строка 0x0EED. В result сохраняется результат выражения; Print только показывает его.
+
+---
+
+[ru](API-CStr) · [en](API-CStr-en) · [uk](API-CStr-uk) · [de](API-CStr-de) · [fr](API-CStr-fr) · [it](API-CStr-it) · [es](API-CStr-es) · [zh-tw](API-CStr-zh-tw) · [ja](API-CStr-ja) · [ko](API-CStr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

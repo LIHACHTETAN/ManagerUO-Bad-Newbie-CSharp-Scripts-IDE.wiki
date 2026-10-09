@@ -1,10 +1,9 @@
 # UO.FindMobile
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Находит одного ближайшего загруженного персонажа/существо по совместным строковым фильтрам. Самого игрока исключает.
 
@@ -18,8 +17,6 @@ UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionFilter:Any, kindFilter:Any) -> Integer
 UO.FindMobile(stateFilter:Any, rangeFilter:Any, verticalFilter:Any, directionOrKind:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -78,20 +75,20 @@ Integer: serial одного mobile, либо 0, если совпадений �
 
 Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `MatchesMobileFilters`.
 
-#### 5. OrderBy
+#### 5. FindMobile
 
 FindMobile использует стандартную сортировку LINQ по расстоянию и ThenBy по serial.
 
 FirstOrDefault берёт первый serial. Пустая выборка даёт Integer 0. Это стандартные операции C#, не команды BASIC.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `OrderBy`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindMobile`.
 
 Последовательность поиска можно увидеть в полностью приведённом помощнике FindAndDescribe ниже. Это пользовательская обёртка над реальной командой, а не обещание доступа ко всем внутренним методам.
 
 
 ## Примеры
 
-### Пример 1. Поиск и проверка результата
+### Поиск и проверка результата
 
 ```vb
 SUB Main()
@@ -112,7 +109,7 @@ END SUB
 - Передано all, all, above: Высота объекта строго больше Z персонажа. Равная Z не подходит.
 - 0 обрабатывается до чтения свойств. Print показывает ID, имя и высоты; никакое игровое действие не запускается.
 
-### Пример 2. Сочетание условий с временным радиусом
+### Сочетание условий с временным радиусом
 
 ```vb
 SUB Main()
@@ -138,7 +135,7 @@ END SUB
 - 18 — внешний предел; alive, near, all, all, mob задаёт совместные условия. near остаётся диапазоном до 4, medium — 5..9, far — от 10.
 - Finally возвращает прежний радиус при обычном завершении или обрабатываемой ошибке. Скрипт не расширяет загрузку мира.
 
-### Пример 3. Полная функция для составного фильтра
+### Полная функция для составного фильтра
 
 ```vb
 SUB Main()
@@ -164,7 +161,7 @@ END FUNCTION
 - В helper передаётся строка "north east". Это несколько условий одного запроса, а не последовательный поиск разных целей.
 - FindAndDescribe объявлена целиком. Она возвращает ID/0, не меняя target или персонажа.
 
-### Пример 4. Найти существо и отдельно проверить точную дистанцию
+### Найти существо и отдельно проверить точную дистанцию
 
 ```vb
 SUB Main()
@@ -187,3 +184,9 @@ END SUB
 
 - alive/all/all/all/mob — пять поддерживаемых позиций. Дистанция 2 проверяется после получения ближайшего результата.
 - Такой скрипт не проверяет путь до существа и не начинает движение.
+
+---
+
+[ru](API-UO-FindMobile) · [en](API-UO-FindMobile-en) · [uk](API-UO-FindMobile-uk) · [de](API-UO-FindMobile-de) · [fr](API-UO-FindMobile-fr) · [it](API-UO-FindMobile-it) · [es](API-UO-FindMobile-es) · [zh-tw](API-UO-FindMobile-zh-tw) · [ja](API-UO-FindMobile-ja) · [ko](API-UO-FindMobile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

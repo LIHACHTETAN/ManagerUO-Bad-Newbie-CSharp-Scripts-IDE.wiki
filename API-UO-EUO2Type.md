@@ -1,75 +1,137 @@
 # UO.EUO2Type
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Conversion & Compatibility](UO-Topic-conversion-compatibility)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Декодирует буквенную запись EasyUO в числовой идентификатор. Обе команды используют DecodeEasyUoId; результат — Integer, а не hex-строка.
+Декодирует буквенную запись EasyUO по основанию 26 с A=0.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.EUO2Type(EUO:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `EUO` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `EUO` — Строка/значение EasyUO. Буквы приводятся к верхнему регистру; небуквенные символы пропускаются.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer — полученное 32-битное числовое значение; это не hex-строка.
+
+## Поведение
+
+- Последовательно вычисляет value=value*26+(letter-A). Аккумулятор uint работает unchecked, поэтому переполнение оборачивается по 32 битам. Пустая строка и строка без букв дают 0. Никаких объектов мира не ищет.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Декодирует буквенную запись EasyUO по основанию 26 с A=0. Последовательно вычисляет value=value*26+(letter-A). Аккумулятор uint работает unchecked, поэтому переполнение оборачивается по 32 битам. Пустая строка и строка без букв дают 0. Никаких объектов мира не ищет.
+
+```csharp
+case "euo2type": return new InjectionValue(DecodeEasyUoId(Text(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. DecodeEasyUoId
+
+Метод `DecodeEasyUoId` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+private static int DecodeEasyUoId(string easyValue)
+        {
+            uint value = 0;
+            foreach (char character in (easyValue ?? string.Empty).ToUpperInvariant())
+            {
+                if (character < 'A' || character > 'Z')
+                    continue;
+                value = unchecked(value * 26 + (uint)(character - 'A'));
+            }
+            return unchecked((int)value);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `DecodeEasyUoId`.
+
+Итог внешней команды: Integer — полученное 32-битное числовое значение; это не hex-строка.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Однобуквенное значение
 
 ```vb
+# Однобуквенное значение
+#
+# Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+#
+# Integer — полученное 32-битное числовое значение; это не hex-строка.
+
 SUB Main()
-    VAR result = UO.EUO2Type(1)
-    UO.Print(CStr(result))
+    # B кодирует число 1.
+
+    # B кодирует число 1.
+    VAR value = UO.EUO2Type('B')
+    UO.Print(CStr(value))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- B кодирует число 1.
+
+### Небуквенные символы
 
 ```vb
+# Небуквенные символы
+#
+# Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+#
+# Integer — полученное 32-битное числовое значение; это не hex-строка.
+
 SUB Main()
-    VAR arg1 = 1 # EUO
-    VAR result = UO.EUO2Type(arg1)
-    UO.Print(CStr(result))
+    # Регистр не важен; дефис и восклицательный знак пропускаются.
+
+    # Регистр не важен; дефис и восклицательный знак пропускаются.
+    VAR value = UO.EUO2Type('b-!')
+    UO.Print(CStr(value))
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Регистр не важен; дефис и восклицательный знак пропускаются.
+
+### Нулевая запись
 
 ```vb
-SUB ReadResult()
-    VAR arg1 = 1 # EUO
-    VAR result = UO.EUO2Type(arg1)
-    UO.Print(CStr(result))
-END SUB
+# Нулевая запись
+#
+# Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+#
+# Integer — полученное 32-битное числовое значение; это не hex-строка.
 
 SUB Main()
-    ReadResult()
+    # A кодирует ноль; результат не обозначает найденный объект.
+
+    # A кодирует ноль; результат не обозначает найденный объект.
+    VAR value = UO.EUO2Type('A')
+    UO.Print(CStr(value))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- A кодирует ноль; результат не обозначает найденный объект.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return new InjectionValue(DecodeEasyUoId(Text(0)));
-```
+[ru](API-UO-EUO2Type) · [en](API-UO-EUO2Type-en) · [uk](API-UO-EUO2Type-uk) · [de](API-UO-EUO2Type-de) · [fr](API-UO-EUO2Type-fr) · [it](API-UO-EUO2Type-it) · [es](API-UO-EUO2Type-es) · [zh-tw](API-UO-EUO2Type-zh-tw) · [ja](API-UO-EUO2Type-ja) · [ko](API-UO-EUO2Type-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

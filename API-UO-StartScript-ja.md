@@ -168,6 +168,6 @@ End Function
 
 ---
 
-[en](API-UO-StartScript-en) · [ru](API-UO-StartScript) · [uk](API-UO-StartScript-uk) · [fr](API-UO-StartScript-fr) · [de](API-UO-StartScript-de) · [it](API-UO-StartScript-it) · [es](API-UO-StartScript-es) · [zh-tw](API-UO-StartScript-zh-tw) · [ja](API-UO-StartScript-ja) · [ko](API-UO-StartScript-ko)
+[ru](API-UO-StartScript) · [en](API-UO-StartScript-en) · [uk](API-UO-StartScript-uk) · [de](API-UO-StartScript-de) · [fr](API-UO-StartScript-fr) · [it](API-UO-StartScript-it) · [es](API-UO-StartScript-es) · [zh-tw](API-UO-StartScript-zh-tw) · [ja](API-UO-StartScript-ja) · [ko](API-UO-StartScript-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,8 +1,6 @@
 # UO.GetSkillLockState
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: es -->
@@ -158,3 +156,9 @@ END SUB
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-GetSkillLockState) · [en](API-UO-GetSkillLockState-en) · [uk](API-UO-GetSkillLockState-uk) · [de](API-UO-GetSkillLockState-de) · [fr](API-UO-GetSkillLockState-fr) · [it](API-UO-GetSkillLockState-it) · [es](API-UO-GetSkillLockState-es) · [zh-tw](API-UO-GetSkillLockState-zh-tw) · [ja](API-UO-GetSkillLockState-ja) · [ko](API-UO-GetSkillLockState-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

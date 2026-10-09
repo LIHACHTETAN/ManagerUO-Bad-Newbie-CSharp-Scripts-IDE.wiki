@@ -1,79 +1,132 @@
 # UO.WaitingMenu
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Читает _world.ServerMenus.Snapshot().Length != 0.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.WaitingMenu() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer Boolean: 1 — в ServerMenus есть хотя бы одно меню, 0 — нет. Это наличие меню, не ожидание скрипта.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Читает _world.ServerMenus.Snapshot().Length != 0. Legacy server menus отделены от обычных серверных gumps и контекстного меню.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. WaitingMenu
+
+Читает _world.ServerMenus.Snapshot().Length != 0.
+
+Читает _world.ServerMenus.Snapshot().Length != 0. Legacy server menus отделены от обычных серверных gumps и контекстного меню.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitingMenu`.
+
+#### 2. WaitingMenu
+
+Читает _world.ServerMenus.Snapshot().Length != 0. Legacy server menus отделены от обычных серверных gumps и контекстного меню.
+
+Integer Boolean: 1 — в ServerMenus есть хотя бы одно меню, 0 — нет. Это наличие меню, не ожидание скрипта.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitingMenu`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.WaitingMenu()
-END SUB
+# Прямой вызов
+#
+# Читает _world.ServerMenus.Snapshot().Length != 0.
+#
+# Integer Boolean: 1 — в ServerMenus есть хотя бы одно меню, 0 — нет. Это наличие меню, не
+# ожидание скрипта.
+
+Sub Main()
+    # Читает _world.ServerMenus.Snapshot().Length != 0.
+
+    # Читает _world.ServerMenus.Snapshot().Length != 0.
+    UO.Print(UO.WaitingMenu())
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает _world.ServerMenus.Snapshot().Length != 0.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.WaitingMenu()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает _world.ServerMenus.Snapshot().Length != 0.
+#
+# Integer Boolean: 1 — в ServerMenus есть хотя бы одно меню, 0 — нет. Это наличие меню, не
+# ожидание скрипта.
+
+Sub Main()
+    # Читает _world.ServerMenus.Snapshot().Length != 0. Legacy server menus отделены от обычных
+    # серверных gumps и контекстного меню.
+
+    # Читает _world.ServerMenus.Snapshot().Length != 0. Legacy server menus отделены от обычных серверных gumps и контекстного меню.
+    If UO.WaitingMenu() Then
+        UO.Print(UO.GetLastMenuItems())
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Читает _world.ServerMenus.Snapshot().Length != 0. Legacy server menus отделены от обычных серверных gumps и контекстного меню.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.WaitingMenu()
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Читает _world.ServerMenus.Snapshot().Length != 0.
+#
+# Integer Boolean: 1 — в ServerMenus есть хотя бы одно меню, 0 — нет. Это наличие меню, не
+# ожидание скрипта.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.WaitingMenu()
+    UO.Wait(500)
+    Dim after = UO.WaitingMenu()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR result = UO.WaitingMenu()
-    RETURN result
-END FUNCTION
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-WaitingMenu) · [en](API-UO-WaitingMenu-en) · [uk](API-UO-WaitingMenu-uk) · [de](API-UO-WaitingMenu-de) · [fr](API-UO-WaitingMenu-fr) · [it](API-UO-WaitingMenu-it) · [es](API-UO-WaitingMenu-es) · [zh-tw](API-UO-WaitingMenu-zh-tw) · [ja](API-UO-WaitingMenu-ja) · [ko](API-UO-WaitingMenu-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.WaitingMenu`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

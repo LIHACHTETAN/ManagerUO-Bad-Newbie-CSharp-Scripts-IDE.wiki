@@ -11,8 +11,15 @@ CreateTimer создаёт остановленный таймер обратн�
 ## Точный синтаксис
 
 ```text
-CreateTimer(milliseconds:Any, handler:Any) -> Object
-CreateTimer(milliseconds:Any, handler:Any, repeating:Any) -> Object
+CreateTimer(milliseconds, handler) -> Object (ScriptTimer)
+CreateTimer(milliseconds, handler, repeating) -> Object (ScriptTimer)
+timer.Start() -> Unit
+timer.Stop() -> Unit
+timer.Dispose() -> Unit
+timer.Enabled() -> Integer (0/1)
+timer.Interval() -> Integer (ms)
+timer.SetInterval(milliseconds) -> Unit
+Using timer ... End Using
 ```
 
 ## Параметры
@@ -213,6 +220,6 @@ https://learn.microsoft.com/en-us/dotnet/api/system.threading.timer (comparison 
 
 ---
 
-[en](API-CreateTimer-en) · [ru](API-CreateTimer) · [uk](API-CreateTimer-uk) · [fr](API-CreateTimer-fr) · [de](API-CreateTimer-de) · [it](API-CreateTimer-it) · [es](API-CreateTimer-es) · [zh-tw](API-CreateTimer-zh-tw) · [ja](API-CreateTimer-ja) · [ko](API-CreateTimer-ko)
+[ru](API-CreateTimer) · [en](API-CreateTimer-en) · [uk](API-CreateTimer-uk) · [de](API-CreateTimer-de) · [fr](API-CreateTimer-fr) · [it](API-CreateTimer-it) · [es](API-CreateTimer-es) · [zh-tw](API-CreateTimer-zh-tw) · [ja](API-CreateTimer-ja) · [ko](API-CreateTimer-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

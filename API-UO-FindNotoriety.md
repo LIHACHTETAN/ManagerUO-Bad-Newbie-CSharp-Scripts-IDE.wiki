@@ -1,10 +1,9 @@
 # UO.FindNotoriety
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Ищет другого mobile по одному body/type и разрешённой notoriety. Подходит, когда нужен определённый вид персонажа с нужным отношением; расширенные формы позволяют ограничить радиус, высоту и hue. Это только выбор объекта, не атака.
 
@@ -18,8 +17,6 @@ UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any) -
 UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any, color:Any) -> Any
 UO.FindNotoriety(type:Any, notoriety:Any, distance:Any, nearest:Any, maxZ:Any, color:Any, container:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -93,7 +90,7 @@ Integer — serial выбранного mobile или 0, если подходя
 
 ## Примеры
 
-### Пример 1. Посчитать мужчин и женщин с репутацией Enemy
+### Посчитать мужчин и женщин с репутацией Enemy
 
 ```vb
 SUB Main()
@@ -114,7 +111,7 @@ END SUB
 - 0x0190 (400) — мужское человеческое тело, 0x0191 (401) — женское. 5 — Enemy. Каждый вызов принимает ОДИН body; строка 0x0190|0x0191 в этой позиции не поддерживается. Используются текущие FindDistance/FindVertical.
 - После второго вызова FindItem/FindCount/GetFoundItems относятся только к женским телам; первое количество сохранено в menCount. Возвращённые man/woman — первый serial или 0, не количество. NPC с такими телами тоже могут попасть в результат; призраки и другие расы в эти два body не входят.
 
-### Пример 2. Ближайший из двух статусов с ограничением высоты
+### Ближайший из двух статусов с ограничением высоты
 
 ```vb
 SUB Main()
@@ -130,7 +127,7 @@ END SUB
 
 - -1 в первом параметре — любое тело; -1 в шестом — любой hue. ground — мир. FindCount после этой формы не обновлён; используйте found.
 
-### Пример 3. Массив статусов во втором параметре
+### Массив статусов во втором параметре
 
 ```vb
 SUB Main()
@@ -149,3 +146,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Массив содержит два кода. Отсутствующие хвостовые аргументы означают текущий радиус/Z, nearest=FALSE и любой hue. Это не запись UO.FindNotoriety(type,5,6): там 6 было бы радиусом.
+
+---
+
+[ru](API-UO-FindNotoriety) · [en](API-UO-FindNotoriety-en) · [uk](API-UO-FindNotoriety-uk) · [de](API-UO-FindNotoriety-de) · [fr](API-UO-FindNotoriety-fr) · [it](API-UO-FindNotoriety-it) · [es](API-UO-FindNotoriety-es) · [zh-tw](API-UO-FindNotoriety-zh-tw) · [ja](API-UO-FindNotoriety-ja) · [ko](API-UO-FindNotoriety-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

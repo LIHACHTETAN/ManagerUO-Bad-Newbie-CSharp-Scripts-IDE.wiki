@@ -1,81 +1,124 @@
 # UO.ExtendedInfo
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает расширенную информацию о персонаже в виде записи TExtendedInfo .
+Возвращает четыре поля текущей клиентской конфигурации соединения.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ExtendedInfo() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Array [ClientPath:String, CurrentProfilePath:String, GameServerAddress:String, GameServerPort:Integer].
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Порядок полей фиксирован. ClientPath и CurrentProfilePath — клиентские пути. GameServerAddress и GameServerPort читают глобальные Settings.GlobalSettings.IP/Port: это настроенный адрес, не проверка фактического peer менеджерской сессии. Список не содержит пароля и не запрашивает сведения у сервера. Пустые значения возможны до выбора профиля/соединения.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Возвращает четыре поля текущей клиентской конфигурации соединения. Порядок полей фиксирован. ClientPath и CurrentProfilePath — клиентские пути. GameServerAddress и GameServerPort читают глобальные Settings.GlobalSettings.IP/Port: это настроенный адрес, не проверка фактического peer менеджерской сессии. Список не содержит пароля и не запрашивает сведения у сервера. Пустые значения возможны до выбора профиля/соединения.
+
+```csharp
+case "extendedinfo":
+                    return new InjectionValue(new[] { new InjectionValue(bridge.ClientPath), new InjectionValue(bridge.CurrentProfilePath), new InjectionValue(bridge.GameServerAddress), new InjectionValue(bridge.GameServerPort) });
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Итог внешней команды: Array [ClientPath:String, CurrentProfilePath:String, GameServerAddress:String, GameServerPort:Integer].
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Вывести поля
 
 ```vb
+# Вывести поля
+#
+# Возвращает четыре поля текущей клиентской конфигурации соединения.
+#
+# Array [ClientPath:String, CurrentProfilePath:String, GameServerAddress:String,
+# GameServerPort:Integer].
+
 SUB Main()
-    VAR result = UO.ExtendedInfo()
+    # Массив содержит смешанные типы, поэтому используется CStr.
+
+    # Массив содержит смешанные типы, поэтому используется CStr.
+    VAR info = UO.ExtendedInfo()
+    FOR i = 0 TO GetArrayLength(info)-1
+        UO.Print(CStr(info[i]))
+    NEXT
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Массив содержит смешанные типы, поэтому используется CStr.
+
+### Вывести адрес и порт
 
 ```vb
+# Вывести адрес и порт
+#
+# Возвращает четыре поля текущей клиентской конфигурации соединения.
+#
+# Array [ClientPath:String, CurrentProfilePath:String, GameServerAddress:String,
+# GameServerPort:Integer].
+
 SUB Main()
-    VAR result = UO.ExtendedInfo()
-    UO.Print(CStr(result))
+    # Индексы 2 и 3 — адрес и порт.
+
+    # Индексы 2 и 3 — адрес и порт.
+    VAR info = UO.ExtendedInfo()
+    UO.Print(CStr(info[2])+':'+CStr(info[3]))
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Индексы 2 и 3 — адрес и порт.
+
+### Прочитать путь профиля
 
 ```vb
-SUB Main()
-    VAR result = UO.ExtendedInfo()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR result = UO.ExtendedInfo()
-    UO.Print(CStr(result))
-END SUB
+# Прочитать путь профиля
+#
+# Возвращает четыре поля текущей клиентской конфигурации соединения.
+#
+# Array [ClientPath:String, CurrentProfilePath:String, GameServerAddress:String,
+# GameServerPort:Integer].
 
 SUB Main()
-    ReadResult()
+    # Индекс 1 — CurrentProfilePath, а не ClientPath.
+
+    # Индекс 1 — CurrentProfilePath, а не ClientPath.
+    VAR info = UO.ExtendedInfo()
+    VAR path = info[1]
+    UO.Print(path)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Индекс 1 — CurrentProfilePath, а не ClientPath.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return new InjectionValue(new[] { new InjectionValue(bridge.ClientPath), new InjectionValue(bridge.CurrentProfilePath), new InjectionValue(bridge.GameServerAddress), new InjectionValue(bridge.GameServerPort) });
-```
+[ru](API-UO-ExtendedInfo) · [en](API-UO-ExtendedInfo-en) · [uk](API-UO-ExtendedInfo-uk) · [de](API-UO-ExtendedInfo-de) · [fr](API-UO-ExtendedInfo-fr) · [it](API-UO-ExtendedInfo-it) · [es](API-UO-ExtendedInfo-es) · [zh-tw](API-UO-ExtendedInfo-zh-tw) · [ja](API-UO-ExtendedInfo-ja) · [ko](API-UO-ExtendedInfo-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

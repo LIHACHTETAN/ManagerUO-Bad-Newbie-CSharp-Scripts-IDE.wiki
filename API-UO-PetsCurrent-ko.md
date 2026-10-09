@@ -1,8 +1,6 @@
 # UO.PetsCurrent
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: ko -->
@@ -188,4 +186,8 @@ END SUB
 
 - CanAddFollower는 예시에 완전히 정의된 BASIC 보조 함수입니다. extraSlots는 추가로 필요한 칸이며 type/ID가 아닙니다. 캐시에 따라 1/True 또는 0/False를 반환하며 길들이기나 소환은 하지 않습니다. 행동 직전에 다시 확인하세요.
 
-[Русский](API-UO-PetsCurrent) · [English](API-UO-PetsCurrent-en) · [Українська](API-UO-PetsCurrent-uk) · [Deutsch](API-UO-PetsCurrent-de) · [Français](API-UO-PetsCurrent-fr) · [Italiano](API-UO-PetsCurrent-it) · [Español](API-UO-PetsCurrent-es) · [繁體中文](API-UO-PetsCurrent-zh-tw) · [日本語](API-UO-PetsCurrent-ja) · [한국어](API-UO-PetsCurrent-ko)
+---
+
+[ru](API-UO-PetsCurrent) · [en](API-UO-PetsCurrent-en) · [uk](API-UO-PetsCurrent-uk) · [de](API-UO-PetsCurrent-de) · [fr](API-UO-PetsCurrent-fr) · [it](API-UO-PetsCurrent-it) · [es](API-UO-PetsCurrent-es) · [zh-tw](API-UO-PetsCurrent-zh-tw) · [ja](API-UO-PetsCurrent-ja) · [ko](API-UO-PetsCurrent-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

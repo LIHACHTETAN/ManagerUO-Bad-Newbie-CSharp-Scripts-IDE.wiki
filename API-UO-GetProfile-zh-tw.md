@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 讀取伺服器Profile視窗的公開人物介紹，供筆記或文字搜尋使用；不是管理員設定檔。
 
@@ -39,13 +37,13 @@ String：不含標頭頁尾的本文。空本文有效，3秒無回應也回空�
 
 專案原始碼: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 函式 `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 本文與草稿保存在工作階段。關閉圖形不發布，重開恢復Profile。明確關閉自己的Profile會傳送變更一次，不更新他人文字。新回應取代資料，斷線清除。GetProfile不編輯。
 
 SessionCharacterPanels檢查完整封包並在工作階段執行緒保存。bridge無圖形也可讀取。GetProfile傳送0xB8，每25ms等待，最多3秒。Track更新獨立標記。ProfileGump/QuestArrowGump顯示相同記錄；箭頭不列入GetGumpsCount。
 
-專案原始碼: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 函式 `SessionCharacterPanels`.
+專案原始碼: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 函式 `Profile`.
 
 String：不含標頭頁尾的本文。空本文有效，3秒無回應也回空值。不是Boolean。每次都傳送要求，但已保存本文及視窗草稿會立即回傳，不保證新回應。
 
@@ -129,3 +127,9 @@ END FUNCTION
 **參數與執行說明:**
 
 - 完整HasPublicNote檢查存在及子字串，回true/false。"Guild"是例子；空結果不能證明伺服器沒有筆記。
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

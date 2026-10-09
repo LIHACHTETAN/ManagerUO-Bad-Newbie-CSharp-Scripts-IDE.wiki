@@ -25,6 +25,28 @@ Integer 1 si existe el registro, si no 0; permite comparar con TRUE/FALSE o 1/0.
 
 - No se distingue entre mayúsculas y minúsculas. InjectionApi registra Basic sin prefijo, InjectionApiUO el juego con UO. Una llamada corta antigua produce SC005 con sugerencia UO.; no se ejecuta una sustitución implícita. Los valores de atributos también requieren UO. ApiNameExists, ApiSignatureExists y ApiParameterExists quitan espacios exteriores y comprueban el nombre registrado exacto sin añadir prefijo. Consultan metadatos, no el servidor. No se implementa el operador de reflexión VB.NET GetType(TypeName).
 
+### Funciones internas: parámetros, estado e implementación real.
+
+A continuación se muestran los métodos C# reales y la rama ejecutable de este comando. La llamada BASIC utiliza el contrato de parámetros anterior; Los nombres C# se proporcionan para comprobar la implementación y no son comandos UO adicionales.
+
+#### 1. ApiNameExists
+
+Comprueba el registro del nombre de la función nativa que se llama. El caso de los nombres no es importante. InjectionApi registra la biblioteca Basic sin prefijo, InjectionApiUO registra llamadas de juegos con UO. Con la llamada corta anterior, el analizador genera SC005 y sugiere el reemplazo registrado UO.; no hay ejecución oculta de la llamada anterior. Los valores de estadísticas de caracteres también requieren UO. ApiNameExists, ApiSignatureExists y ApiParameterExists eliminan los espacios alrededor de los bordes y verifican el nombre registrado exacto sin agregar un prefijo. Esta es una verificación de metadatos, no del estado del servidor. El operador de reflexión VB.NET GetType(TypeName) no está implementado en el motor.
+
+```csharp
+public int ApiNameExists(string name)
+        {
+            string normalized = NormalizeApiName(name);
+            return metadata.NativeSubrutines.Any(definition =>
+                definition.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase)) ? 1 : 0;
+        }
+```
+
+Fuente del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ApiNameExists`.
+
+Resultado del comando externo: Integer 1 si existe registro, en caso contrario 0. Se aceptan comparaciones con TRUE/FALSE o 1/0. El resultado no confirma la existencia del objeto del juego, el éxito de la acción ni la resolución del servidor.
+
+
 ## Ejemplos
 
 ### UO.ApiNameExists — 1
@@ -101,6 +123,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [fr](API-UO-ApiNameExists-fr) · [de](API-UO-ApiNameExists-de) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
+[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [de](API-UO-ApiNameExists-de) · [fr](API-UO-ApiNameExists-fr) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

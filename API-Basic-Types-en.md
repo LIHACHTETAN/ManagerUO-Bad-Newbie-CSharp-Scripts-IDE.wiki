@@ -32,6 +32,8 @@ AS itself returns nothing. A variable read returns its stored kind and value. Nu
 - AS Boolean compares the original value with numeric zero. A nonzero number becomes 1; zero becomes 0. It does not parse words: even the text "false" becomes 1. CBool instead performs numeric conversion first; use numeric/logical values, or explicitly compare text with the expected word.
 - AS String uses the runtime text representation. AS Double/Single/Decimal parses numeric text using a dot decimal separator. Numeric AS conversion maps Array to 0 but rejects Object and invalid numeric text with an error catchable by TRY/CATCH. In contrast, CInt/CLng/CDbl/CSng/CBool use a permissive numeric reader: an unrecognized string, Array, Object or Unit becomes 0 before conversion. Check IsNumeric(value) before relying on text conversion.
 - A declaration evaluates the initializer, chooses the AS conversion and stores the result plus type name. Later assignment repeats the conversion. Floating values are approximate; do not assume exact monetary decimal storage. See VAR / DIM for scope and CONST for binding protection.
+- A floating value is first truncated toward zero. The resulting integer must fit -2147483648..2147483647; NaN, infinity and overflow raise an error catchable by TRY/CATCH. Validation happens before the result is used; the value is not clamped to a boundary.
+- For AS Integer/Long/Short/Byte this applies to assignment, typed parameter binding, field writes and typed function returns. A failed assignment keeps the old value; FINALLY runs. Side effects already performed while evaluating the expression are not rolled back.
 - A declared Structure name is also supported after As. VAR and DIM with that type and no initializer create its default fields. Only that declared structure type is accepted; different structure types are not converted to one another. See Structure / New for nested copies and reference fields.
 
 ## Examples
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant first stores Integer 7, then String "ore". text AS String starts empty. CStr(12) produces text "12"; joining text with text produces "ore12", returned by Main. Variant permits the kind change.
 
+### 4. Keep the working delay after an invalid number
+
+```vb
+# delay starts at 350 milliseconds. CDbl("1e40") produces a number outside the Integer range. Assignment raises an error, CATCH sets rejected=TRUE and delay stays 350. Main returns "350:1". No waiting or character movement occurs; this demonstrates handling a bad calculation.
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**Parameter and execution notes:**
+
+delay starts at 350 milliseconds. CDbl("1e40") produces a number outside the Integer range. Assignment raises an error, CATCH sets rejected=TRUE and delay stays 350. Main returns "350:1". No waiting or character movement occurs; this demonstrates handling a bad calculation.
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -149,6 +149,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Try-en) · [ru](API-Basic-Try) · [uk](API-Basic-Try-uk) · [fr](API-Basic-Try-fr) · [de](API-Basic-Try-de) · [it](API-Basic-Try-it) · [es](API-Basic-Try-es) · [zh-tw](API-Basic-Try-zh-tw) · [ja](API-Basic-Try-ja) · [ko](API-Basic-Try-ko)
+[ru](API-Basic-Try) · [en](API-Basic-Try-en) · [uk](API-Basic-Try-uk) · [de](API-Basic-Try-de) · [fr](API-Basic-Try-fr) · [it](API-Basic-Try-it) · [es](API-Basic-Try-es) · [zh-tw](API-Basic-Try-zh-tw) · [ja](API-Basic-Try-ja) · [ko](API-Basic-Try-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

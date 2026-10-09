@@ -1,80 +1,127 @@
 # UO.UseSelfPaperdollScroll
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Открывает скролл статуса персонажа (Character Status, из окна папердолла) для текущего персонажа.
+Использует текущего персонажа, обычно открывая paperdoll.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.UseSelfPaperdollScroll() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- ExecuteClientApiCompatibility вызывает bridge.UseObject(bridge.Self). Нет отдельного чтения или нажатия элемента paperdoll; это обычный запрос UseObject для self.
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Использует текущего персонажа, обычно открывая paperdoll.
+
+ExecuteClientApiCompatibility вызывает bridge.UseObject(bridge.Self). Нет отдельного чтения или нажатия элемента paperdoll; это обычный запрос UseObject для self.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. UseObject
+
+ExecuteClientApiCompatibility вызывает bridge.UseObject(bridge.Self). Нет отдельного чтения или нажатия элемента paperdoll; это обычный запрос UseObject для self.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseObject`.
+
+В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Использует текущего персонажа, обычно открывая paperdoll.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Использует текущего персонажа, обычно открывая paperdoll.
+
+    # Использует текущего персонажа, обычно открывая paperdoll.
     UO.UseSelfPaperdollScroll()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Использует текущего персонажа, обычно открывая paperdoll.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.UseSelfPaperdollScroll()
-END SUB
+# Явный вариант
+#
+# Использует текущего персонажа, обычно открывая paperdoll.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # ExecuteClientApiCompatibility вызывает bridge.UseObject(bridge.Self). Нет отдельного чтения
+    # или нажатия элемента paperdoll; это обычный запрос UseObject для self.
+
+    # ExecuteClientApiCompatibility вызывает bridge.UseObject(bridge.Self). Нет отдельного чтения или нажатия элемента paperdoll; это обычный запрос UseObject для self.
+    If UO.Self() <> 0 Then
+        UO.UseSelfPaperdollScroll()
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- ExecuteClientApiCompatibility вызывает bridge.UseObject(bridge.Self). Нет отдельного чтения или нажатия элемента paperdoll; это обычный запрос UseObject для self.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
+# Полная вспомогательная функция
+#
+# Использует текущего персонажа, обычно открывая paperdoll.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса
+    # сервером.
+
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
     UO.UseSelfPaperdollScroll()
-END SUB
+    UO.Wait(500)
+    UO.Print(UO.Name())
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.UseSelfPaperdollScroll()
-END SUB
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-UseSelfPaperdollScroll) · [en](API-UO-UseSelfPaperdollScroll-en) · [uk](API-UO-UseSelfPaperdollScroll-uk) · [de](API-UO-UseSelfPaperdollScroll-de) · [fr](API-UO-UseSelfPaperdollScroll-fr) · [it](API-UO-UseSelfPaperdollScroll-it) · [es](API-UO-UseSelfPaperdollScroll-es) · [zh-tw](API-UO-UseSelfPaperdollScroll-zh-tw) · [ja](API-UO-UseSelfPaperdollScroll-ja) · [ko](API-UO-UseSelfPaperdollScroll-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.UseObject(bridge.Self); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

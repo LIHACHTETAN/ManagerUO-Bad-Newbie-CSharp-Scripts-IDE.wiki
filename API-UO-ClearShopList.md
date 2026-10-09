@@ -1,76 +1,142 @@
 # UO.ClearShopList
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Shops & Vendors](UO-Topic-shops-vendors)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Очищает сохранённое содержимое списка товаров вендора.
+Удаляет правила автоматической покупки и продажи активного профиля.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ClearShopList() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Очищает BackNewbieAutoBuyRules и BackNewbieAutoSellRules, выключает общие AutoBuy/AutoSell, обновляет OptionsGump и сохраняет профиль. Список лута не меняется; отсутствие профиля даёт пустое действие.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Удаляет правила автоматической покупки и продажи активного профиля. В этой стадии вызываются `ClearAutoShopRules`. Очищает BackNewbieAutoBuyRules и BackNewbieAutoSellRules, выключает общие AutoBuy/AutoSell, обновляет OptionsGump и сохраняет профиль. Список лута не меняется; отсутствие профиля даёт пустое действие.
+
+```csharp
+case "clearshoplist":
+                    bridge.ClearAutoShopRules(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ClearAutoShopRules
+
+Метод `ClearAutoShopRules` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ClearAutoShopRules() => Invoke(() =>
+        {
+            Profile profile = ProfileManager.CurrentProfile;
+            if (profile == null) return;
+            profile.BackNewbieAutoBuyRules.Clear();
+            profile.BackNewbieAutoSellRules.Clear();
+            profile.BackNewbieAutoBuyEnabled = false;
+            profile.BackNewbieAutoSellEnabled = false;
+            UIManager.GetGump<OptionsGump>()?.SetBackNewbieAutomationEnabled(BackNewbieAutomationType.AutoBuy, false);
+            UIManager.GetGump<OptionsGump>()?.SetBackNewbieAutomationEnabled(BackNewbieAutomationType.AutoSell, false);
+            ProfileManager.SaveCurrentProfile();
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearAutoShopRules`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Очистить состояние
 
 ```vb
+# Очистить состояние
+#
+# Удаляет правила автоматической покупки и продажи активного профиля.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Удаляет правила автоматической покупки и продажи активного профиля.
+
+    # Удаляет правила автоматической покупки и продажи активного профиля.
     UO.ClearShopList()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаляет правила автоматической покупки и продажи активного профиля.
+
+### Очистить после настройки
 
 ```vb
+# Очистить после настройки
+#
+# Удаляет правила автоматической покупки и продажи активного профиля.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Удалить правило покупки бинтов вместе с остальными правилами торговли.
+
+    # Удалить правило покупки бинтов вместе с остальными правилами торговли.
+    UO.AutoBuy(0x0E21,-1,10)
     UO.ClearShopList()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Удалить правило покупки бинтов вместе с остальными правилами торговли.
+
+### Повторная очистка
 
 ```vb
-SUB ReadResult()
-    UO.ClearShopList()
-END SUB
+# Повторная очистка
+#
+# Удаляет правила автоматической покупки и продажи активного профиля.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    ReadResult()
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+    UO.ClearShopList()
+    UO.ClearShopList()
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.ClearAutoShopRules(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Очистка пустого набора допустима и не создаёт новую настройку.
 
 ## Shop lists / Списки покупки и продажи
 
 [Shop lists / Списки покупки и продажи](Shop-Lists)
+
+---
+
+[ru](API-UO-ClearShopList) · [en](API-UO-ClearShopList-en) · [uk](API-UO-ClearShopList-uk) · [de](API-UO-ClearShopList-de) · [fr](API-UO-ClearShopList-fr) · [it](API-UO-ClearShopList-it) · [es](API-UO-ClearShopList-es) · [zh-tw](API-UO-ClearShopList-zh-tw) · [ja](API-UO-ClearShopList-ja) · [ko](API-UO-ClearShopList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

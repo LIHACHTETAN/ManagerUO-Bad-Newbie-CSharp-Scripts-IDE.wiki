@@ -1,11 +1,8 @@
 # UO.FunRunning
 
-[Русский](API-UO-FunRunning) · [English](API-UO-FunRunning-en) · [Українська](API-UO-FunRunning-uk) · [Deutsch](API-UO-FunRunning-de) · [Français](API-UO-FunRunning-fr) · [Italiano](API-UO-FunRunning-it) · [Español](API-UO-FunRunning-es) · [繁體中文](API-UO-FunRunning-zh-tw) · [日本語](API-UO-FunRunning-ja) · [한국어](API-UO-FunRunning-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ru -->
 
 Проверяет, существует ли активный запуск выбранной процедуры, в том числе приостановленный. Помогает не запускать повторно уже работающего или поставленного на паузу наблюдателя.
@@ -86,6 +83,7 @@ SUB Main()
     # при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с
     # двумя задачами должен быть разрешён одновременный запуск процедур.
 
+    # FunRunning = 0 разрешает запрос запуска. Если наблюдатель приостановлен, FunRunning = 1, поэтому пример не снимает его паузу.
     If Not UO.FunRunning("WeightWatch") Then
         UO.CallSub("WeightWatch")
     End If
@@ -131,6 +129,7 @@ SUB Main()
     # при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с
     # двумя задачами должен быть разрешён одновременный запуск процедур.
 
+    # NamedRunState ищет текущую подпись WeightWatch и возвращает код GetScriptState: 1, 2 или 0. Пример рассчитан на уникальное неизменённое имя запуска и отсутствие параллельного изменения списка. После SetScriptName ищите новую подпись или уточняйте путь; FunRunning всё равно принимает исходное имя.
     If UO.FunRunning("WeightWatch") Then
         Return NamedRunState("WeightWatch")
     End If
@@ -185,6 +184,7 @@ SUB Main()
     # при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с
     # двумя задачами должен быть разрешён одновременный запуск процедур.
 
+    # Terminate получает исходное имя WeightWatch. Отменяется эта задача, включая паузу; другие задачи не останавливаются. Main запускайте как отдельный контроллер.
     If UO.FunRunning("WeightWatch") Then
         UO.Terminate("WeightWatch")
     End If
@@ -205,3 +205,9 @@ End Sub
 
 - Terminate получает исходное имя WeightWatch. Отменяется эта задача, включая паузу; другие задачи не останавливаются. Main запускайте как отдельный контроллер.
 - Сохраните пример как отдельный файл, загрузите его в IDE/менеджер и запускайте Main, чтобы остальные процедуры попали в каталог. WeightWatch/ManaWatch — полностью определённые здесь учебные процедуры: три замера веса/маны с интервалом Wait(1000), то есть 1000 мс, вывод только при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с двумя задачами должен быть разрешён одновременный запуск процедур.
+
+---
+
+[ru](API-UO-FunRunning) · [en](API-UO-FunRunning-en) · [uk](API-UO-FunRunning-uk) · [de](API-UO-FunRunning-de) · [fr](API-UO-FunRunning-fr) · [it](API-UO-FunRunning-it) · [es](API-UO-FunRunning-es) · [zh-tw](API-UO-FunRunning-zh-tw) · [ja](API-UO-FunRunning-ja) · [ko](API-UO-FunRunning-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

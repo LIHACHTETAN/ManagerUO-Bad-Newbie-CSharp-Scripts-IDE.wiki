@@ -1,10 +1,9 @@
 # UO.ClearBadLocationList
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Удаляет все пары, сохранённые SetBadLocation.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.ClearBadLocationList() -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,26 @@ Unit — возвращаемого значения нет. Вызывайте 
 - Не меняет карту, персонажей или препятствия на сервере. Очищается только прикладной список runtime.
 - Уже полученный массив пути и снимок запретов идущего маршрута не изменяются. Для нового результата повторите запрос пути или запустите движение заново. Список SetBadObject очищается отдельно.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Удаляет все пары, сохранённые SetBadLocation. Читается или изменяется состояние `BadLocations`. Не меняет карту, персонажей или препятствия на сервере. Очищается только прикладной список runtime. Уже полученный массив пути и снимок запретов идущего маршрута не изменяются. Для нового результата повторите запрос пути или запустите движение заново. Список SetBadObject очищается отдельно.
+
+```csharp
+case "clearbadlocationlist": state.BadLocations.Clear(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Итог внешней команды: Unit — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число шагов.
+
+
 ## Примеры
 
-### Пример 1. Очистить список
+### Очистить список
 
 ```vb
 # Очистить список
@@ -45,6 +59,7 @@ SUB Main()
     # Параметров нет.
     # Возвращаемого значения нет.
 
+    # Параметров нет.
     UO.ClearBadLocationList()
 END SUB
 ```
@@ -54,7 +69,7 @@ END SUB
 - Параметров нет.
 - Возвращаемого значения нет.
 
-### Пример 2. Начать новый набор запретов
+### Начать новый набор запретов
 
 ```vb
 # Начать новый набор запретов
@@ -68,6 +83,7 @@ SUB Main()
     # Сначала удаляются прежние пары, затем добавляется новая.
     # Это не физическое препятствие и не изменение клиентской карты.
 
+    # Сначала удаляются прежние пары, затем добавляется новая.
     UO.ClearBadLocationList()
     UO.SetBadLocation(1445, 1690)
 END SUB
@@ -78,7 +94,7 @@ END SUB
 - Сначала удаляются прежние пары, затем добавляется новая.
 - Это не физическое препятствие и не изменение клиентской карты.
 
-### Пример 3. Повторить расчёт после очистки
+### Повторить расчёт после очистки
 
 ```vb
 # Повторить расчёт после очистки
@@ -92,6 +108,7 @@ SUB Main()
     # Цель — четыре клетки восточнее, Optimized=TRUE, Accuracy=0.
     # Пустой массив после очистки может объясняться обычным препятствием или лимитом поиска.
 
+    # Цель — четыре клетки восточнее, Optimized=TRUE, Accuracy=0.
     UO.ClearBadLocationList()
     VAR path = UO.GetPathArray(UO.GetX() + 4, UO.GetY(), TRUE, 0)
     IF GetArrayLength(path) == 0 THEN
@@ -104,3 +121,9 @@ END SUB
 
 - Цель — четыре клетки восточнее, Optimized=TRUE, Accuracy=0.
 - Пустой массив после очистки может объясняться обычным препятствием или лимитом поиска.
+
+---
+
+[ru](API-UO-ClearBadLocationList) · [en](API-UO-ClearBadLocationList-en) · [uk](API-UO-ClearBadLocationList-uk) · [de](API-UO-ClearBadLocationList-de) · [fr](API-UO-ClearBadLocationList-fr) · [it](API-UO-ClearBadLocationList-it) · [es](API-UO-ClearBadLocationList-es) · [zh-tw](API-UO-ClearBadLocationList-zh-tw) · [ja](API-UO-ClearBadLocationList-ja) · [ko](API-UO-ClearBadLocationList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

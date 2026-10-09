@@ -1,11 +1,9 @@
 # UO.HTTP_Post
 
-[Русский](API-UO-HTTP_Post) · [English](API-UO-HTTP_Post-en) · [Українська](API-UO-HTTP_Post-uk) · [Deutsch](API-UO-HTTP_Post-de) · [Français](API-UO-HTTP_Post-fr) · [Italiano](API-UO-HTTP_Post-it) · [Español](API-UO-HTTP_Post-es) · [繁體中文](API-UO-HTTP_Post-zh-tw) · [日本語](API-UO-HTTP_Post-ja) · [한국어](API-UO-HTTP_Post-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-de) · [UO.HTTP_Post](API-UO-HTTP_Post-de) · [UO.HTTP_Body](API-UO-HTTP_Body-de) · [UO.HTTP_Header](API-UO-HTTP_Header-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Sendet Text per POST an Ihren HTTP-Dienst und liefert dessen Antwort. Telegram/Discord erfordern zusätzliche Protokoll- und Authentifizierungsunterstützung.
 
@@ -145,3 +143,9 @@ END SUB
 
 - firstReply/firstHeaders bewahren POST-Daten; GET ersetzt anschließend nur die internen Puffer.
 - example.com stellt diesen Dienst nicht bereit. Durch eigene URLs ersetzen: Das Beispiel sendet echte HTTP-Anfragen, aber keine Spielaktionen.
+
+---
+
+[ru](API-UO-HTTP_Post) · [en](API-UO-HTTP_Post-en) · [uk](API-UO-HTTP_Post-uk) · [de](API-UO-HTTP_Post-de) · [fr](API-UO-HTTP_Post-fr) · [it](API-UO-HTTP_Post-it) · [es](API-UO-HTTP_Post-es) · [zh-tw](API-UO-HTTP_Post-zh-tw) · [ja](API-UO-HTTP_Post-ja) · [ko](API-UO-HTTP_Post-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

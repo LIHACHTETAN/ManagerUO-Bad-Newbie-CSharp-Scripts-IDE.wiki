@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC-es) · [Chr](API-Chr-es) · [len](API-len-es) · [StrComp](API-StrComp-es)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: es -->
 
 Compara nombres o comandos para igualdad exacta y orden.
 
@@ -35,13 +31,13 @@ Integer -1/0/1: anterior/igual/posterior, orden ordinal UTF-16 sensible a mayús
 
 String.Compare con Ordinal, después Math.Sign reduce a -1, 0 o 1.
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 String.Compare con Ordinal, después Math.Sign reduce a -1, 0 o 1.
 
 Integer -1/0/1: anterior/igual/posterior, orden ordinal UTF-16 sensible a mayúsculas. No es Boolean: igualdad requiere result = 0; If StrComp(...) es verdadero si son distintos.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; función `BasicStrComp / String.Compare / Math.Sign`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; función `BasicStrComp`.
 
 No depende del idioma ni realiza ordenación lingüística. Para ignorar mayúsculas normalice explícitamente con LCase/UCase. No modifica las entradas.
 
@@ -140,3 +136,9 @@ End Function
 
 - ContainsExact recorre la lista separada por |. Ore coincide: True (1); ore no sería igual a Ore.
 - Procesa datos de ejemplo localmente y devuelve un valor. No envía chat, no detiene scripts, no mueve objetos ni contacta con el servidor.
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

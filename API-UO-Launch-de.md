@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec-de) · [UO.Launch](API-UO-Launch-de) · [UO.CallSub](API-UO-CallSub-de) · [UO.FunRunning](API-UO-FunRunning-de) · [UO.SubExists](API-UO-SubExists-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Fordert das Betriebssystem auf, ein lokales Programm oder Dokument zu öffnen, etwa einen Beutebericht oder ein Hilfsprogramm. Für Basic-Skripte dient StartScript.
 
@@ -47,13 +45,13 @@ Der Standardordner stammt vom gerade ausgeführten Skript. Bei hidden=True wird 
 
 Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; Funktion `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 Launch wartet nicht auf Abschluss, liest kein stdout/stderr und beendet das Programm nicht beim Skriptstopp. hidden garantiert keine unsichtbaren GUI-Fenster. Das Process-Objekt wird nach der Anfrage freigegeben, das Programm läuft weiter.
 
 Integer: 1 (True), wenn Process.Start ein Prozessobjekt liefert, sonst 0 (False). Vergleiche mit 1/True sind möglich. Kein PID, Exitcode oder Abschlussnachweis. Ausnahmen melden einen Fehler und liefern 0. Bei einem Dokument in einer bestehenden Anwendung kann kein neuer Prozess zurückkommen; 0 beweist daher nicht immer einen Fehlschlag.
 
-Projektquelle: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; Funktion `Launch / Process.Start`.
+Projektquelle: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; Funktion `Launch`.
 
 Dies sind Implementierungsschritte des Clients, keine zusätzlichen Basic-Befehle. Hilfsprozeduren sind vollständig angegeben.
 
@@ -144,3 +142,9 @@ END SUB
 **Erläuterung der Parameter und Ausführung:**
 
 - Windows/cmd.exe erstellt oder überschreibt log-files.txt im Skriptordner mit den *.log-Namen. Leeres drittes Argument wählt diesen Ordner, True verbirgt die Konsole. True aus Main bestätigt nur den Start: Die Datei kann noch fehlen; keine passenden Logs oder Programmfehler ändern das vorherige Launch-Ergebnis nicht.
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

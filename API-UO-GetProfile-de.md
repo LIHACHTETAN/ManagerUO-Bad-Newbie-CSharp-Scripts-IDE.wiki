@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Liest die öffentliche Charakterbeschreibung des serverseitigen Profile-Fensters für Notizen/Textsuche, nicht das Manager-Konfigurationsprofil.
 
@@ -39,13 +37,13 @@ String: Textkörper ohne Kopf/Fuß. Leer ist gültig und auch das Ergebnis nach 
 
 Projektquelle: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; Funktion `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 Text und Entwurf bleiben beim Grafikschließen in der Sitzung, ohne Veröffentlichung. Öffnen stellt Profile wieder her. Ausdrückliches Schließen des eigenen Profile sendet geänderten Text einmal; fremde Texte nie. Neue Serverantwort ersetzt Daten, Trennung löscht sie. GetProfile bearbeitet nichts.
 
 SessionCharacterPanels prüft vollständige Pakete und speichert Datensätze im Sitzungsthread. Die Bridge liest ohne Grafik. GetProfile sendet 0xB8 und wartet bis 3 Sekunden in 25-ms-Schritten. Track ändert einen separaten Marker. ProfileGump/QuestArrowGump zeigen diese Daten. Pfeile zählen nicht zu GetGumpsCount.
 
-Projektquelle: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; Funktion `SessionCharacterPanels`.
+Projektquelle: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; Funktion `Profile`.
 
 String: Textkörper ohne Kopf/Fuß. Leer ist gültig und auch das Ergebnis nach 3 Sekunden ohne Antwort. Kein Boolean. Jeder Aufruf sendet eine Anfrage; vorhandener Text einschließlich Fensterentwurf kommt sofort zurück, ohne Frischegarantie.
 
@@ -141,3 +139,9 @@ END FUNCTION
 **Erläuterung der Parameter und Ausführung:**
 
 - HasPublicNote prüft Existenz und Teiltext, liefert true/false. "Guild" ist Beispieltext; leer beweist keine fehlende Servernotiz.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

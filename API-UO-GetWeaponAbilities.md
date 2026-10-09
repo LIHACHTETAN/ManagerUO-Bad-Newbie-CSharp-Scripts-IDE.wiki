@@ -1,61 +1,138 @@
 # UO.GetWeaponAbilities
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает массив положительных ID способностей оружия текущего персонажа. Флаг активной способности удаляется из ID. Если персонажа/способностей нет, массив пустой.
+Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetWeaponAbilities() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
+
+Параметров нет.
+
+## Возвращает
+
+Array положительных Integer ID способностей текущего оружия. Старший флаг 0x80 снят; нулевые значения исключены. Без Player — пустой массив.
+
+## Поведение
+
+- Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке. Возвращает доступные ID, а не факт активного режима и не имена.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. GetWeaponAbilities
+
+Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке.
+
+Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке. Возвращает доступные ID, а не факт активного режима и не имена.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetWeaponAbilities`.
+
+#### 2. GetWeaponAbilities
+
+Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке. Возвращает доступные ID, а не факт активного режима и не имена.
+
+Array положительных Integer ID способностей текущего оружия. Старший флаг 0x80 снят; нулевые значения исключены. Без Player — пустой массив.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetWeaponAbilities`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR abilities = UO.GetWeaponAbilities()
-    IF GetArrayLength(abilities) > 0 THEN
-        UO.Print(CStr(abilities[0]))
-    END IF
-END SUB
+# Прямой вызов
+#
+# Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в
+# исходном порядке.
+#
+# Array положительных Integer ID способностей текущего оружия. Старший флаг 0x80 снят; нулевые
+# значения исключены. Без Player — пустой массив.
+
+Sub Main()
+    # Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в
+    # исходном порядке.
+
+    # Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке.
+    Dim abilities = UO.GetWeaponAbilities()
+    UO.Print(UO.GetArrayLength(abilities))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.GetWeaponAbilities()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в
+# исходном порядке.
+#
+# Array положительных Integer ID способностей текущего оружия. Старший флаг 0x80 снят; нулевые
+# значения исключены. Без Player — пустой массив.
+
+Sub Main()
+    # Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в
+    # исходном порядке. Возвращает доступные ID, а не факт активного режима и не имена.
+
+    # Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке. Возвращает доступные ID, а не факт активного режима и не имена.
+    Dim abilities = UO.GetWeaponAbilities()
+    If UO.GetArrayLength(abilities) > 0 Then
+        UO.Print(UO.GetAbilityName(abilities[0]))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в исходном порядке. Возвращает доступные ID, а не факт активного режима и не имена.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB ReadResult()
-    VAR result = UO.GetWeaponAbilities()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Bridge читает Player.Abilities, применяет ((byte)value & 0x7F), сохраняет положительные ID в
+# исходном порядке.
+#
+# Array положительных Integer ID способностей текущего оружия. Старший флаг 0x80 снят; нулевые
+# значения исключены. Без Player — пустой массив.
 
-SUB Main()
-    ReadResult()
-END SUB
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.GetWeaponAbilities()
+    UO.Wait(500)
+    Dim after = UO.GetWeaponAbilities()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetWeaponAbilities) · [en](API-UO-GetWeaponAbilities-en) · [uk](API-UO-GetWeaponAbilities-uk) · [de](API-UO-GetWeaponAbilities-de) · [fr](API-UO-GetWeaponAbilities-fr) · [it](API-UO-GetWeaponAbilities-it) · [es](API-UO-GetWeaponAbilities-es) · [zh-tw](API-UO-GetWeaponAbilities-zh-tw) · [ja](API-UO-GetWeaponAbilities-ja) · [ko](API-UO-GetWeaponAbilities-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

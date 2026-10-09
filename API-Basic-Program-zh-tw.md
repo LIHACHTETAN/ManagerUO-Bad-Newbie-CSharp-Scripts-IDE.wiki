@@ -105,6 +105,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/reference/language-specifi
 
 ---
 
-[en](API-Basic-Program-en) · [ru](API-Basic-Program) · [uk](API-Basic-Program-uk) · [fr](API-Basic-Program-fr) · [de](API-Basic-Program-de) · [it](API-Basic-Program-it) · [es](API-Basic-Program-es) · [zh-tw](API-Basic-Program-zh-tw) · [ja](API-Basic-Program-ja) · [ko](API-Basic-Program-ko)
+[ru](API-Basic-Program) · [en](API-Basic-Program-en) · [uk](API-Basic-Program-uk) · [de](API-Basic-Program-de) · [fr](API-Basic-Program-fr) · [it](API-Basic-Program-it) · [es](API-Basic-Program-es) · [zh-tw](API-Basic-Program-zh-tw) · [ja](API-Basic-Program-ja) · [ko](API-Basic-Program-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

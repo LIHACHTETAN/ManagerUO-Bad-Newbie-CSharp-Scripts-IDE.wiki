@@ -1,10 +1,9 @@
 # UO.GetFoundedTextColor
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает цвет выбранной записи журнала.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetFoundedTextColor() -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,26 @@ String — UO hue в формате 0x0044 (4 hex-цифры). Без выбор
 - Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска.
 - Первичный справочник: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetFoundedTextColor
+
+Возвращает цвет выбранной записи журнала. Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор. Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска. Первичный справочник: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
+
+```csharp
+public string GetFoundedTextColor() => selectedJournalEntry != null ? $"0x{selectedJournalEntry.Color:X4}" : "0x0000";
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetFoundedTextColor`.
+
+Итог внешней команды: String — UO hue в формате 0x0044 (4 hex-цифры). Без выбора — 0x0000; hue=0 также допустим у сообщения. Это не RGB.
+
+
 ## Примеры
 
-### Пример 1. Читать поле после поиска
+### Читать поле после поиска
 
 ```vb
 # Читать поле после поиска
@@ -48,6 +62,7 @@ SUB Main()
     # String — UO hue в формате 0x0044 (4 hex-цифры). Без выбора — 0x0000; hue=0 также допустим у
     # сообщения. Это не RGB.
 
+    # notice — пример искомого текста. Getter вызывается без параметров только после успешного поиска.
     IF UO.InJournal('notice') > 0 THEN
         VAR value = UO.GetFoundedTextColor()
         UO.Print('Hue: ' + STR(value))
@@ -60,7 +75,7 @@ END SUB
 - notice — пример искомого текста. Getter вызывается без параметров только после успешного поиска.
 - String — UO hue в формате 0x0044 (4 hex-цифры). Без выбора — 0x0000; hue=0 также допустим у сообщения. Это не RGB.
 
-### Пример 2. Прочитать поле конкретной строки
+### Прочитать поле конкретной строки
 
 ```vb
 # Прочитать поле конкретной строки
@@ -74,6 +89,7 @@ SUB Main()
     # Journal(0) выбирает новую запись. index и value читаются до Print.
     # Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
 
+    # Journal(0) выбирает новую запись. index и value читаются до Print.
     VAR text = UO.Journal(0)
     VAR index = UO.LineIndex()
     VAR value = UO.GetFoundedTextColor()
@@ -88,7 +104,7 @@ END SUB
 - Journal(0) выбирает новую запись. index и value читаются до Print.
 - Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
 
-### Пример 3. Сохранить поле перед следующим поиском
+### Сохранить поле перед следующим поиском
 
 ```vb
 # Сохранить поле перед следующим поиском
@@ -103,6 +119,7 @@ SUB Main()
     # нужного поля.
     # Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.
 
+    # Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию нужного поля.
     IF UO.InJournal('success') > 0 THEN
         VAR saved = UO.GetFoundedTextColor()
         VAR nextMatch = UO.InJournal('failed')
@@ -115,3 +132,9 @@ END SUB
 
 - Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию нужного поля.
 - Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.
+
+---
+
+[ru](API-UO-GetFoundedTextColor) · [en](API-UO-GetFoundedTextColor-en) · [uk](API-UO-GetFoundedTextColor-uk) · [de](API-UO-GetFoundedTextColor-de) · [fr](API-UO-GetFoundedTextColor-fr) · [it](API-UO-GetFoundedTextColor-it) · [es](API-UO-GetFoundedTextColor-es) · [zh-tw](API-UO-GetFoundedTextColor-zh-tw) · [ja](API-UO-GetFoundedTextColor-ja) · [ko](API-UO-GetFoundedTextColor-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

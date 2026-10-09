@@ -1,11 +1,9 @@
 # UO.HTTP_Header
 
-[Русский](API-UO-HTTP_Header) · [English](API-UO-HTTP_Header-en) · [Українська](API-UO-HTTP_Header-uk) · [Deutsch](API-UO-HTTP_Header-de) · [Français](API-UO-HTTP_Header-fr) · [Italiano](API-UO-HTTP_Header-it) · [Español](API-UO-HTTP_Header-es) · [繁體中文](API-UO-HTTP_Header-zh-tw) · [日本語](API-UO-HTTP_Header-ja) · [한국어](API-UO-HTTP_Header-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-en) · [UO.HTTP_Post](API-UO-HTTP_Post-en) · [UO.HTTP_Body](API-UO-HTTP_Body-en) · [UO.HTTP_Header](API-UO-HTTP_Header-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Reads this script's last HTTP response headers, such as Content-Type. These are neither the response body, request headers, nor a numeric HTTP status.
 
@@ -148,3 +146,9 @@ END SUB
 
 - Supplying a stream does not prevent reading headers. Main returns them all; the body is in data, while HTTP_Body is empty after this GET form.
 - The example.com URLs are illustrative and do not provide this service. Replace them with your endpoints; running an example performs real HTTP requests. No game actions are performed.
+
+---
+
+[ru](API-UO-HTTP_Header) · [en](API-UO-HTTP_Header-en) · [uk](API-UO-HTTP_Header-uk) · [de](API-UO-HTTP_Header-de) · [fr](API-UO-HTTP_Header-fr) · [it](API-UO-HTTP_Header-it) · [es](API-UO-HTTP_Header-es) · [zh-tw](API-UO-HTTP_Header-zh-tw) · [ja](API-UO-HTTP_Header-ja) · [ko](API-UO-HTTP_Header-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,80 +1,127 @@
 # UO.PartyLeave
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Party](UO-Topic-party)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Запрашивает выход текущего персонажа из группы.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.PartyLeave() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- PartyLeave при наличии Player вызывает GameActions.RequestPartyQuit(_world.Player); без Player ничего не посылает.
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает выход текущего персонажа из группы.
+
+PartyLeave при наличии Player вызывает GameActions.RequestPartyQuit(_world.Player); без Player ничего не посылает.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. PartyLeave
+
+PartyLeave при наличии Player вызывает GameActions.RequestPartyQuit(_world.Player); без Player ничего не посылает.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PartyLeave`.
+
+В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Запрашивает выход текущего персонажа из группы.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает выход текущего персонажа из группы.
+
+    # Запрашивает выход текущего персонажа из группы.
     UO.PartyLeave()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает выход текущего персонажа из группы.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.PartyLeave()
-END SUB
+# Явный вариант
+#
+# Запрашивает выход текущего персонажа из группы.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # PartyLeave при наличии Player вызывает GameActions.RequestPartyQuit(_world.Player); без Player
+    # ничего не посылает.
+
+    # PartyLeave при наличии Player вызывает GameActions.RequestPartyQuit(_world.Player); без Player ничего не посылает.
+    If UO.InParty() Then
+        UO.PartyLeave()
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- PartyLeave при наличии Player вызывает GameActions.RequestPartyQuit(_world.Player); без Player ничего не посылает.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
+# Полная вспомогательная функция
+#
+# Запрашивает выход текущего персонажа из группы.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса
+    # сервером.
+
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
     UO.PartyLeave()
-END SUB
+    UO.Wait(500)
+    UO.Print(UO.InParty())
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.PartyLeave()
-END SUB
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-PartyLeave) · [en](API-UO-PartyLeave-en) · [uk](API-UO-PartyLeave-uk) · [de](API-UO-PartyLeave-de) · [fr](API-UO-PartyLeave-fr) · [it](API-UO-PartyLeave-it) · [es](API-UO-PartyLeave-es) · [zh-tw](API-UO-PartyLeave-zh-tw) · [ja](API-UO-PartyLeave-ja) · [ko](API-UO-PartyLeave-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.PartyLeave(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

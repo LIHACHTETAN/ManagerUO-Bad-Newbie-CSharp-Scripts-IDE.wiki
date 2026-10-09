@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает положение серверной стрелки задания. Позволяет скрипту узнать, куда указывает полученная от сервера стрелка; команду Track она не читает.
 
@@ -42,13 +40,13 @@ Array [exists, x, y], ровно три целых числа. [0] — 1 (true),
 
 Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Серверные и локальная стрелки хранятся отдельно. Track(0) не удаляет серверную стрелку. Без графики маркер сохраняется и появляется при открытии окна. Закрытие игрового окна не удаляет маркеры; разрыв соединения очищает их. Сервер может переместить или убрать свою стрелку. Координаты не доказывают, что цель достижима.
 
 SessionCharacterPanels проверяет полный пакет описания/стрелки и сохраняет данные на потоке сеанса. Bridge читает записи без создания графики. GetProfile посылает запрос 0xB8 и ждёт доступный текст до 3 секунд с ожиданиями по 25 мс. Track меняет отдельный локальный маркер. ProfileGump и QuestArrowGump отображают те же записи. Стрелки исключены из списка серверных диалогов GetGumpsCount.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функция `SessionCharacterPanels`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функция `QuestArrow`.
 
 Array [exists, x, y], ровно три целых числа. [0] — 1 (true), если есть серверная стрелка, иначе 0 (false); [1] — X, [2] — Y. Без стрелки [0, 0, 0]. Только поле [0] является логическим признаком; весь массив не Boolean. Если стрелок несколько, читается первая сохранённая, выбора по ID нет.
 
@@ -72,6 +70,7 @@ SUB Main()
     # Сначала проверяется [0]; затем [1]/[2] можно читать как X/Y. Не передавайте весь массив как
     # serial или Boolean.
 
+    # Сначала проверяется [0]; затем [1]/[2] можно читать как X/Y. Не передавайте весь массив как serial или Boolean.
     VAR arrow = UO.GetQuestArrow()
     IF arrow[0] = TRUE THEN
         UO.Print(CStr(arrow[1]) + ", " + CStr(arrow[2]))
@@ -100,6 +99,7 @@ SUB Main()
     # Копирует координаты серверной стрелки в локальный маркер Track. Это не движение. Если сервер
     # позже переместит стрелку, локальная останется на прежней точке.
 
+    # Копирует координаты серверной стрелки в локальный маркер Track. Это не движение. Если сервер позже переместит стрелку, локальная останется на прежней точке.
     VAR arrow = UO.GetQuestArrow()
     IF arrow[0] = 1 THEN
         UO.Track(1, arrow[1], arrow[2])
@@ -129,6 +129,7 @@ SUB Main()
     # нет. При расстоянии до двух клеток убирается только локальный Track, серверная стрелка
     # остаётся.
 
+    # ArrowDistance возвращает дистанцию UO.GetDistance(x,y) до серверной точки или −1, если стрелки нет. При расстоянии до двух клеток убирается только локальный Track, серверная стрелка остаётся.
     VAR distance = ArrowDistance()
     IF distance >= 0 AND distance <= 2 THEN
         UO.Track(0)
@@ -147,3 +148,9 @@ END FUNCTION
 **Разбор параметров и выполнения:**
 
 - ArrowDistance возвращает дистанцию UO.GetDistance(x,y) до серверной точки или −1, если стрелки нет. При расстоянии до двух клеток убирается только локальный Track, серверная стрелка остаётся.
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

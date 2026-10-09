@@ -1,11 +1,9 @@
 # UO.HTTP_Body
 
-[Русский](API-UO-HTTP_Body) · [English](API-UO-HTTP_Body-en) · [Українська](API-UO-HTTP_Body-uk) · [Deutsch](API-UO-HTTP_Body-de) · [Français](API-UO-HTTP_Body-fr) · [Italiano](API-UO-HTTP_Body-it) · [Español](API-UO-HTTP_Body-es) · [繁體中文](API-UO-HTTP_Body-zh-tw) · [日本語](API-UO-HTTP_Body-ja) · [한국어](API-UO-HTTP_Body-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-de) · [UO.HTTP_Post](API-UO-HTTP_Post-de) · [UO.HTTP_Body](API-UO-HTTP_Body-de) · [UO.HTTP_Header](API-UO-HTTP_Header-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Liest den letzten HTTP-Antworttext dieses Skripts, etwa für JSON-Einstellungen. Kein neuer Netzwerkzugriff.
 
@@ -130,3 +128,9 @@ END SUB
 
 - Drei Bytes ergeben 3:, weil HTTP_Body leer ist. data bleibt bis zum Ende von Using verfügbar.
 - example.com stellt diesen Dienst nicht bereit. Durch eigene URLs ersetzen: Das Beispiel sendet echte HTTP-Anfragen, aber keine Spielaktionen.
+
+---
+
+[ru](API-UO-HTTP_Body) · [en](API-UO-HTTP_Body-en) · [uk](API-UO-HTTP_Body-uk) · [de](API-UO-HTTP_Body-de) · [fr](API-UO-HTTP_Body-fr) · [it](API-UO-HTTP_Body-it) · [es](API-UO-HTTP_Body-es) · [zh-tw](API-UO-HTTP_Body-zh-tw) · [ja](API-UO-HTTP_Body-ja) · [ko](API-UO-HTTP_Body-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,8 @@
 # UO.GetArrayLength
 
-[Русский](API-UO-GetArrayLength) · [English](API-UO-GetArrayLength-en) · [Українська](API-UO-GetArrayLength-uk) · [Deutsch](API-UO-GetArrayLength-de) · [Français](API-UO-GetArrayLength-fr) · [Italiano](API-UO-GetArrayLength-it) · [Español](API-UO-GetArrayLength-es) · [繁體中文](API-UO-GetArrayLength-zh-tw) · [日本語](API-UO-GetArrayLength-ja) · [한국어](API-UO-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ja -->
 
 添字の安全な参照や有限ループのために Array の直接の要素数を数えます。
@@ -135,3 +132,9 @@ END SUB
 
 - String は 0 なので添字に触る前に no route を返します。空配列も同じ判定になり両者は区別できません。
 - ローカル処理です。サーバーへの要求、アイテムの移動、配列の変更は行いません。例は現在の所持品ではなく固定データを使います。
+
+---
+
+[ru](API-UO-GetArrayLength) · [en](API-UO-GetArrayLength-en) · [uk](API-UO-GetArrayLength-uk) · [de](API-UO-GetArrayLength-de) · [fr](API-UO-GetArrayLength-fr) · [it](API-UO-GetArrayLength-it) · [es](API-UO-GetArrayLength-es) · [zh-tw](API-UO-GetArrayLength-zh-tw) · [ja](API-UO-GetArrayLength-ja) · [ko](API-UO-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

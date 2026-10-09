@@ -1,90 +1,185 @@
 # UO.GetCharsListForShard
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client & Connection](UO-Topic-client-connection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Returns the **actual character names received from the server's character-selection packet** for the current account/shard. ClassicUO caches that list in memory so the API can still return it after entering the world. If no cached list exists, the active `LoginScene.Characters` list is used; while already in game, the current player's name is the final fallback.
+Возвращает известные клиенту имена персонажей текущего shard.
 
-This command no longer returns the Basic profile serial as a fake character list.
-
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetCharsListForShard() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Array строк. Нет известных имён и текущего персонажа — пустой массив.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-## Ограничения
+- В менеджерской сессии читается SessionControl.Characters. В standalone сначала используются LastCharacterManager для account/server; если список пуст, читается LoginScene.Characters без пустых имён; затем используется текущий Player.Name как единственный элемент.
+- Это локальные известные имена; команда не запрашивает полный список у сервера и не гарантирует свежесть кэша.
 
-The list reflects what the server supplied for the current shard/account during this client session.
-- It does not invent character names by scanning profile directories.
-- Empty slots from the server character list are removed.
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Возвращает известные клиенту имена персонажей текущего shard. В этой стадии вызываются `GetCharactersForCurrentShard`. В менеджерской сессии читается SessionControl.Characters. В standalone сначала используются LastCharacterManager для account/server; если список пуст, читается LoginScene.Characters без пустых имён; затем используется текущий Player.Name как единственный элемент. Это локальные известные имена; команда не запрашивает полный список у сервера и не гарантирует свежесть кэша.
+
+```csharp
+case "getcharslistforshard": return StringArray(bridge.GetCharactersForCurrentShard());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. StringArray
+
+Метод `StringArray` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+private static InjectionValue StringArray(IEnumerable<string> values)
+            => new InjectionValue((values ?? Array.Empty<string>()).Select(value => new InjectionValue(value)).ToArray());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `StringArray`.
+
+#### 3. StringArray
+
+Метод `StringArray` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+return StringArray(lines);
+        }
+
+
+        private int GetJournalStartAge(InjectionValue value)
+        {
+            double raw = value.Kind == InjectionValueKind.Decimal ? value.Decimal : NumberConversions.ToInt(value);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `StringArray`.
+
+#### 4. GetCharactersForCurrentShard
+
+Метод `GetCharactersForCurrentShard` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `ResolveProfileServerName`.
+
+```csharp
+public string[] GetCharactersForCurrentShard() => Invoke(() =>
+        {
+            if (_world.SessionControl is { } session)
+                return session.Characters;
+            string account = !string.IsNullOrEmpty(LoginScene.Account)
+                ? LoginScene.Account
+                : Settings.GlobalSettings.Username;
+            string server = _world.ResolveProfileServerName();
+            string[] known = LastCharacterManager.GetKnownCharacters(account, server);
+            if (known.Length != 0)
+                return known;
+
+            LoginScene loginScene = Client.Game?.GetScene<LoginScene>();
+            if (loginScene?.Characters != null)
+            {
+                string[] current = loginScene.Characters
+                    .Where(name => !string.IsNullOrWhiteSpace(name))
+                    .ToArray();
+                if (current.Length != 0)
+                    return current;
+            }
+
+            string currentName = _world.Player?.Name ?? string.Empty;
+            return string.IsNullOrWhiteSpace(currentName)
+                ? Array.Empty<string>()
+                : new[] { currentName };
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetCharactersForCurrentShard`.
+
+Итог внешней команды: Array строк. Нет известных имён и текущего персонажа — пустой массив.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Вывести имена
 
 ```vb
+# Вывести имена
+#
+# Возвращает известные клиенту имена персонажей текущего shard.
+#
+# Array строк. Нет известных имён и текущего персонажа — пустой массив.
+
 SUB Main()
-    VAR chars = UO.GetCharsListForShard()
-    UO.Print(chars)
+    # Цикл работает с фактическим массивом известных имён.
+
+    # Цикл работает с фактическим массивом известных имён.
+    VAR names = UO.GetCharsListForShard()
+    FOR i = 0 TO GetArrayLength(names)-1
+        UO.Print(names[i])
+    NEXT
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Цикл работает с фактическим массивом известных имён.
+
+### Первое известное имя
 
 ```vb
+# Первое известное имя
+#
+# Возвращает известные клиенту имена персонажей текущего shard.
+#
+# Array строк. Нет известных имён и текущего персонажа — пустой массив.
+
 SUB Main()
-    VAR result = UO.GetCharsListForShard()
-    UO.Print(CStr(result))
+    # Индекс 0 используется только для непустого массива.
+
+    # Индекс 0 используется только для непустого массива.
+    VAR names = UO.GetCharsListForShard()
+    IF GetArrayLength(names) > 0 THEN
+        UO.Print(names[0])
+    END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Индекс 0 используется только для непустого массива.
+
+### Число имён
 
 ```vb
-SUB Main()
-    VAR result = UO.GetCharsListForShard()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR result = UO.GetCharsListForShard()
-    UO.Print(CStr(result))
-END SUB
+# Число имён
+#
+# Возвращает известные клиенту имена персонажей текущего shard.
+#
+# Array строк. Нет известных имён и текущего персонажа — пустой массив.
 
 SUB Main()
-    ReadResult()
+    # Размер списка не сообщает число слотов аккаунта на сервере.
+
+    # Размер списка не сообщает число слотов аккаунта на сервере.
+    VAR names = UO.GetCharsListForShard()
+    UO.Print(STR(GetArrayLength(names)))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Размер списка не сообщает число слотов аккаунта на сервере.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return StringArray(bridge.GetCharactersForCurrentShard());
-```
+[ru](API-UO-GetCharsListForShard) · [en](API-UO-GetCharsListForShard-en) · [uk](API-UO-GetCharsListForShard-uk) · [de](API-UO-GetCharsListForShard-de) · [fr](API-UO-GetCharsListForShard-fr) · [it](API-UO-GetCharsListForShard-it) · [es](API-UO-GetCharsListForShard-es) · [zh-tw](API-UO-GetCharsListForShard-zh-tw) · [ja](API-UO-GetCharsListForShard-ja) · [ko](API-UO-GetCharsListForShard-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

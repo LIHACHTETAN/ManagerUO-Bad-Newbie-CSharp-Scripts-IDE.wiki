@@ -1,10 +1,9 @@
 # UO.IsFrozen
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет известный клиенту флаг паралича персонажа.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.IsFrozen() -> Integer
 UO.IsFrozen(value:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,262 @@ Integer Boolean: 1 = TRUE — загруженный mobile имеет флаг 
 - Команда только читает локальные данные. Она не накладывает и не снимает паралич, не ждёт его окончания и не отправляет запрос обновления серверу.
 - Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. RegisterCharacterGetterAliases
+
+Проверяет известный клиенту флаг паралича персонажа.
+
+Зарегистрированные формы:
+```text
+UO.IsFrozen() -> Integer
+UO.IsFrozen(value:Any) -> Integer
+```
+
+Используйте Paralyzed для проверки флага паралича. Варианты Is/Get, GetParalisa, Frozen и GetLocked читают тот же флаг.
+
+Проверенный фрагмент C#:
+```csharp
+                "IsParalysed", "GetParalysed", "GetParalisa",
+                "Frozen", "IsFrozen", "GetFrozen");
+            AddState(serial => bridge.Flying(serial), "Flying", "IsFlying", "GetFlying");
+            AddInteger(() => bridge.IsMoving(), "Moving", "IsMoving");
+            AddInteger(() => bridge.IsOnline(), "Online", "Connected", "IsOnline");
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCharacterGetterAliases`.
+
+#### 2. Dead
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Команда только читает локальные данные. Она не накладывает и не снимает паралич, не ждёт его окончания и не отправляет запрос обновления серверу.
+
+Проверенный фрагмент C#:
+```csharp
+public int Dead() => Invoke(() => _world.Player?.IsDead == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Dead`.
+
+#### 3. IsDead
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int IsDead(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsDead == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsDead`.
+
+#### 4. GetHP
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetHP(int id) => WithEntity(id, e => e.Hits);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetHP`.
+
+#### 5. GetMaxHP
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetMaxHP(int id) => WithEntity(id, e => e.HitsMax);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetMaxHP`.
+
+#### 6. GetX
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetX(int id) => WithEntity(id, e => e.X);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetX`.
+
+#### 7. GetY
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetY(int id) => WithEntity(id, e => e.Y);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetY`.
+
+#### 8. GetZ
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetZ(int id) => WithEntity(id, e => e.Z);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetZ`.
+
+#### 9. GetDir
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetDir(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile) is Mobile m ? (int)(m.Direction & Direction.Mask) : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetDir`.
+
+#### 10. GetNotoriety
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetNotoriety(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile) is Mobile m ? (int)m.NotorietyFlag : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetNotoriety`.
+
+#### 11. Exists
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int Exists(int id) => Invoke(() => _world.Get((uint)id) != null ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Exists`.
+
+#### 12. Hidden
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int Hidden(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsHidden == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Hidden`.
+
+#### 13. Poisoned
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int Poisoned(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsPoisoned == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Poisoned`.
+
+#### 14. GetLocked
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetLocked(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsParalyzed == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLocked`.
+
+#### 15. Flying
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int Flying(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsFlying == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Flying`.
+
+#### 16. IsMoving
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int IsMoving() => Invoke(() => _world.Player != null && (_world.Player.Pathfinder.AutoWalking || _world.Player.Steps.Count > 0) ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsMoving`.
+
+#### 17. IsOnline
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public int IsOnline() => Invoke(() =>
+            _world.InGame && NetClient.Socket.IsConnected ? 1 : 0
+        );
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsOnline`.
+
+#### 18. GetName
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для результата этой проверки условия value = TRUE, value = 1 и IF value равнозначны. TRUE/FALSE пишутся без кавычек. Значение сохраняет смысл флага, а не количества или ID.
+
+Проверенный фрагмент C#:
+```csharp
+public string GetName(int id) => Invoke(() => _world.Get((uint)id)?.Name ?? string.Empty);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetName`.
+
+Integer Boolean: 1 = TRUE — загруженный mobile имеет флаг IsParalyzed; 0 = FALSE — флага нет, mobile неизвестен, удалён либо объект является предметом. Это не время паралича и не гарантия возможности движения при результате 0.
+
+
 ## Примеры
 
-### Пример 1. Проверить себя через TRUE
+### Проверить себя через TRUE
 
 ```vb
 # Проверить себя через TRUE
@@ -62,7 +312,7 @@ END SUB
 - Пустые скобки выбирают self. state сохраняет один снимок флага; TRUE — числовая константа 1.
 - Результат FALSE не исключает стену, отсутствие выносливости или другую причину остановки.
 
-### Пример 2. Проверить выбранного mobile
+### Проверить выбранного mobile
 
 ```vb
 # Проверить выбранного mobile
@@ -94,7 +344,7 @@ END SUB
 - target сохраняет hex-строку serial последней цели. IsNpc проверяет, что это загруженный mobile, включая игроков.
 - Команда с аргументом читает именно target. Она не выбирает нового персонажа и не меняет lasttarget.
 
-### Пример 3. Ограниченно подождать снятия паралича
+### Ограниченно подождать снятия паралича
 
 ```vb
 # Ограниченно подождать снятия паралича
@@ -131,3 +381,9 @@ END SUB
 
 - Не больше 10 пауз по 100 мс. Каждый вызов без аргумента заново читает self.
 - После цикла отдельно проверяется наличие self. Это наблюдение примерно на секунду плюс исполнение команд, а не гарантированное снятие паралича.
+
+---
+
+[ru](API-UO-IsFrozen) · [en](API-UO-IsFrozen-en) · [uk](API-UO-IsFrozen-uk) · [de](API-UO-IsFrozen-de) · [fr](API-UO-IsFrozen-fr) · [it](API-UO-IsFrozen-it) · [es](API-UO-IsFrozen-es) · [zh-tw](API-UO-IsFrozen-zh-tw) · [ja](API-UO-IsFrozen-ja) · [ko](API-UO-IsFrozen-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

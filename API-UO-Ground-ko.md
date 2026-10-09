@@ -202,6 +202,6 @@ END SUB
 
 ---
 
-[en](API-UO-Ground-en) · [ru](API-UO-Ground) · [uk](API-UO-Ground-uk) · [fr](API-UO-Ground-fr) · [de](API-UO-Ground-de) · [it](API-UO-Ground-it) · [es](API-UO-Ground-es) · [zh-tw](API-UO-Ground-zh-tw) · [ja](API-UO-Ground-ja) · [ko](API-UO-Ground-ko)
+[ru](API-UO-Ground) · [en](API-UO-Ground-en) · [uk](API-UO-Ground-uk) · [de](API-UO-Ground-de) · [fr](API-UO-Ground-fr) · [it](API-UO-Ground-it) · [es](API-UO-Ground-es) · [zh-tw](API-UO-Ground-zh-tw) · [ja](API-UO-Ground-ja) · [ko](API-UO-Ground-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

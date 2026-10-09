@@ -32,6 +32,8 @@ AS 自体は値を返しません。変数の読み取りは保存済みの種�
 - AS Boolean は元の値を数値ゼロと比較します。非ゼロ数値は1、ゼロは0です。単語は解析せず、文字列 "false" でも1になります。CBool は先に数値変換します。数値/論理値を使うか、文字列を期待する単語と明示的に比較してください。
 - AS String はエンジンの文字列表現を使います。AS Double/Single/Decimal は小数点を使う数値文字列を解析します。数値 AS は Array を0に変換しますが、Object と不正な数値文字列には TRY/CATCH で処理できるエラーを発生させます。一方 CInt/CLng/CDbl/CSng/CBool は寛容で、認識できない文字列、Array、Object、Unit をまず0とします。文字列変換を使う前に IsNumeric(value) で確認してください。
 - 宣言は初期式の評価、AS 変換、結果と型名の保存を行います。後の代入でも変換を繰り返します。浮動小数点は近似値で、厳密な10進金額計算は保証しません。スコープは VAR / DIM、名前の保護は CONST を参照してください。
+- 浮動小数点値は最初にゼロ方向へ切り捨てます。その整数が -2147483648..2147483647 に収まらなければなりません。NaN、無限大、オーバーフローは TRY/CATCH で処理できるエラーです。使用前に検査し、範囲の端への置き換えは行いません。
+- AS Integer/Long/Short/Byte の代入、型付き引数、フィールド書き込み、型付き関数の戻り値に適用します。代入に失敗すると元の値を保持し、FINALLY を実行します。式の評価中に発生した副作用は取り消しません。
 - As の後には宣言済みの Structure 名も指定できます。その型の VAR と DIM は初期化式を省略すると既定のフィールド値を作ります。同じ宣言型のみ互換で、別の構造型へは変換しません。入れ子のコピーと参照フィールドは Structure / New を参照してください。
 
 ## 使用例
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant は最初に Integer 7、その後 String "ore" を保存します。text AS String は空で始まります。CStr(12) は文字列 "12" を作り、文字列同士をつなぐと Main の戻り値 "ore12" になります。Variant では種別を変更できます。
 
+### 4. 無効な数値でも元の待機時間を保持する
+
+```vb
+# delay は 350 ミリ秒から始まります。CDbl("1e40") は Integer の範囲外です。代入が失敗し、CATCH で rejected=TRUE となり、delay は 350 のままです。Main は "350:1" を返します。待機やキャラクター移動を行わず、計算エラーの処理を示します。
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**パラメーターと実行の説明:**
+
+delay は 350 ミリ秒から始まります。CDbl("1e40") は Integer の範囲外です。代入が失敗し、CATCH で rejected=TRUE となり、delay は 350 のままです。Main は "350:1" を返します。待機やキャラクター移動を行わず、計算エラーの処理を示します。
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

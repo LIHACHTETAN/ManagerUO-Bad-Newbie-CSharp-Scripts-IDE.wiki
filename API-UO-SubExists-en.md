@@ -1,11 +1,8 @@
 # UO.SubExists
 
-[Русский](API-UO-SubExists) · [English](API-UO-SubExists-en) · [Українська](API-UO-SubExists-uk) · [Deutsch](API-UO-SubExists-de) · [Français](API-UO-SubExists-fr) · [Italiano](API-UO-SubExists-it) · [Español](API-UO-SubExists-es) · [繁體中文](API-UO-SubExists-zh-tw) · [日本語](API-UO-SubExists-ja) · [한국어](API-UO-SubExists-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: en -->
 
 Checks for a procedure definition in the manager's current catalogue. Useful before launching an optional module; existence does not imply execution or eligibility for a zero-argument launch.
@@ -209,3 +206,9 @@ End Sub
 
 - HaveMonitors checks both names with AndAlso. If either is absent, Main starts neither. This validates the definitions, not successful concurrent execution.
 - Save each example as a separate file, load it in the IDE/manager and start Main so the other procedures are registered. WeightWatch/ManaWatch are fully defined teaching helpers: three weight/mana samples, Wait(1000) meaning 1000 ms, output only while in the world. They are finite monitors; pauses can extend elapsed time. The two-task example requires concurrent procedures to be enabled.
+
+---
+
+[ru](API-UO-SubExists) · [en](API-UO-SubExists-en) · [uk](API-UO-SubExists-uk) · [de](API-UO-SubExists-de) · [fr](API-UO-SubExists-fr) · [it](API-UO-SubExists-it) · [es](API-UO-SubExists-es) · [zh-tw](API-UO-SubExists-zh-tw) · [ja](API-UO-SubExists-ja) · [ko](API-UO-SubExists-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -185,7 +185,7 @@ SUB Main()
     # ricontrolla ogni ID.
 
     VAR bag = UO.GetSerial('backpack')
-    IF bag <> 0 THEN
+    IF bag <> '0x00000000' THEN
         UO.AddObject('search_bag', bag)
         UO.FindTypeEx(0x0EED, -1, 'search_bag', TRUE)
         VAR items = UO.GetFoundItems()
@@ -204,6 +204,6 @@ END SUB
 
 ---
 
-[en](API-UO-FindTypeEx-en) · [ru](API-UO-FindTypeEx) · [uk](API-UO-FindTypeEx-uk) · [fr](API-UO-FindTypeEx-fr) · [de](API-UO-FindTypeEx-de) · [it](API-UO-FindTypeEx-it) · [es](API-UO-FindTypeEx-es) · [zh-tw](API-UO-FindTypeEx-zh-tw) · [ja](API-UO-FindTypeEx-ja) · [ko](API-UO-FindTypeEx-ko)
+[ru](API-UO-FindTypeEx) · [en](API-UO-FindTypeEx-en) · [uk](API-UO-FindTypeEx-uk) · [de](API-UO-FindTypeEx-de) · [fr](API-UO-FindTypeEx-fr) · [it](API-UO-FindTypeEx-it) · [es](API-UO-FindTypeEx-es) · [zh-tw](API-UO-FindTypeEx-zh-tw) · [ja](API-UO-FindTypeEx-ja) · [ko](API-UO-FindTypeEx-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

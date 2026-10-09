@@ -1,109 +1,145 @@
 # UO.UseRec
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Record / Playback](UO-Topic-record-playback)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
+Повторяет сохранённую legacy-команду UO.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.UseRec() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-## Ограничения
+- TryDeserializeRecordedLegacyAction проверяет префикс YOKOREC1 и typed-аргументы. Нет/неверная запись — локальное сообщение, действия нет. Допустимая запись вызывает ExecuteLegacyManualAlias с сохранённым именем и аргументами.
+- Флаг replayingLegacyAction защищает повтор от записи самого себя и сбрасывается finally, даже при ошибке. Запись не удаляется после повтора: UseRec можно вызывать снова. Имена/serial разрешаются согласно сохранённым типам и текущему миру.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Запись сохраняет виды аргументов Integer, Decimal, String, рекурсивный Array и Unit. Другие Object записываются как текст ToString; живой объект/handle при повторе не восстанавливается.
+- RecordedAction — общее состояние профиля, а recordNextLegacyAction/replayingLegacyAction — private-поля этого InjectionApiUO. Только этот экземпляр записывает свой следующий legacy-вызов. Другой скрипт может очистить или повторить общую запись, но не расходует флаг ожидания записи этого экземпляра.
 
-Call `UO.SetRec()`, execute one recordable legacy `UO.*` command, then call `UO.UseRec()`.
-- Replay is guarded against recursive re-recording.
-- `remain()` returns `1` while a valid recorded action is available and `0` when none is stored.
-- The historical Script.dll help did not define playback internals; the behavior above is the explicit ClassicUO/Basic compatibility contract.
+### Внутренние функции: от вызова до результата
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Повторяет сохранённую legacy-команду UO.
+
+TryDeserializeRecordedLegacyAction проверяет префикс YOKOREC1 и typed-аргументы. Нет/неверная запись — локальное сообщение, действия нет. Допустимая запись вызывает ExecuteLegacyManualAlias с сохранённым именем и аргументами.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. TryDeserializeRecordedLegacyAction
+
+TryDeserializeRecordedLegacyAction проверяет префикс YOKOREC1 и typed-аргументы. Нет/неверная запись — локальное сообщение, действия нет. Допустимая запись вызывает ExecuteLegacyManualAlias с сохранённым именем и аргументами.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `TryDeserializeRecordedLegacyAction`.
+
+#### 3. SerializeRecordedValue
+
+Запись сохраняет виды аргументов Integer, Decimal, String, рекурсивный Array и Unit. Другие Object записываются как текст ToString; живой объект/handle при повторе не восстанавливается.
+
+Запись сохраняет виды аргументов Integer, Decimal, String, рекурсивный Array и Unit. Другие Object записываются как текст ToString; живой объект/handle при повторе не восстанавливается.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SerializeRecordedValue`.
+
+Флаг replayingLegacyAction защищает повтор от записи самого себя и сбрасывается finally, даже при ошибке. Запись не удаляется после повтора: UseRec можно вызывать снова. Имена/serial разрешаются согласно сохранённым типам и текущему миру.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Повторяет сохранённую legacy-команду UO.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Повторяет сохранённую legacy-команду UO.
+
+    # Повторяет сохранённую legacy-команду UO.
     UO.SetRec()
-    UO.SetDefault('healbag', 0x40001234)
-
-    IF remain() = 1 THEN
-        UO.UseRec()
-    END IF
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
+    UO.Light(15)
     UO.UseRec()
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Повторяет сохранённую legacy-команду UO.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.UseRec()
-    END IF
-END SUB
-```
+# Явный вариант
+#
+# Повторяет сохранённую legacy-команду UO.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 4
+Sub Main()
+    # TryDeserializeRecordedLegacyAction проверяет префикс YOKOREC1 и typed-аргументы. Нет/неверная
+    # запись — локальное сообщение, действия нет. Допустимая запись вызывает
+    # ExecuteLegacyManualAlias с сохранённым именем и аргументами.
 
-```vb
-SUB RunAction()
+    # TryDeserializeRecordedLegacyAction проверяет префикс YOKOREC1 и typed-аргументы. Нет/неверная запись — локальное сообщение, действия нет. Допустимая запись вызывает ExecuteLegacyManualAlias с сохранённым именем и аргументами.
+    UO.SetRec()
+    UO.Sound(0x0040)
+    UO.Wait(250)
     UO.UseRec()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- TryDeserializeRecordedLegacyAction проверяет префикс YOKOREC1 и typed-аргументы. Нет/неверная запись — локальное сообщение, действия нет. Допустимая запись вызывает ExecuteLegacyManualAlias с сохранённым именем и аргументами.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+### Полная вспомогательная функция
 
-```csharp
-if (!TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments))
-                    {
-                        if (bridge != null) SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.");
-                        break;
-                    }
-                    replayingLegacyAction = true;
-                    try
-                    {
-                        ExecuteLegacyManualAlias(recordedName, recordedArguments);
-                    }
-                    finally
-                    {
-                        replayingLegacyAction = false;
-                    }
-                    break;
+```vb
+# Полная вспомогательная функция
+#
+# Повторяет сохранённую legacy-команду UO.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Флаг replayingLegacyAction защищает повтор от записи самого себя и сбрасывается finally, даже
+    # при ошибке. Запись не удаляется после повтора: UseRec можно вызывать снова. Имена/serial
+    # разрешаются согласно сохранённым типам и текущему миру.
+
+    # Флаг replayingLegacyAction защищает повтор от записи самого себя и сбрасывается finally, даже при ошибке. Запись не удаляется после повтора: UseRec можно вызывать снова. Имена/serial разрешаются согласно сохранённым типам и текущему миру.
+    UO.SetRec()
+    UO.Light(15)
+    UO.UseRec()
+    UO.Wait(250)
+    UO.UseRec()
+End Sub
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+**Разбор параметров и выполнения:**
 
-</details>
+- Флаг replayingLegacyAction защищает повтор от записи самого себя и сбрасывается finally, даже при ошибке. Запись не удаляется после повтора: UseRec можно вызывать снова. Имена/serial разрешаются согласно сохранённым типам и текущему миру.
+
+---
+
+[ru](API-UO-UseRec) · [en](API-UO-UseRec-en) · [uk](API-UO-UseRec-uk) · [de](API-UO-UseRec-de) · [fr](API-UO-UseRec-fr) · [it](API-UO-UseRec-it) · [es](API-UO-UseRec-es) · [zh-tw](API-UO-UseRec-zh-tw) · [ja](API-UO-UseRec-ja) · [ko](API-UO-UseRec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

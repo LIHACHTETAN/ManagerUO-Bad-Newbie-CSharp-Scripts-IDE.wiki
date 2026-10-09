@@ -27,6 +27,23 @@ String：與語言無關的數字文字，或保持原樣的輸入字串。正�
 
 - 兩者都在本機計算，不查詢遊戲。省略參數會出錯。角色屬性應用 UO.Int()/UO.Str()，不是 Int()/Str()。Int 經過 BasicDouble 與 Math.Floor；Str 依種類選擇 InternalSubrutines.Str 並以固定文化格式輸出。
 
+### 內部函數：參數、狀態與實際實現
+
+下面是實際的 C# 方法和該指令的可執行分支。 BASIC呼叫使用上面的參數約定；C#-名稱用於檢查實作情況，不是附加的 UO-指令。
+
+#### 1. Str
+
+Str(value) 將標量值 Basic 轉換為文字。這兩個函數都是在本地評估的，而不是參考遊戲。缺少參數是一個錯誤。 Int()和Str()不讀取特徵：UO.Int()和UO.Str()用於此目的。 Int經過BasicDouble和Math.Floor；Str 選擇具有與語言無關的格式的對應 InternalSubrutines.Str。
+
+```csharp
+public int Str() => bridge.Strength;
+```
+
+專案來源: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 功能 `Str`.
+
+外部命令的結果： String：與語言無關的格式的數位文字或未經更改的原始 String。正數之前不添加空格。沒有字元數參數。
+
+
 ## 範例
 
 ### Str — 1
@@ -98,6 +115,6 @@ END SUB
 
 ---
 
-[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [fr](API-Str-fr) · [de](API-Str-de) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
+[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [de](API-Str-de) · [fr](API-Str-fr) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

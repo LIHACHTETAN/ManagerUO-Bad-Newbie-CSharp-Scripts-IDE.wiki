@@ -1,11 +1,8 @@
 # ArrayContains
 
-[Русский](API-ArrayContains) · [English](API-ArrayContains-en) · [Українська](API-ArrayContains-uk) · [Deutsch](API-ArrayContains-de) · [Français](API-ArrayContains-fr) · [Italiano](API-ArrayContains-it) · [Español](API-ArrayContains-es) · [繁體中文](API-ArrayContains-zh-tw) · [日本語](API-ArrayContains-ja) · [한국어](API-ArrayContains-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ja -->
 
 許可済み・処理済みの配列に値が含まれるかを調べます。
@@ -158,3 +155,9 @@ END SUB
 
 - route は point の参照を含み、sameCoordinates は含みません。座標が等しくても別配列なので結果は 1|0。
 - ローカル処理です。サーバーへの要求、アイテムの移動、配列の変更は行いません。例は現在の所持品ではなく固定データを使います。
+
+---
+
+[ru](API-ArrayContains) · [en](API-ArrayContains-en) · [uk](API-ArrayContains-uk) · [de](API-ArrayContains-de) · [fr](API-ArrayContains-fr) · [it](API-ArrayContains-it) · [es](API-ArrayContains-es) · [zh-tw](API-ArrayContains-zh-tw) · [ja](API-ArrayContains-ja) · [ko](API-ArrayContains-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

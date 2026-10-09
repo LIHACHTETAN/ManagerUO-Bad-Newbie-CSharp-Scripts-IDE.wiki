@@ -2,7 +2,7 @@
 
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-![ClassicUO Age of Power — Kyiv, Krieger und ukrainische Symbolik](images/wiki-hero-kyiv-warrior.png)
+
 
 ## Ausführliche deutsche Wiki
 

@@ -1,11 +1,8 @@
 # UO.CallSub
 
-[Русский](API-UO-CallSub) · [English](API-UO-CallSub-en) · [Українська](API-UO-CallSub-uk) · [Deutsch](API-UO-CallSub-de) · [Français](API-UO-CallSub-fr) · [Italiano](API-UO-CallSub-it) · [Español](API-UO-CallSub-es) · [繁體中文](API-UO-CallSub-zh-tw) · [日本語](API-UO-CallSub-ja) · [한국어](API-UO-CallSub-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ru -->
 
 Просит менеджер запустить загруженную процедуру по имени отдельной задачей. Подходит для запуска наблюдателя или другой независимой работы из управляющего скрипта. Это асинхронный запуск, а не обычный вызов Basic с ожиданием результата.
@@ -86,6 +83,7 @@ SUB Main()
     # при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с
     # двумя задачами должен быть разрешён одновременный запуск процедур.
 
+    # WeightWatch — имя процедуры ниже. Main возвращает 77, не ожидая трёх замеров; 77 — результат Main, не CallSub.
     UO.CallSub("WeightWatch")
     Return 77
 END SUB
@@ -129,6 +127,7 @@ SUB Main()
     # при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с
     # двумя задачами должен быть разрешён одновременный запуск процедур.
 
+    # StartIfIdle сначала проверяет определение, затем активность. False означает, что запрос не отправлен. True означает только отправленный запрос CallSub, а не подтверждение запуска или завершения.
     Return StartIfIdle("WeightWatch")
 END SUB
 
@@ -181,6 +180,7 @@ SUB Main()
     # при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с
     # двумя задачами должен быть разрешён одновременный запуск процедур.
 
+    # Первый CallSub запускает WeightWatch, второй — ManaWatch. Запуски независимы и не обмениваются локальными переменными; порядок их вывода не гарантирован.
     UO.CallSub("WeightWatch")
     UO.CallSub("ManaWatch")
 END SUB
@@ -210,3 +210,9 @@ End Sub
 
 - Первый CallSub запускает WeightWatch, второй — ManaWatch. Запуски независимы и не обмениваются локальными переменными; порядок их вывода не гарантирован.
 - Сохраните пример как отдельный файл, загрузите его в IDE/менеджер и запускайте Main, чтобы остальные процедуры попали в каталог. WeightWatch/ManaWatch — полностью определённые здесь учебные процедуры: три замера веса/маны с интервалом Wait(1000), то есть 1000 мс, вывод только при входе в мир. Это не постоянный мониторинг; пауза может растянуть время. Для примера с двумя задачами должен быть разрешён одновременный запуск процедур.
+
+---
+
+[ru](API-UO-CallSub) · [en](API-UO-CallSub-en) · [uk](API-UO-CallSub-uk) · [de](API-UO-CallSub-de) · [fr](API-UO-CallSub-fr) · [it](API-UO-CallSub-it) · [es](API-UO-CallSub-es) · [zh-tw](API-UO-CallSub-zh-tw) · [ja](API-UO-CallSub-ja) · [ko](API-UO-CallSub-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

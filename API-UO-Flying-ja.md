@@ -1,8 +1,6 @@
 # UO.Flying
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: ja -->
@@ -158,3 +156,9 @@ END FUNCTION
 **パラメーターと実行の説明:**
 
 - 飛行を許可するサーバー上の自分の Gargoyle 用です。EnsureFlight(timeoutMs) は飛行を観測すれば 1/TRUE、そうでなければ 0/FALSE。上限 2000 ms、50 ms ごとに確認。既に飛行中なら要求せず、それ以外でも一度だけです。停止や実行遅延で実時間は長くなり得ます。
+
+---
+
+[ru](API-UO-Flying) · [en](API-UO-Flying-en) · [uk](API-UO-Flying-uk) · [de](API-UO-Flying-de) · [fr](API-UO-Flying-fr) · [it](API-UO-Flying-it) · [es](API-UO-Flying-es) · [zh-tw](API-UO-Flying-zh-tw) · [ja](API-UO-Flying-ja) · [ko](API-UO-Flying-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

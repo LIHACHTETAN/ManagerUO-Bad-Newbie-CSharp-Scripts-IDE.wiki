@@ -159,6 +159,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptsCount-en) · [ru](API-UO-GetScriptsCount) · [uk](API-UO-GetScriptsCount-uk) · [fr](API-UO-GetScriptsCount-fr) · [de](API-UO-GetScriptsCount-de) · [it](API-UO-GetScriptsCount-it) · [es](API-UO-GetScriptsCount-es) · [zh-tw](API-UO-GetScriptsCount-zh-tw) · [ja](API-UO-GetScriptsCount-ja) · [ko](API-UO-GetScriptsCount-ko)
+[ru](API-UO-GetScriptsCount) · [en](API-UO-GetScriptsCount-en) · [uk](API-UO-GetScriptsCount-uk) · [de](API-UO-GetScriptsCount-de) · [fr](API-UO-GetScriptsCount-fr) · [it](API-UO-GetScriptsCount-it) · [es](API-UO-GetScriptsCount-es) · [zh-tw](API-UO-GetScriptsCount-zh-tw) · [ja](API-UO-GetScriptsCount-ja) · [ko](API-UO-GetScriptsCount-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

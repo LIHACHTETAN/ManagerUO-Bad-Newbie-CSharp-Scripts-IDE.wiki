@@ -1,11 +1,9 @@
 # UO.Track
 
-[Русский](API-UO-Track) · [English](API-UO-Track-en) · [Українська](API-UO-Track-uk) · [Deutsch](API-UO-Track-de) · [Français](API-UO-Track-fr) · [Italiano](API-UO-Track-it) · [Español](API-UO-Track-es) · [繁體中文](API-UO-Track-zh-tw) · [日本語](API-UO-Track-ja) · [한국어](API-UO-Track-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 돌아올 장소의 로컬 방향 화살표를 표시·삭제합니다. Tracking 기술, 생물 검색, 캐릭터 이동은 하지 않습니다.
 
@@ -19,8 +17,10 @@ UO.Track(flagRaw:Any, x:Any, y:Any) -> Unit
 
 ## 매개변수
 
-- `flag / flagRaw` — 0은 로컬 화살표 삭제, 다른 정수는 표시. Track()/Track(1)은 현재 X/Y, Track(1,x,y)는 지정점. Track(0,x,y)는 좌표 무시. 인수 2개 형식은 등록되지 않았습니다.
-- `x, y` — 현재 지도 셀 좌표로 픽셀이 아닙니다. Z나 지도 인수 없음. 유효 지점을 선택하세요. 통과 가능성·경로 검사나 움직이는 대상 추적은 하지 않습니다.
+- `flag` — 0은 로컬 화살표 삭제, 다른 정수는 표시. Track()/Track(1)은 현재 X/Y, Track(1,x,y)는 지정점. Track(0,x,y)는 좌표 무시. 인수 2개 형식은 등록되지 않았습니다.
+- `flagRaw` — 0은 로컬 화살표 삭제, 다른 정수는 표시. Track()/Track(1)은 현재 X/Y, Track(1,x,y)는 지정점. Track(0,x,y)는 좌표 무시. 인수 2개 형식은 등록되지 않았습니다.
+- `x` — 현재 지도 셀 좌표로 픽셀이 아닙니다. Z나 지도 인수 없음. 유효 지점을 선택하세요. 통과 가능성·경로 검사나 움직이는 대상 추적은 하지 않습니다.
+- `y` — 현재 지도 셀 좌표로 픽셀이 아닙니다. Z나 지도 인수 없음. 유효 지점을 선택하세요. 통과 가능성·경로 검사나 움직이는 대상 추적은 하지 않습니다.
 
 ## 반환값
 
@@ -129,3 +129,9 @@ END SUB
 **매개변수 및 실행 설명:**
 
 - MarkIfDistant는 두 셀보다 멀면 표시, 아니면 제거. 이동·도착 대기는 없습니다.
+
+---
+
+[ru](API-UO-Track) · [en](API-UO-Track-en) · [uk](API-UO-Track-uk) · [de](API-UO-Track-de) · [fr](API-UO-Track-fr) · [it](API-UO-Track-it) · [es](API-UO-Track-es) · [zh-tw](API-UO-Track-zh-tw) · [ja](API-UO-Track-ja) · [ko](API-UO-Track-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,81 +1,133 @@
 # UO.GetARStatus
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает статус автопереподключения для текущего персонажа: True — включено, False — выключено.
+Читает флаг автоматического переподключения текущей менеджерской сессии или глобального клиента.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetARStatus() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer 1 — автоматический reconnect включён; 0 — выключен.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- SessionControl.AutoReconnect имеет приоритет. При отсутствии SessionControl используется Settings.GlobalSettings.Reconnect. Это настройка, а не состояние текущего соединения или число попыток.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает флаг автоматического переподключения текущей менеджерской сессии или глобального клиента. В этой стадии вызываются `GetAutoReconnect`. SessionControl.AutoReconnect имеет приоритет. При отсутствии SessionControl используется Settings.GlobalSettings.Reconnect. Это настройка, а не состояние текущего соединения или число попыток.
+
+```csharp
+case "getarstatus": return new InjectionValue(bridge.GetAutoReconnect());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetAutoReconnect
+
+Метод `GetAutoReconnect` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetAutoReconnect() => Invoke(() =>
+            (_world.SessionControl?.AutoReconnect ?? Settings.GlobalSettings.Reconnect) ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetAutoReconnect`.
+
+Итог внешней команды: Integer 1 — автоматический reconnect включён; 0 — выключен.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прочитать настройку
 
 ```vb
+# Прочитать настройку
+#
+# Читает флаг автоматического переподключения текущей менеджерской сессии или глобального
+# клиента.
+#
+# Integer 1 — автоматический reconnect включён; 0 — выключен.
+
 SUB Main()
-    VAR result = UO.GetARStatus()
+    # Чтение не выполняет подключение.
+
+    # Чтение не выполняет подключение.
+    VAR enabled = UO.GetARStatus()
+    UO.Print(STR(enabled))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Чтение не выполняет подключение.
+
+### Сопоставить с соединением
 
 ```vb
+# Сопоставить с соединением
+#
+# Читает флаг автоматического переподключения текущей менеджерской сессии или глобального
+# клиента.
+#
+# Integer 1 — автоматический reconnect включён; 0 — выключен.
+
 SUB Main()
-    VAR result = UO.GetARStatus()
-    UO.Print(CStr(result))
+    # Настройка AR и фактическое соединение — два отдельных значения.
+
+    # Настройка AR и фактическое соединение — два отдельных значения.
+    VAR enabled = UO.GetARStatus()
+    VAR online = UO.Connected
+    UO.Print(STR(enabled)+' '+STR(online))
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Настройка AR и фактическое соединение — два отдельных значения.
+
+### Подключение вручную при выключенном AR
 
 ```vb
-SUB Main()
-    VAR result = UO.GetARStatus()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR result = UO.GetARStatus()
-    UO.Print(CStr(result))
-END SUB
+# Подключение вручную при выключенном AR
+#
+# Читает флаг автоматического переподключения текущей менеджерской сессии или глобального
+# клиента.
+#
+# Integer 1 — автоматический reconnect включён; 0 — выключен.
 
 SUB Main()
-    ReadResult()
+    # Connect вручную допускается при выключенном автоматическом reconnect.
+
+    # Connect вручную допускается при выключенном автоматическом reconnect.
+    IF UO.GetARStatus() = 0 AND NOT UO.Connected THEN
+        UO.Connect()
+    END IF
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Connect вручную допускается при выключенном автоматическом reconnect.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return new InjectionValue(bridge.GetAutoReconnect());
-```
+[ru](API-UO-GetARStatus) · [en](API-UO-GetARStatus-en) · [uk](API-UO-GetARStatus-uk) · [de](API-UO-GetARStatus-de) · [fr](API-UO-GetARStatus-fr) · [it](API-UO-GetARStatus-it) · [es](API-UO-GetARStatus-es) · [zh-tw](API-UO-GetARStatus-zh-tw) · [ja](API-UO-GetARStatus-ja) · [ko](API-UO-GetARStatus-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

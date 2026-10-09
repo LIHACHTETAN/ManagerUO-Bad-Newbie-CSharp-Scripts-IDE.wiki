@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec-en) · [UO.Launch](API-UO-Launch-en) · [UO.CallSub](API-UO-CallSub-en) · [UO.FunRunning](API-UO-FunRunning-en) · [UO.SubExists](API-UO-SubExists-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Asks the operating system to open a local program or document, such as a loot report or external utility. It does not run a Basic script; use StartScript for that.
 
@@ -47,13 +45,13 @@ The default directory comes from the currently executing script. With hidden=Tru
 
 Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 The process runs independently. Launch neither waits for completion, captures stdout/stderr nor terminates the program when the script stops. hidden is a launch request, not a guarantee that every window remains invisible. The Process object is disposed after the request; the launched program keeps running.
 
 Integer: 1 (True) if Process.Start returns a process object; otherwise 0 (False). Comparisons with 1 or True work. It is not a PID, exit code or completion acknowledgement. Exceptions report an error and return 0. Opening a document in an existing application may return no new process, so 0 does not always prove that the document failed to open.
 
-Project source: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; function `Launch / Process.Start`.
+Project source: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; function `Launch`.
 
 These are client implementation stages, not additional Basic commands. Example helper procedures are defined in full.
 
@@ -144,3 +142,9 @@ END SUB
 **Parameter and execution notes:**
 
 - Windows example using cmd.exe: creates or overwrites log-files.txt beside the script, listing *.log files. Empty argument three selects the script folder; True hides the console. True from Main only confirms a process launch: the file may not be ready, and missing *.log files or utility errors do not change the earlier Launch result.
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

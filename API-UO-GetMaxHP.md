@@ -1,10 +1,9 @@
 # UO.GetMaxHP
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает максимальное здоровье из локальной модели.
 
@@ -12,12 +11,10 @@ ClassicUO • Runtime API
 
 ```text
 UO.GetMaxHP() -> Integer
+UO.GetMaxHP(ObjID:Any) -> Any
 UO.GetMaxHP(id:Integer) -> Integer
 UO.GetMaxHP(id:String) -> Integer
-UO.GetMaxHP(ObjID:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -76,7 +73,7 @@ Integer — значение поля HitsMax, не процент и не Boole
 
 ## Примеры
 
-### Пример 1. Вывести значение своего персонажа
+### Вывести значение своего персонажа
 
 ```vb
 # Вывести значение своего персонажа
@@ -92,6 +89,7 @@ SUB Main()
     # Вызов без аргументов читает self. value сохраняет одно число, STR преобразует его только для
     # сообщения.
 
+    # Вызов без аргументов читает self. value сохраняет одно число, STR преобразует его только для сообщения.
     VAR value = UO.GetMaxHP()
     UO.Print('GetMaxHP: ' + STR(value))
 END SUB
@@ -101,7 +99,7 @@ END SUB
 
 - Вызов без аргументов читает self. value сохраняет одно число, STR преобразует его только для сообщения.
 
-### Пример 2. Применить значение в проверке или расчёте
+### Применить значение в проверке или расчёте
 
 ```vb
 # Применить значение в проверке или расчёте
@@ -117,6 +115,7 @@ SUB Main()
     # Показан прикладной порог или расчёт для этого поля. Числа в условии — настройки примера, не
     # пределы сервера. Перед делением на максимум проверяется его положительность.
 
+    # Показан прикладной порог или расчёт для этого поля. Числа в условии — настройки примера, не пределы сервера. Перед делением на максимум проверяется его положительность.
     VAR value = UO.GetMaxHP()
     IF value > 0 THEN
         UO.Print('Known HP percent: ' + STR(UO.GetHP() * 100 / value))
@@ -130,7 +129,7 @@ END SUB
 
 - Показан прикладной порог или расчёт для этого поля. Числа в условии — настройки примера, не пределы сервера. Перед делением на максимум проверяется его положительность.
 
-### Пример 3. Полная вспомогательная функция ReadValue
+### Полная вспомогательная функция ReadValue
 
 ```vb
 # Полная вспомогательная функция ReadValue
@@ -146,6 +145,7 @@ SUB Main()
     # lasttarget — ранее выбранный объект; Exists проверяет наличие. obj — единственный параметр
     # ReadValue. Функция возвращает число команды без изменений и приведена целиком.
 
+    # lasttarget — ранее выбранный объект; Exists проверяет наличие. obj — единственный параметр ReadValue. Функция возвращает число команды без изменений и приведена целиком.
     IF UO.Exists('lasttarget') THEN
         VAR value = ReadValue('lasttarget')
         UO.Print('Selected value: ' + CStr(value))
@@ -160,3 +160,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - lasttarget — ранее выбранный объект; Exists проверяет наличие. obj — единственный параметр ReadValue. Функция возвращает число команды без изменений и приведена целиком.
+
+---
+
+[ru](API-UO-GetMaxHP) · [en](API-UO-GetMaxHP-en) · [uk](API-UO-GetMaxHP-uk) · [de](API-UO-GetMaxHP-de) · [fr](API-UO-GetMaxHP-fr) · [it](API-UO-GetMaxHP-it) · [es](API-UO-GetMaxHP-es) · [zh-tw](API-UO-GetMaxHP-zh-tw) · [ja](API-UO-GetMaxHP-ja) · [ko](API-UO-GetMaxHP-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

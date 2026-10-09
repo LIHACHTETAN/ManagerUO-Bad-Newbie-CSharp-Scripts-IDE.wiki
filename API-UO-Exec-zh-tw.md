@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-zh-tw) · [UO.Launch](API-UO-Launch-zh-tw) · [UO.CallSub](API-UO-CallSub-zh-tw) · [UO.FunRunning](API-UO-FunRunning-zh-tw) · [UO.SubExists](API-UO-SubExists-zh-tw)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 執行一條主控台格式的文字命令，適合動態組合名稱或參數。一般腳本直接呼叫 UO.UseSkill("Hiding") 較清楚；Exec 不會求值任意 Basic 原始碼。
 
@@ -42,13 +40,13 @@ Windows/UNC 的反斜線會保留。緊接結尾引號前的最後一個反斜�
 
 專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 函式 `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 先找符合的 UO 處理程序，再找此 runtime 內參數個數符合的區域 Sub/Function；區域呼叫為同步。特殊形式 exec 程序名稱 向管理員要求不帶參數的獨立工作；此形式的未知名稱不啟動任何工作。程序名稱不是檔案路徑。
 
 Unit：無回傳值。內部命令或區域 Function 的回傳值也會被丟棄；要取得結果請直接呼叫。Exec 返回不代表伺服器已完成動作。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 函式 `Exec / CallNativeSubrutine`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 函式 `Exec`.
 
 以下是用戶端的實作階段，不是額外的 Basic 命令。範例輔助程序都有完整定義。
 
@@ -149,3 +147,9 @@ END SUB
 **參數與執行說明:**
 
 - 改為實際存在且有 Main 的 Basic 檔案。startscript 載入並要求 Main。內層引號屬於主控台命令。請在 IDE 查看錯誤，Exec 不確認啟動成功。
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

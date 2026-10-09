@@ -1,10 +1,9 @@
 # UO.moveBetweenTwoCorners
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Разрешение диагонали при двух заблокированных боковых клетках.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.moveBetweenTwoCorners() -> Any
 UO.moveBetweenTwoCorners(value:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,10 +26,39 @@ Integer — текущее сохранённое значение. Без ар�
 
 - Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
 - Возврат исходного значения показан для обычного завершения. После аварийной остановки следующие строки восстановления не выполняются.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Разрешение диагонали при двух заблокированных боковых клетках.
+
+Зарегистрированные формы:
+```text
+UO.moveBetweenTwoCorners() -> Any
+UO.moveBetweenTwoCorners(value:Any) -> Any
+```
+
+Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
+
+Проверенный фрагмент C#:
+```csharp
+case "movebetweentwocorners":
+                    if (arguments.Length > 0) state.MoveBetweenTwoCorners = Arg(0) != 0 ? 1 : 0;
+                    return new InjectionValue(state.MoveBetweenTwoCorners);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Integer — текущее сохранённое значение. Без аргумента только читает; с аргументом возвращает значение после применения правил выше. Это настройка, не результат движения.
+
 
 ## Примеры
 
-### Пример 1. Прочитать настройку
+### Прочитать настройку
 
 ```vb
 # Прочитать настройку
@@ -56,7 +82,7 @@ END SUB
 - Аргументов нет, состояние не меняется.
 - value — числовое значение этой настройки.
 
-### Пример 2. Установить явное значение
+### Установить явное значение
 
 ```vb
 # Установить явное значение
@@ -81,7 +107,7 @@ END SUB
 - value=0. 0 запрещает, ненулевое становится 1. Сервер может отвергнуть такой проход независимо от клиентской настройки.
 - applied показывает сохранённое значение, а не успешное достижение цели.
 
-### Пример 3. Применить на один участок скрипта
+### Применить на один участок скрипта
 
 ```vb
 # Применить на один участок скрипта
@@ -107,3 +133,9 @@ END SUB
 
 - previous хранит исходную настройку; NewMoveXY ограничен 3000 мс.
 - Последняя команда восстанавливает настройку после обычного возврата движения.
+
+---
+
+[ru](API-UO-moveBetweenTwoCorners) · [en](API-UO-moveBetweenTwoCorners-en) · [uk](API-UO-moveBetweenTwoCorners-uk) · [de](API-UO-moveBetweenTwoCorners-de) · [fr](API-UO-moveBetweenTwoCorners-fr) · [it](API-UO-moveBetweenTwoCorners-it) · [es](API-UO-moveBetweenTwoCorners-es) · [zh-tw](API-UO-moveBetweenTwoCorners-zh-tw) · [ja](API-UO-moveBetweenTwoCorners-ja) · [ko](API-UO-moveBetweenTwoCorners-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

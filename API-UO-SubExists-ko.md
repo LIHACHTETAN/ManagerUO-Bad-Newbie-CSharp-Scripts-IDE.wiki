@@ -1,11 +1,8 @@
 # UO.SubExists
 
-[Русский](API-UO-SubExists) · [English](API-UO-SubExists-en) · [Українська](API-UO-SubExists-uk) · [Deutsch](API-UO-SubExists-de) · [Français](API-UO-SubExists-fr) · [Italiano](API-UO-SubExists-it) · [Español](API-UO-SubExists-es) · [繁體中文](API-UO-SubExists-zh-tw) · [日本語](API-UO-SubExists-ja) · [한국어](API-UO-SubExists-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ko -->
 
 관리자 카탈로그에 프로시저 정의가 있는지 확인합니다. 선택적 모듈 시작 전에 쓰지만, 존재한다고 실행 중이거나 인수 없이 시작할 수 있다는 뜻은 아닙니다.
@@ -191,3 +188,9 @@ End Sub
 
 - HaveMonitors가 AndAlso로 두 이름을 검사합니다. 하나라도 없으면 Main은 둘 다 시작하지 않습니다. 동시 실행 성공을 보장하는 검사는 아닙니다.
 - 각 예제를 별도 파일로 저장하고 IDE/관리자에서 로드한 뒤 Main을 실행해 다른 프로시저를 등록하십시오. WeightWatch/ManaWatch는 전체 정의를 포함하며 무게/마나를 3회 측정합니다. Wait(1000)은 1000밀리초이고 월드 안에서만 출력합니다. 유한한 감시이며 일시 중지는 시간을 늘립니다. 두 작업 예제에는 동시 프로시저 실행을 허용해야 합니다.
+
+---
+
+[ru](API-UO-SubExists) · [en](API-UO-SubExists-en) · [uk](API-UO-SubExists-uk) · [de](API-UO-SubExists-de) · [fr](API-UO-SubExists-fr) · [it](API-UO-SubExists-it) · [es](API-UO-SubExists-es) · [zh-tw](API-UO-SubExists-zh-tw) · [ja](API-UO-SubExists-ja) · [ko](API-UO-SubExists-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

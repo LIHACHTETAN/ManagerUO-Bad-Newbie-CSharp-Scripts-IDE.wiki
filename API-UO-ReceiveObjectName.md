@@ -1,83 +1,131 @@
 # UO.ReceiveObjectName
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Посылает одиночный клик по объекту для запроса имени. Если задан timeout, ждёт появления непустого имени до этого срока с проверкой не реже 25 мс; timeout в миллисекундах. Без второго аргумента длительного ожидания нет. Команда ничего не возвращает; имя читайте через GetName.
+Запрашивает имя объекта single-click запросом.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ReceiveObjectName(id:Any) -> Unit
 UO.ReceiveObjectName(id:Any, timeout:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `timeout` | Delay/timeout in milliseconds; use a non-negative integer (for example 3000 = 3 seconds). |
+- `id` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `timeout` — Необязательный Integer, миллисекунды; по умолчанию 0. Отрицательное значение не добавляет ожидания.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- Bridge.ReceiveObjectName вызывает Click(id), затем ждёт до max(0,timeout), пока GetName(id) пусто; паузы не больше 25 ms. Уже известное имя завершает ожидание сразу.
+- Без timeout выполняется только Click. Возвращаемого имени нет: прочитайте GetName отдельно; окончание ожидания может означать timeout.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ReceiveObjectName
+
+Запрашивает имя объекта single-click запросом.
+
+Bridge.ReceiveObjectName вызывает Click(id), затем ждёт до max(0,timeout), пока GetName(id) пусто; паузы не больше 25 ms. Уже известное имя завершает ожидание сразу.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ReceiveObjectName`.
+
+#### 2. ReceiveObjectName
+
+Bridge.ReceiveObjectName вызывает Click(id), затем ждёт до max(0,timeout), пока GetName(id) пусто; паузы не больше 25 ms. Уже известное имя завершает ожидание сразу.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ReceiveObjectName`.
+
+Без timeout выполняется только Click. Возвращаемого имени нет: прочитайте GetName отдельно; окончание ожидания может означать timeout.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.ReceiveObjectName(self)
-END SUB
+# Прямой вызов
+#
+# Запрашивает имя объекта single-click запросом.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает имя объекта single-click запросом.
+
+    # Запрашивает имя объекта single-click запросом.
+    UO.ReceiveObjectName("lasttarget")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает имя объекта single-click запросом.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = self # id
-    VAR arg2 = 1000 # timeout
-    UO.ReceiveObjectName(arg1, arg2)
-END SUB
+# Явный вариант
+#
+# Запрашивает имя объекта single-click запросом.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge.ReceiveObjectName вызывает Click(id), затем ждёт до max(0,timeout), пока GetName(id)
+    # пусто; паузы не больше 25 ms. Уже известное имя завершает ожидание сразу.
+
+    # Bridge.ReceiveObjectName вызывает Click(id), затем ждёт до max(0,timeout), пока GetName(id) пусто; паузы не больше 25 ms. Уже известное имя завершает ожидание сразу.
+    If UO.Exists("lasttarget") Then
+        UO.ReceiveObjectName("lasttarget", 1000)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge.ReceiveObjectName вызывает Click(id), затем ждёт до max(0,timeout), пока GetName(id) пусто; паузы не больше 25 ms. Уже известное имя завершает ожидание сразу.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = self # id
-        UO.ReceiveObjectName(arg1)
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает имя объекта single-click запросом.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Без timeout выполняется только Click. Возвращаемого имени нет: прочитайте GetName отдельно;
+    # окончание ожидания может означать timeout.
+
+    # Без timeout выполняется только Click. Возвращаемого имени нет: прочитайте GetName отдельно; окончание ожидания может означать timeout.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.Exists(id) Then
+        UO.ReceiveObjectName(id, 1000)
+        UO.Print(UO.GetName(id))
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB RunAction()
-    VAR arg1 = self # id
-    UO.ReceiveObjectName(arg1)
-END SUB
+- Без timeout выполняется только Click. Возвращаемого имени нет: прочитайте GetName отдельно; окончание ожидания может означать timeout.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ReceiveObjectName) · [en](API-UO-ReceiveObjectName-en) · [uk](API-UO-ReceiveObjectName-uk) · [de](API-UO-ReceiveObjectName-de) · [fr](API-UO-ReceiveObjectName-fr) · [it](API-UO-ReceiveObjectName-it) · [es](API-UO-ReceiveObjectName-es) · [zh-tw](API-UO-ReceiveObjectName-zh-tw) · [ja](API-UO-ReceiveObjectName-ja) · [ko](API-UO-ReceiveObjectName-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.ReceiveObjectName`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

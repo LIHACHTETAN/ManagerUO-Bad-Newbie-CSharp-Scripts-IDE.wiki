@@ -1,8 +1,6 @@
 # UO.Followers
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: ja -->
@@ -189,4 +187,8 @@ END SUB
 
 - CanAddFollower は例で定義した BASIC 補助関数です。extraSlots は追加の必要枠で type/ID ではありません。キャッシュに基づき 1/True または 0/False を返し、テイムや召喚は行いません。行動直前に再確認してください。
 
-[Русский](API-UO-Followers) · [English](API-UO-Followers-en) · [Українська](API-UO-Followers-uk) · [Deutsch](API-UO-Followers-de) · [Français](API-UO-Followers-fr) · [Italiano](API-UO-Followers-it) · [Español](API-UO-Followers-es) · [繁體中文](API-UO-Followers-zh-tw) · [日本語](API-UO-Followers-ja) · [한국어](API-UO-Followers-ko)
+---
+
+[ru](API-UO-Followers) · [en](API-UO-Followers-en) · [uk](API-UO-Followers-uk) · [de](API-UO-Followers-de) · [fr](API-UO-Followers-fr) · [it](API-UO-Followers-it) · [es](API-UO-Followers-es) · [zh-tw](API-UO-Followers-zh-tw) · [ja](API-UO-Followers-ja) · [ko](API-UO-Followers-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

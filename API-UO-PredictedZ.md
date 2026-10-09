@@ -1,10 +1,9 @@
 # UO.PredictedZ
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает прогнозируемую высоту Z после уже поставленных в очередь шагов персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.PredictedZ() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -90,7 +87,7 @@ PredictionEquals(expected) принимает одно числовое знач
 
 ## Примеры
 
-### Пример 1. Прочитать один компонент
+### Прочитать один компонент
 
 ```vb
 # Прочитать один компонент
@@ -112,7 +109,7 @@ END SUB
 
 - predicted сохраняет один вызов без аргументов; CStr форматирует число для журнала.
 
-### Пример 2. Наблюдать изменение прогноза
+### Наблюдать изменение прогноза
 
 ```vb
 # Наблюдать изменение прогноза
@@ -139,7 +136,7 @@ END SUB
 
 - WAIT(100) приостанавливает пример на 100 мс. before и after могут совпасть даже при промежуточном движении; эти чтения движение не запускают.
 
-### Пример 3. Полная функция сравнения
+### Полная функция сравнения
 
 ```vb
 # Полная функция сравнения
@@ -174,3 +171,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - expected — пример координаты/высоты/направления, не аргумент нативной команды. PredictionEquals проверяет UO.Self(), читает значение один раз и возвращает 1=TRUE при равенстве, иначе 0=FALSE. Весь код функции показан ниже Main. Совпадение одного компонента не означает прибытие.
+
+---
+
+[ru](API-UO-PredictedZ) · [en](API-UO-PredictedZ-en) · [uk](API-UO-PredictedZ-uk) · [de](API-UO-PredictedZ-de) · [fr](API-UO-PredictedZ-fr) · [it](API-UO-PredictedZ-it) · [es](API-UO-PredictedZ-es) · [zh-tw](API-UO-PredictedZ-zh-tw) · [ja](API-UO-PredictedZ-ja) · [ko](API-UO-PredictedZ-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

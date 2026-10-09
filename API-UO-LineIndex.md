@@ -1,10 +1,9 @@
 # UO.LineIndex
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает текущий индекс выбранной записи, если она ещё хранится в журнале.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.LineIndex() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,48 @@ Integer — текущий индекс от 0 (самая новая строк
 - Индекс пересчитывается по идентичности записи. Новые сообщения увеличивают его. Старый сохранённый индекс не является постоянным ID; для текста безопаснее GetFoundedText.
 - порядок индексов адаптирован к Basic: https://forum.yoko.com.ua/viewtopic.php?p=27633 .
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Возвращает текущий индекс выбранной записи, если она ещё хранится в журнале.
+
+Зарегистрированные формы:
+```text
+UO.LineIndex() -> Any
+```
+
+Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+
+Проверенный фрагмент C#:
+```csharp
+case "lineindex": return new InjectionValue(GetFoundedTextIndex());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetFoundedTextIndex
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Индекс пересчитывается по идентичности записи. Новые сообщения увеличивают его. Старый сохранённый индекс не является постоянным ID; для текста безопаснее GetFoundedText.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetFoundedTextIndex() => selectedJournalEntry != null && bridge is IApiJournalReader reader
+            ? reader.FindJournalEntryIndex(selectedJournalEntry.Identity) : foundedTextIndex;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetFoundedTextIndex`.
+
+Integer — текущий индекс от 0 (самая новая строка). -1 означает, что выбора нет либо выбранная запись уже удалена/вытеснена. Это не результат InJournal: из индекса не нужно вычитать 1.
+
+
 ## Примеры
 
-### Пример 1. Индекс найденной записи
+### Индекс найденной записи
 
 ```vb
 # Индекс найденной записи
@@ -60,7 +96,7 @@ END SUB
 - Getter без аргументов читает выбор текущего скрипта. 0 — новая строка, -1 — нет строки в текущем буфере.
 - Текст берётся из сохранённой записи, чтобы новые сообщения не подменили его.
 
-### Пример 2. Проверить прямое чтение
+### Проверить прямое чтение
 
 ```vb
 # Проверить прямое чтение
@@ -86,7 +122,7 @@ END SUB
 - Journal(0) выбирает последнюю запись; проверка исключает пустой журнал.
 - Пустой text допускается у действующей записи.
 
-### Пример 3. Обновить индекс после ожидания
+### Обновить индекс после ожидания
 
 ```vb
 # Обновить индекс после ожидания
@@ -114,3 +150,9 @@ END SUB
 
 - Ожидание 100 мс позволяет прийти новым сообщениям. after заново находит ту же запись.
 - after может увеличиться или стать -1 при удалении; GetFoundedText всё ещё содержит сохранённый текст.
+
+---
+
+[ru](API-UO-LineIndex) · [en](API-UO-LineIndex-en) · [uk](API-UO-LineIndex-uk) · [de](API-UO-LineIndex-de) · [fr](API-UO-LineIndex-fr) · [it](API-UO-LineIndex-it) · [es](API-UO-LineIndex-es) · [zh-tw](API-UO-LineIndex-zh-tw) · [ja](API-UO-LineIndex-ja) · [ko](API-UO-LineIndex-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

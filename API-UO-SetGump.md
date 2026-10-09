@@ -1,107 +1,142 @@
 # UO.SetGump
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Меняет поле существующего серверного gump.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.SetGump(identifier:Any, key:Any, stateValue:Any) -> Unit
 UO.SetGump(gumpId:Any, identifier:Any, key:Any, stateValue:Any) -> Unit
+UO.SetGump(identifier:Any, key:Any, stateValue:Any) -> Unit
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `identifier` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `key` | Named runtime value (String); use the exact registered/saved name expected by SetGump. |
-| `stateValue` | Boolean-like value: TRUE/1 enables the option and FALSE/0 disables it unless Behavior documents another numeric mode. |
-| `gumpId` | Numeric identifier (Variant). Use the ID domain documented by this command; 0 is a sentinel only when Behavior/Notes explicitly says so. |
+- `gumpId` — Только форма с четырьмя аргументами: serial/id либо нулевой индекс gump. Форма с тремя использует -1 — выбранный/последний gump.
+- `identifier` — Строка "checkbox", "radio" либо "textentry", регистр не важен. Неподдерживаемое имя не меняет поле.
+- `key` — Integer: сначала LocalSerial/ID элемента, затем нулевой индекс среди элементов указанного вида. Нет элемента — сообщение об ошибке.
+- `stateValue` — Для checkbox/radio: "checked", "true" без учёта регистра либо ненулевой распознанный Integer включает; другое выключает. Для textentry — весь текст через ToString.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
+- Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. SetGump
+
+Меняет поле существующего серверного gump.
+
+SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SetGump`.
+
+#### 2. SetGumpValue
+
+SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
+
+Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetGumpValue`.
+
+#### 3. TrySetGumpValueUnsafe
+
+Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TrySetGumpValueUnsafe`.
+
+Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.SetGump(0, 0, 0)
-END SUB
+# Прямой вызов
+#
+# Меняет поле существующего серверного gump.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Меняет поле существующего серверного gump.
+
+    # Меняет поле существующего серверного gump.
+    If UO.GetGumpsCount() > 0 Then
+        UO.SetGump("checkbox", 0, 1)
+    End If
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Меняет поле существующего серверного gump.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.SetGump(0, 0, 0, 0)
-END SUB
+# Явный вариант
+#
+# Меняет поле существующего серверного gump.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже
+    # существующего gump и не регистрирует hook ожидания нового окна.
+
+    # SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
+    If UO.GetGumpsCount() > 0 Then
+        UO.SetGump(0, "textentry", 0, "Example")
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- SetGumpValue вызывает TrySetGumpValue; при 0 выводит сообщение. Меняет локальное поле уже существующего gump и не регистрирует hook ожидания нового окна.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.SetGump(1, 2, 3)
-END SUB
+# Полная вспомогательная функция
+#
+# Меняет поле существующего серверного gump.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте
+    # кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
+
+    # Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
+    If UO.GetGumpsCount() > 0 Then
+        UO.SetGump("radio", 0, "true")
+        UO.SetGump("checkbox", 0, 0)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = 0 # gumpId
-    VAR arg2 = 2 # identifier
-    VAR arg3 = 3 # key
-    VAR arg4 = 4 # stateValue
-    UO.SetGump(arg1, arg2, arg3, arg4)
-END SUB
-```
+- Изменение checkbox/textentry не отправляет ответ серверу само по себе. Для ответа выбирайте кнопку через SendGumpSelect/WaitGump; радиокнопки обрабатываются отдельным видом.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 1 # identifier
-        VAR arg2 = 2 # key
-        VAR arg3 = 3 # stateValue
-        UO.SetGump(arg1, arg2, arg3)
-    END IF
-END SUB
-```
+[ru](API-UO-SetGump) · [en](API-UO-SetGump-en) · [uk](API-UO-SetGump-uk) · [de](API-UO-SetGump-de) · [fr](API-UO-SetGump-fr) · [it](API-UO-SetGump-it) · [es](API-UO-SetGump-es) · [zh-tw](API-UO-SetGump-zh-tw) · [ja](API-UO-SetGump-ja) · [ko](API-UO-SetGump-ko)
 
-### Пример 6
-
-```vb
-SUB RunAction()
-    VAR arg1 = 1 # identifier
-    VAR arg2 = 2 # key
-    VAR arg3 = 3 # stateValue
-    UO.SetGump(arg1, arg2, arg3)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.SetGump`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

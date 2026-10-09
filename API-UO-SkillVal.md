@@ -1,104 +1,164 @@
 # UO.SkillVal
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читает legacy-значение навыкa или его режим/прирост.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.SkillVal(skillName:String) -> Integer
 UO.SkillVal(skill:Any, variant:Any) -> Integer
+UO.SkillVal(skillName:String) -> Integer
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `skillName` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `skill` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `variant` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `variant` — Необязательный Integer: 0 — эффективное значение (по умолчанию), 1 — базовое значение, 2 — прирост базового значения от первого чтения этого навыка в runtime, 3 — режим блокировки.
+- `skillName` — Имя из словаря runtime skillNameToSkillId, например "Mining". Регистр не важен, но пробелы не обрезаются и _ не заменяется. Числовой текст в этой legacy-функции не является индексом; неизвестное имя выводит сообщение и даёт 0.
+- `skill` — Имя из словаря runtime skillNameToSkillId, например "Mining". Регистр не важен, но пробелы не обрезаются и _ не заменяется. Числовой текст в этой legacy-функции не является индексом; неизвестное имя выводит сообщение и даёт 0.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer: варианты 0/1/2 — десятые очка навыка (951 = 95.1); вариант 3 — режим 0/1/2 либо -1, если нет Player/навыка. Неизвестное имя/вариант даёт 0. Вариант 2 может быть отрицательным, если base ниже сохранённого baseline runtime, в том числе при отсутствии Player и base=0. Это не Boolean.
 
-`skillName` — Exact/case-insensitive skill name accepted by the runtime skill table, or the numeric/object alternative explicitly shown by the signature.
+## Поведение
+
+- Перед выбором variant берётся SkillBaseVal и, если навык впервые читается, сохраняется baseline. Поэтому даже чтение variant=0/1/3 устанавливает начальную точку будущего прироста variant=2.
+- Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. SkillVal
+
+Читает legacy-значение навыкa или его режим/прирост.
+
+Перед выбором variant берётся SkillBaseVal и, если навык впервые читается, сохраняется baseline. Поэтому даже чтение variant=0/1/3 устанавливает начальную точку будущего прироста variant=2.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SkillVal`.
+
+#### 2. ConvertSkillName
+
+Перед выбором variant берётся SkillBaseVal и, если навык впервые читается, сохраняется baseline. Поэтому даже чтение variant=0/1/3 устанавливает начальную точку будущего прироста variant=2.
+
+Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ConvertSkillName`.
+
+#### 3. SkillVal
+
+Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
+
+Integer: варианты 0/1/2 — десятые очка навыка (951 = 95.1); вариант 3 — режим 0/1/2 либо -1, если нет Player/навыка. Неизвестное имя/вариант даёт 0. Вариант 2 может быть отрицательным, если base ниже сохранённого baseline runtime, в том числе при отсутствии Player и base=0. Это не Boolean.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SkillVal`.
+
+#### 4. SkillBaseVal
+
+Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
+
+Integer: варианты 0/1/2 — десятые очка навыка (951 = 95.1); вариант 3 — режим 0/1/2 либо -1, если нет Player/навыка. Неизвестное имя/вариант даёт 0. Вариант 2 может быть отрицательным, если base ниже сохранённого baseline runtime, в том числе при отсутствии Player и base=0. Это не Boolean.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SkillBaseVal`.
+
+#### 5. SkillLockVal
+
+Имя из словаря runtime skillNameToSkillId, например "Mining". Регистр не важен, но пробелы не обрезаются и _ не заменяется. Числовой текст в этой legacy-функции не является индексом; неизвестное имя выводит сообщение и даёт 0.
+
+Integer: варианты 0/1/2 — десятые очка навыка (951 = 95.1); вариант 3 — режим 0/1/2 либо -1, если нет Player/навыка. Неизвестное имя/вариант даёт 0. Вариант 2 может быть отрицательным, если base ниже сохранённого baseline runtime, в том числе при отсутствии Player и base=0. Это не Boolean.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SkillLockVal`.
+
+Integer: варианты 0/1/2 — десятые очка навыка (951 = 95.1); вариант 3 — режим 0/1/2 либо -1, если нет Player/навыка. Неизвестное имя/вариант даёт 0. Вариант 2 может быть отрицательным, если base ниже сохранённого baseline runtime, в том числе при отсутствии Player и base=0. Это не Boolean.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.SkillVal(0)
-END SUB
+# Прямой вызов
+#
+# Читает legacy-значение навыкa или его режим/прирост.
+#
+# Integer: варианты 0/1/2 — целые десятые очка навыка (951 означает 95.1); вариант 3 — 0/1/2
+# (рост/снижение/блокировка). Неизвестный навык/вариант даёт 0, поэтому это не Boolean.
+
+Sub Main()
+    # Читает legacy-значение навыкa или его режим/прирост.
+
+    # Читает legacy-значение навыкa или его режим/прирост.
+    UO.Print(UO.SkillVal("Mining"))
+    UO.Print(UO.SkillVal("Mining", 1))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает legacy-значение навыкa или его режим/прирост.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.SkillVal('Hiding')
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает legacy-значение навыкa или его режим/прирост.
+#
+# Integer: варианты 0/1/2 — целые десятые очка навыка (951 означает 95.1); вариант 3 — 0/1/2
+# (рост/снижение/блокировка). Неизвестный навык/вариант даёт 0, поэтому это не Boolean.
+
+Sub Main()
+    # Перед выбором variant берётся SkillBaseVal и, если навык впервые читается, сохраняется
+    # baseline. Поэтому даже чтение variant=0/1/3 устанавливает начальную точку будущего прироста
+    # variant=2.
+
+    # Перед выбором variant берётся SkillBaseVal и, если навык впервые читается, сохраняется baseline. Поэтому даже чтение variant=0/1/3 устанавливает начальную точку будущего прироста variant=2.
+    Dim baseline = UO.SkillVal("Mining", 2)
+    UO.Wait(1000)
+    UO.Print(UO.SkillVal("Mining", 2) - baseline)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Перед выбором variant берётся SkillBaseVal и, если навык впервые читается, сохраняется baseline. Поэтому даже чтение variant=0/1/3 устанавливает начальную точку будущего прироста variant=2.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 'Hiding' # skill
-    VAR arg2 = 2 # variant
-    VAR result = UO.SkillVal(arg1, arg2)
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает legacy-значение навыкa или его режим/прирост.
+#
+# Integer: варианты 0/1/2 — целые десятые очка навыка (951 означает 95.1); вариант 3 — 0/1/2
+# (рост/снижение/блокировка). Неизвестный навык/вариант даёт 0, поэтому это не Boolean.
+
+Sub Main()
+    # Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения
+    # GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
+
+    # Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
+    Dim lockMode = UO.SkillVal("Mining", 3)
+    If lockMode = 2 Then
+        UO.Print("Skill locked")
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = 'Hiding' # skillName
-    VAR result = UO.SkillVal(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
-```
-
-### Пример 5
-
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'Hiding' # skillName
-    VAR result = UO.SkillVal(arg1)
-    RETURN result
-END FUNCTION
-
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_12`
-- `InjectionScript.Runtime.InjectionApiUO.SkillVal`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+- Некорректный variant выводит сообщение и даёт 0, но baseline уже мог быть создан. Значения GetSkillValue/GetSkillCurrentValue измеряются очками Decimal и имеют другой масштаб.
 
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-SkillVal) · [en](API-UO-SkillVal-en) · [uk](API-UO-SkillVal-uk) · [de](API-UO-SkillVal-de) · [fr](API-UO-SkillVal-fr) · [it](API-UO-SkillVal-it) · [es](API-UO-SkillVal-es) · [zh-tw](API-UO-SkillVal-zh-tw) · [ja](API-UO-SkillVal-ja) · [ko](API-UO-SkillVal-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

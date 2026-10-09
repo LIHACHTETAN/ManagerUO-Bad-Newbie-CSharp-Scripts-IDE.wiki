@@ -32,6 +32,8 @@ AS 本身不回傳值。讀取變數會取得所儲存的種類和值。邏輯�
 - AS Boolean 將原值與數值零比較：非零數字變 1，零變 0。不會辨識單字，連文字 "false" 都變 1。CBool 會先轉成數字。請使用數值/邏輯值，或明確將文字與預期單字比較。
 - AS String 使用引擎的文字表示。AS Double/Single/Decimal 以小數點解析數值文字。數值 AS 把 Array 轉成 0，但對 Object 和無效數值文字產生可由 TRY/CATCH 處理的錯誤。CInt/CLng/CDbl/CSng/CBool 則採用寬鬆讀取：無法辨識的文字、Array、Object 或 Unit 先變成 0。依賴文字轉換前，請先檢查 IsNumeric(value)。
 - 宣告先計算初始值，再套用 AS，最後儲存結果與型別名稱。後續指定重複轉換。浮點值是近似值，不保證精確的十進位金額運算。作用域請見 VAR / DIM，名稱綁定保護請見 CONST。
+- 浮點值先向零截去小數，所得整數必須落在 -2147483648..2147483647。NaN、無限大或溢位會引發可由 TRY/CATCH 處理的錯誤。檢查在使用結果前進行，不會將數字限制為最接近的邊界值。
+- AS Integer/Long/Short/Byte 的指派、具型別參數、欄位寫入與函式回傳均適用此規則。指派失敗時保留舊值，FINALLY 仍會執行；運算式求值時已發生的副作用不會復原。
 - As 也支援已宣告的 Structure 名稱。該型別的 VAR 與 DIM 若無初始設定式，會建立預設欄位。只接受同一宣告型別，不會在不同結構型別間轉換。巢狀值複製與參考欄位詳見 Structure / New。
 
 ## 範例
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant 先存 Integer 7，再存 String "ore"。text AS String 一開始為空。CStr(12) 產生文字 "12"；兩段文字相接得到 "ore12"，由 Main 回傳。Variant 允許改變值種類。
 
+### 4. 遇到無效數字時保留原本的延遲
+
+```vb
+# delay 初值為 350 毫秒。CDbl("1e40") 超出 Integer 範圍，指派失敗，CATCH 將 rejected 設為 TRUE，而 delay 仍是 350。Main 回傳 "350:1"。範例不等待也不移動角色，只示範處理錯誤計算。
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**參數與執行說明:**
+
+delay 初值為 350 毫秒。CDbl("1e40") 超出 Integer 範圍，指派失敗，CATCH 將 rejected 設為 TRUE，而 delay 仍是 350。Main 回傳 "350:1"。範例不等待也不移動角色，只示範處理錯誤計算。
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

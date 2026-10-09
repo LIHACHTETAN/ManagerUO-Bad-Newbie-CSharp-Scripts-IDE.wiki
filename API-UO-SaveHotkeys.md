@@ -1,87 +1,125 @@
 # UO.SaveHotkeys
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Writes the current macro list to the active profile's `macros.xml`. The file is stored under the current server-name/character profile directory.
+Сохраняет макросы и горячие клавиши.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.SaveHotkeys() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-## Ограничения
+- SaveHotkeys вызывает _world.Macros.Save через Invoke. Сохраняется локальная таблица макросов текущего профиля.
+- Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
 
-This is the embedded ClassicUO macro profile, not a separate legacy Injection hotkey-file format.
+### Внутренние функции: от вызова до результата
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Сохраняет макросы и горячие клавиши.
+
+SaveHotkeys вызывает _world.Macros.Save через Invoke. Сохраняется локальная таблица макросов текущего профиля.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. SaveHotkeys
+
+SaveHotkeys вызывает _world.Macros.Save через Invoke. Сохраняется локальная таблица макросов текущего профиля.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SaveHotkeys`.
+
+Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Сохраняет макросы и горячие клавиши.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Сохраняет макросы и горячие клавиши.
+
+    # Сохраняет макросы и горячие клавиши.
     UO.SaveHotkeys()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Сохраняет макросы и горячие клавиши.
+
+### Явный вариант
 
 ```vb
-SUB Main()
+# Явный вариант
+#
+# Сохраняет макросы и горячие клавиши.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # SaveHotkeys вызывает _world.Macros.Save через Invoke. Сохраняется локальная таблица макросов
+    # текущего профиля.
+
+    # SaveHotkeys вызывает _world.Macros.Save через Invoke. Сохраняется локальная таблица макросов текущего профиля.
+    UO.Print(UO.ProfileName())
     UO.SaveHotkeys()
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- SaveHotkeys вызывает _world.Macros.Save через Invoke. Сохраняется локальная таблица макросов текущего профиля.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.SaveHotkeys()
-    END IF
-END SUB
-```
+# Полная вспомогательная функция
+#
+# Сохраняет макросы и горячие клавиши.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 4
+Sub Main()
+    # Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой
+    # команды нет.
 
-```vb
-SUB RunAction()
+    # Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
     UO.SaveHotkeys()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
+    UO.LoadHotkeys()
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.SaveHotkeys(); break;
-```
+[ru](API-UO-SaveHotkeys) · [en](API-UO-SaveHotkeys-en) · [uk](API-UO-SaveHotkeys-uk) · [de](API-UO-SaveHotkeys-de) · [fr](API-UO-SaveHotkeys-fr) · [it](API-UO-SaveHotkeys-it) · [es](API-UO-SaveHotkeys-es) · [zh-tw](API-UO-SaveHotkeys-zh-tw) · [ja](API-UO-SaveHotkeys-ja) · [ko](API-UO-SaveHotkeys-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

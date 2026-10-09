@@ -1,8 +1,6 @@
 # UO.IsFlying
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: ko -->
@@ -158,3 +156,9 @@ END FUNCTION
 **매개변수 및 실행 설명:**
 
 - 비행 지원 서버의 자기 Gargoyle용입니다. EnsureFlight(timeoutMs)는 비행 확인 시 1/TRUE, 아니면 0/FALSE입니다. 한도 2000 ms, 확인 간격 50 ms. 이미 비행 중이면 요청하지 않으며 그 외에도 최대 한 번만 요청합니다. 스크립트 일시정지나 실행 지연으로 실제 시간은 길어질 수 있습니다.
+
+---
+
+[ru](API-UO-IsFlying) · [en](API-UO-IsFlying-en) · [uk](API-UO-IsFlying-uk) · [de](API-UO-IsFlying-de) · [fr](API-UO-IsFlying-fr) · [it](API-UO-IsFlying-it) · [es](API-UO-IsFlying-es) · [zh-tw](API-UO-IsFlying-zh-tw) · [ja](API-UO-IsFlying-ja) · [ko](API-UO-IsFlying-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

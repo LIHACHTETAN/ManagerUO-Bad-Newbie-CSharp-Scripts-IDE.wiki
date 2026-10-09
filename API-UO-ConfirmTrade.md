@@ -91,6 +91,7 @@ SUB Main()
     # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер
     # (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
 
+    # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер (см. синтаксис этой команды). HEX показывает числовой serial; CStr — число или строку.
     VAR result = UO.ConfirmTrade(1)
     IF result = TRUE THEN
         UO.Print("Local request processed")
@@ -125,6 +126,7 @@ SUB Main()
     # состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что
     # состав предметов не изменился.
 
+    # ConfirmTrade и запись своего TradeCheck отправляют пакет только при изменении согласия. Чужое согласие задаёт сервер. CancelTrade отправляет отмену один раз. 1/TRUE — локальное состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что состав предметов не изменился.
     VAR tradeNumber = 2
     IF UO.TradeCount() >= tradeNumber THEN
         VAR result = UO.ConfirmTrade(tradeNumber)
@@ -159,6 +161,7 @@ SUB Main()
     # риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия
     # expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
 
+    # Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают риск ошибки, но несколько вызовов не атомарны: окно может смениться между ними. Для действия expectedPartner — сохранённый serial персонажа; это не проверка цены или содержимого обмена.
     VAR expectedPartner = UO.GetTradeOpponent(1)
     VAR result = ApplyToPartner(1, expectedPartner)
     UO.Print(CStr(result))
@@ -181,6 +184,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-ConfirmTrade-en) · [ru](API-UO-ConfirmTrade) · [uk](API-UO-ConfirmTrade-uk) · [fr](API-UO-ConfirmTrade-fr) · [de](API-UO-ConfirmTrade-de) · [it](API-UO-ConfirmTrade-it) · [es](API-UO-ConfirmTrade-es) · [zh-tw](API-UO-ConfirmTrade-zh-tw) · [ja](API-UO-ConfirmTrade-ja) · [ko](API-UO-ConfirmTrade-ko)
+[ru](API-UO-ConfirmTrade) · [en](API-UO-ConfirmTrade-en) · [uk](API-UO-ConfirmTrade-uk) · [de](API-UO-ConfirmTrade-de) · [fr](API-UO-ConfirmTrade-fr) · [it](API-UO-ConfirmTrade-it) · [es](API-UO-ConfirmTrade-es) · [zh-tw](API-UO-ConfirmTrade-zh-tw) · [ja](API-UO-ConfirmTrade-ja) · [ko](API-UO-ConfirmTrade-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

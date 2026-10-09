@@ -119,6 +119,6 @@ End Sub
 
 ---
 
-[en](API-JsonBoolean-en) · [ru](API-JsonBoolean) · [uk](API-JsonBoolean-uk) · [fr](API-JsonBoolean-fr) · [de](API-JsonBoolean-de) · [it](API-JsonBoolean-it) · [es](API-JsonBoolean-es) · [zh-tw](API-JsonBoolean-zh-tw) · [ja](API-JsonBoolean-ja) · [ko](API-JsonBoolean-ko)
+[ru](API-JsonBoolean) · [en](API-JsonBoolean-en) · [uk](API-JsonBoolean-uk) · [de](API-JsonBoolean-de) · [fr](API-JsonBoolean-fr) · [it](API-JsonBoolean-it) · [es](API-JsonBoolean-es) · [zh-tw](API-JsonBoolean-zh-tw) · [ja](API-JsonBoolean-ja) · [ko](API-JsonBoolean-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,8 @@
 # ArrayContains
 
-[Русский](API-ArrayContains) · [English](API-ArrayContains-en) · [Українська](API-ArrayContains-uk) · [Deutsch](API-ArrayContains-de) · [Français](API-ArrayContains-fr) · [Italiano](API-ArrayContains-it) · [Español](API-ArrayContains-es) · [繁體中文](API-ArrayContains-zh-tw) · [日本語](API-ArrayContains-ja) · [한국어](API-ArrayContains-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: it -->
 
 Verifica se un valore è fra gli elementi consentiti o già elaborati di un array.
@@ -163,3 +160,9 @@ END SUB
 
 - route contiene point, non sameCoordinates. Coordinate uguali non rendono identici due array: risultato 1|0.
 - Query locale: nessun server, spostamento o modifica dell’array. Gli esempi usano dati prestabiliti, non l’inventario corrente.
+
+---
+
+[ru](API-ArrayContains) · [en](API-ArrayContains-en) · [uk](API-ArrayContains-uk) · [de](API-ArrayContains-de) · [fr](API-ArrayContains-fr) · [it](API-ArrayContains-it) · [es](API-ArrayContains-es) · [zh-tw](API-ArrayContains-zh-tw) · [ja](API-ArrayContains-ja) · [ko](API-ArrayContains-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

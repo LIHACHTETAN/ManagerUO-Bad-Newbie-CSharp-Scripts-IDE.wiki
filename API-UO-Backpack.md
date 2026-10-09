@@ -1,10 +1,9 @@
 # UO.Backpack
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Containers](UO-Topic-containers)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает ID надетого рюкзака текущего персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.Backpack() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -71,7 +68,7 @@ World.Clear удаляет Player; последующие чтения дают 
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести ID
+### Прочитать и вывести ID
 
 ```vb
 # Прочитать и вывести ID
@@ -88,6 +85,7 @@ SUB Main()
     # id сохраняет результат одного вызова; HEX форматирует serial для журнала. Пример ничего не
     # выбирает и не использует.
 
+    # id сохраняет результат одного вызова; HEX форматирует serial для журнала. Пример ничего не выбирает и не использует.
     VAR id = UO.Backpack()
     UO.Print('ID: ' + HEX(id))
 END SUB
@@ -97,7 +95,7 @@ END SUB
 
 - id сохраняет результат одного вызова; HEX форматирует serial для журнала. Пример ничего не выбирает и не использует.
 
-### Пример 2. Обнаружить изменение ID
+### Обнаружить изменение ID
 
 ```vb
 # Обнаружить изменение ID
@@ -114,6 +112,7 @@ SUB Main()
     # before/after читаются с интервалом 250 мс. WAIT добавлен только в пример. Равенство означает
     # одинаковые конечные ID; промежуточные изменения могут быть пропущены.
 
+    # before/after читаются с интервалом 250 мс. WAIT добавлен только в пример. Равенство означает одинаковые конечные ID; промежуточные изменения могут быть пропущены.
     VAR before = UO.Backpack()
     WAIT(250)
     VAR after = UO.Backpack()
@@ -127,7 +126,7 @@ END SUB
 
 - before/after читаются с интервалом 250 мс. WAIT добавлен только в пример. Равенство означает одинаковые конечные ID; промежуточные изменения могут быть пропущены.
 
-### Пример 3. Полная функция IsOwnSerial
+### Полная функция IsOwnSerial
 
 ```vb
 # Полная функция IsOwnSerial
@@ -145,6 +144,7 @@ SUB Main()
     # возвращает Integer Boolean: 1=TRUE для текущего ненулевого собственного ID, иначе 0=FALSE.
     # Определение функции приведено полностью; target не изменяется.
 
+    # candidate — сохранённый ID LastTarget. IsOwnSerial(candidate) принимает один serial и возвращает Integer Boolean: 1=TRUE для текущего ненулевого собственного ID, иначе 0=FALSE. Определение функции приведено полностью; target не изменяется.
     VAR candidate = UO.LastTarget()
     IF IsOwnSerial(candidate) = TRUE THEN
         UO.Print('Own object selected')
@@ -162,3 +162,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - candidate — сохранённый ID LastTarget. IsOwnSerial(candidate) принимает один serial и возвращает Integer Boolean: 1=TRUE для текущего ненулевого собственного ID, иначе 0=FALSE. Определение функции приведено полностью; target не изменяется.
+
+---
+
+[ru](API-UO-Backpack) · [en](API-UO-Backpack-en) · [uk](API-UO-Backpack-uk) · [de](API-UO-Backpack-de) · [fr](API-UO-Backpack-fr) · [it](API-UO-Backpack-it) · [es](API-UO-Backpack-es) · [zh-tw](API-UO-Backpack-zh-tw) · [ja](API-UO-Backpack-ja) · [ko](API-UO-Backpack-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

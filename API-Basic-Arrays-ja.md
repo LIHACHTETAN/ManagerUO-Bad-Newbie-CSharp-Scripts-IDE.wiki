@@ -39,6 +39,7 @@ DIM と REDIM は値を返しません（Unit）。items[i] は格納値を実�
 - 添字はゼロ始まりのみです。DIM items[2]=5 などの DIM/REDIM 初期化式は SC014 で拒否されるため、各要素を別の行で設定します。不正な添字、存在しない要素、未初期化の読み取りは捕捉可能なエラーです。
 - この Basic 方言の動的な要素種類と多次元 PRESERVE は VB.NET の型付き配列とは異なります。格納した真偽値は 1/0 ですが、一般の数値や配列長は成功フラグではありません。
 - RETURN array は配列の参照を返し、作成した関数の終了後もデータは有効です。別の変数への代入は要素をコピーしません。共通関数で Module フィールド用の配列を作れます。独立した実行では DIM を実行するたびに新しい配列を作ります。
+- DIM / index: 浮動小数点値は最初にゼロ方向へ切り捨てます。その整数が -2147483648..2147483647 に収まらなければなりません。NaN、無限大、オーバーフローは TRY/CATCH で処理できるエラーです。使用前に検査し、範囲の端への置き換えは行いません。
 
 ## 使用例
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

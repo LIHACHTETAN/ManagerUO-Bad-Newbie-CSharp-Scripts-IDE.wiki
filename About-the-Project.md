@@ -2,7 +2,7 @@
 
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-![ClassicUO в украинском тёмно-золотом стиле](images/classicuo-overview-ukrainian.png)
+
 
 **ClassicUO - Bad Newbie & Basic IDE Edition** — неофициальная расширенная редакция ClassicUO для пользователей, которым нужны глубокая настройка интерфейса и встроенная среда автоматизации Basic.
 

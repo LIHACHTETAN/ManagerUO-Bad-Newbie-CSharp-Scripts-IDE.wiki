@@ -1,93 +1,116 @@
 # UO.SetSilentMode
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`False`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`True`), those helpers return data without automatic Info Window output.
+Меняет локальный флаг SilentMode runtime.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.SetSilentMode(Value:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `Value` — 0 выключает; любое ненулевое целое включает.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`Value` — TRUE/FALSE or 1/0.
+## Поведение
 
-## Ограничения
+- Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
 
-`FillInfoWindow`/explicit Info Window writes are not suppressed by this setting.
+### Внутренние функции: от вызова до результата
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Меняет локальный флаг SilentMode runtime.
+
+Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GumpLinesResult
+
+Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GumpLinesResult`.
+
+Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.SetSilentMode(False)
-    VAR lines = UO.GetGumpButtonsDescription(0)
 
-    UO.SetSilentMode(True)
-END SUB
-```
+Sub Main()
+    # Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты
+    # GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в
+    # текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый
+    # массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
 
-### Пример 2
-
-```vb
-SUB Main()
     UO.SetSilentMode(1)
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # Value
-    UO.SetSilentMode(arg1)
-END SUB
+
+Sub Main()
+    # Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты
+    # GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в
+    # текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый
+    # массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+    UO.SetSilentMode(0)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Value
-    UO.SetSilentMode(arg1)
-END SUB
 
-SUB Main()
-    ReadResult()
-END SUB
+Sub Main()
+    # Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты
+    # GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в
+    # текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый
+    # массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
+
+    ApplyValue(1)
+End Sub
+
+Sub ApplyValue(value)
+    UO.SetSilentMode(value)
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Сохраняет SilentMode как 0/1. GumpLinesResult читает флаг: при 0 непустые результаты GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription дополнительно печатаются в текстовое окно и открывают его; при 1 этот дополнительный показ подавляется. Возвращаемый массив не меняется. Другие Print, звуки и сообщения сервера не подавляются.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionValue.Unit;
-```
+[ru](API-UO-SetSilentMode) · [en](API-UO-SetSilentMode-en) · [uk](API-UO-SetSilentMode-uk) · [de](API-UO-SetSilentMode-de) · [fr](API-UO-SetSilentMode-fr) · [it](API-UO-SetSilentMode-it) · [es](API-UO-SetSilentMode-es) · [zh-tw](API-UO-SetSilentMode-zh-tw) · [ja](API-UO-SetSilentMode-ja) · [ko](API-UO-SetSilentMode-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

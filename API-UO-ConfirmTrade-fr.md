@@ -175,6 +175,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-ConfirmTrade-en) · [ru](API-UO-ConfirmTrade) · [uk](API-UO-ConfirmTrade-uk) · [fr](API-UO-ConfirmTrade-fr) · [de](API-UO-ConfirmTrade-de) · [it](API-UO-ConfirmTrade-it) · [es](API-UO-ConfirmTrade-es) · [zh-tw](API-UO-ConfirmTrade-zh-tw) · [ja](API-UO-ConfirmTrade-ja) · [ko](API-UO-ConfirmTrade-ko)
+[ru](API-UO-ConfirmTrade) · [en](API-UO-ConfirmTrade-en) · [uk](API-UO-ConfirmTrade-uk) · [de](API-UO-ConfirmTrade-de) · [fr](API-UO-ConfirmTrade-fr) · [it](API-UO-ConfirmTrade-it) · [es](API-UO-ConfirmTrade-es) · [zh-tw](API-UO-ConfirmTrade-zh-tw) · [ja](API-UO-ConfirmTrade-ja) · [ko](API-UO-ConfirmTrade-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

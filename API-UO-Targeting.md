@@ -1,10 +1,9 @@
 # UO.Targeting
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет наличие активного курсора выбора цели в клиенте.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.Targeting() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,47 @@ Integer 1 — TargetManager.IsTargeting установлен; 0 — активн
 - Читает состояние один раз; не ждёт появления курсора.
 - Для ожидания серверного прицела после игрового действия используйте WaitForTarget. Для результата локального ClientRequest* — WaitForClientTargetResponse.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. IsTargeting
+
+Проверяет наличие активного курсора выбора цели в клиенте.
+
+Зарегистрированные формы:
+```text
+UO.Targeting() -> Integer
+```
+
+Читает состояние один раз; не ждёт появления курсора.
+
+Проверенный фрагмент C#:
+```csharp
+public int IsTargeting() => bridge.IsTargeting();
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `IsTargeting`.
+
+#### 2. IsTargeting
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Для ожидания серверного прицела после игрового действия используйте WaitForTarget. Для результата локального ClientRequest* — WaitForClientTargetResponse.
+
+Проверенный фрагмент C#:
+```csharp
+public int IsTargeting() => Invoke(() => _world.TargetManager.IsTargeting ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsTargeting`.
+
+Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
+
+
 ## Примеры
 
-### Пример 1. Показать состояние
+### Показать состояние
 
 ```vb
 # Показать состояние
@@ -42,12 +77,6 @@ Integer 1 — TargetManager.IsTargeting установлен; 0 — активн
 #
 # Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и
 # локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # Аргументов нет.
@@ -62,7 +91,7 @@ END SUB
 - Аргументов нет.
 - Выводится 1 или 0.
 
-### Пример 2. Отменить открытый курсор
+### Отменить открытый курсор
 
 ```vb
 # Отменить открытый курсор
@@ -71,12 +100,6 @@ END SUB
 #
 # Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и
 # локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # Условие проверяет активный курсор.
@@ -93,7 +116,7 @@ END SUB
 - Условие проверяет активный курсор.
 - CancelTarget в этом клиенте также очищает подготовленные ответы.
 
-### Пример 3. После запроса игрового действия
+### После запроса игрового действия
 
 ```vb
 # После запроса игрового действия
@@ -102,12 +125,6 @@ END SUB
 #
 # Integer 1 — TargetManager.IsTargeting установлен; 0 — активного курсора нет. Учитывается и
 # локальный callback-прицел. Это не serial и не состояние очереди WaitTarget.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # UseSkill запрашивает навык, WaitForTarget ждёт до 3000 мс.
@@ -127,3 +144,9 @@ END SUB
 
 - UseSkill запрашивает навык, WaitForTarget ждёт до 3000 мс.
 - TargetToObject отвечает только на активный серверный target; при тайм-ауте ветка не выполняется.
+
+---
+
+[ru](API-UO-Targeting) · [en](API-UO-Targeting-en) · [uk](API-UO-Targeting-uk) · [de](API-UO-Targeting-de) · [fr](API-UO-Targeting-fr) · [it](API-UO-Targeting-it) · [es](API-UO-Targeting-es) · [zh-tw](API-UO-Targeting-zh-tw) · [ja](API-UO-Targeting-ja) · [ko](API-UO-Targeting-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

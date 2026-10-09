@@ -37,6 +37,7 @@ left MOD right
 - 整數 +、-、* 與取負號溢位時保留低 32 位元，不會自動擴大整數型別。若允許近似值，大數計算前可先將一個運算元轉成 Decimal；浮點運算仍有二進位捨入誤差。
 - 一般數值運算子不會自動解析文字。String+String 串接文字，String+Integer 會失敗。需要解析數字文字時請明確呼叫 CDbl 等轉換。中置 MOD 對整數文字的解析比獨立 BasicMod 函式嚴格。
 - 解譯器依運算式順序計算運算元、選取運算子權杖並產生 InjectionValue。括號內的運算式會先完成。除非運算元本身呼叫相關 API，否則不會移動、等待或發出網路要求。
+- MOD: 浮點值先向零截去小數，所得整數必須落在 -2147483648..2147483647。NaN、無限大或溢位會引發可由 TRY/CATCH 處理的錯誤。檢查在使用結果前進行，不會將數字限制為最接近的邊界值。
 
 ## 範例
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

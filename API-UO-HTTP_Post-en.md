@@ -1,11 +1,9 @@
 # UO.HTTP_Post
 
-[Русский](API-UO-HTTP_Post) · [English](API-UO-HTTP_Post-en) · [Українська](API-UO-HTTP_Post-uk) · [Deutsch](API-UO-HTTP_Post-de) · [Français](API-UO-HTTP_Post-fr) · [Italiano](API-UO-HTTP_Post-it) · [Español](API-UO-HTTP_Post-es) · [繁體中文](API-UO-HTTP_Post-zh-tw) · [日本語](API-UO-HTTP_Post-ja) · [한국어](API-UO-HTTP_Post-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-en) · [UO.HTTP_Post](API-UO-HTTP_Post-en) · [UO.HTTP_Body](API-UO-HTTP_Body-en) · [UO.HTTP_Header](API-UO-HTTP_Header-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Sends text to your HTTP service using POST and returns its response text. A script can report a stopped route. This is not a ready-made Telegram/Discord command: their protocol, authentication and request format require separate support.
 
@@ -153,3 +151,9 @@ END SUB
 
 - firstReply and firstHeaders retain the POST response. The next GET replaces the internal buffers but not those local variables.
 - The example.com URLs are illustrative and do not provide this service. Replace them with your endpoints; running an example performs real HTTP requests. No game actions are performed.
+
+---
+
+[ru](API-UO-HTTP_Post) · [en](API-UO-HTTP_Post-en) · [uk](API-UO-HTTP_Post-uk) · [de](API-UO-HTTP_Post-de) · [fr](API-UO-HTTP_Post-fr) · [it](API-UO-HTTP_Post-it) · [es](API-UO-HTTP_Post-es) · [zh-tw](API-UO-HTTP_Post-zh-tw) · [ja](API-UO-HTTP_Post-ja) · [ko](API-UO-HTTP_Post-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

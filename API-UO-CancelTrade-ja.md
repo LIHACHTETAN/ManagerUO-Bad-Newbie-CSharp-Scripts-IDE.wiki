@@ -165,6 +165,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-CancelTrade-en) · [ru](API-UO-CancelTrade) · [uk](API-UO-CancelTrade-uk) · [fr](API-UO-CancelTrade-fr) · [de](API-UO-CancelTrade-de) · [it](API-UO-CancelTrade-it) · [es](API-UO-CancelTrade-es) · [zh-tw](API-UO-CancelTrade-zh-tw) · [ja](API-UO-CancelTrade-ja) · [ko](API-UO-CancelTrade-ko)
+[ru](API-UO-CancelTrade) · [en](API-UO-CancelTrade-en) · [uk](API-UO-CancelTrade-uk) · [de](API-UO-CancelTrade-de) · [fr](API-UO-CancelTrade-fr) · [it](API-UO-CancelTrade-it) · [es](API-UO-CancelTrade-es) · [zh-tw](API-UO-CancelTrade-zh-tw) · [ja](API-UO-CancelTrade-ja) · [ko](API-UO-CancelTrade-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

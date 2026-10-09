@@ -1,11 +1,8 @@
 # UO.CallSub
 
-[Русский](API-UO-CallSub) · [English](API-UO-CallSub-en) · [Українська](API-UO-CallSub-uk) · [Deutsch](API-UO-CallSub-de) · [Français](API-UO-CallSub-fr) · [Italiano](API-UO-CallSub-it) · [Español](API-UO-CallSub-es) · [繁體中文](API-UO-CallSub-zh-tw) · [日本語](API-UO-CallSub-ja) · [한국어](API-UO-CallSub-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: en -->
 
 Requests a separate task for a procedure already known to the manager. Use it to start a monitor or independent job from a controller. It is asynchronous, unlike an ordinary Basic call that waits for a result.
@@ -206,3 +203,9 @@ End Sub
 
 - The calls start WeightWatch and ManaWatch independently. They do not share local variables; output ordering is not guaranteed.
 - Save each example as a separate file, load it in the IDE/manager and start Main so the other procedures are registered. WeightWatch/ManaWatch are fully defined teaching helpers: three weight/mana samples, Wait(1000) meaning 1000 ms, output only while in the world. They are finite monitors; pauses can extend elapsed time. The two-task example requires concurrent procedures to be enabled.
+
+---
+
+[ru](API-UO-CallSub) · [en](API-UO-CallSub-en) · [uk](API-UO-CallSub-uk) · [de](API-UO-CallSub-de) · [fr](API-UO-CallSub-fr) · [it](API-UO-CallSub-it) · [es](API-UO-CallSub-es) · [zh-tw](API-UO-CallSub-zh-tw) · [ja](API-UO-CallSub-ja) · [ko](API-UO-CallSub-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,12 +1,13 @@
 # UO.WaitGumpCheck
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Меняет до трёх полей checkbox у текущего gump.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.WaitGumpCheck(index:Any, state:Any) -> Unit
@@ -14,113 +15,133 @@ UO.WaitGumpCheck(index:Any, state:Any, index2:Any, state2:Any) -> Unit
 UO.WaitGumpCheck(index:Any, state:Any, index2:Any, state2:Any, index3:Any, state3:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `index` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `state` | Boolean-like runtime value: TRUE/1 enables the option and FALSE/0 disables it unless the command documents another numeric mode. |
-| `index2` | Integer control/count/index value (Integer); exact zero/sentinel meaning is documented by this command. |
-| `state2` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `index3` | Integer control/count/index value (Integer); exact zero/sentinel meaning is documented by this command. |
-| `state3` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `index` — Integer ID элемента либо нулевой индекс, как у SetGump. Аргументы идут парами: selector, value.
+- `index2` — Integer ID элемента либо нулевой индекс, как у SetGump. Аргументы идут парами: selector, value.
+- `index3` — Integer ID элемента либо нулевой индекс, как у SetGump. Аргументы идут парами: selector, value.
+- `state` — Значение поля через ToString. Checkbox включает "checked"/"true"/ненулевое число; textentry принимает текст.
+- `text` — Значение поля через ToString. Checkbox включает "checked"/"true"/ненулевое число; textentry принимает текст.
+- `state2` — Значение поля через ToString. Checkbox включает "checked"/"true"/ненулевое число; textentry принимает текст.
+- `text2` — Значение поля через ToString. Checkbox включает "checked"/"true"/ненулевое число; textentry принимает текст.
+- `state3` — Значение поля через ToString. Checkbox включает "checked"/"true"/ненулевое число; textentry принимает текст.
+- `text3` — Значение поля через ToString. Checkbox включает "checked"/"true"/ненулевое число; textentry принимает текст.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- ExecuteLegacyManualAlias проходит аргументы по парам и для каждой вызывает SetGumpValue(-1, "checkbox", selector, value). Все зарегистрированные формы — 2, 4 или 6 аргументов.
+- Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Меняет до трёх полей checkbox у текущего gump.
+
+ExecuteLegacyManualAlias проходит аргументы по парам и для каждой вызывает SetGumpValue(-1, "checkbox", selector, value). Все зарегистрированные формы — 2, 4 или 6 аргументов.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. SetGumpValue
+
+ExecuteLegacyManualAlias проходит аргументы по парам и для каждой вызывает SetGumpValue(-1, "checkbox", selector, value). Все зарегистрированные формы — 2, 4 или 6 аргументов.
+
+Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetGumpValue`.
+
+#### 3. TrySetGumpValueUnsafe
+
+Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TrySetGumpValueUnsafe`.
+
+Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.WaitGumpCheck(0, 0)
-END SUB
+# Прямой вызов
+#
+# Меняет до трёх полей checkbox у текущего gump.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Меняет до трёх полей checkbox у текущего gump.
+
+    # Меняет до трёх полей checkbox у текущего gump.
+    If UO.GetGumpsCount() > 0 Then
+        UO.WaitGumpCheck(0, 1)
+    End If
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Меняет до трёх полей checkbox у текущего gump.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.WaitGumpCheck(0, 0, 0, 0, 0, 0)
-END SUB
+# Явный вариант
+#
+# Меняет до трёх полей checkbox у текущего gump.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # ExecuteLegacyManualAlias проходит аргументы по парам и для каждой вызывает SetGumpValue(-1,
+    # "checkbox", selector, value). Все зарегистрированные формы — 2, 4 или 6 аргументов.
+
+    # ExecuteLegacyManualAlias проходит аргументы по парам и для каждой вызывает SetGumpValue(-1, "checkbox", selector, value). Все зарегистрированные формы — 2, 4 или 6 аргументов.
+    If UO.GetGumpsCount() > 0 Then
+        UO.WaitGumpCheck(0, 1, 1, 0)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- ExecuteLegacyManualAlias проходит аргументы по парам и для каждой вызывает SetGumpValue(-1, "checkbox", selector, value). Все зарегистрированные формы — 2, 4 или 6 аргументов.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.WaitGumpCheck(0, 2)
-END SUB
+# Полная вспомогательная функция
+#
+# Меняет до трёх полей checkbox у текущего gump.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При
+    # отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
+
+    # Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
+    If UO.GetGumpsCount() > 0 Then
+        UO.WaitGumpCheck(0, 1, 1, 0, 2, 1)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = 0 # index
-    VAR arg2 = 2 # state
-    VAR arg3 = 0 # index2
-    VAR arg4 = 4 # state2
-    VAR arg5 = 0 # index3
-    VAR arg6 = 6 # state3
-    UO.WaitGumpCheck(arg1, arg2, arg3, arg4, arg5, arg6)
-END SUB
-```
+- Название Wait не означает ожидание: здесь нет блокировки и нет очереди для будущего gump. При отсутствии поля выводится ошибка. Ответ кнопкой не отправляется.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    UO.WaitGumpCheck(0, 2, 0, 4)
-END SUB
-```
+[ru](API-UO-WaitGumpCheck) · [en](API-UO-WaitGumpCheck-en) · [uk](API-UO-WaitGumpCheck-uk) · [de](API-UO-WaitGumpCheck-de) · [fr](API-UO-WaitGumpCheck-fr) · [it](API-UO-WaitGumpCheck-it) · [es](API-UO-WaitGumpCheck-es) · [zh-tw](API-UO-WaitGumpCheck-zh-tw) · [ja](API-UO-WaitGumpCheck-ja) · [ko](API-UO-WaitGumpCheck-ko)
 
-### Пример 6
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 0 # index
-        VAR arg2 = 2 # state
-        UO.WaitGumpCheck(arg1, arg2)
-    END IF
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB RunAction()
-    VAR arg1 = 0 # index
-    VAR arg2 = 2 # state
-    UO.WaitGumpCheck(arg1, arg2)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-for (int index = 0; index + 1 < arguments.Length; index += 2)
-                        bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1));
-                    break;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

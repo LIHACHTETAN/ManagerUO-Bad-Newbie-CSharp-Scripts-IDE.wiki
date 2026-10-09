@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 サーバーのクエスト矢印の座標を読みます。Trackのローカル矢印とは別です。
 
@@ -42,13 +40,13 @@ Array [exists,x,y]の整数3個。[0]は矢印あり1/true、なし0/false、[1]
 
 プロジェクトのソース: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 関数 `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Track(0)はサーバー矢印を消しません。画面がなくても保存され、開くと表示。画面終了では残り、切断では消去。サーバーは自分の矢印を移動・削除できます。座標は到達可能性の証明ではありません。
 
 SessionCharacterPanelsは完全なパケットを検査しセッションスレッドに保存。bridgeは画面なしで読みます。GetProfileは0xB8を送り25ms間隔で最大3秒待機。Trackは別マーカーを更新。ProfileGump/QuestArrowGumpは同じ記録を表示。矢印はGetGumpsCountに含めません。
 
-プロジェクトのソース: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 関数 `SessionCharacterPanels`.
+プロジェクトのソース: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 関数 `QuestArrow`.
 
 Array [exists,x,y]の整数3個。[0]は矢印あり1/true、なし0/false、[1]はX、[2]はY。なければ[0,0,0]。論理値は[0]だけで配列全体ではありません。複数あれば最初の保存済み矢印を返しID指定はありません。
 
@@ -134,3 +132,9 @@ END FUNCTION
 **パラメーターと実行の説明:**
 
 - ArrowDistanceはGetDistance(x,y)、矢印なしなら−1。2セル以内ならローカルTrackだけを消します。
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

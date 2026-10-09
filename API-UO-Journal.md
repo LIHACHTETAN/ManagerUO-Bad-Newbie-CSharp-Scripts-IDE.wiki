@@ -1,21 +1,18 @@
 # UO.Journal
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает текст строки по текущему индексу и выбирает эту запись для GetFoundedText/Line*.
 
 ## Точный синтаксис
 
 ```text
-UO.Journal(index:Integer) -> String
 UO.Journal(StringIndex:Any) -> Any
+UO.Journal(index:Integer) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -32,9 +29,52 @@ String — текст строки, либо пустая строка при н
 - Прямое чтение сбрасывает ID альтернативы; GetFoundedTextID/FoundedParamId после него дают 0. Сам Journal не пересчитывает LineCount.
 - https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  .
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. GetJournalText
+
+Читает текст строки по текущему индексу и выбирает эту запись для GetFoundedText/Line*.
+
+Зарегистрированные формы:
+```text
+UO.Journal(index:Integer) -> String
+UO.Journal(StringIndex:Any) -> Any
+```
+
+Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+
+Проверенный фрагмент C#:
+```csharp
+public string GetJournalText(int index)
+        {
+            SelectJournalEntry(ReadJournalSnapshot(index));
+            return selectedJournalEntry?.Text ?? string.Empty;
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetJournalText`.
+
+#### 2. ExecuteClientApiCompatibility
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Прямое чтение сбрасывает ID альтернативы; GetFoundedTextID/FoundedParamId после него дают 0. Сам Journal не пересчитывает LineCount.
+
+Проверенный фрагмент C#:
+```csharp
+case "journal": return new InjectionValue(GetJournalText(Arg(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+String — текст строки, либо пустая строка при неверном индексе/пустом журнале. У существующей строки текст тоже может быть пустым: после чтения LineIndex >= 0 подтверждает, что запись была выбрана. Это не количество строк.
+
+
 ## Примеры
 
-### Пример 1. Последняя строка и её автор
+### Последняя строка и её автор
 
 ```vb
 # Последняя строка и её автор
@@ -60,7 +100,7 @@ END SUB
 - 0 — самая новая строка. Сначала читаются текст и автор, затем выводится результат.
 - Print может добавить сообщение; сохранённые text/author относятся к прежней выбранной записи.
 
-### Пример 2. Предыдущая строка, если она существует
+### Предыдущая строка, если она существует
 
 ```vb
 # Предыдущая строка, если она существует
@@ -88,7 +128,7 @@ END SUB
 - 1 — предыдущая запись, HighJournal — максимальный доступный индекс.
 - Журнал может изменяться между вызовами. Для данных уже найденной строки используйте GetFoundedText.
 
-### Пример 3. Отличить пустой текст от отсутствия строки
+### Отличить пустой текст от отсутствия строки
 
 ```vb
 # Отличить пустой текст от отсутствия строки
@@ -118,3 +158,9 @@ END SUB
 
 - LineIndex=-1 означает отсутствие/удаление выбранной записи. Len(text)=0 само по себе этого не означает.
 - Сохраняйте результат проверки до диагностического вывода, который пополняет журнал.
+
+---
+
+[ru](API-UO-Journal) · [en](API-UO-Journal-en) · [uk](API-UO-Journal-uk) · [de](API-UO-Journal-de) · [fr](API-UO-Journal-fr) · [it](API-UO-Journal-it) · [es](API-UO-Journal-es) · [zh-tw](API-UO-Journal-zh-tw) · [ja](API-UO-Journal-ja) · [ko](API-UO-Journal-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

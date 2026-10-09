@@ -222,6 +222,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operato
 
 ---
 
-[en](API-Delay-en) · [ru](API-Delay) · [uk](API-Delay-uk) · [fr](API-Delay-fr) · [de](API-Delay-de) · [it](API-Delay-it) · [es](API-Delay-es) · [zh-tw](API-Delay-zh-tw) · [ja](API-Delay-ja) · [ko](API-Delay-ko)
+[ru](API-Delay) · [en](API-Delay-en) · [uk](API-Delay-uk) · [de](API-Delay-de) · [fr](API-Delay-fr) · [it](API-Delay-it) · [es](API-Delay-es) · [zh-tw](API-Delay-zh-tw) · [ja](API-Delay-ja) · [ko](API-Delay-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

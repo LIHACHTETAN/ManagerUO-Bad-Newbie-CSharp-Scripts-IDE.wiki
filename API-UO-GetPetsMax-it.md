@@ -1,8 +1,6 @@
 # UO.GetPetsMax
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: it -->
@@ -198,4 +196,8 @@ END SUB
 
 - CanAddFollower è la funzione BASIC definita nell’esempio. extraSlots è il costo aggiuntivo, non type/ID. Restituisce 1/True o 0/False dai dati memorizzati; non addomestica né evoca. Ricontrollare prima dell’azione.
 
-[Русский](API-UO-GetPetsMax) · [English](API-UO-GetPetsMax-en) · [Українська](API-UO-GetPetsMax-uk) · [Deutsch](API-UO-GetPetsMax-de) · [Français](API-UO-GetPetsMax-fr) · [Italiano](API-UO-GetPetsMax-it) · [Español](API-UO-GetPetsMax-es) · [繁體中文](API-UO-GetPetsMax-zh-tw) · [日本語](API-UO-GetPetsMax-ja) · [한국어](API-UO-GetPetsMax-ko)
+---
+
+[ru](API-UO-GetPetsMax) · [en](API-UO-GetPetsMax-en) · [uk](API-UO-GetPetsMax-uk) · [de](API-UO-GetPetsMax-de) · [fr](API-UO-GetPetsMax-fr) · [it](API-UO-GetPetsMax-it) · [es](API-UO-GetPetsMax-es) · [zh-tw](API-UO-GetPetsMax-zh-tw) · [ja](API-UO-GetPetsMax-ja) · [ko](API-UO-GetPetsMax-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

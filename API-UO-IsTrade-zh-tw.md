@@ -70,10 +70,6 @@ GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade
 # 檢查是否有開啟的安全交易視窗。
 #
 # Integer：有開啟的交易時為 1 = TRUE，否則為 0 = FALSE。
-#
-# 這是邏輯結果：1 = TRUE，0 = FALSE。以 VAR result = command(...) 儲存後，可用 IF result = TRUE THEN 或 IF result
-# = 1 THEN；否定結果用 IF result = FALSE THEN 或 IF result = 0 THEN。TRUE/FALSE
-# 不加引號。只呼叫一次並儲存結果；重複呼叫可能再次執行動作或讀取已變更的狀態。
 
 SUB Main()
     # 只呼叫一次，將結果保存在 value/result。0 是第一個索引，1 是第一個編號（請看語法）。HEX 顯示數值 serial；CStr 顯示數字或文字。
@@ -95,10 +91,6 @@ END SUB
 # 檢查是否有開啟的安全交易視窗。
 #
 # Integer：有開啟的交易時為 1 = TRUE，否則為 0 = FALSE。
-#
-# 這是邏輯結果：1 = TRUE，0 = FALSE。以 VAR result = command(...) 儲存後，可用 IF result = TRUE THEN 或 IF result
-# = 1 THEN；否定結果用 IF result = FALSE THEN 或 IF result = 0 THEN。TRUE/FALSE
-# 不加引號。只呼叫一次並儲存結果；重複呼叫可能再次執行動作或讀取已變更的狀態。
 
 SUB Main()
     # before/after 是相隔 500 毫秒的兩份快照。等待不針對特定交易，可能漏掉中間變化。
@@ -122,10 +114,6 @@ END SUB
 # 檢查是否有開啟的安全交易視窗。
 #
 # Integer：有開啟的交易時為 1 = TRUE，否則為 0 = FALSE。
-#
-# 這是邏輯結果：1 = TRUE，0 = FALSE。以 VAR result = command(...) 儲存後，可用 IF result = TRUE THEN 或 IF result
-# = 1 THEN；否定結果用 IF result = FALSE THEN 或 IF result = 0 THEN。TRUE/FALSE
-# 不加引號。只呼叫一次並儲存結果；重複呼叫可能再次執行動作或讀取已變更的狀態。
 
 SUB Main()
     # 輔助函式完整列出並由 Main 呼叫。範圍/ID 檢查可減少錯誤，但多次呼叫不是原子操作，視窗可能在其間改變。操作中的 expectedPartner 是保存的角色
@@ -146,6 +134,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-IsTrade-en) · [ru](API-UO-IsTrade) · [uk](API-UO-IsTrade-uk) · [fr](API-UO-IsTrade-fr) · [de](API-UO-IsTrade-de) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
+[ru](API-UO-IsTrade) · [en](API-UO-IsTrade-en) · [uk](API-UO-IsTrade-uk) · [de](API-UO-IsTrade-de) · [fr](API-UO-IsTrade-fr) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

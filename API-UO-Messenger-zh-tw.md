@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 建立 Telegram、Discord 或 Viber 文字訊息物件。腳本可通知採集完成，或檢查指定使用者的停止要求。建立物件不會登入機器人，也不會傳送訊息。
 
@@ -165,3 +165,9 @@ END SUB
 
 - 腳本旁需要 viber-token.txt 及 viber-settings.json：{"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}。設定 HTTPS 轉送並替換 trusted-subscriber-id。回傳該使用者的文字或空字串。
 - 請設定自己的機器人。範例僅使用本機測試回應，未聯絡真實收件者。
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

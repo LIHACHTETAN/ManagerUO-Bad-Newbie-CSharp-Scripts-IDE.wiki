@@ -1,63 +1,125 @@
 # UO.GetUserCodepage
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Localization](UO-Topic-localization)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает CodePage кодировки Encoding.Default текущего .NET runtime. Это не переключатель языка клиента и не обещание Windows ANSI-кодировки; современный .NET обычно возвращает UTF-8 (65001).
+Возвращает Encoding.Default.CodePage без чтения настроек профиля.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetUserCodepage() -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
+
+Параметров нет.
+
+## Возвращает
+
+Integer — Encoding.Default.CodePage текущего процесса. Это кодировка .NET, а не выбранная кодировка речи UO.
+
+## Поведение
+
+- Возвращает Encoding.Default.CodePage без чтения настроек профиля. Значение зависит от среды .NET; его нельзя считать гарантированно Windows ANSI.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. GetUserCodepage
+
+Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+
+Integer — Encoding.Default.CodePage текущего процесса. Это кодировка .NET, а не выбранная кодировка речи UO.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetUserCodepage`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.GetUserCodepage()
-    UO.Print(CStr(result))
-END SUB
+# Прямой вызов
+#
+# Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+#
+# Integer — Encoding.Default.CodePage текущего процесса. Это кодировка .NET, а не выбранная
+# кодировка речи UO.
+
+Sub Main()
+    # Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+
+    # Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+    UO.Print(UO.GetUserCodepage())
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.GetUserCodepage()
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Явный вариант
+#
+# Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+#
+# Integer — Encoding.Default.CodePage текущего процесса. Это кодировка .NET, а не выбранная
+# кодировка речи UO.
+
+Sub Main()
+    # Возвращает Encoding.Default.CodePage без чтения настроек профиля. Значение зависит от среды
+    # .NET; его нельзя считать гарантированно Windows ANSI.
+
+    # Возвращает Encoding.Default.CodePage без чтения настроек профиля. Значение зависит от среды .NET; его нельзя считать гарантированно Windows ANSI.
+    Dim codepage = UO.GetUserCodepage()
+    If codepage = 65001 Then
+        UO.Print("UTF-8")
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Возвращает Encoding.Default.CodePage без чтения настроек профиля. Значение зависит от среды .NET; его нельзя считать гарантированно Windows ANSI.
+
+### Полная вспомогательная функция
 
 ```vb
-FUNCTION ReadResult()
-    VAR result = UO.GetUserCodepage()
-    RETURN result
-END FUNCTION
+# Полная вспомогательная функция
+#
+# Возвращает Encoding.Default.CodePage без чтения настроек профиля.
+#
+# Integer — Encoding.Default.CodePage текущего процесса. Это кодировка .NET, а не выбранная
+# кодировка речи UO.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.GetUserCodepage()
+    UO.Wait(500)
+    Dim after = UO.GetUserCodepage()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetUserCodepage`
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetUserCodepage) · [en](API-UO-GetUserCodepage-en) · [uk](API-UO-GetUserCodepage-uk) · [de](API-UO-GetUserCodepage-de) · [fr](API-UO-GetUserCodepage-fr) · [it](API-UO-GetUserCodepage-it) · [es](API-UO-GetUserCodepage-es) · [zh-tw](API-UO-GetUserCodepage-zh-tw) · [ja](API-UO-GetUserCodepage-ja) · [ko](API-UO-GetUserCodepage-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

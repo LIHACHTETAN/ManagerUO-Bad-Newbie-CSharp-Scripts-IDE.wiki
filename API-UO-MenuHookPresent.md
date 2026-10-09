@@ -1,81 +1,128 @@
 # UO.MenuHookPresent
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Читает наличие зарегистрированных menu hooks.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.MenuHookPresent() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает наличие зарегистрированных menu hooks.
+
+Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. MenuHookPresent
+
+Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
+
+Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `MenuHookPresent`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.MenuHookPresent()
-END SUB
+# Прямой вызов
+#
+# Читает наличие зарегистрированных menu hooks.
+#
+# Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
+
+Sub Main()
+    # Читает наличие зарегистрированных menu hooks.
+
+    # Читает наличие зарегистрированных menu hooks.
+    UO.Print(UO.MenuHookPresent())
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает наличие зарегистрированных menu hooks.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.MenuHookPresent()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает наличие зарегистрированных menu hooks.
+#
+# Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
+
+Sub Main()
+    # Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного
+    # gump и не расходует hook.
+
+    # Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
+    UO.WaitMenu("Craft", "Tools")
+    UO.Print(UO.MenuHookPresent())
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Читает наличие зарегистрированных menu hooks. Не ждёт меню, не проверяет наличие серверного gump и не расходует hook.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.MenuHookPresent()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает наличие зарегистрированных menu hooks.
+#
+# Integer Boolean: 1 — _manager.HasMenuHooks, 0 — hooks нет. Само меню может ещё отсутствовать.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.MenuHookPresent()
+    UO.Wait(500)
+    Dim after = UO.MenuHookPresent()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.MenuHookPresent()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-MenuHookPresent) · [en](API-UO-MenuHookPresent-en) · [uk](API-UO-MenuHookPresent-uk) · [de](API-UO-MenuHookPresent-de) · [fr](API-UO-MenuHookPresent-fr) · [it](API-UO-MenuHookPresent-it) · [es](API-UO-MenuHookPresent-es) · [zh-tw](API-UO-MenuHookPresent-zh-tw) · [ja](API-UO-MenuHookPresent-ja) · [ko](API-UO-MenuHookPresent-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.MenuHookPresent());
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-en) · [Chr](API-Chr-en) · [len](API-len-en) · [StrComp](API-StrComp-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Creates a Unicode character or a control character for composing text.
 
@@ -34,13 +30,13 @@ String of one or two UTF-16 code units. Chr(0) contains a NUL character, not an 
 
 BasicChr clamps the Integer code and calls ConvertFromUtf32. The conversion rejects surrogate codes and produces a surrogate pair for a valid scalar above 0xFFFF.
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr clamps the Integer code and calls ConvertFromUtf32. The conversion rejects surrogate codes and produces a surrogate pair for a valid scalar above 0xFFFF.
 
 String of one or two UTF-16 code units. Chr(0) contains a NUL character, not an empty string. Chr(0x1F600) occupies two units; ASC of that result does not recover its full scalar code.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; function `BasicChr / Char.ConvertFromUtf32`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; function `BasicChr`.
 
 Use Integer codes; this typed overload does not accept a Decimal code directly. Tabs and line breaks are text characters, not keyboard actions. How a displayed control character appears depends on the destination widget.
 
@@ -133,3 +129,9 @@ End Function
 
 - SafeCharacter catches invalid surrogate codes and returns empty text on error. With 0x1F600 it succeeds; Len returns 2 UTF-16 units, although this is one Unicode scalar.
 - Runs locally. Examples process sample data and return a value; they do not send chat, stop a script, move items or contact the server.
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

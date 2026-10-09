@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-de) · [Chr](API-Chr-de) · [len](API-len-de) · [StrComp](API-StrComp-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Erzeugt ein Unicode- oder Steuerzeichen zum Zusammensetzen von Text.
 
@@ -34,13 +30,13 @@ String mit einer oder zwei UTF-16-Einheiten. Chr(0) ist NUL, kein leerer Text. E
 
 BasicChr begrenzt den Code und ruft ConvertFromUtf32 auf; gültige Codes über 0xFFFF erzeugen ein Surrogatpaar.
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr begrenzt den Code und ruft ConvertFromUtf32 auf; gültige Codes über 0xFFFF erzeugen ein Surrogatpaar.
 
 String mit einer oder zwei UTF-16-Einheiten. Chr(0) ist NUL, kein leerer Text. Ein Emoji benötigt zwei Einheiten; ASC stellt seinen vollständigen Code nicht wieder her.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; Funktion `BasicChr / Char.ConvertFromUtf32`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; Funktion `BasicChr`.
 
 Integer erforderlich, kein direkter Decimal-Wert. Tabulator und Zeilenumbruch sind Textzeichen, keine Tastendrücke; die Darstellung hängt vom Ausgabefenster ab.
 
@@ -131,3 +127,9 @@ End Function
 
 - SafeCharacter liefert bei Codefehlern leeren Text. Für 0x1F600 liefert Len 2, obwohl es ein Unicode-Skalar ist.
 - Lokale Verarbeitung von Beispieldaten mit Rückgabewert. Es werden weder Chatnachrichten gesendet noch Skripte gestoppt, Gegenstände bewegt oder Server angesprochen.
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

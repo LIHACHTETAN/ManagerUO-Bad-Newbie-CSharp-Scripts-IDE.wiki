@@ -1,12 +1,13 @@
 # UO.WaitTarget
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Компактный выбор автоматической цели. Конкретный serial/именованный объект ставится в очередь напрямую. Значения 0 и -1 включают поиск по загруженным персонажам/предметам с фильтрами type, color, distance, notoriety, nearest и maxZ; учитывается Ignore. При отсутствии совпадения подготовленная цель очищается. Команда не начинает каст или применение предмета.
+Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.WaitTarget(target:Any) -> Unit
@@ -18,121 +19,128 @@ UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any, near
 UO.WaitTarget(target:Any, type:Any, color:Any, distance:Any, notoriety:Any, nearest:Any, maxZ:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `target` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `type` | Graphic/body filter; `-1` means any. |
-| `color` | Hue filter; `-1`/`0xFFFF` means any. |
-| `distance` | Maximum distance; omitted uses current `FindDistance`. |
-| `notoriety` | Actual Mobile notoriety value or supported mask such as `'5\|6'`. |
-| `nearest` | When true, select the nearest matching candidate. |
-| `maxZ` | Maximum absolute Z difference from self; omitted uses current `FindVertical`. |
+- `target` — Положительный разрешённый serial/алиас ставится напрямую, остальные параметры игнорируются. 0 или -1 включает поиск; другой числовой sentinel отменяет следующую цель.
+- `type` — Необязательный graphic/type либо маска типов; -1 без ограничения. Именованные типы разрешает ResolveType/ParseTypeMask.
+- `color` — Необязательный hue: -1 или 0xFFFF без ограничения.
+- `distance` — Необязательный максимум расстояния в клетках; по умолчанию GetFindDistance. Разбор ResolveCompactDistance допускает специальные значения согласно настройке поиска.
+- `notoriety` — Необязательный номер/маска notoriety. Непустая маска ограничивает кандидатов Mobile; без неё рассматриваются mobiles и world items.
+- `nearest` — Необязательный Boolean, по умолчанию TRUE: сортирует по расстоянию, затем serial.
+- `maxZ` — Необязательный максимум abs(Z-selfZ), по умолчанию GetFindVertical.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
+- Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. CompactWaitTarget
+
+Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+
+При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactWaitTarget`.
+
+#### 2. FindFilteredTargetSerial
+
+При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
+
+Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindFilteredTargetSerial`.
+
+#### 3. WaitTargetObject
+
+Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitTargetObject`.
+
+Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.WaitTarget(self)
-END SUB
+# Прямой вызов
+#
+# Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+
+    # Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+    UO.WaitTarget("self")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = self # target
-    VAR arg2 = 0x0EED # type
-    VAR arg3 = -1 # color
-    VAR arg4 = 5 # distance
-    VAR arg5 = -1 # notoriety
-    VAR arg6 = 1 # nearest
-    VAR arg7 = 7 # maxZ
-    UO.WaitTarget(arg1, arg2, arg3, arg4, arg5, arg6, arg7)
-END SUB
+# Явный вариант
+#
+# Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры;
+    # дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
+
+    # При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
+    UO.WaitTarget(0, -1, -1, 10, 3, True, 20)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- При поиске исключает self, serial=0, обычный ignore list и выбранные именованные type-фильтры; дубликаты удаляются. Прямой положительный serial эти фильтры не проходит.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.WaitTarget(self, 0x0EED)
-END SUB
+# Полная вспомогательная функция
+#
+# Ставит serial в очередь следующего target-запроса, либо выбирает цель по фильтрам.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и
+    # CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам
+    # WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
+
+    # Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
+    UO.WaitTarget("lasttarget")
+    UO.Print(UO.Waiting())
+    UO.CancelWaitTarget()
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    UO.WaitTarget(self, 0x0EED, -1)
-END SUB
-```
+- Поиск читает только загруженные объекты. Нет совпадений/неверный sentinel — сообщение и CancelNextTarget. Успешный выбор вызывает WaitTargetObject и обновляет TicksTarget. Сам WaitTarget не использует предмет, не открывает target и не ждёт обработки сервера.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    UO.WaitTarget(self, 0x0EED, -1, 5)
-END SUB
-```
+[ru](API-UO-WaitTarget) · [en](API-UO-WaitTarget-en) · [uk](API-UO-WaitTarget-uk) · [de](API-UO-WaitTarget-de) · [fr](API-UO-WaitTarget-fr) · [it](API-UO-WaitTarget-it) · [es](API-UO-WaitTarget-es) · [zh-tw](API-UO-WaitTarget-zh-tw) · [ja](API-UO-WaitTarget-ja) · [ko](API-UO-WaitTarget-ko)
 
-### Пример 6
-
-```vb
-SUB Main()
-    UO.WaitTarget(self, 0x0EED, -1, 5, -1)
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    UO.WaitTarget(self, 0x0EED, -1, 5, -1, 1)
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = self # target
-        UO.WaitTarget(arg1)
-    END IF
-END SUB
-```
-
-### Пример 9
-
-```vb
-SUB RunAction()
-    VAR arg1 = self # target
-    UO.WaitTarget(arg1)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.<Register>b__37_19`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -85,10 +85,6 @@ Integer：選んだチェックがオンなら 1 = TRUE、オフ・ウィンド�
 #
 # Integer：選んだチェックがオンなら 1 = TRUE、オフ・ウィンドウなし・側の指定が無効なら 0 = FALSE。書き込み後は状態を返し、取引成功を意味しません。解除の戻り値は 0
 # です。
-#
-# 論理的な結果です。1 = TRUE、0 = FALSE。VAR result = command(...) で保存した後は IF result = TRUE THEN または IF
-# result = 1 THEN、否定時は IF result = FALSE THEN または IF result = 0 THEN と書けます。TRUE/FALSE
-# に引用符は付けません。一度呼び出して保存してください。再呼び出しは動作を繰り返したり、変更後の状態を読んだりする場合があります。
 
 SUB Main()
     # TradeCheck(0) と TradeCheck(0,1) は最初のウィンドウの自分、TradeCheck(0,2) は相手のチェックを読みます。書き込みや自動承認はしません。
@@ -113,10 +109,6 @@ END SUB
 #
 # Integer：選んだチェックがオンなら 1 = TRUE、オフ・ウィンドウなし・側の指定が無効なら 0 = FALSE。書き込み後は状態を返し、取引成功を意味しません。解除の戻り値は 0
 # です。
-#
-# 論理的な結果です。1 = TRUE、0 = FALSE。VAR result = command(...) で保存した後は IF result = TRUE THEN または IF
-# result = 1 THEN、否定時は IF result = FALSE THEN または IF result = 0 THEN と書けます。TRUE/FALSE
-# に引用符は付けません。一度呼び出して保存してください。再呼び出しは動作を繰り返したり、変更後の状態を読んだりする場合があります。
 
 SUB Main()
     # TradeCheck(0,0,FALSE) は自分の同意を解除します。TradeCheck(0,1,FALSE) は相手を読むだけで、FALSE で相手を変更できません。解除後の 0
@@ -141,10 +133,6 @@ END SUB
 #
 # Integer：選んだチェックがオンなら 1 = TRUE、オフ・ウィンドウなし・側の指定が無効なら 0 = FALSE。書き込み後は状態を返し、取引成功を意味しません。解除の戻り値は 0
 # です。
-#
-# 論理的な結果です。1 = TRUE、0 = FALSE。VAR result = command(...) で保存した後は IF result = TRUE THEN または IF
-# result = 1 THEN、否定時は IF result = FALSE THEN または IF result = 0 THEN と書けます。TRUE/FALSE
-# に引用符は付けません。一度呼び出して保存してください。再呼び出しは動作を繰り返したり、変更後の状態を読んだりする場合があります。
 
 SUB Main()
     # 関数は省略せず定義し Main から呼び出しています。範囲やIDの確認は誤りを減らしますが、複数呼び出しは不可分ではなく、その間にウィンドウが変わり得ます。expectedPartner
@@ -172,6 +160,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

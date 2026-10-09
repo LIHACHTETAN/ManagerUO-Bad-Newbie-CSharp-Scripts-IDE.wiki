@@ -1,10 +1,9 @@
 # UO.GetActiveAbility
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает имя активированной боевой способности своего персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetActiveAbility() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,44 @@ String — английское имя активированной способ
 - Читаются флаги PrimaryAbility/SecondaryAbility текущего персонажа. Если активны оба, выбирается первичная способность. Флаг активности исключается из номера перед поиском имени.
 - Данные читаются локально; сам getter не активирует способность и не расходует ману. После атаки сервер может снять активацию.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает имя активированной боевой способности своего персонажа. В этой стадии вызываются `GetActiveAbility`. Читаются флаги PrimaryAbility/SecondaryAbility текущего персонажа. Если активны оба, выбирается первичная способность. Флаг активности исключается из номера перед поиском имени. Данные читаются локально; сам getter не активирует способность и не расходует ману. После атаки сервер может снять активацию. Первичный справочник:  .
+
+```csharp
+case "getactiveability": return new InjectionValue(bridge.GetActiveAbility());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetActiveAbility
+
+Метод `GetActiveAbility` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string GetActiveAbility() => Invoke(() =>
+        {
+            if (_world.Player == null) return "0";
+            Ability ability = ((byte)_world.Player.PrimaryAbility & 0x80) != 0
+                ? _world.Player.PrimaryAbility
+                : ((byte)_world.Player.SecondaryAbility & 0x80) != 0 ? _world.Player.SecondaryAbility : Ability.Invalid;
+            int index = ((byte)ability & 0x7F) - 1;
+            return index >= 0 && index < AbilityData.Abilities.Length ? AbilityData.Abilities[index].Name : "0";
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetActiveAbility`.
+
+Итог внешней команды: String — английское имя активированной способности, например Armor Ignore. Строка "0", если ни одна способность не активирована или персонаж отсутствует. Это не Integer 0, не ID способности и не подтверждение успешного удара.
+
+
 ## Примеры
 
-### Пример 1. Показать активную способность
+### Показать активную способность
 
 ```vb
 # Показать активную способность
@@ -46,6 +78,7 @@ SUB Main()
     # Аргументов нет; читается персонаж текущего клиента.
     # При отсутствии активации печатается строка 0.
 
+    # Аргументов нет; читается персонаж текущего клиента.
     VAR name = UO.GetActiveAbility()
     UO.Print(name)
 END SUB
@@ -56,7 +89,7 @@ END SUB
 - Аргументов нет; читается персонаж текущего клиента.
 - При отсутствии активации печатается строка 0.
 
-### Пример 2. Активировать первичную способность только при отсутствии активной
+### Активировать первичную способность только при отсутствии активной
 
 ```vb
 # Активировать первичную способность только при отсутствии активной
@@ -72,6 +105,7 @@ SUB Main()
     # Это запрос активации, а не доказательство успешного удара. Доступность зависит от оружия и
     # правил сервера.
 
+    # Сравнение выполняется со строкой 0. UsePrimaryAbility вызывается отдельно.
     IF UO.GetActiveAbility() = '0' THEN
         UO.UsePrimaryAbility()
     END IF
@@ -83,7 +117,7 @@ END SUB
 - Сравнение выполняется со строкой 0. UsePrimaryAbility вызывается отдельно.
 - Это запрос активации, а не доказательство успешного удара. Доступность зависит от оружия и правил сервера.
 
-### Пример 3. Преобразовать имя в ID способности
+### Преобразовать имя в ID способности
 
 ```vb
 # Преобразовать имя в ID способности
@@ -99,6 +133,7 @@ SUB Main()
     # ID способности не является serial оружия или персонажа. Сначала исключается отсутствие
     # активной способности.
 
+    # GetAbilityID получает имя, возвращённое getter.
     VAR name = UO.GetActiveAbility()
     IF name <> '0' THEN
         VAR id = UO.GetAbilityID(name)
@@ -111,3 +146,9 @@ END SUB
 
 - GetAbilityID получает имя, возвращённое getter.
 - ID способности не является serial оружия или персонажа. Сначала исключается отсутствие активной способности.
+
+---
+
+[ru](API-UO-GetActiveAbility) · [en](API-UO-GetActiveAbility-en) · [uk](API-UO-GetActiveAbility-uk) · [de](API-UO-GetActiveAbility-de) · [fr](API-UO-GetActiveAbility-fr) · [it](API-UO-GetActiveAbility-it) · [es](API-UO-GetActiveAbility-es) · [zh-tw](API-UO-GetActiveAbility-zh-tw) · [ja](API-UO-GetActiveAbility-ja) · [ko](API-UO-GetActiveAbility-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

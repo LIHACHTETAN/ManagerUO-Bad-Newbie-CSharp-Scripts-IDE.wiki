@@ -270,6 +270,6 @@ https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json
 
 ---
 
-[en](API-Basic-Config-en) · [ru](API-Basic-Config) · [uk](API-Basic-Config-uk) · [fr](API-Basic-Config-fr) · [de](API-Basic-Config-de) · [it](API-Basic-Config-it) · [es](API-Basic-Config-es) · [zh-tw](API-Basic-Config-zh-tw) · [ja](API-Basic-Config-ja) · [ko](API-Basic-Config-ko)
+[ru](API-Basic-Config) · [en](API-Basic-Config-en) · [uk](API-Basic-Config-uk) · [de](API-Basic-Config-de) · [fr](API-Basic-Config-fr) · [it](API-Basic-Config-it) · [es](API-Basic-Config-es) · [zh-tw](API-Basic-Config-zh-tw) · [ja](API-Basic-Config-ja) · [ko](API-Basic-Config-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

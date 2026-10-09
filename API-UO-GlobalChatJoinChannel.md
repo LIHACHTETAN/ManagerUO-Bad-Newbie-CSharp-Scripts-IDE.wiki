@@ -1,86 +1,133 @@
 # UO.GlobalChatJoinChannel
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Запрашивает вход в канал глобального чата.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GlobalChatJoinChannel(ChName:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ChName` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `ChName` — Текст через ToString; сохраняется как передан.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`ChName` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Отправляет Send_ChatJoinCommand с переданным именем канала. Наличие канала и разрешение входа определяет сервер. Имя локального активного канала читается отдельно.
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает вход в канал глобального чата.
+
+Отправляет Send_ChatJoinCommand с переданным именем канала. Наличие канала и разрешение входа определяет сервер. Имя локального активного канала читается отдельно.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GlobalChatJoin
+
+Отправляет Send_ChatJoinCommand с переданным именем канала. Наличие канала и разрешение входа определяет сервер. Имя локального активного канала читается отдельно.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GlobalChatJoin`.
+
+Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.GlobalChatJoinChannel('example')
-END SUB
+# Прямой вызов
+#
+# Запрашивает вход в канал глобального чата.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает вход в канал глобального чата.
+
+    # Запрашивает вход в канал глобального чата.
+    UO.GlobalChatJoinChannel("General")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает вход в канал глобального чата.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.GlobalChatJoinChannel(1)
-END SUB
+# Явный вариант
+#
+# Запрашивает вход в канал глобального чата.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Отправляет Send_ChatJoinCommand с переданным именем канала. Наличие канала и разрешение входа
+    # определяет сервер. Имя локального активного канала читается отдельно.
+
+    # Отправляет Send_ChatJoinCommand с переданным именем канала. Наличие канала и разрешение входа определяет сервер. Имя локального активного канала читается отдельно.
+    Dim message = "General"
+    If UO.IsOnline() Then
+        UO.GlobalChatJoinChannel(message)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Отправляет Send_ChatJoinCommand с переданным именем канала. Наличие канала и разрешение входа определяет сервер. Имя локального активного канала читается отдельно.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # ChName
-    UO.GlobalChatJoinChannel(arg1)
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает вход в канал глобального чата.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
+    # подтверждения нет.
+
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+    SendText("General")
+End Sub
+
+Sub SendText(message)
+    # Пустую строку здесь пропускает пример, не API
+    If Len(message) > 0 Then
+        UO.GlobalChatJoinChannel(message)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # ChName
-    UO.GlobalChatJoinChannel(arg1)
-END SUB
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-GlobalChatJoinChannel) · [en](API-UO-GlobalChatJoinChannel-en) · [uk](API-UO-GlobalChatJoinChannel-uk) · [de](API-UO-GlobalChatJoinChannel-de) · [fr](API-UO-GlobalChatJoinChannel-fr) · [it](API-UO-GlobalChatJoinChannel-it) · [es](API-UO-GlobalChatJoinChannel-es) · [zh-tw](API-UO-GlobalChatJoinChannel-zh-tw) · [ja](API-UO-GlobalChatJoinChannel-ja) · [ko](API-UO-GlobalChatJoinChannel-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.GlobalChatJoin(Text(0)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

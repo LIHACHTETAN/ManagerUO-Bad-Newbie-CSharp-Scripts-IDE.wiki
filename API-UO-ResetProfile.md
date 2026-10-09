@@ -1,92 +1,126 @@
 # UO.ResetProfile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Resets the **currently loaded ClassicUO/Basic character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
+Сбрасывает активный профиль к значениям по умолчанию.
 
-The profile directory is not `v2`: it remains under `Data/Profiles/<connected server name>/<character serial>/` (or the configured ProfilesPath equivalent).
-
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ResetProfile() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-## Ограничения
+- ResetProfile вызывает ProfileManager.ResetCurrentProfileToDefault; если активного профиля нет, выводится ошибка. Меняет локальные настройки, поэтому сохранённые пользовательские значения могут быть потеряны.
+- Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
 
-This resets settings for the currently loaded character profile; it does not delete the profile directory.
-- Server/account/character identity is preserved intentionally.
-- If no character profile is active, the command reports an error and performs no reset.
-- Runtime/UI objects that read profile settings use the new profile after the reset; settings that require recreating a window may become visually apparent after reopening that window.
+### Внутренние функции: от вызова до результата
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Сбрасывает активный профиль к значениям по умолчанию.
+
+ResetProfile вызывает ProfileManager.ResetCurrentProfileToDefault; если активного профиля нет, выводится ошибка. Меняет локальные настройки, поэтому сохранённые пользовательские значения могут быть потеряны.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. ResetProfile
+
+ResetProfile вызывает ProfileManager.ResetCurrentProfileToDefault; если активного профиля нет, выводится ошибка. Меняет локальные настройки, поэтому сохранённые пользовательские значения могут быть потеряны.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ResetProfile`.
+
+Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Сбрасывает активный профиль к значениям по умолчанию.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Сбрасывает активный профиль к значениям по умолчанию.
+
+    # Сбрасывает активный профиль к значениям по умолчанию.
     UO.ResetProfile()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Сбрасывает активный профиль к значениям по умолчанию.
+
+### Явный вариант
 
 ```vb
-SUB Main()
+# Явный вариант
+#
+# Сбрасывает активный профиль к значениям по умолчанию.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # ResetProfile вызывает ProfileManager.ResetCurrentProfileToDefault; если активного профиля нет,
+    # выводится ошибка. Меняет локальные настройки, поэтому сохранённые пользовательские значения
+    # могут быть потеряны.
+
+    # ResetProfile вызывает ProfileManager.ResetCurrentProfileToDefault; если активного профиля нет, выводится ошибка. Меняет локальные настройки, поэтому сохранённые пользовательские значения могут быть потеряны.
+    UO.Print(UO.ProfileName())
     UO.ResetProfile()
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- ResetProfile вызывает ProfileManager.ResetCurrentProfileToDefault; если активного профиля нет, выводится ошибка. Меняет локальные настройки, поэтому сохранённые пользовательские значения могут быть потеряны.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.ResetProfile()
-    END IF
-END SUB
-```
+# Полная вспомогательная функция
+#
+# Сбрасывает активный профиль к значениям по умолчанию.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 4
+Sub Main()
+    # Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой
+    # команды нет.
 
-```vb
-SUB RunAction()
+    # Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
     UO.ResetProfile()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
+    UO.SaveConfig()
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Изменяет или показывает только указанные локальные данные. Серверного подтверждения у этой команды нет.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.ResetProfile(); break;
-```
+[ru](API-UO-ResetProfile) · [en](API-UO-ResetProfile-en) · [uk](API-UO-ResetProfile-uk) · [de](API-UO-ResetProfile-de) · [fr](API-UO-ResetProfile-fr) · [it](API-UO-ResetProfile-it) · [es](API-UO-ResetProfile-es) · [zh-tw](API-UO-ResetProfile-zh-tw) · [ja](API-UO-ResetProfile-ja) · [ko](API-UO-ResetProfile-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

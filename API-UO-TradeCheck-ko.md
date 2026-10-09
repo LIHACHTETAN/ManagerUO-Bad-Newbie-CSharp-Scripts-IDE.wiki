@@ -85,10 +85,6 @@ Integer: 선택한 체크가 켜져 있으면 1 = TRUE, 꺼짐/창 없음/잘못
 #
 # Integer: 선택한 체크가 켜져 있으면 1 = TRUE, 꺼짐/창 없음/잘못된 측이면 0 = FALSE입니다. 쓰기는 거래 성공이 아닌 상태를 반환하므로 해제하면
 # 0입니다.
-#
-# 논리 결과입니다: 1 = TRUE, 0 = FALSE. VAR result = command(...)로 저장한 뒤 IF result = TRUE THEN 또는 IF
-# result = 1 THEN을 사용합니다. 부정 결과는 IF result = FALSE THEN 또는 IF result = 0 THEN입니다. TRUE/FALSE에
-# 따옴표를 쓰지 않습니다. 한 번 호출하고 결과를 저장하세요. 다시 호출하면 동작을 반복하거나 바뀐 상태를 읽을 수 있습니다.
 
 SUB Main()
     # TradeCheck(0)과 TradeCheck(0,1)은 첫 창의 내 체크, TradeCheck(0,2)는 상대 체크를 읽습니다. 쓰기나 자동 동의는 없습니다.
@@ -113,10 +109,6 @@ END SUB
 #
 # Integer: 선택한 체크가 켜져 있으면 1 = TRUE, 꺼짐/창 없음/잘못된 측이면 0 = FALSE입니다. 쓰기는 거래 성공이 아닌 상태를 반환하므로 해제하면
 # 0입니다.
-#
-# 논리 결과입니다: 1 = TRUE, 0 = FALSE. VAR result = command(...)로 저장한 뒤 IF result = TRUE THEN 또는 IF
-# result = 1 THEN을 사용합니다. 부정 결과는 IF result = FALSE THEN 또는 IF result = 0 THEN입니다. TRUE/FALSE에
-# 따옴표를 쓰지 않습니다. 한 번 호출하고 결과를 저장하세요. 다시 호출하면 동작을 반복하거나 바뀐 상태를 읽을 수 있습니다.
 
 SUB Main()
     # TradeCheck(0,0,FALSE)는 내 동의를 해제합니다. TradeCheck(0,1,FALSE)는 상대를 읽기만 하며 FALSE로 상대 동의를 변경할 수
@@ -141,10 +133,6 @@ END SUB
 #
 # Integer: 선택한 체크가 켜져 있으면 1 = TRUE, 꺼짐/창 없음/잘못된 측이면 0 = FALSE입니다. 쓰기는 거래 성공이 아닌 상태를 반환하므로 해제하면
 # 0입니다.
-#
-# 논리 결과입니다: 1 = TRUE, 0 = FALSE. VAR result = command(...)로 저장한 뒤 IF result = TRUE THEN 또는 IF
-# result = 1 THEN을 사용합니다. 부정 결과는 IF result = FALSE THEN 또는 IF result = 0 THEN입니다. TRUE/FALSE에
-# 따옴표를 쓰지 않습니다. 한 번 호출하고 결과를 저장하세요. 다시 호출하면 동작을 반복하거나 바뀐 상태를 읽을 수 있습니다.
 
 SUB Main()
     # 보조 함수는 모두 정의되어 있으며 Main에서 호출합니다. 범위/ID 검사는 실수를 줄이지만 여러 호출은 원자적이지 않아 중간에 창이 바뀔 수 있습니다.
@@ -172,6 +160,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

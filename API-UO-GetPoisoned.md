@@ -1,10 +1,9 @@
 # UO.GetPoisoned
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет отравление персонажа.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.GetPoisoned() -> Integer
 UO.GetPoisoned(value:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -74,7 +71,7 @@ World.Get ищет объект по serial и возвращает null для 
 
 ## Примеры
 
-### Пример 1. Проверить собственное состояние
+### Проверить собственное состояние
 
 ```vb
 # Проверить собственное состояние
@@ -95,6 +92,7 @@ SUB Main()
     # Пустые скобки читают self. active сохраняет результат один раз; TRUE и FALSE задают две ветви.
     # Print только выводит пример сообщения.
 
+    # Пустые скобки читают self. active сохраняет результат один раз; TRUE и FALSE задают две ветви. Print только выводит пример сообщения.
     VAR active = UO.GetPoisoned()
     IF active = TRUE THEN
         UO.Print('State is active')
@@ -108,7 +106,7 @@ END SUB
 
 - Пустые скобки читают self. active сохраняет результат один раз; TRUE и FALSE задают две ветви. Print только выводит пример сообщения.
 
-### Пример 2. Выбранный объект и полная функция ReadState
+### Выбранный объект и полная функция ReadState
 
 ```vb
 # Выбранный объект и полная функция ReadState
@@ -130,6 +128,7 @@ SUB Main()
     # ReadState; функция возвращает результат команды без изменения. Её определение входит в
     # копируемый код.
 
+    # lasttarget — ранее выбранный объект. Exists проверяет его наличие. obj — единственный параметр ReadState; функция возвращает результат команды без изменения. Её определение входит в копируемый код.
     IF UO.Exists('lasttarget') THEN
         VAR observed = ReadState('lasttarget')
         UO.Print('State 1/0: ' + CStr(observed))
@@ -145,7 +144,7 @@ END SUB
 
 - lasttarget — ранее выбранный объект. Exists проверяет его наличие. obj — единственный параметр ReadState; функция возвращает результат команды без изменения. Её определение входит в копируемый код.
 
-### Пример 3. Заметить изменение за полсекунды
+### Заметить изменение за полсекунды
 
 ```vb
 # Заметить изменение за полсекунды
@@ -166,6 +165,7 @@ SUB Main()
     # Два вызова без аргументов читают self, WAIT(500) задаёт 500 миллисекунд. Сравниваются два
     # снимка; промежуточные переходы могут быть пропущены. Бесконечного ожидания нет.
 
+    # Два вызова без аргументов читают self, WAIT(500) задаёт 500 миллисекунд. Сравниваются два снимка; промежуточные переходы могут быть пропущены. Бесконечного ожидания нет.
     VAR before = UO.GetPoisoned()
     WAIT(500)
     VAR after = UO.GetPoisoned()
@@ -178,3 +178,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Два вызова без аргументов читают self, WAIT(500) задаёт 500 миллисекунд. Сравниваются два снимка; промежуточные переходы могут быть пропущены. Бесконечного ожидания нет.
+
+---
+
+[ru](API-UO-GetPoisoned) · [en](API-UO-GetPoisoned-en) · [uk](API-UO-GetPoisoned-uk) · [de](API-UO-GetPoisoned-de) · [fr](API-UO-GetPoisoned-fr) · [it](API-UO-GetPoisoned-it) · [es](API-UO-GetPoisoned-es) · [zh-tw](API-UO-GetPoisoned-zh-tw) · [ja](API-UO-GetPoisoned-ja) · [ko](API-UO-GetPoisoned-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC-zh-tw) · [Chr](API-Chr-zh-tw) · [len](API-len-zh-tw) · [StrComp](API-StrComp-zh-tw)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 比較名稱或命令的精確相等性與順序。
 
@@ -35,13 +31,13 @@ Integer -1/0/1 表示在前／相等／在後，以區分大小寫的 UTF-16 序
 
 String.Compare 使用 Ordinal，再用 Math.Sign 化為 -1、0 或 1。
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 String.Compare 使用 Ordinal，再用 Math.Sign 化為 -1、0 或 1。
 
 Integer -1/0/1 表示在前／相等／在後，以區分大小寫的 UTF-16 序數順序比較。不是 Boolean：相等需 result = 0；If StrComp(...) 在兩字串不同時為真。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 函式 `BasicStrComp / String.Compare / Math.Sign`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 函式 `BasicStrComp`.
 
 與介面語言無關，不做語言排序；要忽略大小寫請明確使用 LCase/UCase。輸入不變。
 
@@ -136,3 +132,9 @@ End Function
 
 - ContainsExact 以 | 分割清單，精確找到 Ore，傳回 True (1)；ore 不等於 Ore。
 - 僅在本機處理範例資料並傳回值；不傳送聊天、不停止腳本、不移動物品，也不連線至伺服器。
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

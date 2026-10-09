@@ -1,11 +1,8 @@
 # GetArrayLength
 
-[Русский](API-GetArrayLength) · [English](API-GetArrayLength-en) · [Українська](API-GetArrayLength-uk) · [Deutsch](API-GetArrayLength-de) · [Français](API-GetArrayLength-fr) · [Italiano](API-GetArrayLength-it) · [Español](API-GetArrayLength-es) · [繁體中文](API-GetArrayLength-zh-tw) · [日本語](API-GetArrayLength-ja) · [한국어](API-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: uk -->
 
 Рахує безпосередні комірки Array для безпечного перебору та індексування.
@@ -143,3 +140,9 @@ END SUB
 
 - String дає 0: результат no route до читання індексу. Так само перевіряється порожній Array, але випадки не розрізняються.
 - Локальна перевірка без запитів до сервера, переміщення предметів або зміни масиву. Приклади використовують задані дані, не поточний інвентар.
+
+---
+
+[ru](API-GetArrayLength) · [en](API-GetArrayLength-en) · [uk](API-GetArrayLength-uk) · [de](API-GetArrayLength-de) · [fr](API-GetArrayLength-fr) · [it](API-GetArrayLength-it) · [es](API-GetArrayLength-es) · [zh-tw](API-GetArrayLength-zh-tw) · [ja](API-GetArrayLength-ja) · [ko](API-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

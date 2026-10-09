@@ -114,6 +114,6 @@ End Sub
 
 ---
 
-[en](API-JsonKind-en) · [ru](API-JsonKind) · [uk](API-JsonKind-uk) · [fr](API-JsonKind-fr) · [de](API-JsonKind-de) · [it](API-JsonKind-it) · [es](API-JsonKind-es) · [zh-tw](API-JsonKind-zh-tw) · [ja](API-JsonKind-ja) · [ko](API-JsonKind-ko)
+[ru](API-JsonKind) · [en](API-JsonKind-en) · [uk](API-JsonKind-uk) · [de](API-JsonKind-de) · [fr](API-JsonKind-fr) · [it](API-JsonKind-it) · [es](API-JsonKind-es) · [zh-tw](API-JsonKind-zh-tw) · [ja](API-JsonKind-ja) · [ko](API-JsonKind-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

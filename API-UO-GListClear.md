@@ -1,61 +1,136 @@
 # UO.GListClear
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Очищает локальный список пар имя/значение данного runtime. Не очищает игровые контейнеры или глобальные переменные других процессов.
+Очищает весь временный список перед новой серией действий.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GListClear() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Параметров нет.
+
+## Возвращает
+
+Unit — результата нет. После очистки GListSize() возвращает 0.
+
+## Поведение
+
+- Список принадлежит экземпляру runtime. Другие запуски скриптов имеют свои списки. GList не является общим межпрофильным хранилищем; эти команды не записывают файл и не входят в сохранённое состояние профиля. Новому runtime достаётся пустой список. Это также не VAR/Dim и не UO.SetGlobal.
+- Новое имя добавляется в конец. Повторное имя без учёта регистра заменяет значение и написание имени на прежнем месте. Чтение ничего не удаляет. Нельзя очищать или добавлять записи посреди перебора, если нужны стабильные индексы.
+- Операции локальные: без пакетов, поиска объектов и задержки. Set/Get ищут имя последовательно; для больших наборов используйте Dictionary. Отдельной команды удаления одного ключа в этом семействе нет; Clear очищает все записи.
+
+### Внутренние функции: от вызова до результата
+
+Очищает весь временный список перед новой серией действий.
+
+#### 1. GListClear
+
+GListClear вызывает Clear у private globalList.
+
+Unit — результата нет. После очистки GListSize() возвращает 0.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GListClear`.
+
+Список принадлежит экземпляру runtime. Другие запуски скриптов имеют свои списки. GList не является общим межпрофильным хранилищем; эти команды не записывают файл и не входят в сохранённое состояние профиля. Новому runtime достаётся пустой список. Это также не VAR/Dim и не UO.SetGlobal.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### GListClear — 1
 
 ```vb
+# GListClear — 1
+#
+# Очищает весь временный список перед новой серией действий.
+#
+# Unit — результата нет. После очистки GListSize() возвращает 0.
+
 SUB Main()
+    # Clear удаляет оба правила, Size подтверждает пустоту. Предметы персонажа остаются на месте.
+
     UO.GListClear()
-END SUB
-```
-
-### Пример 2
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.GListClear()
+    UO.GListSet("bandage", 0x0E21)
+    UO.GListSet("gold", 0x0EED)
+    UO.GListClear()
+    IF UO.GListSize() = 0 THEN
+        UO.Print("Batch rules cleared")
     END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Clear удаляет оба правила, Size подтверждает пустоту. Предметы персонажа остаются на месте.
+
+### GListClear — 2
 
 ```vb
-SUB RunAction()
-    UO.GListClear()
-END SUB
+# GListClear — 2
+#
+# Очищает весь временный список перед новой серией действий.
+#
+# Unit — результата нет. После очистки GListSize() возвращает 0.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Старые правила удаляются перед добавлением ore; перебор показывает только новое правило с
+    # graphic 0x19B9.
+
+    UO.GListClear()
+    UO.GListSet("bandage", 0x0E21)
+    UO.GListSet("gold", 0x0EED)
+    UO.GListClear()
+    UO.GListSet("ore", 0x19B9)
+    VAR i = 0
+    WHILE i < UO.GListSize()
+        VAR name = UO.GListPosName(i)
+        VAR graphic = UO.GListPosValue(i)
+        UO.Print(name + " | graphic: " + CStr(graphic))
+        i = i + 1
+    WEND
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GListClear`
+- Старые правила удаляются перед добавлением ore; перебор показывает только новое правило с graphic 0x19B9.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+### GListClear — 3
 
-</details>
+```vb
+# GListClear — 3
+#
+# Очищает весь временный список перед новой серией действий.
+#
+# Unit — результата нет. После очистки GListSize() возвращает 0.
+
+SUB Main()
+    # Число, ранее прочитанное в retained, остаётся доступным после очистки списка. Список уже
+    # содержит 0 записей.
+
+    UO.GListClear()
+    UO.GListSet("bandage", 0x0E21)
+    UO.GListSet("gold", 0x0EED)
+    VAR retained = UO.GListGet("bandage")
+    UO.GListClear()
+    UO.Print("Retained graphic: " + CStr(retained))
+    UO.Print("Remaining entries: " + CStr(UO.GListSize()))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Число, ранее прочитанное в retained, остаётся доступным после очистки списка. Список уже содержит 0 записей.
+
+---
+
+[ru](API-UO-GListClear) · [en](API-UO-GListClear-en) · [uk](API-UO-GListClear-uk) · [de](API-UO-GListClear-de) · [fr](API-UO-GListClear-fr) · [it](API-UO-GListClear-it) · [es](API-UO-GListClear-es) · [zh-tw](API-UO-GListClear-zh-tw) · [ja](API-UO-GListClear-ja) · [ko](API-UO-GListClear-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

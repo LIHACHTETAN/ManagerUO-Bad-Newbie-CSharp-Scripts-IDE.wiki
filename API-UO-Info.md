@@ -1,10 +1,9 @@
 # UO.Info
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Показывает сведения о загруженном предмете или персонаже: serial, graphic/type, цвет, координаты и свойства объекта.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.Info() -> Unit
 UO.Info(object:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -32,9 +29,97 @@ Unit — возвращаемого значения нет. Результат 
 - Тип объекта определяет дополнительные поля: у предмета есть Container, Layer, Amount; у персонажа — HP/Mana/Stamina, notoriety и другие состояния. Недоступный объект даёт сообщение, а не сведения о другом объекте.
 - Info относится к объектам; InfoGump/InfoGumps — к серверным окнам, InfoTile — к земле/статике.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Показывает сведения о загруженном предмете или персонаже: serial, graphic/type, цвет, координаты и свойства объекта.
+
+Зарегистрированные формы:
+```text
+UO.Info() -> Unit
+UO.Info(object:Any) -> Unit
+```
+
+В командной строке/командном макросе info без аргумента открывает прицел, затем окно Basic Object Information и сообщение. info serial сразу открывает окно и выводит сведения без прицела.
+
+Проверенный фрагмент C#:
+```csharp
+case "info":
+                {
+                    if (arguments.Length == 0 && bridge.RequestInteractiveObjectInfoTarget() != 0)
+                        break;
+                    int id = Arg(0, bridge.LastTarget);
+                    SystemMessage(bridge.GetObjectInfoText(id));
+                    break;
+                }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. RequestInteractiveObjectInfoTarget
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+В обычном SUB/FUNCTION, в том числе из AutoLoad, Info выводит текст в журнал и не создаёт окно или ручной прицел. Для программного чтения отдельных значений используйте GetSerial/GetGraphic/GetX/GetQuantity и другие getters.
+
+Проверенный фрагмент C#:
+```csharp
+public int RequestInteractiveObjectInfoTarget()
+        {
+            if (!_interactiveCommands)
+                return 0;
+
+            return Invoke(() =>
+            {
+                _world.TargetManager.SetTargeting(selected =>
+                {
+                    bool valid = selected is Entity;
+                    string result = valid
+                        ? FormatObjectInfo((Entity)selected)
+                        : "UO.Info: select an item or mobile; the selected target is not an object.";
+                    if (valid)
+                        OpenInteractiveInfoGump("Basic Object Information", result);
+                    PrintInteractiveResult(result);
+                }, 0, TargetType.Neutral);
+                PrintInteractiveResult("UO.Info: target an item or mobile.");
+                return 1;
+            });
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `RequestInteractiveObjectInfoTarget`.
+
+#### 3. GetObjectInfoText
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Тип объекта определяет дополнительные поля: у предмета есть Container, Layer, Amount; у персонажа — HP/Mana/Stamina, notoriety и другие состояния. Недоступный объект даёт сообщение, а не сведения о другом объекте.
+
+Проверенный фрагмент C#:
+```csharp
+public string GetObjectInfoText(int id) => Invoke(() =>
+        {
+            uint serial = unchecked((uint)id);
+            if (_world.Get(serial) is not Entity entity || entity.IsDestroyed)
+                return $"UO.Info: object is unavailable: 0x{serial:X8}";
+
+            string result = FormatObjectInfo(entity);
+            OpenInteractiveInfoGump("Basic Object Information", result);
+            return result;
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetObjectInfoText`.
+
+Unit — возвращаемого значения нет. Результат нельзя присвоить как serial, graphic/type, количество или true/false. Информация выводится в интерфейс/журнал, а не возвращается скрипту.
+
+
 ## Примеры
 
-### Пример 1. Сведения о себе из скрипта
+### Сведения о себе из скрипта
 
 ```vb
 # Сведения о себе из скрипта
@@ -58,7 +143,7 @@ END SUB
 - object=self — собственный персонаж.
 - Текст выводится в журнал. У Info нет возвращаемой строки.
 
-### Пример 2. Проверить именованный объект
+### Проверить именованный объект
 
 ```vb
 # Проверить именованный объект
@@ -86,7 +171,7 @@ END SUB
 - chest должен быть задан через AddObject; это serial сундука.
 - Exists предотвращает запрос сведений об отсутствующем объекте.
 
-### Пример 3. Последняя цель и отдельное чтение type
+### Последняя цель и отдельное чтение type
 
 ```vb
 # Последняя цель и отдельное чтение type
@@ -113,3 +198,9 @@ END SUB
 
 - Info() в этой процедуре выбирает lasttarget.
 - GetGraphic отдельно возвращает числовой graphic/type. Сам Info ничего не возвращает.
+
+---
+
+[ru](API-UO-Info) · [en](API-UO-Info-en) · [uk](API-UO-Info-uk) · [de](API-UO-Info-de) · [fr](API-UO-Info-fr) · [it](API-UO-Info-it) · [es](API-UO-Info-es) · [zh-tw](API-UO-Info-zh-tw) · [ja](API-UO-Info-ja) · [ko](API-UO-Info-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

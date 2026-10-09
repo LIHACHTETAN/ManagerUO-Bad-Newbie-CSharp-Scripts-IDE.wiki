@@ -1,10 +1,9 @@
 # UO.LastStepQUsedDoor
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает либо вручную изменяет отметку попытки открытия двери последней командой StepQ.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.LastStepQUsedDoor() -> Any
 UO.LastStepQUsedDoor(value:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,10 +26,39 @@ Integer — сохранённая отметка. Обычный StepQ сбра
 
 - Проверка не читает состояние двери с сервера. Резервный вызов OpenDoor не меняет нулевую отметку.
 - При раннем отказе StepQ из-за соединения/выносливости сброс ещё не выполняется, поэтому может остаться предыдущее значение.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает либо вручную изменяет отметку попытки открытия двери последней командой StepQ.
+
+Зарегистрированные формы:
+```text
+UO.LastStepQUsedDoor() -> Any
+UO.LastStepQUsedDoor(value:Any) -> Any
+```
+
+Проверка не читает состояние двери с сервера. Резервный вызов OpenDoor не меняет нулевую отметку.
+
+Проверенный фрагмент C#:
+```csharp
+case "laststepquseddoor":
+                    if (arguments.Length > 0) state.LastStepUsedDoor = Arg(0);
+                    return new InjectionValue(state.LastStepUsedDoor);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Integer — сохранённая отметка. Обычный StepQ сбрасывает её в 0 и при включённом moveOpenDoor записывает результат TryOpenDoorForStep: 1 при обнаруженной попытке, 0 иначе. Ручная форма допускает и другие числа. Это не serial двери и не подтверждение её открытия.
+
 
 ## Примеры
 
-### Пример 1. Прочитать отметку
+### Прочитать отметку
 
 ```vb
 # Прочитать отметку
@@ -56,7 +82,7 @@ END SUB
 - Без аргументов читается сохранённое число.
 - Не используйте его как ID для UseObject.
 
-### Пример 2. Сбросить перед попыткой шага
+### Сбросить перед попыткой шага
 
 ```vb
 # Сбросить перед попыткой шага
@@ -82,7 +108,7 @@ END SUB
 - value=0 очищает прежнюю отметку. direction=2 — E; run=FALSE.
 - Результат StepQ и отметка двери имеют разные значения.
 
-### Пример 3. Сохранить и восстановить отметку
+### Сохранить и восстановить отметку
 
 ```vb
 # Сохранить и восстановить отметку
@@ -108,3 +134,9 @@ END SUB
 
 - previous — сохранённое значение.
 - Ручное восстановление не выполняет никаких действий с дверью.
+
+---
+
+[ru](API-UO-LastStepQUsedDoor) · [en](API-UO-LastStepQUsedDoor-en) · [uk](API-UO-LastStepQUsedDoor-uk) · [de](API-UO-LastStepQUsedDoor-de) · [fr](API-UO-LastStepQUsedDoor-fr) · [it](API-UO-LastStepQUsedDoor-it) · [es](API-UO-LastStepQUsedDoor-es) · [zh-tw](API-UO-LastStepQUsedDoor-zh-tw) · [ja](API-UO-LastStepQUsedDoor-ja) · [ko](API-UO-LastStepQUsedDoor-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

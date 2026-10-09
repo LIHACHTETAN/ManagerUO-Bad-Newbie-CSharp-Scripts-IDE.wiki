@@ -128,6 +128,6 @@ End Sub
 
 ---
 
-[en](API-JsonSave-en) · [ru](API-JsonSave) · [uk](API-JsonSave-uk) · [fr](API-JsonSave-fr) · [de](API-JsonSave-de) · [it](API-JsonSave-it) · [es](API-JsonSave-es) · [zh-tw](API-JsonSave-zh-tw) · [ja](API-JsonSave-ja) · [ko](API-JsonSave-ko)
+[ru](API-JsonSave) · [en](API-JsonSave-en) · [uk](API-JsonSave-uk) · [de](API-JsonSave-de) · [fr](API-JsonSave-fr) · [it](API-JsonSave-it) · [es](API-JsonSave-es) · [zh-tw](API-JsonSave-zh-tw) · [ja](API-JsonSave-ja) · [ko](API-JsonSave-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

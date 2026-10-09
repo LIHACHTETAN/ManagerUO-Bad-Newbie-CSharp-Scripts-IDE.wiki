@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-en) · [UO.Launch](API-UO-Launch-en) · [UO.CallSub](API-UO-CallSub-en) · [UO.FunRunning](API-UO-FunRunning-en) · [UO.SubExists](API-UO-SubExists-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Executes one command written in console form. Use it when an action name or its arguments are assembled as text. Ordinary scripts are clearer with direct UO.UseSkill("Hiding") calls; Exec does not evaluate arbitrary Basic source.
 
@@ -42,13 +40,13 @@ Windows and UNC backslashes are preserved. Double a trailing backslash immediate
 
 Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; function `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 Ordinary dispatch prefers a matching UO handler, then a local Sub/Function in this runtime with the matching argument count. Local calls are synchronous. The special exec ProcedureName form passes zero arguments to the manager and requests a separate task; an unknown name in this special form starts nothing. A procedure name is not a file path.
 
 Unit: no value. Exec discards even the return value of an underlying native command or local Function. Use a direct call to obtain that result. Returning from Exec does not confirm a server action.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; function `Exec / CallNativeSubrutine`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; function `Exec`.
 
 These are client implementation stages, not additional Basic commands. Example helper procedures are defined in full.
 
@@ -172,3 +170,9 @@ END SUB
 **Parameter and execution notes:**
 
 - Replace the path with an existing Basic file that defines your Main procedure. startscript loads the file and requests Main. The inner quotes belong to the console command and path backslashes are retained. Check IDE errors because Exec returns no launch acknowledgement.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

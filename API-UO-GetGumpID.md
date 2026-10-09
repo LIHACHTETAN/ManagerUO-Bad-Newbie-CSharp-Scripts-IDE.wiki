@@ -1,10 +1,9 @@
 # UO.GetGumpID
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает идентификатор типа окна GumpID по индексу серверного гампа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetGumpID(GumpIndex:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,36 @@ Integer — 32-битный идентификатор типа окна GumpID.
 - Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
 - Для согласованной пары serial/GumpID используйте один GetGumpInfo: поля info[0] и info[1].
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает идентификатор типа окна GumpID по индексу серверного гампа. В этой стадии вызываются `GetGumpId`. Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка. Для согласованной пары serial/GumpID используйте один GetGumpInfo: поля info[0] и info[1].
+
+```csharp
+case "getgumpid": return new InjectionValue(bridge.GetGumpId(Arg(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetGumpId
+
+Метод `GetGumpId` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetGumpId(int index) => Invoke(() => (int)(ServerGumpsUnsafe().ElementAtOrDefault(index)?.ServerSerial ?? 0));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetGumpId`.
+
+Итог внешней команды: Integer — 32-битный идентификатор типа окна GumpID. 0 — недействительный индекс (serial=0 также может присутствовать в самом окне). При установленном старшем бите Integer отрицателен: используйте Hex(value) для отображения. Это не type предмета и не индекс.
+
+
 ## Примеры
 
-### Пример 1. Показать ID в hex
+### Показать ID в hex
 
 ```vb
 # Показать ID в hex
@@ -46,6 +70,7 @@ SUB Main()
     # 0 — первый индекс серверного списка. Hex сохраняет битовое представление отрицательного
     # Integer.
 
+    # 0 — первый индекс серверного списка. Hex сохраняет битовое представление отрицательного Integer.
     VAR value = UO.GetGumpID(0)
     UO.Print(Hex(value))
 END SUB
@@ -55,7 +80,7 @@ END SUB
 
 - 0 — первый индекс серверного списка. Hex сохраняет битовое представление отрицательного Integer.
 
-### Пример 2. Прочитать поле из снимка
+### Прочитать поле из снимка
 
 ```vb
 # Прочитать поле из снимка
@@ -70,6 +95,7 @@ SUB Main()
     # Поле [1] содержит идентификатор типа окна GumpID; снимок одновременно содержит оба ID и
     # элементы окна.
 
+    # Поле [1] содержит идентификатор типа окна GumpID; снимок одновременно содержит оба ID и элементы окна.
     VAR info = UO.GetGumpInfo(0)
     IF GetArrayLength(info) = 5 THEN
         VAR value = info[1]
@@ -82,7 +108,7 @@ END SUB
 
 - Поле [1] содержит идентификатор типа окна GumpID; снимок одновременно содержит оба ID и элементы окна.
 
-### Пример 3. Проверить границу списка
+### Проверить границу списка
 
 ```vb
 # Проверить границу списка
@@ -97,6 +123,7 @@ SUB Main()
     # При неизменном списке count находится за последним индексом, поэтому missing=0. Последний
     # допустимый индекс — count-1.
 
+    # При неизменном списке count находится за последним индексом, поэтому missing=0. Последний допустимый индекс — count-1.
     VAR count = UO.GetGumpsCount()
     VAR missing = UO.GetGumpID(count)
     UO.Print(Hex(missing))
@@ -106,3 +133,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - При неизменном списке count находится за последним индексом, поэтому missing=0. Последний допустимый индекс — count-1.
+
+---
+
+[ru](API-UO-GetGumpID) · [en](API-UO-GetGumpID-en) · [uk](API-UO-GetGumpID-uk) · [de](API-UO-GetGumpID-de) · [fr](API-UO-GetGumpID-fr) · [it](API-UO-GetGumpID-it) · [es](API-UO-GetGumpID-es) · [zh-tw](API-UO-GetGumpID-zh-tw) · [ja](API-UO-GetGumpID-ja) · [ko](API-UO-GetGumpID-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

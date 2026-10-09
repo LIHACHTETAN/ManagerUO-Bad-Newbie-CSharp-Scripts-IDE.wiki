@@ -110,6 +110,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/modifie
 
 ---
 
-[en](API-Basic-Parameters-en) · [ru](API-Basic-Parameters) · [uk](API-Basic-Parameters-uk) · [fr](API-Basic-Parameters-fr) · [de](API-Basic-Parameters-de) · [it](API-Basic-Parameters-it) · [es](API-Basic-Parameters-es) · [zh-tw](API-Basic-Parameters-zh-tw) · [ja](API-Basic-Parameters-ja) · [ko](API-Basic-Parameters-ko)
+[ru](API-Basic-Parameters) · [en](API-Basic-Parameters-en) · [uk](API-Basic-Parameters-uk) · [de](API-Basic-Parameters-de) · [fr](API-Basic-Parameters-fr) · [it](API-Basic-Parameters-it) · [es](API-Basic-Parameters-es) · [zh-tw](API-Basic-Parameters-zh-tw) · [ja](API-Basic-Parameters-ja) · [ko](API-Basic-Parameters-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -32,6 +32,8 @@ AS liefert keinen Wert. Variablenlesen liefert gespeicherte Art und Wert. Logisc
 - AS Boolean vergleicht den ursprünglichen Wert mit numerischer null: Zahl ungleich null → 1, null → 0. Wörter werden nicht erkannt: sogar Text "false" ergibt 1. CBool konvertiert zuerst numerisch. Zahlen/logische Werte verwenden oder Text ausdrücklich mit dem erwarteten Wort vergleichen.
 - AS String verwendet die Textdarstellung der Engine. AS Double/Single/Decimal liest Zahltext mit Dezimalpunkt. Numerisches AS konvertiert Array zu 0, weist aber Object und ungültigen Zahltext mit einem durch TRY/CATCH behandelbaren Fehler zurück. CInt/CLng/CDbl/CSng/CBool sind tolerant: unerkannter Text, Array, Object oder Unit werden zunächst 0. Text mit IsNumeric(value) prüfen, bevor man auf die Konvertierung vertraut.
 - Die Deklaration berechnet den Startwert, wendet AS an und speichert Ergebnis und Typnamen. Jede Zuweisung wiederholt dies. Gleitkommawerte sind Näherungen, ohne Garantie exakter dezimaler Geldrechnung. Gültigkeitsbereiche stehen unter VAR / DIM, Bindungsschutz unter CONST.
+- Ein Gleitkommawert wird zunächst gegen null abgeschnitten. Das Ergebnis muss in -2147483648..2147483647 liegen; NaN, Unendlichkeit und Überlauf lösen einen mit TRY/CATCH abfangbaren Fehler aus. Die Prüfung erfolgt vor der Verwendung; der Wert wird nicht auf die nächste Grenze begrenzt.
+- Bei AS Integer/Long/Short/Byte gilt dies für Zuweisungen, typisierte Parameter, Felder und Funktionsrückgaben. Eine fehlgeschlagene Zuweisung behält den alten Wert; FINALLY läuft. Bereits ausgeführte Nebenwirkungen der Ausdrucksauswertung werden nicht zurückgenommen.
 - Nach As ist auch ein deklarierter Structure-Name erlaubt. VAR und DIM dieses Typs ohne Initialisierer erzeugen die Standardfelder. Nur derselbe deklarierte Strukturtyp ist kompatibel; unterschiedliche Strukturtypen werden nicht konvertiert. Verschachtelte Kopien und Referenzfelder beschreibt Structure / New.
 
 ## Beispiele
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant speichert zuerst Integer 7, dann String "ore". text AS String beginnt leer. CStr(12) erzeugt "12"; Textverknüpfung ergibt "ore12", den Rückgabewert von Main. Variant erlaubt den Artwechsel.
 
+### 4. Die gültige Wartezeit bei ungültiger Berechnung behalten
+
+```vb
+# delay beginnt mit 350 Millisekunden. CDbl("1e40") liegt außerhalb von Integer. Die Zuweisung scheitert, CATCH setzt rejected=TRUE und delay bleibt 350. Main gibt "350:1" zurück. Es wird weder gewartet noch die Figur bewegt; das Beispiel behandelt einen Rechenfehler.
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**Erläuterung der Parameter und Ausführung:**
+
+delay beginnt mit 350 Millisekunden. CDbl("1e40") liegt außerhalb von Integer. Die Zuweisung scheitert, CATCH setzt rejected=TRUE und delay bleibt 350. Main gibt "350:1" zurück. Es wird weder gewartet noch die Figur bewegt; das Beispiel behandelt einen Rechenfehler.
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

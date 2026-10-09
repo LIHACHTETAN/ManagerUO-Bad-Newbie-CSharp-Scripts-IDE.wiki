@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec) · [UO.Launch](API-UO-Launch) · [UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Просит операционную систему открыть локальную программу или документ. Например, можно открыть отчёт о добыче в редакторе или запустить внешнюю утилиту. Это не запуск Basic-скрипта: для него используется StartScript.
 
@@ -47,13 +45,13 @@ Integer: 1 (True), если Process.Start вернул объект процес
 
 Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 Внешний процесс работает независимо. Launch не ждёт его завершения, не читает stdout/stderr и не завершает его при остановке скрипта. True для hidden — запрос способа запуска, а не гарантия невидимости любых окон. Объект Process после запроса освобождается; сама запущенная программа продолжает работать.
 
 Integer: 1 (True), если Process.Start вернул объект процесса; иначе 0 (False). Допустимы = 1 и = True. Это не PID, не код завершения и не подтверждение выполнения работы. При исключении выводится ошибка и возвращается 0. При открытии документа через уже работающую программу ОС иногда не возвращает новый процесс: 0 в таком случае не доказывает, что документ не открылся.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Launch / Process.Start`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Launch`.
 
 Это этапы реализации клиента, а не дополнительные команды Basic. Вспомогательные процедуры примеров определены полностью.
 
@@ -148,3 +146,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Пример для Windows запускает встроенную cmd.exe. В папке скрипта создаётся или перезаписывается log-files.txt со списком *.log. Пустой третий аргумент сохраняет папку скрипта, True скрывает консоль. True из Main означает только запуск: файл может быть ещё не готов, а отсутствие *.log или ошибка утилиты не меняют уже полученный результат Launch.
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

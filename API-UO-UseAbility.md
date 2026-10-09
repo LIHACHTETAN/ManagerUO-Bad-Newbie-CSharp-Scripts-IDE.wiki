@@ -1,75 +1,165 @@
 # UO.UseAbility
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Активирует способность оружия по её имени или числовому ID. CastAbility является алиасом UseAbility. Возвращает 0 при неверном ID/отсутствии персонажа; принятие запроса не гарантирует успешный удар на сервере.
+Запрашивает способность, доступную текущему оружию.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.UseAbility(abilityName:String) -> Integer
 UO.UseAbility(abilityId:Integer) -> Integer
+UO.UseAbility(abilityName:String) -> Integer
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `abilityName` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `abilityId` | Numeric identifier (Integer). Use the ID domain documented by this command; 0 is a sentinel only when Behavior/Notes explicitly says so. |
+- `abilityName` — Имя способности либо Integer ID 1..AbilityData.Abilities.Length. Имена нормализуются: сохраняются только буквы/цифры и сравниваются в верхнем регистре. Числовой текст означает ID.
+- `abilityId` — Имя способности либо Integer ID 1..AbilityData.Abilities.Length. Имена нормализуются: сохраняются только буквы/цифры и сравниваются в верхнем регистре. Числовой текст означает ID.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer Boolean: 1 — ID совпал с основной/дополнительной способностью текущего Player и соответствующий GameActions вызван; 0 — нет Player, неизвестный ID/имя либо способность не принадлежит текущему оружию.
+
+## Поведение
+
+- Строковая форма использует ResolveAbility; числовая сразу bridge.UseAbility. Bridge маскирует 0x80 у двух текущих способностей и сопоставляет ID, затем вызывает UsePrimaryAbility или UseSecondaryAbility.
+- Это принятие локального запроса, не подтверждение попадания, расхода mana или активации сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
+- GameActions переключает бит выбора способности 0x80. Уже выбранная способность посылает ID 0 и снимает выбор; иначе очищаются оба бита выбора, посылается выбранный ID, затем локально ставится его бит. Поэтому повторный вызов может выключить способность. Локальное изменение не означает успешный удар или подтверждение сервера.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. UseAbility
+
+Запрашивает способность, доступную текущему оружию.
+
+Строковая форма использует ResolveAbility; числовая сразу bridge.UseAbility. Bridge маскирует 0x80 у двух текущих способностей и сопоставляет ID, затем вызывает UsePrimaryAbility или UseSecondaryAbility.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UseAbility`.
+
+#### 2. ResolveClassicUOAbilityId
+
+Строковая форма использует ResolveAbility; числовая сразу bridge.UseAbility. Bridge маскирует 0x80 у двух текущих способностей и сопоставляет ID, затем вызывает UsePrimaryAbility или UseSecondaryAbility.
+
+Это принятие локального запроса, не подтверждение попадания, расхода mana или активации сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ResolveClassicUOAbilityId`.
+
+#### 3. UseAbility
+
+Это принятие локального запроса, не подтверждение попадания, расхода mana или активации сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
+
+Integer Boolean: 1 — ID совпал с основной/дополнительной способностью текущего Player и соответствующий GameActions вызван; 0 — нет Player, неизвестный ID/имя либо способность не принадлежит текущему оружию.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseAbility`.
+
+#### 4. UsePrimaryAbility
+
+GameActions переключает бит выбора способности 0x80. Уже выбранная способность посылает ID 0 и снимает выбор; иначе очищаются оба бита выбора, посылается выбранный ID, затем локально ставится его бит. Поэтому повторный вызов может выключить способность. Локальное изменение не означает успешный удар или подтверждение сервера.
+
+GameActions переключает бит выбора способности 0x80. Уже выбранная способность посылает ID 0 и снимает выбор; иначе очищаются оба бита выбора, посылается выбранный ID, затем локально ставится его бит. Поэтому повторный вызов может выключить способность. Локальное изменение не означает успешный удар или подтверждение сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/GameActions.cs`; функция `UsePrimaryAbility`.
+
+#### 5. UseSecondaryAbility
+
+GameActions переключает бит выбора способности 0x80. Уже выбранная способность посылает ID 0 и снимает выбор; иначе очищаются оба бита выбора, посылается выбранный ID, затем локально ставится его бит. Поэтому повторный вызов может выключить способность. Локальное изменение не означает успешный удар или подтверждение сервера.
+
+GameActions переключает бит выбора способности 0x80. Уже выбранная способность посылает ID 0 и снимает выбор; иначе очищаются оба бита выбора, посылается выбранный ID, затем локально ставится его бит. Поэтому повторный вызов может выключить способность. Локальное изменение не означает успешный удар или подтверждение сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/GameActions.cs`; функция `UseSecondaryAbility`.
+
+Это принятие локального запроса, не подтверждение попадания, расхода mana или активации сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.UseAbility('example')
-    UO.Print(CStr(result))
-END SUB
+# Прямой вызов
+#
+# Запрашивает способность, доступную текущему оружию.
+#
+# Integer Boolean: 1 — ID совпал с основной/дополнительной способностью текущего Player и
+# соответствующий GameActions вызван; 0 — нет Player, неизвестный ID/имя либо способность не
+# принадлежит текущему оружию.
+
+Sub Main()
+    # Запрашивает способность, доступную текущему оружию.
+
+    # Запрашивает способность, доступную текущему оружию.
+    UO.Print(UO.UseAbility("Armor Ignore"))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает способность, доступную текущему оружию.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 'example' # abilityName
-    VAR result = UO.UseAbility(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Явный вариант
+#
+# Запрашивает способность, доступную текущему оружию.
+#
+# Integer Boolean: 1 — ID совпал с основной/дополнительной способностью текущего Player и
+# соответствующий GameActions вызван; 0 — нет Player, неизвестный ID/имя либо способность не
+# принадлежит текущему оружию.
+
+Sub Main()
+    # Строковая форма использует ResolveAbility; числовая сразу bridge.UseAbility. Bridge маскирует
+    # 0x80 у двух текущих способностей и сопоставляет ID, затем вызывает UsePrimaryAbility или
+    # UseSecondaryAbility.
+
+    # Строковая форма использует ResolveAbility; числовая сразу bridge.UseAbility. Bridge маскирует 0x80 у двух текущих способностей и сопоставляет ID, затем вызывает UsePrimaryAbility или UseSecondaryAbility.
+    Dim abilities = UO.GetWeaponAbilities()
+    If UO.GetArrayLength(abilities) > 0 Then
+        UO.Print(UO.UseAbility(abilities[0]))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Строковая форма использует ResolveAbility; числовая сразу bridge.UseAbility. Bridge маскирует 0x80 у двух текущих способностей и сопоставляет ID, затем вызывает UsePrimaryAbility или UseSecondaryAbility.
+
+### Полная вспомогательная функция
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'example' # abilityName
-    VAR result = UO.UseAbility(arg1)
-    RETURN result
-END FUNCTION
+# Полная вспомогательная функция
+#
+# Запрашивает способность, доступную текущему оружию.
+#
+# Integer Boolean: 1 — ID совпал с основной/дополнительной способностью текущего Player и
+# соответствующий GameActions вызван; 0 — нет Player, неизвестный ID/имя либо способность не
+# принадлежит текущему оружию.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
+Sub Main()
+    # Это принятие локального запроса, не подтверждение попадания, расхода mana или активации
+    # сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
+
+    # Это принятие локального запроса, не подтверждение попадания, расхода mana или активации сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
+    Dim id = UO.GetAbilityID("Armor Ignore")
+    If id > 0 Then
+        Dim accepted = UO.UseAbility(id)
+        UO.Print(accepted)
+        UO.Print(UO.GetActiveAbility())
+    End If
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.UseAbility`
+- Это принятие локального запроса, не подтверждение попадания, расхода mana или активации сервером. Доступные ID читаются GetWeaponAbilities, активное имя — GetActiveAbility.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-UseAbility) · [en](API-UO-UseAbility-en) · [uk](API-UO-UseAbility-uk) · [de](API-UO-UseAbility-de) · [fr](API-UO-UseAbility-fr) · [it](API-UO-UseAbility-it) · [es](API-UO-UseAbility-es) · [zh-tw](API-UO-UseAbility-zh-tw) · [ja](API-UO-UseAbility-ja) · [ko](API-UO-UseAbility-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

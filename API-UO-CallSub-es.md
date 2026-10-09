@@ -1,11 +1,8 @@
 # UO.CallSub
 
-[Русский](API-UO-CallSub) · [English](API-UO-CallSub-en) · [Українська](API-UO-CallSub-uk) · [Deutsch](API-UO-CallSub-de) · [Français](API-UO-CallSub-fr) · [Italiano](API-UO-CallSub-it) · [Español](API-UO-CallSub-es) · [繁體中文](API-UO-CallSub-zh-tw) · [日本語](API-UO-CallSub-ja) · [한국어](API-UO-CallSub-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: es -->
 
 Solicita una tarea separada para una rutina conocida por el gestor, por ejemplo un monitor independiente. El inicio es asíncrono, distinto de una llamada Basic normal que espera el resultado.
@@ -203,3 +200,9 @@ End Sub
 
 - WeightWatch y ManaWatch no comparten variables locales. El orden de los mensajes no está garantizado.
 - Guardar cada ejemplo por separado, cargarlo en IDE/gestor e iniciar Main para registrar las rutinas. WeightWatch/ManaWatch están definidas por completo: tres muestras de peso/maná, Wait(1000) = 1000 ms, salida solo dentro del mundo. Son monitores finitos; las pausas alargan el tiempo. Permitir rutinas simultáneas para las dos tareas.
+
+---
+
+[ru](API-UO-CallSub) · [en](API-UO-CallSub-en) · [uk](API-UO-CallSub-uk) · [de](API-UO-CallSub-de) · [fr](API-UO-CallSub-fr) · [it](API-UO-CallSub-it) · [es](API-UO-CallSub-es) · [zh-tw](API-UO-CallSub-zh-tw) · [ja](API-UO-CallSub-ja) · [ko](API-UO-CallSub-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

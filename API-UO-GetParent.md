@@ -1,10 +1,9 @@
 # UO.GetParent
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Containers](UO-Topic-containers)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает непосредственного родителя предмета.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetParent(ObjID:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -28,9 +25,36 @@ Integer — serial контейнера/персонажа-владельца. �
 
 - Читается поле Container локального предмета, без рекурсивного обхода и обращения к серверу. Проверяйте Exists до интерпретации нулевого результата. Ground использует два допустимых представления.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает непосредственного родителя предмета. В этой стадии вызываются `ContainerOf`. Читается поле Container локального предмета, без рекурсивного обхода и обращения к серверу. Проверяйте Exists до интерпретации нулевого результата. Ground использует два допустимых представления.
+
+```csharp
+case "getparent": return new InjectionValue(bridge.ContainerOf(Arg(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ContainerOf
+
+Метод `ContainerOf` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int ContainerOf(int id) => Invoke(() => _world.Items.Get((uint)id) is Item item ? (int)item.Container : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ContainerOf`.
+
+Итог внешней команды: Integer — serial контейнера/персонажа-владельца. Для предмета на земле это 0 или -1 (биты 0xFFFFFFFF), в зависимости от записи клиента. Для неизвестного объекта или Mobile — 0. Это не graphic контейнера, не ID самого предмета и не корневой владелец вложенной сумки.
+
+
 ## Примеры
 
-### Пример 1. Узнать контейнер предмета
+### Узнать контейнер предмета
 
 ```vb
 # Узнать контейнер предмета
@@ -45,6 +69,7 @@ SUB Main()
     # item — serial найденной стопки. type=0x0EED передаётся только FindType.
     # parent обозначает непосредственный рюкзак, не персонажа, в котором находится рюкзак.
 
+    # item — serial найденной стопки. type=0x0EED передаётся только FindType.
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR parent = UO.GetParent(item)
@@ -58,7 +83,7 @@ END SUB
 - item — serial найденной стопки. type=0x0EED передаётся только FindType.
 - parent обозначает непосредственный рюкзак, не персонажа, в котором находится рюкзак.
 
-### Пример 2. Узнать владельца рюкзака
+### Узнать владельца рюкзака
 
 ```vb
 # Узнать владельца рюкзака
@@ -73,6 +98,7 @@ SUB Main()
     # Аргументом является сам рюкзак.
     # Родителем экипированного рюкзака будет serial персонажа.
 
+    # Аргументом является сам рюкзак.
     VAR bag = UO.GetSerial('backpack')
     IF UO.Exists(bag) THEN
         UO.Print(CStr(UO.GetParent(bag)))
@@ -85,7 +111,7 @@ END SUB
 - Аргументом является сам рюкзак.
 - Родителем экипированного рюкзака будет serial персонажа.
 
-### Пример 3. Проверить предмет на земле
+### Проверить предмет на земле
 
 ```vb
 # Проверить предмет на земле
@@ -101,6 +127,7 @@ SUB Main()
     # Оба представления земли допустимы. Одного нулевого родителя без Exists недостаточно для вывода
     # о положении предмета.
 
+    # GetContent("ground") даёт ID предметов вне контейнеров.
     VAR items = UO.GetContent('ground')
     IF GetArrayLength(items) > 0 THEN
         VAR item = items[0]
@@ -115,3 +142,9 @@ END SUB
 
 - GetContent("ground") даёт ID предметов вне контейнеров.
 - Оба представления земли допустимы. Одного нулевого родителя без Exists недостаточно для вывода о положении предмета.
+
+---
+
+[ru](API-UO-GetParent) · [en](API-UO-GetParent-en) · [uk](API-UO-GetParent-uk) · [de](API-UO-GetParent-de) · [fr](API-UO-GetParent-fr) · [it](API-UO-GetParent-it) · [es](API-UO-GetParent-es) · [zh-tw](API-UO-GetParent-zh-tw) · [ja](API-UO-GetParent-ja) · [ko](API-UO-GetParent-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

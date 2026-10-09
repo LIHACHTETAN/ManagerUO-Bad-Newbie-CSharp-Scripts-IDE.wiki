@@ -1,11 +1,8 @@
 # GetArrayLength
 
-[Русский](API-GetArrayLength) · [English](API-GetArrayLength-en) · [Українська](API-GetArrayLength-uk) · [Deutsch](API-GetArrayLength-de) · [Français](API-GetArrayLength-fr) · [Italiano](API-GetArrayLength-it) · [Español](API-GetArrayLength-es) · [繁體中文](API-GetArrayLength-zh-tw) · [日本語](API-GetArrayLength-ja) · [한국어](API-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: es -->
 
 Cuenta las casillas directas de un Array para recorrerlo y acceder a índices con seguridad.
@@ -142,3 +139,9 @@ END SUB
 
 - String devuelve 0: retorna no route antes del acceso. La misma comprobación admite un Array vacío sin distinguir ambos casos.
 - Consulta local sin servidor, movimiento de objetos ni cambios en el array. Los ejemplos usan datos fijos, no el inventario real.
+
+---
+
+[ru](API-GetArrayLength) · [en](API-GetArrayLength-en) · [uk](API-GetArrayLength-uk) · [de](API-GetArrayLength-de) · [fr](API-GetArrayLength-fr) · [it](API-GetArrayLength-it) · [es](API-GetArrayLength-es) · [zh-tw](API-GetArrayLength-zh-tw) · [ja](API-GetArrayLength-ja) · [ko](API-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

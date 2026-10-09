@@ -1,10 +1,9 @@
 # UO.GetClilocByID
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Localization](UO-Topic-localization)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Переводит шаблон cliloc из игровых файлов и подставляет переданные параметры.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetClilocByID(ClilocID:Any, Params:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,39 @@ String — переведённый шаблон с подстановками �
 - Читает игровые файлы и не отправляет сетевой запрос. Params соединяются табуляцией и передаются ClilocLoader. Внешняя функция DWScript имеет дополнительную форму без Params; в этой регистрации BASIC оба аргумента обязательны.
 - Для свойств объекта сначала GetTooltipRec(ObjID): номер сообщения и объект — разные ID. Для готового текста всех свойств используйте GetTooltip(ObjID).
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Переводит шаблон cliloc из игровых файлов и подставляет переданные параметры. В этой стадии вызываются `GetClilocById`. Читает игровые файлы и не отправляет сетевой запрос. Params соединяются табуляцией и передаются ClilocLoader. Внешняя функция DWScript имеет дополнительную форму без Params; в этой регистрации BASIC оба аргумента обязательны. Для свойств объекта сначала GetTooltipRec(ObjID): номер сообщения и объект — разные ID. Для готового текста всех свойств используйте GetTooltip(ObjID). Первичный справочник:  .
+
+```csharp
+case "getclilocbyid":
+                    return new InjectionValue(bridge.GetClilocById(Arg(0), StringArrayArg(1)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetClilocById
+
+Метод `GetClilocById` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string GetClilocById(int clilocId, string[] parameters) => Invoke(() =>
+            Client.UO.FileManager?.Clilocs?.Translate(clilocId, string.Join("\t", parameters ?? Array.Empty<string>()))
+            ?? string.Empty);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetClilocById`.
+
+Итог внешней команды: String — переведённый шаблон с подстановками из Params. При отсутствии загрузчика cliloc возвращается пустая строка. При неизвестном ID загруженный ClilocLoader возвращает диагностический текст MegaCliloc: missing с этим номером и подставленными параметрами. Не возвращает cliloc ID или признак успеха.
+
+
 ## Примеры
 
-### Пример 1. Шаблон без подстановок
+### Шаблон без подстановок
 
 ```vb
 # Шаблон без подстановок
@@ -50,6 +77,7 @@ SUB Main()
     # Для шаблона без маркеров подстановки пустой параметр не меняет текст. Если шаблон ожидает
     # данные, передайте массив как в следующем примере.
 
+    # ClilocID=1042971 — пример номера; замените нужным. Params — пустая строка, переданная как единственное пустое значение.
     VAR text = UO.GetClilocByID(1042971, '')
     UO.Print(text)
 END SUB
@@ -60,7 +88,7 @@ END SUB
 - ClilocID=1042971 — пример номера; замените нужным. Params — пустая строка, переданная как единственное пустое значение.
 - Для шаблона без маркеров подстановки пустой параметр не меняет текст. Если шаблон ожидает данные, передайте массив как в следующем примере.
 
-### Пример 2. Передать два значения
+### Передать два значения
 
 ```vb
 # Передать два значения
@@ -78,6 +106,7 @@ SUB Main()
     # Индекс DIM[1] создаёт два элемента: от 0 до 1. Используйте ID шаблона, который ожидает
     # соответствующие параметры.
 
+    # ClilocID=1042971 — пример шаблона. args[0] и args[1] занимают позиции первого и второго параметра.
     DIM args[1]
     args[0] = 'iron'
     args[1] = 'ingot'
@@ -90,7 +119,7 @@ END SUB
 - ClilocID=1042971 — пример шаблона. args[0] и args[1] занимают позиции первого и второго параметра.
 - Индекс DIM[1] создаёт два элемента: от 0 до 1. Используйте ID шаблона, который ожидает соответствующие параметры.
 
-### Пример 3. Перевести первое реальное свойство
+### Перевести первое реальное свойство
 
 ```vb
 # Перевести первое реальное свойство
@@ -107,6 +136,7 @@ SUB Main()
     # Проверяется наличие хотя бы одной записи. Все параметры получены от сервера и передаются
     # вместе с их ID.
 
+    # Первый аргумент — clilocID свойства; второй — его готовый массив Params.
     VAR rows = UO.GetTooltipRec('lasttarget')
     IF GetArrayLength(rows) > 0 THEN
         VAR row = rows[0]
@@ -119,3 +149,9 @@ END SUB
 
 - Первый аргумент — clilocID свойства; второй — его готовый массив Params.
 - Проверяется наличие хотя бы одной записи. Все параметры получены от сервера и передаются вместе с их ID.
+
+---
+
+[ru](API-UO-GetClilocByID) · [en](API-UO-GetClilocByID-en) · [uk](API-UO-GetClilocByID-uk) · [de](API-UO-GetClilocByID-de) · [fr](API-UO-GetClilocByID-fr) · [it](API-UO-GetClilocByID-it) · [es](API-UO-GetClilocByID-es) · [zh-tw](API-UO-GetClilocByID-zh-tw) · [ja](API-UO-GetClilocByID-ja) · [ko](API-UO-GetClilocByID-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

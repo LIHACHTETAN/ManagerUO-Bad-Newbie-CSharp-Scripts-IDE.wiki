@@ -25,6 +25,33 @@ Integer 1 si existe el registro, si no 0; permite comparar con TRUE/FALSE o 1/0.
 
 - No se distingue entre mayúsculas y minúsculas. InjectionApi registra Basic sin prefijo, InjectionApiUO el juego con UO. Una llamada corta antigua produce SC005 con sugerencia UO.; no se ejecuta una sustitución implícita. Los valores de atributos también requieren UO. ApiNameExists, ApiSignatureExists y ApiParameterExists quitan espacios exteriores y comprueban el nombre registrado exacto sin añadir prefijo. Consultan metadatos, no el servidor. No se implementa el operador de reflexión VB.NET GetType(TypeName).
 
+### Funciones internas: parámetros, estado e implementación real.
+
+A continuación se muestran los métodos C# reales y la rama ejecutable de este comando. La llamada BASIC utiliza el contrato de parámetros anterior; Los nombres C# se proporcionan para comprobar la implementación y no son comandos UO adicionales.
+
+#### 1. ApiParameterExists
+
+Comprueba si el valor runtime o un objeto con nombre está registrado. El caso de los nombres no es importante. InjectionApi registra la biblioteca Basic sin prefijo, InjectionApiUO registra llamadas de juegos con UO. Con la llamada corta anterior, el analizador genera SC005 y sugiere el reemplazo registrado UO.; no hay ejecución oculta de la llamada anterior. Los valores de estadísticas de caracteres también requieren UO. ApiNameExists, ApiSignatureExists y ApiParameterExists eliminan los espacios alrededor de los bordes y verifican el nombre registrado exacto sin agregar un prefijo. Esta es una verificación de metadatos, no del estado del servidor. El operador de reflexión VB.NET GetType(TypeName) no está implementado en el motor.
+
+```csharp
+public int ApiParameterExists(string name)
+        {
+            string value = (name ?? string.Empty).Trim();
+            if (value.Length == 0)
+                return 0;
+
+            if (Metadata.ShortcutVariables.Any(item => item.Equals(value, StringComparison.OrdinalIgnoreCase)))
+                return 1;
+
+            return metadata.IntrinsicVariableExists(value) ? 1 : 0;
+        }
+```
+
+Fuente del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `ApiParameterExists`.
+
+Resultado del comando externo: Integer 1 si existe registro, en caso contrario 0. Se aceptan comparaciones con TRUE/FALSE o 1/0. El resultado no confirma la existencia del objeto del juego, el éxito de la acción ni la resolución del servidor.
+
+
 ## Ejemplos
 
 ### UO.ApiParameterExists — 1
@@ -101,6 +128,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiParameterExists) · [en](API-UO-ApiParameterExists-en) · [uk](API-UO-ApiParameterExists-uk) · [fr](API-UO-ApiParameterExists-fr) · [de](API-UO-ApiParameterExists-de) · [it](API-UO-ApiParameterExists-it) · [es](API-UO-ApiParameterExists-es) · [zh-tw](API-UO-ApiParameterExists-zh-tw) · [ja](API-UO-ApiParameterExists-ja) · [ko](API-UO-ApiParameterExists-ko)
+[ru](API-UO-ApiParameterExists) · [en](API-UO-ApiParameterExists-en) · [uk](API-UO-ApiParameterExists-uk) · [de](API-UO-ApiParameterExists-de) · [fr](API-UO-ApiParameterExists-fr) · [it](API-UO-ApiParameterExists-it) · [es](API-UO-ApiParameterExists-es) · [zh-tw](API-UO-ApiParameterExists-zh-tw) · [ja](API-UO-ApiParameterExists-ja) · [ko](API-UO-ApiParameterExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

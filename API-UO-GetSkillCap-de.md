@@ -1,8 +1,6 @@
 # UO.GetSkillCap
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: de -->
@@ -160,3 +158,9 @@ END SUB
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-GetSkillCap) · [en](API-UO-GetSkillCap-en) · [uk](API-UO-GetSkillCap-uk) · [de](API-UO-GetSkillCap-de) · [fr](API-UO-GetSkillCap-fr) · [it](API-UO-GetSkillCap-it) · [es](API-UO-GetSkillCap-es) · [zh-tw](API-UO-GetSkillCap-zh-tw) · [ja](API-UO-GetSkillCap-ja) · [ko](API-UO-GetSkillCap-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,80 +1,127 @@
 # UO.Salute
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Выполняет анимацию салюта (эмоцию) персонажем.
+Запрашивает анимацию приветствия.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Salute() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Salute вызывает GameActions.EmoteAction("salute") через Invoke. Это действие персонажа, не текст UO.Say.
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает анимацию приветствия.
+
+Salute вызывает GameActions.EmoteAction("salute") через Invoke. Это действие персонажа, не текст UO.Say.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. Salute
+
+Salute вызывает GameActions.EmoteAction("salute") через Invoke. Это действие персонажа, не текст UO.Say.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Salute`.
+
+В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Запрашивает анимацию приветствия.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает анимацию приветствия.
+
+    # Запрашивает анимацию приветствия.
     UO.Salute()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает анимацию приветствия.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.Salute()
-END SUB
+# Явный вариант
+#
+# Запрашивает анимацию приветствия.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Salute вызывает GameActions.EmoteAction("salute") через Invoke. Это действие персонажа, не
+    # текст UO.Say.
+
+    # Salute вызывает GameActions.EmoteAction("salute") через Invoke. Это действие персонажа, не текст UO.Say.
+    If UO.IsOnline() Then
+        UO.Salute()
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Salute вызывает GameActions.EmoteAction("salute") через Invoke. Это действие персонажа, не текст UO.Say.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
+# Полная вспомогательная функция
+#
+# Запрашивает анимацию приветствия.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса
+    # сервером.
+
+    # В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
     UO.Salute()
-END SUB
+    UO.Wait(1000)
+    UO.Print("Salute requested")
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.Salute()
-END SUB
+- В примерах WAIT задаёт только паузу скрипта; окончание паузы не доказывает выполнение запроса сервером.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-Salute) · [en](API-UO-Salute-en) · [uk](API-UO-Salute-uk) · [de](API-UO-Salute-de) · [fr](API-UO-Salute-fr) · [it](API-UO-Salute-it) · [es](API-UO-Salute-es) · [zh-tw](API-UO-Salute-zh-tw) · [ja](API-UO-Salute-ja) · [ko](API-UO-Salute-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.Salute(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,81 +1,134 @@
 # UO.PartyMembersList
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Party](UO-Topic-party)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.PartyMembersList() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Array Integer serial участников из локального Party.Members. Пустые записи/Serial=0 исключаются. Массив может быть пустым.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка. Вызов не обновляет группу с сервера и не приглашает участников.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+
+Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка. Вызов не обновляет группу с сервера и не приглашает участников.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. PartyMembersList
+
+Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка. Вызов не обновляет группу с сервера и не приглашает участников.
+
+Array Integer serial участников из локального Party.Members. Пустые записи/Serial=0 исключаются. Массив может быть пустым.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PartyMembersList`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.PartyMembersList()
-END SUB
+# Прямой вызов
+#
+# Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+#
+# Array Integer serial участников из локального Party.Members. Пустые записи/Serial=0
+# исключаются. Массив может быть пустым.
+
+Sub Main()
+    # Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+
+    # Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+    Dim members = UO.PartyMembersList()
+    UO.Print(UO.GetArrayLength(members))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.PartyMembersList()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+#
+# Array Integer serial участников из локального Party.Members. Пустые записи/Serial=0
+# исключаются. Массив может быть пустым.
+
+Sub Main()
+    # Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка. Вызов
+    # не обновляет группу с сервера и не приглашает участников.
+
+    # Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка. Вызов не обновляет группу с сервера и не приглашает участников.
+    Dim members = UO.PartyMembersList()
+    If UO.GetArrayLength(members) > 0 Then
+        UO.Print(Hex(members[0]))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка. Вызов не обновляет группу с сервера и не приглашает участников.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.PartyMembersList()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Bridge фильтрует непустые записи Party.Members и сохраняет их serial в порядке списка.
+#
+# Array Integer serial участников из локального Party.Members. Пустые записи/Serial=0
+# исключаются. Массив может быть пустым.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.PartyMembersList()
+    UO.Wait(500)
+    Dim after = UO.PartyMembersList()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.PartyMembersList()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-PartyMembersList) · [en](API-UO-PartyMembersList-en) · [uk](API-UO-PartyMembersList-uk) · [de](API-UO-PartyMembersList-de) · [fr](API-UO-PartyMembersList-fr) · [it](API-UO-PartyMembersList-it) · [es](API-UO-PartyMembersList-es) · [zh-tw](API-UO-PartyMembersList-zh-tw) · [ja](API-UO-PartyMembersList-ja) · [ko](API-UO-PartyMembersList-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.PartyMembersList().Select(serial => new InjectionValue(serial)).ToArray());
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

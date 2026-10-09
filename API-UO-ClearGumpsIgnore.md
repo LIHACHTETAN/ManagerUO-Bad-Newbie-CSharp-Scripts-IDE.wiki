@@ -1,80 +1,117 @@
 # UO.ClearGumpsIgnore
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Очищает список игнорируемых гампов, удаляя все записи, добавленные через AddGumpIgnoreByID и AddGumpIgnoreBySerial .
+Очищает оба набора игнорируемых gump ID и gump serial runtime.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ClearGumpsIgnore() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Не закрывает окна. После очистки GetGumpInfo снова может вернуть снимок ранее игнорируемого gump.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Очищает оба набора игнорируемых gump ID и gump serial runtime. Читается или изменяется состояние `IgnoredGumpIds`, `IgnoredGumpSerials`. Не закрывает окна. После очистки GetGumpInfo снова может вернуть снимок ранее игнорируемого gump.
+
+```csharp
+case "cleargumpsignore":
+                    state.IgnoredGumpIds.Clear(); state.IgnoredGumpSerials.Clear(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Очистить состояние
 
 ```vb
+# Очистить состояние
+#
+# Очищает оба набора игнорируемых gump ID и gump serial runtime.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Очищает оба набора игнорируемых gump ID и gump serial runtime.
+
+    # Очищает оба набора игнорируемых gump ID и gump serial runtime.
     UO.ClearGumpsIgnore()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Очищает оба набора игнорируемых gump ID и gump serial runtime.
+
+### Очистить после настройки
 
 ```vb
+# Очистить после настройки
+#
+# Очищает оба набора игнорируемых gump ID и gump serial runtime.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Снять добавленное правило игнорирования.
+
+    # Снять добавленное правило игнорирования.
+    UO.AddGumpIgnoreByID(0x1234)
     UO.ClearGumpsIgnore()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Снять добавленное правило игнорирования.
+
+### Повторная очистка
 
 ```vb
+# Повторная очистка
+#
+# Очищает оба набора игнорируемых gump ID и gump serial runtime.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+    UO.ClearGumpsIgnore()
     UO.ClearGumpsIgnore()
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.ClearGumpsIgnore()
-END SUB
+- Очистка пустого набора допустима и не создаёт новую настройку.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ClearGumpsIgnore) · [en](API-UO-ClearGumpsIgnore-en) · [uk](API-UO-ClearGumpsIgnore-uk) · [de](API-UO-ClearGumpsIgnore-de) · [fr](API-UO-ClearGumpsIgnore-fr) · [it](API-UO-ClearGumpsIgnore-it) · [es](API-UO-ClearGumpsIgnore-es) · [zh-tw](API-UO-ClearGumpsIgnore-zh-tw) · [ja](API-UO-ClearGumpsIgnore-ja) · [ko](API-UO-ClearGumpsIgnore-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-state.IgnoredGumpIds.Clear(); state.IgnoredGumpSerials.Clear(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

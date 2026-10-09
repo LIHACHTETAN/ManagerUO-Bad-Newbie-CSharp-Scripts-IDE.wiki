@@ -1,101 +1,169 @@
 # UO.CancelGump
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Закрывает выбранный серверный gump через совместимый резолвер CloseSimpleGump.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.CancelGump() -> Unit
 UO.CancelGump(gumpId:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `gumpId` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `gumpId` — Необязательный Integer/числовое значение. Резолвер сначала ищет совпавший server/local serial, затем индекс серверного gump. Без аргумента передаётся -1 и выбирается последний gump.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет.
+
+## Поведение
+
+- Аргумент с именем gumpId не гарантирует поиск только по ID. CloseGumpUnsafe для серверного gump отправляет кнопку 0, затем удаляет локальное окно. Если gump не найден, действие отсутствует. Это не CancelMenu и не очистка ожидающего WaitGump.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteLegacyManualAlias
+
+Закрывает выбранный серверный gump через совместимый резолвер CloseSimpleGump. В этой стадии вызываются `CloseSimpleGump`. Аргумент с именем gumpId не гарантирует поиск только по ID. CloseGumpUnsafe для серверного gump отправляет кнопку 0, затем удаляет локальное окно. Если gump не найден, действие отсутствует. Это не CancelMenu и не очистка ожидающего WaitGump.
+
+```csharp
+case "cancelgump": bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); break;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. CloseSimpleGump
+
+Метод `CloseSimpleGump` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void CloseSimpleGump(int index) => Invoke(() =>
+        {
+            Gump gump = ResolveGumpUnsafe(index);
+            CloseGumpUnsafe(gump);
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CloseSimpleGump`.
+
+#### 3. ResolveGumpUnsafe
+
+Метод `ResolveGumpUnsafe` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+private Gump ResolveGumpUnsafe(int gumpId)
+        {
+            List<Gump> gumps = ServerGumpsUnsafe();
+            if (gumpId == -1)
+            {
+                return _selectedServerGump != null && !_selectedServerGump.IsDisposed ? _selectedServerGump : gumps.LastOrDefault();
+            }
+            return gumps.FirstOrDefault(g => g.LocalSerial == (uint)gumpId || g.ServerSerial == (uint)gumpId)
+                ?? (gumpId >= 0 && gumpId < gumps.Count ? gumps[gumpId] : null);
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ResolveGumpUnsafe`.
+
+#### 4. CloseGumpUnsafe
+
+Метод `CloseGumpUnsafe` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+private void CloseGumpUnsafe(Gump gump)
+        {
+            if (gump?.CanCloseWithRightClick == true)
+            {
+                gump.Dispose();
+                if (ReferenceEquals(_selectedServerGump, gump))
+                    _selectedServerGump = null;
+            }
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CloseGumpUnsafe`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Закрыть последний gump
 
 ```vb
+# Закрыть последний gump
+#
+# Закрывает выбранный серверный gump через совместимый резолвер CloseSimpleGump.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    VAR result = UO.CancelGump()
-END SUB
-```
+    # Форма без аргумента выбирает последний доступный серверный gump.
 
-### Пример 2
-
-```vb
-SUB Main()
-    UO.CancelGump(self)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
+    # Форма без аргумента выбирает последний доступный серверный gump.
     UO.CancelGump()
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Форма без аргумента выбирает последний доступный серверный gump.
+
+### Закрыть gump по известному ID
 
 ```vb
-SUB Main()
-    VAR arg1 = 0 # gumpId
-    UO.CancelGump(arg1)
-END SUB
-```
+# Закрыть gump по известному ID
+#
+# Закрывает выбранный серверный gump через совместимый резолвер CloseSimpleGump.
+#
+# Unit — возвращаемого значения нет.
 
-### Пример 5
-
-```vb
 SUB Main()
-    IF UO.Connected THEN
-        UO.CancelGump()
+    # Используется фактический ID первого gump; список может измениться между вызовами.
+
+    # Используется фактический ID первого gump; список может измениться между вызовами.
+    VAR id = UO.GetGumpID(0)
+    IF id <> 0 THEN
+        UO.CancelGump(id)
     END IF
 END SUB
 ```
 
-### Пример 6
+**Разбор параметров и выполнения:**
+
+- Используется фактический ID первого gump; список может измениться между вызовами.
+
+### Явный последний индекс
 
 ```vb
-SUB RunAction()
-    UO.CancelGump()
-END SUB
+# Явный последний индекс
+#
+# Закрывает выбранный серверный gump через совместимый резолвер CloseSimpleGump.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Значение -1 явно выбирает последний gump в резолвере.
+
+    # Значение -1 явно выбирает последний gump в резолвере.
+    UO.CancelGump(-1)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Значение -1 явно выбирает последний gump в резолвере.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); break;
-```
+[ru](API-UO-CancelGump) · [en](API-UO-CancelGump-en) · [uk](API-UO-CancelGump-uk) · [de](API-UO-CancelGump-de) · [fr](API-UO-CancelGump-fr) · [it](API-UO-CancelGump-it) · [es](API-UO-CancelGump-es) · [zh-tw](API-UO-CancelGump-zh-tw) · [ja](API-UO-CancelGump-ja) · [ko](API-UO-CancelGump-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

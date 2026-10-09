@@ -27,6 +27,23 @@ String: числовий текст незалежно від мови або н
 
 - Функції виконуються локально без звернень до гри. Відсутній аргумент є помилкою. Характеристики читають UO.Int() та UO.Str(), а не Int()/Str(). Int використовує BasicDouble і Math.Floor; Str обирає InternalSubrutines.Str за видом аргументу та форматує незалежно від мови.
 
+### Внутрішні функції: параметри, стан та фактична реалізація
+
+Нижче показані реальні C#-методи і гілка цієї команди. BASIC-дзвінок використовує контракт параметрів вище; C#-імена наведені для перевірки реалізації і не є додатковими командами UO.
+
+#### 1. Str
+
+Str(value) перетворює скалярне значення Basic на текст. Обидві функції обчислюються локально без звернення до гри. Відсутність аргументу – помилка. Int() і Str() не читають характеристики: цього служать UO.Int() і UO.Str(). Int проходить через BasicDouble та Math.Floor; Str вибирає відповідну InternalSubrutines.Str із незалежним від мови форматуванням.
+
+```csharp
+public int Str() => bridge.Strength;
+```
+
+Вихідник проекту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `Str`.
+
+Підсумок зовнішньої команди: String: цифровий текст незалежно від мови форматі або вихідна String без змін. Перед позитивним числом не додається пропуск. Параметра кількості знаків немає.
+
+
 ## Приклади
 
 ### Str — 1
@@ -102,6 +119,6 @@ END SUB
 
 ---
 
-[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [fr](API-Str-fr) · [de](API-Str-de) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
+[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [de](API-Str-de) · [fr](API-Str-fr) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,81 +1,125 @@
 # UO.ShardName
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client & Connection](UO-Topic-client-connection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает имя шарда, к которому персонаж сейчас подключён (или был подключён последним).
+Читает имя шарда.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ShardName() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+String — текст поля bridge.ShardName; без доступных данных возможна пустая строка. Это не признак подключения и не числовой ID.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- ExecuteClientApiCompatibility возвращает bridge.ShardName без изменения выбора профиля или сервера.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает имя шарда.
+
+String — текст поля bridge.ShardName; без доступных данных возможна пустая строка. Это не признак подключения и не числовой ID.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.ShardName()
-END SUB
+# Прямой вызов
+#
+# Читает имя шарда.
+#
+# String — текст поля bridge.ShardName; без доступных данных возможна пустая строка. Это не
+# признак подключения и не числовой ID.
+
+Sub Main()
+    # Читает имя шарда.
+
+    # Читает имя шарда.
+    Dim value = UO.ShardName()
+    UO.Print(value)
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает имя шарда.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.ShardName()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает имя шарда.
+#
+# String — текст поля bridge.ShardName; без доступных данных возможна пустая строка. Это не
+# признак подключения и не числовой ID.
+
+Sub Main()
+    # ExecuteClientApiCompatibility возвращает bridge.ShardName без изменения выбора профиля или
+    # сервера.
+
+    # ExecuteClientApiCompatibility возвращает bridge.ShardName без изменения выбора профиля или сервера.
+    Dim value = UO.ShardName()
+    If Len(value) > 0 Then
+        UO.TextPrint(value)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- ExecuteClientApiCompatibility возвращает bridge.ShardName без изменения выбора профиля или сервера.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.ShardName()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает имя шарда.
+#
+# String — текст поля bridge.ShardName; без доступных данных возможна пустая строка. Это не
+# признак подключения и не числовой ID.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.ShardName()
+    UO.Wait(500)
+    Dim after = UO.ShardName()
+    UO.Print(before = after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.ShardName()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ShardName) · [en](API-UO-ShardName-en) · [uk](API-UO-ShardName-uk) · [de](API-UO-ShardName-de) · [fr](API-UO-ShardName-fr) · [it](API-UO-ShardName-it) · [es](API-UO-ShardName-es) · [zh-tw](API-UO-ShardName-zh-tw) · [ja](API-UO-ShardName-ja) · [ko](API-UO-ShardName-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.ShardName);
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

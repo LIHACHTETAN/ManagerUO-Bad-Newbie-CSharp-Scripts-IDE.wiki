@@ -37,6 +37,7 @@ left MOD right
 - 整数の +、-、*、符号反転はオーバーフロー時に下位32ビットを保持し、自動で大きな整数型へ変わりません。近似が許される大きな計算では、先にオペランドを Decimal に変換できます。浮動小数点演算には二進数の丸め誤差があります。
 - 通常の数値演算子は文字列を自動解析しません。String+String は連結し、String+Integer は失敗します。数値文字列には CDbl などを明示的に使用します。中置 MOD の整数文字列解析は、別の関数 BasicMod より厳密です。
 - 評価器は式の順にオペランドを評価し、演算子トークンを選び InjectionValue を生成します。括弧内の式は先に完了します。オペランド自身が関連 API を呼ぶ場合を除き、移動、待機、ネットワーク要求は行いません。
+- MOD: 浮動小数点値は最初にゼロ方向へ切り捨てます。その整数が -2147483648..2147483647 に収まらなければなりません。NaN、無限大、オーバーフローは TRY/CATCH で処理できるエラーです。使用前に検査し、範囲の端への置き換えは行いません。
 
 ## 使用例
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

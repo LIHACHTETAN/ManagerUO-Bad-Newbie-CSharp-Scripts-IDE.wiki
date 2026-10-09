@@ -1,107 +1,175 @@
 # UO.Dye
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Старая команда поддерживаемая для совместимости.
+Использует переданный предмет окраски; при втором аргументе заранее ставит объектную wait-target.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Dye(dyeObject:Any) -> Unit
 UO.Dye(dyeObject:Any, target:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `dyeObject` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `target` | Object/mobile/item serial. Use 0 only when the command explicitly documents 0 as a sentinel. |
+- `dyeObject` — Serial объекта или поддерживаемое имя self/backpack/lasttarget/сохранённого объекта; числовые строки и 0x-строки разрешаются runtime.
+- `target` — Необязательный объект/serial следующей цели. Без второго аргумента новая цель не ставится.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет.
 
-## Примеры
+## Поведение
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
+- Двухаргументная форма сначала вызывает WaitTargetObject(target), затем UseObject(dyeObject). Форма с одним аргументом только использует предмет. Это отправка действий; цвет, право окраски и итог определяются сервером.
 
-### Пример 1
+### Внутренние функции: параметры, состояние и фактическая реализация
 
-```vb
-SUB Main()
-    VAR result = UO.Dye(0)
-END SUB
-```
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
 
-### Пример 2
+#### 1. ExecuteLegacyManualAlias
 
-```vb
-SUB Main()
-    UO.Dye(self, self)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.Dye(1)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 1 # dyeObject
-    VAR arg2 = self # target
-    UO.Dye(arg1, arg2)
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 1 # dyeObject
-        UO.Dye(arg1)
-    END IF
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB RunAction()
-    VAR arg1 = 1 # dyeObject
-    UO.Dye(arg1)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+Использует переданный предмет окраски; при втором аргументе заранее ставит объектную wait-target. В этой стадии вызываются `WaitTargetObject`, `UseObject`, `GetLastObject`. Двухаргументная форма сначала вызывает WaitTargetObject(target), затем UseObject(dyeObject). Форма с одним аргументом только использует предмет. Это отправка действий; цвет, право окраски и итог определяются сервером.
 
 ```csharp
-if (arguments.Length > 1) bridge.WaitTargetObject(Arg(1));
+case "dye":
+                    if (arguments.Length > 1) bridge.WaitTargetObject(Arg(1));
                     bridge.UseObject(Arg(0, bridge.GetLastObject()));
                     break;
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
 
-</details>
+#### 2. WaitTargetObject
+
+Метод `WaitTargetObject` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `QueueTarget`.
+
+```csharp
+public void WaitTargetObject(int id) => _manager.QueueTarget((uint)id, _cancellationToken);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitTargetObject`.
+
+#### 3. WaitTargetObject
+
+Метод `WaitTargetObject` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `QueueTarget`.
+
+```csharp
+public void WaitTargetObject(int id1, int id2)
+        {
+            _manager.QueueTarget((uint)id1, _cancellationToken);
+            _manager.QueueTarget((uint)id2, _cancellationToken);
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitTargetObject`.
+
+#### 4. UseObject
+
+Метод `UseObject` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void UseObject(int id) => Invoke(() => GameActions.DoubleClick(_world, (uint)id));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseObject`.
+
+#### 5. GetLastObject
+
+Метод `GetLastObject` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetLastObject() => Invoke(() => (int)_world.LastObject);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLastObject`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
+
+## Примеры
+
+### Использовать предмет окраски
+
+```vb
+# Использовать предмет окраски
+#
+# Использует переданный предмет окраски; при втором аргументе заранее ставит объектную
+# wait-target.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Одноаргументный вызов не задаёт цель.
+
+    # Одноаргументный вызов не задаёт цель.
+    VAR dye = UO.LastObject()
+    IF UO.Exists(dye) THEN
+        UO.Dye(dye)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Одноаргументный вызов не задаёт цель.
+
+### Окрасить выбранную цель
+
+```vb
+# Окрасить выбранную цель
+#
+# Использует переданный предмет окраски; при втором аргументе заранее ставит объектную
+# wait-target.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Target ставится перед двойным щелчком по dye.
+
+    # Target ставится перед двойным щелчком по dye.
+    VAR dye = UO.LastObject()
+    VAR target = UO.LastTarget()
+    IF UO.Exists(dye) AND UO.Exists(target) THEN
+        UO.Dye(dye,target)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Target ставится перед двойным щелчком по dye.
+
+### Сохранённые имена
+
+```vb
+# Сохранённые имена
+#
+# Использует переданный предмет окраски; при втором аргументе заранее ставит объектную
+# wait-target.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Пример использует предварительно сохранённые имена dye и cloth.
+
+    # Пример использует предварительно сохранённые имена dye и cloth.
+    IF UO.Exists('dye') AND UO.Exists('cloth') THEN
+        UO.Dye('dye','cloth')
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Пример использует предварительно сохранённые имена dye и cloth.
+
+---
+
+[ru](API-UO-Dye) · [en](API-UO-Dye-en) · [uk](API-UO-Dye-uk) · [de](API-UO-Dye-de) · [fr](API-UO-Dye-fr) · [it](API-UO-Dye-it) · [es](API-UO-Dye-es) · [zh-tw](API-UO-Dye-zh-tw) · [ja](API-UO-Dye-ja) · [ko](API-UO-Dye-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

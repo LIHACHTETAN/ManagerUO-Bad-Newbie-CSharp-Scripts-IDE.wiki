@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-ko) · [Chr](API-Chr-ko) · [len](API-len-ko) · [StrComp](API-StrComp-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 텍스트 또는 숫자의 텍스트 표현 길이를 확인합니다.
 
@@ -36,13 +32,13 @@ UTF-16 코드 단위 수인 Integer. 빈 텍스트는 0입니다. 이모지는 2
 
 String은 Length를 읽고 숫자는 고정 문화권으로 서식화한 다음 Length를 읽습니다. 원래 값은 그대로입니다.
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 String은 Length를 읽고 숫자는 고정 문화권으로 서식화한 다음 Length를 읽습니다. 원래 값은 그대로입니다.
 
 UTF-16 코드 단위 수인 Integer. 빈 텍스트는 0입니다. 이모지는 2일 수 있고 결합 기호도 별도로 셉니다. 숫자는 메모리 크기가 아닌 텍스트 길이입니다. Array에는 GetArrayLength를 사용하세요.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; 함수 `InternalSubrutines.Len`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; 함수 `Len`.
 
 바이트, 픽셀, 보이는 글리프는 세지 않습니다. 자르면 서로게이트 쌍이 나뉠 수 있어 축약 예제는 ASCII를 사용합니다.
 
@@ -127,3 +123,9 @@ END SUB
 
 - 이모지는 2, 부호를 포함한 -125는 4입니다. 결과는 2|4입니다.
 - 예제 데이터를 로컬에서 처리하고 값을 반환합니다. 채팅 전송, 스크립트 중지, 아이템 이동, 서버 통신은 하지 않습니다.
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

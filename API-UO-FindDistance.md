@@ -96,6 +96,7 @@ SUB Main()
     # ограничение до 255. Print читает результат отдельным вызовом без аргумента. Finally
     # восстанавливает previous.
 
+    # previous сохраняет фактическую настройку. value:=5 задаёт обычный предел; 1000 показывает ограничение до 255. Print читает результат отдельным вызовом без аргумента. Finally восстанавливает previous.
     VAR previous = UO.FindDistance()
     TRY
         UO.FindDistance(value:=5)
@@ -130,6 +131,7 @@ SUB Main()
     # рекурсии контейнеров. id — один serial; <> 0 проверяет наличие. FindCount считает целые
     # объекты/стопки. Finally восстанавливает настройку, а не список результатов.
 
+    # previous сохраняет настройку вызывающего кода. 5 меняет только FindDistance; второй предел остаётся прежним. 0x0EED — графика золота, -1 — любой hue, Container=-1 — мир, FALSE — без рекурсии контейнеров. id — один serial; <> 0 проверяет наличие. FindCount считает целые объекты/стопки. Finally восстанавливает настройку, а не список результатов.
     VAR previous = UO.FindDistance()
     TRY
         UO.FindDistance(5)
@@ -167,6 +169,7 @@ SUB Main()
     # Полная функция приведена после Main. Finally восстанавливает оба предела даже при выходе через
     # Return; результат поиска остаётся доступен.
 
+    # CountGroundInRange(graphic, radius, height) сохраняет оба предела, задаёт radius=5 и height=10, ищет graphic=0x0EED и возвращает FindCount(). Стопка считается одним объектом. Полная функция приведена после Main. Finally восстанавливает оба предела даже при выходе через Return; результат поиска остаётся доступен.
     VAR count = CountGroundInRange(0x0EED, 5, 10)
     UO.Print(CStr(count))
 END SUB
@@ -192,6 +195,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindDistance-en) · [ru](API-UO-FindDistance) · [uk](API-UO-FindDistance-uk) · [fr](API-UO-FindDistance-fr) · [de](API-UO-FindDistance-de) · [it](API-UO-FindDistance-it) · [es](API-UO-FindDistance-es) · [zh-tw](API-UO-FindDistance-zh-tw) · [ja](API-UO-FindDistance-ja) · [ko](API-UO-FindDistance-ko)
+[ru](API-UO-FindDistance) · [en](API-UO-FindDistance-en) · [uk](API-UO-FindDistance-uk) · [de](API-UO-FindDistance-de) · [fr](API-UO-FindDistance-fr) · [it](API-UO-FindDistance-it) · [es](API-UO-FindDistance-es) · [zh-tw](API-UO-FindDistance-zh-tw) · [ja](API-UO-FindDistance-ja) · [ko](API-UO-FindDistance-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

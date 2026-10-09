@@ -1,10 +1,9 @@
 # UO.Self
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает ID текущего персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.Self() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -63,7 +60,7 @@ World.Clear удаляет Player; последующие чтения дают 
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести ID
+### Прочитать и вывести ID
 
 ```vb
 # Прочитать и вывести ID
@@ -88,7 +85,7 @@ END SUB
 
 - id сохраняет результат одного вызова; HEX форматирует serial для журнала. Пример ничего не выбирает и не использует.
 
-### Пример 2. Обнаружить изменение ID
+### Обнаружить изменение ID
 
 ```vb
 # Обнаружить изменение ID
@@ -117,7 +114,7 @@ END SUB
 
 - before/after читаются с интервалом 250 мс. WAIT добавлен только в пример. Равенство означает одинаковые конечные ID; промежуточные изменения могут быть пропущены.
 
-### Пример 3. Полная функция IsOwnSerial
+### Полная функция IsOwnSerial
 
 ```vb
 # Полная функция IsOwnSerial
@@ -151,3 +148,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - candidate — сохранённый ID LastTarget. IsOwnSerial(candidate) принимает один serial и возвращает Integer Boolean: 1=TRUE для текущего ненулевого собственного ID, иначе 0=FALSE. Определение функции приведено полностью; target не изменяется.
+
+---
+
+[ru](API-UO-Self) · [en](API-UO-Self-en) · [uk](API-UO-Self-uk) · [de](API-UO-Self-de) · [fr](API-UO-Self-fr) · [it](API-UO-Self-it) · [es](API-UO-Self-es) · [zh-tw](API-UO-Self-zh-tw) · [ja](API-UO-Self-ja) · [ko](API-UO-Self-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

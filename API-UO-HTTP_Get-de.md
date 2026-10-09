@@ -1,11 +1,9 @@
 # UO.HTTP_Get
 
-[Русский](API-UO-HTTP_Get) · [English](API-UO-HTTP_Get-en) · [Українська](API-UO-HTTP_Get-uk) · [Deutsch](API-UO-HTTP_Get-de) · [Français](API-UO-HTTP_Get-fr) · [Italiano](API-UO-HTTP_Get-it) · [Español](API-UO-HTTP_Get-es) · [繁體中文](API-UO-HTTP_Get-zh-tw) · [日本語](API-UO-HTTP_Get-ja) · [한국어](API-UO-HTTP_Get-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-de) · [UO.HTTP_Post](API-UO-HTTP_Post-de) · [UO.HTTP_Body](API-UO-HTTP_Body-de) · [UO.HTTP_Header](API-UO-HTTP_Header-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Lädt Einstellungen oder Dateien über HTTP/HTTPS. Führt den Inhalt nicht aus und steuert keine Spielverbindung.
 
@@ -157,3 +155,9 @@ END SUB
 
 - http-download.bin im Arbeitsordner wird auch mit leerem Inhalt überschrieben. Using gibt das Objekt frei; zurück kommen die Header.
 - example.com stellt diesen Dienst nicht bereit. Durch eigene URLs ersetzen: Das Beispiel sendet echte HTTP-Anfragen, aber keine Spielaktionen.
+
+---
+
+[ru](API-UO-HTTP_Get) · [en](API-UO-HTTP_Get-en) · [uk](API-UO-HTTP_Get-uk) · [de](API-UO-HTTP_Get-de) · [fr](API-UO-HTTP_Get-fr) · [it](API-UO-HTTP_Get-it) · [es](API-UO-HTTP_Get-es) · [zh-tw](API-UO-HTTP_Get-zh-tw) · [ja](API-UO-HTTP_Get-ja) · [ko](API-UO-HTTP_Get-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

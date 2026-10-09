@@ -1,11 +1,9 @@
 # UO.HTTP_Get
 
-[Русский](API-UO-HTTP_Get) · [English](API-UO-HTTP_Get-en) · [Українська](API-UO-HTTP_Get-uk) · [Deutsch](API-UO-HTTP_Get-de) · [Français](API-UO-HTTP_Get-fr) · [Italiano](API-UO-HTTP_Get-it) · [Español](API-UO-HTTP_Get-es) · [繁體中文](API-UO-HTTP_Get-zh-tw) · [日本語](API-UO-HTTP_Get-ja) · [한국어](API-UO-HTTP_Get-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-ja) · [UO.HTTP_Post](API-UO-HTTP_Post-ja) · [UO.HTTP_Body](API-UO-HTTP_Body-ja) · [UO.HTTP_Header](API-UO-HTTP_Header-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 HTTP/HTTPS で設定やファイルを取得します。取得内容の実行やゲーム接続の操作は行いません。
 
@@ -145,3 +143,9 @@ END SUB
 
 - 空応答でも作業フォルダーの http-download.bin を上書きします。Using が解放し、Main はヘッダーを返します。
 - example.com はこのサービスを提供しません。自分の URL に変更してください。実行すると実際の HTTP 要求が発生しますが、ゲーム操作はありません。
+
+---
+
+[ru](API-UO-HTTP_Get) · [en](API-UO-HTTP_Get-en) · [uk](API-UO-HTTP_Get-uk) · [de](API-UO-HTTP_Get-de) · [fr](API-UO-HTTP_Get-fr) · [it](API-UO-HTTP_Get-it) · [es](API-UO-HTTP_Get-es) · [zh-tw](API-UO-HTTP_Get-zh-tw) · [ja](API-UO-HTTP_Get-ja) · [ko](API-UO-HTTP_Get-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

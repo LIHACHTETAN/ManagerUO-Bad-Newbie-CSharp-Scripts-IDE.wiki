@@ -1,83 +1,126 @@
 # UO.CancelMenu
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Удаляет все зарегистрированные автоматические hooks старых серверных меню клиента.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.CancelMenu() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Вызывает ClearMenuHooks менеджера. Удаляются однократные и постоянные правила выбора, включая AutoMenu и WaitMenu. Уже открытые меню эта команда не закрывает; для этого служит CloseMenu.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteLegacyManualAlias
+
+Удаляет все зарегистрированные автоматические hooks старых серверных меню клиента. В этой стадии вызываются `ClearMenuHooks`. Вызывает ClearMenuHooks менеджера. Удаляются однократные и постоянные правила выбора, включая AutoMenu и WaitMenu. Уже открытые меню эта команда не закрывает; для этого служит CloseMenu.
+
+```csharp
+case "cancelmenu": bridge.ClearMenuHooks(); break;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. ClearMenuHooks
+
+Метод `ClearMenuHooks` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ClearMenuHooks() => Invoke(_manager.ClearMenuHooks);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearMenuHooks`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Снять все hooks
 
 ```vb
+# Снять все hooks
+#
+# Удаляет все зарегистрированные автоматические hooks старых серверных меню клиента.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Удаление относится ко всему набору menu hooks клиента.
+
+    # Удаление относится ко всему набору menu hooks клиента.
     UO.CancelMenu()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаление относится ко всему набору menu hooks клиента.
+
+### Ограничить действие AutoMenu
 
 ```vb
+# Ограничить действие AutoMenu
+#
+# Удаляет все зарегистрированные автоматические hooks старых серверных меню клиента.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Hook сразу удаляется; будущие совпавшие меню больше не выбираются автоматически.
+
+    # Hook сразу удаляется; будущие совпавшие меню больше не выбираются автоматически.
+    UO.AutoMenu('Choose material', 'Iron')
     UO.CancelMenu()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Hook сразу удаляется; будущие совпавшие меню больше не выбираются автоматически.
+
+### Остановить автоматический выбор и закрыть меню
 
 ```vb
+# Остановить автоматический выбор и закрыть меню
+#
+# Удаляет все зарегистрированные автоматические hooks старых серверных меню клиента.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    IF UO.Connected THEN
-        UO.CancelMenu()
-    END IF
-END SUB
-```
+    # Первая команда удаляет hooks; вторая отдельно отменяет открытые старые меню.
 
-### Пример 4
-
-```vb
-SUB RunAction()
+    # Первая команда удаляет hooks; вторая отдельно отменяет открытые старые меню.
     UO.CancelMenu()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    UO.CloseMenu()
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Первая команда удаляет hooks; вторая отдельно отменяет открытые старые меню.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.ClearMenuHooks(); break;
-```
+[ru](API-UO-CancelMenu) · [en](API-UO-CancelMenu-en) · [uk](API-UO-CancelMenu-uk) · [de](API-UO-CancelMenu-de) · [fr](API-UO-CancelMenu-fr) · [it](API-UO-CancelMenu-it) · [es](API-UO-CancelMenu-es) · [zh-tw](API-UO-CancelMenu-zh-tw) · [ja](API-UO-CancelMenu-ja) · [ko](API-UO-CancelMenu-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

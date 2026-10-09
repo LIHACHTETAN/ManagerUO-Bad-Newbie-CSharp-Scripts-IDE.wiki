@@ -39,6 +39,7 @@ DIM und REDIM liefern keinen Wert (Unit). items[i] liefert den gespeicherten Wer
 - Indizes beginnen bei null. DIM items[2]=5 und REDIM-Initialisierer werden mit SC014 abgelehnt; Elemente separat zuweisen. Ungültige Indizes und uninitialisierte Zugriffe sind abfangbare Fehler.
 - Dieser Basic-Dialekt unterscheidet sich durch dynamische Elementarten und mehrdimensionales PRESERVE von VB.NET. Gespeicherte boolesche Werte verwenden 1/0; beliebige Zahlen oder Längen sind keine Erfolgsflags.
 - RETURN array gibt die Array-Referenz zurück; der Speicher bleibt nach dem Funktionsende erhalten. Eine Zuweisung kopiert keine Elemente. Eine Hilfsfunktion kann so ein Array für ein Module-Feld erstellen. Separate Skriptläufe erzeugen beim erneuten DIM neue Arrays.
+- DIM / index: Ein Gleitkommawert wird zunächst gegen null abgeschnitten. Das Ergebnis muss in -2147483648..2147483647 liegen; NaN, Unendlichkeit und Überlauf lösen einen mit TRY/CATCH abfangbaren Fehler aus. Die Prüfung erfolgt vor der Verwendung; der Wert wird nicht auf die nächste Grenze begrenzt.
 
 ## Beispiele
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

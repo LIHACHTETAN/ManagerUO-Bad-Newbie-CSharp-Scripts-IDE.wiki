@@ -1,11 +1,8 @@
 # UO.FunRunning
 
-[Русский](API-UO-FunRunning) · [English](API-UO-FunRunning-en) · [Українська](API-UO-FunRunning-uk) · [Deutsch](API-UO-FunRunning-de) · [Français](API-UO-FunRunning-fr) · [Italiano](API-UO-FunRunning-it) · [Español](API-UO-FunRunning-es) · [繁體中文](API-UO-FunRunning-zh-tw) · [日本語](API-UO-FunRunning-ja) · [한국어](API-UO-FunRunning-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: de -->
 
 Prüft, ob die Prozedur eine aktive Ausführung besitzt, einschließlich einer pausierten. Verhindert unnötige Neustarts vorhandener Beobachter.
@@ -200,3 +197,9 @@ End Sub
 
 - Terminate erhält den ursprünglichen Namen WeightWatch und bricht nur diese Aufgabe ab, auch bei Pause. Main als separaten Controller starten.
 - Jedes Beispiel separat speichern, in IDE/Manager laden und Main starten, damit die Prozeduren registriert sind. WeightWatch/ManaWatch sind vollständig definiert: drei Gewichts-/Manamessungen, Wait(1000) = 1000 ms, Ausgabe nur in der Welt. Endliche Beobachtung; Pausen verlängern die Dauer. Für zwei Aufgaben parallele Prozeduren erlauben.
+
+---
+
+[ru](API-UO-FunRunning) · [en](API-UO-FunRunning-en) · [uk](API-UO-FunRunning-uk) · [de](API-UO-FunRunning-de) · [fr](API-UO-FunRunning-fr) · [it](API-UO-FunRunning-it) · [es](API-UO-FunRunning-es) · [zh-tw](API-UO-FunRunning-zh-tw) · [ja](API-UO-FunRunning-ja) · [ko](API-UO-FunRunning-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

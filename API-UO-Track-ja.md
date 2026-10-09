@@ -1,11 +1,9 @@
 # UO.Track
 
-[Русский](API-UO-Track) · [English](API-UO-Track-en) · [Українська](API-UO-Track-uk) · [Deutsch](API-UO-Track-de) · [Français](API-UO-Track-fr) · [Italiano](API-UO-Track-it) · [Español](API-UO-Track-es) · [繁體中文](API-UO-Track-zh-tw) · [日本語](API-UO-Track-ja) · [한국어](API-UO-Track-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 帰還地点を示すローカル矢印を表示・削除します。Trackingスキル、動物検索、キャラクター移動は行いません。
 
@@ -19,8 +17,10 @@ UO.Track(flagRaw:Any, x:Any, y:Any) -> Unit
 
 ## パラメーター
 
-- `flag / flagRaw` — 0でローカル矢印を消し、他の整数で表示。Track()/Track(1)は現在X/Y、Track(1,x,y)は指定地点。Track(0,x,y)は座標を無視。2引数形式は登録されていません。
-- `x, y` — 現在のマップのセル座標でピクセルではありません。Zやマップ引数なし。有効な地点を選択してください。通行・経路検査や移動目標の追尾は行いません。
+- `flag` — 0でローカル矢印を消し、他の整数で表示。Track()/Track(1)は現在X/Y、Track(1,x,y)は指定地点。Track(0,x,y)は座標を無視。2引数形式は登録されていません。
+- `flagRaw` — 0でローカル矢印を消し、他の整数で表示。Track()/Track(1)は現在X/Y、Track(1,x,y)は指定地点。Track(0,x,y)は座標を無視。2引数形式は登録されていません。
+- `x` — 現在のマップのセル座標でピクセルではありません。Zやマップ引数なし。有効な地点を選択してください。通行・経路検査や移動目標の追尾は行いません。
+- `y` — 現在のマップのセル座標でピクセルではありません。Zやマップ引数なし。有効な地点を選択してください。通行・経路検査や移動目標の追尾は行いません。
 
 ## 戻り値
 
@@ -129,3 +129,9 @@ END SUB
 **パラメーターと実行の説明:**
 
 - MarkIfDistantは2セルより遠ければ表示、近ければ削除。移動・到着待機はありません。
+
+---
+
+[ru](API-UO-Track) · [en](API-UO-Track-en) · [uk](API-UO-Track-uk) · [de](API-UO-Track-de) · [fr](API-UO-Track-fr) · [it](API-UO-Track-it) · [es](API-UO-Track-es) · [zh-tw](API-UO-Track-zh-tw) · [ja](API-UO-Track-ja) · [ko](API-UO-Track-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

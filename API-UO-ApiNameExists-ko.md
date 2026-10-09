@@ -25,6 +25,28 @@ UO.ApiNameExists(name:String) -> Integer
 
 - 대소문자를 구분하지 않습니다. InjectionApi는 접두사 없는 Basic을, InjectionApiUO는 UO.가 있는 게임 호출을 등록합니다. 이전 짧은 호출에는 SC005와 등록된 UO. 대안이 표시되며 자동 실행하지 않습니다. 캐릭터 속성 값도 UO.가 필요합니다. ApiNameExists, ApiSignatureExists, ApiParameterExists는 양끝 공백을 제거하고 접두사를 추가하지 않은 정확한 등록 이름을 검사합니다. 서버 상태가 아닌 메타데이터 검사입니다. VB.NET 리플렉션 연산자 GetType(TypeName)은 구현되지 않았습니다.
 
+### 내부 함수: 매개변수, 상태 및 실제 구현
+
+다음은 실제 C# 메서드와 이 명령의 실행 가능한 분기입니다. BASIC 호출은 위의 매개변수 계약을 사용합니다. C# 이름은 구현을 확인하기 위해 제공되며 추가 UO 명령이 아닙니다.
+
+#### 1. ApiNameExists
+
+호출되는 네이티브 함수의 이름이 등록되었는지 확인합니다. 이름의 대소문자는 중요하지 않습니다. InjectionApi는 접두사 없이 Basic 라이브러리를 등록하고, InjectionApiUO는 UO를 사용하여 게임 호출을 등록합니다. 이전 짧은 호출의 경우 분석기는 SC005를 출력하고 등록된 대체 UO를 제안합니다. 이전 호출의 숨겨진 실행은 없습니다. 캐릭터 능력치 값에도 UO가 필요합니다. ApiNameExists, ApiSignatureExists 및 ApiParameterExists는 접두사를 추가하지 않고도 가장자리 주변의 공백을 제거하고 정확한 등록 이름을 확인합니다. 이는 서버 상태가 아닌 메타데이터를 확인하는 것입니다. 반사 연산자 VB.NET GetType(TypeName)는 엔진에 구현되지 않습니다.
+
+```csharp
+public int ApiNameExists(string name)
+        {
+            string normalized = NormalizeApiName(name);
+            return metadata.NativeSubrutines.Any(definition =>
+                definition.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase)) ? 1 : 0;
+        }
+```
+
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 기능 `ApiNameExists`.
+
+외부 명령의 결과: 등록이 존재하는 경우 Integer 1, 그렇지 않은 경우 0. TRUE/FALSE 또는 1/0와의 비교가 허용됩니다. 결과는 게임 객체의 존재, 액션의 성공, 서버의 해결 여부를 확인하지 않습니다.
+
+
 ## 예제
 
 ### UO.ApiNameExists — 1
@@ -95,6 +117,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [fr](API-UO-ApiNameExists-fr) · [de](API-UO-ApiNameExists-de) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
+[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [de](API-UO-ApiNameExists-de) · [fr](API-UO-ApiNameExists-fr) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

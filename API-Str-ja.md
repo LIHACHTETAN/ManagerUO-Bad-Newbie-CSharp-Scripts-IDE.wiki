@@ -27,6 +27,23 @@ String：言語に依存しない数値文字列、または変更されない�
 
 - どちらもゲームを問い合わせずローカルで計算します。引数の省略はエラーです。能力値は UO.Int()/UO.Str() で読み、Int()/Str() では読みません。Int は BasicDouble と Math.Floor、Str は種類に合う InternalSubrutines.Str と固定カルチャの書式を使います。
 
+### 内部関数: パラメータ、状態、および実際の実装
+
+以下は、実際の C# メソッドとこのコマンドの実行可能なブランチです。 BASIC 呼び出しでは、上記のパラメーター コントラクトを使用します。 C# 名は実装を確認するために指定されており、追加の UO コマンドではありません。
+
+#### 1. Str
+
+Str(value) は、スカラー値 Basic をテキストに変換します。どちらの関数も、ゲームを参照せずにローカルで評価されます。引数がない場合はエラーになります。 Int() および Str() は特性を読み取りません。これには、UO.Int() および UO.Str() が使用されます。 Int は BasicDouble および Math.Floor を通過します。 Str は、言語に依存しない形式で、対応する InternalSubrutines.Str を選択します。
+
+```csharp
+public int Str() => bridge.Strength;
+```
+
+プロジェクトソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 機能 `Str`.
+
+外部コマンドの結果: String: 言語に依存しない形式の数値テキスト、または変更されていない元の String。正の数の前にスペースは追加されません。文字数を指定するパラメータはありません。
+
+
 ## 使用例
 
 ### Str — 1
@@ -99,6 +116,6 @@ END SUB
 
 ---
 
-[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [fr](API-Str-fr) · [de](API-Str-de) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
+[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [de](API-Str-de) · [fr](API-Str-fr) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

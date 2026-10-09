@@ -1,10 +1,9 @@
 # UO.GetLayerCount
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Считает записи неземельной геометрии в одной клетке.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetLayerCount(X:Any, Y:Any, WorldNum:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -65,7 +62,7 @@ Integer — количество троек graphic/Z/hue, полученных 
 
 ## Примеры
 
-### Пример 1. Посчитать записи под персонажем
+### Посчитать записи под персонажем
 
 ```vb
 # Посчитать записи под персонажем
@@ -80,6 +77,7 @@ Integer — количество троек graphic/Z/hue, полученных 
 SUB Main()
     # count — число записей клетки; 1 означает одну запись, а не логический успех.
 
+    # count — число записей клетки; 1 означает одну запись, а не логический успех.
     VAR count = UO.GetLayerCount(UO.GetX(), UO.GetY(), UO.WorldNum())
     UO.Print('Tile records: ' + CStr(count))
 END SUB
@@ -89,7 +87,7 @@ END SUB
 
 - count — число записей клетки; 1 означает одну запись, а не логический успех.
 
-### Пример 2. Прочитать тройки и посчитать из одного снимка
+### Прочитать тройки и посчитать из одного снимка
 
 ```vb
 # Прочитать тройки и посчитать из одного снимка
@@ -106,6 +104,7 @@ SUB Main()
     # Деление длины на 3 считает записи одного снимка. Отдельный GetLayerCount позже может дать
     # другое число, если мир изменился.
 
+    # ReadStaticsXY возвращает плоский Array: graphic, Z, hue, затем следующая тройка.
     VAR tiles = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum())
     VAR count = CInt(GetArrayLength(tiles) / 3)
     UO.Print('Records in this snapshot: ' + CStr(count))
@@ -117,7 +116,7 @@ END SUB
 - ReadStaticsXY возвращает плоский Array: graphic, Z, hue, затем следующая тройка.
 - Деление длины на 3 считает записи одного снимка. Отдельный GetLayerCount позже может дать другое число, если мир изменился.
 
-### Пример 3. Проверить соседнюю клетку
+### Проверить соседнюю клетку
 
 ```vb
 # Проверить соседнюю клетку
@@ -133,6 +132,7 @@ SUB Main()
     # Отсутствие записей не доказывает проходимость земли. Наличие записи тоже не доказывает, что
     # она является стеной.
 
+    # Отсутствие записей не доказывает проходимость земли. Наличие записи тоже не доказывает, что она является стеной.
     VAR x = UO.GetX() + 1
     VAR y = UO.GetY()
     VAR count = UO.GetLayerCount(x, y, UO.WorldNum())
@@ -147,3 +147,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Отсутствие записей не доказывает проходимость земли. Наличие записи тоже не доказывает, что она является стеной.
+
+---
+
+[ru](API-UO-GetLayerCount) · [en](API-UO-GetLayerCount-en) · [uk](API-UO-GetLayerCount-uk) · [de](API-UO-GetLayerCount-de) · [fr](API-UO-GetLayerCount-fr) · [it](API-UO-GetLayerCount-it) · [es](API-UO-GetLayerCount-es) · [zh-tw](API-UO-GetLayerCount-zh-tw) · [ja](API-UO-GetLayerCount-ja) · [ko](API-UO-GetLayerCount-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,0 +1,370 @@
+# UO.Z
+
+ClassicUO • Runtime API
+
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: fr -->
+
+Lit la hauteur de Z à partir du modèle client.
+
+## Syntaxe exacte
+
+```text
+UO.Z() -> Integer
+```
+
+## Paramètres
+
+Aucun paramètre.
+
+## Retour
+
+Integer est la hauteur de l'objet en unités mondiales, généralement -128..127. Il ne s'agit pas d'un numéro d'étage ou d'une couche d'équipement. 0 peut être une hauteur réelle ou le résultat d'un objet manquant.
+
+## Comportement
+
+- Les données locales déjà reçues sont lues. La requête n'ouvre pas status et ne force pas le serveur à envoyer une mise à jour. Après un décès, une transition de map ou une suppression d'objet, les valeurs peuvent changer entre deux appels.
+- Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+### Fonctions internes : de l'appel au résultat
+
+Les étapes ci-dessous indiquent les méthodes de projet réelles et le flux de données de cette équipe. Les fonctions de script sont définies dans les exemples.
+
+#### 1. RegisterCharacterGetterAliases
+
+Lit la hauteur de Z à partir du modèle client.
+
+Formulaires enregistrés :
+```text
+UO.Z() -> Integer
+```
+
+Les données locales déjà reçues sont lues. La requête n'ouvre pas status et ne force pas le serveur à envoyer une mise à jour. Après un décès, une transition de map ou une suppression d'objet, les valeurs peuvent changer entre deux appels.
+
+Fragment testé C# :
+```csharp
+            AddInteger(() => bridge.GetY(bridge.Self), "Y", "GetY");
+            AddInteger(() => bridge.GetZ(bridge.Self), "Z", "GetZ");
+            AddInteger(() => bridge.GetDir(bridge.Self), "Dir", "Direction", "GetDir", "GetDirection");
+            AddInteger(() => bridge.GetNotoriety(bridge.Self), "Notoriety", "GetNotoriety");
+            AddState(IsDeadState, "Dead", "IsDead", "GetDead");
+```
+
+Origine du projet: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; fonction `RegisterCharacterGetterAliases`.
+
+#### 2. Dead
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int Dead() => Invoke(() => _world.Player?.IsDead == true ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `Dead`.
+
+#### 3. IsDead
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int IsDead(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsDead == true ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `IsDead`.
+
+#### 4. GetHP
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetHP(int id) => WithEntity(id, e => e.Hits);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetHP`.
+
+#### 5. GetMaxHP
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetMaxHP(int id) => WithEntity(id, e => e.HitsMax);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetMaxHP`.
+
+#### 6. GetX
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetX(int id) => WithEntity(id, e => e.X);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetX`.
+
+#### 7. GetY
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetY(int id) => WithEntity(id, e => e.Y);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetY`.
+
+#### 8. GetZ
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetZ(int id) => WithEntity(id, e => e.Z);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetZ`.
+
+#### 9. GetDir
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetDir(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile) is Mobile m ? (int)(m.Direction & Direction.Mask) : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetDir`.
+
+#### 10. GetNotoriety
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetNotoriety(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile) is Mobile m ? (int)m.NotorietyFlag : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetNotoriety`.
+
+#### 11. Exists
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int Exists(int id) => Invoke(() => _world.Get((uint)id) != null ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `Exists`.
+
+#### 12. Hidden
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int Hidden(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsHidden == true ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `Hidden`.
+
+#### 13. Poisoned
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int Poisoned(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsPoisoned == true ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `Poisoned`.
+
+#### 14. GetLocked
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int GetLocked(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsParalyzed == true ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetLocked`.
+
+#### 15. Flying
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int Flying(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsFlying == true ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `Flying`.
+
+#### 16. IsMoving
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int IsMoving() => Invoke(() => _world.Player != null && (_world.Player.Pathfinder.AutoWalking || _world.Player.Steps.Count > 0) ? 1 : 0);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `IsMoving`.
+
+#### 17. IsOnline
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public int IsOnline() => Invoke(() =>
+            _world.InGame && NetClient.Socket.IsConnected ? 1 : 0
+        );
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `IsOnline`.
+
+#### 18. GetName
+
+Les valeurs d'entrée et les appels sont extraits de l'étape précédente. La méthode spécifique lit/modifie uniquement les données affichées ci-dessous.
+
+Ce sont des fonctions de lecture : affecter le résultat à une variable enregistre l'instantané. Cela ne change pas les caractéristiques du personnage. Les noms ne sont pas sensibles à la casse ; utilisez exactement le formulaire affiché avec le nombre d’arguments requis.
+
+Fragment testé C# :
+```csharp
+public string GetName(int id) => Invoke(() => _world.Get((uint)id)?.Name ?? string.Empty);
+```
+
+Origine du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetName`.
+
+Integer est la hauteur de l'objet en unités mondiales, généralement -128..127. Il ne s'agit pas d'un numéro d'étage ou d'une couche d'équipement. 0 peut être une hauteur réelle ou le résultat d'un objet manquant.
+
+
+## Exemples
+
+### Affichez la valeur actuelle de votre personnage
+
+```vb
+# Affichez la valeur actuelle de votre personnage
+#
+# Lit la hauteur de Z à partir du modèle client.
+#
+# Integer est la hauteur de l'objet en unités mondiales, généralement -128..127. Ceci n'est pas un numéro d'étage ou une couche
+# équipement. 0 peut être une hauteur réelle ou le résultat d'un objet manquant.
+
+SUB Main()
+    # L'appel sans arguments fait référence à self. La hauteur de z est stockée dans value.
+    # STR convertit le nombre pour la sortie et ne change pas la signification du résultat.
+
+    VAR value = UO.Z()
+    UO.Print('Z: ' + STR(value))
+END SUB
+```
+
+**Explication des paramètres et du déroulement:**
+
+- L'appel sans arguments fait référence à self. La hauteur de z est stockée dans value.
+- STR convertit le nombre pour la sortie et ne change pas la signification du résultat.
+
+### Utiliser la valeur dans la validation des applications
+
+```vb
+# Utiliser la valeur dans la validation des applications
+#
+# Lit la hauteur de Z à partir du modèle client.
+#
+# Integer est la hauteur de l'objet en unités mondiales, généralement -128..127. Ceci n'est pas un numéro d'étage ou une couche
+# équipement. 0 peut être une hauteur réelle ou le résultat d'un objet manquant.
+
+SUB Main()
+    # La valeur est lue une fois sans aucun argument. La hauteur z est utilisée dans le calcul indiqué ou
+    # état.
+    # Les seuils numériques sont des exemples de conditions de script et non de nouvelles limites client. Le champ sauve le serveur
+    # unités et limitations décrites ci-dessus.
+
+    VAR value = UO.Z()
+    VAR land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum())
+    IF GetArrayLength(land) >= 3 THEN
+        UO.Print('Height above land: ' + STR(value - land[1]))
+    END IF
+END SUB
+```
+
+**Explication des paramètres et du déroulement:**
+
+- La valeur est lue une fois sans aucun argument. La hauteur z est utilisée dans le calcul ou la condition indiquée.
+- Les seuils numériques sont des exemples de conditions de script et non de nouvelles limites client. Le champ stocke les unités de serveur et les restrictions décrites ci-dessus.
+
+### Visualisez le changement en une seconde
+
+```vb
+# Visualisez le changement en une seconde
+#
+# Lit la hauteur de Z à partir du modèle client.
+#
+# Integer est la hauteur de l'objet en unités mondiales, généralement -128..127. Ceci n'est pas un numéro d'étage ou une couche
+# équipement. 0 peut être une hauteur réelle ou le résultat d'un objet manquant.
+
+SUB Main()
+    # Les deux appels sans argument lisent leur valeur actuelle. WAIT(1000) donne une pause en millisecondes
+    # entre les images.
+    # Le changement comparé est : hauteur Z. Un exemple ne change rien au monde et n’attend pas indéfiniment.
+    # Les événements au cours de cette seconde peuvent être manqués.
+
+    VAR before = UO.Z()
+    WAIT(1000)
+    VAR after = UO.Z()
+    IF before <> after THEN
+        UO.Print('Before: ' + STR(before) + '; after: ' + STR(after))
+    END IF
+END SUB
+```
+
+**Explication des paramètres et du déroulement:**
+
+- Les deux appels sans argument lisent leur valeur actuelle. WAIT(1000) donne une pause en millisecondes entre les instantanés.
+- Le changement comparé est : hauteur Z. Un exemple ne change rien au monde et n’attend pas indéfiniment. Les événements au cours de cette seconde peuvent être manqués.
+
+---
+
+[ru](API-UO-Z) · [en](API-UO-Z-en) · [uk](API-UO-Z-uk) · [de](API-UO-Z-de) · [fr](API-UO-Z-fr) · [it](API-UO-Z-it) · [es](API-UO-Z-es) · [zh-tw](API-UO-Z-zh-tw) · [ja](API-UO-Z-ja) · [ko](API-UO-Z-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

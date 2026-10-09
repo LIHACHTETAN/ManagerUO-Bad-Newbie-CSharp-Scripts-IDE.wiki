@@ -1,10 +1,9 @@
 # UO.AttackNearest
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Выбирает одну подходящую боевую цель и передаёт её обработчику атаки. Фильтры ограничивают допустимых персонажей; пользовательский classMask задаёт экипировку и приоритет классов, nearest — выбор внутри класса.
 
@@ -21,8 +20,6 @@ UO.AttackNearest(notoriety:Any, distance:Any, body:Any, maxZ:Any, nearest:Any, c
 UO.AttackNearest(notoriety:Any, distance:Any, body:Any, maxZ:Any, nearest:Any, color:Any, classMask:Any, aliveOnly:Any) -> Integer
 UO.AttackNearest(notoriety:Any, distance:Any, body:Any, maxZ:Any, nearest:Any, color:Any, classMask:Any, aliveOnly:Any, visibleOnly:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -116,7 +113,7 @@ Integer — serial выбранного mobile, либо 0, когда подх�
 
 ## Примеры
 
-### Пример 1. Ближайший Enemy в пяти клетках: короткая форма
+### Ближайший Enemy в пяти клетках: короткая форма
 
 ```vb
 SUB Main()
@@ -135,7 +132,7 @@ END SUB
 
 - body=-1, maxZ=FindVertical(), nearest=true, color=-1, classMask отключён, aliveOnly=false, visibleOnly=false. Для обязательного исключения мёртвых используйте полную форму ниже.
 
-### Пример 2. Только заданные тела и та же высота: все флаги без классов
+### Только заданные тела и та же высота: все флаги без классов
 
 ```vb
 SUB Main()
@@ -160,7 +157,7 @@ END SUB
 
 - maxZ=0 полезен для строгого сравнения высоты, но может отсечь цель на ступеньке. visibleOnly не проверяет стену. Все девять аргументов подписаны; возвращается ID, не true.
 
-### Пример 3. Свои названия, свои вещи и порядок атаки
+### Свои названия, свои вещи и порядок атаки
 
 ```vb
 FUNCTION Gear(ParamArray values())
@@ -207,7 +204,7 @@ END SUB
 - Сначала выбирается DTMH; только если подходящих DTMH нет — тяжёлый, затем охотник. DTMH на 10 клетках имеет приоритет над тяжёлым на 2 клетках. Для обратного порядка поменяйте строку classMask. Из двух DTMH выбирается ближайший.
 - Gear — полностью приведённая пользовательская функция BASIC, не отдельная команда UO. Два массива в Gear(leather, staves) образуют две обязательные группы. Добавление типа в leather расширяет альтернативы; не требует надевать две кожаные вещи.
 
-### Пример 4. nearest=false: первый в списке, а не самый дальний
+### nearest=false: первый в списке, а не самый дальний
 
 ```vb
 SUB Main()
@@ -225,7 +222,7 @@ END SUB
 
 - 10 — радиус, 4 — допустимая разность Z, оба -1 после флага отключают color и classMask. Порядок списка клиента не гарантирован между обновлениями мира. Для предсказуемой близости используйте true.
 
-### Пример 5. Переупорядочить пользовательские группы
+### Переупорядочить пользовательские группы
 
 ```vb
 FUNCTION Gear(ParamArray values())
@@ -260,3 +257,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Меняется только порядок меток: никаких новых таблиц одежды или названий в клиенте добавлять не требуется. Чтобы запретить fallback на тяжёлого, удалите его из priority.
+
+---
+
+[ru](API-UO-AttackNearest) · [en](API-UO-AttackNearest-en) · [uk](API-UO-AttackNearest-uk) · [de](API-UO-AttackNearest-de) · [fr](API-UO-AttackNearest-fr) · [it](API-UO-AttackNearest-it) · [es](API-UO-AttackNearest-es) · [zh-tw](API-UO-AttackNearest-zh-tw) · [ja](API-UO-AttackNearest-ja) · [ko](API-UO-AttackNearest-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

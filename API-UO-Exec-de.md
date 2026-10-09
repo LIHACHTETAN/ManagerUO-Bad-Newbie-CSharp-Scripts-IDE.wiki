@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-de) · [UO.Launch](API-UO-Launch-de) · [UO.CallSub](API-UO-CallSub-de) · [UO.FunRunning](API-UO-FunRunning-de) · [UO.SubExists](API-UO-SubExists-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Führt einen einzelnen Befehl in Konsolenschreibweise aus, etwa wenn Name oder Argumente als Text zusammengesetzt werden. Direkte Aufrufe wie UO.UseSkill("Hiding") sind meist übersichtlicher. Beliebiger Basic-Quellcode wird nicht ausgewertet.
 
@@ -42,13 +40,13 @@ Windows-/UNC-Backslashes bleiben erhalten. Einen abschließenden Backslash direk
 
 Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; Funktion `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 Zuerst wird ein passender UO-Handler gesucht, dann eine lokale Sub/Function dieser Runtime mit passender Argumentanzahl. Lokale Aufrufe sind synchron. Die Sonderform exec Prozedurname fordert beim Manager eine separate Aufgabe ohne Argumente an. Ein dort unbekannter Name startet nichts. Der Prozedurname ist kein Dateipfad.
 
 Unit: kein Wert. Rückgabewerte des aufgerufenen Befehls oder einer lokalen Function werden verworfen. Dafür ist ein direkter Aufruf nötig. Die Rückkehr bestätigt keine Serveraktion.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; Funktion `Exec / CallNativeSubrutine`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; Funktion `Exec`.
 
 Dies sind Implementierungsschritte des Clients, keine zusätzlichen Basic-Befehle. Hilfsprozeduren sind vollständig angegeben.
 
@@ -168,3 +166,9 @@ END SUB
 **Erläuterung der Parameter und Ausführung:**
 
 - Durch eine vorhandene Basic-Datei mit Main ersetzen. startscript lädt sie und fordert Main an. Die inneren Anführungszeichen gehören zur Konsolenform. Fehler in der IDE prüfen; Exec bestätigt den Start nicht.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

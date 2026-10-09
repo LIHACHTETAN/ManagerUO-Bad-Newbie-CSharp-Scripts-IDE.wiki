@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-uk) · [Chr](API-Chr-uk) · [len](API-len-uk) · [StrComp](API-StrComp-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Створює Unicode-символ для складання тексту.
 
@@ -34,13 +30,13 @@ String з однієї або двох одиниць UTF-16. Chr(0) — NUL, н
 
 BasicChr обмежує код і викликає ConvertFromUtf32; допустимий код понад 0xFFFF утворює пару сурогатів.
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr обмежує код і викликає ConvertFromUtf32; допустимий код понад 0xFFFF утворює пару сурогатів.
 
 String з однієї або двох одиниць UTF-16. Chr(0) — NUL, не порожній текст. Emoji займає дві одиниці; ASC не відновлює його повний код.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функція `BasicChr / Char.ConvertFromUtf32`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функція `BasicChr`.
 
 Потрібен Integer, а не прямий Decimal. Табуляція й перенесення — символи, не натискання клавіш; вигляд залежить від вікна виводу.
 
@@ -131,3 +127,9 @@ End Function
 
 - SafeCharacter повертає порожній текст при помилці коду. Для 0x1F600 Len повертає 2, хоча це один Unicode-символ.
 - Виконується локально. Приклади повертають результат обробки заданих даних, не надсилають чат, не зупиняють скрипти та не звертаються до сервера.
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

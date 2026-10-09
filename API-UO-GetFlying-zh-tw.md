@@ -1,8 +1,6 @@
 # UO.GetFlying
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: zh-tw -->
@@ -158,3 +156,9 @@ END FUNCTION
 **參數與執行說明:**
 
 - 適用於支援飛行伺服器上的自己的 Gargoyle。EnsureFlight(timeoutMs) 觀察到飛行時回傳 1/TRUE，否則 0/FALSE。上限 2000 毫秒，每 50 毫秒檢查。已在飛行就不發送請求，否則最多一次。腳本暫停或排程延遲會增加實際耗時。
+
+---
+
+[ru](API-UO-GetFlying) · [en](API-UO-GetFlying-en) · [uk](API-UO-GetFlying-uk) · [de](API-UO-GetFlying-de) · [fr](API-UO-GetFlying-fr) · [it](API-UO-GetFlying-it) · [es](API-UO-GetFlying-es) · [zh-tw](API-UO-GetFlying-zh-tw) · [ja](API-UO-GetFlying-ja) · [ko](API-UO-GetFlying-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

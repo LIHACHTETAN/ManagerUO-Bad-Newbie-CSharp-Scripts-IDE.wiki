@@ -1,81 +1,133 @@
 # UO.GetFlags
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
+Читает битовую маску Entity.Flags из локального известного объекта.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetFlags(id:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `id` — Serial объекта или поддерживаемое имя self/backpack/lasttarget/сохранённого объекта; числовые строки и 0x-строки разрешаются runtime.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer — исходная Entity.Flags. Неизвестный/отсутствующий Entity возвращает 0; это маска, а не логический результат.
+
+## Поведение
+
+- GetObject разрешает ссылку, затем bridge.World.Get читает Entity.Flags на игровом потоке. Нулевое значение может означать объект без флагов или отсутствие модели; Exists отделяет эти случаи. Команда не запрашивает обновление статуса.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetFlags
+
+Читает битовую маску Entity.Flags из локального известного объекта. В этой стадии вызываются `GetFlags`. GetObject разрешает ссылку, затем bridge.World.Get читает Entity.Flags на игровом потоке. Нулевое значение может означать объект без флагов или отсутствие модели; Exists отделяет эти случаи. Команда не запрашивает обновление статуса.
+
+```csharp
+public int GetFlags(InjectionValue id) => bridge.GetFlags(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetFlags`.
+
+#### 2. GetFlags
+
+Метод `GetFlags` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int GetFlags(int id) => Invoke(() => _world.Get((uint)id) is Entity entity ? (int)entity.Flags : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetFlags`.
+
+Итог внешней команды: Integer — исходная Entity.Flags. Неизвестный/отсутствующий Entity возвращает 0; это маска, а не логический результат.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Флаги себя
 
 ```vb
+# Флаги себя
+#
+# Читает битовую маску Entity.Flags из локального известного объекта.
+#
+# Integer — исходная Entity.Flags. Неизвестный/отсутствующий Entity возвращает 0; это маска, а
+# не логический результат.
+
 SUB Main()
-    VAR result = UO.GetFlags(0)
+    # Выводится маска текущего персонажа.
+
+    # Выводится маска текущего персонажа.
+    VAR flags = UO.GetFlags('self')
+    UO.Print(STR(flags))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Выводится маска текущего персонажа.
+
+### Флаги известной цели
 
 ```vb
-SUB Main()
-    VAR result = UO.GetFlags(self)
-    UO.Print(CStr(result))
-END SUB
-```
+# Флаги известной цели
+#
+# Читает битовую маску Entity.Flags из локального известного объекта.
+#
+# Integer — исходная Entity.Flags. Неизвестный/отсутствующий Entity возвращает 0; это маска, а
+# не логический результат.
 
-### Пример 3
-
-```vb
 SUB Main()
-    VAR arg1 = self # id
-    VAR result = UO.GetFlags(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
+    # Проверка Exists отличает отсутствующую модель.
+
+    # Проверка Exists отличает отсутствующую модель.
+    VAR id = UO.LastTarget()
+    IF UO.Exists(id) THEN
+        VAR flags = UO.GetFlags(id)
+        UO.Print(STR(flags))
     END IF
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Проверка Exists отличает отсутствующую модель.
+
+### Отсутствующий serial
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = self # id
-    VAR result = UO.GetFlags(arg1)
-    RETURN result
-END FUNCTION
+# Отсутствующий serial
+#
+# Читает битовую маску Entity.Flags из локального известного объекта.
+#
+# Integer — исходная Entity.Flags. Неизвестный/отсутствующий Entity возвращает 0; это маска, а
+# не логический результат.
 
 SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
+    # Нулевой serial обычно не соответствует Entity и возвращает 0.
+
+    # Нулевой serial обычно не соответствует Entity и возвращает 0.
+    VAR flags = UO.GetFlags(0)
+    UO.Print(STR(flags))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetFlags`
+- Нулевой serial обычно не соответствует Entity и возвращает 0.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetFlags) · [en](API-UO-GetFlags-en) · [uk](API-UO-GetFlags-uk) · [de](API-UO-GetFlags-de) · [fr](API-UO-GetFlags-fr) · [it](API-UO-GetFlags-it) · [es](API-UO-GetFlags-es) · [zh-tw](API-UO-GetFlags-zh-tw) · [ja](API-UO-GetFlags-ja) · [ko](API-UO-GetFlags-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

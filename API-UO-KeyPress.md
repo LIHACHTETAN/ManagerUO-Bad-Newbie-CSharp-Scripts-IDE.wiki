@@ -1,12 +1,13 @@
 # UO.KeyPress
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mouse & Keyboard](UO-Topic-mouse-keyboard)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Эмулирует нажатие клавиши по Windows virtual-key коду. Необязательные count и delay задают число повторений и задержку после каждого нажатия: по умолчанию 1 и 105 мс. Press является алиасом KeyPress. Ввод получает активное окно ОС; команда сама не активирует клиент.
+Синтезирует одно или несколько нажатий virtual-key.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.KeyPress(key:Integer) -> Unit
@@ -14,81 +15,131 @@ UO.KeyPress(key:Integer, count:Integer) -> Unit
 UO.KeyPress(key:Integer, count:Integer, delay:Integer) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `key` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `count` | Integer control/count/index value (Integer); exact zero/sentinel meaning is documented by this command. |
-| `delay` | Delay/timeout in milliseconds; use a non-negative integer (for example 3000 = 3 seconds). |
+- `key` — Integer virtual-key Windows, приводится к byte. Это не строка символа и не ID target.
+- `count` — Необязательное число повторов, по умолчанию 1. 0/отрицательное — ни одного нажатия и ожидания.
+- `delay` — Необязательная пауза миллисекунд после каждого нажатия, включая последнее; по умолчанию 105. Передаётся bridge.Wait без дополнительного ограничения этой функцией.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+- Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. KeyPress
+
+Синтезирует одно или несколько нажатий virtual-key.
+
+Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `KeyPress`.
+
+#### 2. KeyPress
+
+Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+
+Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `KeyPress`.
+
+#### 3. KeyPress
+
+Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `KeyPress`.
+
+#### 4. RequireGameInput
+
+Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `RequireGameInput`.
+
+Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.KeyPress(1)
-END SUB
+# Прямой вызов
+#
+# Синтезирует одно или несколько нажатий virtual-key.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Синтезирует одно или несколько нажатий virtual-key.
+
+    # Синтезирует одно или несколько нажатий virtual-key.
+    UO.KeyPress(0x70)
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Синтезирует одно или несколько нажатий virtual-key.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # key
-    VAR arg2 = 2 # count
-    VAR arg3 = 100 # delay
-    UO.KeyPress(arg1, arg2, arg3)
-END SUB
+# Явный вариант
+#
+# Синтезирует одно или несколько нажатий virtual-key.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key),
+    # bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+
+    # Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+    UO.KeyPress(0x70, 2, 250)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.KeyPress(1, 2)
-END SUB
+# Полная вспомогательная функция
+#
+# Синтезирует одно или несколько нажатий virtual-key.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает
+    # ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не
+    # возвращается.
+
+    # Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+    UO.KeyPress(0x70, 0)
+    UO.Print("Zero count sends no key")
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 1 # key
-        UO.KeyPress(arg1)
-    END IF
-END SUB
-```
+- Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
 
-### Пример 5
+---
 
-```vb
-SUB RunAction()
-    VAR arg1 = 1 # key
-    UO.KeyPress(arg1)
-END SUB
+[ru](API-UO-KeyPress) · [en](API-UO-KeyPress-en) · [uk](API-UO-KeyPress-uk) · [de](API-UO-KeyPress-de) · [fr](API-UO-KeyPress-fr) · [it](API-UO-KeyPress-it) · [es](API-UO-KeyPress-es) · [zh-tw](API-UO-KeyPress-zh-tw) · [ja](API-UO-KeyPress-ja) · [ko](API-UO-KeyPress-ko)
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.KeyPress`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-it) · [Chr](API-Chr-it) · [len](API-len-it) · [StrComp](API-StrComp-it)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: it -->
 
 Crea un carattere Unicode o di controllo per comporre testo.
 
@@ -34,13 +30,13 @@ String di una o due unità UTF-16. Chr(0) contiene NUL, non testo vuoto. Un emoj
 
 BasicChr limita il codice e chiama ConvertFromUtf32; codici validi oltre 0xFFFF generano una coppia di surrogati.
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr limita il codice e chiama ConvertFromUtf32; codici validi oltre 0xFFFF generano una coppia di surrogati.
 
 String di una o due unità UTF-16. Chr(0) contiene NUL, non testo vuoto. Un emoji occupa due unità; ASC non ne recupera il codice completo.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; funzione `BasicChr / Char.ConvertFromUtf32`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; funzione `BasicChr`.
 
 Richiede Integer, non Decimal diretto. Tabulazioni e interruzioni sono testo, non tasti; la resa dipende dal componente di destinazione.
 
@@ -131,3 +127,9 @@ End Function
 
 - SafeCharacter restituisce testo vuoto in caso di errore. Per 0x1F600 Len dà 2, pur essendo un solo scalare Unicode.
 - Elaborazione locale di dati di esempio con valore restituito. Non invia chat, non ferma script, non sposta oggetti e non contatta il server.
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

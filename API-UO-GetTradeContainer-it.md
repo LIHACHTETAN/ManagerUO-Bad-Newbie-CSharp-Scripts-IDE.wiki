@@ -142,6 +142,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-GetTradeContainer-en) · [ru](API-UO-GetTradeContainer) · [uk](API-UO-GetTradeContainer-uk) · [fr](API-UO-GetTradeContainer-fr) · [de](API-UO-GetTradeContainer-de) · [it](API-UO-GetTradeContainer-it) · [es](API-UO-GetTradeContainer-es) · [zh-tw](API-UO-GetTradeContainer-zh-tw) · [ja](API-UO-GetTradeContainer-ja) · [ko](API-UO-GetTradeContainer-ko)
+[ru](API-UO-GetTradeContainer) · [en](API-UO-GetTradeContainer-en) · [uk](API-UO-GetTradeContainer-uk) · [de](API-UO-GetTradeContainer-de) · [fr](API-UO-GetTradeContainer-fr) · [it](API-UO-GetTradeContainer-it) · [es](API-UO-GetTradeContainer-es) · [zh-tw](API-UO-GetTradeContainer-zh-tw) · [ja](API-UO-GetTradeContainer-ja) · [ko](API-UO-GetTradeContainer-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,82 +1,116 @@
 # UO.AddGumpIgnoreByID
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Добавляет ID гампа в список игнорируемых.
+Добавляет числовой ID gump в локальный список исключений, используемый `UO.GetGumpInfo`.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.AddGumpIgnoreByID(ID:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `ID` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `ID` — числовой ID gump, который возвращает `UO.GetGumpInfo`.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+`Unit`. Добавление ID не закрывает окно и не подтверждает его обработку сервером.
+
+## Поведение
+
+- Список хранится в состоянии текущего BASIC runtime. Если ID текущего gump совпадает, последующий `UO.GetGumpInfo(index)` возвращает пустой массив. Команда не закрывает gump и не изменяет список видимых окон. `UO.ClearGumpsIgnore()` очищает исключения и по ID, и по serial.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Добавляет числовой ID gump в локальный список исключений, используемый `UO.GetGumpInfo`. Читается или изменяется состояние `IgnoredGumpIds`. Список хранится в состоянии текущего BASIC runtime. Если ID текущего gump совпадает, последующий `UO.GetGumpInfo(index)` возвращает пустой массив. Команда не закрывает gump и не изменяет список видимых окон. `UO.ClearGumpsIgnore()` очищает исключения и по ID, и по serial.
+
+```csharp
+case "addgumpignorebyid": state.IgnoredGumpIds.Add(Arg(0)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Итог внешней команды: `Unit`. Добавление ID не закрывает окно и не подтверждает его обработку сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Исключить gump с ID 123 из результата UO.GetGumpInfo.
 
 ```vb
+# Исключить gump с ID 123 из результата UO.GetGumpInfo.
+#
+# Добавляет числовой ID gump в локальный список исключений, используемый `UO.GetGumpInfo`.
+#
+# `Unit`. Добавление ID не закрывает окно и не подтверждает его обработку сервером.
+
 SUB Main()
-    UO.AddGumpIgnoreByID(self)
+    # Исключить gump с ID 123 из результата UO.GetGumpInfo.
+
+    # Исключить gump с ID 123 из результата UO.GetGumpInfo.
+    UO.AddGumpIgnoreByID(123)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Исключить gump с ID 123 из результата UO.GetGumpInfo.
+
+### Хранить ID в переменной, прежде чем добавить исключение.
 
 ```vb
+# Хранить ID в переменной, прежде чем добавить исключение.
+#
+# Добавляет числовой ID gump в локальный список исключений, используемый `UO.GetGumpInfo`.
+#
+# `Unit`. Добавление ID не закрывает окно и не подтверждает его обработку сервером.
+
 SUB Main()
-    UO.AddGumpIgnoreByID(self)
+    # Хранить ID в переменной, прежде чем добавить исключение.
+
+    # Хранить ID в переменной, прежде чем добавить исключение.
+    VAR ignoredId = 123
+    UO.AddGumpIgnoreByID(ignoredId)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Хранить ID в переменной, прежде чем добавить исключение.
+
+### Добавить несколько ID; каждое исключение действует на GetGumpInfo.
 
 ```vb
-SUB Main()
-    VAR arg1 = self # ID
-    UO.AddGumpIgnoreByID(arg1)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = self # ID
-    UO.AddGumpIgnoreByID(arg1)
-END SUB
+# Добавить несколько ID; каждое исключение действует на GetGumpInfo.
+#
+# Добавляет числовой ID gump в локальный список исключений, используемый `UO.GetGumpInfo`.
+#
+# `Unit`. Добавление ID не закрывает окно и не подтверждает его обработку сервером.
 
 SUB Main()
-    ReadResult()
+    # Добавить несколько ID; каждое исключение действует на GetGumpInfo.
+
+    # Добавить несколько ID; каждое исключение действует на GetGumpInfo.
+    UO.AddGumpIgnoreByID(123)
+    UO.AddGumpIgnoreByID(456)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Добавить несколько ID; каждое исключение действует на GetGumpInfo.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-state.IgnoredGumpIds.Add(Arg(0)); return InjectionValue.Unit;
-```
+[ru](API-UO-AddGumpIgnoreByID) · [en](API-UO-AddGumpIgnoreByID-en) · [uk](API-UO-AddGumpIgnoreByID-uk) · [de](API-UO-AddGumpIgnoreByID-de) · [fr](API-UO-AddGumpIgnoreByID-fr) · [it](API-UO-AddGumpIgnoreByID-it) · [es](API-UO-AddGumpIgnoreByID-es) · [zh-tw](API-UO-AddGumpIgnoreByID-zh-tw) · [ja](API-UO-AddGumpIgnoreByID-ja) · [ko](API-UO-AddGumpIgnoreByID-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

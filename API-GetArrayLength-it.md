@@ -1,11 +1,8 @@
 # GetArrayLength
 
-[Русский](API-GetArrayLength) · [English](API-GetArrayLength-en) · [Українська](API-GetArrayLength-uk) · [Deutsch](API-GetArrayLength-de) · [Français](API-GetArrayLength-fr) · [Italiano](API-GetArrayLength-it) · [Español](API-GetArrayLength-es) · [繁體中文](API-GetArrayLength-zh-tw) · [日本語](API-GetArrayLength-ja) · [한국어](API-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: it -->
 
 Conta le celle dirette di un Array per cicli limitati e accesso sicuro agli indici.
@@ -143,3 +140,9 @@ END SUB
 
 - String dà 0: restituisce no route prima dell’indice. Il controllo gestisce anche un Array vuoto ma non distingue i due casi.
 - Query locale: nessun server, spostamento o modifica dell’array. Gli esempi usano dati prestabiliti, non l’inventario corrente.
+
+---
+
+[ru](API-GetArrayLength) · [en](API-GetArrayLength-en) · [uk](API-GetArrayLength-uk) · [de](API-GetArrayLength-de) · [fr](API-GetArrayLength-fr) · [it](API-GetArrayLength-it) · [es](API-GetArrayLength-es) · [zh-tw](API-GetArrayLength-zh-tw) · [ja](API-GetArrayLength-ja) · [ko](API-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

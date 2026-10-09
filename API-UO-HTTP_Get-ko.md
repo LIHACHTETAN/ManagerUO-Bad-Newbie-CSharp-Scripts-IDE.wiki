@@ -1,11 +1,9 @@
 # UO.HTTP_Get
 
-[Русский](API-UO-HTTP_Get) · [English](API-UO-HTTP_Get-en) · [Українська](API-UO-HTTP_Get-uk) · [Deutsch](API-UO-HTTP_Get-de) · [Français](API-UO-HTTP_Get-fr) · [Italiano](API-UO-HTTP_Get-it) · [Español](API-UO-HTTP_Get-es) · [繁體中文](API-UO-HTTP_Get-zh-tw) · [日本語](API-UO-HTTP_Get-ja) · [한국어](API-UO-HTTP_Get-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-ko) · [UO.HTTP_Post](API-UO-HTTP_Post-ko) · [UO.HTTP_Body](API-UO-HTTP_Body-ko) · [UO.HTTP_Header](API-UO-HTTP_Header-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 HTTP/HTTPS로 설정이나 파일을 가져옵니다. 내려받은 코드를 실행하거나 게임 연결을 제어하지 않습니다.
 
@@ -145,3 +143,9 @@ END SUB
 
 - 빈 응답도 작업 폴더의 http-download.bin을 덮어씁니다. Using이 객체를 해제하며 Main은 헤더를 반환합니다.
 - example.com은 이 서비스를 제공하지 않습니다. 실제 URL로 바꾸십시오. 예제는 실제 HTTP 요청을 보내지만 게임 동작은 하지 않습니다.
+
+---
+
+[ru](API-UO-HTTP_Get) · [en](API-UO-HTTP_Get-en) · [uk](API-UO-HTTP_Get-uk) · [de](API-UO-HTTP_Get-de) · [fr](API-UO-HTTP_Get-fr) · [it](API-UO-HTTP_Get-it) · [es](API-UO-HTTP_Get-es) · [zh-tw](API-UO-HTTP_Get-zh-tw) · [ja](API-UO-HTTP_Get-ja) · [ko](API-UO-HTTP_Get-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

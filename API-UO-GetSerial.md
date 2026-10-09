@@ -1,10 +1,9 @@
 # UO.GetSerial
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Разрешает имя объекта в его serial и форматирует serial как hex-строку.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.GetSerial() -> String
 UO.GetSerial(id:String) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,36 @@ String вида "0x40001234" — уникальный serial/ID объекта, 
 
 - Имена алиасов читаются из текущего состояния скрипта/клиента. Сохранённая строка serial не меняется автоматически, если алиас впоследствии указывает на другой объект.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetSerial
+
+Разрешает имя объекта в его serial и форматирует serial как hex-строку. Имена алиасов читаются из текущего состояния скрипта/клиента. Сохранённая строка serial не меняется автоматически, если алиас впоследствии указывает на другой объект.
+
+```csharp
+public string GetSerial() => NumberConversions.ToHex(bridge.Self);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetSerial`.
+
+#### 2. GetSerial
+
+Метод `GetSerial` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string GetSerial(string id) => NumberConversions.ToHex(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetSerial`.
+
+Итог внешней команды: String вида "0x40001234" — уникальный serial/ID объекта, восемь hex-цифр после 0x. Неразрешённое имя даёт "0x00000000". Это не type. Числовой текст форматируется даже если такой объект не загружен; GetSerial сам по себе не проверяет Exists.
+
+
 ## Примеры
 
-### Пример 1. Получить ID своего персонажа
+### Получить ID своего персонажа
 
 ```vb
 # Получить ID своего персонажа
@@ -46,6 +70,7 @@ SUB Main()
     # Параметров нет, выбран self.
     # serial — hex-строка. Значение 0x00000000 означает отсутствие serial персонажа.
 
+    # Параметров нет, выбран self.
     VAR serial = UO.GetSerial()
     UO.Print(serial)
 END SUB
@@ -56,7 +81,7 @@ END SUB
 - Параметров нет, выбран self.
 - serial — hex-строка. Значение 0x00000000 означает отсутствие serial персонажа.
 
-### Пример 2. Безопасно использовать последнее выбранное имя
+### Безопасно использовать последнее выбранное имя
 
 ```vb
 # Безопасно использовать последнее выбранное имя
@@ -71,6 +96,7 @@ SUB Main()
     # id="lasttarget" разрешается в serial последней цели.
     # Exists проверяет наличие объекта, GetName читает его известное клиенту имя.
 
+    # id="lasttarget" разрешается в serial последней цели.
     VAR serial = UO.GetSerial('lasttarget')
     IF UO.Exists(serial) THEN
         UO.Print(UO.GetName(serial))
@@ -85,7 +111,7 @@ END SUB
 - id="lasttarget" разрешается в serial последней цели.
 - Exists проверяет наличие объекта, GetName читает его известное клиенту имя.
 
-### Пример 3. Сравнить числовые представления
+### Сравнить числовые представления
 
 ```vb
 # Сравнить числовые представления
@@ -101,6 +127,7 @@ SUB Main()
     # Результат 0x40001234 показывает форматирование. Это пример числа, он не создаёт объект и не
     # гарантирует его наличие.
 
+    # id — строка с десятичным serial 1073746484.
     VAR serial = UO.GetSerial('1073746484')
     UO.Print(serial)
 END SUB
@@ -110,3 +137,9 @@ END SUB
 
 - id — строка с десятичным serial 1073746484.
 - Результат 0x40001234 показывает форматирование. Это пример числа, он не создаёт объект и не гарантирует его наличие.
+
+---
+
+[ru](API-UO-GetSerial) · [en](API-UO-GetSerial-en) · [uk](API-UO-GetSerial-uk) · [de](API-UO-GetSerial-de) · [fr](API-UO-GetSerial-fr) · [it](API-UO-GetSerial-it) · [es](API-UO-GetSerial-es) · [zh-tw](API-UO-GetSerial-zh-tw) · [ja](API-UO-GetSerial-ja) · [ko](API-UO-GetSerial-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

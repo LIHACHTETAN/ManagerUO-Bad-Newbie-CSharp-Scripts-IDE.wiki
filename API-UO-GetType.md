@@ -1,10 +1,9 @@
 # UO.GetType
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает числовой graphic предмета или body персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetType(ObjID:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,47 @@ Integer — graphic/type предмета либо body персонажа, на
 - Команда читает локальные данные клиента. Она не посылает target и не меняет объект на сервере.
 - Число 0 может быть допустимым значением данных. Отсутствие объекта проверяйте Exists(serial), а не только значением его свойства.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает числовой graphic предмета или body персонажа.
+
+Зарегистрированные формы:
+```text
+UO.GetType(ObjID:Any) -> Any
+```
+
+Команда читает локальные данные клиента. Она не посылает target и не меняет объект на сервере.
+
+Проверенный фрагмент C#:
+```csharp
+case "gettype": return new InjectionValue(bridge.GetGraphics(Arg(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetGraphics
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Число 0 может быть допустимым значением данных. Отсутствие объекта проверяйте Exists(serial), а не только значением его свойства.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetGraphics(int id) => WithEntity(id, e => e.Graphic);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetGraphics`.
+
+Integer — graphic/type предмета либо body персонажа, например 0x0EED (3821) для золота. Значение 0 возвращается, если объект не найден. GetType не возвращает serial или текст "0x…"; строковую форму даёт GetGraphic.
+
+
 ## Примеры
 
-### Пример 1. Сравнить числовой type с константой
+### Сравнить числовой type с константой
 
 ```vb
 # Сравнить числовой type с константой
@@ -58,7 +93,7 @@ END SUB
 - ObjID="lastobject" — алиас конкретного объекта.
 - 0x0EED является числом graphic; сравнение не ищет объект с таким serial.
 
-### Пример 2. Получить type собственного рюкзака
+### Получить type собственного рюкзака
 
 ```vb
 # Получить type собственного рюкзака
@@ -83,7 +118,7 @@ END SUB
 - ObjID="backpack" — текущий рюкзак.
 - CStr форматирует возвращённое число для вывода.
 
-### Пример 3. Проверить существование объекта до чтения type
+### Проверить существование объекта до чтения type
 
 ```vb
 # Проверить существование объекта до чтения type
@@ -111,3 +146,9 @@ END SUB
 
 - Пустая строка FindType проверяется до Exists.
 - Exists возвращает логическое 1/0; GetType возвращает номер graphic.
+
+---
+
+[ru](API-UO-GetType) · [en](API-UO-GetType-en) · [uk](API-UO-GetType-uk) · [de](API-UO-GetType-de) · [fr](API-UO-GetType-fr) · [it](API-UO-GetType-it) · [es](API-UO-GetType-es) · [zh-tw](API-UO-GetType-zh-tw) · [ja](API-UO-GetType-ja) · [ko](API-UO-GetType-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

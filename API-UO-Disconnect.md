@@ -1,80 +1,160 @@
 # UO.Disconnect
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client & Connection](UO-Topic-client-connection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
+Отключает текущий или устанавливаемый транспорт клиента и готовит скрипты к переподключению.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Disconnect() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Если автоматический reconnect выключен, BeginScriptControlledDisconnect сохраняет выполняющий вызов worker для последующего UO.Connect. Менеджерская сессия получает RequestDisconnect.
+- Самостоятельный клиент вызывает Socket.Disconnect и PrepareForReconnect. При включённом глобальном reconnect явно планирует сохранённый переход сцены. В LoginScene очищает popup и возвращает Main.
+- Возврат Unit не сообщает результата переподключения. Состояние соединения читается отдельно; настройки автоматического reconnect могут инициировать новый вход.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Отключает текущий или устанавливаемый транспорт клиента и готовит скрипты к переподключению. В этой стадии вызываются `DisconnectClient`. Если автоматический reconnect выключен, BeginScriptControlledDisconnect сохраняет выполняющий вызов worker для последующего UO.Connect. Менеджерская сессия получает RequestDisconnect. Самостоятельный клиент вызывает Socket.Disconnect и PrepareForReconnect. При включённом глобальном reconnect явно планирует сохранённый переход сцены. В LoginScene очищает popup и возвращает Main. Возврат Unit не сообщает результата переподключения. Состояние соединения читается отдельно; настройки автоматического reconnect могут инициировать новый вход.
+
+```csharp
+case "disconnect": bridge.DisconnectClient(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. DisconnectClient
+
+Метод `DisconnectClient` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `BeginScriptControlledDisconnect`, `PrepareForReconnect`.
+
+```csharp
+public void DisconnectClient() => Invoke(() =>
+        {
+            // With AR enabled, let the automatic disconnect pause resume on
+            // login. With AR disabled, this worker must reach its own Connect.
+            if (!(_world.SessionControl?.AutoReconnect ?? Settings.GlobalSettings.Reconnect))
+                _manager.BeginScriptControlledDisconnect(_scriptKey);
+            if (_world.SessionControl is { } session)
+            {
+                session.RequestDisconnect();
+                _manager.PrepareForReconnect();
+                return;
+            }
+            LoginScene loginScene = Client.Game.GetScene<LoginScene>();
+
+            // Disconnect also cancels any active or in-flight transport.
+            NetClient.Socket.Disconnect();
+            _manager.PrepareForReconnect();
+
+            // Socket.Disconnect detaches its callback, so it does not trigger
+            // GameScene's normal connection-loss handler. Schedule the same
+            // preserving transition explicitly when automatic reconnect is on.
+            // With AR off, keep the worker alive for a later UO.Connect call.
+            if (Settings.GlobalSettings.Reconnect)
+                Client.Game?.GetScene<GameScene>()?.RequestReconnectPreservingYoko();
+            if (loginScene != null)
+            {
+                loginScene.Reconnect = Settings.GlobalSettings.Reconnect;
+                loginScene.PopupMessage = null;
+                loginScene.CurrentLoginStep = LoginSteps.Main;
+            }
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `DisconnectClient`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Отключить сессию
 
 ```vb
+# Отключить сессию
+#
+# Отключает текущий или устанавливаемый транспорт клиента и готовит скрипты к переподключению.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Команда отменяет и активный, и устанавливаемый транспорт.
+
+    # Команда отменяет и активный, и устанавливаемый транспорт.
     UO.Disconnect()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Команда отменяет и активный, и устанавливаемый транспорт.
+
+### Явное повторное подключение
 
 ```vb
+# Явное повторное подключение
+#
+# Отключает текущий или устанавливаемый транспорт клиента и готовит скрипты к переподключению.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # При выключенном AR вызывающий worker может сам дойти до Connect.
+
+    # При выключенном AR вызывающий worker может сам дойти до Connect.
     UO.Disconnect()
+    WAIT(1000)
+    UO.Connect()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- При выключенном AR вызывающий worker может сам дойти до Connect.
+
+### Отключить только соединённую сессию
 
 ```vb
-SUB Main()
-    UO.Disconnect()
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    UO.Disconnect()
-END SUB
+# Отключить только соединённую сессию
+#
+# Отключает текущий или устанавливаемый транспорт клиента и готовит скрипты к переподключению.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    ReadResult()
+    # Условие использует локальный флаг текущей сессии.
+
+    # Условие использует локальный флаг текущей сессии.
+    IF UO.Connected THEN
+        UO.Disconnect()
+    END IF
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Условие использует локальный флаг текущей сессии.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.DisconnectClient(); return InjectionValue.Unit;
-```
+[ru](API-UO-Disconnect) · [en](API-UO-Disconnect-en) · [uk](API-UO-Disconnect-uk) · [de](API-UO-Disconnect-de) · [fr](API-UO-Disconnect-fr) · [it](API-UO-Disconnect-it) · [es](API-UO-Disconnect-es) · [zh-tw](API-UO-Disconnect-zh-tw) · [ja](API-UO-Disconnect-ja) · [ko](API-UO-Disconnect-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

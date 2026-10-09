@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-es) · [Chr](API-Chr-es) · [len](API-len-es) · [StrComp](API-StrComp-es)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: es -->
 
 Comprueba la longitud de texto o de la representación textual de un número.
 
@@ -36,13 +32,13 @@ Integer: unidades UTF-16; texto vacío da 0. Un emoji puede contar 2, las marcas
 
 String lee Length; los números primero se formatean de manera invariante. No modifica la entrada.
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 String lee Length; los números primero se formatean de manera invariante. No modifica la entrada.
 
 Integer: unidades UTF-16; texto vacío da 0. Un emoji puede contar 2, las marcas combinadas cuentan aparte. Para números mide el texto, no el tamaño en memoria. Para Array use GetArrayLength.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; función `InternalSubrutines.Len`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; función `Len`.
 
 No cuenta bytes, píxeles ni glifos. Cortar puede dividir pares sustitutos; la abreviación del ejemplo usa ASCII.
 
@@ -133,3 +129,9 @@ END SUB
 
 - Emoji: 2; texto -125 con signo: 4. Resultado 2|4.
 - Procesa datos de ejemplo localmente y devuelve un valor. No envía chat, no detiene scripts, no mueve objetos ni contacta con el servidor.
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

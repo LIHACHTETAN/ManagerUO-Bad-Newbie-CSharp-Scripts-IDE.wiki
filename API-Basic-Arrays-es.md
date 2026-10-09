@@ -39,6 +39,7 @@ DIM y REDIM no devuelven valores (Unit). items[i] devuelve el valor con su tipo 
 - Los índices empiezan en cero. DIM items[2]=5 y los inicializadores REDIM se rechazan con SC014; asigne cada celda por separado. Índices inválidos y lecturas no inicializadas producen errores capturables.
 - Este dialecto difiere de las matrices tipadas de VB.NET por sus tipos dinámicos y PRESERVE multidimensional. Un booleano almacenado usa 1/0; un número cualquiera o una longitud no es un indicador de éxito.
 - RETURN array devuelve la referencia al array; sus datos permanecen tras finalizar la función creadora. Asignar el resultado no copia elementos. Una función compartida puede crear un array para un campo Module. Ejecuciones independientes crean arrays nuevos al ejecutar DIM de nuevo.
+- DIM / index: Primero se trunca el valor flotante hacia cero. El entero obtenido debe caber en -2147483648..2147483647; NaN, infinito y desbordamiento generan un error capturable con TRY/CATCH. Se comprueba antes de usar el resultado; el valor no se limita al extremo más cercano.
 
 ## Ejemplos
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-es)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

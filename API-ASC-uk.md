@@ -1,13 +1,9 @@
 # ASC
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-ASC) · [English](API-ASC-en) · [Українська](API-ASC-uk) · [Deutsch](API-ASC-de) · [Français](API-ASC-fr) · [Italiano](API-ASC-it) · [Español](API-ASC-es) · [繁體中文](API-ASC-zh-tw) · [日本語](API-ASC-ja) · [한국어](API-ASC-ko)
-
-[ASC](API-ASC-uk) · [Chr](API-Chr-uk) · [len](API-len-uk) · [StrComp](API-StrComp-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Читає код символу або ціле число з налаштування; кількість аргументів визначає операцію.
 
@@ -20,7 +16,8 @@ ASC(value:String) -> Integer
 
 ## Параметри
 
-- `value / text` — String: один аргумент читає першу одиницю UTF-16; два розбирають увесь десятковий або 0xHEX текст із зовнішнім знаком і пробілами.
+- `value` — String: один аргумент читає першу одиницю UTF-16; два розбирають увесь десятковий або 0xHEX текст із зовнішнім знаком і пробілами.
+- `text` — String: один аргумент читає першу одиницю UTF-16; два розбирають увесь десятковий або 0xHEX текст із зовнішнім знаком і пробілами.
 - `defaultValue` — Integer — резервний результат невдалого розбору, обов’язковий лише у формі з двома аргументами.
 
 ## Повертає
@@ -36,13 +33,13 @@ Integer: код 0..65535 або 0 для порожнього тексту; у �
 
 Один аргумент читає text[0] або нуль. Два викликають TryStr2Int і повертають число або резервне значення.
 
-#### 1. BasicAsc / Asc / NumberConversions.TryStr2Int
+#### 1. BasicAsc
 
 Один аргумент читає text[0] або нуль. Два викликають TryStr2Int і повертають число або резервне значення.
 
 Integer: код 0..65535 або 0 для порожнього тексту; у другій формі — Int32 або резервне значення. Десяткове переповнення відхиляється; hex до 0xFFFFFFFF читається як знакові 32 біти, тому 0xFFFFFFFF дає -1. Дроби й суфікси відхиляються.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функція `BasicAsc / Asc / NumberConversions.TryStr2Int`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функція `BasicAsc`.
 
 Це не ознака успіху. Код Unicode не залежить від ANSI; emoji дає перший сурогат. Резервне значення може збігтися з правильним числом — обирайте його поза дозволеним діапазоном.
 
@@ -140,3 +137,9 @@ End Function
 
 - ReadQuantity вимагає ціле в 1..100: "invalid" дає -1, "50" дало б 50. Стопка не змінюється.
 - Виконується локально. Приклади повертають результат обробки заданих даних, не надсилають чат, не зупиняють скрипти та не звертаються до сервера.
+
+---
+
+[ru](API-ASC) · [en](API-ASC-en) · [uk](API-ASC-uk) · [de](API-ASC-de) · [fr](API-ASC-fr) · [it](API-ASC-it) · [es](API-ASC-es) · [zh-tw](API-ASC-zh-tw) · [ja](API-ASC-ja) · [ko](API-ASC-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.LastTargetX
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает координату X, сохранённую при выборе последней цели.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.LastTargetX() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -105,7 +102,7 @@ World.Clear вызывает ClearWorldState: сбрасывает активн�
 
 ## Примеры
 
-### Пример 1. Прочитать сохранённое значение
+### Прочитать сохранённое значение
 
 ```vb
 # Прочитать сохранённое значение
@@ -129,7 +126,7 @@ END SUB
 
 - value — единственный результат команды; HEX показывает ID, CStr — координату. Вызов ничего не выбирает.
 
-### Пример 2. Сравнить сохранённую и текущую позицию
+### Сравнить сохранённую и текущую позицию
 
 ```vb
 # Сравнить сохранённую и текущую позицию
@@ -159,7 +156,7 @@ END SUB
 
 - id — сохранённый serial. Exists проверяет наличие объекта перед GetX/GetY. Сохранённые координаты и текущие могут различаться. При serial=0 пример печатает выбранную точку, но сама 0 не доказывает, что точка была выбрана.
 
-### Пример 3. Полный помощник ReadTargetValue
+### Полный помощник ReadTargetValue
 
 ```vb
 # Полный помощник ReadTargetValue
@@ -191,3 +188,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - minimum/maximum задают допустимый диапазон результата помощника, не параметры API. Помощник полностью определён; -1 — его собственный признак выхода за диапазон. Для ID проверка вместо диапазона сохраняет любой ненулевой serial, включая старший бит.
+
+---
+
+[ru](API-UO-LastTargetX) · [en](API-UO-LastTargetX-en) · [uk](API-UO-LastTargetX-uk) · [de](API-UO-LastTargetX-de) · [fr](API-UO-LastTargetX-fr) · [it](API-UO-LastTargetX-it) · [es](API-UO-LastTargetX-es) · [zh-tw](API-UO-LastTargetX-zh-tw) · [ja](API-UO-LastTargetX-ja) · [ko](API-UO-LastTargetX-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

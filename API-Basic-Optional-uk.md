@@ -116,6 +116,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/modifie
 
 ---
 
-[en](API-Basic-Optional-en) · [ru](API-Basic-Optional) · [uk](API-Basic-Optional-uk) · [fr](API-Basic-Optional-fr) · [de](API-Basic-Optional-de) · [it](API-Basic-Optional-it) · [es](API-Basic-Optional-es) · [zh-tw](API-Basic-Optional-zh-tw) · [ja](API-Basic-Optional-ja) · [ko](API-Basic-Optional-ko)
+[ru](API-Basic-Optional) · [en](API-Basic-Optional-en) · [uk](API-Basic-Optional-uk) · [de](API-Basic-Optional-de) · [fr](API-Basic-Optional-fr) · [it](API-Basic-Optional-it) · [es](API-Basic-Optional-es) · [zh-tw](API-Basic-Optional-zh-tw) · [ja](API-Basic-Optional-ja) · [ko](API-Basic-Optional-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

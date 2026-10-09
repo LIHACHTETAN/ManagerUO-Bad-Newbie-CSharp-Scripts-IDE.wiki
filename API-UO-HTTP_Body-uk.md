@@ -1,11 +1,9 @@
 # UO.HTTP_Body
 
-[Русский](API-UO-HTTP_Body) · [English](API-UO-HTTP_Body-en) · [Українська](API-UO-HTTP_Body-uk) · [Deutsch](API-UO-HTTP_Body-de) · [Français](API-UO-HTTP_Body-fr) · [Italiano](API-UO-HTTP_Body-it) · [Español](API-UO-HTTP_Body-es) · [繁體中文](API-UO-HTTP_Body-zh-tw) · [日本語](API-UO-HTTP_Body-ja) · [한국어](API-UO-HTTP_Body-ko)
-
-[UO.HTTP_Get](API-UO-HTTP_Get-uk) · [UO.HTTP_Post](API-UO-HTTP_Post-uk) · [UO.HTTP_Body](API-UO-HTTP_Body-uk) · [UO.HTTP_Header](API-UO-HTTP_Header-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Читає текст останньої HTTP-відповіді цього скрипта, наприклад для розбору налаштувань JSON. Нового запиту немає.
 
@@ -130,3 +128,9 @@ END SUB
 
 - Три байти в потоці дають 3:, бо HTTP_Body порожній. Дані існують до кінця Using.
 - example.com не надає показаного сервісу. Замініть URL власним: приклад робить справжній HTTP-запит, без ігрових дій.
+
+---
+
+[ru](API-UO-HTTP_Body) · [en](API-UO-HTTP_Body-en) · [uk](API-UO-HTTP_Body-uk) · [de](API-UO-HTTP_Body-de) · [fr](API-UO-HTTP_Body-fr) · [it](API-UO-HTTP_Body-it) · [es](API-UO-HTTP_Body-es) · [zh-tw](API-UO-HTTP_Body-zh-tw) · [ja](API-UO-HTTP_Body-ja) · [ko](API-UO-HTTP_Body-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

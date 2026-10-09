@@ -1,10 +1,9 @@
 # UO.GetRun
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет флаг бега в последнем известном направлении mobile.
 
@@ -15,11 +14,11 @@ UO.GetRun() -> Integer
 UO.GetRun(id:Any) -> Integer
 ```
 
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
-
 ## Параметры
 
-- `id / ObjID / MobID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. У GetRun также есть форма GetRun() для self.
+- `id` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. У GetRun также есть форма GetRun() для self.
+- `ObjID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. У GetRun также есть форма GetRun() для self.
+- `MobID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. У GetRun также есть форма GetRun() для self.
 
 ## Возвращает
 
@@ -33,9 +32,46 @@ Integer 1 — загруженный mobile имеет признак Direction.
 - Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться.
 - Последний флаг бега может сохраниться после остановки. Это не активность маршрута, не скорость и не количество оставшихся шагов. Для движения self используйте также Moving().
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetRun
+
+Проверяет флаг бега в последнем известном направлении mobile. В этой стадии вызываются `GetRun`. Читается локальная модель клиента; запросов серверу, ожидания и перемещения нет. Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться. Последний флаг бега может сохраниться после остановки. Это не активность маршрута, не скорость и не количество оставшихся шагов. Для движения self используйте также Moving().
+
+```csharp
+public int GetRun() => bridge.GetRun(bridge.Self);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetRun`.
+
+#### 2. GetRun
+
+Метод `GetRun` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `GetRun`.
+
+```csharp
+public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetRun`.
+
+#### 3. GetRun
+
+Метод `GetRun` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int GetRun(int id) => Invoke(() => _world.Get(unchecked((uint)id)) is Mobile m && (m.Direction & Direction.Running) != 0 ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetRun`.
+
+Итог внешней команды: Integer 1 — загруженный mobile имеет признак Direction.Running. Integer 0 — признак отсутствует, объект не является mobile, неизвестен или удалён. Последний флаг бега может сохраниться после остановки. Это не активность маршрута, не скорость и не количество оставшихся шагов. Для движения self используйте также Moving().
+
+
 ## Примеры
 
-### Пример 1. Проверить собственное состояние
+### Проверить собственное состояние
 
 ```vb
 # Проверить собственное состояние
@@ -58,6 +94,7 @@ SUB Main()
     # Последний флаг бега может сохраниться после остановки. Это не активность маршрута, не скорость
     # и не количество оставшихся шагов. Для движения self используйте также Moving().
 
+    # Аргумент self явно выбирает своего персонажа. state — только 1/0.
     VAR state = UO.GetRun('self')
     VAR moving = UO.Moving()
     UO.Print('Running flag: ' + STR(state))
@@ -70,7 +107,7 @@ END SUB
 - Аргумент self явно выбирает своего персонажа. state — только 1/0.
 - Последний флаг бега может сохраниться после остановки. Это не активность маршрута, не скорость и не количество оставшихся шагов. Для движения self используйте также Moving().
 
-### Пример 2. Проверить выбранного mobile
+### Проверить выбранного mobile
 
 ```vb
 # Проверить выбранного mobile
@@ -94,6 +131,7 @@ SUB Main()
     # Результат относится к полю Direction.Running. Данные обновляются только после получения
     # соответствующего состояния клиентом.
 
+    # IsNpc исключает предмет и неизвестный объект. target сохраняет один serial, а не живую ссылку на меняющийся lasttarget.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR state = UO.GetRun(target)
@@ -109,7 +147,7 @@ END SUB
 - IsNpc исключает предмет и неизвестный объект. target сохраняет один serial, а не живую ссылку на меняющийся lasttarget.
 - Результат относится к полю Direction.Running. Данные обновляются только после получения соответствующего состояния клиентом.
 
-### Пример 3. Сравнить состояние до и после паузы
+### Сравнить состояние до и после паузы
 
 ```vb
 # Сравнить состояние до и после паузы
@@ -132,6 +170,7 @@ SUB Main()
     # Сравниваются два снимка. Промежуточные изменения могут быть пропущены, и это не непрерывная
     # подписка на серверные события.
 
+    # WAIT(500) — пауза в миллисекундах. После неё отдельно проверяется, что mobile ещё существует.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR before = UO.GetRun(target)
@@ -152,3 +191,9 @@ END SUB
 
 - WAIT(500) — пауза в миллисекундах. После неё отдельно проверяется, что mobile ещё существует.
 - Сравниваются два снимка. Промежуточные изменения могут быть пропущены, и это не непрерывная подписка на серверные события.
+
+---
+
+[ru](API-UO-GetRun) · [en](API-UO-GetRun-en) · [uk](API-UO-GetRun-uk) · [de](API-UO-GetRun-de) · [fr](API-UO-GetRun-fr) · [it](API-UO-GetRun-it) · [es](API-UO-GetRun-es) · [zh-tw](API-UO-GetRun-zh-tw) · [ja](API-UO-GetRun-ja) · [ko](API-UO-GetRun-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

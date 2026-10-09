@@ -1,91 +1,133 @@
 # UO.PrivateGetTile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Ищет первый graphic в заданном диапазоне в локальной клетке.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.PrivateGetTile(x:Integer, y:Integer, unknown:Integer, minTile:Integer, maxTile:Integer) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `x` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `y` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `unknown` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `minTile` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `maxTile` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `x` — Integer мировые координаты текущей карты.
+- `y` — Integer мировые координаты текущей карты.
+- `unknown` — Legacy-параметр Integer сохраняется в синтаксисе, но bridge его не использует.
+- `minTile` — Integer включительные границы graphic. Порядок не меняется автоматически; minTile>maxTile не даёт совпадения.
+- `maxTile` — Integer включительные границы graphic. Порядок не меняется автоматически; minTile>maxTile не даёт совпадения.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+String "0xXXXX" первого подходящего graphic; "0x0000" — нет совпадения или карта не загружена. Настоящий graphic=0 также имеет это представление.
+
+## Поведение
+
+- PrivateGetTile обходит TNext-цепочку всех объектов клетки в порядке карты и сравнивает graphic>=minTile && graphic<=maxTile. Не фильтрует только Static и не учитывает hue/высоту.
+- Нет Pathfinder/серверного запроса. Для точной структурированной геометрии используйте GetWorldCell/ReadStaticsXY. Guard отсутствующей карты возвращает прежний no-match sentinel.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. PrivateGetTile
+
+Ищет первый graphic в заданном диапазоне в локальной клетке.
+
+PrivateGetTile обходит TNext-цепочку всех объектов клетки в порядке карты и сравнивает graphic>=minTile && graphic<=maxTile. Не фильтрует только Static и не учитывает hue/высоту.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `PrivateGetTile`.
+
+#### 2. PrivateGetTile
+
+PrivateGetTile обходит TNext-цепочку всех объектов клетки в порядке карты и сравнивает graphic>=minTile && graphic<=maxTile. Не фильтрует только Static и не учитывает hue/высоту.
+
+String "0xXXXX" первого подходящего graphic; "0x0000" — нет совпадения или карта не загружена. Настоящий graphic=0 также имеет это представление.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PrivateGetTile`.
+
+Нет Pathfinder/серверного запроса. Для точной структурированной геометрии используйте GetWorldCell/ReadStaticsXY. Guard отсутствующей карты возвращает прежний no-match sentinel.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.PrivateGetTile(0, 0, 0, 0, 0)
-END SUB
+# Прямой вызов
+#
+# Ищет первый graphic в заданном диапазоне в локальной клетке.
+#
+# String "0xXXXX" первого подходящего graphic; "0x0000" — нет совпадения или карта не загружена.
+# Настоящий graphic=0 также имеет это представление.
+
+Sub Main()
+    # Ищет первый graphic в заданном диапазоне в локальной клетке.
+
+    # Ищет первый graphic в заданном диапазоне в локальной клетке.
+    UO.Print(UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Ищет первый graphic в заданном диапазоне в локальной клетке.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 3, 4, 5)
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Ищет первый graphic в заданном диапазоне в локальной клетке.
+#
+# String "0xXXXX" первого подходящего graphic; "0x0000" — нет совпадения или карта не загружена.
+# Настоящий graphic=0 также имеет это представление.
+
+Sub Main()
+    # PrivateGetTile обходит TNext-цепочку всех объектов клетки в порядке карты и сравнивает
+    # graphic>=minTile && graphic<=maxTile. Не фильтрует только Static и не учитывает hue/высоту.
+
+    # PrivateGetTile обходит TNext-цепочку всех объектов клетки в порядке карты и сравнивает graphic>=minTile && graphic<=maxTile. Не фильтрует только Static и не учитывает hue/высоту.
+    UO.Print(UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0x0E21, 0x0E21))
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- PrivateGetTile обходит TNext-цепочку всех объектов клетки в порядке карты и сравнивает graphic>=minTile && graphic<=maxTile. Не фильтрует только Static и не учитывает hue/высоту.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = UO.GetX() # x
-    VAR arg2 = UO.GetY() # y
-    VAR arg3 = 3 # unknown
-    VAR arg4 = 4 # minTile
-    VAR arg5 = 5 # maxTile
-    VAR result = UO.PrivateGetTile(arg1, arg2, arg3, arg4, arg5)
-    IF len(result) > 0 THEN
-        UO.Print(result)
-    ELSE
-        UO.Print('Empty')
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Ищет первый graphic в заданном диапазоне в локальной клетке.
+#
+# String "0xXXXX" первого подходящего graphic; "0x0000" — нет совпадения или карта не загружена.
+# Настоящий graphic=0 также имеет это представление.
+
+Sub Main()
+    # Нет Pathfinder/серверного запроса. Для точной структурированной геометрии используйте
+    # GetWorldCell/ReadStaticsXY. Guard отсутствующей карты возвращает прежний no-match sentinel.
+
+    # Нет Pathfinder/серверного запроса. Для точной структурированной геометрии используйте GetWorldCell/ReadStaticsXY. Guard отсутствующей карты возвращает прежний no-match sentinel.
+    Dim tile = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535)
+    If tile <> "0x0000" Then
+        UO.Print(tile)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = UO.GetX() # x
-    VAR arg2 = UO.GetY() # y
-    VAR arg3 = 3 # unknown
-    VAR arg4 = 4 # minTile
-    VAR arg5 = 5 # maxTile
-    VAR result = UO.PrivateGetTile(arg1, arg2, arg3, arg4, arg5)
-    IF contains(LCase(result), 'example') THEN
-        UO.Print('Match')
-    END IF
-END SUB
-```
+- Нет Pathfinder/серверного запроса. Для точной структурированной геометрии используйте GetWorldCell/ReadStaticsXY. Guard отсутствующей карты возвращает прежний no-match sentinel.
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+---
 
-- `InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`
+[ru](API-UO-PrivateGetTile) · [en](API-UO-PrivateGetTile-en) · [uk](API-UO-PrivateGetTile-uk) · [de](API-UO-PrivateGetTile-de) · [fr](API-UO-PrivateGetTile-fr) · [it](API-UO-PrivateGetTile-it) · [es](API-UO-PrivateGetTile-es) · [zh-tw](API-UO-PrivateGetTile-zh-tw) · [ja](API-UO-PrivateGetTile-ja) · [ko](API-UO-PrivateGetTile-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

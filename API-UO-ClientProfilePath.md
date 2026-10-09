@@ -1,8 +1,9 @@
 # UO.ClientProfilePath
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает текущий каталог профиля клиента.
 
@@ -11,8 +12,6 @@
 ```text
 UO.ClientProfilePath() -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -45,7 +44,7 @@ String — путь к каталогу. Это не Boolean, не массив 
 
 ## Примеры
 
-### Пример 1. Прочитать путь
+### Прочитать путь
 
 ```vb
 # Прочитать путь
@@ -58,6 +57,7 @@ String — путь к каталогу. Это не Boolean, не массив 
 SUB Main()
     # Аргументов нет. folder — строка; пустое значение обрабатывается отдельно.
 
+    # Аргументов нет. folder — строка; пустое значение обрабатывается отдельно.
     VAR folder = UO.ClientProfilePath()
     IF folder = "" THEN
         UO.Print("Folder is not available")
@@ -71,7 +71,7 @@ END SUB
 
 - Аргументов нет. folder — строка; пустое значение обрабатывается отдельно.
 
-### Пример 2. Сравнить папку клиента с папкой профиля
+### Сравнить папку клиента с папкой профиля
 
 ```vb
 # Сравнить папку клиента с папкой профиля
@@ -85,6 +85,7 @@ SUB Main()
     # Эти папки имеют разное назначение. Скрипт выводит обе строки, не меняя конфигурацию или
     # профиль.
 
+    # Эти папки имеют разное назначение. Скрипт выводит обе строки, не меняя конфигурацию или профиль.
     VAR client = UO.ClientPath()
     VAR profile = UO.ClientProfilePath()
     UO.Print("Client: " + client)
@@ -100,7 +101,7 @@ END SUB
 
 - Эти папки имеют разное назначение. Скрипт выводит обе строки, не меняя конфигурацию или профиль.
 
-### Пример 3. Полная функция построения пути к своему файлу
+### Полная функция построения пути к своему файлу
 
 ```vb
 # Полная функция построения пути к своему файлу
@@ -139,3 +140,9 @@ END FUNCTION
 
 - ChildPath показана целиком: folder — полученный каталог, leaf — имя файла. Это соединение строк для заданного имени, не универсальный нормализатор путей.
 - Файл не создаётся и не читается; сначала можно проверить полученную строку.
+
+---
+
+[ru](API-UO-ClientProfilePath) · [en](API-UO-ClientProfilePath-en) · [uk](API-UO-ClientProfilePath-uk) · [de](API-UO-ClientProfilePath-de) · [fr](API-UO-ClientProfilePath-fr) · [it](API-UO-ClientProfilePath-it) · [es](API-UO-ClientProfilePath-es) · [zh-tw](API-UO-ClientProfilePath-zh-tw) · [ja](API-UO-ClientProfilePath-ja) · [ko](API-UO-ClientProfilePath-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

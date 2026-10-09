@@ -1,11 +1,8 @@
 # UO.FunRunning
 
-[Русский](API-UO-FunRunning) · [English](API-UO-FunRunning-en) · [Українська](API-UO-FunRunning-uk) · [Deutsch](API-UO-FunRunning-de) · [Français](API-UO-FunRunning-fr) · [Italiano](API-UO-FunRunning-it) · [Español](API-UO-FunRunning-es) · [繁體中文](API-UO-FunRunning-zh-tw) · [日本語](API-UO-FunRunning-ja) · [한국어](API-UO-FunRunning-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: uk -->
 
 Перевіряє наявність активного виконання процедури, включно з паузою. Допомагає не запускати наявного спостерігача повторно.
@@ -197,3 +194,9 @@ End Sub
 
 - Terminate отримує початкове ім’я WeightWatch і скасовує цю задачу, навіть на паузі. Інші тривають. Main — окремий контролер.
 - Збережіть кожен приклад окремим файлом, завантажте в IDE/менеджер і запускайте Main для реєстрації процедур. WeightWatch/ManaWatch повністю визначені: три виміри ваги/мани, Wait(1000) — 1000 мс, виведення лише у світі. Спостереження скінченне; пауза подовжує час. Для двох задач дозвольте одночасні процедури.
+
+---
+
+[ru](API-UO-FunRunning) · [en](API-UO-FunRunning-en) · [uk](API-UO-FunRunning-uk) · [de](API-UO-FunRunning-de) · [fr](API-UO-FunRunning-fr) · [it](API-UO-FunRunning-it) · [es](API-UO-FunRunning-es) · [zh-tw](API-UO-FunRunning-zh-tw) · [ja](API-UO-FunRunning-ja) · [ko](API-UO-FunRunning-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

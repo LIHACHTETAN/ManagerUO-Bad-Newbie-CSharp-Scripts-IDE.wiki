@@ -27,6 +27,23 @@ String: 언어에 독립적인 숫자 텍스트 또는 바뀌지 않은 원래 S
 
 - 둘 다 게임 조회 없이 로컬에서 계산합니다. 인수를 생략하면 오류입니다. 능력치는 Int()/Str()가 아닌 UO.Int()/UO.Str()로 읽습니다. Int는 BasicDouble과 Math.Floor를 사용하고 Str는 종류에 맞는 InternalSubrutines.Str와 고정 문화권 형식을 사용합니다.
 
+### 내부 함수: 매개변수, 상태 및 실제 구현
+
+다음은 실제 C# 메서드와 이 명령의 실행 가능한 분기입니다. BASIC 호출은 위의 매개변수 계약을 사용합니다. C# 이름은 구현을 확인하기 위해 제공되며 추가 UO 명령이 아닙니다.
+
+#### 1. Str
+
+Str(value)는 스칼라 값 Basic를 텍스트로 변환합니다. 두 기능 모두 게임을 참조하지 않고 로컬로 평가됩니다. 인수가 없으면 오류입니다. Int() 및 Str()는 특성을 읽지 않습니다. 이를 위해 UO.Int() 및 UO.Str()가 사용됩니다. Int는 ​​BasicDouble 및 Math.Floor를 통과합니다. Str는 언어 독립적 형식을 사용하여 해당 InternalSubrutines.Str를 선택합니다.
+
+```csharp
+public int Str() => bridge.Strength;
+```
+
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 기능 `Str`.
+
+외부 명령의 결과: String: 언어 독립적 형식의 숫자 텍스트 또는 변경 사항이 없는 원본 String. 양수 앞에 공백이 추가되지 않습니다. 문자 수에 대한 매개변수가 없습니다.
+
+
 ## 예제
 
 ### Str — 1
@@ -99,6 +116,6 @@ END SUB
 
 ---
 
-[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [fr](API-Str-fr) · [de](API-Str-de) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
+[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [de](API-Str-de) · [fr](API-Str-fr) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

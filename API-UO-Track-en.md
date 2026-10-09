@@ -1,11 +1,9 @@
 # UO.Track
 
-[Русский](API-UO-Track) · [English](API-UO-Track-en) · [Українська](API-UO-Track-uk) · [Deutsch](API-UO-Track-de) · [Français](API-UO-Track-fr) · [Italiano](API-UO-Track-it) · [Español](API-UO-Track-es) · [繁體中文](API-UO-Track-zh-tw) · [日本語](API-UO-Track-ja) · [한국어](API-UO-Track-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Shows or removes a local directional marker. Useful for marking a return location. It does not use the Tracking skill, find creatures or move the character.
 
@@ -19,8 +17,10 @@ UO.Track(flagRaw:Any, x:Any, y:Any) -> Unit
 
 ## Parameters
 
-- `flag / flagRaw` — 0 removes the local marker; any other integer shows it. UO.Track() and UO.Track(1) mark the current character X/Y. UO.Track(1, x, y) marks the supplied point; UO.Track(0, x, y) ignores coordinates. No two-argument form is registered.
-- `x, y` — Tile coordinates on the current map, not window pixels. No Z or map argument. Choose a valid point on your map; the command does not validate passability, plan a path or follow a moving target.
+- `flag` — 0 removes the local marker; any other integer shows it. UO.Track() and UO.Track(1) mark the current character X/Y. UO.Track(1, x, y) marks the supplied point; UO.Track(0, x, y) ignores coordinates. No two-argument form is registered.
+- `flagRaw` — 0 removes the local marker; any other integer shows it. UO.Track() and UO.Track(1) mark the current character X/Y. UO.Track(1, x, y) marks the supplied point; UO.Track(0, x, y) ignores coordinates. No two-argument form is registered.
+- `x` — Tile coordinates on the current map, not window pixels. No Z or map argument. Choose a valid point on your map; the command does not validate passability, plan a path or follow a moving target.
+- `y` — Tile coordinates on the current map, not window pixels. No Z or map argument. Choose a valid point on your map; the command does not validate passability, plan a path or follow a moving target.
 
 ## Returns
 
@@ -135,3 +135,9 @@ END SUB
 **Parameter and execution notes:**
 
 - The complete MarkIfDistant helper marks X/Y only if farther than two tiles, otherwise removes it. It neither moves nor waits for arrival.
+
+---
+
+[ru](API-UO-Track) · [en](API-UO-Track-en) · [uk](API-UO-Track-uk) · [de](API-UO-Track-de) · [fr](API-UO-Track-fr) · [it](API-UO-Track-it) · [es](API-UO-Track-es) · [zh-tw](API-UO-Track-zh-tw) · [ja](API-UO-Track-ja) · [ko](API-UO-Track-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

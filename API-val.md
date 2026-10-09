@@ -1,10 +1,9 @@
 # val
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Разбирает всю строку как целое либо дробное число.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 val(str:String) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,42 @@ Integer, если удалось разобрать Int32; иначе Decimal, �
 - Выполняется локально и не обращается к игровому серверу. Исходная строка не изменяется: результат нужно сохранить или передать дальше.
 - Позиции и длины строк считаются в единицах UTF-16. Символ за пределами BMP, например emoji, занимает две единицы. Это не количество байтов UTF-8.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. Val
+
+Разбирает всю строку как целое либо дробное число.
+
+Зарегистрированные формы:
+```text
+val(str:String) -> Any
+```
+
+Выполняется локально и не обращается к игровому серверу. Исходная строка не изменяется: результат нужно сохранить или передать дальше.
+
+Проверенный фрагмент C#:
+```csharp
+public static InjectionValue Val(string str)
+        {
+            if (int.TryParse(str, NumberStyles.Integer, CultureInfo.InvariantCulture, out var integer))
+                return new InjectionValue(integer);
+            else if (double.TryParse(str, NumberStyles.Float, CultureInfo.InvariantCulture, out var dec))
+                return new InjectionValue(dec);
+
+            return InjectionValue.Zero;
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; функция `Val`.
+
+Integer, если удалось разобрать Int32; иначе Decimal, если удалось разобрать double; иначе Integer 0. Неверный ввод неотличим по одному результату от числа 0. Внутри Decimal используется double, не финансовый тип decimal.
+
+
 ## Примеры
 
-### Пример 1. Целое количество
+### Целое количество
 
 ```vb
 # Целое количество
@@ -57,7 +87,7 @@ END SUB
 - Строка целиком помещается в Int32.
 - Ожидаемый результат: 350 (Integer). В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 2. Дробь с экспонентой
+### Дробь с экспонентой
 
 ```vb
 # Дробь с экспонентой
@@ -83,7 +113,7 @@ END SUB
 - Экспонента разрешена для дробного разбора; используется точка.
 - Ожидаемый результат: 125 (Decimal). В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 3. Текст с посторонним суффиксом
+### Текст с посторонним суффиксом
 
 ```vb
 # Текст с посторонним суффиксом
@@ -108,3 +138,9 @@ END SUB
 
 - В отличие от некоторых BASIC реализаций, префикс 50 отдельно не извлекается.
 - Ожидаемый результат: 0 (Integer). В result сохраняется результат выражения; Print только показывает его.
+
+---
+
+[ru](API-val) · [en](API-val-en) · [uk](API-val-uk) · [de](API-val-de) · [fr](API-val-fr) · [it](API-val-it) · [es](API-val-es) · [zh-tw](API-val-zh-tw) · [ja](API-val-ja) · [ko](API-val-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

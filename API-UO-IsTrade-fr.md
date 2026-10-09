@@ -70,11 +70,6 @@ La fonction est entièrement définie et appelée par Main. Vérifier les limite
 # Détecte une fenêtre d’échange sécurisé ouverte.
 #
 # Integer : 1 = TRUE si un échange est ouvert, sinon 0 = FALSE.
-#
-# Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), utilisez IF result =
-# TRUE THEN ou IF result = 1 THEN ; sinon IF result = FALSE THEN ou IF result = 0 THEN.
-# TRUE/FALSE sans guillemets. Appelez une seule fois et conservez le résultat : un nouvel appel
-# peut répéter l’action ou lire un état modifié.
 
 SUB Main()
     # Un seul appel, conservé dans value/result. 0 désigne le premier indice, 1 le premier numéro
@@ -97,11 +92,6 @@ END SUB
 # Détecte une fenêtre d’échange sécurisé ouverte.
 #
 # Integer : 1 = TRUE si un échange est ouvert, sinon 0 = FALSE.
-#
-# Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), utilisez IF result =
-# TRUE THEN ou IF result = 1 THEN ; sinon IF result = FALSE THEN ou IF result = 0 THEN.
-# TRUE/FALSE sans guillemets. Appelez une seule fois et conservez le résultat : un nouvel appel
-# peut répéter l’action ou lire un état modifié.
 
 SUB Main()
     # before/after sont deux instantanés espacés de 500 millisecondes. Ce délai n’attend aucun
@@ -126,11 +116,6 @@ END SUB
 # Détecte une fenêtre d’échange sécurisé ouverte.
 #
 # Integer : 1 = TRUE si un échange est ouvert, sinon 0 = FALSE.
-#
-# Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), utilisez IF result =
-# TRUE THEN ou IF result = 1 THEN ; sinon IF result = FALSE THEN ou IF result = 0 THEN.
-# TRUE/FALSE sans guillemets. Appelez une seule fois et conservez le résultat : un nouvel appel
-# peut répéter l’action ou lire un état modifié.
 
 SUB Main()
     # La fonction est entièrement définie et appelée par Main. Vérifier les limites/ID réduit les
@@ -152,6 +137,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-IsTrade-en) · [ru](API-UO-IsTrade) · [uk](API-UO-IsTrade-uk) · [fr](API-UO-IsTrade-fr) · [de](API-UO-IsTrade-de) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
+[ru](API-UO-IsTrade) · [en](API-UO-IsTrade-en) · [uk](API-UO-IsTrade-uk) · [de](API-UO-IsTrade-de) · [fr](API-UO-IsTrade-fr) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

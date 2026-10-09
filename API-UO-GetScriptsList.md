@@ -80,6 +80,7 @@ SUB Main()
     # Array из Integer: индексы 0..N-1 либо пустой массив. Элементы — числа, а не имена и не
     # текстовые записи.
 
+    # Запускайте Sub Main. Число 0, где оно передано, обозначает индекс; пустые скобки означают отсутствие аргументов. Текст Print — только сообщение примера.
     Dim indices=UO.GetScriptsList()
     For Each index In indices
         UO.Print(CStr(index) & ": " & UO.GetScriptName(index))
@@ -111,6 +112,7 @@ SUB Main()
     # Array из Integer: индексы 0..N-1 либо пустой массив. Элементы — числа, а не имена и не
     # текстовые записи.
 
+    # Это отдельный пример совместного использования команд. Индексация массива начинается с нуля; перед обращением проверяйте длину. Wait(250), где он используется, ждёт 250 миллисекунд.
     Dim indices=UO.GetScriptsList()
     If GetArrayLength(indices)>0 Then
         Dim firstIndex=indices[0]
@@ -143,6 +145,7 @@ SUB Main()
     # Array из Integer: индексы 0..N-1 либо пустой массив. Элементы — числа, а не имена и не
     # текстовые записи.
 
+    # Под Main приведена функция целиком. Её параметры и результат объясняются отдельно от API-команды, которую она вызывает.
     Dim index=FindNamedScript("Mining")
     If index>=0 Then
         UO.Print(CStr(index))
@@ -170,6 +173,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptsList-en) · [ru](API-UO-GetScriptsList) · [uk](API-UO-GetScriptsList-uk) · [fr](API-UO-GetScriptsList-fr) · [de](API-UO-GetScriptsList-de) · [it](API-UO-GetScriptsList-it) · [es](API-UO-GetScriptsList-es) · [zh-tw](API-UO-GetScriptsList-zh-tw) · [ja](API-UO-GetScriptsList-ja) · [ko](API-UO-GetScriptsList-ko)
+[ru](API-UO-GetScriptsList) · [en](API-UO-GetScriptsList-en) · [uk](API-UO-GetScriptsList-uk) · [de](API-UO-GetScriptsList-de) · [fr](API-UO-GetScriptsList-fr) · [it](API-UO-GetScriptsList-it) · [es](API-UO-GetScriptsList-es) · [zh-tw](API-UO-GetScriptsList-zh-tw) · [ja](API-UO-GetScriptsList-ja) · [ko](API-UO-GetScriptsList-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

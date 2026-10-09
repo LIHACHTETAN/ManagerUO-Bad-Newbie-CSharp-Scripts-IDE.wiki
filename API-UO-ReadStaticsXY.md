@@ -1,89 +1,140 @@
 # UO.ReadStaticsXY
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает плоские static-записи текущей карты в клетке.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ReadStaticsXY(X:Any, Y:Any, WorldNum:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `X` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `Y` | World/tile Y coordinate. |
-| `WorldNum` | Map/facet identifier. Tile/static APIs are limited to the currently loaded ClassicUO map unless stated otherwise. |
+- `X` — Integer мировые координаты клетки.
+- `Y` — Integer мировые координаты клетки.
+- `WorldNum` — Integer номер текущей карты. Другая карта не подгружается и даёт пустой массив.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Array Integer, тройки [graphic, Z, hue, graphic, Z, hue, ...]. Отсутствие карты/несовпадение WorldNum — пустой массив.
+
+## Поведение
+
+- Bridge.GetStaticTiles включает Static, Multi и Item из TNext-цепочки клетки; Land исключён. Это не Pascal-запись и не массив вложенных трёхэлементных записей.
+- Количество записей = GetArrayLength(result)/3. Читаются только загруженные данные; нет запросов неизвестной геометрии серверу.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает плоские static-записи текущей карты в клетке.
+
+Bridge.GetStaticTiles включает Static, Multi и Item из TNext-цепочки клетки; Land исключён. Это не Pascal-запись и не массив вложенных трёхэлементных записей.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetStaticTiles
+
+Bridge.GetStaticTiles включает Static, Multi и Item из TNext-цепочки клетки; Land исключён. Это не Pascal-запись и не массив вложенных трёхэлементных записей.
+
+Array Integer, тройки [graphic, Z, hue, graphic, Z, hue, ...]. Отсутствие карты/несовпадение WorldNum — пустой массив.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetStaticTiles`.
+
+Количество записей = GetArrayLength(result)/3. Читаются только загруженные данные; нет запросов неизвестной геометрии серверу.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.ReadStaticsXY(UO.GetX(self), UO.GetY(self), 0)
-END SUB
+# Прямой вызов
+#
+# Читает плоские static-записи текущей карты в клетке.
+#
+# Array Integer, тройки [graphic, Z, hue, graphic, Z, hue, ...]. Отсутствие карты/несовпадение
+# WorldNum — пустой массив.
+
+Sub Main()
+    # Читает плоские static-записи текущей карты в клетке.
+
+    # Читает плоские static-записи текущей карты в клетке.
+    Dim records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum())
+    UO.Print(UO.GetArrayLength(records) / 3)
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает плоские static-записи текущей карты в клетке.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), 3)
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает плоские static-записи текущей карты в клетке.
+#
+# Array Integer, тройки [graphic, Z, hue, graphic, Z, hue, ...]. Отсутствие карты/несовпадение
+# WorldNum — пустой массив.
+
+Sub Main()
+    # Bridge.GetStaticTiles включает Static, Multi и Item из TNext-цепочки клетки; Land исключён.
+    # Это не Pascal-запись и не массив вложенных трёхэлементных записей.
+
+    # Bridge.GetStaticTiles включает Static, Multi и Item из TNext-цепочки клетки; Land исключён. Это не Pascal-запись и не массив вложенных трёхэлементных записей.
+    Dim records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum())
+    If UO.GetArrayLength(records) >= 3 Then
+        UO.Print(records[0])
+        UO.Print(records[1])
+        UO.Print(records[2])
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge.GetStaticTiles включает Static, Multi и Item из TNext-цепочки клетки; Land исключён. Это не Pascal-запись и не массив вложенных трёхэлементных записей.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = UO.GetX() # X
-    VAR arg2 = UO.GetY() # Y
-    VAR arg3 = 3 # WorldNum
-    VAR result = UO.ReadStaticsXY(arg1, arg2, arg3)
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает плоские static-записи текущей карты в клетке.
+#
+# Array Integer, тройки [graphic, Z, hue, graphic, Z, hue, ...]. Отсутствие карты/несовпадение
+# WorldNum — пустой массив.
+
+Sub Main()
+    # Количество записей = GetArrayLength(result)/3. Читаются только загруженные данные; нет
+    # запросов неизвестной геометрии серверу.
+
+    # Количество записей = GetArrayLength(result)/3. Читаются только загруженные данные; нет запросов неизвестной геометрии серверу.
+    Dim map = UO.WorldNum()
+    Dim records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), map)
+    Dim i = 0
+    While i + 2 < UO.GetArrayLength(records)
+        UO.Print(STR(records[i]) & " " & STR(records[i + 1]) & " " & STR(records[i + 2]))
+        i = i + 3
+    Wend
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = UO.GetX() # X
-    VAR arg2 = UO.GetY() # Y
-    VAR arg3 = 3 # WorldNum
-    VAR result = UO.ReadStaticsXY(arg1, arg2, arg3)
-    UO.Print(CStr(result))
-END SUB
+- Количество записей = GetArrayLength(result)/3. Читаются только загруженные данные; нет запросов неизвестной геометрии серверу.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ReadStaticsXY) · [en](API-UO-ReadStaticsXY-en) · [uk](API-UO-ReadStaticsXY-uk) · [de](API-UO-ReadStaticsXY-de) · [fr](API-UO-ReadStaticsXY-fr) · [it](API-UO-ReadStaticsXY-it) · [es](API-UO-ReadStaticsXY-es) · [zh-tw](API-UO-ReadStaticsXY-zh-tw) · [ja](API-UO-ReadStaticsXY-ja) · [ko](API-UO-ReadStaticsXY-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value => new InjectionValue(value)).ToArray());
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

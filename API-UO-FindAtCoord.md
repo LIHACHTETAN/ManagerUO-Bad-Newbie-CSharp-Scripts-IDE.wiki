@@ -78,6 +78,7 @@ SUB Main()
     # 1445 и 1690 — пример мировых X/Y: замените их своей клеткой. id сохраняет один serial; HEX
     # выводит его в шестнадцатеричном виде. <> 0 проверяет наличие результата, не количество.
 
+    # 1445 и 1690 — пример мировых X/Y: замените их своей клеткой. id сохраняет один serial; HEX выводит его в шестнадцатеричном виде. <> 0 проверяет наличие результата, не количество.
     VAR id = UO.FindAtCoord(1445, 1690)
     IF id <> 0 THEN
         UO.Print(HEX(id))
@@ -108,6 +109,7 @@ SUB Main()
     # объект, включая целую стопку. GetType(id) читает graphic/body. Предметы не выбираются и не
     # используются.
 
+    # x/y читаются у персонажа; ids сохраняет список текущего поиска. Каждый id обозначает один объект, включая целую стопку. GetType(id) читает graphic/body. Предметы не выбираются и не используются.
     VAR x = UO.GetX('self')
     VAR y = UO.GetY('self')
     UO.FindAtCoord(x, y)
@@ -139,6 +141,7 @@ SUB Main()
     # объекты с нужной графикой. graphic=0x0EED — золото. Возвращается число объектов/стопок, не
     # сумма единиц и не true/false; одна стопка даёт один. Функция полностью определена после Main.
 
+    # CountGraphicAt(x, y, graphic) один раз ищет клетку, перебирает сохранённые ID и считает объекты с нужной графикой. graphic=0x0EED — золото. Возвращается число объектов/стопок, не сумма единиц и не true/false; одна стопка даёт один. Функция полностью определена после Main.
     VAR count = CountGraphicAt(1445, 1690, 0x0EED)
     UO.Print('Objects/stacks: ' + CStr(count))
 END SUB
@@ -162,6 +165,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindAtCoord-en) · [ru](API-UO-FindAtCoord) · [uk](API-UO-FindAtCoord-uk) · [fr](API-UO-FindAtCoord-fr) · [de](API-UO-FindAtCoord-de) · [it](API-UO-FindAtCoord-it) · [es](API-UO-FindAtCoord-es) · [zh-tw](API-UO-FindAtCoord-zh-tw) · [ja](API-UO-FindAtCoord-ja) · [ko](API-UO-FindAtCoord-ko)
+[ru](API-UO-FindAtCoord) · [en](API-UO-FindAtCoord-en) · [uk](API-UO-FindAtCoord-uk) · [de](API-UO-FindAtCoord-de) · [fr](API-UO-FindAtCoord-fr) · [it](API-UO-FindAtCoord-it) · [es](API-UO-FindAtCoord-es) · [zh-tw](API-UO-FindAtCoord-zh-tw) · [ja](API-UO-FindAtCoord-ja) · [ko](API-UO-FindAtCoord-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

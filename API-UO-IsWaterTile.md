@@ -1,84 +1,143 @@
 # UO.IsWaterTile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Проверяет признаки клетки по локальным данным карты.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.IsWaterTile(x:Any, y:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `x` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
-| `y` | Координата; для команд движения/тайлов — игровая карта, для mouse/window — пиксели экрана. |
+- `x` — Integer X клетки текущей карты; мировая координата, не экранный пиксель.
+- `y` — Integer Y клетки текущей карты; мировая координата, не экранный пиксель.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer Boolean: 1 — найден объект, соответствующий условию; 0 — такого объекта нет или клетка/карта недоступна.
+
+## Поведение
+
+- AnyTileAt обходит TNext-цепочку загруженной клетки. Условие IsWaterTile: Land с TileData.IsWet либо объект с допустимым static graphic и флагом IsWet.
+- Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса, проходимость, дальность или разрешение сервера на добычу.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. IsWaterTile
+
+Проверяет признаки клетки по локальным данным карты.
+
+AnyTileAt обходит TNext-цепочку загруженной клетки. Условие IsWaterTile: Land с TileData.IsWet либо объект с допустимым static graphic и флагом IsWet.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `IsWaterTile`.
+
+#### 2. IsWaterTile
+
+AnyTileAt обходит TNext-цепочку загруженной клетки. Условие IsWaterTile: Land с TileData.IsWet либо объект с допустимым static graphic и флагом IsWet.
+
+Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса, проходимость, дальность или разрешение сервера на добычу.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `IsWaterTile`.
+
+#### 3. AnyTileAt
+
+Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса, проходимость, дальность или разрешение сервера на добычу.
+
+Integer Boolean: 1 — найден объект, соответствующий условию; 0 — такого объекта нет или клетка/карта недоступна.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `AnyTileAt`.
+
+Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса, проходимость, дальность или разрешение сервера на добычу.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.IsWaterTile(0, 0)
-END SUB
+# Прямой вызов
+#
+# Проверяет признаки клетки по локальным данным карты.
+#
+# Integer Boolean: 1 — найден объект, соответствующий условию; 0 — такого объекта нет или
+# клетка/карта недоступна.
+
+Sub Main()
+    # Проверяет признаки клетки по локальным данным карты.
+
+    # Проверяет признаки клетки по локальным данным карты.
+    UO.Print(UO.IsWaterTile(UO.GetX(), UO.GetY()))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Проверяет признаки клетки по локальным данным карты.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.IsWaterTile(UO.GetX(), UO.GetY())
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Проверяет признаки клетки по локальным данным карты.
+#
+# Integer Boolean: 1 — найден объект, соответствующий условию; 0 — такого объекта нет или
+# клетка/карта недоступна.
+
+Sub Main()
+    # AnyTileAt обходит TNext-цепочку загруженной клетки. Условие IsWaterTile: Land с TileData.IsWet
+    # либо объект с допустимым static graphic и флагом IsWet.
+
+    # AnyTileAt обходит TNext-цепочку загруженной клетки. Условие IsWaterTile: Land с TileData.IsWet либо объект с допустимым static graphic и флагом IsWet.
+    Dim x = UO.GetX() + 1
+    Dim y = UO.GetY()
+    If UO.IsWaterTile(x, y) Then
+        UO.Print("Local tile predicate matched")
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- AnyTileAt обходит TNext-цепочку загруженной клетки. Условие IsWaterTile: Land с TileData.IsWet либо объект с допустимым static graphic и флагом IsWet.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = UO.GetX() # x
-    VAR arg2 = UO.GetY() # y
-    VAR result = UO.IsWaterTile(arg1, arg2)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Проверяет признаки клетки по локальным данным карты.
+#
+# Integer Boolean: 1 — найден объект, соответствующий условию; 0 — такого объекта нет или
+# клетка/карта недоступна.
+
+Sub Main()
+    # Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса,
+    # проходимость, дальность или разрешение сервера на добычу.
+
+    # Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса, проходимость, дальность или разрешение сервера на добычу.
+    Dim x = UO.GetX()
+    Dim y = UO.GetY()
+    Dim before = UO.IsWaterTile(x, y)
+    UO.Wait(500)
+    UO.Print(before = UO.IsWaterTile(x, y))
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-FUNCTION ReadResult()
-    VAR arg1 = UO.GetX() # x
-    VAR arg2 = UO.GetY() # y
-    VAR result = UO.IsWaterTile(arg1, arg2)
-    RETURN result
-END FUNCTION
+- Проверка описывает локальные tiledata/фильтры. Она не обещает наличие добываемого ресурса, проходимость, дальность или разрешение сервера на добычу.
 
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-IsWaterTile) · [en](API-UO-IsWaterTile-en) · [uk](API-UO-IsWaterTile-uk) · [de](API-UO-IsWaterTile-de) · [fr](API-UO-IsWaterTile-fr) · [it](API-UO-IsWaterTile-it) · [es](API-UO-IsWaterTile-es) · [zh-tw](API-UO-IsWaterTile-zh-tw) · [ja](API-UO-IsWaterTile-ja) · [ko](API-UO-IsWaterTile-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.IsWaterTile`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

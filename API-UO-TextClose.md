@@ -1,77 +1,127 @@
 # UO.TextClose
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Закрывает текстовое окно, открытое использованием Injection или командой TextOpen.
+Закрывает локальное текстовое окно, сохраняя буфер.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.TextClose() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Задаёт _textWindowOpen=false и Dispose существующего YokoTextWindowGump. Список _textWindow не очищается; TextOpen снова покажет его строки.
+- Действие относится к локальному интерфейсу/буферу; сетевого сообщения и серверного подтверждения нет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. TextClose
+
+Закрывает локальное текстовое окно, сохраняя буфер.
+
+Задаёт _textWindowOpen=false и Dispose существующего YokoTextWindowGump. Список _textWindow не очищается; TextOpen снова покажет его строки.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `TextClose`.
+
+#### 2. TextClose
+
+Задаёт _textWindowOpen=false и Dispose существующего YokoTextWindowGump. Список _textWindow не очищается; TextOpen снова покажет его строки.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TextClose`.
+
+Действие относится к локальному интерфейсу/буферу; сетевого сообщения и серверного подтверждения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Закрывает локальное текстовое окно, сохраняя буфер.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Закрывает локальное текстовое окно, сохраняя буфер.
+
+    # Закрывает локальное текстовое окно, сохраняя буфер.
     UO.TextClose()
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Закрывает локальное текстовое окно, сохраняя буфер.
+
+### Явный вариант
 
 ```vb
-SUB Main()
+# Явный вариант
+#
+# Закрывает локальное текстовое окно, сохраняя буфер.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Задаёт _textWindowOpen=false и Dispose существующего YokoTextWindowGump. Список _textWindow не
+    # очищается; TextOpen снова покажет его строки.
+
+    # Задаёт _textWindowOpen=false и Dispose существующего YokoTextWindowGump. Список _textWindow не очищается; TextOpen снова покажет его строки.
+    UO.TextPrint("Retained line")
     UO.TextClose()
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Задаёт _textWindowOpen=false и Dispose существующего YokoTextWindowGump. Список _textWindow не очищается; TextOpen снова покажет его строки.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.TextClose()
-    END IF
-END SUB
-```
+# Полная вспомогательная функция
+#
+# Закрывает локальное текстовое окно, сохраняя буфер.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 4
+Sub Main()
+    # Действие относится к локальному интерфейсу/буферу; сетевого сообщения и серверного
+    # подтверждения нет.
 
-```vb
-SUB RunAction()
+    # Действие относится к локальному интерфейсу/буферу; сетевого сообщения и серверного подтверждения нет.
+    UO.TextPrint("Retained line")
     UO.TextClose()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
+    UO.Wait(250)
+    UO.TextOpen()
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.TextClose`
+- Действие относится к локальному интерфейсу/буферу; сетевого сообщения и серверного подтверждения нет.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-TextClose) · [en](API-UO-TextClose-en) · [uk](API-UO-TextClose-uk) · [de](API-UO-TextClose-de) · [fr](API-UO-TextClose-fr) · [it](API-UO-TextClose-it) · [es](API-UO-TextClose-es) · [zh-tw](API-UO-TextClose-zh-tw) · [ja](API-UO-TextClose-ja) · [ko](API-UO-TextClose-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

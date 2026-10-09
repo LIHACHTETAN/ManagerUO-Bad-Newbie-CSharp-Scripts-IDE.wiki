@@ -1,10 +1,9 @@
 # UO.PetsCurrent
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Помогает заранее решить, хватит ли персонажу места для следующего приручённого или призванного существа. Followers показывает занятые слоты управления, FollowersMax — их общий предел. Это не число животных рядом и не команда движения Follow.
 
@@ -15,8 +14,6 @@
 ```text
 UO.PetsCurrent() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -78,7 +75,7 @@ Integer — занятые слоты управления питомцами, 0
 
 ## Примеры
 
-### Пример 1. Посчитать доступные слоты перед выходом
+### Посчитать доступные слоты перед выходом
 
 ```vb
 # Посчитать доступные слоты перед выходом
@@ -115,7 +112,7 @@ END SUB
 
 - current — занято, maximum — предел, freeSlots — разница. При неизвестном/нулевом пределе или противоречивых данных пример прекращается, не утверждая, что место свободно. Команда только читает последний статус, не запрашивает новое обновление.
 
-### Пример 2. Проверить вместимость перед Animal Taming
+### Проверить вместимость перед Animal Taming
 
 ```vb
 # Проверить вместимость перед Animal Taming
@@ -159,7 +156,7 @@ END SUB
 
 - Сначала выберите нужное животное, чтобы его ID был в lasttarget. requiredSlots=2 — настройка примера, замените её реальной стоимостью этого существа на вашем сервере. При нехватке места не ставится target и не вызывается навык. Иначе очередь цели готовится ДО единственного аргумента UseSkill("Animal Taming"). Начало попытки не гарантирует успеха: важны навык, дальность, приручаемость и ответ сервера.
 
-### Пример 3. Переиспользовать проверку для существ разной стоимости
+### Переиспользовать проверку для существ разной стоимости
 
 ```vb
 # Переиспользовать проверку для существ разной стоимости
@@ -205,4 +202,8 @@ END SUB
 
 - CanAddFollower — полностью объявленный пользовательский помощник, не новая UO-команда. Он возвращает 1/True при достаточном кэшированном лимите, иначе 0/False. Параметр extraSlots — стоимость ДОБАВЛЯЕМОГО существа, не его type/ID. 2 — пример; функция не приручает и не призывает. Проверку следует повторить непосредственно перед действием.
 
-[Русский](API-UO-PetsCurrent) · [English](API-UO-PetsCurrent-en) · [Українська](API-UO-PetsCurrent-uk) · [Deutsch](API-UO-PetsCurrent-de) · [Français](API-UO-PetsCurrent-fr) · [Italiano](API-UO-PetsCurrent-it) · [Español](API-UO-PetsCurrent-es) · [繁體中文](API-UO-PetsCurrent-zh-tw) · [日本語](API-UO-PetsCurrent-ja) · [한국어](API-UO-PetsCurrent-ko)
+---
+
+[ru](API-UO-PetsCurrent) · [en](API-UO-PetsCurrent-en) · [uk](API-UO-PetsCurrent-uk) · [de](API-UO-PetsCurrent-de) · [fr](API-UO-PetsCurrent-fr) · [it](API-UO-PetsCurrent-it) · [es](API-UO-PetsCurrent-es) · [zh-tw](API-UO-PetsCurrent-zh-tw) · [ja](API-UO-PetsCurrent-ja) · [ko](API-UO-PetsCurrent-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

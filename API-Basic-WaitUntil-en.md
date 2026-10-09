@@ -116,6 +116,6 @@ Runtime/InjectionRuntime.cs: executionCheckpoint / retrieveCancellationToken
 
 ---
 
-[en](API-Basic-WaitUntil-en) · [ru](API-Basic-WaitUntil) · [uk](API-Basic-WaitUntil-uk) · [fr](API-Basic-WaitUntil-fr) · [de](API-Basic-WaitUntil-de) · [it](API-Basic-WaitUntil-it) · [es](API-Basic-WaitUntil-es) · [zh-tw](API-Basic-WaitUntil-zh-tw) · [ja](API-Basic-WaitUntil-ja) · [ko](API-Basic-WaitUntil-ko)
+[ru](API-Basic-WaitUntil) · [en](API-Basic-WaitUntil-en) · [uk](API-Basic-WaitUntil-uk) · [de](API-Basic-WaitUntil-de) · [fr](API-Basic-WaitUntil-fr) · [it](API-Basic-WaitUntil-it) · [es](API-Basic-WaitUntil-es) · [zh-tw](API-Basic-WaitUntil-zh-tw) · [ja](API-Basic-WaitUntil-ja) · [ko](API-Basic-WaitUntil-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

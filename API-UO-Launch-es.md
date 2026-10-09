@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec-es) · [UO.Launch](API-UO-Launch-es) · [UO.CallSub](API-UO-CallSub-es) · [UO.FunRunning](API-UO-FunRunning-es) · [UO.SubExists](API-UO-SubExists-es)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: es -->
 
 Pide al sistema operativo abrir un programa o documento local, como un informe de botín o utilidad externa. Para scripts Basic use StartScript.
 
@@ -47,13 +45,13 @@ La carpeta predeterminada procede del script en ejecución. Con hidden=True, una
 
 Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; función `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 Launch no espera a que termine, no captura stdout/stderr ni finaliza el programa al detener el script. hidden no garantiza que todas las ventanas gráficas sean invisibles. Se libera el objeto Process tras la solicitud, pero el programa sigue ejecutándose.
 
 Integer: 1 (True) si Process.Start devuelve un objeto de proceso; en otro caso 0 (False). Se puede comparar con 1/True. No es PID, código de salida ni confirmación de finalización. Las excepciones informan y devuelven 0. Un documento puede abrirse en una aplicación existente sin nuevo proceso, por lo que 0 no demuestra siempre un fallo.
 
-Código del proyecto: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; función `Launch / Process.Start`.
+Código del proyecto: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; función `Launch`.
 
 Son etapas de implementación del cliente, no comandos Basic adicionales. Los procedimientos auxiliares se definen completos.
 
@@ -143,3 +141,9 @@ END SUB
 **Explicación de los parámetros y la ejecución:**
 
 - Windows/cmd.exe crea o sobrescribe log-files.txt junto al script con los nombres *.log. Tercer argumento vacío: carpeta del script; True: consola oculta. True desde Main solo confirma el inicio: el archivo puede no estar listo; no encontrar registros o un error de utilidad no cambia el resultado anterior.
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

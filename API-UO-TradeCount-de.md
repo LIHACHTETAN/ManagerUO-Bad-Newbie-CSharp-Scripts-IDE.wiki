@@ -127,6 +127,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCount-en) · [ru](API-UO-TradeCount) · [uk](API-UO-TradeCount-uk) · [fr](API-UO-TradeCount-fr) · [de](API-UO-TradeCount-de) · [it](API-UO-TradeCount-it) · [es](API-UO-TradeCount-es) · [zh-tw](API-UO-TradeCount-zh-tw) · [ja](API-UO-TradeCount-ja) · [ko](API-UO-TradeCount-ko)
+[ru](API-UO-TradeCount) · [en](API-UO-TradeCount-en) · [uk](API-UO-TradeCount-uk) · [de](API-UO-TradeCount-de) · [fr](API-UO-TradeCount-fr) · [it](API-UO-TradeCount-it) · [es](API-UO-TradeCount-es) · [zh-tw](API-UO-TradeCount-zh-tw) · [ja](API-UO-TradeCount-ja) · [ko](API-UO-TradeCount-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

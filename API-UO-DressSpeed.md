@@ -1,101 +1,133 @@
 # UO.DressSpeed
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читает или задаёт паузу между операциями одевания/раздевания в текущем runtime. Помогает не отправлять серию действий слишком быстро для правил сервера.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.DressSpeed() -> Any
 UO.DressSpeed(value:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `value` — Необязательные миллисекунды. Без аргумента — чтение; с аргументом значение ограничивается 10..10000. Исходное значение runtime может быть 0, если задержка ещё не задавалась; записать 0 через эту команду нельзя.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Без аргумента: Integer, текущие миллисекунды. С аргументом: Unit, возвращаемого значения нет; затем отдельно прочитайте UO.DressSpeed(). Это не Boolean.
+
+## Поведение
+
+- EquipItems/UnequipItems применяют DressSpeed после принятой операции перед следующим элементом; Disarm/Undress — после каждого занятого слоя. Снятие дополнительно соблюдает DropDelay при принятом переносе. Одноимённые настройки других runtime не меняются; ускорение не отменяет ограничения сервера.
+- [UO.EquipItems](API-UO-EquipItems) · [UO.UnequipItems](API-UO-UnequipItems) · [UO.DressSpeed](API-UO-DressSpeed) · [UO.DropDelay](API-UO-DropDelay) · [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
+
+### Внутренние функции: от вызова до результата
+
+EquipItems/UnequipItems применяют DressSpeed после принятой операции перед следующим элементом; Disarm/Undress — после каждого занятого слоя. Снятие дополнительно соблюдает DropDelay при принятом переносе. Одноимённые настройки других runtime не меняются; ускорение не отменяет ограничения сервера.
+
+#### 1. SetDressSpeed
+
+Необязательные миллисекунды. Без аргумента — чтение; с аргументом значение ограничивается 10..10000. Исходное значение runtime может быть 0, если задержка ещё не задавалась; записать 0 через эту команду нельзя.
+
+C# void: возвращаемого значения нет.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SetDressSpeed`.
+
+
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### DressSpeed — 1
 
 ```vb
+# DressSpeed — 1
+#
+# Читает или задаёт паузу между операциями одевания/раздевания в текущем runtime. Помогает не
+# отправлять серию действий слишком быстро для правил сервера.
+#
+# Без аргумента: Integer, текущие миллисекунды. С аргументом: Unit, возвращаемого значения нет;
+# затем отдельно прочитайте UO.DressSpeed(). Это не Boolean.
+
 SUB Main()
-    VAR result = UO.DressSpeed()
+    # Прочитать текущую паузу и выбрать минимум для следующего набора; 0 означает ещё не заданную
+    # задержку.
+
+    # Прочитать текущую паузу и выбрать минимум для следующего набора; 0 означает ещё не заданную задержку.
+    VAR delay = UO.DressSpeed()
+    IF delay < 350 THEN
+        UO.DressSpeed(350)
+    END IF
+    RETURN UO.DressSpeed()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Прочитать текущую паузу и выбрать минимум для следующего набора; 0 означает ещё не заданную задержку.
+
+### DressSpeed — 2
 
 ```vb
+# DressSpeed — 2
+#
+# Читает или задаёт паузу между операциями одевания/раздевания в текущем runtime. Помогает не
+# отправлять серию действий слишком быстро для правил сервера.
+#
+# Без аргумента: Integer, текущие миллисекунды. С аргументом: Unit, возвращаемого значения нет;
+# затем отдельно прочитайте UO.DressSpeed(). Это не Boolean.
+
 SUB Main()
-    UO.DressSpeed(0)
+    # Задать 350 мс и отдельно проверить сохранённое значение. Присваивать результат setter
+    # переменной нельзя: setter возвращает Unit.
+
+    # Задать 350 мс и отдельно проверить сохранённое значение. Присваивать результат setter переменной нельзя: setter возвращает Unit.
+    UO.DressSpeed(350)
+    RETURN UO.DressSpeed()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Задать 350 мс и отдельно проверить сохранённое значение. Присваивать результат setter переменной нельзя: setter возвращает Unit.
+
+### DressSpeed — 3
 
 ```vb
-SUB Main()
-    VAR result = UO.DressSpeed()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 1 # value
-    VAR result = UO.DressSpeed(arg1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.DressSpeed()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB ReadResult()
-    VAR result = UO.DressSpeed()
-    UO.Print(CStr(result))
-END SUB
+# DressSpeed — 3
+#
+# Читает или задаёт паузу между операциями одевания/раздевания в текущем runtime. Помогает не
+# отправлять серию действий слишком быстро для правил сервера.
+#
+# Без аргумента: Integer, текущие миллисекунды. С аргументом: Unit, возвращаемого значения нет;
+# затем отдельно прочитайте UO.DressSpeed(). Это не Boolean.
 
 SUB Main()
-    ReadResult()
+    # ConfigureDressDelay принимает настройку скрипта. 15000 ограничивается до 10000 мс; помощник
+    # возвращает реально сохранённые миллисекунды.
+
+    # ConfigureDressDelay принимает настройку скрипта. 15000 ограничивается до 10000 мс; помощник возвращает реально сохранённые миллисекунды.
+    RETURN ConfigureDressDelay(15000)
 END SUB
+
+FUNCTION ConfigureDressDelay(requested)
+    UO.DressSpeed(requested)
+    RETURN UO.DressSpeed()
+END FUNCTION
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- ConfigureDressDelay принимает настройку скрипта. 15000 ограничивается до 10000 мс; помощник возвращает реально сохранённые миллисекунды.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-if (arguments.Length > 0) { SetDressSpeed(Arg(0)); return InjectionValue.Unit; }
-                    return new InjectionValue(state.DressSpeed);
-```
+[ru](API-UO-DressSpeed) · [en](API-UO-DressSpeed-en) · [uk](API-UO-DressSpeed-uk) · [de](API-UO-DressSpeed-de) · [fr](API-UO-DressSpeed-fr) · [it](API-UO-DressSpeed-it) · [es](API-UO-DressSpeed-es) · [zh-tw](API-UO-DressSpeed-zh-tw) · [ja](API-UO-DressSpeed-ja) · [ko](API-UO-DressSpeed-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

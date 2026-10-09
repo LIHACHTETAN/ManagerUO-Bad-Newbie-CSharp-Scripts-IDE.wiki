@@ -1,86 +1,128 @@
 # UO.PartyCanLootMe
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Party](UO-Topic-party)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Меняет разрешение участникам группы снимать вещи с трупа.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.PartyCanLootMe(Value:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `Value` — 0 выключает; любое ненулевое целое включает.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`Value` — TRUE/FALSE or 1/0.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- PartyCanLoot локально задаёт Party.CanLoot и вызывает RequestPartyLootState(enabled). Ненулевой Value включает, 0 выключает. Сервер всё равно проверяет правила.
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Меняет разрешение участникам группы снимать вещи с трупа.
+
+PartyCanLoot локально задаёт Party.CanLoot и вызывает RequestPartyLootState(enabled). Ненулевой Value включает, 0 выключает. Сервер всё равно проверяет правила.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. PartyCanLoot
+
+PartyCanLoot локально задаёт Party.CanLoot и вызывает RequestPartyLootState(enabled). Ненулевой Value включает, 0 выключает. Сервер всё равно проверяет правила.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `PartyCanLoot`.
+
+Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.PartyCanLootMe(TRUE)
-END SUB
-```
+# Прямой вызов
+#
+# Меняет разрешение участникам группы снимать вещи с трупа.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 2
+Sub Main()
+    # Меняет разрешение участникам группы снимать вещи с трупа.
 
-```vb
-SUB Main()
+    # Меняет разрешение участникам группы снимать вещи с трупа.
     UO.PartyCanLootMe(1)
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Меняет разрешение участникам группы снимать вещи с трупа.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # Value
-    UO.PartyCanLootMe(arg1)
-END SUB
+# Явный вариант
+#
+# Меняет разрешение участникам группы снимать вещи с трупа.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # PartyCanLoot локально задаёт Party.CanLoot и вызывает RequestPartyLootState(enabled).
+    # Ненулевой Value включает, 0 выключает. Сервер всё равно проверяет правила.
+
+    # PartyCanLoot локально задаёт Party.CanLoot и вызывает RequestPartyLootState(enabled). Ненулевой Value включает, 0 выключает. Сервер всё равно проверяет правила.
+    UO.PartyCanLootMe(0)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- PartyCanLoot локально задаёт Party.CanLoot и вызывает RequestPartyLootState(enabled). Ненулевой Value включает, 0 выключает. Сервер всё равно проверяет правила.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Value
-    UO.PartyCanLootMe(arg1)
-END SUB
+# Полная вспомогательная функция
+#
+# Меняет разрешение участникам группы снимать вещи с трупа.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-SUB Main()
-    ReadResult()
-END SUB
+Sub Main()
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
+    # подтверждения нет.
+
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+    ApplyMode(1)
+End Sub
+
+Sub ApplyMode(mode)
+    # mode передаётся отдельным аргументом
+    UO.PartyCanLootMe(mode)
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.PartyCanLoot(Arg(0) != 0); return InjectionValue.Unit;
-```
+[ru](API-UO-PartyCanLootMe) · [en](API-UO-PartyCanLootMe-en) · [uk](API-UO-PartyCanLootMe-uk) · [de](API-UO-PartyCanLootMe-de) · [fr](API-UO-PartyCanLootMe-fr) · [it](API-UO-PartyCanLootMe-it) · [es](API-UO-PartyCanLootMe-es) · [zh-tw](API-UO-PartyCanLootMe-zh-tw) · [ja](API-UO-PartyCanLootMe-ja) · [ko](API-UO-PartyCanLootMe-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

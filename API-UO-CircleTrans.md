@@ -1,101 +1,157 @@
 # UO.CircleTrans
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Изменяет состояние галочки в опциях клиента Transparency Circle.
+Читает или меняет настройку круга прозрачности активного профиля.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.CircleTrans() -> Integer
 UO.CircleTrans(enabled:Integer) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `enabled` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `enabled` — Integer: 0 выключает, любое ненулевое значение включает. Без аргумента настройка только читается.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Без аргумента Integer 1/0; форма с аргументом возвращает Unit.
 
-`enabled` — TRUE/FALSE or 1/0.
+## Поведение
+
+- Чтение при отсутствии профиля даёт 0. Запись при отсутствии профиля печатает ошибку; при наличии профиля меняет UseCircleOfTransparency и сохраняет профиль. Это визуальная настройка клиента.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. CircleTrans
+
+Читает или меняет настройку круга прозрачности активного профиля. В этой стадии вызываются `CircleTrans`. Чтение при отсутствии профиля даёт 0. Запись при отсутствии профиля печатает ошибку; при наличии профиля меняет UseCircleOfTransparency и сохраняет профиль. Это визуальная настройка клиента.
+
+```csharp
+public int CircleTrans() => bridge.CircleTrans();
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CircleTrans`.
+
+#### 2. CircleTrans
+
+Метод `CircleTrans` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `CircleTrans`.
+
+```csharp
+public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `CircleTrans`.
+
+#### 3. CircleTrans
+
+Метод `CircleTrans` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int CircleTrans() => Invoke(() => ProfileManager.CurrentProfile?.UseCircleOfTransparency == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CircleTrans`.
+
+#### 4. CircleTrans
+
+Метод `CircleTrans` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void CircleTrans(int enabled) => Invoke(() =>
+        {
+            if (ProfileManager.CurrentProfile == null)
+            {
+                Error("UO.CircleTrans: no active profile");
+                return;
+            }
+            ProfileManager.CurrentProfile.UseCircleOfTransparency = enabled != 0;
+            ProfileManager.SaveCurrentProfile();
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CircleTrans`.
+
+Итог внешней команды: Без аргумента Integer 1/0; форма с аргументом возвращает Unit.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прочитать настройку
 
 ```vb
+# Прочитать настройку
+#
+# Читает или меняет настройку круга прозрачности активного профиля.
+#
+# Без аргумента Integer 1/0; форма с аргументом возвращает Unit.
+
 SUB Main()
-    VAR result = UO.CircleTrans()
+    # Чтение не меняет профиль.
+
+    # Чтение не меняет профиль.
+    VAR enabled = UO.CircleTrans()
+    UO.Print(STR(enabled))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Чтение не меняет профиль.
+
+### Включить прозрачность
 
 ```vb
+# Включить прозрачность
+#
+# Читает или меняет настройку круга прозрачности активного профиля.
+#
+# Без аргумента Integer 1/0; форма с аргументом возвращает Unit.
+
 SUB Main()
+    # Запись сохраняет включённый круг прозрачности.
+
+    # Запись сохраняет включённый круг прозрачности.
+    UO.CircleTrans(1)
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Запись сохраняет включённый круг прозрачности.
+
+### Восстановить прежнее значение
+
+```vb
+# Восстановить прежнее значение
+#
+# Читает или меняет настройку круга прозрачности активного профиля.
+#
+# Без аргумента Integer 1/0; форма с аргументом возвращает Unit.
+
+SUB Main()
+    # Сохранённый флаг восстанавливается после временной смены настройки.
+
+    # Сохранённый флаг восстанавливается после временной смены настройки.
+    VAR previous = UO.CircleTrans()
     UO.CircleTrans(0)
+    UO.CircleTrans(previous)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR result = UO.CircleTrans()
-    UO.Print(CStr(result))
-END SUB
-```
+- Сохранённый флаг восстанавливается после временной смены настройки.
 
-### Пример 4
+---
 
-```vb
-SUB Main()
-    VAR arg1 = 1 # enabled
-    UO.CircleTrans(arg1)
-END SUB
-```
+[ru](API-UO-CircleTrans) · [en](API-UO-CircleTrans-en) · [uk](API-UO-CircleTrans-uk) · [de](API-UO-CircleTrans-de) · [fr](API-UO-CircleTrans-fr) · [it](API-UO-CircleTrans-it) · [es](API-UO-CircleTrans-es) · [zh-tw](API-UO-CircleTrans-zh-tw) · [ja](API-UO-CircleTrans-ja) · [ko](API-UO-CircleTrans-ko)
 
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.CircleTrans()
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
-END SUB
-```
-
-### Пример 6
-
-```vb
-FUNCTION ReadResult()
-    VAR result = UO.CircleTrans()
-    RETURN result
-END FUNCTION
-
-SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.CircleTrans`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -32,6 +32,8 @@ AS 자체는 값을 반환하지 않습니다. 변수를 읽으면 저장된 종
 - AS Boolean은 원래 값을 숫자 0과 비교합니다. 0이 아닌 숫자는 1, 0은 0입니다. 단어를 해석하지 않으므로 문자열 "false"도 1이 됩니다. CBool은 먼저 숫자로 변환합니다. 숫자/논리 값을 사용하거나 문자열을 예상 단어와 명시적으로 비교하세요.
 - AS String은 엔진의 문자열 표현을 사용합니다. AS Double/Single/Decimal은 소수점이 있는 숫자 문자열을 해석합니다. 숫자 AS는 Array를 0으로 바꾸지만 Object와 잘못된 숫자 문자열에는 TRY/CATCH로 처리할 수 있는 오류를 냅니다. 반면 CInt/CLng/CDbl/CSng/CBool은 느슨하게 읽어 인식할 수 없는 문자열, Array, Object, Unit을 먼저 0으로 처리합니다. 문자열 변환을 믿기 전에 IsNumeric(value)를 확인하세요.
 - 선언은 초기식을 계산하고 AS 변환을 적용한 뒤 결과와 형식 이름을 저장합니다. 이후 대입마다 변환을 반복합니다. 부동소수점은 근삿값이며 정확한 십진 금액 계산을 보장하지 않습니다. 범위는 VAR / DIM, 이름 보호는 CONST를 참조하세요.
+- 부동소수점 값은 먼저 0 방향으로 소수부를 버립니다. 결과 정수는 -2147483648..2147483647 안에 있어야 합니다. NaN, 무한대, 오버플로는 TRY/CATCH로 처리할 수 있는 오류입니다. 결과 사용 전에 검사하며 경계값으로 강제 제한하지 않습니다.
+- AS Integer/Long/Short/Byte의 대입, 형식 지정 매개변수, 필드 쓰기, 함수 반환에 적용됩니다. 대입이 실패하면 기존 값을 유지하고 FINALLY를 실행합니다. 식 평가 중 이미 발생한 부수 효과는 되돌리지 않습니다.
 - As 뒤에는 선언된 Structure 이름도 지원합니다. 초기화 식이 없는 해당 형식의 VAR와 DIM은 기본 필드 값을 만듭니다. 동일한 선언 형식만 호환되며 서로 다른 구조 형식 간 변환은 없습니다. 중첩 복사와 참조 필드는 Structure / New를 참조하세요.
 
 ## 예제
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant는 처음 Integer 7, 다음 String "ore"를 저장합니다. text AS String은 비어 있는 상태로 시작합니다. CStr(12)는 문자열 "12"를 만들고 문자열을 연결하면 Main이 반환할 "ore12"가 됩니다. Variant는 값 종류 변경을 허용합니다.
 
+### 4. 잘못된 숫자를 만나도 기존 지연 유지하기
+
+```vb
+# delay의 초기값은 350밀리초입니다. CDbl("1e40")은 Integer 범위를 벗어납니다. 대입이 실패하면 CATCH가 rejected=TRUE로 설정하고 delay는 350을 유지합니다. Main은 "350:1"을 반환합니다. 대기나 캐릭터 이동 없이 잘못된 계산을 처리하는 예제입니다.
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**매개변수 및 실행 설명:**
+
+delay의 초기값은 350밀리초입니다. CDbl("1e40")은 Integer 범위를 벗어납니다. 대입이 실패하면 CATCH가 rejected=TRUE로 설정하고 delay는 350을 유지합니다. Main은 "350:1"을 반환합니다. 대기나 캐릭터 이동 없이 잘못된 계산을 처리하는 예제입니다.
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

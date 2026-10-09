@@ -86,11 +86,6 @@ La funzione completa viene chiamata da Main. Controlli di limiti/ID riducono gli
 # Integer: 1 = TRUE con casella selezionata; 0 = FALSE se deselezionata o finestra/lato non
 # valido. La scrittura restituisce lo stato, non l’esito dello scambio: togliere il consenso
 # restituisce 0.
-#
-# Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF result = TRUE
-# THEN o IF result = 1 THEN; per il risultato negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE senza virgolette. Chiamare una sola volta e salvare il risultato: un nuovo
-# richiamo può ripetere l’azione o leggere uno stato cambiato.
 
 SUB Main()
     # TradeCheck(0) e TradeCheck(0,1) leggono il proprio consenso nella prima finestra;
@@ -117,11 +112,6 @@ END SUB
 # Integer: 1 = TRUE con casella selezionata; 0 = FALSE se deselezionata o finestra/lato non
 # valido. La scrittura restituisce lo stato, non l’esito dello scambio: togliere il consenso
 # restituisce 0.
-#
-# Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF result = TRUE
-# THEN o IF result = 1 THEN; per il risultato negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE senza virgolette. Chiamare una sola volta e salvare il risultato: un nuovo
-# richiamo può ripetere l’azione o leggere uno stato cambiato.
 
 SUB Main()
     # TradeCheck(0,0,FALSE) toglie il proprio consenso. TradeCheck(0,1,FALSE) legge soltanto quello
@@ -147,11 +137,6 @@ END SUB
 # Integer: 1 = TRUE con casella selezionata; 0 = FALSE se deselezionata o finestra/lato non
 # valido. La scrittura restituisce lo stato, non l’esito dello scambio: togliere il consenso
 # restituisce 0.
-#
-# Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF result = TRUE
-# THEN o IF result = 1 THEN; per il risultato negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE senza virgolette. Chiamare una sola volta e salvare il risultato: un nuovo
-# richiamo può ripetere l’azione o leggere uno stato cambiato.
 
 SUB Main()
     # La funzione completa viene chiamata da Main. Controlli di limiti/ID riducono gli errori ma le
@@ -180,6 +165,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -83,6 +83,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Запускайте Sub Main. Число 0, где оно передано, обозначает индекс; пустые скобки означают отсутствие аргументов. Текст Print — только сообщение примера.
     Dim state=UO.GetScriptState(0)
     Select Case state
     Case 1
@@ -123,6 +124,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Это отдельный пример совместного использования команд. Индексация массива начинается с нуля; перед обращением проверяйте длину. Wait(250), где он используется, ждёт 250 миллисекунд.
     Dim paused=0
     Dim indices=UO.GetScriptsList()
     For Each index In indices
@@ -162,6 +164,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Под Main приведена функция целиком. Её параметры и результат объясняются отдельно от API-команды, которую она вызывает.
     If IsScriptActive(0)=True Then
         UO.Print("running or paused")
     Else
@@ -184,6 +187,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptState-en) · [ru](API-UO-GetScriptState) · [uk](API-UO-GetScriptState-uk) · [fr](API-UO-GetScriptState-fr) · [de](API-UO-GetScriptState-de) · [it](API-UO-GetScriptState-it) · [es](API-UO-GetScriptState-es) · [zh-tw](API-UO-GetScriptState-zh-tw) · [ja](API-UO-GetScriptState-ja) · [ko](API-UO-GetScriptState-ko)
+[ru](API-UO-GetScriptState) · [en](API-UO-GetScriptState-en) · [uk](API-UO-GetScriptState-uk) · [de](API-UO-GetScriptState-de) · [fr](API-UO-GetScriptState-fr) · [it](API-UO-GetScriptState-it) · [es](API-UO-GetScriptState-es) · [zh-tw](API-UO-GetScriptState-zh-tw) · [ja](API-UO-GetScriptState-ja) · [ko](API-UO-GetScriptState-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

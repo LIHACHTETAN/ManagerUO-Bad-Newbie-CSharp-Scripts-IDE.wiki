@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-en) · [Chr](API-Chr-en) · [len](API-len-en) · [StrComp](API-StrComp-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Checks text length for validation and labels, or the length of a number’s textual representation.
 
@@ -36,13 +32,13 @@ Integer count of UTF-16 code units. Empty text returns 0. An emoji can count as 
 
 The String overload reads Length. Integer and Decimal overloads format with invariant culture, then read Length. No conversion or truncation of the original value occurs.
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 The String overload reads Length. Integer and Decimal overloads format with invariant culture, then read Length. No conversion or truncation of the original value occurs.
 
 Integer count of UTF-16 code units. Empty text returns 0. An emoji can count as 2; combining marks also count separately. Numeric Len is text length, not the number’s storage size. Use GetArrayLength for an Array.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; function `InternalSubrutines.Len`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; function `Len`.
 
 No bytes, pixels, visible glyphs or nested array elements are counted. Text slicing by this count can split a surrogate pair; the abbreviation example deliberately uses ASCII names.
 
@@ -139,3 +135,9 @@ END SUB
 
 - The emoji has length 2. -125 formats as four characters, including the sign. Main returns 2|4, not a byte count.
 - Runs locally. Examples process sample data and return a value; they do not send chat, stop a script, move items or contact the server.
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

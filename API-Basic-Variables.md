@@ -103,6 +103,6 @@ Runtime/SemanticScope.cs: DefineVar / SetVar / Coerce
 
 ---
 
-[en](API-Basic-Variables-en) · [ru](API-Basic-Variables) · [uk](API-Basic-Variables-uk) · [fr](API-Basic-Variables-fr) · [de](API-Basic-Variables-de) · [it](API-Basic-Variables-it) · [es](API-Basic-Variables-es) · [zh-tw](API-Basic-Variables-zh-tw) · [ja](API-Basic-Variables-ja) · [ko](API-Basic-Variables-ko)
+[ru](API-Basic-Variables) · [en](API-Basic-Variables-en) · [uk](API-Basic-Variables-uk) · [de](API-Basic-Variables-de) · [fr](API-Basic-Variables-fr) · [it](API-Basic-Variables-it) · [es](API-Basic-Variables-es) · [zh-tw](API-Basic-Variables-zh-tw) · [ja](API-Basic-Variables-ja) · [ko](API-Basic-Variables-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

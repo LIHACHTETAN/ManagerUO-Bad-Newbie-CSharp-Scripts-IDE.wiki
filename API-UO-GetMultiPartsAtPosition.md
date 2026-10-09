@@ -1,10 +1,9 @@
 # UO.GetMultiPartsAtPosition
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Multis & Houses](UO-Topic-multis-houses)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает компоненты домов в указанной мировой клетке.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetMultiPartsAtPosition(X:Any, Y:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,54 @@ Array<Array<Integer>>. Каждая строка содержит 9 полей: 
 - Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
 - Возвращаются известные, не удалённые компоненты HouseManager. Отдельная статика карты и land в этот список не входят. Строки являются снимком; фиксированный порядок или сортировка по Z не обещаются.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает компоненты домов в указанной мировой клетке. В этой стадии вызываются `GetMultiPartsAtPosition`. Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера. Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial). Возвращаются известные, не удалённые компоненты HouseManager. Отдельная статика карты и land в этот список не входят. Строки являются снимком; фиксированный порядок или сортировка по Z не обещаются.
+
+```csharp
+case "getmultipartsatposition":
+                    return new InjectionValue((bridge.GetMultiPartsAtPosition(Arg(0), Arg(1)) ?? Array.Empty<int[]>())
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetMultiPartsAtPosition
+
+Метод `GetMultiPartsAtPosition` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int[][] GetMultiPartsAtPosition(int x, int y) => Invoke(() =>
+            _world.HouseManager.Houses
+                .SelectMany(house => house.GetMultiAt(x, y)
+                    .Where(component => component != null && !component.IsDestroyed)
+                    .Select(component => new[]
+                    {
+                        (int)component.Graphic,
+                        (int)component.Hue,
+                        (int)component.X,
+                        (int)component.Y,
+                        (int)component.Z,
+                        component.MultiOffsetX,
+                        component.MultiOffsetY,
+                        component.MultiOffsetZ,
+                        unchecked((int)house.Serial)
+                    }))
+                .ToArray());
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetMultiPartsAtPosition`.
+
+Итог внешней команды: Array<Array<Integer>>. Каждая строка содержит 9 полей: [0] graphic/type компоненты, [1] hue, [2] мировой X, [3] мировой Y, [4] мировой Z, [5] multiOffsetX — смещение X от multi, [6] multiOffsetY — смещение Y, [7] multiOffsetZ — смещение Z, [8] multiSerial — serial дома. Нет компонент — пустой Array. Graphic не является ID; у отдельных статических компонент здесь нет собственного serial.
+
+
 ## Примеры
 
-### Пример 1. Посчитать компоненты
+### Посчитать компоненты
 
 ```vb
 # Посчитать компоненты
@@ -50,6 +92,7 @@ SUB Main()
     # X/Y — текущая позиция персонажа.
     # Длина — число компонент, не их высота и не число домов.
 
+    # X/Y — текущая позиция персонажа.
     VAR parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY())
     UO.Print(STR(GetArrayLength(parts)))
 END SUB
@@ -60,7 +103,7 @@ END SUB
 - X/Y — текущая позиция персонажа.
 - Длина — число компонент, не их высота и не число домов.
 
-### Пример 2. Прочитать graphic и положение первой компоненты
+### Прочитать graphic и положение первой компоненты
 
 ```vb
 # Прочитать graphic и положение первой компоненты
@@ -77,6 +120,7 @@ SUB Main()
     # parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
     # Индексы [5]/[6]/[7] вместо этого содержат относительные смещения.
 
+    # parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
     VAR parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY())
     IF GetArrayLength(parts) > 0 THEN
         VAR part = parts[0]
@@ -91,7 +135,7 @@ END SUB
 - parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
 - Индексы [5]/[6]/[7] вместо этого содержат относительные смещения.
 
-### Пример 3. Обойти компоненты и вывести владельцев
+### Обойти компоненты и вывести владельцев
 
 ```vb
 # Обойти компоненты и вывести владельцев
@@ -108,6 +152,7 @@ SUB Main()
     # [8] — serial дома, [7] — смещение Z компоненты.
     # Не передавайте part[0] в команду, ожидающую serial дома: это graphic отдельной компоненты.
 
+    # [8] — serial дома, [7] — смещение Z компоненты.
     VAR parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY())
     VAR i = 0
     WHILE i < GetArrayLength(parts)
@@ -122,3 +167,9 @@ END SUB
 
 - [8] — serial дома, [7] — смещение Z компоненты.
 - Не передавайте part[0] в команду, ожидающую serial дома: это graphic отдельной компоненты.
+
+---
+
+[ru](API-UO-GetMultiPartsAtPosition) · [en](API-UO-GetMultiPartsAtPosition-en) · [uk](API-UO-GetMultiPartsAtPosition-uk) · [de](API-UO-GetMultiPartsAtPosition-de) · [fr](API-UO-GetMultiPartsAtPosition-fr) · [it](API-UO-GetMultiPartsAtPosition-it) · [es](API-UO-GetMultiPartsAtPosition-es) · [zh-tw](API-UO-GetMultiPartsAtPosition-zh-tw) · [ja](API-UO-GetMultiPartsAtPosition-ja) · [ko](API-UO-GetMultiPartsAtPosition-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

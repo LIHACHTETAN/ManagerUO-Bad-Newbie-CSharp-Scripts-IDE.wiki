@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: fr -->
 
 Lit la position de la flèche de quête du serveur, pas celle de Track.
 
@@ -42,13 +40,13 @@ Array [exists,x,y], trois entiers. [0] vaut 1/true si une flèche existe, sinon 
 
 Source du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Track(0) laisse la flèche serveur. Les marqueurs persistent sans graphiques et apparaissent à l’ouverture. Fermer les graphiques les conserve ; déconnecter les efface. Le serveur peut déplacer/retirer sa flèche. Les coordonnées ne prouvent pas l’accessibilité.
 
 SessionCharacterPanels valide les paquets complets et conserve les données dans le thread de session. Le bridge lit sans graphiques. GetProfile envoie 0xB8 et attend jusqu’à 3 secondes par pas de 25 ms. Track change un marqueur distinct. ProfileGump/QuestArrowGump affichent ces données. Les flèches sont exclues de GetGumpsCount.
 
-Source du projet: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; fonction `SessionCharacterPanels`.
+Source du projet: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; fonction `QuestArrow`.
 
 Array [exists,x,y], trois entiers. [0] vaut 1/true si une flèche existe, sinon 0/false ; [1] X, [2] Y. Sans flèche [0,0,0]. Seul [0] est logique, pas le tableau. Plusieurs flèches : première conservée, sans choix par ID.
 
@@ -139,3 +137,9 @@ END FUNCTION
 **Explication des paramètres et du déroulement:**
 
 - ArrowDistance donne GetDistance(x,y) ou −1 sans flèche. À deux cases au plus, seul Track est retiré.
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

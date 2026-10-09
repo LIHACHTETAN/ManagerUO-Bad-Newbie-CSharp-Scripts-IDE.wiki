@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-ja) · [Chr](API-Chr-ja) · [len](API-len-ja) · [StrComp](API-StrComp-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 文字列を組み立てる Unicode 文字や制御文字を作ります。
 
@@ -34,13 +30,13 @@ Chr(value:Integer) -> String
 
 BasicChr がコードを制限して ConvertFromUtf32 を呼びます。0xFFFF より大きい有効コードはサロゲートペアになります。
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr がコードを制限して ConvertFromUtf32 を呼びます。0xFFFF より大きい有効コードはサロゲートペアになります。
 
 1 または 2 UTF-16 コード単位の String。Chr(0) は空文字列ではなく NUL。絵文字は 2 単位になり、ASC では元の完全なコードに戻りません。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 関数 `BasicChr / Char.ConvertFromUtf32`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 関数 `BasicChr`.
 
 Integer が必要で、Decimal を直接渡せません。タブや改行は文字でありキー操作ではありません。表示は出力先に依存します。
 
@@ -124,3 +120,9 @@ End Function
 
 - SafeCharacter はエラー時に空文字列を返します。0x1F600 は有効で、1 Unicode スカラーでも Len は 2 です。
 - サンプルデータをローカルで処理して値を返します。チャット送信、スクリプト停止、アイテム移動、サーバー通信は行いません。
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

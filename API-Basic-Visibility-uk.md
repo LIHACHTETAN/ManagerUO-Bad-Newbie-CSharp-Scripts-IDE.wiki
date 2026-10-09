@@ -117,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/modifie
 
 ---
 
-[en](API-Basic-Visibility-en) · [ru](API-Basic-Visibility) · [uk](API-Basic-Visibility-uk) · [fr](API-Basic-Visibility-fr) · [de](API-Basic-Visibility-de) · [it](API-Basic-Visibility-it) · [es](API-Basic-Visibility-es) · [zh-tw](API-Basic-Visibility-zh-tw) · [ja](API-Basic-Visibility-ja) · [ko](API-Basic-Visibility-ko)
+[ru](API-Basic-Visibility) · [en](API-Basic-Visibility-en) · [uk](API-Basic-Visibility-uk) · [de](API-Basic-Visibility-de) · [fr](API-Basic-Visibility-fr) · [it](API-Basic-Visibility-it) · [es](API-Basic-Visibility-es) · [zh-tw](API-Basic-Visibility-zh-tw) · [ja](API-Basic-Visibility-ja) · [ko](API-Basic-Visibility-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

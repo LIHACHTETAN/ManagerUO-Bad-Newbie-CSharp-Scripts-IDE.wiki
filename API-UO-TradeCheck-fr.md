@@ -85,11 +85,6 @@ La fonction est entièrement définie et appelée par Main. Vérifier les limite
 #
 # Integer : 1 = TRUE si la case choisie est cochée ; 0 = FALSE sinon, ou si fenêtre/côté
 # invalide. Une écriture renvoie l’état obtenu, pas le succès de l’échange : décocher renvoie 0.
-#
-# Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), utilisez IF result =
-# TRUE THEN ou IF result = 1 THEN ; sinon IF result = FALSE THEN ou IF result = 0 THEN.
-# TRUE/FALSE sans guillemets. Appelez une seule fois et conservez le résultat : un nouvel appel
-# peut répéter l’action ou lire un état modifié.
 
 SUB Main()
     # TradeCheck(0) et TradeCheck(0,1) lisent votre case de la première fenêtre ; TradeCheck(0,2)
@@ -115,11 +110,6 @@ END SUB
 #
 # Integer : 1 = TRUE si la case choisie est cochée ; 0 = FALSE sinon, ou si fenêtre/côté
 # invalide. Une écriture renvoie l’état obtenu, pas le succès de l’échange : décocher renvoie 0.
-#
-# Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), utilisez IF result =
-# TRUE THEN ou IF result = 1 THEN ; sinon IF result = FALSE THEN ou IF result = 0 THEN.
-# TRUE/FALSE sans guillemets. Appelez une seule fois et conservez le résultat : un nouvel appel
-# peut répéter l’action ou lire un état modifié.
 
 SUB Main()
     # TradeCheck(0,0,FALSE) décoche votre accord. TradeCheck(0,1,FALSE) lit seulement celui du
@@ -144,11 +134,6 @@ END SUB
 #
 # Integer : 1 = TRUE si la case choisie est cochée ; 0 = FALSE sinon, ou si fenêtre/côté
 # invalide. Une écriture renvoie l’état obtenu, pas le succès de l’échange : décocher renvoie 0.
-#
-# Résultat logique : 1 = TRUE, 0 = FALSE. Après VAR result = commande(...), utilisez IF result =
-# TRUE THEN ou IF result = 1 THEN ; sinon IF result = FALSE THEN ou IF result = 0 THEN.
-# TRUE/FALSE sans guillemets. Appelez une seule fois et conservez le résultat : un nouvel appel
-# peut répéter l’action ou lire un état modifié.
 
 SUB Main()
     # La fonction est entièrement définie et appelée par Main. Vérifier les limites/ID réduit les
@@ -177,6 +162,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

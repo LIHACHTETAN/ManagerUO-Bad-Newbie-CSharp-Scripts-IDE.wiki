@@ -39,6 +39,7 @@ DIM과 REDIM은 값을 반환하지 않습니다(Unit). items[i]는 저장 값�
 - 인덱스는 0부터 시작합니다. DIM items[2]=5 같은 DIM/REDIM 초기화 식은 SC014로 거부됩니다. 각 칸을 별도 줄에서 대입하세요. 잘못된 인덱스, 없는 요소 및 초기화되지 않은 읽기는 처리 가능한 오류입니다.
 - 이 Basic 방언의 동적 요소 종류와 다차원 PRESERVE는 VB.NET 형식 배열과 다릅니다. 저장된 논리 값은 1/0이지만 일반 숫자나 배열 길이는 성공 플래그가 아닙니다.
 - RETURN array는 배열 참조를 반환하며 생성 함수가 끝나도 데이터는 유지됩니다. 다른 변수에 대입해도 요소를 복사하지 않습니다. 공통 함수로 Module 필드용 배열을 만들 수 있습니다. 독립 실행은 DIM을 다시 실행할 때 새 배열을 만듭니다.
+- DIM / index: 부동소수점 값은 먼저 0 방향으로 소수부를 버립니다. 결과 정수는 -2147483648..2147483647 안에 있어야 합니다. NaN, 무한대, 오버플로는 TRY/CATCH로 처리할 수 있는 오류입니다. 결과 사용 전에 검사하며 경계값으로 강제 제한하지 않습니다.
 
 ## 예제
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

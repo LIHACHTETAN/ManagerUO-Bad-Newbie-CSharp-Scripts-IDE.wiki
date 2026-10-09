@@ -1,81 +1,129 @@
 # UO.GetPauseScriptOnDisconnectStatus
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
+Читает настройку паузы скриптов при отключении менеджера.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetPauseScriptOnDisconnectStatus() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer 1 — PauseScriptsOnDisconnect включён; 0 — выключен.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Читает флаг менеджера, не текущую паузу отдельного скрипта. Сам вызов не ставит и не снимает паузу.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает настройку паузы скриптов при отключении менеджера. В этой стадии вызываются `GetPauseScriptOnDisconnectStatus`. Читает флаг менеджера, не текущую паузу отдельного скрипта. Сам вызов не ставит и не снимает паузу.
+
+```csharp
+case "getpausescriptondisconnectstatus": return new InjectionValue(bridge.GetPauseScriptOnDisconnectStatus());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetPauseScriptOnDisconnectStatus
+
+Метод `GetPauseScriptOnDisconnectStatus` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetPauseScriptOnDisconnectStatus() => _manager.PauseScriptsOnDisconnect ? 1 : 0;
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetPauseScriptOnDisconnectStatus`.
+
+Итог внешней команды: Integer 1 — PauseScriptsOnDisconnect включён; 0 — выключен.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прочитать настройку
 
 ```vb
+# Прочитать настройку
+#
+# Читает настройку паузы скриптов при отключении менеджера.
+#
+# Integer 1 — PauseScriptsOnDisconnect включён; 0 — выключен.
+
 SUB Main()
-    VAR result = UO.GetPauseScriptOnDisconnectStatus()
+    # Значение описывает настройку менеджера.
+
+    # Значение описывает настройку менеджера.
+    VAR enabled = UO.GetPauseScriptOnDisconnectStatus()
+    UO.Print(STR(enabled))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Значение описывает настройку менеджера.
+
+### Отдельно проверить соединение
 
 ```vb
+# Отдельно проверить соединение
+#
+# Читает настройку паузы скриптов при отключении менеджера.
+#
+# Integer 1 — PauseScriptsOnDisconnect включён; 0 — выключен.
+
 SUB Main()
-    VAR result = UO.GetPauseScriptOnDisconnectStatus()
-    UO.Print(CStr(result))
+    # Флаг настройки и соединение читаются независимо.
+
+    # Флаг настройки и соединение читаются независимо.
+    VAR pauseOnDisconnect = UO.GetPauseScriptOnDisconnectStatus()
+    VAR online = UO.Connected
+    UO.Print(STR(pauseOnDisconnect)+' '+STR(online))
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Флаг настройки и соединение читаются независимо.
+
+### Сохранить значение
 
 ```vb
-SUB Main()
-    VAR result = UO.GetPauseScriptOnDisconnectStatus()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR result = UO.GetPauseScriptOnDisconnectStatus()
-    UO.Print(CStr(result))
-END SUB
+# Сохранить значение
+#
+# Читает настройку паузы скриптов при отключении менеджера.
+#
+# Integer 1 — PauseScriptsOnDisconnect включён; 0 — выключен.
 
 SUB Main()
-    ReadResult()
+    # Переменная содержит снимок настройки на момент чтения.
+
+    # Переменная содержит снимок настройки на момент чтения.
+    VAR saved = UO.GetPauseScriptOnDisconnectStatus()
+    WAIT(100)
+    UO.Print(STR(saved))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Переменная содержит снимок настройки на момент чтения.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return new InjectionValue(bridge.GetPauseScriptOnDisconnectStatus());
-```
+[ru](API-UO-GetPauseScriptOnDisconnectStatus) · [en](API-UO-GetPauseScriptOnDisconnectStatus-en) · [uk](API-UO-GetPauseScriptOnDisconnectStatus-uk) · [de](API-UO-GetPauseScriptOnDisconnectStatus-de) · [fr](API-UO-GetPauseScriptOnDisconnectStatus-fr) · [it](API-UO-GetPauseScriptOnDisconnectStatus-it) · [es](API-UO-GetPauseScriptOnDisconnectStatus-es) · [zh-tw](API-UO-GetPauseScriptOnDisconnectStatus-zh-tw) · [ja](API-UO-GetPauseScriptOnDisconnectStatus-ja) · [ko](API-UO-GetPauseScriptOnDisconnectStatus-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

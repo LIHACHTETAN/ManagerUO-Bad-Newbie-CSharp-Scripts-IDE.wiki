@@ -1,81 +1,132 @@
 # UO.LastObject
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает серийный номер (ID) последнего объекта, который был использован через UseObject , UseType или аналогичные методы.
+Читает serial последнего использованного объекта.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.LastObject() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не graphic/type; ненулевой ID может уже отсутствовать в мире.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Источник поля: _world.LastObject. Команда не выбирает, не использует и не атакует объект.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает serial последнего использованного объекта.
+
+Источник поля: _world.LastObject. Команда не выбирает, не использует и не атакует объект.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetLastObject
+
+Источник поля: _world.LastObject. Команда не выбирает, не использует и не атакует объект.
+
+Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLastObject`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.LastObject()
-END SUB
+# Прямой вызов
+#
+# Читает serial последнего использованного объекта.
+#
+# Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не
+# graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Sub Main()
+    # Читает serial последнего использованного объекта.
+
+    # Читает serial последнего использованного объекта.
+    Dim id = UO.LastObject()
+    UO.Print(Hex(id))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает serial последнего использованного объекта.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.LastObject()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает serial последнего использованного объекта.
+#
+# Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не
+# graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Sub Main()
+    # Источник поля: _world.LastObject. Команда не выбирает, не использует и не атакует объект.
+
+    # Источник поля: _world.LastObject. Команда не выбирает, не использует и не атакует объект.
+    Dim id = UO.LastObject()
+    If id <> 0 And UO.Exists(id) Then
+        UO.Print(UO.GetName(id))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Источник поля: _world.LastObject. Команда не выбирает, не использует и не атакует объект.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.LastObject()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает serial последнего использованного объекта.
+#
+# Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не
+# graphic/type; ненулевой ID может уже отсутствовать в мире.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.LastObject()
+    UO.Wait(500)
+    Dim after = UO.LastObject()
+    UO.Print(before = after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.LastObject()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-LastObject) · [en](API-UO-LastObject-en) · [uk](API-UO-LastObject-uk) · [de](API-UO-LastObject-de) · [fr](API-UO-LastObject-fr) · [it](API-UO-LastObject-it) · [es](API-UO-LastObject-es) · [zh-tw](API-UO-LastObject-zh-tw) · [ja](API-UO-LastObject-ja) · [ko](API-UO-LastObject-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.GetLastObject());
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

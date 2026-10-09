@@ -1,80 +1,136 @@
 # UO.ClearJournalIgnore
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Очищает список игнорируемых сообщений журнала, заполненный через AddJournalIgnore .
+Удаляет все текстовые фильтры JournalManager.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ClearJournalIgnore() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Удаление фильтров не удаляет историю и не отменяет фильтры имён AddChatUserIgnore.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Удаляет все текстовые фильтры JournalManager. В этой стадии вызываются `ClearJournalIgnore`. Удаление фильтров не удаляет историю и не отменяет фильтры имён AddChatUserIgnore.
+
+```csharp
+case "clearjournalignore": bridge.ClearJournalIgnore(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ClearJournalIgnore
+
+Метод `ClearJournalIgnore` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ClearJournalIgnore() => Invoke(JournalManager.ClearYokoIgnoredText);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearJournalIgnore`.
+
+#### 3. ClearYokoIgnoredText
+
+Метод `ClearYokoIgnoredText` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static void ClearYokoIgnoredText() => _yokoIgnoredText.Clear();
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `ClearYokoIgnoredText`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Очистить состояние
 
 ```vb
+# Очистить состояние
+#
+# Удаляет все текстовые фильтры JournalManager.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Удаляет все текстовые фильтры JournalManager.
+
+    # Удаляет все текстовые фильтры JournalManager.
     UO.ClearJournalIgnore()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаляет все текстовые фильтры JournalManager.
+
+### Очистить после настройки
 
 ```vb
+# Очистить после настройки
+#
+# Удаляет все текстовые фильтры JournalManager.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Снова разрешить отображение текста You see.
+
+    # Снова разрешить отображение текста You see.
+    UO.AddJournalIgnore('You see')
     UO.ClearJournalIgnore()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Снова разрешить отображение текста You see.
+
+### Повторная очистка
 
 ```vb
+# Повторная очистка
+#
+# Удаляет все текстовые фильтры JournalManager.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+    UO.ClearJournalIgnore()
     UO.ClearJournalIgnore()
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.ClearJournalIgnore()
-END SUB
+- Очистка пустого набора допустима и не создаёт новую настройку.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ClearJournalIgnore) · [en](API-UO-ClearJournalIgnore-en) · [uk](API-UO-ClearJournalIgnore-uk) · [de](API-UO-ClearJournalIgnore-de) · [fr](API-UO-ClearJournalIgnore-fr) · [it](API-UO-ClearJournalIgnore-it) · [es](API-UO-ClearJournalIgnore-es) · [zh-tw](API-UO-ClearJournalIgnore-zh-tw) · [ja](API-UO-ClearJournalIgnore-ja) · [ko](API-UO-ClearJournalIgnore-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.ClearJournalIgnore(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

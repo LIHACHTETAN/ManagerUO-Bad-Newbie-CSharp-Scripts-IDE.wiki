@@ -1,8 +1,6 @@
 # UO.GetFollowersMax
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: uk -->
@@ -197,4 +195,8 @@ END SUB
 
 - CanAddFollower — оголошений у прикладі помічник BASIC. extraSlots — слоти додаткової істоти, не type/ID. Результат 1/True або 0/False стосується кешованого ліміту. Функція не приручає й не викликає; перевіряйте знову перед дією.
 
-[Русский](API-UO-GetFollowersMax) · [English](API-UO-GetFollowersMax-en) · [Українська](API-UO-GetFollowersMax-uk) · [Deutsch](API-UO-GetFollowersMax-de) · [Français](API-UO-GetFollowersMax-fr) · [Italiano](API-UO-GetFollowersMax-it) · [Español](API-UO-GetFollowersMax-es) · [繁體中文](API-UO-GetFollowersMax-zh-tw) · [日本語](API-UO-GetFollowersMax-ja) · [한국어](API-UO-GetFollowersMax-ko)
+---
+
+[ru](API-UO-GetFollowersMax) · [en](API-UO-GetFollowersMax-en) · [uk](API-UO-GetFollowersMax-uk) · [de](API-UO-GetFollowersMax-de) · [fr](API-UO-GetFollowersMax-fr) · [it](API-UO-GetFollowersMax-it) · [es](API-UO-GetFollowersMax-es) · [zh-tw](API-UO-GetFollowersMax-zh-tw) · [ja](API-UO-GetFollowersMax-ja) · [ko](API-UO-GetFollowersMax-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

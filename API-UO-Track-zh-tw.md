@@ -1,11 +1,9 @@
 # UO.Track
 
-[Русский](API-UO-Track) · [English](API-UO-Track-en) · [Українська](API-UO-Track-uk) · [Deutsch](API-UO-Track-de) · [Français](API-UO-Track-fr) · [Italiano](API-UO-Track-it) · [Español](API-UO-Track-es) · [繁體中文](API-UO-Track-zh-tw) · [日本語](API-UO-Track-ja) · [한국어](API-UO-Track-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 顯示或移除本機方向箭頭以標示返回地點。不使用Tracking技能、不找生物也不移動角色。
 
@@ -19,8 +17,10 @@ UO.Track(flagRaw:Any, x:Any, y:Any) -> Unit
 
 ## 參數
 
-- `flag / flagRaw` — 0移除本機箭頭，其他整數顯示。Track()/Track(1)標示目前X/Y，Track(1,x,y)指定地點，Track(0,x,y)忽略座標。未註冊兩參數形式。
-- `x, y` — 目前地圖的格子座標，不是像素。無Z或地圖參數。請選有效地點；不檢查通行、路徑或追隨移動目標。
+- `flag` — 0移除本機箭頭，其他整數顯示。Track()/Track(1)標示目前X/Y，Track(1,x,y)指定地點，Track(0,x,y)忽略座標。未註冊兩參數形式。
+- `flagRaw` — 0移除本機箭頭，其他整數顯示。Track()/Track(1)標示目前X/Y，Track(1,x,y)指定地點，Track(0,x,y)忽略座標。未註冊兩參數形式。
+- `x` — 目前地圖的格子座標，不是像素。無Z或地圖參數。請選有效地點；不檢查通行、路徑或追隨移動目標。
+- `y` — 目前地圖的格子座標，不是像素。無Z或地圖參數。請選有效地點；不檢查通行、路徑或追隨移動目標。
 
 ## 傳回值
 
@@ -129,3 +129,9 @@ END SUB
 **參數與執行說明:**
 
 - MarkIfDistant超過兩格才標示，否則移除。不移動、不等待抵達。
+
+---
+
+[ru](API-UO-Track) · [en](API-UO-Track-en) · [uk](API-UO-Track-uk) · [de](API-UO-Track-de) · [fr](API-UO-Track-fr) · [it](API-UO-Track-it) · [es](API-UO-Track-es) · [zh-tw](API-UO-Track-zh-tw) · [ja](API-UO-Track-ja) · [ko](API-UO-Track-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

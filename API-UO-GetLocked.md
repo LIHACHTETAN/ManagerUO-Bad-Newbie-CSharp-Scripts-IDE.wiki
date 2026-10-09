@@ -1,10 +1,9 @@
 # UO.GetLocked
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет паралич mobile.
 
@@ -14,11 +13,11 @@ ClassicUO • Runtime API
 UO.GetLocked(id:Any) -> Integer
 ```
 
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
-
 ## Параметры
 
-- `id / ObjID / MobID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
+- `id` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
+- `ObjID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
+- `MobID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает. Аргумент обязателен; для себя передайте self.
 
 ## Возвращает
 
@@ -32,9 +31,36 @@ Integer 1 — загруженный mobile имеет признак IsParalyze
 - Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться.
 - Несмотря на название Locked, это не замок сундука, не закреплённость предмета и не любая причина невозможности движения. Читается тот же флаг, что у Paralyzed.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetLocked
+
+Проверяет паралич mobile. В этой стадии вызываются `GetLocked`. Читается локальная модель клиента; запросов серверу, ожидания и перемещения нет. Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться. Несмотря на название Locked, это не замок сундука, не закреплённость предмета и не любая причина невозможности движения. Читается тот же флаг, что у Paralyzed.
+
+```csharp
+public int GetLocked(InjectionValue id) => bridge.GetLocked(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetLocked`.
+
+#### 2. GetLocked
+
+Метод `GetLocked` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int GetLocked(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile)?.IsParalyzed == true ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLocked`.
+
+Итог внешней команды: Integer 1 — загруженный mobile имеет признак IsParalyzed. Integer 0 — признак отсутствует, объект не является mobile, неизвестен или удалён. Несмотря на название Locked, это не замок сундука, не закреплённость предмета и не любая причина невозможности движения. Читается тот же флаг, что у Paralyzed.
+
+
 ## Примеры
 
-### Пример 1. Проверить собственное состояние
+### Проверить собственное состояние
 
 ```vb
 # Проверить собственное состояние
@@ -57,6 +83,7 @@ SUB Main()
     # Несмотря на название Locked, это не замок сундука, не закреплённость предмета и не любая
     # причина невозможности движения. Читается тот же флаг, что у Paralyzed.
 
+    # Аргумент self явно выбирает своего персонажа. state — только 1/0.
     VAR state = UO.GetLocked('self')
     VAR paralyzed = UO.Paralyzed()
     UO.Print('GetLocked: ' + STR(state))
@@ -69,7 +96,7 @@ END SUB
 - Аргумент self явно выбирает своего персонажа. state — только 1/0.
 - Несмотря на название Locked, это не замок сундука, не закреплённость предмета и не любая причина невозможности движения. Читается тот же флаг, что у Paralyzed.
 
-### Пример 2. Проверить выбранного mobile
+### Проверить выбранного mobile
 
 ```vb
 # Проверить выбранного mobile
@@ -93,6 +120,7 @@ SUB Main()
     # Результат относится к полю IsParalyzed. Данные обновляются только после получения
     # соответствующего состояния клиентом.
 
+    # IsNpc исключает предмет и неизвестный объект. target сохраняет один serial, а не живую ссылку на меняющийся lasttarget.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR state = UO.GetLocked(target)
@@ -108,7 +136,7 @@ END SUB
 - IsNpc исключает предмет и неизвестный объект. target сохраняет один serial, а не живую ссылку на меняющийся lasttarget.
 - Результат относится к полю IsParalyzed. Данные обновляются только после получения соответствующего состояния клиентом.
 
-### Пример 3. Сравнить состояние до и после паузы
+### Сравнить состояние до и после паузы
 
 ```vb
 # Сравнить состояние до и после паузы
@@ -131,6 +159,7 @@ SUB Main()
     # Сравниваются два снимка. Промежуточные изменения могут быть пропущены, и это не непрерывная
     # подписка на серверные события.
 
+    # WAIT(500) — пауза в миллисекундах. После неё отдельно проверяется, что mobile ещё существует.
     VAR target = UO.GetSerial('lasttarget')
     IF UO.IsNpc(target) THEN
         VAR before = UO.GetLocked(target)
@@ -151,3 +180,9 @@ END SUB
 
 - WAIT(500) — пауза в миллисекундах. После неё отдельно проверяется, что mobile ещё существует.
 - Сравниваются два снимка. Промежуточные изменения могут быть пропущены, и это не непрерывная подписка на серверные события.
+
+---
+
+[ru](API-UO-GetLocked) · [en](API-UO-GetLocked-en) · [uk](API-UO-GetLocked-uk) · [de](API-UO-GetLocked-de) · [fr](API-UO-GetLocked-fr) · [it](API-UO-GetLocked-it) · [es](API-UO-GetLocked-es) · [zh-tw](API-UO-GetLocked-zh-tw) · [ja](API-UO-GetLocked-ja) · [ko](API-UO-GetLocked-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.LastJournalMessage
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает текст самой новой записи локального журнала.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.LastJournalMessage() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,51 @@ String — текст новой записи; пустая строка, есл
 - Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
 - Обновляет выбор и поля Line* так же, как Journal(0).
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает текст самой новой записи локального журнала.
+
+Зарегистрированные формы:
+```text
+UO.LastJournalMessage() -> Any
+```
+
+Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+
+Проверенный фрагмент C#:
+```csharp
+case "lastjournalmessage": return new InjectionValue(GetJournalText(0));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetJournalText
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Обновляет выбор и поля Line* так же, как Journal(0).
+
+Проверенный фрагмент C#:
+```csharp
+public string GetJournalText(int index)
+        {
+            SelectJournalEntry(ReadJournalSnapshot(index));
+            return selectedJournalEntry?.Text ?? string.Empty;
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetJournalText`.
+
+String — текст новой записи; пустая строка, если журнала нет или сама запись содержит пустой текст.
+
+
 ## Примеры
 
-### Пример 1. Прочитать и сохранить текст
+### Прочитать и сохранить текст
 
 ```vb
 # Прочитать и сохранить текст
@@ -55,7 +94,7 @@ END SUB
 - Аргументов нет; text копирует текущую последнюю строку.
 - Печать после чтения может сама стать последним сообщением.
 
-### Пример 2. Проверить подстроку
+### Проверить подстроку
 
 ```vb
 # Проверить подстроку
@@ -81,7 +120,7 @@ END SUB
 - InStr возвращает позицию от 1 либо 0. Проверяется только одна последняя строка.
 - Для поиска по всему журналу используйте InJournal.
 
-### Пример 3. Сравнить с результатом поиска
+### Сравнить с результатом поиска
 
 ```vb
 # Сравнить с результатом поиска
@@ -107,3 +146,9 @@ END SUB
 
 - matched сохраняется до чтения latest, поэтому не меняется при новом выборе.
 - Последнее сообщение может отличаться от найденного; found > 0 означает успешный поиск.
+
+---
+
+[ru](API-UO-LastJournalMessage) · [en](API-UO-LastJournalMessage-en) · [uk](API-UO-LastJournalMessage-uk) · [de](API-UO-LastJournalMessage-de) · [fr](API-UO-LastJournalMessage-fr) · [it](API-UO-LastJournalMessage-it) · [es](API-UO-LastJournalMessage-es) · [zh-tw](API-UO-LastJournalMessage-zh-tw) · [ja](API-UO-LastJournalMessage-ja) · [ko](API-UO-LastJournalMessage-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

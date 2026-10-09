@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: fr -->
 
 Lit la description publique du personnage envoyée pour Profile, pour les notes/recherches textuelles ; pas le profil de configuration du gestionnaire.
 
@@ -39,13 +37,13 @@ String : corps du texte sans en-tête/pied. Vide est valide et revient aussi apr
 
 Source du projet: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; fonction `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 Texte et brouillon restent dans la session quand on ferme les graphiques, sans publication ; rouvrir restaure Profile. Fermer explicitement son propre Profile envoie les modifications une fois, jamais celles d’autrui. Une nouvelle réponse remplace les données ; déconnexion les efface. GetProfile ne modifie rien.
 
 SessionCharacterPanels valide les paquets complets et conserve les données dans le thread de session. Le bridge lit sans graphiques. GetProfile envoie 0xB8 et attend jusqu’à 3 secondes par pas de 25 ms. Track change un marqueur distinct. ProfileGump/QuestArrowGump affichent ces données. Les flèches sont exclues de GetGumpsCount.
 
-Source du projet: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; fonction `SessionCharacterPanels`.
+Source du projet: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; fonction `Profile`.
 
 String : corps du texte sans en-tête/pied. Vide est valide et revient aussi après 3 secondes sans réponse. Pas Boolean. Chaque appel demande au serveur ; le texte conservé, y compris brouillon, revient immédiatement sans garantie de fraîcheur.
 
@@ -140,3 +138,9 @@ END FUNCTION
 **Explication des paramètres et du déroulement:**
 
 - HasPublicNote vérifie existence et sous-chaîne, retourne true/false. "Guild" est un exemple ; vide ne prouve pas l’absence de note serveur.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

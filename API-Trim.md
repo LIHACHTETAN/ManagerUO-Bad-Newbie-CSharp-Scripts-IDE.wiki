@@ -1,10 +1,9 @@
 # Trim
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Удаляет крайние пробельные символы с обеих сторон.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 Trim(value:String) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,30 @@ String — преобразованный текст. Пустая строка 
 - Выполняется локально и не обращается к игровому серверу. Исходная строка не изменяется: результат нужно сохранить или передать дальше.
 - Позиции и длины строк считаются в единицах UTF-16. Символ за пределами BMP, например emoji, занимает две единицы. Это не количество байтов UTF-8.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. Register
+
+Удаляет крайние пробельные символы с обеих сторон. Выполняется локально и не обращается к игровому серверу. Исходная строка не изменяется: результат нужно сохранить или передать дальше. Позиции и длины строк считаются в единицах UTF-16. Символ за пределами BMP, например emoji, занимает две единицы. Это не количество байтов UTF-8.
+
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("UCase", (Func<string, string>)(value => (value ?? string.Empty).ToUpperInvariant())));
+            metadata.Add(new NativeSubrutineDefinition("Trim", (Func<string, string>)(value => (value ?? string.Empty).Trim())));
+            metadata.Add(new NativeSubrutineDefinition("LTrim", (Func<string, string>)(value => (value ?? string.Empty).TrimStart())));
+            metadata.Add(new NativeSubrutineDefinition("RTrim", (Func<string, string>)(value => (value ?? string.Empty).TrimEnd())));
+            metadata.Add(new NativeSubrutineDefinition("InStr", (Func<string, string, int>)BasicInStr));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `Register`.
+
+Итог внешней команды: String — преобразованный текст. Пустая строка остаётся пустой. Изменение регистра использует invariant Unicode-правила; Trim/LTrim/RTrim удаляют Unicode whitespace, сохраняя пробелы внутри текста.
+
+
 ## Примеры
 
-### Пример 1. Преобразовать текст
+### Преобразовать текст
 
 ```vb
 # Преобразовать текст
@@ -47,6 +65,7 @@ SUB Main()
     # Ожидаемый результат: 'text'. В result сохраняется результат выражения; Print только показывает
     # его.
 
+    # value содержит показанный исходный текст.
     VAR result = Trim('  text  ')
     UO.Print(CStr(result))
 END SUB
@@ -57,7 +76,7 @@ END SUB
 - value содержит показанный исходный текст.
 - Ожидаемый результат: 'text'. В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 2. Обработать пустое значение
+### Обработать пустое значение
 
 ```vb
 # Обработать пустое значение
@@ -73,6 +92,7 @@ SUB Main()
     # Ожидаемый результат: пустая строка. В result сохраняется результат выражения; Print только
     # показывает его.
 
+    # Пустая строка допустима.
     VAR result = Trim('')
     UO.Print(CStr(result))
 END SUB
@@ -83,7 +103,7 @@ END SUB
 - Пустая строка допустима.
 - Ожидаемый результат: пустая строка. В result сохраняется результат выражения; Print только показывает его.
 
-### Пример 3. Проверить без изменения исходной переменной
+### Проверить без изменения исходной переменной
 
 ```vb
 # Проверить без изменения исходной переменной
@@ -98,6 +118,7 @@ SUB Main()
     # Сравнивается результат функции с ожидаемой строкой, включая оставшиеся пробелы.
     # Ожидаемый результат: 1. В result сохраняется результат выражения; Print только показывает его.
 
+    # Сравнивается результат функции с ожидаемой строкой, включая оставшиеся пробелы.
     VAR result = Trim('  text  ') = 'text'
     UO.Print(CStr(result))
 END SUB
@@ -107,3 +128,9 @@ END SUB
 
 - Сравнивается результат функции с ожидаемой строкой, включая оставшиеся пробелы.
 - Ожидаемый результат: 1. В result сохраняется результат выражения; Print только показывает его.
+
+---
+
+[ru](API-Trim) · [en](API-Trim-en) · [uk](API-Trim-uk) · [de](API-Trim-de) · [fr](API-Trim-fr) · [it](API-Trim-it) · [es](API-Trim-es) · [zh-tw](API-Trim-zh-tw) · [ja](API-Trim-ja) · [ko](API-Trim-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

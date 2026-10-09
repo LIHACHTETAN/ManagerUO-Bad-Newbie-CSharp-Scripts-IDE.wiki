@@ -129,6 +129,6 @@ InjectionScript.Lsp/Workspace.cs: UpdateDiagnostic
 
 ---
 
-[en](API-Basic-Include-en) · [ru](API-Basic-Include) · [uk](API-Basic-Include-uk) · [fr](API-Basic-Include-fr) · [de](API-Basic-Include-de) · [it](API-Basic-Include-it) · [es](API-Basic-Include-es) · [zh-tw](API-Basic-Include-zh-tw) · [ja](API-Basic-Include-ja) · [ko](API-Basic-Include-ko)
+[ru](API-Basic-Include) · [en](API-Basic-Include-en) · [uk](API-Basic-Include-uk) · [de](API-Basic-Include-de) · [fr](API-Basic-Include-fr) · [it](API-Basic-Include-it) · [es](API-Basic-Include-es) · [zh-tw](API-Basic-Include-zh-tw) · [ja](API-Basic-Include-ja) · [ko](API-Basic-Include-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

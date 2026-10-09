@@ -1,81 +1,120 @@
 # UO.GameServerIPString
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client & Connection](UO-Topic-client-connection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+Читает настроенный адрес сервера из глобальных настроек клиента.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GameServerIPString() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+String — Settings.GlobalSettings.IP либо пустая строка, если значение отсутствует.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- GameServerAddress в текущем bridge читает глобальную настройку IP. Это не DNS/сетевой запрос и не проверка адреса фактического peer; менеджерская сессия может иметь собственные параметры соединения.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает настроенный адрес сервера из глобальных настроек клиента. GameServerAddress в текущем bridge читает глобальную настройку IP. Это не DNS/сетевой запрос и не проверка адреса фактического peer; менеджерская сессия может иметь собственные параметры соединения.
+
+```csharp
+case "gameserveripstring": return new InjectionValue(bridge.GameServerAddress);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Итог внешней команды: String — Settings.GlobalSettings.IP либо пустая строка, если значение отсутствует.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прочитать адрес
 
 ```vb
+# Прочитать адрес
+#
+# Читает настроенный адрес сервера из глобальных настроек клиента.
+#
+# String — Settings.GlobalSettings.IP либо пустая строка, если значение отсутствует.
+
 SUB Main()
-    VAR result = UO.GameServerIPString()
+    # Возвращается текущая глобальная настройка IP.
+
+    # Возвращается текущая глобальная настройка IP.
+    VAR address = UO.GameServerIPString()
+    UO.Print(address)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Возвращается текущая глобальная настройка IP.
+
+### Проверить пустой адрес
 
 ```vb
+# Проверить пустой адрес
+#
+# Читает настроенный адрес сервера из глобальных настроек клиента.
+#
+# String — Settings.GlobalSettings.IP либо пустая строка, если значение отсутствует.
+
 SUB Main()
-    VAR result = UO.GameServerIPString()
-    UO.Print(CStr(result))
+    # Пустое значение означает отсутствие настройки, а не измеренный сетевой отказ.
+
+    # Пустое значение означает отсутствие настройки, а не измеренный сетевой отказ.
+    VAR address = UO.GameServerIPString()
+    IF Len(address) = 0 THEN
+        UO.Print('no configured address')
+    END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Пустое значение означает отсутствие настройки, а не измеренный сетевой отказ.
+
+### Сохранить снимок
 
 ```vb
-SUB Main()
-    VAR result = UO.GameServerIPString()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR result = UO.GameServerIPString()
-    UO.Print(CStr(result))
-END SUB
+# Сохранить снимок
+#
+# Читает настроенный адрес сервера из глобальных настроек клиента.
+#
+# String — Settings.GlobalSettings.IP либо пустая строка, если значение отсутствует.
 
 SUB Main()
-    ReadResult()
+    # Переменная сохраняет строку, полученную первым вызовом.
+
+    # Переменная сохраняет строку, полученную первым вызовом.
+    VAR address = UO.GameServerIPString()
+    WAIT(100)
+    UO.Print(address)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Переменная сохраняет строку, полученную первым вызовом.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-return new InjectionValue(bridge.GameServerAddress);
-```
+[ru](API-UO-GameServerIPString) · [en](API-UO-GameServerIPString-en) · [uk](API-UO-GameServerIPString-uk) · [de](API-UO-GameServerIPString-de) · [fr](API-UO-GameServerIPString-fr) · [it](API-UO-GameServerIPString-it) · [es](API-UO-GameServerIPString-es) · [zh-tw](API-UO-GameServerIPString-zh-tw) · [ja](API-UO-GameServerIPString-ja) · [ko](API-UO-GameServerIPString-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

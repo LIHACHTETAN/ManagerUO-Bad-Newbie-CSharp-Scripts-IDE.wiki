@@ -1,86 +1,172 @@
 # UO.FillNewWindow
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Очищает текстовое окно, добавляет одну строку и показывает его.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.FillNewWindow(S:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `S` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `S` — Текст строки; значение преобразуется в String.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — возвращаемого значения нет.
 
-`S` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Перед TextPrint выполняется TextClear; ранее накопленные строки удаляются.
+- TextPrint добавляет строку и сам показывает YokoTextWindowGump; TextOpen закрепляет открытое состояние. При переполнении буфера удаляются старейшие строки. Это отдельное текстовое окно, не серверный gump и не UO.GetInfo.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Очищает текстовое окно, добавляет одну строку и показывает его. В этой стадии вызываются `TextClear`, `TextPrint`, `TextOpen`. Перед TextPrint выполняется TextClear; ранее накопленные строки удаляются. TextPrint добавляет строку и сам показывает YokoTextWindowGump; TextOpen закрепляет открытое состояние. При переполнении буфера удаляются старейшие строки. Это отдельное текстовое окно, не серверный gump и не UO.GetInfo.
+
+```csharp
+case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.TextOpen(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. TextClear
+
+Метод `TextClear` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void TextClear()
+        {
+            _textWindow.Clear();
+            if (_textWindowOpen)
+                Invoke(() => YokoTextWindowGump.Show(_world, _textWindow));
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TextClear`.
+
+#### 3. TextPrint
+
+Метод `TextPrint` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void TextPrint(string text)
+        {
+            if (_textWindow.Count >= MaxTextWindowLines)
+                _textWindow.RemoveRange(0,
+                    _textWindow.Count - MaxTextWindowLines + 1);
+            _textWindow.Add(text ?? string.Empty);
+            _textWindowOpen = true;
+            Invoke(() =>
+            {
+                YokoTextWindowGump.Show(_world, _textWindow);
+                ReportStatus($"UO.TextPrint: {_textWindow.Count} line(s) visible");
+            });
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TextPrint`.
+
+#### 4. TextOpen
+
+Метод `TextOpen` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void TextOpen()
+        {
+            _textWindowOpen = true;
+            Invoke(() =>
+            {
+                YokoTextWindowGump.Show(_world, _textWindow);
+                ReportStatus("UO.TextOpen: text window is visible");
+            });
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TextOpen`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Показать строку
 
 ```vb
+# Показать строку
+#
+# Очищает текстовое окно, добавляет одну строку и показывает его.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.FillNewWindow(0)
+    # Текст передаётся в клиентское текстовое окно.
+
+    # Текст передаётся в клиентское текстовое окно.
+    UO.FillNewWindow('Status ready')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Текст передаётся в клиентское текстовое окно.
+
+### Текст из переменной
 
 ```vb
+# Текст из переменной
+#
+# Очищает текстовое окно, добавляет одну строку и показывает его.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.FillNewWindow(1)
+    # Строка формируется из локального текущего HP.
+
+    # Строка формируется из локального текущего HP.
+    VAR status = 'HP: '+STR(UO.GetHP())
+    UO.FillNewWindow(status)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Строка формируется из локального текущего HP.
+
+### Две последовательные строки
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # S
-    UO.FillNewWindow(arg1)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # S
-    UO.FillNewWindow(arg1)
-END SUB
+# Две последовательные строки
+#
+# Очищает текстовое окно, добавляет одну строку и показывает его.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    ReadResult()
+    # Вторая команда заменяет содержимое: остаётся second.
+
+    # Вторая команда заменяет содержимое: остаётся second.
+    UO.FillNewWindow('first')
+    UO.FillNewWindow('second')
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Вторая команда заменяет содержимое: остаётся second.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.TextOpen(); return InjectionValue.Unit;
-```
+[ru](API-UO-FillNewWindow) · [en](API-UO-FillNewWindow-en) · [uk](API-UO-FillNewWindow-uk) · [de](API-UO-FillNewWindow-de) · [fr](API-UO-FillNewWindow-fr) · [it](API-UO-FillNewWindow-it) · [es](API-UO-FillNewWindow-es) · [zh-tw](API-UO-FillNewWindow-zh-tw) · [ja](API-UO-FillNewWindow-ja) · [ko](API-UO-FillNewWindow-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

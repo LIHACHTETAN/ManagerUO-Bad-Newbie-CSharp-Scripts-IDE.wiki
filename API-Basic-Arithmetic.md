@@ -37,6 +37,7 @@ Integer для целочисленных +, -, * и унарного минус
 - Целочисленные +, -, *, смена знака при переполнении сохраняют младшие 32 бита; автоматического перехода к большему Integer нет. Для больших расчётов можно заранее преобразовать операнд в Decimal, если допустима приблизительность. Дробная арифметика имеет погрешность двоичного округления.
 - Обычные числовые операторы сами не разбирают текст. String+String соединяет строки, String+Integer вызывает ошибку. Для числового текста явно выбирайте преобразование, например CDbl. Инфиксный MOD использует более строгий разбор целочисленного текста, чем отдельная функция BasicMod.
 - Движок вычисляет операнды по порядку выражения, выбирает операцию по токену и создаёт InjectionValue. Сначала заканчивается вложенное выражение в скобках. Движения, ожидания или сети нет, если сам операнд не вызывает соответствующее API.
+- MOD: Дробное значение сначала усекается к нулю. Полученное целое должно быть в диапазоне -2147483648..2147483647; NaN, бесконечность и переполнение вызывают ошибку, которую можно обработать через TRY/CATCH. Это проверка до использования результата, а не ограничение числа ближайшей границей.
 
 ## Примеры
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

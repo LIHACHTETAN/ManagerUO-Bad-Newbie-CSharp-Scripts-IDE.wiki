@@ -127,6 +127,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/modifie
 
 ---
 
-[en](API-Basic-ParamArray-en) · [ru](API-Basic-ParamArray) · [uk](API-Basic-ParamArray-uk) · [fr](API-Basic-ParamArray-fr) · [de](API-Basic-ParamArray-de) · [it](API-Basic-ParamArray-it) · [es](API-Basic-ParamArray-es) · [zh-tw](API-Basic-ParamArray-zh-tw) · [ja](API-Basic-ParamArray-ja) · [ko](API-Basic-ParamArray-ko)
+[ru](API-Basic-ParamArray) · [en](API-Basic-ParamArray-en) · [uk](API-Basic-ParamArray-uk) · [de](API-Basic-ParamArray-de) · [fr](API-Basic-ParamArray-fr) · [it](API-Basic-ParamArray-it) · [es](API-Basic-ParamArray-es) · [zh-tw](API-Basic-ParamArray-zh-tw) · [ja](API-Basic-ParamArray-ja) · [ko](API-Basic-ParamArray-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

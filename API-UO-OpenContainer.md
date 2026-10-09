@@ -1,99 +1,131 @@
 # UO.OpenContainer
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Containers](UO-Topic-containers)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запрашивает открытие контейнера.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.OpenContainer(id:Any) -> Unit
 UO.OpenContainer(id:Any, timeout:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `timeout` | Delay/timeout in milliseconds; use a non-negative integer (for example 3000 = 3 seconds). |
+- `id` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `timeout` — Необязательный Integer, миллисекунды; по умолчанию 0. Отрицательное значение не добавляет ожидания.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- Bridge.OpenContainer вызывает UseObject(id), затем Wait(timeout), только если timeout>0. Пауза фиксированная; наличие/содержимое контейнера не проверяется.
+- Без timeout паузы нет. Не следует считать окончание паузы доказательством открытия или полной загрузки содержимого.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. OpenContainer
+
+Запрашивает открытие контейнера.
+
+Bridge.OpenContainer вызывает UseObject(id), затем Wait(timeout), только если timeout>0. Пауза фиксированная; наличие/содержимое контейнера не проверяется.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `OpenContainer`.
+
+#### 2. OpenContainer
+
+Bridge.OpenContainer вызывает UseObject(id), затем Wait(timeout), только если timeout>0. Пауза фиксированная; наличие/содержимое контейнера не проверяется.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `OpenContainer`.
+
+Без timeout паузы нет. Не следует считать окончание паузы доказательством открытия или полной загрузки содержимого.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.OpenContainer(0)
-END SUB
+# Прямой вызов
+#
+# Запрашивает открытие контейнера.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает открытие контейнера.
+
+    # Запрашивает открытие контейнера.
+    UO.OpenContainer("lasttarget")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает открытие контейнера.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.OpenContainer(0, 0)
-END SUB
+# Явный вариант
+#
+# Запрашивает открытие контейнера.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge.OpenContainer вызывает UseObject(id), затем Wait(timeout), только если timeout>0. Пауза
+    # фиксированная; наличие/содержимое контейнера не проверяется.
+
+    # Bridge.OpenContainer вызывает UseObject(id), затем Wait(timeout), только если timeout>0. Пауза фиксированная; наличие/содержимое контейнера не проверяется.
+    If UO.Exists("lasttarget") Then
+        UO.OpenContainer("lasttarget", 1000)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge.OpenContainer вызывает UseObject(id), затем Wait(timeout), только если timeout>0. Пауза фиксированная; наличие/содержимое контейнера не проверяется.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.OpenContainer(self)
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает открытие контейнера.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Без timeout паузы нет. Не следует считать окончание паузы доказательством открытия или полной
+    # загрузки содержимого.
+
+    # Без timeout паузы нет. Не следует считать окончание паузы доказательством открытия или полной загрузки содержимого.
+    Dim id = UO.GetSerial("lasttarget")
+    If UO.Exists(id) Then
+        UO.OpenContainer(id, 1000)
+        UO.Print(UO.GetName(id))
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = self # id
-    VAR arg2 = 1000 # timeout
-    UO.OpenContainer(arg1, arg2)
-END SUB
-```
+- Без timeout паузы нет. Не следует считать окончание паузы доказательством открытия или полной загрузки содержимого.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = self # id
-        UO.OpenContainer(arg1)
-    END IF
-END SUB
-```
+[ru](API-UO-OpenContainer) · [en](API-UO-OpenContainer-en) · [uk](API-UO-OpenContainer-uk) · [de](API-UO-OpenContainer-de) · [fr](API-UO-OpenContainer-fr) · [it](API-UO-OpenContainer-it) · [es](API-UO-OpenContainer-es) · [zh-tw](API-UO-OpenContainer-zh-tw) · [ja](API-UO-OpenContainer-ja) · [ko](API-UO-OpenContainer-ko)
 
-### Пример 6
-
-```vb
-SUB RunAction()
-    VAR arg1 = self # id
-    UO.OpenContainer(arg1)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.OpenContainer`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

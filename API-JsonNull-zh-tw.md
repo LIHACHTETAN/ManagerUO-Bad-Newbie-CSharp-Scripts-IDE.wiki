@@ -117,6 +117,6 @@ End Sub
 
 ---
 
-[en](API-JsonNull-en) · [ru](API-JsonNull) · [uk](API-JsonNull-uk) · [fr](API-JsonNull-fr) · [de](API-JsonNull-de) · [it](API-JsonNull-it) · [es](API-JsonNull-es) · [zh-tw](API-JsonNull-zh-tw) · [ja](API-JsonNull-ja) · [ko](API-JsonNull-ko)
+[ru](API-JsonNull) · [en](API-JsonNull-en) · [uk](API-JsonNull-uk) · [de](API-JsonNull-de) · [fr](API-JsonNull-fr) · [it](API-JsonNull-it) · [es](API-JsonNull-es) · [zh-tw](API-JsonNull-zh-tw) · [ja](API-JsonNull-ja) · [ko](API-JsonNull-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

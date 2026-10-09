@@ -144,6 +144,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeContainer-en) · [ru](API-UO-TradeContainer) · [uk](API-UO-TradeContainer-uk) · [fr](API-UO-TradeContainer-fr) · [de](API-UO-TradeContainer-de) · [it](API-UO-TradeContainer-it) · [es](API-UO-TradeContainer-es) · [zh-tw](API-UO-TradeContainer-zh-tw) · [ja](API-UO-TradeContainer-ja) · [ko](API-UO-TradeContainer-ko)
+[ru](API-UO-TradeContainer) · [en](API-UO-TradeContainer-en) · [uk](API-UO-TradeContainer-uk) · [de](API-UO-TradeContainer-de) · [fr](API-UO-TradeContainer-fr) · [it](API-UO-TradeContainer-it) · [es](API-UO-TradeContainer-es) · [zh-tw](API-UO-TradeContainer-zh-tw) · [ja](API-UO-TradeContainer-ja) · [ko](API-UO-TradeContainer-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

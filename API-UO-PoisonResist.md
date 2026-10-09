@@ -1,10 +1,9 @@
 # UO.PoisonResist
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает поле сопротивления текущего персонажа: яд.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.PoisonResist() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -74,7 +71,7 @@ Integer — знаковое значение статуса, -32768..32767 в �
 
 ## Примеры
 
-### Пример 1. Вывести сохранённое значение
+### Вывести сохранённое значение
 
 ```vb
 # Вывести сохранённое значение
@@ -99,7 +96,7 @@ END SUB
 
 - value хранит результат одного вызова. CStr форматирует число для журнала. Аргументов нет: читается свой персонаж.
 
-### Пример 2. Сравнить два снимка
+### Сравнить два снимка
 
 ```vb
 # Сравнить два снимка
@@ -127,7 +124,7 @@ END SUB
 
 - Между before и after стоит WAIT(500) миллисекунд; difference может быть отрицательной. Промежуточные обновления могут быть пропущены. Пауза относится к примеру, не к задержке API.
 
-### Пример 3. Полная функция проверки минимального сопротивления
+### Полная функция проверки минимального сопротивления
 
 ```vb
 # Полная функция проверки минимального сопротивления
@@ -163,3 +160,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - minimum=50 — пример требования, не предел клиента. ResistanceAtLeast отвергает отсутствующий Player, читает одно значение и возвращает Integer Boolean: 1=TRUE либо 0=FALSE по условию value >= minimum. Само сопротивление не Boolean. Функция полностью объявлена ниже.
+
+---
+
+[ru](API-UO-PoisonResist) · [en](API-UO-PoisonResist-en) · [uk](API-UO-PoisonResist-uk) · [de](API-UO-PoisonResist-de) · [fr](API-UO-PoisonResist-fr) · [it](API-UO-PoisonResist-it) · [es](API-UO-PoisonResist-es) · [zh-tw](API-UO-PoisonResist-zh-tw) · [ja](API-UO-PoisonResist-ja) · [ko](API-UO-PoisonResist-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

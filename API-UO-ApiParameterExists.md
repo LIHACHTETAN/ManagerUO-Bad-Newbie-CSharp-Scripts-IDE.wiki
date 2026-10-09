@@ -25,6 +25,33 @@ Integer 1, если регистрация существует, иначе 0. �
 
 - Регистр имён не важен. InjectionApi регистрирует библиотеку Basic без префикса, InjectionApiUO — игровые вызовы с UO. При старом коротком вызове анализатор выдаёт SC005 и подсказывает зарегистрированную замену UO.; скрытого выполнения старого вызова нет. Значения характеристик персонажа тоже требуют UO. ApiNameExists, ApiSignatureExists и ApiParameterExists убирают пробелы по краям и проверяют точное зарегистрированное имя, не дописывая префикс. Это проверка метаданных, не состояния сервера. Оператор рефлексии VB.NET GetType(TypeName) в движке не реализован.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ApiParameterExists
+
+Проверяет регистрацию значения runtime или именованного объекта. Регистр имён не важен. InjectionApi регистрирует библиотеку Basic без префикса, InjectionApiUO — игровые вызовы с UO. При старом коротком вызове анализатор выдаёт SC005 и подсказывает зарегистрированную замену UO.; скрытого выполнения старого вызова нет. Значения характеристик персонажа тоже требуют UO. ApiNameExists, ApiSignatureExists и ApiParameterExists убирают пробелы по краям и проверяют точное зарегистрированное имя, не дописывая префикс. Это проверка метаданных, не состояния сервера. Оператор рефлексии VB.NET GetType(TypeName) в движке не реализован.
+
+```csharp
+public int ApiParameterExists(string name)
+        {
+            string value = (name ?? string.Empty).Trim();
+            if (value.Length == 0)
+                return 0;
+
+            if (Metadata.ShortcutVariables.Any(item => item.Equals(value, StringComparison.OrdinalIgnoreCase)))
+                return 1;
+
+            return metadata.IntrinsicVariableExists(value) ? 1 : 0;
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ApiParameterExists`.
+
+Итог внешней команды: Integer 1, если регистрация существует, иначе 0. Допустимы сравнения с TRUE/FALSE либо 1/0. Результат не подтверждает существование игрового объекта, успех действия или разрешение сервера.
+
+
 ## Примеры
 
 ### UO.ApiParameterExists — 1
@@ -42,6 +69,7 @@ SUB Main()
     # Первый пример проверяет игровое имя с явным UO. и возвращает 1. Точное проверяемое имя и
     # количество аргументов, когда оно требуется, видны в вызове.
 
+    # Первый пример проверяет игровое имя с явным UO. и возвращает 1. Точное проверяемое имя и количество аргументов, когда оно требуется, видны в вызове.
     RETURN UO.ApiParameterExists('UO.GetHP')
 END SUB
 ```
@@ -66,6 +94,7 @@ SUB Main()
     # Int() — нет; backpack является селектором. Скрипт возвращает 1 либо "1:0" согласно показанным
     # вызовам.
 
+    # Второй пример проверяет Basic либо сохранённый селектор аргумента. Int(value) существует, Int() — нет; backpack является селектором. Скрипт возвращает 1 либо "1:0" согласно показанным вызовам.
     VAR name = 'backpack'
     RETURN UO.ApiParameterExists(name)
 END SUB
@@ -92,6 +121,7 @@ SUB Main()
     # передают имена/количество без изменений. Результат — 0 для проверок вызова и "0:1" для
     # проверки значений.
 
+    # Третий пример содержит полную вспомогательную функцию. Он сравнивает удалённую короткую форму или неподдерживаемую арность с доступной формой. Параметры name, first, second и count передают имена/количество без изменений. Результат — 0 для проверок вызова и "0:1" для проверки значений.
     RETURN CompareNames('GetHP','UO.GetHP')
 END SUB
 
@@ -106,6 +136,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiParameterExists) · [en](API-UO-ApiParameterExists-en) · [uk](API-UO-ApiParameterExists-uk) · [fr](API-UO-ApiParameterExists-fr) · [de](API-UO-ApiParameterExists-de) · [it](API-UO-ApiParameterExists-it) · [es](API-UO-ApiParameterExists-es) · [zh-tw](API-UO-ApiParameterExists-zh-tw) · [ja](API-UO-ApiParameterExists-ja) · [ko](API-UO-ApiParameterExists-ko)
+[ru](API-UO-ApiParameterExists) · [en](API-UO-ApiParameterExists-en) · [uk](API-UO-ApiParameterExists-uk) · [de](API-UO-ApiParameterExists-de) · [fr](API-UO-ApiParameterExists-fr) · [it](API-UO-ApiParameterExists-it) · [es](API-UO-ApiParameterExists-es) · [zh-tw](API-UO-ApiParameterExists-zh-tw) · [ja](API-UO-ApiParameterExists-ja) · [ko](API-UO-ApiParameterExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

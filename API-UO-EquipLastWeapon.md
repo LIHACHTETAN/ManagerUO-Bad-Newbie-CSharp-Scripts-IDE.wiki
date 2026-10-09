@@ -1,80 +1,134 @@
 # UO.EquipLastWeapon
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Запрашивает повторное экипирование последних сохранённых предметов правой и левой руки.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.EquipLastWeapon() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Bridge хранит _lastRightHand и _lastLeftHand. Ненулевой правый serial передаётся Equip(OneHanded), ненулевой левый — Equip(TwoHanded). Пустые записи пропускаются. Это два возможных запроса, а не атомарное подтверждённое восстановление сервером.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает повторное экипирование последних сохранённых предметов правой и левой руки. В этой стадии вызываются `EquipLastWeapon`. Bridge хранит _lastRightHand и _lastLeftHand. Ненулевой правый serial передаётся Equip(OneHanded), ненулевой левый — Equip(TwoHanded). Пустые записи пропускаются. Это два возможных запроса, а не атомарное подтверждённое восстановление сервером.
+
+```csharp
+case "equiplastweapon": bridge.EquipLastWeapon(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. EquipLastWeapon
+
+Метод `EquipLastWeapon` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void EquipLastWeapon()
+        {
+            if (_lastRightHand != 0) Equip((int)Layer.OneHanded, _lastRightHand);
+            if (_lastLeftHand != 0) Equip((int)Layer.TwoHanded, _lastLeftHand);
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `EquipLastWeapon`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Восстановить оружие
 
 ```vb
+# Восстановить оружие
+#
+# Запрашивает повторное экипирование последних сохранённых предметов правой и левой руки.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Используются только сохранённые bridge serial рук.
+
+    # Используются только сохранённые bridge serial рук.
     UO.EquipLastWeapon()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Используются только сохранённые bridge serial рук.
+
+### При наличии соединения
 
 ```vb
+# При наличии соединения
+#
+# Запрашивает повторное экипирование последних сохранённых предметов правой и левой руки.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.EquipLastWeapon()
+    # Проверка соединения выполняется перед отправкой запросов.
+
+    # Проверка соединения выполняется перед отправкой запросов.
+    IF UO.Connected THEN
+        UO.EquipLastWeapon()
+    END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Проверка соединения выполняется перед отправкой запросов.
+
+### Процедура восстановления
 
 ```vb
-SUB Main()
+# Процедура восстановления
+#
+# Запрашивает повторное экипирование последних сохранённых предметов правой и левой руки.
+#
+# Unit — возвращаемого значения нет.
+
+SUB RestoreWeapons()
+    # Не возвращает подтверждение экипирования.
     UO.EquipLastWeapon()
 END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    UO.EquipLastWeapon()
-END SUB
 
 SUB Main()
-    ReadResult()
+    # Полностью объявленный helper вызывает одно восстановление набора рук.
+
+    RestoreWeapons()
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Полностью объявленный helper вызывает одно восстановление набора рук.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.EquipLastWeapon(); return InjectionValue.Unit;
-```
+[ru](API-UO-EquipLastWeapon) · [en](API-UO-EquipLastWeapon-en) · [uk](API-UO-EquipLastWeapon-uk) · [de](API-UO-EquipLastWeapon-de) · [fr](API-UO-EquipLastWeapon-fr) · [it](API-UO-EquipLastWeapon-it) · [es](API-UO-EquipLastWeapon-es) · [zh-tw](API-UO-EquipLastWeapon-zh-tw) · [ja](API-UO-EquipLastWeapon-ja) · [ko](API-UO-EquipLastWeapon-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

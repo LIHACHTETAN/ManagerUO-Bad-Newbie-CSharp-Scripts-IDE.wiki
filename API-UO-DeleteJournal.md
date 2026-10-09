@@ -1,10 +1,9 @@
 # UO.DeleteJournal
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Удаляет строки из общего локального журнала.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.DeleteJournal() -> Unit
 UO.DeleteJournal(text:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,93 @@ Unit — нет возвращаемого значения. Не возвращ
 - Общий буфер доступен всем скриптам: удалённые строки перестают находиться. Снимки, ранее сохранённые другими скриптами, могут остаться, но их индекс станет -1.
 - Без текстового фильтра очищается весь буфер Classic UO, включая System. Локальный файл журнала и сообщения сервера не удаляются.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. DeleteJournal
+
+Удаляет строки из общего локального журнала. В этой стадии вызываются `DeleteJournal`. Общий буфер доступен всем скриптам: удалённые строки перестают находиться. Снимки, ранее сохранённые другими скриптами, могут остаться, но их индекс станет -1. Без текстового фильтра очищается весь буфер Classic UO, включая System. Локальный файл журнала и сообщения сервера не удаляются. Первичный справочник:  .
+
+```csharp
+public void DeleteJournal()
+        {
+            bridge.DeleteJournal();
+            SelectJournalEntry(null);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `DeleteJournal`.
+
+#### 2. DeleteJournal
+
+Метод `DeleteJournal` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void DeleteJournal(InjectionValue text) => DeleteJournal((string)text);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `DeleteJournal`.
+
+#### 3. DeleteJournal
+
+Метод `DeleteJournal` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `DeleteJournal`.
+
+```csharp
+public void DeleteJournal(string text)
+        {
+            bridge.DeleteJournal(text);
+            SelectJournalEntry(null);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `DeleteJournal`.
+
+#### 4. DeleteJournal
+
+Метод `DeleteJournal` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void DeleteJournal() => Invoke(() =>
+        {
+            JournalManager.Entries.Clear();
+            _journalLine = 0;
+            _journalMatchCount = 0;
+            _lastJournalMatch = null;
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `DeleteJournal`.
+
+#### 5. DeleteJournal
+
+Метод `DeleteJournal` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void DeleteJournal(string text) => Invoke(() =>
+        {
+            string[] patterns = SplitPatterns(text);
+            for (int i = JournalManager.Entries.Count - 1; i >= 0; --i)
+            {
+                if (Matches(JournalManager.Entries[i].Text, patterns))
+                {
+                    JournalManager.Entries.RemoveAt(i);
+                }
+            }
+            _journalLine = Math.Min(_journalLine, JournalManager.Entries.Count);
+            _journalMatchCount = 0;
+            _lastJournalMatch = null;
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `DeleteJournal`.
+
+Итог внешней команды: Unit — нет возвращаемого значения. Не возвращает число удалённых строк. Счётчик совпадений и выбор текущего скрипта сбрасываются.
+
+
 ## Примеры
 
-### Пример 1. Очистить выбранную область журнала
+### Очистить выбранную область журнала
 
 ```vb
 # Очистить выбранную область журнала
@@ -46,6 +127,7 @@ SUB Main()
     # Аргументов нет. Удаляются все строки общего буфера.
     # Счётчик последнего поиска становится 0; Print после очистки может добавить новую строку.
 
+    # Аргументов нет. Удаляются все строки общего буфера.
     UO.DeleteJournal()
     VAR count = UO.LineCount()
     UO.Print('Search matches after clear: ' + STR(count))
@@ -57,7 +139,7 @@ END SUB
 - Аргументов нет. Удаляются все строки общего буфера.
 - Счётчик последнего поиска становится 0; Print после очистки может добавить новую строку.
 
-### Пример 2. Очистить перед ожиданием
+### Очистить перед ожиданием
 
 ```vb
 # Очистить перед ожиданием
@@ -73,6 +155,7 @@ SUB Main()
     # Для исключения старых сообщений обычно достаточно метки времени; очистка затрагивает и другие
     # скрипты.
 
+    # Очистка выполняется до сохранения временной метки. 1000 — ограниченное ожидание в миллисекундах.
     UO.DeleteJournal()
     VAR started = Now()
     VAR found = UO.WaitJournalLine(started, 'notice', 1000)
@@ -85,7 +168,7 @@ END SUB
 - Очистка выполняется до сохранения временной метки. 1000 — ограниченное ожидание в миллисекундах.
 - Для исключения старых сообщений обычно достаточно метки времени; очистка затрагивает и другие скрипты.
 
-### Пример 3. Проверить сброс выбранной записи
+### Проверить сброс выбранной записи
 
 ```vb
 # Проверить сброс выбранной записи
@@ -99,6 +182,7 @@ SUB Main()
     # После очистки через текущий скрипт index=-1, даже если удалялась только часть буфера.
     # Переменная text сохраняет ранее прочитанную копию, а GetFoundedText уже очищен.
 
+    # После очистки через текущий скрипт index=-1, даже если удалялась только часть буфера.
     VAR text = UO.Journal(0)
     UO.DeleteJournal()
     VAR index = UO.LineIndex()
@@ -111,7 +195,7 @@ END SUB
 - После очистки через текущий скрипт index=-1, даже если удалялась только часть буфера.
 - Переменная text сохраняет ранее прочитанную копию, а GetFoundedText уже очищен.
 
-### Пример 4. Удалить только подходящий текст
+### Удалить только подходящий текст
 
 ```vb
 # Удалить только подходящий текст
@@ -127,6 +211,7 @@ SUB Main()
     # found=0 при отсутствии новых подходящих сообщений после удаления. Пустой шаблон в этой
     # реализации подходит всем строкам.
 
+    # text содержит две подстроки. Удаляются строки с любой из них без учёта регистра; остальные сообщения остаются.
     UO.DeleteJournal('notice|warning')
     VAR found = UO.InJournal('notice|warning', -1)
     UO.Print(STR(found))
@@ -137,3 +222,9 @@ END SUB
 
 - text содержит две подстроки. Удаляются строки с любой из них без учёта регистра; остальные сообщения остаются.
 - found=0 при отсутствии новых подходящих сообщений после удаления. Пустой шаблон в этой реализации подходит всем строкам.
+
+---
+
+[ru](API-UO-DeleteJournal) · [en](API-UO-DeleteJournal-en) · [uk](API-UO-DeleteJournal-uk) · [de](API-UO-DeleteJournal-de) · [fr](API-UO-DeleteJournal-fr) · [it](API-UO-DeleteJournal-it) · [es](API-UO-DeleteJournal-es) · [zh-tw](API-UO-DeleteJournal-zh-tw) · [ja](API-UO-DeleteJournal-ja) · [ko](API-UO-DeleteJournal-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -128,6 +128,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-ForEach-en) · [ru](API-Basic-ForEach) · [uk](API-Basic-ForEach-uk) · [fr](API-Basic-ForEach-fr) · [de](API-Basic-ForEach-de) · [it](API-Basic-ForEach-it) · [es](API-Basic-ForEach-es) · [zh-tw](API-Basic-ForEach-zh-tw) · [ja](API-Basic-ForEach-ja) · [ko](API-Basic-ForEach-ko)
+[ru](API-Basic-ForEach) · [en](API-Basic-ForEach-en) · [uk](API-Basic-ForEach-uk) · [de](API-Basic-ForEach-de) · [fr](API-Basic-ForEach-fr) · [it](API-Basic-ForEach-it) · [es](API-Basic-ForEach-es) · [zh-tw](API-Basic-ForEach-zh-tw) · [ja](API-Basic-ForEach-ja) · [ko](API-Basic-ForEach-ko)
 
-[Basic](Basic-Language-Manual-es)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

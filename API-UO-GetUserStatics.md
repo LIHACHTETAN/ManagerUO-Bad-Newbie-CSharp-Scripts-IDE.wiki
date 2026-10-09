@@ -1,75 +1,129 @@
 # UO.GetUserStatics
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает state.UserStatics.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetUserStatics() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Array строк [id, serializedText], отсортированных по id. Каждый id — Integer, serializedText — String; пустой словарь даёт пустой массив.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Читает state.UserStatics. Геометрическая запись хранится как "graphic|x|y|z|hue|map"; старые текстовые записи AddUserStatic могут иметь другой формат. Это локальные пользовательские записи, не все статики карты.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. GetUserStatics
+
+Читает state.UserStatics.
+
+Array строк [id, serializedText], отсортированных по id. Каждый id — Integer, serializedText — String; пустой словарь даёт пустой массив.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetUserStatics`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.GetUserStatics()
-END SUB
+# Прямой вызов
+#
+# Читает state.UserStatics.
+#
+# Array строк [id, serializedText], отсортированных по id. Каждый id — Integer, serializedText —
+# String; пустой словарь даёт пустой массив.
+
+Sub Main()
+    # Читает state.UserStatics.
+
+    # Читает state.UserStatics.
+    Dim records = UO.GetUserStatics()
+    UO.Print(UO.GetArrayLength(records))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает state.UserStatics.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.GetUserStatics()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Читает state.UserStatics.
+#
+# Array строк [id, serializedText], отсортированных по id. Каждый id — Integer, serializedText —
+# String; пустой словарь даёт пустой массив.
+
+Sub Main()
+    # Читает state.UserStatics. Геометрическая запись хранится как "graphic|x|y|z|hue|map"; старые
+    # текстовые записи AddUserStatic могут иметь другой формат. Это локальные пользовательские
+    # записи, не все статики карты.
+
+    # Читает state.UserStatics. Геометрическая запись хранится как "graphic|x|y|z|hue|map"; старые текстовые записи AddUserStatic могут иметь другой формат. Это локальные пользовательские записи, не все статики карты.
+    Dim records = UO.GetUserStatics()
+    If UO.GetArrayLength(records) > 0 Then
+        UO.Print(records[0][0])
+        UO.Print(records[0][1])
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Читает state.UserStatics. Геометрическая запись хранится как "graphic|x|y|z|hue|map"; старые текстовые записи AddUserStatic могут иметь другой формат. Это локальные пользовательские записи, не все статики карты.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.GetUserStatics()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает state.UserStatics.
+#
+# Array строк [id, serializedText], отсортированных по id. Каждый id — Integer, serializedText —
+# String; пустой словарь даёт пустой массив.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.GetUserStatics()
+    UO.Wait(500)
+    Dim after = UO.GetUserStatics()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.GetUserStatics()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-GetUserStatics) · [en](API-UO-GetUserStatics-en) · [uk](API-UO-GetUserStatics-uk) · [de](API-UO-GetUserStatics-de) · [fr](API-UO-GetUserStatics-fr) · [it](API-UO-GetUserStatics-it) · [es](API-UO-GetUserStatics-es) · [zh-tw](API-UO-GetUserStatics-zh-tw) · [ja](API-UO-GetUserStatics-ja) · [ko](API-UO-GetUserStatics-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.GetUserStatics`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

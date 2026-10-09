@@ -84,10 +84,6 @@ Integer：選定方塊已勾選時為 1 = TRUE；未勾選、缺少視窗或無�
 # 讀取同意核取方塊；三參數形式也能修改自己的方塊。
 #
 # Integer：選定方塊已勾選時為 1 = TRUE；未勾選、缺少視窗或無效側別時為 0 = FALSE。寫入傳回的是狀態，不是交易成功：取消勾選傳回 0。
-#
-# 這是邏輯結果：1 = TRUE，0 = FALSE。以 VAR result = command(...) 儲存後，可用 IF result = TRUE THEN 或 IF result
-# = 1 THEN；否定結果用 IF result = FALSE THEN 或 IF result = 0 THEN。TRUE/FALSE
-# 不加引號。只呼叫一次並儲存結果；重複呼叫可能再次執行動作或讀取已變更的狀態。
 
 SUB Main()
     # TradeCheck(0) 與 TradeCheck(0,1) 讀取第一個視窗的自己方塊；TradeCheck(0,2) 讀取對方方塊。不寫入，也不自動同意。
@@ -111,10 +107,6 @@ END SUB
 # 讀取同意核取方塊；三參數形式也能修改自己的方塊。
 #
 # Integer：選定方塊已勾選時為 1 = TRUE；未勾選、缺少視窗或無效側別時為 0 = FALSE。寫入傳回的是狀態，不是交易成功：取消勾選傳回 0。
-#
-# 這是邏輯結果：1 = TRUE，0 = FALSE。以 VAR result = command(...) 儲存後，可用 IF result = TRUE THEN 或 IF result
-# = 1 THEN；否定結果用 IF result = FALSE THEN 或 IF result = 0 THEN。TRUE/FALSE
-# 不加引號。只呼叫一次並儲存結果；重複呼叫可能再次執行動作或讀取已變更的狀態。
 
 SUB Main()
     # TradeCheck(0,0,FALSE) 取消自己的同意。TradeCheck(0,1,FALSE) 只讀對方：FALSE 不能改變對方同意。取消後傳回 0 是正常結果。
@@ -137,10 +129,6 @@ END SUB
 # 讀取同意核取方塊；三參數形式也能修改自己的方塊。
 #
 # Integer：選定方塊已勾選時為 1 = TRUE；未勾選、缺少視窗或無效側別時為 0 = FALSE。寫入傳回的是狀態，不是交易成功：取消勾選傳回 0。
-#
-# 這是邏輯結果：1 = TRUE，0 = FALSE。以 VAR result = command(...) 儲存後，可用 IF result = TRUE THEN 或 IF result
-# = 1 THEN；否定結果用 IF result = FALSE THEN 或 IF result = 0 THEN。TRUE/FALSE
-# 不加引號。只呼叫一次並儲存結果；重複呼叫可能再次執行動作或讀取已變更的狀態。
 
 SUB Main()
     # 輔助函式完整列出並由 Main 呼叫。範圍/ID 檢查可減少錯誤，但多次呼叫不是原子操作，視窗可能在其間改變。操作中的 expectedPartner 是保存的角色
@@ -168,6 +156,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

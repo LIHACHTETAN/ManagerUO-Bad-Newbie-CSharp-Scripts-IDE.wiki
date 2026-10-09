@@ -76,6 +76,7 @@ SUB Main()
     # Формула: Max(Abs(Xto-Xfrom), Abs(Yto-Yfrom)). При перестановке точек результат тот же. Это не
     # евклидово расстояние, не сумма разностей и не число шагов при обходе препятствия.
 
+    # От (100,100) до (103,104): абсолютные разности равны 3 и 4, максимум — 4. Main возвращает Integer 4.
     Return UO.Dist(100,100,103,104)
 END SUB
 ```
@@ -107,6 +108,7 @@ SUB Main()
     # Формула: Max(Abs(Xto-Xfrom), Abs(Yto-Yfrom)). При перестановке точек результат тот же. Это не
     # евклидово расстояние, не сумма разностей и не число шагов при обходе препятствия.
 
+    # От (100,100) до (101,99) расстояние равно 1. Отдельное сравнение distance<=2 даёт True=1. Main возвращает "1:1": первая единица — расстояние, вторая — логический результат сравнения.
     Dim distance=UO.Dist(100,100,101,99)
     Dim close=distance<=2
     Return CStr(distance) & ":" & CStr(close)
@@ -141,6 +143,7 @@ SUB Main()
     # Формула: Max(Abs(Xto-Xfrom), Abs(Yto-Yfrom)). При перестановке точек результат тот же. Это не
     # евклидово расстояние, не сумма разностей и не число шагов при обходе препятствия.
 
+    # UO.Dist возвращает 4. RebuildTileDistance вычисляет разности через Abs, сравнивает их и возвращает большую, также 4. Main возвращает "4:4". Помощник полностью приведён в примере и не является ещё одной командой движка.
     Dim actual=UO.Dist(100,100,103,104)
     Dim rebuilt=RebuildTileDistance(100,100,103,104)
     Return CStr(actual) & ":" & CStr(rebuilt)
@@ -164,6 +167,6 @@ End Function
 
 ---
 
-[en](API-UO-Dist-en) · [ru](API-UO-Dist) · [uk](API-UO-Dist-uk) · [fr](API-UO-Dist-fr) · [de](API-UO-Dist-de) · [it](API-UO-Dist-it) · [es](API-UO-Dist-es) · [zh-tw](API-UO-Dist-zh-tw) · [ja](API-UO-Dist-ja) · [ko](API-UO-Dist-ko)
+[ru](API-UO-Dist) · [en](API-UO-Dist-en) · [uk](API-UO-Dist-uk) · [de](API-UO-Dist-de) · [fr](API-UO-Dist-fr) · [it](API-UO-Dist-it) · [es](API-UO-Dist-es) · [zh-tw](API-UO-Dist-zh-tw) · [ja](API-UO-Dist-ja) · [ko](API-UO-Dist-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

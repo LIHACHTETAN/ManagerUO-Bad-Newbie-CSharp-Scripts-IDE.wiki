@@ -1,87 +1,136 @@
 # UO.WaitTargetObjectType
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Готовит последовательность из двух целей: явно заданный объект id и найденный на земле предмет графики type/цвета color. Если один из объектов не найден, следующая автоматическая цель отменяется.
+Готовит две последовательные цели: заданный объект и найденный предмет на земле.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.WaitTargetObjectType(id:Any, type:Any) -> Unit
 UO.WaitTargetObjectType(id:Any, type:Any, color:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
-| `type` | Graphic/body/tile ID. Use a decimal or 0x-prefixed hexadecimal value; wildcard -1/0xFFFF is valid only for overloads whose behavior documents wildcard matching. |
-| `color` | Hue/color value. Use decimal or 0x-prefixed hexadecimal; -1 means any/default hue only where the command explicitly supports it. |
+- `id` — Serial/ID объекта: Integer, числовая/hex-строка или установленный алиас, например "lasttarget". Это не graphic/type. До действия проверяйте загруженный объект.
+- `type` — Graphic/type второго предмета, Integer/hex/именованный type.
+- `color` — Необязательный hue второго предмета; -1 по умолчанию любой.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- Разрешает первый serial через GetObject; второй ищет FindType(type,color,1,-1,false). Если оба положительные, вызывает bridge.WaitTargetObject(first,second). Порядок целей сохраняется.
+- Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не ставятся. Ветка не обновляет TicksTarget и не использует предмет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. WaitTargetObjectType
+
+Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+
+Разрешает первый serial через GetObject; второй ищет FindType(type,color,1,-1,false). Если оба положительные, вызывает bridge.WaitTargetObject(first,second). Порядок целей сохраняется.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitTargetObjectType`.
+
+#### 2. FindType
+
+Разрешает первый serial через GetObject; второй ищет FindType(type,color,1,-1,false). Если оба положительные, вызывает bridge.WaitTargetObject(first,second). Порядок целей сохраняется.
+
+Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не ставятся. Ветка не обновляет TicksTarget и не использует предмет.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindType`.
+
+#### 3. WaitTargetObject
+
+Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не ставятся. Ветка не обновляет TicksTarget и не использует предмет.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitTargetObject`.
+
+Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не ставятся. Ветка не обновляет TicksTarget и не использует предмет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.WaitTargetObjectType(self, 0x0EED)
-END SUB
+# Прямой вызов
+#
+# Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+
+    # Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+    UO.WaitTargetObjectType("self", "0x0E21")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = self # id
-    VAR arg2 = 0x0EED # type
-    VAR arg3 = -1 # color
-    UO.WaitTargetObjectType(arg1, arg2, arg3)
-END SUB
+# Явный вариант
+#
+# Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Разрешает первый serial через GetObject; второй ищет FindType(type,color,1,-1,false). Если оба
+    # положительные, вызывает bridge.WaitTargetObject(first,second). Порядок целей сохраняется.
+
+    # Разрешает первый serial через GetObject; второй ищет FindType(type,color,1,-1,false). Если оба положительные, вызывает bridge.WaitTargetObject(first,second). Порядок целей сохраняется.
+    UO.WaitTargetObjectType("lasttarget", "0x0E21", -1)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Разрешает первый serial через GetObject; второй ищет FindType(type,color,1,-1,false). Если оба положительные, вызывает bridge.WaitTargetObject(first,second). Порядок целей сохраняется.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = self # id
-        VAR arg2 = 0x0EED # type
-        UO.WaitTargetObjectType(arg1, arg2)
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Готовит две последовательные цели: заданный объект и найденный предмет на земле.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не
+    # ставятся. Ветка не обновляет TicksTarget и не использует предмет.
+
+    # Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не ставятся. Ветка не обновляет TicksTarget и не использует предмет.
+    UO.WaitTargetObjectType("self", "0x0E21", -1)
+    UO.Print(UO.Waiting())
+    UO.CancelWaitTarget()
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB RunAction()
-    VAR arg1 = self # id
-    VAR arg2 = 0x0EED # type
-    UO.WaitTargetObjectType(arg1, arg2)
-END SUB
+- Если хотя бы одна цель отсутствует/неположительная — сообщение и CancelNextTarget, обе цели не ставятся. Ветка не обновляет TicksTarget и не использует предмет.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-WaitTargetObjectType) · [en](API-UO-WaitTargetObjectType-en) · [uk](API-UO-WaitTargetObjectType-uk) · [de](API-UO-WaitTargetObjectType-de) · [fr](API-UO-WaitTargetObjectType-fr) · [it](API-UO-WaitTargetObjectType-it) · [es](API-UO-WaitTargetObjectType-es) · [zh-tw](API-UO-WaitTargetObjectType-zh-tw) · [ja](API-UO-WaitTargetObjectType-ja) · [ko](API-UO-WaitTargetObjectType-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.WaitTargetObjectType`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

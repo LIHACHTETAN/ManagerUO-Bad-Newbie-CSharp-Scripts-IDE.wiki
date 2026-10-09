@@ -70,11 +70,6 @@ La funzione completa viene chiamata da Main. Controlli di limiti/ID riducono gli
 # Controlla se esiste una finestra di scambio sicuro aperta.
 #
 # Integer: 1 = TRUE se uno scambio è aperto, altrimenti 0 = FALSE.
-#
-# Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF result = TRUE
-# THEN o IF result = 1 THEN; per il risultato negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE senza virgolette. Chiamare una sola volta e salvare il risultato: un nuovo
-# richiamo può ripetere l’azione o leggere uno stato cambiato.
 
 SUB Main()
     # Una chiamata, salvata in value/result. 0 è il primo indice, 1 il primo numero (vedere
@@ -97,11 +92,6 @@ END SUB
 # Controlla se esiste una finestra di scambio sicuro aperta.
 #
 # Integer: 1 = TRUE se uno scambio è aperto, altrimenti 0 = FALSE.
-#
-# Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF result = TRUE
-# THEN o IF result = 1 THEN; per il risultato negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE senza virgolette. Chiamare una sola volta e salvare il risultato: un nuovo
-# richiamo può ripetere l’azione o leggere uno stato cambiato.
 
 SUB Main()
     # before/after sono istantanee separate da 500 millisecondi. La pausa non attende uno scambio
@@ -126,11 +116,6 @@ END SUB
 # Controlla se esiste una finestra di scambio sicuro aperta.
 #
 # Integer: 1 = TRUE se uno scambio è aperto, altrimenti 0 = FALSE.
-#
-# Risultato logico: 1 = TRUE, 0 = FALSE. Dopo VAR result = comando(...), usare IF result = TRUE
-# THEN o IF result = 1 THEN; per il risultato negativo, IF result = FALSE THEN o IF result = 0
-# THEN. TRUE/FALSE senza virgolette. Chiamare una sola volta e salvare il risultato: un nuovo
-# richiamo può ripetere l’azione o leggere uno stato cambiato.
 
 SUB Main()
     # La funzione completa viene chiamata da Main. Controlli di limiti/ID riducono gli errori ma le
@@ -152,6 +137,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-IsTrade-en) · [ru](API-UO-IsTrade) · [uk](API-UO-IsTrade-uk) · [fr](API-UO-IsTrade-fr) · [de](API-UO-IsTrade-de) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
+[ru](API-UO-IsTrade) · [en](API-UO-IsTrade-en) · [uk](API-UO-IsTrade-uk) · [de](API-UO-IsTrade-de) · [fr](API-UO-IsTrade-fr) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: fr -->
 
 Crée un objet de messagerie texte Telegram, Discord ou Viber. Un script peut signaler la fin d’une récolte ou vérifier une demande d’arrêt provenant d’un expéditeur autorisé. La création ne connecte pas le bot et n’envoie rien.
 
@@ -179,3 +179,9 @@ END SUB
 
 - À côté du script : viber-token.txt et viber-settings.json contenant {"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}. Configurer le relais HTTPS et remplacer trusted-subscriber-id. Résultat : texte ou chaîne vide.
 - Configurer votre bot. Exemples exécutés avec des réponses de test locales, sans destinataires réels.
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

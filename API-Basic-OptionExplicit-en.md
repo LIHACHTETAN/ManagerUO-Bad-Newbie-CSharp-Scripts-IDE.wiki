@@ -93,6 +93,6 @@ Runtime/InjectionRuntime.cs
 
 ---
 
-[en](API-Basic-OptionExplicit-en) · [ru](API-Basic-OptionExplicit) · [uk](API-Basic-OptionExplicit-uk) · [fr](API-Basic-OptionExplicit-fr) · [de](API-Basic-OptionExplicit-de) · [it](API-Basic-OptionExplicit-it) · [es](API-Basic-OptionExplicit-es) · [zh-tw](API-Basic-OptionExplicit-zh-tw) · [ja](API-Basic-OptionExplicit-ja) · [ko](API-Basic-OptionExplicit-ko)
+[ru](API-Basic-OptionExplicit) · [en](API-Basic-OptionExplicit-en) · [uk](API-Basic-OptionExplicit-uk) · [de](API-Basic-OptionExplicit-de) · [fr](API-Basic-OptionExplicit-fr) · [it](API-Basic-OptionExplicit-it) · [es](API-Basic-OptionExplicit-es) · [zh-tw](API-Basic-OptionExplicit-zh-tw) · [ja](API-Basic-OptionExplicit-ja) · [ko](API-Basic-OptionExplicit-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

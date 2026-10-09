@@ -1,8 +1,6 @@
 # UO.Followers
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: zh-tw -->
@@ -185,4 +183,8 @@ END SUB
 
 - CanAddFollower 是範例完整定義的 BASIC 輔助函式。extraSlots 是新增生物所需欄位，不是 type/ID。依快取回傳 1/True 或 0/False；不會馴服或召喚。實際行動前應再次檢查。
 
-[Русский](API-UO-Followers) · [English](API-UO-Followers-en) · [Українська](API-UO-Followers-uk) · [Deutsch](API-UO-Followers-de) · [Français](API-UO-Followers-fr) · [Italiano](API-UO-Followers-it) · [Español](API-UO-Followers-es) · [繁體中文](API-UO-Followers-zh-tw) · [日本語](API-UO-Followers-ja) · [한국어](API-UO-Followers-ko)
+---
+
+[ru](API-UO-Followers) · [en](API-UO-Followers-en) · [uk](API-UO-Followers-uk) · [de](API-UO-Followers-de) · [fr](API-UO-Followers-fr) · [it](API-UO-Followers-it) · [es](API-UO-Followers-es) · [zh-tw](API-UO-Followers-zh-tw) · [ja](API-UO-Followers-ja) · [ko](API-UO-Followers-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

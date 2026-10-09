@@ -1,11 +1,8 @@
 # UO.FunRunning
 
-[Русский](API-UO-FunRunning) · [English](API-UO-FunRunning-en) · [Українська](API-UO-FunRunning-uk) · [Deutsch](API-UO-FunRunning-de) · [Français](API-UO-FunRunning-fr) · [Italiano](API-UO-FunRunning-it) · [Español](API-UO-FunRunning-es) · [繁體中文](API-UO-FunRunning-zh-tw) · [日本語](API-UO-FunRunning-ja) · [한국어](API-UO-FunRunning-ko)
-
-[UO.CallSub](API-UO-CallSub) · [UO.FunRunning](API-UO-FunRunning) · [UO.SubExists](API-UO-SubExists)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ko -->
 
 선택한 프로시저의 활성 실행이 있는지 확인하며 일시 중지도 포함합니다. 이미 있는 감시 작업의 재시작을 방지합니다.
@@ -190,3 +187,9 @@ End Sub
 
 - Terminate에 원래 이름 WeightWatch를 전달하면 일시 중지 상태를 포함해 해당 작업만 취소됩니다. 다른 작업은 계속됩니다. Main은 별도 제어 작업으로 실행하십시오.
 - 각 예제를 별도 파일로 저장하고 IDE/관리자에서 로드한 뒤 Main을 실행해 다른 프로시저를 등록하십시오. WeightWatch/ManaWatch는 전체 정의를 포함하며 무게/마나를 3회 측정합니다. Wait(1000)은 1000밀리초이고 월드 안에서만 출력합니다. 유한한 감시이며 일시 중지는 시간을 늘립니다. 두 작업 예제에는 동시 프로시저 실행을 허용해야 합니다.
+
+---
+
+[ru](API-UO-FunRunning) · [en](API-UO-FunRunning-en) · [uk](API-UO-FunRunning-uk) · [de](API-UO-FunRunning-de) · [fr](API-UO-FunRunning-fr) · [it](API-UO-FunRunning-it) · [es](API-UO-FunRunning-es) · [zh-tw](API-UO-FunRunning-zh-tw) · [ja](API-UO-FunRunning-ja) · [ko](API-UO-FunRunning-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

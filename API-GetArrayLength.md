@@ -1,11 +1,8 @@
 # GetArrayLength
 
-[Русский](API-GetArrayLength) · [English](API-GetArrayLength-en) · [Українська](API-GetArrayLength-uk) · [Deutsch](API-GetArrayLength-de) · [Français](API-GetArrayLength-fr) · [Italiano](API-GetArrayLength-it) · [Español](API-GetArrayLength-es) · [繁體中文](API-GetArrayLength-zh-tw) · [日本語](API-GetArrayLength-ja) · [한국어](API-GetArrayLength-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ru -->
 
 Считает непосредственные ячейки массива для ограниченного перебора и безопасного чтения индекса.
@@ -64,6 +61,7 @@ SUB Main()
     # Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив.
     # В примерах заданы учебные данные, а не живой инвентарь.
 
+    # DIM amounts(2) создаёт три записи. Цикл обходит индексы 0..2 и возвращает 150. Количества складывает цикл, а не GetArrayLength.
     Dim amounts(2)
     amounts[0] = 50
     amounts[1] = 75
@@ -98,6 +96,7 @@ SUB Main()
     # Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив.
     # В примерах заданы учебные данные, а не живой инвентарь.
 
+    # В route две точки Array, в каждой по три ячейки координат. Результат 2|3, а не шесть. Персонаж не движется.
     Dim first(2)
     first[0] = 100
     first[1] = 200
@@ -135,6 +134,7 @@ SUB Main()
     # Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив.
     # В примерах заданы учебные данные, а не живой инвентарь.
 
+    # Строка даёт 0; Main возвращает no route до обращения к индексу. Проверка подходит и для пустого Array, но не различает эти случаи.
     Dim route = "not an array"
     If GetArrayLength(route) = 0 Then
         Return "no route"
@@ -147,3 +147,9 @@ END SUB
 
 - Строка даёт 0; Main возвращает no route до обращения к индексу. Проверка подходит и для пустого Array, но не различает эти случаи.
 - Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив. В примерах заданы учебные данные, а не живой инвентарь.
+
+---
+
+[ru](API-GetArrayLength) · [en](API-GetArrayLength-en) · [uk](API-GetArrayLength-uk) · [de](API-GetArrayLength-de) · [fr](API-GetArrayLength-fr) · [it](API-GetArrayLength-it) · [es](API-GetArrayLength-es) · [zh-tw](API-GetArrayLength-zh-tw) · [ja](API-GetArrayLength-ja) · [ko](API-GetArrayLength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

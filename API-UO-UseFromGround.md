@@ -1,10 +1,9 @@
 # UO.UseFromGround
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Ищет объект заданного graphic на земле/в мире и сразу вызывает его применение. Обычно используется для лежащих рядом предметов, например для открытия рюкзака. Важная особенность этого runtime: поиск основан на FindType и может найти также mobile с таким body; это не строго item-only выборка. Для предметов с явным радиусом и выбором ближайшего используйте UseType(..., ground, ...).
 
@@ -14,8 +13,6 @@
 UO.UseFromGround(type:Any) -> Integer
 UO.UseFromGround(type:Any, color:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -57,7 +54,7 @@ Integer — serial первого найденного объекта, пере�
 
 ## Примеры
 
-### Пример 1. Открыть лежащий рюкзак стандартного типа
+### Открыть лежащий рюкзак стандартного типа
 
 ```vb
 # Открыть лежащий рюкзак стандартного типа
@@ -89,7 +86,7 @@ END SUB
 
 - Только type; любой hue. Используются текущие FindDistance/FindVertical. bag — ID первого результата, а не обязательно ближайшего. Содержимое откроется только если сервер разрешит.
 
-### Пример 2. Применить рюкзак нужной окраски рядом на той же высоте
+### Применить рюкзак нужной окраски рядом на той же высоте
 
 ```vb
 SUB Main()
@@ -114,7 +111,7 @@ END SUB
 
 - Поиск ограничен двумя клетками и одинаковой Z. Цвет 0x0044 дан для примера: замените на hue своей вещи. Настройки восстанавливаются даже при ошибке.
 
-### Пример 3. Полная функция с явным радиусом поиска
+### Полная функция с явным радиусом поиска
 
 ```vb
 FUNCTION OpenGroundBagWithin(radius)
@@ -140,3 +137,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - radius задаёт FindDistance, а не третий аргумент UseFromGround. 3000 мс — время просмотра примера, не подтверждение открытия; тип окна 3 — контейнер. В Find* остаются результаты этого поиска.
+
+---
+
+[ru](API-UO-UseFromGround) · [en](API-UO-UseFromGround-en) · [uk](API-UO-UseFromGround-uk) · [de](API-UO-UseFromGround-de) · [fr](API-UO-UseFromGround-fr) · [it](API-UO-UseFromGround-it) · [es](API-UO-UseFromGround-es) · [zh-tw](API-UO-UseFromGround-zh-tw) · [ja](API-UO-UseFromGround-ja) · [ko](API-UO-UseFromGround-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

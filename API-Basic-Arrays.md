@@ -39,6 +39,7 @@ DIM и REDIM не возвращают значения (Unit). items[i] воз�
 - Индексы начинаются только с нуля. Инициализатор внутри DIM/REDIM, например DIM items[2]=5, отклоняется с SC014: заполняйте ячейки отдельными строками. Неверный индекс и чтение отсутствующего или неинициализированного элемента вызывают обрабатываемые ошибки.
 - Это диалект Basic проекта. Динамические виды элементов и многомерный PRESERVE отличаются от типизированных массивов VB.NET. Логическое значение в ячейке хранится как 1/0; произвольное число или длина массива не являются флагом успеха.
 - RETURN array возвращает ссылку на массив: данные остаются доступны после завершения функции. Присваивание результата другой переменной не копирует элементы. Это позволяет создавать массивы в общей функции и сохранять результат в поле Module. Самостоятельные запуски скрипта создают новые массивы при повторном выполнении DIM.
+- DIM / index: Дробное значение сначала усекается к нулю. Полученное целое должно быть в диапазоне -2147483648..2147483647; NaN, бесконечность и переполнение вызывают ошибку, которую можно обработать через TRY/CATCH. Это проверка до использования результата, а не ограничение числа ближайшей границей.
 
 ## Примеры
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

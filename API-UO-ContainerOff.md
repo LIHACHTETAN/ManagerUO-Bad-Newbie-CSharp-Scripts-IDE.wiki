@@ -1,77 +1,126 @@
 # UO.ContainerOff
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Containers](UO-Topic-containers)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Сбрасывает назначенный получающий контейнер runtime.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ContainerOff() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Вызывает UnsetReceivingContainer и записывает State.ReceivingContainer=0. Следующие операции Grab без явного назначения используют рюкзак, если он доступен. Предметы не перемещаются и окно контейнера не закрывается.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. UnsetReceivingContainer
+
+Сбрасывает назначенный получающий контейнер runtime. В этой стадии вызываются `UnsetReceivingContainer`. Вызывает UnsetReceivingContainer и записывает State.ReceivingContainer=0. Следующие операции Grab без явного назначения используют рюкзак, если он доступен. Предметы не перемещаются и окно контейнера не закрывается.
+
+```csharp
+public void UnsetReceivingContainer() => bridge.UnsetReceivingContainer();
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `UnsetReceivingContainer`.
+
+#### 2. UnsetReceivingContainer
+
+Метод `UnsetReceivingContainer` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. Читается или изменяется состояние `ReceivingContainer`.
+
+```csharp
+public void UnsetReceivingContainer() => State.ReceivingContainer = 0;
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UnsetReceivingContainer`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Сбросить назначение
 
 ```vb
+# Сбросить назначение
+#
+# Сбрасывает назначенный получающий контейнер runtime.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Состояние ReceivingContainer становится 0.
+
+    # Состояние ReceivingContainer становится 0.
     UO.ContainerOff()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Состояние ReceivingContainer становится 0.
+
+### Сброс после назначения
 
 ```vb
+# Сброс после назначения
+#
+# Сбрасывает назначенный получающий контейнер runtime.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Назначение очищается; действие не перемещает содержимое.
+
+    # Назначение очищается; действие не перемещает содержимое.
+    UO.SetReceivingContainer('backpack')
     UO.ContainerOff()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Назначение очищается; действие не перемещает содержимое.
+
+### Повторный сброс
 
 ```vb
+# Повторный сброс
+#
+# Сбрасывает назначенный получающий контейнер runtime.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    IF UO.Connected THEN
-        UO.ContainerOff()
-    END IF
-END SUB
-```
+    # Нулевое состояние допускает повторный сброс.
 
-### Пример 4
-
-```vb
-SUB RunAction()
+    # Нулевое состояние допускает повторный сброс.
+    UO.ContainerOff()
     UO.ContainerOff()
 END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`
+- Нулевое состояние допускает повторный сброс.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-ContainerOff) · [en](API-UO-ContainerOff-en) · [uk](API-UO-ContainerOff-uk) · [de](API-UO-ContainerOff-de) · [fr](API-UO-ContainerOff-fr) · [it](API-UO-ContainerOff-it) · [es](API-UO-ContainerOff-es) · [zh-tw](API-UO-ContainerOff-zh-tw) · [ja](API-UO-ContainerOff-ja) · [ko](API-UO-ContainerOff-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

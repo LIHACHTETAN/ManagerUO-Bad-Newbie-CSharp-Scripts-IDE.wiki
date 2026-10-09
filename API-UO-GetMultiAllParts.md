@@ -1,10 +1,9 @@
 # UO.GetMultiAllParts
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Multis & Houses](UO-Topic-multis-houses)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает записи компонент одного дома.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetMultiAllParts(MultiID:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,58 @@ Array<Array<Integer>>. Каждая строка содержит 9 полей: 
 - Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
 - Возвращаются известные, не удалённые компоненты HouseManager. Отдельная статика карты и land в этот список не входят. Строки являются снимком; фиксированный порядок или сортировка по Z не обещаются.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает записи компонент одного дома. В этой стадии вызываются `GetMultiAllParts`. Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера. Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial). Возвращаются известные, не удалённые компоненты HouseManager. Отдельная статика карты и land в этот список не входят. Строки являются снимком; фиксированный порядок или сортировка по Z не обещаются.
+
+```csharp
+case "getmultiallparts":
+                    return new InjectionValue((bridge.GetMultiAllParts(Arg(0)) ?? Array.Empty<int[]>())
+                        .Select(part => new InjectionValue((part ?? Array.Empty<int>()).Select(value => new InjectionValue(value)).ToArray())).ToArray());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetMultiAllParts
+
+Метод `GetMultiAllParts` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int[][] GetMultiAllParts(int multiId) => Invoke(() =>
+        {
+            if (!_world.HouseManager.TryGetHouse(unchecked((uint)multiId), out House house))
+                return Array.Empty<int[]>();
+
+            return house.Components
+                .Where(component => component != null && !component.IsDestroyed)
+                .Select(component => new[]
+                {
+                    (int)component.Graphic,
+                    (int)component.Hue,
+                    (int)component.X,
+                    (int)component.Y,
+                    (int)component.Z,
+                    component.MultiOffsetX,
+                    component.MultiOffsetY,
+                    component.MultiOffsetZ,
+                    multiId
+                })
+                .ToArray();
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetMultiAllParts`.
+
+Итог внешней команды: Array<Array<Integer>>. Каждая строка содержит 9 полей: [0] graphic/type компоненты, [1] hue, [2] мировой X, [3] мировой Y, [4] мировой Z, [5] multiOffsetX — смещение X от multi, [6] multiOffsetY — смещение Y, [7] multiOffsetZ — смещение Z, [8] multiSerial — serial дома. Нет компонент — пустой Array. Graphic не является ID; у отдельных статических компонент здесь нет собственного serial.
+
+
 ## Примеры
 
-### Пример 1. Посчитать компоненты
+### Посчитать компоненты
 
 ```vb
 # Посчитать компоненты
@@ -49,6 +95,7 @@ SUB Main()
     # Сначала выбирается загруженный дом.
     # Длина — число компонент, не их высота и не число домов.
 
+    # Сначала выбирается загруженный дом.
     VAR houses = UO.GetMultis()
     IF GetArrayLength(houses) = 0 THEN
         RETURN
@@ -63,7 +110,7 @@ END SUB
 - Сначала выбирается загруженный дом.
 - Длина — число компонент, не их высота и не число домов.
 
-### Пример 2. Прочитать graphic и положение первой компоненты
+### Прочитать graphic и положение первой компоненты
 
 ```vb
 # Прочитать graphic и положение первой компоненты
@@ -80,6 +127,7 @@ SUB Main()
     # parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
     # Индексы [5]/[6]/[7] вместо этого содержат относительные смещения.
 
+    # parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
     VAR houses = UO.GetMultis()
     IF GetArrayLength(houses) = 0 THEN
         RETURN
@@ -98,7 +146,7 @@ END SUB
 - parts[0] — первая строка массива. Её [0] — type, [2]/[3]/[4] — мировые X/Y/Z.
 - Индексы [5]/[6]/[7] вместо этого содержат относительные смещения.
 
-### Пример 3. Обойти компоненты и вывести владельцев
+### Обойти компоненты и вывести владельцев
 
 ```vb
 # Обойти компоненты и вывести владельцев
@@ -115,6 +163,7 @@ SUB Main()
     # [8] — serial дома, [7] — смещение Z компоненты.
     # Не передавайте part[0] в команду, ожидающую serial дома: это graphic отдельной компоненты.
 
+    # [8] — serial дома, [7] — смещение Z компоненты.
     VAR houses = UO.GetMultis()
     IF GetArrayLength(houses) = 0 THEN
         RETURN
@@ -133,3 +182,9 @@ END SUB
 
 - [8] — serial дома, [7] — смещение Z компоненты.
 - Не передавайте part[0] в команду, ожидающую serial дома: это graphic отдельной компоненты.
+
+---
+
+[ru](API-UO-GetMultiAllParts) · [en](API-UO-GetMultiAllParts-en) · [uk](API-UO-GetMultiAllParts-uk) · [de](API-UO-GetMultiAllParts-de) · [fr](API-UO-GetMultiAllParts-fr) · [it](API-UO-GetMultiAllParts-it) · [es](API-UO-GetMultiAllParts-es) · [zh-tw](API-UO-GetMultiAllParts-zh-tw) · [ja](API-UO-GetMultiAllParts-ja) · [ko](API-UO-GetMultiAllParts-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

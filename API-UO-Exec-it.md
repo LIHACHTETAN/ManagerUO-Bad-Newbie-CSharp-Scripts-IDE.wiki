@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-it) · [UO.Launch](API-UO-Launch-it) · [UO.CallSub](API-UO-CallSub-it) · [UO.FunRunning](API-UO-FunRunning-it) · [UO.SubExists](API-UO-SubExists-it)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: it -->
 
 Esegue un comando in forma testuale da console, utile per costruire nome o argomenti. Le chiamate dirette come UO.UseSkill("Hiding") sono più chiare nei normali script. Non valuta codice Basic arbitrario.
 
@@ -42,13 +40,13 @@ Le barre inverse Windows/UNC si conservano. Raddoppiare quella finale subito pri
 
 Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; funzione `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 Prima cerca un gestore UO compatibile, poi una Sub/Function locale del runtime con la giusta arità. Le chiamate locali sono sincrone. La forma speciale exec NomeProcedura chiede al manager un’attività separata senza argomenti; un nome sconosciuto in questa forma non avvia nulla. Non è un percorso di file.
 
 Unit: nessun valore. Scarta il risultato del comando o della Function locale; per ottenerlo usare una chiamata diretta. Il ritorno non conferma un’azione del server.
 
-Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; funzione `Exec / CallNativeSubrutine`.
+Sorgente del progetto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; funzione `Exec`.
 
 Sono fasi dell’implementazione del client, non comandi Basic aggiuntivi. Le procedure ausiliarie sono definite per intero.
 
@@ -167,3 +165,9 @@ END SUB
 **Spiegazione dei parametri e dell’esecuzione:**
 
 - Sostituire con un file Basic esistente che definisce Main. startscript carica il file e richiede Main. Gli apici interni fanno parte del comando console. Verificare gli errori nell’IDE: Exec non conferma l’avvio.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

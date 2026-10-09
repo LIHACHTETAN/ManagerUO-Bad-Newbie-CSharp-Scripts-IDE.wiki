@@ -79,6 +79,7 @@ SUB Main()
     # Integer >= 0: число активных запусков, включая приостановленные. Это количество, а не Boolean
     # и не индекс скрипта.
 
+    # Запускайте Sub Main. Число 0, где оно передано, обозначает индекс; пустые скобки означают отсутствие аргументов. Текст Print — только сообщение примера.
     Dim count=UO.GetScriptsCount()
     UO.Print(CStr(count))
 END SUB
@@ -107,6 +108,7 @@ SUB Main()
     # Integer >= 0: число активных запусков, включая приостановленные. Это количество, а не Boolean
     # и не индекс скрипта.
 
+    # Это отдельный пример совместного использования команд. Индексация массива начинается с нуля; перед обращением проверяйте длину. Wait(250), где он используется, ждёт 250 миллисекунд.
     Dim before=UO.GetScriptsCount()
     Wait(250)
     Dim after=UO.GetScriptsCount()
@@ -138,6 +140,7 @@ SUB Main()
     # Integer >= 0: число активных запусков, включая приостановленные. Это количество, а не Boolean
     # и не индекс скрипта.
 
+    # Под Main приведена функция целиком. Её параметры и результат объясняются отдельно от API-команды, которую она вызывает.
     If HasOtherScripts() Then
         UO.Print("Other executions are active")
     Else
@@ -159,6 +162,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptsCount-en) · [ru](API-UO-GetScriptsCount) · [uk](API-UO-GetScriptsCount-uk) · [fr](API-UO-GetScriptsCount-fr) · [de](API-UO-GetScriptsCount-de) · [it](API-UO-GetScriptsCount-it) · [es](API-UO-GetScriptsCount-es) · [zh-tw](API-UO-GetScriptsCount-zh-tw) · [ja](API-UO-GetScriptsCount-ja) · [ko](API-UO-GetScriptsCount-ko)
+[ru](API-UO-GetScriptsCount) · [en](API-UO-GetScriptsCount-en) · [uk](API-UO-GetScriptsCount-uk) · [de](API-UO-GetScriptsCount-de) · [fr](API-UO-GetScriptsCount-fr) · [it](API-UO-GetScriptsCount-it) · [es](API-UO-GetScriptsCount-es) · [zh-tw](API-UO-GetScriptsCount-zh-tw) · [ja](API-UO-GetScriptsCount-ja) · [ko](API-UO-GetScriptsCount-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

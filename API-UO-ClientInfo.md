@@ -1,8 +1,9 @@
 # UO.ClientInfo
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает краткие сведения о запущенном клиенте.
 
@@ -11,8 +12,6 @@
 ```text
 UO.ClientInfo() -> Array
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -45,7 +44,7 @@ Array из трёх String: [0] — название продукта, [1] — �
 
 ## Примеры
 
-### Пример 1. Прочитать все три поля
+### Прочитать все три поля
 
 ```vb
 # Прочитать все три поля
@@ -59,6 +58,7 @@ SUB Main()
     # 0 — продукт, 1 — версия, 2 — каталог. Значение версии берётся при запуске, в примере оно не
     # зафиксировано.
 
+    # 0 — продукт, 1 — версия, 2 — каталог. Значение версии берётся при запуске, в примере оно не зафиксировано.
     VAR info = UO.ClientInfo()
     UO.Print("Product: " + info[0])
     UO.Print("Client version: " + info[1])
@@ -70,7 +70,7 @@ END SUB
 
 - 0 — продукт, 1 — версия, 2 — каталог. Значение версии берётся при запуске, в примере оно не зафиксировано.
 
-### Пример 2. Перебрать массив
+### Перебрать массив
 
 ```vb
 # Перебрать массив
@@ -83,6 +83,7 @@ END SUB
 SUB Main()
     # GetArrayLength возвращает число полей. Последний допустимый индекс равен длине минус 1.
 
+    # GetArrayLength возвращает число полей. Последний допустимый индекс равен длине минус 1.
     VAR info = UO.ClientInfo()
     VAR i = 0
     WHILE i < GetArrayLength(info)
@@ -96,7 +97,7 @@ END SUB
 
 - GetArrayLength возвращает число полей. Последний допустимый индекс равен длине минус 1.
 
-### Пример 3. Полная функция получения подписи клиента
+### Полная функция получения подписи клиента
 
 ```vb
 # Полная функция получения подписи клиента
@@ -109,6 +110,7 @@ END SUB
 SUB Main()
     # ClientCaption возвращает строку из названия и версии. Исходный массив не изменяется.
 
+    # ClientCaption возвращает строку из названия и версии. Исходный массив не изменяется.
     UO.Print(ClientCaption())
 END SUB
 
@@ -124,3 +126,9 @@ END FUNCTION
 **Разбор параметров и выполнения:**
 
 - ClientCaption возвращает строку из названия и версии. Исходный массив не изменяется.
+
+---
+
+[ru](API-UO-ClientInfo) · [en](API-UO-ClientInfo-en) · [uk](API-UO-ClientInfo-uk) · [de](API-UO-ClientInfo-de) · [fr](API-UO-ClientInfo-fr) · [it](API-UO-ClientInfo-it) · [es](API-UO-ClientInfo-es) · [zh-tw](API-UO-ClientInfo-zh-tw) · [ja](API-UO-ClientInfo-ja) · [ko](API-UO-ClientInfo-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -163,6 +163,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindAtCoord-en) · [ru](API-UO-FindAtCoord) · [uk](API-UO-FindAtCoord-uk) · [fr](API-UO-FindAtCoord-fr) · [de](API-UO-FindAtCoord-de) · [it](API-UO-FindAtCoord-it) · [es](API-UO-FindAtCoord-es) · [zh-tw](API-UO-FindAtCoord-zh-tw) · [ja](API-UO-FindAtCoord-ja) · [ko](API-UO-FindAtCoord-ko)
+[ru](API-UO-FindAtCoord) · [en](API-UO-FindAtCoord-en) · [uk](API-UO-FindAtCoord-uk) · [de](API-UO-FindAtCoord-de) · [fr](API-UO-FindAtCoord-fr) · [it](API-UO-FindAtCoord-it) · [es](API-UO-FindAtCoord-es) · [zh-tw](API-UO-FindAtCoord-zh-tw) · [ja](API-UO-FindAtCoord-ja) · [ko](API-UO-FindAtCoord-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -10,8 +10,8 @@ Str(value) преобразует скалярное значение Basic в �
 ## Точный синтаксис
 
 ```text
-str(value:Integer) -> String
 str(value:Decimal) -> String
+str(value:Integer) -> String
 str(value:String) -> String
 ```
 
@@ -26,6 +26,23 @@ String: числовой текст в независимом от языка ф
 ## Поведение
 
 - Обе функции вычисляются локально без обращения к игре. Отсутствие аргумента — ошибка. Int() и Str() не читают характеристики: для этого служат UO.Int() и UO.Str(). Int проходит через BasicDouble и Math.Floor; Str выбирает соответствующую InternalSubrutines.Str с независимым от языка форматированием.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. Str
+
+Str(value) преобразует скалярное значение Basic в текст. Обе функции вычисляются локально без обращения к игре. Отсутствие аргумента — ошибка. Int() и Str() не читают характеристики: для этого служат UO.Int() и UO.Str(). Int проходит через BasicDouble и Math.Floor; Str выбирает соответствующую InternalSubrutines.Str с независимым от языка форматированием.
+
+```csharp
+public int Str() => bridge.Strength;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Str`.
+
+Итог внешней команды: String: числовой текст в независимом от языка формате либо исходная String без изменений. Перед положительным числом не добавляется пробел. Параметра количества знаков нет.
+
 
 ## Примеры
 
@@ -43,6 +60,7 @@ SUB Main()
     # value=42 имеет вид Integer. Str возвращает "42" без начального пробела; Main возвращает эту
     # String.
 
+    # value=42 имеет вид Integer. Str возвращает "42" без начального пробела; Main возвращает эту String.
     RETURN Str(42)
 END SUB
 ```
@@ -65,6 +83,7 @@ SUB Main()
     # amount=-12.5 имеет вид Decimal. Str сохраняет в text строку "-12.5" с точкой при любом языке
     # интерфейса. Main возвращает text, а amount остаётся числом.
 
+    # amount=-12.5 имеет вид Decimal. Str сохраняет в text строку "-12.5" с точкой при любом языке интерфейса. Main возвращает text, а amount остаётся числом.
     VAR amount = -12.5
     VAR text = Str(amount)
     RETURN text
@@ -89,6 +108,7 @@ SUB Main()
     # ItemLabel принимает name="ore" и count=3. Str(name) сохраняет имя, Str(count) даёт "3".
     # Функция соединяет обе строки через " x", и Main возвращает "ore x3".
 
+    # ItemLabel принимает name="ore" и count=3. Str(name) сохраняет имя, Str(count) даёт "3". Функция соединяет обе строки через " x", и Main возвращает "ore x3".
     RETURN ItemLabel("ore",3)
 END SUB
 
@@ -103,6 +123,6 @@ END SUB
 
 ---
 
-[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [fr](API-Str-fr) · [de](API-Str-de) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
+[ru](API-Str) · [en](API-Str-en) · [uk](API-Str-uk) · [de](API-Str-de) · [fr](API-Str-fr) · [it](API-Str-it) · [es](API-Str-es) · [zh-tw](API-Str-zh-tw) · [ja](API-Str-ja) · [ko](API-Str-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

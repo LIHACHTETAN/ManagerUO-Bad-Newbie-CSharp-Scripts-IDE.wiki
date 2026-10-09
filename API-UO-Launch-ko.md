@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec-ko) · [UO.Launch](API-UO-Launch-ko) · [UO.CallSub](API-UO-CallSub-ko) · [UO.FunRunning](API-UO-FunRunning-ko) · [UO.SubExists](API-UO-SubExists-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 운영체제에 로컬 프로그램이나 문서(전리품 보고서, 외부 도구 등)를 열도록 요청합니다. Basic 스크립트에는 StartScript를 사용합니다.
 
@@ -47,13 +45,13 @@ Integer: Process.Start가 프로세스 객체를 반환하면 1(True), 아니면
 
 프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 함수 `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 Launch는 종료를 기다리지 않고 stdout/stderr를 읽지 않으며 스크립트 중지로 프로그램을 종료하지 않습니다. hidden이 모든 GUI 창을 숨기는 것은 아닙니다. 요청 후 Process 객체를 해제해도 실행된 프로그램은 계속 동작합니다.
 
 Integer: Process.Start가 프로세스 객체를 반환하면 1(True), 아니면 0(False). 1/True 비교가 가능합니다. PID, 종료 코드, 완료 확인이 아닙니다. 예외는 오류와 0을 반환합니다. 기존 앱이 문서를 열 때 새 프로세스가 없을 수 있으므로 0이 항상 열기 실패를 뜻하지는 않습니다.
 
-프로젝트 소스: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 함수 `Launch / Process.Start`.
+프로젝트 소스: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 함수 `Launch`.
 
 클라이언트 구현 단계이며 추가 Basic 명령이 아닙니다. 예제의 보조 프로시저는 모두 정의되어 있습니다.
 
@@ -132,3 +130,9 @@ END SUB
 **매개변수 및 실행 설명:**
 
 - Windows/cmd.exe가 스크립트 폴더에 *.log 목록인 log-files.txt를 만들거나 덮어씁니다. 빈 세 번째 인수는 스크립트 폴더, True는 숨긴 콘솔입니다. Main의 True는 시작만 확인하므로 파일이 아직 준비되지 않았을 수 있습니다. 로그 없음이나 도구 오류는 이미 반환된 결과를 바꾸지 않습니다.
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

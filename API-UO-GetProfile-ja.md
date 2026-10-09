@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 サーバーのProfile画面用の公開人物紹介を読み、メモや文字列検索に使います。管理用設定プロファイルではありません。
 
@@ -39,13 +37,13 @@ String：見出し・末尾を除く本文。空文字列は有効な本文で�
 
 プロジェクトのソース: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 関数 `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 本文と下書きはセッションに保存。画面を閉じても公開せず、再表示でProfileを復元します。自分のProfileを明示的に閉じると変更を1回送信し、他人の文章は更新しません。新しい応答で置換、切断で消去。GetProfileは編集しません。
 
 SessionCharacterPanelsは完全なパケットを検査しセッションスレッドに保存。bridgeは画面なしで読みます。GetProfileは0xB8を送り25ms間隔で最大3秒待機。Trackは別マーカーを更新。ProfileGump/QuestArrowGumpは同じ記録を表示。矢印はGetGumpsCountに含めません。
 
-プロジェクトのソース: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 関数 `SessionCharacterPanels`.
+プロジェクトのソース: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 関数 `Profile`.
 
 String：見出し・末尾を除く本文。空文字列は有効な本文であり、3秒応答がない場合も空です。Booleanではありません。毎回要求を送りますが保存済み本文・画面の下書きはすぐ返し、新しいサーバー応答を保証しません。
 
@@ -129,3 +127,9 @@ END FUNCTION
 **パラメーターと実行の説明:**
 
 - HasPublicNote全体で存在と部分文字列を確認しtrue/falseを返します。"Guild"は例。空でもサーバー上のメモ不存在を証明しません。
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

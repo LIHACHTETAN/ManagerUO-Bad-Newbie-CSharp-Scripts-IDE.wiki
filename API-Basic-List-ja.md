@@ -134,6 +134,6 @@ https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?v
 
 ---
 
-[en](API-Basic-List-en) · [ru](API-Basic-List) · [uk](API-Basic-List-uk) · [fr](API-Basic-List-fr) · [de](API-Basic-List-de) · [it](API-Basic-List-it) · [es](API-Basic-List-es) · [zh-tw](API-Basic-List-zh-tw) · [ja](API-Basic-List-ja) · [ko](API-Basic-List-ko)
+[ru](API-Basic-List) · [en](API-Basic-List-en) · [uk](API-Basic-List-uk) · [de](API-Basic-List-de) · [fr](API-Basic-List-fr) · [it](API-Basic-List-it) · [es](API-Basic-List-es) · [zh-tw](API-Basic-List-zh-tw) · [ja](API-Basic-List-ja) · [ko](API-Basic-List-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

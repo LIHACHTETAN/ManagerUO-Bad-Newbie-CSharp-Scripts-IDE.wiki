@@ -1,79 +1,119 @@
 # UO.ShutdownWindows
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Conversion & Compatibility](UO-Topic-conversion-compatibility)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Зарегистрированное совместимое имя, выполнение которого в ClassicUO явно запрещено: выбрасывает NativeSubrutineException. Windows не выключается. Не используйте как рабочую команду завершения системы.
+Всегда отклоняет попытку выключения Windows из скрипта.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ShutdownWindows(state:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `state` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `state` — Legacy-аргумент сохранён в сигнатуре, но не используется: любой вызов блокируется.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Нормального результата нет: NativeSubrutineException с сообщением "shutdownwindows is intentionally blocked: scripts may not shut down Windows."
+
+## Поведение
+
+- ExecuteLegacyManualAlias сразу бросает исключение. Ни выключения, ни перезагрузки, ни запуска внешнего процесса не выполняется.
+- Все три примера намеренно показывают запрещённые вызовы и при запуске завершаются ошибкой. Их нельзя использовать как условие успешного выключения.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Всегда отклоняет попытку выключения Windows из скрипта.
+
+Нормального результата нет: NativeSubrutineException с сообщением "shutdownwindows is intentionally blocked: scripts may not shut down Windows."
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+Все три примера намеренно показывают запрещённые вызовы и при запуске завершаются ошибкой. Их нельзя использовать как условие успешного выключения.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Всегда отклоняет попытку выключения Windows из скрипта.
+#
+# Нормального результата нет: NativeSubrutineException с сообщением "shutdownwindows is
+# intentionally blocked: scripts may not shut down Windows."
+
+Sub Main()
+    # Всегда отклоняет попытку выключения Windows из скрипта.
+
+    # Всегда отклоняет попытку выключения Windows из скрипта.
+    UO.ShutdownWindows(0)
+End Sub
+```
+
+**Разбор параметров и выполнения:**
+
+- Всегда отклоняет попытку выключения Windows из скрипта.
+
+### Явный вариант
+
+```vb
+# Явный вариант
+#
+# Всегда отклоняет попытку выключения Windows из скрипта.
+#
+# Нормального результата нет: NativeSubrutineException с сообщением "shutdownwindows is
+# intentionally blocked: scripts may not shut down Windows."
+
+Sub Main()
+    # ExecuteLegacyManualAlias сразу бросает исключение. Ни выключения, ни перезагрузки, ни запуска
+    # внешнего процесса не выполняется.
+
+    # ExecuteLegacyManualAlias сразу бросает исключение. Ни выключения, ни перезагрузки, ни запуска внешнего процесса не выполняется.
     UO.ShutdownWindows(1)
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- ExecuteLegacyManualAlias сразу бросает исключение. Ни выключения, ни перезагрузки, ни запуска внешнего процесса не выполняется.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 1 # state
-        UO.ShutdownWindows(arg1)
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Всегда отклоняет попытку выключения Windows из скрипта.
+#
+# Нормального результата нет: NativeSubrutineException с сообщением "shutdownwindows is
+# intentionally blocked: scripts may not shut down Windows."
+
+Sub Main()
+    # Все три примера намеренно показывают запрещённые вызовы и при запуске завершаются ошибкой. Их
+    # нельзя использовать как условие успешного выключения.
+
+    # Все три примера намеренно показывают запрещённые вызовы и при запуске завершаются ошибкой. Их нельзя использовать как условие успешного выключения.
+    UO.Print("The next command is expected to fail")
+    UO.ShutdownWindows(0)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
 
-```vb
-SUB RunAction()
-    VAR arg1 = 1 # state
-    UO.ShutdownWindows(arg1)
-END SUB
+- Все три примера намеренно показывают запрещённые вызовы и при запуске завершаются ошибкой. Их нельзя использовать как условие успешного выключения.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ShutdownWindows) · [en](API-UO-ShutdownWindows-en) · [uk](API-UO-ShutdownWindows-uk) · [de](API-UO-ShutdownWindows-de) · [fr](API-UO-ShutdownWindows-fr) · [it](API-UO-ShutdownWindows-it) · [es](API-UO-ShutdownWindows-es) · [zh-tw](API-UO-ShutdownWindows-zh-tw) · [ja](API-UO-ShutdownWindows-ja) · [ko](API-UO-ShutdownWindows-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-throw new NativeSubrutineException("shutdownwindows is intentionally blocked: scripts may not shut down Windows.");
-                default:
-                    throw new NativeSubrutineException($"{name}: unknown or unregistered legacy API route.");
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

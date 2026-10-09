@@ -1,91 +1,135 @@
 # UO.RemoveNeckless
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Снять ожерелье
+Запрашивает снятие предмета со слоя Neck.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.RemoveNeckless() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- ExecuteLegacyManualAlias вызывает Unequip("Neck"). ConvertLayer выбирает числовой слой, bridge.Unequip запрашивает перенос в рюкзак.
+- Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после вызова читает только локальное состояние.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteLegacyManualAlias
+
+Запрашивает снятие предмета со слоя Neck.
+
+ExecuteLegacyManualAlias вызывает Unequip("Neck"). ConvertLayer выбирает числовой слой, bridge.Unequip запрашивает перенос в рюкзак.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. Unequip
+
+ExecuteLegacyManualAlias вызывает Unequip("Neck"). ConvertLayer выбирает числовой слой, bridge.Unequip запрашивает перенос в рюкзак.
+
+Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после вызова читает только локальное состояние.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Unequip`.
+
+#### 3. Unequip
+
+Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после вызова читает только локальное состояние.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Unequip`.
+
+Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после вызова читает только локальное состояние.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.RemoveNeckless()
-END SUB
-```
+# Прямой вызов
+#
+# Запрашивает снятие предмета со слоя Neck.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 2
+Sub Main()
+    # Запрашивает снятие предмета со слоя Neck.
 
-```vb
-SUB Main()
+    # Запрашивает снятие предмета со слоя Neck.
     UO.RemoveNeckless()
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Запрашивает снятие предмета со слоя Neck.
+
+### Явный вариант
 
 ```vb
-SUB Main()
+# Явный вариант
+#
+# Запрашивает снятие предмета со слоя Neck.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # ExecuteLegacyManualAlias вызывает Unequip("Neck"). ConvertLayer выбирает числовой слой,
+    # bridge.Unequip запрашивает перенос в рюкзак.
+
+    # ExecuteLegacyManualAlias вызывает Unequip("Neck"). ConvertLayer выбирает числовой слой, bridge.Unequip запрашивает перенос в рюкзак.
+    UO.Print(UO.ObjAtLayer("Neck"))
     UO.RemoveNeckless()
-END SUB
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- ExecuteLegacyManualAlias вызывает Unequip("Neck"). ConvertLayer выбирает числовой слой, bridge.Unequip запрашивает перенос в рюкзак.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.RemoveNeckless()
-    END IF
-END SUB
-```
+# Полная вспомогательная функция
+#
+# Запрашивает снятие предмета со слоя Neck.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 5
+Sub Main()
+    # Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной
+    # строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после
+    # вызова читает только локальное состояние.
 
-```vb
-SUB RunAction()
+    # Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после вызова читает только локальное состояние.
     UO.RemoveNeckless()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
+    UO.Wait(500)
+    UO.Print(UO.ObjAtLayer("Neck"))
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Результат внутреннего Unequip (1/0) у legacy-команды отбрасывается; вызывайте отдельной строкой. При отсутствии вещи/рюкзака запрос может не выполняться. Проверка ObjAtLayer после вызова читает только локальное состояние.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-Unequip("Neck"); break;
-```
+[ru](API-UO-RemoveNeckless) · [en](API-UO-RemoveNeckless-en) · [uk](API-UO-RemoveNeckless-uk) · [de](API-UO-RemoveNeckless-de) · [fr](API-UO-RemoveNeckless-fr) · [it](API-UO-RemoveNeckless-it) · [es](API-UO-RemoveNeckless-es) · [zh-tw](API-UO-RemoveNeckless-zh-tw) · [ja](API-UO-RemoveNeckless-ja) · [ko](API-UO-RemoveNeckless-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

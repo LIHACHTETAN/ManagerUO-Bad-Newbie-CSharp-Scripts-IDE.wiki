@@ -2,6 +2,10 @@
 
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
+## 55.0.28 — подготовка релиза
+
+[Изменения, ограничения и состояние проверок](Release-v55.0.28).
+
 ## Производительность Basic
 
 - изолированные рабочие контексты выполнения;

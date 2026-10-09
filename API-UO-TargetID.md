@@ -1,10 +1,9 @@
 # UO.TargetID
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает идентификатор текущего курсора цели.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.TargetID() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -28,9 +25,47 @@ Integer — 32 бита ID курсора, а не serial последнего �
 
 - LastTarget/GetSerial("lasttarget") относятся к выбранному объекту, TargetID — к запросу цели. Эти значения нельзя подменять друг другом.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Читает идентификатор текущего курсора цели.
+
+Зарегистрированные формы:
+```text
+UO.TargetID() -> Any
+```
+
+LastTarget/GetSerial("lasttarget") относятся к выбранному объекту, TargetID — к запросу цели. Эти значения нельзя подменять друг другом.
+
+Проверенный фрагмент C#:
+```csharp
+case "targetid": return new InjectionValue(bridge.GetTargetCursorId());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetTargetCursorId
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+LastTarget/GetSerial("lasttarget") относятся к выбранному объекту, TargetID — к запросу цели. Эти значения нельзя подменять друг другом.
+
+Проверенный фрагмент C#:
+```csharp
+public int GetTargetCursorId() => Invoke(() => unchecked((int)_world.TargetManager.CurrentCursorId));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetTargetCursorId`.
+
+Integer — 32 бита ID курсора, а не serial последнего объекта. При отсутствии курсора возвращается 0. Если старший бит установлен, Integer отрицателен; Int2Hex сохраняет его биты. Реальный cursorID=0 и локальный прицел также могут давать 0: проверяйте TargetPresent для определения активности. В этом клиенте специальная ненулевая подстановка для нулевого ID не используется.
+
+
 ## Примеры
 
-### Пример 1. Вывести ID активного курсора
+### Вывести ID активного курсора
 
 ```vb
 # Вывести ID активного курсора
@@ -58,7 +93,7 @@ END SUB
 - Аргументов нет.
 - Int2Hex позволяет увидеть все биты ID, включая старший бит.
 
-### Пример 2. Различить два вида ID
+### Различить два вида ID
 
 ```vb
 # Различить два вида ID
@@ -87,7 +122,7 @@ END SUB
 - cursor — ID прицела, object — serial объекта.
 - В TargetToObject передают object, а не cursor.
 
-### Пример 3. Проверить после ожидания
+### Проверить после ожидания
 
 ```vb
 # Проверить после ожидания
@@ -117,3 +152,9 @@ END SUB
 
 - 1000 — тайм-аут ожидания в миллисекундах.
 - Признаком появления служит результат WaitForTarget; знак cursor для этого не проверяется.
+
+---
+
+[ru](API-UO-TargetID) · [en](API-UO-TargetID-en) · [uk](API-UO-TargetID-uk) · [de](API-UO-TargetID-de) · [fr](API-UO-TargetID-fr) · [it](API-UO-TargetID-it) · [es](API-UO-TargetID-es) · [zh-tw](API-UO-TargetID-zh-tw) · [ja](API-UO-TargetID-ja) · [ko](API-UO-TargetID-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

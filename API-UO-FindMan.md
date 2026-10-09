@@ -1,10 +1,9 @@
 # UO.FindMan
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Находит один serial по notoriety, расстоянию, высоте, телу и hue. Применяется для предварительного выбора цели без автоматической атаки.
 
@@ -20,8 +19,6 @@ UO.FindMan(notoriety:Any, distance:Any, nearest:Any, maxZ:Any, body:Any) -> Any
 UO.FindMan(notoriety:Any, distance:Any, nearest:Any, maxZ:Any, body:Any, color:Any) -> Any
 UO.FindMan(notoriety:Any, distance:Any, nearest:Any, maxZ:Any, body:Any, color:Any, includeSelf:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -72,7 +69,7 @@ Integer serial, либо 0 без результата. Проверяйте id 
 
 ## Примеры
 
-### Пример 1. Найти и сохранить ближайшего союзника
+### Найти и сохранить ближайшего союзника
 
 ```vb
 SUB Main()
@@ -89,7 +86,7 @@ END SUB
 
 - 2 — Ally, 12 — радиус. Остальное: nearest=true, maxZ=FindVertical(), любое body/hue, self исключён. Команда только сохраняет цель, не атакует.
 
-### Пример 2. Указать каждое условие перед дальнейшим действием
+### Указать каждое условие перед дальнейшим действием
 
 ```vb
 SUB Main()
@@ -114,7 +111,7 @@ END SUB
 
 - Проверка IsDead выполнена отдельно. body задаёт тела; bodyHue=-1 не ограничивает их hue. По одежде эта команда не классифицирует.
 
-### Пример 3. Найти первый mobile с конкретным hue
+### Найти первый mobile с конкретным hue
 
 ```vb
 SUB Main()
@@ -131,3 +128,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Первый -1 отключает notoriety, второй -1 отключает body. false в третьей позиции выключает сортировку; последний false исключает self. Hue одежды не проверяется.
+
+---
+
+[ru](API-UO-FindMan) · [en](API-UO-FindMan-en) · [uk](API-UO-FindMan-uk) · [de](API-UO-FindMan-de) · [fr](API-UO-FindMan-fr) · [it](API-UO-FindMan-it) · [es](API-UO-FindMan-es) · [zh-tw](API-UO-FindMan-zh-tw) · [ja](API-UO-FindMan-ja) · [ko](API-UO-FindMan-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

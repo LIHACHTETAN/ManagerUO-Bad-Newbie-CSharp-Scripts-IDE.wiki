@@ -1,10 +1,9 @@
 # UO.GetIgnoreList
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Показывает конкретные ID, добавленные в serial-фильтр через Ignore. Помогает проверить, какие уже обработанные предметы исключены из повторного поиска. Именованные правила type/hue из AddIgnoreList в этот массив не входят.
 
@@ -13,8 +12,6 @@
 ```text
 UO.GetIgnoreList() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,37 @@ Array<Integer> — serial из Ignore-списка по возрастанию �
 - Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial).
 - В клиенте набор принадлежит общему состоянию скриптов профиля. Массив является копией: IgnoreOff(serial) снимает одно исключение, IgnoreReset очищает все serial. Они не отключают выбранные правила type/hue; для них нужны SelectIgnoreList, DeleteIgnoreList или ClearIgnoreList. GetContent/GetEquipment и GetWorldItems без аргументов сами этот фильтр не применяют.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Показывает конкретные ID, добавленные в serial-фильтр через Ignore. Помогает проверить, какие уже обработанные предметы исключены из повторного поиска. Именованные правила type/hue из AddIgnoreList в этот массив не входят. В этой стадии вызываются `GetIgnoreList`. Читаются данные, уже загруженные клиентом. Команда не открывает контейнер, не перемещает предметы и не загружает объекты со всего сервера. Array — массив с индексами от 0. Сохраняйте его в VAR, проверяйте GetArrayLength перед доступом. Элементы могут исчезнуть из мира после создания снимка: перед действием проверяйте Exists(serial). В клиенте набор принадлежит общему состоянию скриптов профиля. Массив является копией: IgnoreOff(serial) снимает одно исключение, IgnoreReset очищает все serial. Они не отключают выбранные правила type/hue; для них нужны SelectIgnoreList, DeleteIgnoreList или ClearIgnoreList. GetContent/GetEquipment и GetWorldItems без аргументов сами этот фильтр не применяют.
+
+```csharp
+case "getignorelist":
+                    return new InjectionValue(bridge.GetIgnoreList().Select(value => new InjectionValue(value)).ToArray());
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GetIgnoreList
+
+Метод `GetIgnoreList` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. Читается или изменяется состояние `IgnoredSerials`.
+
+```csharp
+public int[] GetIgnoreList() => State.IgnoredSerials.OrderBy(serial => serial).ToArray();
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetIgnoreList`.
+
+Итог внешней команды: Array<Integer> — serial из Ignore-списка по возрастанию числового ID. Пустой Array при пустом списке. ID могут уже не существовать в мире; это правила поиска, не список видимых предметов.
+
+
 ## Примеры
 
-### Пример 1. Получить размер списка
+### Получить размер списка
 
 ```vb
 # Получить размер списка
@@ -49,6 +74,7 @@ SUB Main()
     # именованные правила type/hue отсутствуют.
     # Длина — число записей/ID. Это не сумма Amount в стопках. Пустой список даёт 0.
 
+    # Параметров нет; читается снимок явных serial-исключений. Пустой массив не означает, что именованные правила type/hue отсутствуют.
     VAR items = UO.GetIgnoreList()
     UO.Print(STR(GetArrayLength(items)))
 END SUB
@@ -59,7 +85,7 @@ END SUB
 - Параметров нет; читается снимок явных serial-исключений. Пустой массив не означает, что именованные правила type/hue отсутствуют.
 - Длина — число записей/ID. Это не сумма Amount в стопках. Пустой список даёт 0.
 
-### Пример 2. Обойти все найденные ID
+### Обойти все найденные ID
 
 ```vb
 # Обойти все найденные ID
@@ -77,6 +103,7 @@ SUB Main()
     # items[i] — числовой serial. Hex используется только для вывода. Цикл не обращается за
     # последним индексом.
 
+    # Параметров нет; читается снимок явных serial-исключений. Пустой массив не означает, что именованные правила type/hue отсутствуют.
     VAR items = UO.GetIgnoreList()
     VAR i = 0
     WHILE i < GetArrayLength(items)
@@ -91,7 +118,7 @@ END SUB
 - Параметров нет; читается снимок явных serial-исключений. Пустой массив не означает, что именованные правила type/hue отсутствуют.
 - items[i] — числовой serial. Hex используется только для вывода. Цикл не обращается за последним индексом.
 
-### Пример 3. Проверить первую запись перед чтением
+### Проверить первую запись перед чтением
 
 ```vb
 # Проверить первую запись перед чтением
@@ -109,6 +136,7 @@ SUB Main()
     # Проверяются две разные вещи: запись в снимке и существование объекта сейчас. Порядок без явной
     # сортировки не означает близость.
 
+    # Параметров нет; читается снимок явных serial-исключений. Пустой массив не означает, что именованные правила type/hue отсутствуют.
     VAR items = UO.GetIgnoreList()
     IF GetArrayLength(items) > 0 THEN
         VAR first = items[0]
@@ -125,3 +153,9 @@ END SUB
 
 - Параметров нет; читается снимок явных serial-исключений. Пустой массив не означает, что именованные правила type/hue отсутствуют.
 - Проверяются две разные вещи: запись в снимке и существование объекта сейчас. Порядок без явной сортировки не означает близость.
+
+---
+
+[ru](API-UO-GetIgnoreList) · [en](API-UO-GetIgnoreList-en) · [uk](API-UO-GetIgnoreList-uk) · [de](API-UO-GetIgnoreList-de) · [fr](API-UO-GetIgnoreList-fr) · [it](API-UO-GetIgnoreList-it) · [es](API-UO-GetIgnoreList-es) · [zh-tw](API-UO-GetIgnoreList-zh-tw) · [ja](API-UO-GetIgnoreList-ja) · [ko](API-UO-GetIgnoreList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC) · [Chr](API-Chr) · [len](API-len) · [StrComp](API-StrComp)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Сравнивает имена или текст команды, когда нужны точное равенство и определённый порядок.
 
@@ -35,13 +31,13 @@ Integer: -1, если left раньше right; 0 при равенстве; 1, �
 
 BasicStrComp вызывает String.Compare в режиме Ordinal; Math.Sign сводит результат к -1, 0 либо 1.
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 BasicStrComp вызывает String.Compare в режиме Ordinal; Math.Sign сводит результат к -1, 0 либо 1.
 
 Integer: -1, если left раньше right; 0 при равенстве; 1, если позже. Сравнение порядковое по UTF-16 с учётом регистра. Это не Boolean: равенство проверяется через result = 0. Обычный If StrComp(...) истинен при НЕРАВНЫХ строках.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicStrComp / String.Compare / Math.Sign`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicStrComp`.
 
 Не зависит от языка интерфейса, не выполняет языковую сортировку и не игнорирует регистр. Если правило не учитывает регистр, явно применяйте LCase или UCase. Аргументы не меняются.
 
@@ -65,6 +61,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # Trim и LCase превращают " STOP " в stop. Явное сравнение результата с 0 возвращает True (1). Это проверка текста, а не остановка выполняющегося скрипта.
     Dim action = LCase(Trim(" STOP "))
     If StrComp(action, "stop") = 0 Then
         Return True
@@ -95,6 +92,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # zinc располагается после iron, поэтому локальные переменные меняются местами. Main возвращает iron|zinc; это порядковое сравнение, не сортировка всего инвентаря.
     Dim first = "zinc"
     Dim second = "iron"
     If StrComp(first, second) > 0 Then
@@ -128,6 +126,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # ContainsExact разбивает заданный список по | и сравнивает каждый элемент с Ore. True (1) возвращается только при точном совпадении; одно ore не совпало бы с Ore.
     Return ContainsExact("ore|Ore|wood", "Ore")
 END SUB
 
@@ -145,3 +144,9 @@ End Function
 
 - ContainsExact разбивает заданный список по | и сравнивает каждый элемент с Ore. True (1) возвращается только при точном совпадении; одно ore не совпало бы с Ore.
 - Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

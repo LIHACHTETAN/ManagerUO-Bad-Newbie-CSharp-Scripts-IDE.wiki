@@ -1,74 +1,162 @@
 # UO.AddJournalIgnore
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Добавляет регистронезависимый текстовый фильтр в JournalManager самого ClassicUO.
+Добавляет локальный текстовый фильтр для записей игрового журнала ClassicUO.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.AddJournalIgnore(Str:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Str` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `Str` — непустой текстовый фрагмент для поиска в тексте записи журнала.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+`Unit`. Команда не возвращает число совпадений.
+
+## Поведение
+
+- Текст обрезается по краям; пустая строка не добавляется. При проверке записи поиск подстроки выполняется без учёта регистра. Совпавшая запись скрывается локально в журнале клиента; сервер не получает фильтр. `UO.ClearJournalIgnore()` очищает все добавленные текстовые фильтры. Уже отображённые записи не восстанавливаются при очистке.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Добавляет локальный текстовый фильтр для записей игрового журнала ClassicUO. В этой стадии вызываются `AddJournalIgnore`. Текст обрезается по краям; пустая строка не добавляется. При проверке записи поиск подстроки выполняется без учёта регистра. Совпавшая запись скрывается локально в журнале клиента; сервер не получает фильтр. `UO.ClearJournalIgnore()` очищает все добавленные текстовые фильтры. Уже отображённые записи не восстанавливаются при очистке.
+
+```csharp
+case "addjournalignore": bridge.AddJournalIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. AddJournalIgnore
+
+Метод `AddJournalIgnore` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddYokoIgnoredText(text));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `AddJournalIgnore`.
+
+#### 3. AddYokoIgnoredText
+
+Метод `AddYokoIgnoredText` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static void AddYokoIgnoredText(string text)
+        {
+            if (!string.IsNullOrWhiteSpace(text))
+                _yokoIgnoredText.Add(text.Trim());
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `AddYokoIgnoredText`.
+
+#### 4. ShouldDisplay
+
+Метод `ShouldDisplay` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static bool ShouldDisplay(JournalEntry entry)
+        {
+            if (entry == null)
+                return false;
+            if (!string.IsNullOrWhiteSpace(entry.Name) && _yokoIgnoredUsers.Contains(entry.Name.Trim()))
+                return false;
+            foreach (string ignored in _yokoIgnoredText)
+            {
+                if ((entry.Text ?? string.Empty).IndexOf(ignored, StringComparison.OrdinalIgnoreCase) >= 0)
+                    return false;
+            }
+            return true;
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `ShouldDisplay`.
+
+Итог внешней команды: `Unit`. Команда не возвращает число совпадений.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Скрывать новые записи, содержащие эту фразу.
 
 ```vb
+# Скрывать новые записи, содержащие эту фразу.
+#
+# Добавляет локальный текстовый фильтр для записей игрового журнала ClassicUO.
+#
+# `Unit`. Команда не возвращает число совпадений.
+
 SUB Main()
-    UO.AddJournalIgnore('example')
+    # Скрывать новые записи, содержащие эту фразу.
+
+    # Скрывать новые записи, содержащие эту фразу.
+    UO.AddJournalIgnore('You see')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Скрывать новые записи, содержащие эту фразу.
+
+### Фильтр ищет подстроку без учёта регистра.
 
 ```vb
+# Фильтр ищет подстроку без учёта регистра.
+#
+# Добавляет локальный текстовый фильтр для записей игрового журнала ClassicUO.
+#
+# `Unit`. Команда не возвращает число совпадений.
+
 SUB Main()
-    VAR arg1 = 'example' # Str
-    UO.AddJournalIgnore(arg1)
+    # Фильтр ищет подстроку без учёта регистра.
+
+    # Фильтр ищет подстроку без учёта регистра.
+    VAR phrase = 'vendor'
+    UO.AddJournalIgnore(phrase)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Фильтр ищет подстроку без учёта регистра.
+
+### Несколько вызовов добавляют независимые текстовые фильтры.
 
 ```vb
-SUB ReadResult()
-    VAR arg1 = 'example' # Str
-    UO.AddJournalIgnore(arg1)
-END SUB
+# Несколько вызовов добавляют независимые текстовые фильтры.
+#
+# Добавляет локальный текстовый фильтр для записей игрового журнала ClassicUO.
+#
+# `Unit`. Команда не возвращает число совпадений.
 
 SUB Main()
-    ReadResult()
+    # Несколько вызовов добавляют независимые текстовые фильтры.
+
+    # Несколько вызовов добавляют независимые текстовые фильтры.
+    UO.AddJournalIgnore('You see')
+    UO.AddJournalIgnore('vendor')
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Несколько вызовов добавляют независимые текстовые фильтры.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.AddJournalIgnore(Text(0)); return InjectionValue.Unit;
-```
+[ru](API-UO-AddJournalIgnore) · [en](API-UO-AddJournalIgnore-en) · [uk](API-UO-AddJournalIgnore-uk) · [de](API-UO-AddJournalIgnore-de) · [fr](API-UO-AddJournalIgnore-fr) · [it](API-UO-AddJournalIgnore-it) · [es](API-UO-AddJournalIgnore-es) · [zh-tw](API-UO-AddJournalIgnore-zh-tw) · [ja](API-UO-AddJournalIgnore-ja) · [ko](API-UO-AddJournalIgnore-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

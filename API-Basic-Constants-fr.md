@@ -100,6 +100,6 @@ Runtime/SemanticScope.cs: DefineVar / SetVar
 
 ---
 
-[en](API-Basic-Constants-en) · [ru](API-Basic-Constants) · [uk](API-Basic-Constants-uk) · [fr](API-Basic-Constants-fr) · [de](API-Basic-Constants-de) · [it](API-Basic-Constants-it) · [es](API-Basic-Constants-es) · [zh-tw](API-Basic-Constants-zh-tw) · [ja](API-Basic-Constants-ja) · [ko](API-Basic-Constants-ko)
+[ru](API-Basic-Constants) · [en](API-Basic-Constants-en) · [uk](API-Basic-Constants-uk) · [de](API-Basic-Constants-de) · [fr](API-Basic-Constants-fr) · [it](API-Basic-Constants-it) · [es](API-Basic-Constants-es) · [zh-tw](API-Basic-Constants-zh-tw) · [ja](API-Basic-Constants-ja) · [ko](API-Basic-Constants-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

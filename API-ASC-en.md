@@ -1,13 +1,9 @@
 # ASC
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-ASC) · [English](API-ASC-en) · [Українська](API-ASC-uk) · [Deutsch](API-ASC-de) · [Français](API-ASC-fr) · [Italiano](API-ASC-it) · [Español](API-ASC-es) · [繁體中文](API-ASC-zh-tw) · [日本語](API-ASC-ja) · [한국어](API-ASC-ko)
-
-[ASC](API-ASC-en) · [Chr](API-Chr-en) · [len](API-len-en) · [StrComp](API-StrComp-en)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Reads a character code or parses a whole-number setting. The number of arguments selects two different operations.
 
@@ -20,7 +16,8 @@ ASC(value:String) -> Integer
 
 ## Parameters
 
-- `value / text` — String. With one argument, read its first UTF-16 code unit. With two arguments, parse the complete decimal or 0x hexadecimal text, allowing an outer sign and whitespace.
+- `value` — String. With one argument, read its first UTF-16 code unit. With two arguments, parse the complete decimal or 0x hexadecimal text, allowing an outer sign and whitespace.
+- `text` — String. With one argument, read its first UTF-16 code unit. With two arguments, parse the complete decimal or 0x hexadecimal text, allowing an outer sign and whitespace.
 - `defaultValue` — Integer fallback, required only by the two-argument form. Returned when parsing fails; it is not a default character code.
 
 ## Returns
@@ -36,13 +33,13 @@ Integer. ASC(text): 0..65535, or 0 for empty text. ASC(text, fallback): a parsed
 
 Overload selection checks arity. One argument reads text[0] or zero; two call TryStr2Int and choose the parsed value or fallback. Nothing is looked up in the game world.
 
-#### 1. BasicAsc / Asc / NumberConversions.TryStr2Int
+#### 1. BasicAsc
 
 Overload selection checks arity. One argument reads text[0] or zero; two call TryStr2Int and choose the parsed value or fallback. Nothing is looked up in the game world.
 
 Integer. ASC(text): 0..65535, or 0 for empty text. ASC(text, fallback): a parsed Int32 or fallback. Decimal overflow fails; unsigned hex through 0xFFFFFFFF is interpreted as the signed 32-bit bit pattern, so 0xFFFFFFFF returns -1. Fractions and suffixes are rejected.
 
-Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; function `BasicAsc / Asc / NumberConversions.TryStr2Int`.
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; function `BasicAsc`.
 
 ASC is not a numeric success flag. The character form reads Unicode, not a locale-dependent ANSI byte. For an emoji it returns the leading surrogate, not the full Unicode scalar. A fallback can equal a valid result; choose one outside the allowed application range.
 
@@ -145,3 +142,9 @@ End Function
 
 - ReadQuantity parses the complete text and requires 1..100. "invalid" returns -1; "50" would return 50. No stack is modified.
 - Runs locally. Examples process sample data and return a value; they do not send chat, stop a script, move items or contact the server.
+
+---
+
+[ru](API-ASC) · [en](API-ASC-en) · [uk](API-ASC-uk) · [de](API-ASC-de) · [fr](API-ASC-fr) · [it](API-ASC-it) · [es](API-ASC-es) · [zh-tw](API-ASC-zh-tw) · [ja](API-ASC-ja) · [ko](API-ASC-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -39,6 +39,7 @@ DIM and REDIM return no value (Unit). items[i] returns the stored value with its
 - Only zero-based dimensions are supported. Inline DIM/REDIM initializers such as DIM items[2]=5 are rejected with SC014; assign each slot separately. Invalid indices and reads of missing/uninitialized elements raise catchable errors.
 - This is the project’s Basic dialect. Its dynamic element kinds and multidimensional PRESERVE differ from VB.NET typed arrays. A Boolean stored in an element uses 1/0; an arbitrary numeric element or array length is not a Boolean flag.
 - RETURN array returns the array reference; its storage survives the creating function. Assigning the result to another variable does not copy elements. A shared helper can therefore create an array for a Module field. Separate script runs create fresh arrays when DIM executes again.
+- DIM / index: A floating value is first truncated toward zero. The resulting integer must fit -2147483648..2147483647; NaN, infinity and overflow raise an error catchable by TRY/CATCH. Validation happens before the result is used; the value is not clamped to a boundary.
 
 ## Examples
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

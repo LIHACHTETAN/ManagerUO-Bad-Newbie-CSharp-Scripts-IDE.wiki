@@ -1,10 +1,9 @@
 # UO.UOAMessage
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Печатает локальное сообщение в ClassicUO с hue, установленным UO.FontColor. Подходит для уведомлений скрипта о запасах, состоянии маршрута или завершении этапа.
 
@@ -13,8 +12,6 @@
 ```text
 UO.UOAMessage(text:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -63,7 +60,7 @@ FontColor сохраняет числовое значение в state.FontColo
 
 ## Примеры
 
-### Пример 1. Выделить предупреждение о запасах
+### Выделить предупреждение о запасах
 
 ```vb
 SUB Main()
@@ -82,7 +79,7 @@ END SUB
 
 - 0x0021 — индекс hue; итоговый оттенок зависит от файлов hues клиента. Сообщение видно локально; его не произносит персонаж.
 
-### Пример 2. Общая процедура цветного уведомления
+### Общая процедура цветного уведомления
 
 ```vb
 SUB Main()
@@ -101,7 +98,7 @@ END SUB
 
 - Полная Notice принимает текст и hue. Последний установленный hue остаётся для следующего UOAMessage этого runtime. Встроенного FontColor() для чтения здесь нет.
 
-### Пример 3. Вернуться к известному базовому цвету
+### Вернуться к известному базовому цвету
 
 ```vb
 SUB Main()
@@ -121,3 +118,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - 0x03B2 — начальное значение FontColor нового runtime. Finally возвращает именно выбранную базу при обычном завершении/обрабатываемой ошибке; оно не восстанавливает неизвестное прежнее значение.
+
+---
+
+[ru](API-UO-UOAMessage) · [en](API-UO-UOAMessage-en) · [uk](API-UO-UOAMessage-uk) · [de](API-UO-UOAMessage-de) · [fr](API-UO-UOAMessage-fr) · [it](API-UO-UOAMessage-it) · [es](API-UO-UOAMessage-es) · [zh-tw](API-UO-UOAMessage-zh-tw) · [ja](API-UO-UOAMessage-ja) · [ko](API-UO-UOAMessage-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

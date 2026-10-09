@@ -1,94 +1,153 @@
 # UO.RemoveFigure
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Removes the corresponding client-side overlay from `WorldMapGump` and from Basic runtime figure state.
+Удаляет локальную фигуру карты по её ID.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.RemoveFigure(FigureID:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `FigureID` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `FigureID` — Integer ID, возвращённый AddFigure. Это не serial предмета и не ID gump.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Ограничения
+Integer — результат bridge.RemoveMapFigure: 1/0 по наличию удалённой фигуры. Runtime-запись удаляется независимо от результата bridge.
 
-Local client operation only; no server packet is sent.
+## Поведение
+
+- Сначала вызывает bridge.RemoveMapFigure, затем state.MapFigures.Remove(id), затем возвращает bridge-результат. Неизвестный ID не создаёт фигуру и не вызывает серверного действия.
+- Локальная фигура карты не является предметом мира. Другие фигуры и серверная геометрия не меняются.
+- WorldMapGump хранит рисунки в статическом словаре процесса. Обычные скрипты/чат/макросы одного мира/профиля используют общий GetPersistentState и счётчик ID; отдельные процессы Manager не делят рисунки. World.Clear/YokoScripts.Clear и загрузка состояния профиля не очищают и не восстанавливают этот словарь (loader восстанавливает только UserStatics). Поэтому рисунки могут пережить смену мира/профиля в том же процессе с учётом worldNum; новое состояние может повторно выделить уже существующий ID рисунка. ClearFigures явно очищает рисунки и записи текущего состояния. Успех — запись/удаление данных, не доказательство показа.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Удаляет локальную фигуру карты по её ID.
+
+Сначала вызывает bridge.RemoveMapFigure, затем state.MapFigures.Remove(id), затем возвращает bridge-результат. Неизвестный ID не создаёт фигуру и не вызывает серверного действия.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. RemoveMapFigure
+
+Сначала вызывает bridge.RemoveMapFigure, затем state.MapFigures.Remove(id), затем возвращает bridge-результат. Неизвестный ID не создаёт фигуру и не вызывает серверного действия.
+
+Integer — результат bridge.RemoveMapFigure: 1/0 по наличию удалённой фигуры. Runtime-запись удаляется независимо от результата bridge.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `RemoveMapFigure`.
+
+#### 3. GetPersistentState
+
+WorldMapGump хранит рисунки в статическом словаре процесса. Обычные скрипты/чат/макросы одного мира/профиля используют общий GetPersistentState и счётчик ID; отдельные процессы Manager не делят рисунки. World.Clear/YokoScripts.Clear и загрузка состояния профиля не очищают и не восстанавливают этот словарь (loader восстанавливает только UserStatics). Поэтому рисунки могут пережить смену мира/профиля в том же процессе с учётом worldNum; новое состояние может повторно выделить уже существующий ID рисунка. ClearFigures явно очищает рисунки и записи текущего состояния. Успех — запись/удаление данных, не доказательство показа.
+
+WorldMapGump хранит рисунки в статическом словаре процесса. Обычные скрипты/чат/макросы одного мира/профиля используют общий GetPersistentState и счётчик ID; отдельные процессы Manager не делят рисунки. World.Clear/YokoScripts.Clear и загрузка состояния профиля не очищают и не восстанавливают этот словарь (loader восстанавливает только UserStatics). Поэтому рисунки могут пережить смену мира/профиля в том же процессе с учётом worldNum; новое состояние может повторно выделить уже существующий ID рисунка. ClearFigures явно очищает рисунки и записи текущего состояния. Успех — запись/удаление данных, не доказательство показа.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; функция `GetPersistentState`.
+
+Локальная фигура карты не является предметом мира. Другие фигуры и серверная геометрия не меняются.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    IF UO.RemoveFigure(figureId) = 0 THEN
-        UO.Print('Figure already absent')
-    END IF
-END SUB
+# Прямой вызов
+#
+# Удаляет локальную фигуру карты по её ID.
+#
+# Integer — результат bridge.RemoveMapFigure: 1/0 по наличию удалённой фигуры. Runtime-запись
+# удаляется независимо от результата bridge.
+
+Sub Main()
+    # Удаляет локальную фигуру карты по её ID.
+
+    # Удаляет локальную фигуру карты по её ID.
+    UO.Print(UO.RemoveFigure(1))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаляет локальную фигуру карты по её ID.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.RemoveFigure(1)
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Удаляет локальную фигуру карты по её ID.
+#
+# Integer — результат bridge.RemoveMapFigure: 1/0 по наличию удалённой фигуры. Runtime-запись
+# удаляется независимо от результата bridge.
+
+Sub Main()
+    # Сначала вызывает bridge.RemoveMapFigure, затем state.MapFigures.Remove(id), затем возвращает
+    # bridge-результат. Неизвестный ID не создаёт фигуру и не вызывает серверного действия.
+
+    # Сначала вызывает bridge.RemoveMapFigure, затем state.MapFigures.Remove(id), затем возвращает bridge-результат. Неизвестный ID не создаёт фигуру и не вызывает серверного действия.
+    Dim figure(10)
+    figure[0] = 0
+    figure[1] = 0
+    figure[2] = UO.GetX()
+    figure[3] = UO.GetY()
+    figure[4] = UO.GetX() + 1
+    figure[5] = UO.GetY() + 1
+    figure[6] = 0
+    figure[7] = 0
+    figure[8] = 0
+    figure[9] = UO.WorldNum()
+    figure[10] = "Example"
+    Dim id = UO.AddFigure(figure)
+    If id > 0 Then
+        UO.Print(UO.RemoveFigure(id))
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Сначала вызывает bridge.RemoveMapFigure, затем state.MapFigures.Remove(id), затем возвращает bridge-результат. Неизвестный ID не создаёт фигуру и не вызывает серверного действия.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # FigureID
-    VAR result = UO.RemoveFigure(arg1)
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Удаляет локальную фигуру карты по её ID.
+#
+# Integer — результат bridge.RemoveMapFigure: 1/0 по наличию удалённой фигуры. Runtime-запись
+# удаляется независимо от результата bridge.
+
+Sub Main()
+    # Локальная фигура карты не является предметом мира. Другие фигуры и серверная геометрия не
+    # меняются.
+
+    # Локальная фигура карты не является предметом мира. Другие фигуры и серверная геометрия не меняются.
+    Dim id = 1
+    Dim first = UO.RemoveFigure(id)
+    Dim second = UO.RemoveFigure(id)
+    UO.Print(STR(first) & " " & STR(second))
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # FigureID
-    VAR result = UO.RemoveFigure(arg1)
-    UO.Print(CStr(result))
-END SUB
+- Локальная фигура карты не является предметом мира. Другие фигуры и серверная геометрия не меняются.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-RemoveFigure) · [en](API-UO-RemoveFigure-en) · [uk](API-UO-RemoveFigure-uk) · [de](API-UO-RemoveFigure-de) · [fr](API-UO-RemoveFigure-fr) · [it](API-UO-RemoveFigure-it) · [es](API-UO-RemoveFigure-es) · [zh-tw](API-UO-RemoveFigure-zh-tw) · [ja](API-UO-RemoveFigure-ja) · [ko](API-UO-RemoveFigure-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-{
-                    int id = Arg(0);
-                    int removed = bridge.RemoveMapFigure(id);
-                    state.MapFigures.Remove(id);
-                    return new InjectionValue(removed);
-                }
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

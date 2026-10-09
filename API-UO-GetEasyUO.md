@@ -1,79 +1,143 @@
 # UO.GetEasyUO
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает значение глобальной переменной EasyUO по её индексу num .
+Читает строку из пользовательского Windows registry EasyUO.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetEasyUO(number:Any) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `number` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `number` — Integer/значение, преобразуемое NumberConversions.ToInt. Формирует десятичное имя registry value.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+String — значение HKCU\Software\EasyUO\<number>; если его нет, проверяется имя *<number>. При отсутствии ключа/значения или вне Windows возвращается пустая строка.
+
+## Поведение
+
+- Чтение не создаёт ключ и не обращается к игровому миру. Устаревший registry интерфейс отличается от GetGlobal. Системная ошибка доступа registry может распространиться; отдельного catch в bridge нет.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetEasyUO
+
+Читает строку из пользовательского Windows registry EasyUO. В этой стадии вызываются `GetEasyUO`. Чтение не создаёт ключ и не обращается к игровому миру. Устаревший registry интерфейс отличается от GetGlobal. Системная ошибка доступа registry может распространиться; отдельного catch в bridge нет.
+
+```csharp
+public string GetEasyUO(InjectionValue number) => bridge.GetEasyUO(NumberConversions.ToInt(number));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetEasyUO`.
+
+#### 2. GetEasyUO
+
+Метод `GetEasyUO` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string GetEasyUO(int number)
+        {
+            if (!OperatingSystem.IsWindows())
+            {
+                return string.Empty;
+            }
+            using RegistryKey key = Registry.CurrentUser.OpenSubKey(@"Software\EasyUO", false);
+            return key?.GetValue(number.ToString(CultureInfo.InvariantCulture))?.ToString()
+                ?? key?.GetValue("*" + number.ToString(CultureInfo.InvariantCulture))?.ToString()
+                ?? string.Empty;
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetEasyUO`.
+
+Итог внешней команды: String — значение HKCU\Software\EasyUO\<number>; если его нет, проверяется имя *<number>. При отсутствии ключа/значения или вне Windows возвращается пустая строка.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прочитать запись 1
 
 ```vb
+# Прочитать запись 1
+#
+# Читает строку из пользовательского Windows registry EasyUO.
+#
+# String — значение HKCU\Software\EasyUO\<number>; если его нет, проверяется имя *<number>. При
+# отсутствии ключа/значения или вне Windows возвращается пустая строка.
+
 SUB Main()
-    VAR result = UO.GetEasyUO(0)
+    # Сначала читается имя 1, затем *1.
+
+    # Сначала читается имя 1, затем *1.
+    VAR value = UO.GetEasyUO(1)
+    UO.Print(value)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Сначала читается имя 1, затем *1.
+
+### Проверить пустой результат
 
 ```vb
-SUB Main()
-    VAR result = UO.GetEasyUO(1)
-    UO.Print(CStr(result))
-END SUB
-```
+# Проверить пустой результат
+#
+# Читает строку из пользовательского Windows registry EasyUO.
+#
+# String — значение HKCU\Software\EasyUO\<number>; если его нет, проверяется имя *<number>. При
+# отсутствии ключа/значения или вне Windows возвращается пустая строка.
 
-### Пример 3
-
-```vb
 SUB Main()
-    VAR arg1 = 1 # number
-    VAR result = UO.GetEasyUO(arg1)
-    IF len(result) > 0 THEN
-        UO.Print(result)
-    ELSE
-        UO.Print('Empty')
+    # Пустая строка может быть отсутствием значения или сохранённым пустым текстом.
+
+    # Пустая строка может быть отсутствием значения или сохранённым пустым текстом.
+    VAR value = UO.GetEasyUO(999)
+    IF Len(value) = 0 THEN
+        UO.Print('empty')
     END IF
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Пустая строка может быть отсутствием значения или сохранённым пустым текстом.
+
+### Сохранённый номер
 
 ```vb
+# Сохранённый номер
+#
+# Читает строку из пользовательского Windows registry EasyUO.
+#
+# String — значение HKCU\Software\EasyUO\<number>; если его нет, проверяется имя *<number>. При
+# отсутствии ключа/значения или вне Windows возвращается пустая строка.
+
 SUB Main()
-    VAR arg1 = 1 # number
-    VAR result = UO.GetEasyUO(arg1)
-    IF contains(LCase(result), 'example') THEN
-        UO.Print('Match')
-    END IF
+    # Номер определяет registry value, а не serial объекта.
+
+    # Номер определяет registry value, а не serial объекта.
+    VAR number = 2
+    VAR value = UO.GetEasyUO(number)
+    UO.Print(value)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetEasyUO`
+- Номер определяет registry value, а не serial объекта.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetEasyUO) · [en](API-UO-GetEasyUO-en) · [uk](API-UO-GetEasyUO-uk) · [de](API-UO-GetEasyUO-de) · [fr](API-UO-GetEasyUO-fr) · [it](API-UO-GetEasyUO-it) · [es](API-UO-GetEasyUO-es) · [zh-tw](API-UO-GetEasyUO-zh-tw) · [ja](API-UO-GetEasyUO-ja) · [ko](API-UO-GetEasyUO-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

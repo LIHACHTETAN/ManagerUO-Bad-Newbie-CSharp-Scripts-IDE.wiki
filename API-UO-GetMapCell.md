@@ -1,10 +1,9 @@
 # UO.GetMapCell
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает graphic, высоту и флаги земли в одной клетке карты.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetMapCell(X:Any, Y:Any, WorldNum:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -64,7 +61,7 @@ Array из трёх Integer: [0] graphic/type земли, [1] мировая Z �
 
 ## Примеры
 
-### Пример 1. Прочитать землю под персонажем
+### Прочитать землю под персонажем
 
 ```vb
 # Прочитать землю под персонажем
@@ -81,6 +78,7 @@ SUB Main()
     # Индексы начинаются с 0. cell[1] — высота, а не признак успешного поиска; пустой массив
     # проверяется до индексации.
 
+    # X/Y берутся у self, WorldNum — текущая карта. cell сохраняет все поля одного вызова.
     VAR cell = UO.GetMapCell(UO.GetX(), UO.GetY(), UO.WorldNum())
     IF GetArrayLength(cell) = 3 THEN
         UO.Print('Type: ' + CStr(cell[0]))
@@ -97,7 +95,7 @@ END SUB
 - X/Y берутся у self, WorldNum — текущая карта. cell сохраняет все поля одного вызова.
 - Индексы начинаются с 0. cell[1] — высота, а не признак успешного поиска; пустой массив проверяется до индексации.
 
-### Пример 2. Сравнить две соседние клетки
+### Сравнить две соседние клетки
 
 ```vb
 # Сравнить две соседние клетки
@@ -114,6 +112,7 @@ SUB Main()
     # Разность высот земли не доказывает проходимость: стены, статики и другие объекты проверяются
     # отдельно.
 
+    # Второй вызов читает клетку восточнее, оба используют одну карту.
     VAR x = UO.GetX()
     VAR y = UO.GetY()
     VAR map = UO.WorldNum()
@@ -130,7 +129,7 @@ END SUB
 - Второй вызов читает клетку восточнее, оба используют одну карту.
 - Разность высот земли не доказывает проходимость: стены, статики и другие объекты проверяются отдельно.
 
-### Пример 3. Сравнить основание земли со средней поверхностью
+### Сравнить основание земли со средней поверхностью
 
 ```vb
 # Сравнить основание земли со средней поверхностью
@@ -147,6 +146,7 @@ SUB Main()
     # Оба значения являются высотой. На наклонной земле они могут различаться; это не высота пола
     # дома.
 
+    # GetMapCell читает Land.Z; GetSurfaceZ читает Land.AverageZ.
     VAR x = UO.GetX()
     VAR y = UO.GetY()
     VAR map = UO.WorldNum()
@@ -162,3 +162,9 @@ END SUB
 
 - GetMapCell читает Land.Z; GetSurfaceZ читает Land.AverageZ.
 - Оба значения являются высотой. На наклонной земле они могут различаться; это не высота пола дома.
+
+---
+
+[ru](API-UO-GetMapCell) · [en](API-UO-GetMapCell-en) · [uk](API-UO-GetMapCell-uk) · [de](API-UO-GetMapCell-de) · [fr](API-UO-GetMapCell-fr) · [it](API-UO-GetMapCell-it) · [es](API-UO-GetMapCell-es) · [zh-tw](API-UO-GetMapCell-zh-tw) · [ja](API-UO-GetMapCell-ja) · [ko](API-UO-GetMapCell-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

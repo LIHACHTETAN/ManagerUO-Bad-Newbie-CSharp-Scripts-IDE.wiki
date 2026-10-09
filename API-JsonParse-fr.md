@@ -123,6 +123,6 @@ End Sub
 
 ---
 
-[en](API-JsonParse-en) · [ru](API-JsonParse) · [uk](API-JsonParse-uk) · [fr](API-JsonParse-fr) · [de](API-JsonParse-de) · [it](API-JsonParse-it) · [es](API-JsonParse-es) · [zh-tw](API-JsonParse-zh-tw) · [ja](API-JsonParse-ja) · [ko](API-JsonParse-ko)
+[ru](API-JsonParse) · [en](API-JsonParse-en) · [uk](API-JsonParse-uk) · [de](API-JsonParse-de) · [fr](API-JsonParse-fr) · [it](API-JsonParse-it) · [es](API-JsonParse-es) · [zh-tw](API-JsonParse-zh-tw) · [ja](API-JsonParse-ja) · [ko](API-JsonParse-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

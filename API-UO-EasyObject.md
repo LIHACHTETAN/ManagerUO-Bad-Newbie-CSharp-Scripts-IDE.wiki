@@ -1,107 +1,130 @@
 # UO.EasyObject
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Выводит сериал обьекта в формате EasyUO.
+Сохраняет имя объекта без интерактивного запроса target.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.EasyObject(name:Any) -> Unit
 UO.EasyObject(name:Any, object:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `name` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
-| `object` | Object/mobile/item serial. Use 0 only when the command explicitly documents 0 as a sentinel. |
+- `name` — Имя записи runtime Objects, преобразуемое в String.
+- `object` — Необязательный serial/ссылка. Без него сохраняется GetLastObject.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет.
 
-## Примеры
+## Поведение
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
+- State.Objects.Set заменяет запись имени. Одноаргументная форма использует последний использованный объект, а не LastTarget. Наличие объекта в мире отдельно не проверяется этой веткой.
 
-### Пример 1
+### Внутренние функции: параметры, состояние и фактическая реализация
 
-```vb
-SUB Main()
-    VAR result = UO.EasyObject(0)
-END SUB
-```
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
 
-### Пример 2
+#### 1. ExecuteLegacyManualAlias
 
-```vb
-SUB Main()
-    UO.EasyObject('example', self)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.EasyObject('example')
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 'example' # name
-    VAR arg2 = self # object
-    UO.EasyObject(arg1, arg2)
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'example' # name
-        UO.EasyObject(arg1)
-    END IF
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB RunAction()
-    VAR arg1 = 'example' # name
-    UO.EasyObject(arg1)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+Сохраняет имя объекта без интерактивного запроса target. В этой стадии вызываются `GetLastObject`. Читается или изменяется состояние `Objects`. State.Objects.Set заменяет запись имени. Одноаргументная форма использует последний использованный объект, а не LastTarget. Наличие объекта в мире отдельно не проверяется этой веткой.
 
 ```csharp
-if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
+case "easyobject":
+                    if (arguments.Length > 1) state.Objects.Set(Text(0), Arg(1));
                     else if (arguments.Length > 0) state.Objects.Set(Text(0), bridge.GetLastObject());
                     break;
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
 
-</details>
+#### 2. GetLastObject
+
+Метод `GetLastObject` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetLastObject() => Invoke(() => (int)_world.LastObject);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetLastObject`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
+
+## Примеры
+
+### Сохранить последний объект
+
+```vb
+# Сохранить последний объект
+#
+# Сохраняет имя объекта без интерактивного запроса target.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Имя получает текущий LastObject.
+
+    # Имя получает текущий LastObject.
+    UO.EasyObject('last-used')
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Имя получает текущий LastObject.
+
+### Сохранить себя
+
+```vb
+# Сохранить себя
+#
+# Сохраняет имя объекта без интерактивного запроса target.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Двухаргументная форма сохраняет переданный serial.
+
+    # Двухаргументная форма сохраняет переданный serial.
+    UO.EasyObject('me',UO.Self())
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Двухаргументная форма сохраняет переданный serial.
+
+### Удалить временную запись
+
+```vb
+# Удалить временную запись
+#
+# Сохраняет имя объекта без интерактивного запроса target.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Forget удаляет только сохранённую связь имени.
+
+    # Forget удаляет только сохранённую связь имени.
+    UO.EasyObject('temporary',UO.Self())
+    UO.Forget('temporary')
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Forget удаляет только сохранённую связь имени.
+
+---
+
+[ru](API-UO-EasyObject) · [en](API-UO-EasyObject-en) · [uk](API-UO-EasyObject-uk) · [de](API-UO-EasyObject-de) · [fr](API-UO-EasyObject-fr) · [it](API-UO-EasyObject-it) · [es](API-UO-EasyObject-es) · [zh-tw](API-UO-EasyObject-zh-tw) · [ja](API-UO-EasyObject-ja) · [ko](API-UO-EasyObject-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.CloseClientUIWindow
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Закрывает локальное окно клиента заданного вида для конкретного объекта. Например, можно убрать бумажную куклу персонажа, его статус или окно рюкзака. Команда не закрывает игровой клиент и не отвечает на кнопки серверного gump.
 
@@ -13,8 +12,6 @@
 ```text
 UO.CloseClientUIWindow(UIWindowType:Any, ID:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -36,13 +33,13 @@ Unit — значения нет. Вызов пишется отдельной �
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-#### 1. ExecuteClientApiCompatibility / CloseClientUIWindow
+#### 1. ExecuteClientApiCompatibility
 
 Преобразует код окна и serial, вызывает bridge.CloseClientWindow.
 
 Возвращает Unit вне зависимости от наличия окна.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility / CloseClientUIWindow`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
 #### 2. CloseClientWindow
 
@@ -57,7 +54,7 @@ Unit — значения нет. Вызов пишется отдельной �
 
 ## Примеры
 
-### Пример 1. Убрать свою бумажную куклу
+### Убрать свою бумажную куклу
 
 ```vb
 SUB Main()
@@ -70,7 +67,7 @@ END SUB
 
 - Закрывается только окно экипировки своего персонажа; его статус, профиль и рюкзак остаются отдельными окнами.
 
-### Пример 2. Закрыть окно рюкзака после работы с вещами
+### Закрыть окно рюкзака после работы с вещами
 
 ```vb
 SUB Main()
@@ -85,7 +82,7 @@ END SUB
 
 - Если рюкзак не был открыт, действие ничего не изменит. Эта команда не перемещает предметы и не возвращает результат.
 
-### Пример 3. Убрать статус и профиль выбранного персонажа
+### Убрать статус и профиль выбранного персонажа
 
 ```vb
 SUB CloseMobilePanels(id)
@@ -107,3 +104,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - 1 — статус, 2 — профиль. id — serial выбранного mobile. ASC(text,0) здесь разбирает строковый serial в число с запасным 0. Пользовательская процедура ничего не обещает про наличие окна; оба вызова имеют Unit.
+
+---
+
+[ru](API-UO-CloseClientUIWindow) · [en](API-UO-CloseClientUIWindow-en) · [uk](API-UO-CloseClientUIWindow-uk) · [de](API-UO-CloseClientUIWindow-de) · [fr](API-UO-CloseClientUIWindow-fr) · [it](API-UO-CloseClientUIWindow-it) · [es](API-UO-CloseClientUIWindow-es) · [zh-tw](API-UO-CloseClientUIWindow-zh-tw) · [ja](API-UO-CloseClientUIWindow-ja) · [ko](API-UO-CloseClientUIWindow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -18,7 +18,7 @@
 | Autoload\Scripts | [Сохранение скриптов](AutoLoad-and-Macros#сохранение-файлов-из-ide) |
 | Examples | [Примеры процедур](API-Basic-Sub) · [Скрипты](Examples-and-Recipes) |
 
-![AutoLoad и макросы Basic](images/autoload-macros-ukrainian.png)
+
 
 ## Структура каталога
 

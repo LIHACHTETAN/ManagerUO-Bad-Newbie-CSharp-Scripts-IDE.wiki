@@ -85,11 +85,6 @@ Integer: 1 = TRUE — вибраний прапорець установлени
 #
 # Integer: 1 = TRUE — вибраний прапорець установлений; 0 = FALSE — знятий, вікна немає або
 # сторона неправильна. Запис повертає стан, не успіх обміну: зняття дає 0.
-#
-# Це логічний результат: 1 = TRUE, 0 = FALSE. Після VAR result = команда(...) можна писати IF
-# result = TRUE THEN або IF result = 1 THEN; для негативного результату — IF result = FALSE THEN
-# або IF result = 0 THEN. TRUE/FALSE без лапок. Викличте команду один раз і збережіть результат:
-# повторний виклик може повторити дію або прочитати змінений стан.
 
 SUB Main()
     # UO.TradeCheck(0) та UO.TradeCheck(0,1) читають власну згоду першого вікна; UO.TradeCheck(0,2)
@@ -115,11 +110,6 @@ END SUB
 #
 # Integer: 1 = TRUE — вибраний прапорець установлений; 0 = FALSE — знятий, вікна немає або
 # сторона неправильна. Запис повертає стан, не успіх обміну: зняття дає 0.
-#
-# Це логічний результат: 1 = TRUE, 0 = FALSE. Після VAR result = команда(...) можна писати IF
-# result = TRUE THEN або IF result = 1 THEN; для негативного результату — IF result = FALSE THEN
-# або IF result = 0 THEN. TRUE/FALSE без лапок. Викличте команду один раз і збережіть результат:
-# повторний виклик може повторити дію або прочитати змінений стан.
 
 SUB Main()
     # UO.TradeCheck(0,0,FALSE) знімає власну згоду. UO.TradeCheck(0,1,FALSE) лише читає чужу: FALSE
@@ -144,11 +134,6 @@ END SUB
 #
 # Integer: 1 = TRUE — вибраний прапорець установлений; 0 = FALSE — знятий, вікна немає або
 # сторона неправильна. Запис повертає стан, не успіх обміну: зняття дає 0.
-#
-# Це логічний результат: 1 = TRUE, 0 = FALSE. Після VAR result = команда(...) можна писати IF
-# result = TRUE THEN або IF result = 1 THEN; для негативного результату — IF result = FALSE THEN
-# або IF result = 0 THEN. TRUE/FALSE без лапок. Викличте команду один раз і збережіть результат:
-# повторний виклик може повторити дію або прочитати змінений стан.
 
 SUB Main()
     # Помічник повністю визначений і викликається з Main. Перевірки меж/ID зменшують помилки, але
@@ -177,6 +162,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

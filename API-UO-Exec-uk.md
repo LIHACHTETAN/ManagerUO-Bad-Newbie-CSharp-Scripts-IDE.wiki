@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-uk) · [UO.Launch](API-UO-Launch-uk) · [UO.CallSub](API-UO-CallSub-uk) · [UO.FunRunning](API-UO-FunRunning-uk) · [UO.SubExists](API-UO-SubExists-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Виконує одну команду в консольній формі, коли назву або аргументи складають у рядок. Для звичайного скрипта краще прямий виклик UO.UseSkill("Hiding"). Довільний код Basic не обчислюється.
 
@@ -42,13 +40,13 @@ Unit — значення немає. Результат вкладеної ко
 
 Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; функція `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 Спочатку шукається відповідна UO-команда, потім локальна Sub/Function поточного runtime з потрібною кількістю аргументів. Локальний виклик синхронний. Особлива форма exec НазваПроцедури передає менеджеру нуль аргументів і запускає окреме завдання; невідоме ім’я нічого не запускає. Це ім’я процедури, не шлях.
 
 Unit — значення немає. Результат вкладеної команди чи локальної Function відкидається; щоб отримати його, викликайте функцію прямо. Повернення не підтверджує дію сервера.
 
-Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; функція `Exec / CallNativeSubrutine`.
+Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; функція `Exec`.
 
 Це етапи реалізації клієнта, а не додаткові команди Basic. Допоміжні процедури наведено повністю.
 
@@ -167,3 +165,9 @@ END SUB
 **Пояснення параметрів і виконання:**
 
 - Замініть шлях на наявний Basic-файл з Main. startscript завантажує файл і запитує запуск Main. Внутрішні лапки належать консольній команді. Помилки дивіться в IDE: Exec не підтверджує старт.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

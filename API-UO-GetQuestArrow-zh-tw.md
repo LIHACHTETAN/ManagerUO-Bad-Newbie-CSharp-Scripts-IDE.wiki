@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 讀取伺服器任務箭頭的座標，不是Track的本機箭頭。
 
@@ -42,13 +40,13 @@ Array [exists,x,y]，三個整數。[0]存在為1/true，否則0/false；[1]為X
 
 專案原始碼: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 函式 `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Track(0)不刪除伺服器箭頭。無圖形也保存，開啟時顯示。關閉圖形保留、斷線清除。伺服器可移動或移除自己的箭頭。座標不代表可抵達。
 
 SessionCharacterPanels檢查完整封包並在工作階段執行緒保存。bridge無圖形也可讀取。GetProfile傳送0xB8，每25ms等待，最多3秒。Track更新獨立標記。ProfileGump/QuestArrowGump顯示相同記錄；箭頭不列入GetGumpsCount。
 
-專案原始碼: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 函式 `SessionCharacterPanels`.
+專案原始碼: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; 函式 `QuestArrow`.
 
 Array [exists,x,y]，三個整數。[0]存在為1/true，否則0/false；[1]為X、[2]為Y。無箭頭為[0,0,0]。只有[0]是邏輯旗標，整個陣列不是。多箭頭時讀第一個保存的，無ID選擇。
 
@@ -134,3 +132,9 @@ END FUNCTION
 **參數與執行說明:**
 
 - ArrowDistance回GetDistance(x,y)，無箭頭回−1。兩格內只移除本機Track。
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

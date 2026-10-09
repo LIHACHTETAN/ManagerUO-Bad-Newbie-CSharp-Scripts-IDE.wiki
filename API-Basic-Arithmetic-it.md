@@ -37,6 +37,7 @@ Integer per +, -, * e meno unario su interi; Decimal se un operando numerico coi
 - Le operazioni intere +, -, * e negazione mantengono i 32 bit bassi in caso di overflow, senza promozione automatica. Convertire prima un operando in Decimal per grandi calcoli se l’approssimazione è accettabile. I calcoli decimali hanno arrotondamenti binari.
 - Gli operatori numerici ordinari non interpretano automaticamente il testo. String+String concatena, String+Integer fallisce. Usare una conversione esplicita, ad esempio CDbl. MOD infisso interpreta il testo intero più rigorosamente della funzione separata BasicMod.
 - L’interprete valuta gli operandi nell’ordine dell’espressione, seleziona il token operatore e crea una InjectionValue. Le espressioni tra parentesi terminano prima. Movimento, attesa o rete avvengono solo se un operando richiama una relativa API.
+- MOD: Un valore in virgola mobile viene prima troncato verso zero. L’intero risultante deve rientrare in -2147483648..2147483647; NaN, infinito e overflow generano un errore gestibile con TRY/CATCH. Il controllo precede l’uso; il numero non viene limitato al confine più vicino.
 
 ## Esempi
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -169,6 +169,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptState-en) · [ru](API-UO-GetScriptState) · [uk](API-UO-GetScriptState-uk) · [fr](API-UO-GetScriptState-fr) · [de](API-UO-GetScriptState-de) · [it](API-UO-GetScriptState-it) · [es](API-UO-GetScriptState-es) · [zh-tw](API-UO-GetScriptState-zh-tw) · [ja](API-UO-GetScriptState-ja) · [ko](API-UO-GetScriptState-ko)
+[ru](API-UO-GetScriptState) · [en](API-UO-GetScriptState-en) · [uk](API-UO-GetScriptState-uk) · [de](API-UO-GetScriptState-de) · [fr](API-UO-GetScriptState-fr) · [it](API-UO-GetScriptState-it) · [es](API-UO-GetScriptState-es) · [zh-tw](API-UO-GetScriptState-zh-tw) · [ja](API-UO-GetScriptState-ja) · [ko](API-UO-GetScriptState-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -180,6 +180,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindDistance-en) · [ru](API-UO-FindDistance) · [uk](API-UO-FindDistance-uk) · [fr](API-UO-FindDistance-fr) · [de](API-UO-FindDistance-de) · [it](API-UO-FindDistance-it) · [es](API-UO-FindDistance-es) · [zh-tw](API-UO-FindDistance-zh-tw) · [ja](API-UO-FindDistance-ja) · [ko](API-UO-FindDistance-ko)
+[ru](API-UO-FindDistance) · [en](API-UO-FindDistance-en) · [uk](API-UO-FindDistance-uk) · [de](API-UO-FindDistance-de) · [fr](API-UO-FindDistance-fr) · [it](API-UO-FindDistance-it) · [es](API-UO-FindDistance-es) · [zh-tw](API-UO-FindDistance-zh-tw) · [ja](API-UO-FindDistance-ja) · [ko](API-UO-FindDistance-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.SkillLockState
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Запрашивает изменение режима навыка.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.SkillLockState(SkillName:Any, skillState:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -80,7 +77,7 @@ Unit — возвращаемого значения нет. Нельзя исп
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести
+### Прочитать и вывести
 
 ```vb
 # Прочитать и вывести
@@ -105,7 +102,7 @@ END SUB
 
 - В примере явно заданы selector и, при записи, mode. Первая строка выбирает навык по имени или характеристику по номеру. Print только выводит результат.
 
-### Пример 2. Применить в условии или сравнении
+### Применить в условии или сравнении
 
 ```vb
 # Применить в условии или сравнении
@@ -132,7 +129,7 @@ END SUB
 
 - Порог 95.1 и режимы 0/1/2 заданы для примера. −1 проверяется до изменения режима. После записи читается только локальная копия; это не ожидание ответа сервера.
 
-### Пример 3. Полная вспомогательная функция
+### Полная вспомогательная функция
 
 ```vb
 # Полная вспомогательная функция
@@ -164,3 +161,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Весь код помощника приведён ниже Main. selector выбирает навык/характеристику, mode задаёт режим записи. ReadValue/ReadMode возвращают исходное число; ApplyMode проверяет аргументы, выполняет действие и не возвращает значение. WAIT(1000) в примере чтения разделяет два снимка.
+
+---
+
+[ru](API-UO-SkillLockState) · [en](API-UO-SkillLockState-en) · [uk](API-UO-SkillLockState-uk) · [de](API-UO-SkillLockState-de) · [fr](API-UO-SkillLockState-fr) · [it](API-UO-SkillLockState-it) · [es](API-UO-SkillLockState-es) · [zh-tw](API-UO-SkillLockState-zh-tw) · [ja](API-UO-SkillLockState-ja) · [ko](API-UO-SkillLockState-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

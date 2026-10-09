@@ -125,6 +125,7 @@ SUB Main()
     # земля. FALSE на земле ничего не меняет. Действуют текущие пределы поиска. Выводятся ID, число
     # объектов и сумма единиц.
 
+    # types содержит золото 0x0EED и чёрный жемчуг 0x0F7A; один color=-1 — любой hue, один Ground — земля. FALSE на земле ничего не меняет. Действуют текущие пределы поиска. Выводятся ID, число объектов и сумма единиц.
     DIM types[1]
     types[0] = 0x0EED
     types[1] = 0x0F7A
@@ -161,6 +162,7 @@ SUB Main()
     # вложенные сумки. Выводятся объекты/стопки и единицы из обеих областей, каждый объект
     # учитывается один раз.
 
+    # types — только золото; colors — любой hue. Containers — backpack и земля; TRUE включает вложенные сумки. Выводятся объекты/стопки и единицы из обеих областей, каждый объект учитывается один раз.
     DIM types[0]
     types[0] = 0x0EED
     DIM colors[0]
@@ -196,6 +198,7 @@ SUB Main()
     # команда возвращает один Integer ID. Полностью приведённая функция заполняет массивы, ищет
     # рекурсивно и сразу копирует GetFoundItems. Main проверяет каждый сохранённый ID и выводит его.
 
+    # SearchTypesIn(container,firstType,secondType) возвращает Array<Integer>, тогда как встроенная команда возвращает один Integer ID. Полностью приведённая функция заполняет массивы, ищет рекурсивно и сразу копирует GetFoundItems. Main проверяет каждый сохранённый ID и выводит его.
     VAR items = SearchTypesIn('backpack', 0x0EED, 0x0F7A)
     FOR EACH item IN items
         IF UO.IsObjectExists(item) THEN
@@ -223,6 +226,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindTypesArrayEx-en) · [ru](API-UO-FindTypesArrayEx) · [uk](API-UO-FindTypesArrayEx-uk) · [fr](API-UO-FindTypesArrayEx-fr) · [de](API-UO-FindTypesArrayEx-de) · [it](API-UO-FindTypesArrayEx-it) · [es](API-UO-FindTypesArrayEx-es) · [zh-tw](API-UO-FindTypesArrayEx-zh-tw) · [ja](API-UO-FindTypesArrayEx-ja) · [ko](API-UO-FindTypesArrayEx-ko)
+[ru](API-UO-FindTypesArrayEx) · [en](API-UO-FindTypesArrayEx-en) · [uk](API-UO-FindTypesArrayEx-uk) · [de](API-UO-FindTypesArrayEx-de) · [fr](API-UO-FindTypesArrayEx-fr) · [it](API-UO-FindTypesArrayEx-it) · [es](API-UO-FindTypesArrayEx-es) · [zh-tw](API-UO-FindTypesArrayEx-zh-tw) · [ja](API-UO-FindTypesArrayEx-ja) · [ko](API-UO-FindTypesArrayEx-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

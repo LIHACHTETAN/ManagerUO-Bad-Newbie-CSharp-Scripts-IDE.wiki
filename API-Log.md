@@ -1,10 +1,9 @@
 # Log
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Вычисляет натуральный логарифм.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 Log(number:Any) -> Decimal
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -55,7 +52,7 @@ BasicDouble сохраняет Integer/Decimal, читает строку чер
 
 ## Примеры
 
-### Пример 1. Прямое вычисление
+### Прямое вычисление
 
 ```vb
 # Прямое вычисление
@@ -70,6 +67,7 @@ SUB Main()
     # number = 1; ожидается 0 (~ означает приближённо). value хранит результат, CStr лишь
     # форматирует его для Print.
 
+    # number = 1; ожидается 0 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
     VAR value = Log(1)
     UO.Print(CStr(value))
 END SUB
@@ -79,7 +77,7 @@ END SUB
 
 - number = 1; ожидается 0 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
 
-### Пример 2. Другой аргумент через переменную
+### Другой аргумент через переменную
 
 ```vb
 # Другой аргумент через переменную
@@ -94,6 +92,7 @@ SUB Main()
     # number = 2.718281828459045; ожидается ~1 (~ означает приближённо). value хранит результат,
     # CStr лишь форматирует его для Print.
 
+    # number = 2.718281828459045; ожидается ~1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
     VAR inputValue = 2.718281828459045
     VAR value = Log(inputValue)
     UO.Print(CStr(value))
@@ -104,7 +103,7 @@ END SUB
 
 - number = 2.718281828459045; ожидается ~1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
 
-### Пример 3. Полная вспомогательная функция
+### Полная вспомогательная функция
 
 ```vb
 # Полная вспомогательная функция
@@ -136,3 +135,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - value>0, baseValue>0 и baseValue<>1. LogBase даёт Log(value)/Log(baseValue); LogBase(100,10)≈2. Ошибочный вход даёт собственный запасной 0, который возможен и как правильный логарифм.
+
+---
+
+[ru](API-Log) · [en](API-Log-en) · [uk](API-Log-uk) · [de](API-Log-de) · [fr](API-Log-fr) · [it](API-Log-it) · [es](API-Log-es) · [zh-tw](API-Log-zh-tw) · [ja](API-Log-ja) · [ko](API-Log-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

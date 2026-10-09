@@ -1,10 +1,9 @@
 # UO.GumpAutoCheckBox
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Однократно задаёт значение элемента в первом подходящем серверном гампе; если элемента ещё нет, сохраняет ожидание.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GumpAutoCheckBox(CheckBoxID:Any, Value:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,68 @@ Unit — ничего не возвращает: ни успех, ни ново�
 - Все ожидающие поля применяются до автоматических ответов кнопками. Повтор того же типа и ID в одном скрипте заменяет ещё не выполненное значение. Лимит — 1024 ожидающих поля клиента; превышение вызывает ошибку скрипта.
 - Обычное завершение процедуры сохраняет ожидание. Отмена владельца или Terminate с его именем удаляет его ожидания; TerminateAll удаляет все, включая оставшиеся после завершения процедур. Смена мира очищает очередь. Ожидания не сохраняются в профиль.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Однократно задаёт значение элемента в первом подходящем серверном гампе; если элемента ещё нет, сохраняет ожидание.
+
+Зарегистрированные формы:
+```text
+UO.GumpAutoCheckBox(CheckBoxID:Any, Value:Any) -> Unit
+```
+
+Сначала проверяет существующие окна в текущем порядке интерфейса, затем новые или обновлённые серверные разметки. Срабатывает один раз на первом совпадении типа и ID. Для конкретного окна используйте NumGump* с индексом.
+
+Проверенный фрагмент C#:
+```csharp
+case "gumpautocheckbox": QueueGumpControl("checkbox", Arg(0), Text(1)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. QueueGumpControl
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Все ожидающие поля применяются до автоматических ответов кнопками. Повтор того же типа и ID в одном скрипте заменяет ещё не выполненное значение. Лимит — 1024 ожидающих поля клиента; превышение вызывает ошибку скрипта.
+
+Проверенный фрагмент C#:
+```csharp
+private void QueueGumpControl(string kind, int id, string value)
+        {
+            if (bridge is IApiGumpAutomation automation) automation.QueueGumpControl(kind, id, value);
+            else bridge.SetGumpValue(-1, kind, id, value);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `QueueGumpControl`.
+
+#### 3. SetGumpValue
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Обычное завершение процедуры сохраняет ожидание. Отмена владельца или Terminate с его именем удаляет его ожидания; TerminateAll удаляет все, включая оставшиеся после завершения процедур. Смена мира очищает очередь. Ожидания не сохраняются в профиль.
+
+Проверенный фрагмент C#:
+```csharp
+public void SetGumpValue(int gumpId, string identifier, int key, string state)
+        {
+            if (TrySetGumpValue(gumpId, identifier, key, state) == 0)
+                Error($"UO.SetGump: no matching {identifier} control in gump {gumpId}");
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetGumpValue`.
+
+Unit — ничего не возвращает: ни успех, ни новое значение, ни подтверждение сервера.
+
+
 ## Примеры
 
-### Пример 1. Немедленное заполнение
+### Немедленное заполнение
 
 ```vb
 # Немедленное заполнение
@@ -55,7 +111,7 @@ END SUB
 
 - Первый параметр 33 — пример ID нужного элемента; замените его реальным ID из InfoGump. Второй — устанавливаемое значение. Если элемента нет, действие остаётся ожидающим.
 
-### Пример 2. Заполнение до открытия
+### Заполнение до открытия
 
 ```vb
 # Заполнение до открытия
@@ -80,7 +136,7 @@ END SUB
 
 - 33 — ID элемента, 100 — пример ButtonID подтверждения, 0x40001234 — serial объекта, открывающего форму. Замените все три значения своими. Поле заполнится до ответа, даже если окно пришло позже.
 
-### Пример 3. Замена ожидающего значения
+### Замена ожидающего значения
 
 ```vb
 # Замена ожидающего значения
@@ -102,3 +158,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Оба вызова используют ID 33. Если элемент ещё не появился, действует последнее значение. Если окно уже открыто, оба изменения выполняются сразу по порядку.
+
+---
+
+[ru](API-UO-GumpAutoCheckBox) · [en](API-UO-GumpAutoCheckBox-en) · [uk](API-UO-GumpAutoCheckBox-uk) · [de](API-UO-GumpAutoCheckBox-de) · [fr](API-UO-GumpAutoCheckBox-fr) · [it](API-UO-GumpAutoCheckBox-it) · [es](API-UO-GumpAutoCheckBox-es) · [zh-tw](API-UO-GumpAutoCheckBox-zh-tw) · [ja](API-UO-GumpAutoCheckBox-ja) · [ko](API-UO-GumpAutoCheckBox-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -130,6 +130,6 @@ https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictiona
 
 ---
 
-[en](API-Basic-Dictionary-en) · [ru](API-Basic-Dictionary) · [uk](API-Basic-Dictionary-uk) · [fr](API-Basic-Dictionary-fr) · [de](API-Basic-Dictionary-de) · [it](API-Basic-Dictionary-it) · [es](API-Basic-Dictionary-es) · [zh-tw](API-Basic-Dictionary-zh-tw) · [ja](API-Basic-Dictionary-ja) · [ko](API-Basic-Dictionary-ko)
+[ru](API-Basic-Dictionary) · [en](API-Basic-Dictionary-en) · [uk](API-Basic-Dictionary-uk) · [de](API-Basic-Dictionary-de) · [fr](API-Basic-Dictionary-fr) · [it](API-Basic-Dictionary-it) · [es](API-Basic-Dictionary-es) · [zh-tw](API-Basic-Dictionary-zh-tw) · [ja](API-Basic-Dictionary-ja) · [ko](API-Basic-Dictionary-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

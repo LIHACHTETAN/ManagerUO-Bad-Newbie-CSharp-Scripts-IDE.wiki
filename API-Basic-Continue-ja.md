@@ -127,6 +127,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Continue-en) · [ru](API-Basic-Continue) · [uk](API-Basic-Continue-uk) · [fr](API-Basic-Continue-fr) · [de](API-Basic-Continue-de) · [it](API-Basic-Continue-it) · [es](API-Basic-Continue-es) · [zh-tw](API-Basic-Continue-zh-tw) · [ja](API-Basic-Continue-ja) · [ko](API-Basic-Continue-ko)
+[ru](API-Basic-Continue) · [en](API-Basic-Continue-en) · [uk](API-Basic-Continue-uk) · [de](API-Basic-Continue-de) · [fr](API-Basic-Continue-fr) · [it](API-Basic-Continue-it) · [es](API-Basic-Continue-es) · [zh-tw](API-Basic-Continue-zh-tw) · [ja](API-Basic-Continue-ja) · [ko](API-Basic-Continue-ko)
 
-[Basic](Basic-Language-Manual-ja)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,105 +1,121 @@
 # UO.DropCheckCoord
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Читает или меняет проверку дальности координат при сбросе предметов на землю.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.DropCheckCoord() -> Any
 UO.DropCheckCoord(value:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `value` — Необязательное значение: 0 выключает, ненулевой Integer включает. Без аргумента состояние только читается.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer 0/1 — текущее состояние после возможной записи; обе формы возвращают число.
 
-`value` — TRUE/FALSE or 1/0.
+## Поведение
 
-## Примеры
+- MoveItemChecked при наземном назначении и включённом флаге отклоняет Chebyshev-расстояние X/Y больше 2 клеток от персонажа. Проверка не меняет координаты и не проверяет серверное разрешение на перенос. Контейнерные назначения не ограничиваются этим флагом.
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
+### Внутренние функции: параметры, состояние и фактическая реализация
 
-### Пример 1
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
 
-```vb
-SUB Main()
-    VAR result = UO.DropCheckCoord()
-END SUB
-```
+#### 1. ExecuteClientApiCompatibility
 
-### Пример 2
-
-```vb
-SUB Main()
-    UO.DropCheckCoord(TRUE)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    VAR result = UO.DropCheckCoord()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = 1 # value
-    VAR result = UO.DropCheckCoord(arg1)
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    VAR result = UO.DropCheckCoord()
-    UO.Print(CStr(result))
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB ReadResult()
-    VAR result = UO.DropCheckCoord()
-    UO.Print(CStr(result))
-END SUB
-
-SUB Main()
-    ReadResult()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+Читает или меняет проверку дальности координат при сбросе предметов на землю. Читается или изменяется состояние `DropCheckCoord`. MoveItemChecked при наземном назначении и включённом флаге отклоняет Chebyshev-расстояние X/Y больше 2 клеток от персонажа. Проверка не меняет координаты и не проверяет серверное разрешение на перенос. Контейнерные назначения не ограничиваются этим флагом.
 
 ```csharp
-if (arguments.Length > 0) state.DropCheckCoord = Arg(0) != 0 ? 1 : 0;
+case "dropcheckcoord":
+                    if (arguments.Length > 0) state.DropCheckCoord = Arg(0) != 0 ? 1 : 0;
                     return new InjectionValue(state.DropCheckCoord);
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
 
-</details>
+Итог внешней команды: Integer 0/1 — текущее состояние после возможной записи; обе формы возвращают число.
+
+
+## Примеры
+
+### Прочитать флаг
+
+```vb
+# Прочитать флаг
+#
+# Читает или меняет проверку дальности координат при сбросе предметов на землю.
+#
+# Integer 0/1 — текущее состояние после возможной записи; обе формы возвращают число.
+
+SUB Main()
+    # Чтение возвращает текущую нормализованную настройку.
+
+    # Чтение возвращает текущую нормализованную настройку.
+    VAR enabled = UO.DropCheckCoord()
+    UO.Print(STR(enabled))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Чтение возвращает текущую нормализованную настройку.
+
+### Включить защиту дальности
+
+```vb
+# Включить защиту дальности
+#
+# Читает или меняет проверку дальности координат при сбросе предметов на землю.
+#
+# Integer 0/1 — текущее состояние после возможной записи; обе формы возвращают число.
+
+SUB Main()
+    # Наземные переносы через MoveItemChecked теперь ограничены двумя клетками.
+
+    # Наземные переносы через MoveItemChecked теперь ограничены двумя клетками.
+    VAR enabled = UO.DropCheckCoord(1)
+    UO.Print(STR(enabled))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Наземные переносы через MoveItemChecked теперь ограничены двумя клетками.
+
+### Восстановить настройку
+
+```vb
+# Восстановить настройку
+#
+# Читает или меняет проверку дальности координат при сбросе предметов на землю.
+#
+# Integer 0/1 — текущее состояние после возможной записи; обе формы возвращают число.
+
+SUB Main()
+    # Сохраняется исходное значение и восстанавливается явно.
+
+    # Сохраняется исходное значение и восстанавливается явно.
+    VAR old = UO.DropCheckCoord()
+    VAR temporary = UO.DropCheckCoord(0)
+    VAR restored = UO.DropCheckCoord(old)
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Сохраняется исходное значение и восстанавливается явно.
+
+---
+
+[ru](API-UO-DropCheckCoord) · [en](API-UO-DropCheckCoord-en) · [uk](API-UO-DropCheckCoord-uk) · [de](API-UO-DropCheckCoord-de) · [fr](API-UO-DropCheckCoord-fr) · [it](API-UO-DropCheckCoord-it) · [es](API-UO-DropCheckCoord-es) · [zh-tw](API-UO-DropCheckCoord-zh-tw) · [ja](API-UO-DropCheckCoord-ja) · [ko](API-UO-DropCheckCoord-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

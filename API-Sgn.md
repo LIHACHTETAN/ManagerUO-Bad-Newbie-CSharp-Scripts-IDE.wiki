@@ -1,10 +1,9 @@
 # Sgn
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает знак числа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 Sgn(value:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -63,7 +60,7 @@ Integer — sign(value). -1 для отрицательного, 0 для нул
 
 ## Примеры
 
-### Пример 1. Прямое вычисление
+### Прямое вычисление
 
 ```vb
 # Прямое вычисление
@@ -78,6 +75,7 @@ SUB Main()
     # value = -8; ожидается -1 (~ означает приближённо). value хранит результат, CStr лишь
     # форматирует его для Print.
 
+    # value = -8; ожидается -1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
     VAR value = Sgn(-8)
     UO.Print(CStr(value))
 END SUB
@@ -87,7 +85,7 @@ END SUB
 
 - value = -8; ожидается -1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
 
-### Пример 2. Другой аргумент через переменную
+### Другой аргумент через переменную
 
 ```vb
 # Другой аргумент через переменную
@@ -102,6 +100,7 @@ SUB Main()
     # value = 10-10; ожидается 0 (~ означает приближённо). value хранит результат, CStr лишь
     # форматирует его для Print.
 
+    # value = 10-10; ожидается 0 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
     VAR inputValue = 10-10
     VAR value = Sgn(inputValue)
     UO.Print(CStr(value))
@@ -112,7 +111,7 @@ END SUB
 
 - value = 10-10; ожидается 0 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
 
-### Пример 3. Полная вспомогательная функция
+### Полная вспомогательная функция
 
 ```vb
 # Полная вспомогательная функция
@@ -140,3 +139,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - current/destination задают смещение по одной оси. StepToward даёт -1/0/1, не код восьми направлений; движения нет.
+
+---
+
+[ru](API-Sgn) · [en](API-Sgn-en) · [uk](API-Sgn-uk) · [de](API-Sgn-de) · [fr](API-Sgn-fr) · [it](API-Sgn-it) · [es](API-Sgn-es) · [zh-tw](API-Sgn-zh-tw) · [ja](API-Sgn-ja) · [ko](API-Sgn-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

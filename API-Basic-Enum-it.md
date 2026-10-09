@@ -148,6 +148,6 @@ Runtime/Metadata.cs: NormalizeType
 
 ---
 
-[en](API-Basic-Enum-en) · [ru](API-Basic-Enum) · [uk](API-Basic-Enum-uk) · [fr](API-Basic-Enum-fr) · [de](API-Basic-Enum-de) · [it](API-Basic-Enum-it) · [es](API-Basic-Enum-es) · [zh-tw](API-Basic-Enum-zh-tw) · [ja](API-Basic-Enum-ja) · [ko](API-Basic-Enum-ko)
+[ru](API-Basic-Enum) · [en](API-Basic-Enum-en) · [uk](API-Basic-Enum-uk) · [de](API-Basic-Enum-de) · [fr](API-Basic-Enum-fr) · [it](API-Basic-Enum-it) · [es](API-Basic-Enum-es) · [zh-tw](API-Basic-Enum-zh-tw) · [ja](API-Basic-Enum-ja) · [ko](API-Basic-Enum-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

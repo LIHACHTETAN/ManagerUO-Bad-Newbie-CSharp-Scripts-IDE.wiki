@@ -1,105 +1,183 @@
 # UO.Dump
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Записывает все вещи известные в мире в лог-файл, с указанием основных параметров.
+Печатает диагностический снимок известного клиенту объекта.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Dump() -> Unit
 UO.Dump(object:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `object` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `object` — Необязательный serial/ссылка. Без аргумента используется bridge.LastTarget.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет.
 
-## Примеры
+## Поведение
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
+- Сообщение содержит serial как 0xXXXXXXXX, имя, graphic/type, hue и X/Y/Z. Поля читаются из локальной модели; отсутствующий объект даёт пустое имя и нулевые поля. Команда не запрашивает свежие server properties.
 
-### Пример 1
+### Внутренние функции: параметры, состояние и фактическая реализация
 
-```vb
-SUB Main()
-    VAR result = UO.Dump()
-END SUB
-```
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
 
-### Пример 2
+#### 1. ExecuteLegacyManualAlias
 
-```vb
-SUB Main()
-    UO.Dump(self)
-END SUB
-```
-
-### Пример 3
-
-```vb
-SUB Main()
-    UO.Dump()
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    VAR arg1 = self # object
-    UO.Dump(arg1)
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.Dump()
-    END IF
-END SUB
-```
-
-### Пример 6
-
-```vb
-SUB RunAction()
-    UO.Dump()
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+Печатает диагностический снимок известного клиенту объекта. В этой стадии вызываются `GetName`, `GetGraphics`, `GetColor`, `GetX`, `GetY`, `GetZ`. Сообщение содержит serial как 0xXXXXXXXX, имя, graphic/type, hue и X/Y/Z. Поля читаются из локальной модели; отсутствующий объект даёт пустое имя и нулевые поля. Команда не запрашивает свежие server properties.
 
 ```csharp
-{
+case "dump":
+                {
                     int id = Arg(0, bridge.LastTarget);
                     SystemMessage($"0x{id:X8} {bridge.GetName(id)} type=0x{bridge.GetGraphics(id):X4} hue=0x{bridge.GetColor(id):X4} xyz={bridge.GetX(id)},{bridge.GetY(id)},{bridge.GetZ(id)}");
                     break;
                 }
 ```
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
 
-</details>
+#### 2. GetName
+
+Метод `GetName` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public string GetName(int id) => Invoke(() => _world.Get((uint)id)?.Name ?? string.Empty);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetName`.
+
+#### 3. GetGraphics
+
+Метод `GetGraphics` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetGraphics(int id) => WithEntity(id, e => e.Graphic);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetGraphics`.
+
+#### 4. GetColor
+
+Метод `GetColor` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetColor(int id) => WithEntity(id, e => e.Hue);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetColor`.
+
+#### 5. GetX
+
+Метод `GetX` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetX(int id) => WithEntity(id, e => e.X);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetX`.
+
+#### 6. GetY
+
+Метод `GetY` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetY(int id) => WithEntity(id, e => e.Y);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetY`.
+
+#### 7. GetZ
+
+Метод `GetZ` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetZ(int id) => WithEntity(id, e => e.Z);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetZ`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
+
+## Примеры
+
+### Снимок последней цели
+
+```vb
+# Снимок последней цели
+#
+# Печатает диагностический снимок известного клиенту объекта.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Отсутствующий аргумент означает LastTarget.
+
+    # Отсутствующий аргумент означает LastTarget.
+    UO.Dump()
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Отсутствующий аргумент означает LastTarget.
+
+### Снимок себя
+
+```vb
+# Снимок себя
+#
+# Печатает диагностический снимок известного клиенту объекта.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Все поля относятся к собственному персонажу.
+
+    # Все поля относятся к собственному персонажу.
+    UO.Dump('self')
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Все поля относятся к собственному персонажу.
+
+### Снимок проверенного объекта
+
+```vb
+# Снимок проверенного объекта
+#
+# Печатает диагностический снимок известного клиенту объекта.
+#
+# Unit — возвращаемого значения нет.
+
+SUB Main()
+    # Проверка Exists отделяет отсутствующую модель от объекта с нулевыми полями.
+
+    # Проверка Exists отделяет отсутствующую модель от объекта с нулевыми полями.
+    VAR id = UO.LastTarget()
+    IF UO.Exists(id) THEN
+        UO.Dump(id)
+    END IF
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Проверка Exists отделяет отсутствующую модель от объекта с нулевыми полями.
+
+---
+
+[ru](API-UO-Dump) · [en](API-UO-Dump-en) · [uk](API-UO-Dump-uk) · [de](API-UO-Dump-de) · [fr](API-UO-Dump-fr) · [it](API-UO-Dump-it) · [es](API-UO-Dump-es) · [zh-tw](API-UO-Dump-zh-tw) · [ja](API-UO-Dump-ja) · [ko](API-UO-Dump-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

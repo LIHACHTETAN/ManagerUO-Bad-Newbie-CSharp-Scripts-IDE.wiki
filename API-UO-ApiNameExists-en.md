@@ -25,6 +25,28 @@ Integer 1 if the registration exists, otherwise 0. You may compare with TRUE/FAL
 
 - Names are case-insensitive. InjectionApi registers the bare Basic library; InjectionApiUO registers game calls with UO. The analyzer reports SC005 for a removed short call and suggests a registered UO. replacement. No fallback executes that old call. Character getter values also require UO. ApiNameExists, ApiSignatureExists and ApiParameterExists trim surrounding spaces and check the exact registered name without adding a prefix. They inspect metadata, not server state. The engine does not implement the VB.NET reflection operator GetType(TypeName).
 
+### Internal functions: parameters, state and actual implementation
+
+Below are the actual C# methods and the executable branch of this command. The BASIC call uses the parameters contract above; C#-names are given to check the implementation and are not additional UO-commands.
+
+#### 1. ApiNameExists
+
+Checks the registration of the name of the native function being called. The case of names is not important. InjectionApi registers the Basic library without a prefix, InjectionApiUO registers game calls with UO. With the old short call, the analyzer outputs SC005 and suggests the registered replacement UO.; there is no hidden execution of the old call. Character stat values ​​also require UO. ApiNameExists, ApiSignatureExists and ApiParameterExists remove spaces around the edges and check the exact registered name without adding a prefix. This is a check of metadata, not server state. The reflection operator VB.NET GetType(TypeName) is not implemented in the engine.
+
+```csharp
+public int ApiNameExists(string name)
+        {
+            string normalized = NormalizeApiName(name);
+            return metadata.NativeSubrutines.Any(definition =>
+                definition.Name.Equals(normalized, StringComparison.OrdinalIgnoreCase)) ? 1 : 0;
+        }
+```
+
+Project source: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; function `ApiNameExists`.
+
+Result of external command: Integer 1 if registration exists, otherwise 0. Comparisons with TRUE/FALSE or 1/0 are acceptable. The result does not confirm the existence of the game object, the success of the action, or the resolution of the server.
+
+
 ## Examples
 
 ### UO.ApiNameExists — 1
@@ -102,6 +124,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [fr](API-UO-ApiNameExists-fr) · [de](API-UO-ApiNameExists-de) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
+[ru](API-UO-ApiNameExists) · [en](API-UO-ApiNameExists-en) · [uk](API-UO-ApiNameExists-uk) · [de](API-UO-ApiNameExists-de) · [fr](API-UO-ApiNameExists-fr) · [it](API-UO-ApiNameExists-it) · [es](API-UO-ApiNameExists-es) · [zh-tw](API-UO-ApiNameExists-zh-tw) · [ja](API-UO-ApiNameExists-ja) · [ko](API-UO-ApiNameExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

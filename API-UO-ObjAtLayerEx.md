@@ -1,8 +1,9 @@
 # UO.ObjAtLayerEx
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Constants & Special Values](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает предмет/контейнер в заданном слое у указанного загруженного персонажа.
 
@@ -11,8 +12,6 @@
 ```text
 UO.ObjAtLayerEx(LayerType:Any, PlayerID:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -54,7 +53,7 @@ Integer: serial предмета/контейнера на слое либо 0 �
 
 ## Примеры
 
-### Пример 1. Получить магазинный контейнер и перечислить товары
+### Получить магазинный контейнер и перечислить товары
 
 ```vb
 SUB Main()
@@ -92,7 +91,7 @@ END SUB
 - LayerType=26; PlayerID=vendor; shop — serial контейнера. Для GetContent передаётся shop, а не номер слоя.
 - Массив индексируется с 0 до длины минус 1. Каждый элемент — serial. Пустой массив означает отсутствие загруженных непосредственных элементов; покупка не выполняется.
 
-### Пример 2. Отобрать товары нужного graphic и посчитать единицы
+### Отобрать товары нужного graphic и посчитать единицы
 
 ```vb
 SUB Main()
@@ -130,7 +129,7 @@ END SUB
 - wantedType — graphic, а item — ID отдельного предмета. stacks считает записи/стопки; units складывает количество в них.
 - Это чтение уже полученного количества, а не остаток, гарантированный будущей покупкой. Цена здесь не назначается.
 
-### Пример 3. Сравнить три магазинных слоя через полную процедуру
+### Сравнить три магазинных слоя через полную процедуру
 
 ```vb
 SUB Main()
@@ -162,4 +161,8 @@ END SUB
 - ShowVendorLayer объявлена целиком. vendor — ID NPC, layerNumber — 26/27/28, caption — только подпись.
 - Контейнеры могут быть неизвестны клиенту. 0 проверяется до GetContent: явный GetContent(0) означал бы запрос предметов на земле, что здесь не требуется.
 
-Проверка примеров: скрипты загружены и выполнены в тестовом окружении движка с известными объектами и без выбранной цели/слоя. Отдельно проверены границы расстояния и высоты. Это не тест торговли на игровом сервере.
+---
+
+[ru](API-UO-ObjAtLayerEx) · [en](API-UO-ObjAtLayerEx-en) · [uk](API-UO-ObjAtLayerEx-uk) · [de](API-UO-ObjAtLayerEx-de) · [fr](API-UO-ObjAtLayerEx-fr) · [it](API-UO-ObjAtLayerEx-it) · [es](API-UO-ObjAtLayerEx-es) · [zh-tw](API-UO-ObjAtLayerEx-zh-tw) · [ja](API-UO-ObjAtLayerEx-ja) · [ko](API-UO-ObjAtLayerEx-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

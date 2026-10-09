@@ -1,10 +1,9 @@
 # UO.TicksTarget
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает отметку времени последней подготовки цели через WaitTargetObject/WaitTargetTile и их вызывающие оболочки.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.TicksTarget() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,34 @@ Integer — значение UO.Timer в момент подготовки, в �
 - Непосредственные TargetToObject/TargetToTile/TargetToXYZ не подготавливают очередь и эту отметку не обновляют.
 - Некоторые команды поиска ставят ответ напрямую через bridge; TicksTarget не является универсальным временем любого изменения target.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. TicksTarget
+
+Читает отметку времени последней подготовки цели через WaitTargetObject/WaitTargetTile и их вызывающие оболочки.
+
+Зарегистрированные формы:
+```text
+UO.TicksTarget() -> Integer
+```
+
+Непосредственные TargetToObject/TargetToTile/TargetToXYZ не подготавливают очередь и эту отметку не обновляют.
+
+Проверенный фрагмент C#:
+```csharp
+public int TicksTarget() => ticksTarget;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `TicksTarget`.
+
+Integer — значение UO.Timer в момент подготовки, в десятых долях секунды от запуска runtime. До первой такой подготовки — 0. Это отметка, не длительность ожидания, не миллисекунды и не ID цели.
+
+
 ## Примеры
 
-### Пример 1. Запомнить момент подготовки
+### Запомнить момент подготовки
 
 ```vb
 # Запомнить момент подготовки
@@ -59,7 +81,7 @@ END SUB
 - Аргументов нет; WaitTargetSelf обновляет отметку.
 - stamp измеряется десятыми долями секунды.
 
-### Пример 2. Вычислить прошедшее время
+### Вычислить прошедшее время
 
 ```vb
 # Вычислить прошедшее время
@@ -88,7 +110,7 @@ END SUB
 - WAIT=250 миллисекунд.
 - Из-за дискретности отметки elapsed обычно 2 или 3, а не 250.
 
-### Пример 3. Убедиться в одинаковом времени для числового serial
+### Убедиться в одинаковом времени для числового serial
 
 ```vb
 # Убедиться в одинаковом времени для числового serial
@@ -115,3 +137,9 @@ END SUB
 
 - selfId — Integer serial своего персонажа.
 - Числовая форма обновляет отметку, как строковая; параметров у TicksTarget нет.
+
+---
+
+[ru](API-UO-TicksTarget) · [en](API-UO-TicksTarget-en) · [uk](API-UO-TicksTarget-uk) · [de](API-UO-TicksTarget-de) · [fr](API-UO-TicksTarget-fr) · [it](API-UO-TicksTarget-it) · [es](API-UO-TicksTarget-es) · [zh-tw](API-UO-TicksTarget-zh-tw) · [ja](API-UO-TicksTarget-ja) · [ko](API-UO-TicksTarget-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

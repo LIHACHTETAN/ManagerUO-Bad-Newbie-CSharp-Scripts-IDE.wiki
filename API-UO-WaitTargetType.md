@@ -1,83 +1,136 @@
 # UO.WaitTargetType
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Ищет предмет заданной графики в рюкзаке, включая загруженное содержимое вложенных контейнеров, и ставит найденный serial в очередь target. Опущенный color равен -1 (любой цвет). При отсутствии предмета сообщает об этом и отменяет следующий автоматический ответ.
+Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.WaitTargetType(type:Any) -> Unit
 UO.WaitTargetType(type:Any, color:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `type` | Graphic/body/tile ID. Use a decimal or 0x-prefixed hexadecimal value; wildcard -1/0xFFFF is valid only for overloads whose behavior documents wildcard matching. |
-| `color` | Hue/color value. Use decimal or 0x-prefixed hexadecimal; -1 means any/default hue only where the command explicitly supports it. |
+- `type` — Graphic/type Integer, hex-строка либо установленный именованный type. Это не serial предмета.
+- `color` — Необязательный Integer hue; по умолчанию -1 — любой цвет.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+## Поведение
+
+- Область: рюкзак с рекурсивным поиском. Bridge.FindType возвращает найденный serial; при serial>0 вызывается bridge.WaitTargetObject. Эти методы напрямую не обновляют runtime TicksTarget.
+- Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems; команда не использует найденный предмет и не ждёт cursor.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. WaitTargetType
+
+Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+
+Область: рюкзак с рекурсивным поиском. Bridge.FindType возвращает найденный serial; при serial>0 вызывается bridge.WaitTargetObject. Эти методы напрямую не обновляют runtime TicksTarget.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitTargetType`.
+
+#### 2. FindType
+
+Область: рюкзак с рекурсивным поиском. Bridge.FindType возвращает найденный serial; при serial>0 вызывается bridge.WaitTargetObject. Эти методы напрямую не обновляют runtime TicksTarget.
+
+Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems; команда не использует найденный предмет и не ждёт cursor.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindType`.
+
+#### 3. WaitTargetObject
+
+Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems; команда не использует найденный предмет и не ждёт cursor.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitTargetObject`.
+
+Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems; команда не использует найденный предмет и не ждёт cursor.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.WaitTargetType(0x0EED)
-END SUB
+# Прямой вызов
+#
+# Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+
+    # Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+    UO.WaitTargetType("0x0E21")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 0x0EED # type
-    VAR arg2 = -1 # color
-    UO.WaitTargetType(arg1, arg2)
-END SUB
+# Явный вариант
+#
+# Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Область: рюкзак с рекурсивным поиском. Bridge.FindType возвращает найденный serial; при
+    # serial>0 вызывается bridge.WaitTargetObject. Эти методы напрямую не обновляют runtime
+    # TicksTarget.
+
+    # Область: рюкзак с рекурсивным поиском. Bridge.FindType возвращает найденный serial; при serial>0 вызывается bridge.WaitTargetObject. Эти методы напрямую не обновляют runtime TicksTarget.
+    UO.WaitTargetType("0x0E21", -1)
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Область: рюкзак с рекурсивным поиском. Bridge.FindType возвращает найденный serial; при serial>0 вызывается bridge.WaitTargetObject. Эти методы напрямую не обновляют runtime TicksTarget.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 0x0EED # type
-        UO.WaitTargetType(arg1)
-    END IF
-END SUB
+# Полная вспомогательная функция
+#
+# Ищет предмет по graphic/hue и ставит его в очередь следующей цели.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems;
+    # команда не использует найденный предмет и не ждёт cursor.
+
+    # Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems; команда не использует найденный предмет и не ждёт cursor.
+    UO.WaitTargetType("0x0E21", -1)
+    UO.Print(UO.Waiting())
+    UO.CancelWaitTarget()
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB RunAction()
-    VAR arg1 = 0x0EED # type
-    UO.WaitTargetType(arg1)
-END SUB
+- Нет предмета — сообщение и CancelNextTarget. Поиск может менять общие FindItem/FoundItems; команда не использует найденный предмет и не ждёт cursor.
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-WaitTargetType) · [en](API-UO-WaitTargetType-en) · [uk](API-UO-WaitTargetType-uk) · [de](API-UO-WaitTargetType-de) · [fr](API-UO-WaitTargetType-fr) · [it](API-UO-WaitTargetType-it) · [es](API-UO-WaitTargetType-es) · [zh-tw](API-UO-WaitTargetType-zh-tw) · [ja](API-UO-WaitTargetType-ja) · [ko](API-UO-WaitTargetType-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO.WaitTargetType`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

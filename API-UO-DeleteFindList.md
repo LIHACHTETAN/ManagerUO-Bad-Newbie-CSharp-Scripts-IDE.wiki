@@ -1,10 +1,9 @@
 # UO.DeleteFindList
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Удаляет все определения, совпадающие с указанным префиксом list, list/type или list/type/color. Позволяет убрать один вид предметов или конкретный hue, сохранив остальные правила набора.
 
@@ -15,8 +14,6 @@ UO.DeleteFindList(list:Any) -> Unit
 UO.DeleteFindList(list:Any, type:Any) -> Unit
 UO.DeleteFindList(list:Any, type:Any, color:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -61,7 +58,7 @@ Unit: возвращаемого значения нет. Не присваив�
 
 ## Примеры
 
-### Пример 1. Исключить все окраски одного типа
+### Исключить все окраски одного типа
 
 ```vb
 SUB Main()
@@ -82,7 +79,7 @@ END SUB
 
 - Два аргумента удаляют обе записи золота: и любой hue, и hue 0x0044.
 
-### Пример 2. Убрать только один hue
+### Убрать только один hue
 
 ```vb
 SUB Main()
@@ -99,7 +96,7 @@ END SUB
 
 - Три аргумента: colors, graphic золота, конкретный hue. Остаётся только hue 0. В других наборах такой graphic не удаляется.
 
-### Пример 3. Удалить набор целиком и создать замену
+### Удалить набор целиком и создать замену
 
 ```vb
 SUB Main()
@@ -116,3 +113,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Один аргумент удаляет все записи old. Если правила задавались строкой "0x0190", удаляйте той же строкой либо удалите набор по имени.
+
+---
+
+[ru](API-UO-DeleteFindList) · [en](API-UO-DeleteFindList-en) · [uk](API-UO-DeleteFindList-uk) · [de](API-UO-DeleteFindList-de) · [fr](API-UO-DeleteFindList-fr) · [it](API-UO-DeleteFindList-it) · [es](API-UO-DeleteFindList-es) · [zh-tw](API-UO-DeleteFindList-zh-tw) · [ja](API-UO-DeleteFindList-ja) · [ko](API-UO-DeleteFindList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

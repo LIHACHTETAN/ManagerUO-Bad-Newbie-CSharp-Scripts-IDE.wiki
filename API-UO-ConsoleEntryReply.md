@@ -1,86 +1,148 @@
 # UO.ConsoleEntryReply
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Отвечает текстом на активный серверный prompt через MessageManager.SendServerPromptResponse.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ConsoleEntryReply(Text:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Text` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `Text` — Значение, преобразуемое в строку. Пустая строка отправляется как пустой ответ.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — возвращаемого значения нет.
 
-`Text` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Обе команды направляются в ReplyServerPrompt. Тип пакета ASCII/Unicode выбирается по сохранённому состоянию server prompt; имя команды не принуждает отдельную кодировку. При отсутствии активного prompt менеджер не отправляет ответ.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Отвечает текстом на активный серверный prompt через MessageManager.SendServerPromptResponse. В этой стадии вызываются `ReplyServerPrompt`. Обе команды направляются в ReplyServerPrompt. Тип пакета ASCII/Unicode выбирается по сохранённому состоянию server prompt; имя команды не принуждает отдельную кодировку. При отсутствии активного prompt менеджер не отправляет ответ.
+
+```csharp
+case "consoleentryreply":
+                case "consoleentryunicodereply": bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ReplyServerPrompt
+
+Метод `ReplyServerPrompt` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ReplyServerPrompt(string text) => Invoke(() => _world.MessageManager.SendServerPromptResponse(text ?? string.Empty));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ReplyServerPrompt`.
+
+#### 3. SendServerPromptResponse
+
+Метод `SendServerPromptResponse` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void SendServerPromptResponse(string text)
+        {
+            if (PromptData.Prompt == ConsolePrompt.ASCII)
+            {
+                NetClient.Socket.Send_ASCIIPromptResponse(_world, text, text.Length < 1);
+            }
+            else if (PromptData.Prompt == ConsolePrompt.Unicode)
+            {
+                NetClient.Socket.Send_UnicodePromptResponse(_world, text, Settings.GlobalSettings.Language, text.Length < 1);
+            }
+
+            PromptData = default;
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/MessageManager.cs`; функция `SendServerPromptResponse`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Ответ на prompt
 
 ```vb
+# Ответ на prompt
+#
+# Отвечает текстом на активный серверный prompt через MessageManager.SendServerPromptResponse.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.ConsoleEntryReply('example text')
+    # Отправка относится к текущему серверному запросу ввода.
+
+    # Отправка относится к текущему серверному запросу ввода.
+    UO.ConsoleEntryReply('reply')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Отправка относится к текущему серверному запросу ввода.
+
+### Пустой ответ
 
 ```vb
+# Пустой ответ
+#
+# Отвечает текстом на активный серверный prompt через MessageManager.SendServerPromptResponse.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.ConsoleEntryReply('example')
+    # Пустой текст передаётся менеджеру как пустой ответ.
+
+    # Пустой текст передаётся менеджеру как пустой ответ.
+    UO.ConsoleEntryReply('')
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Пустой текст передаётся менеджеру как пустой ответ.
+
+### Ответ из переменной
 
 ```vb
-SUB Main()
-    VAR arg1 = 'example' # Text
-    UO.ConsoleEntryReply(arg1)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 'example' # Text
-    UO.ConsoleEntryReply(arg1)
-END SUB
+# Ответ из переменной
+#
+# Отвечает текстом на активный серверный prompt через MessageManager.SendServerPromptResponse.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    ReadResult()
+    # Имя переменной не влияет на выбранный формат server prompt.
+
+    # Имя переменной не влияет на выбранный формат server prompt.
+    VAR reply = 'New item name'
+    UO.ConsoleEntryReply(reply)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Имя переменной не влияет на выбранный формат server prompt.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.ReplyServerPrompt(Text(0)); return InjectionValue.Unit;
-```
+[ru](API-UO-ConsoleEntryReply) · [en](API-UO-ConsoleEntryReply-en) · [uk](API-UO-ConsoleEntryReply-uk) · [de](API-UO-ConsoleEntryReply-de) · [fr](API-UO-ConsoleEntryReply-fr) · [it](API-UO-ConsoleEntryReply-it) · [es](API-UO-ConsoleEntryReply-es) · [zh-tw](API-UO-ConsoleEntryReply-zh-tw) · [ja](API-UO-ConsoleEntryReply-ja) · [ko](API-UO-ConsoleEntryReply-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

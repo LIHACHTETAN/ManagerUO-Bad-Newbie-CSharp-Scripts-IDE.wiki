@@ -1,8 +1,6 @@
 # UO.Flying
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: en -->
@@ -158,3 +156,9 @@ END FUNCTION
 **Parameter and execution notes:**
 
 - For your Gargoyle on a server supporting flight. EnsureFlight(timeoutMs) returns 1/TRUE once flight is observed, otherwise 0/FALSE. 2000 is the millisecond wait limit, polled every 50 ms. An already flying character sends no toggle; otherwise at most one request is sent. Pausing the script or scheduler delays can extend wall-clock time.
+
+---
+
+[ru](API-UO-Flying) · [en](API-UO-Flying-en) · [uk](API-UO-Flying-uk) · [de](API-UO-Flying-de) · [fr](API-UO-Flying-fr) · [it](API-UO-Flying-it) · [es](API-UO-Flying-es) · [zh-tw](API-UO-Flying-zh-tw) · [ja](API-UO-Flying-ja) · [ko](API-UO-Flying-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

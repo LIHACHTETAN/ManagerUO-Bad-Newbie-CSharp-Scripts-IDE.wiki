@@ -1,10 +1,9 @@
 # UO.GetPathArray3D
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Рассчитывает массив полного пути между двумя точками мира с контролем высоты и дополнительными фильтрами.
 
@@ -19,8 +18,6 @@ UO.GetPathArray3D(startX:Any, startY:Any, startZ:Any, finishX:Any, finishY:Any, 
 UO.GetPathArray3D(startX:Any, startY:Any, startZ:Any, finishX:Any, finishY:Any, finishZ:Any, map:Any, accuracyXY:Any, accuracyZ:Any, run:Any, maxSteps:Any, maxDistance:Any, avoidMobiles:Any, avoidStatics:Any, allowDoors:Any) -> Array
 UO.GetPathArray3D(startX:Any, startY:Any, startZ:Any, finishX:Any, finishY:Any, finishZ:Any, map:Any, accuracyXY:Any, accuracyZ:Any, run:Any, maxSteps:Any, maxDistance:Any, avoidMobiles:Any, avoidStatics:Any, allowDoors:Any, allowDiagonal:Any) -> Array
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -54,9 +51,30 @@ Array из записей `[x,y,z]`, каждое поле — Integer. `[0]` в
 - Карта может измениться после проверки: персонажи перемещаются, двери закрываются, сервер исправляет положение. Полученный массив — план по доступным локальным данным, не подтверждение сервера.
 - SetBadLocation исключает клетки, SetBadObject — зоны вокруг подходящих загруженных предметов мира. Используется снимок списков своего runtime на момент запроса; запреты другого запуска не наследуются. Начальная клетка не проверяется на возможность стоять: она задаётся вызывающим кодом. Нельзя использовать произвольный Z внутри стены как достоверную исходную позицию.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. Register
+
+Рассчитывает массив полного пути между двумя точками мира с контролем высоты и дополнительными фильтрами. Команда только рассчитывает маршрут; она не запускает движение и не открывает двери. Для исполнения используйте NewMoveXY/MoveXYZ и проверяйте их собственный результат. Поиск обходит препятствия, считая соседние перемещения одинаковыми по стоимости; на неизменной карте ищется путь с наименьшим числом шагов. Проверяется реальная проходимость каждого ребра, включая высоту и ограничения диагоналей клиента. Не более 4096 раскрытых узлов и не более 4096 шагов. Лимит работы может дать пустой массив даже при наличии далёкого сложного пути; делите длинные маршруты на участки. В клиенте расчёт разбивается на порции до 32 узлов с проверкой бюджета около 1 мс между узлами. Отмена проверяется между порциями. Чтение карты остаётся на игровом потоке; это не обещание фиксированного времени отдельного чтения диска. Карта может измениться после проверки: персонажи перемещаются, двери закрываются, сервер исправляет положение. Полученный массив — план по доступным локальным данным, не подтверждение сервера. SetBadLocation исключает клетки, SetBadObject — зоны вокруг подходящих загруженных предметов мира. Используется снимок списков своего runtime на момент запроса; запреты другого запуска не наследуются. Начальная клетка не проверяется на возможность стоять: она задаётся вызывающим кодом. Нельзя использовать произвольный Z внутри стены как достоверную исходную позицию.
+
+```csharp
+                string[] names = { "startX", "startY", "startZ", "finishX", "finishY", "finishZ", "map", "accuracyXY", "accuracyZ", "run", "maxSteps", "maxDistance", "avoidMobiles", "avoidStatics", "allowDoors", "allowDiagonal" };
+                metadata.Add(new NativeSubrutineDefinition("UO.GetPathArray3D", capturedArity,
+                    values => CompactGetPathArray3D(values),
+                    names.Take(capturedArity).ToArray(),
+                    CompactRoute("CompactGetPathArray3D", names, capturedArity,
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+Итог внешней команды: Array из записей `[x,y,z]`, каждое поле — Integer. `[0]` внешнего массива — начальная точка; последняя запись находится в заданном допуске цели. Количество шагов равно GetArrayLength(path)-1 только для непустого массива. Пустой массив `[]` означает, что полный допустимый путь не получен (недоступная цель/карта, ограничения или предел поиска). Если начальная точка уже подходит, возвращается одна запись и число шагов равно 0. Частичный путь не возвращается.
+
+
 ## Примеры
 
-### Пример 1. Путь на той же высоте с точным допуском
+### Путь на той же высоте с точным допуском
 
 ```vb
 # Путь на той же высоте с точным допуском
@@ -76,6 +94,7 @@ SUB Main()
     # map=WorldNum(), accuracyXY=0, accuracyZ=0 требуют точной позиции. run=FALSE не запускает
     # ходьбу.
 
+    # Первые три значения — исходные X/Y/Z; следующие три — назначение.
     VAR x = UO.GetX()
     VAR y = UO.GetY()
     VAR z = UO.GetZ()
@@ -91,7 +110,7 @@ END SUB
 - Первые три значения — исходные X/Y/Z; следующие три — назначение.
 - map=WorldNum(), accuracyXY=0, accuracyZ=0 требуют точной позиции. run=FALSE не запускает ходьбу.
 
-### Пример 2. Все параметры с фильтрами
+### Все параметры с фильтрами
 
 ```vb
 # Все параметры с фильтрами
@@ -113,6 +132,7 @@ SUB Main()
     # Разрешение дверей является предположением для планирования; гарантии открытия и прохождения
     # нет.
 
+    # Цель 1445/1690/20; accuracyXY=1, accuracyZ=2; run=TRUE остаётся флагом совместимости.
     VAR path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 20, UO.WorldNum(), 1, 2, TRUE, 80, 30, TRUE, FALSE, TRUE, FALSE)
     UO.Print('Points: ' + STR(GetArrayLength(path)))
 END SUB
@@ -124,7 +144,7 @@ END SUB
 - maxSteps=80, maxDistance=30; avoidMobiles=TRUE, avoidStatics=FALSE, allowDoors=TRUE, allowDiagonal=FALSE. Массив может быть пустым.
 - Разрешение дверей является предположением для планирования; гарантии открытия и прохождения нет.
 
-### Пример 3. Прочитать последнюю достигнутую точку
+### Прочитать последнюю достигнутую точку
 
 ```vb
 # Прочитать последнюю достигнутую точку
@@ -143,6 +163,7 @@ SUB Main()
     # accuracyXY=2/accuracyZ=5 разрешают ближайшую подходящую точку; maxSteps=100.
     # last — последняя запись плана, а не текущее положение персонажа. Команда не перемещает его.
 
+    # accuracyXY=2/accuracyZ=5 разрешают ближайшую подходящую точку; maxSteps=100.
     VAR path = UO.GetPathArray3D(UO.GetX(), UO.GetY(), UO.GetZ(), 1445, 1690, 0, UO.WorldNum(), 2, 5, FALSE, 100)
     VAR count = GetArrayLength(path)
     IF count > 0 THEN
@@ -156,3 +177,9 @@ END SUB
 
 - accuracyXY=2/accuracyZ=5 разрешают ближайшую подходящую точку; maxSteps=100.
 - last — последняя запись плана, а не текущее положение персонажа. Команда не перемещает его.
+
+---
+
+[ru](API-UO-GetPathArray3D) · [en](API-UO-GetPathArray3D-en) · [uk](API-UO-GetPathArray3D-uk) · [de](API-UO-GetPathArray3D-de) · [fr](API-UO-GetPathArray3D-fr) · [it](API-UO-GetPathArray3D-it) · [es](API-UO-GetPathArray3D-es) · [zh-tw](API-UO-GetPathArray3D-zh-tw) · [ja](API-UO-GetPathArray3D-ja) · [ko](API-UO-GetPathArray3D-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

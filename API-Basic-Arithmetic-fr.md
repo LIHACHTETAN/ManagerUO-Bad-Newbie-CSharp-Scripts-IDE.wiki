@@ -37,6 +37,7 @@ Integer pour +, -, * et le moins unaire sur des entiers ; Decimal si un opérand
 - Les opérations entières +, -, * et la négation débordent sur 32 bits sans élargissement automatique. Convertissez un opérande en Decimal avant un grand calcul si une approximation convient ; les calculs flottants comportent des arrondis binaires.
 - Les opérateurs numériques ordinaires ne convertissent pas automatiquement le texte. String+String concatène, String+Integer échoue. Convertissez explicitement, par exemple avec CDbl. MOD infixe analyse le texte entier plus strictement que la fonction BasicMod.
 - L’évaluateur calcule les opérandes dans l’ordre de l’expression, sélectionne le jeton opérateur et crée une InjectionValue. Une expression entre parenthèses se termine d’abord. Aucun déplacement, délai ou appel réseau n’a lieu sauf si un opérande appelle une API correspondante.
+- MOD: Un nombre flottant est d’abord tronqué vers zéro. L’entier obtenu doit tenir dans -2147483648..2147483647 ; NaN, l’infini et le dépassement provoquent une erreur interceptable par TRY/CATCH. La vérification précède l’utilisation ; le nombre n’est pas ramené à la borne la plus proche.
 
 ## Exemples
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.Strength
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает текущую силу (Strength, STR) персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.Strength() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -75,7 +72,7 @@ World.Clear удаляет Player. Далее возвращается 0, пок
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести очки
+### Прочитать и вывести очки
 
 ```vb
 # Прочитать и вывести очки
@@ -100,7 +97,7 @@ END SUB
 
 - value сохраняет числовой результат; CStr лишь форматирует его для журнала. Аргументов и действия персонажа нет.
 
-### Пример 2. Сравнить два снимка
+### Сравнить два снимка
 
 ```vb
 # Сравнить два снимка
@@ -129,7 +126,7 @@ END SUB
 
 - before и after разделяет 1000 мс; WAIT добавлен в пример. change=after-before бывает положительным, нулевым или отрицательным. Сам по себе он не различает все промежуточные обновления и выход из мира.
 
-### Пример 3. Полная функция проверки требования
+### Полная функция проверки требования
 
 ```vb
 # Полная функция проверки требования
@@ -165,3 +162,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - minimum=80 — пример требования, не предел клиента. AttributeAtLeast(minimum) отвергает отсутствующего персонажа, один раз читает характеристику и возвращает Integer Boolean: 1=TRUE или 0=FALSE по условию >= minimum. Логическое значение даёт сравнение, не сама характеристика.
+
+---
+
+[ru](API-UO-Strength) · [en](API-UO-Strength-en) · [uk](API-UO-Strength-uk) · [de](API-UO-Strength-de) · [fr](API-UO-Strength-fr) · [it](API-UO-Strength-it) · [es](API-UO-Strength-es) · [zh-tw](API-UO-Strength-zh-tw) · [ja](API-UO-Strength-ja) · [ko](API-UO-Strength-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

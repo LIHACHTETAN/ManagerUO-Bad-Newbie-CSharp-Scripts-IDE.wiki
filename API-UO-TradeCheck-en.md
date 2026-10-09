@@ -85,11 +85,6 @@ The helper is fully defined and called by Main. Range/ID checks reduce mistakes 
 #
 # Integer: 1 = TRUE if the selected box is checked; 0 = FALSE if unchecked, absent or invalid. A
 # write returns the resulting box state, not trade success: clearing returns 0.
-#
-# This is a logical result: 1 = TRUE, 0 = FALSE. After VAR result = command(...), use IF result
-# = TRUE THEN or IF result = 1 THEN; for a negative result, IF result = FALSE THEN or IF result
-# = 0 THEN. Do not quote TRUE/FALSE. Call once and save the result: another call can repeat the
-# action or read changed state.
 
 SUB Main()
     # UO.TradeCheck(0) and UO.TradeCheck(0,1) read your first-window box; UO.TradeCheck(0,2) reads
@@ -115,11 +110,6 @@ END SUB
 #
 # Integer: 1 = TRUE if the selected box is checked; 0 = FALSE if unchecked, absent or invalid. A
 # write returns the resulting box state, not trade success: clearing returns 0.
-#
-# This is a logical result: 1 = TRUE, 0 = FALSE. After VAR result = command(...), use IF result
-# = TRUE THEN or IF result = 1 THEN; for a negative result, IF result = FALSE THEN or IF result
-# = 0 THEN. Do not quote TRUE/FALSE. Call once and save the result: another call can repeat the
-# action or read changed state.
 
 SUB Main()
     # UO.TradeCheck(0,0,FALSE) clears your box. UO.TradeCheck(0,1,FALSE) only reads the partner box:
@@ -144,11 +134,6 @@ END SUB
 #
 # Integer: 1 = TRUE if the selected box is checked; 0 = FALSE if unchecked, absent or invalid. A
 # write returns the resulting box state, not trade success: clearing returns 0.
-#
-# This is a logical result: 1 = TRUE, 0 = FALSE. After VAR result = command(...), use IF result
-# = TRUE THEN or IF result = 1 THEN; for a negative result, IF result = FALSE THEN or IF result
-# = 0 THEN. Do not quote TRUE/FALSE. Call once and save the result: another call can repeat the
-# action or read changed state.
 
 SUB Main()
     # The helper is fully defined and called by Main. Range/ID checks reduce mistakes but calls are
@@ -177,6 +162,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeCheck-en) · [ru](API-UO-TradeCheck) · [uk](API-UO-TradeCheck-uk) · [fr](API-UO-TradeCheck-fr) · [de](API-UO-TradeCheck-de) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
+[ru](API-UO-TradeCheck) · [en](API-UO-TradeCheck-en) · [uk](API-UO-TradeCheck-uk) · [de](API-UO-TradeCheck-de) · [fr](API-UO-TradeCheck-fr) · [it](API-UO-TradeCheck-it) · [es](API-UO-TradeCheck-es) · [zh-tw](API-UO-TradeCheck-zh-tw) · [ja](API-UO-TradeCheck-ja) · [ko](API-UO-TradeCheck-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

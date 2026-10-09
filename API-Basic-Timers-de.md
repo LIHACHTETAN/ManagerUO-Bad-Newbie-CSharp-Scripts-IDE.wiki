@@ -220,6 +220,6 @@ https://learn.microsoft.com/en-us/dotnet/api/system.threading.timer (comparison 
 
 ---
 
-[en](API-Basic-Timers-en) · [ru](API-Basic-Timers) · [uk](API-Basic-Timers-uk) · [fr](API-Basic-Timers-fr) · [de](API-Basic-Timers-de) · [it](API-Basic-Timers-it) · [es](API-Basic-Timers-es) · [zh-tw](API-Basic-Timers-zh-tw) · [ja](API-Basic-Timers-ja) · [ko](API-Basic-Timers-ko)
+[ru](API-Basic-Timers) · [en](API-Basic-Timers-en) · [uk](API-Basic-Timers-uk) · [de](API-Basic-Timers-de) · [fr](API-Basic-Timers-fr) · [it](API-Basic-Timers-it) · [es](API-Basic-Timers-es) · [zh-tw](API-Basic-Timers-zh-tw) · [ja](API-Basic-Timers-ja) · [ko](API-Basic-Timers-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

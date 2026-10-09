@@ -1,11 +1,9 @@
 # UO.GetQuestArrow
 
-[Русский](API-UO-GetQuestArrow) · [English](API-UO-GetQuestArrow-en) · [Українська](API-UO-GetQuestArrow-uk) · [Deutsch](API-UO-GetQuestArrow-de) · [Français](API-UO-GetQuestArrow-fr) · [Italiano](API-UO-GetQuestArrow-it) · [Español](API-UO-GetQuestArrow-es) · [繁體中文](API-UO-GetQuestArrow-zh-tw) · [日本語](API-UO-GetQuestArrow-ja) · [한국어](API-UO-GetQuestArrow-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Читає координати серверної стрілки завдання, а не локальної стрілки Track.
 
@@ -42,13 +40,13 @@ Array [exists,x,y], три цілих числа. [0] — 1/true за наявн
 
 Код проєкту: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функція `GetQuestArrow`.
 
-#### 2. SessionCharacterPanels
+#### 2. QuestArrow
 
 Track(0) не видаляє серверну стрілку. Без графіки маркери зберігаються й з’являються при відкритті. Закриття графіки зберігає їх; розрив з’єднання очищає. Сервер може перемістити або прибрати свою стрілку. Координати не доводять досяжності.
 
 SessionCharacterPanels повністю перевіряє пакети й зберігає записи на потоці сеансу. Bridge читає їх без графіки. GetProfile надсилає 0xB8 і чекає до 3 секунд із кроком 25 мс. Track змінює окремий маркер. ProfileGump і QuestArrowGump показують ці записи. Стрілки не входять у GetGumpsCount.
 
-Код проєкту: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функція `SessionCharacterPanels`.
+Код проєкту: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функція `QuestArrow`.
 
 Array [exists,x,y], три цілих числа. [0] — 1/true за наявності стрілки, інакше 0/false; [1] — X, [2] — Y. Без стрілки [0,0,0]. Лише [0] є логічним прапорцем, не весь масив. За кількох стрілок повертається перша збережена, вибору ID немає.
 
@@ -138,3 +136,9 @@ END FUNCTION
 **Пояснення параметрів і виконання:**
 
 - ArrowDistance повертає дистанцію GetDistance(x,y) або −1 без стрілки. У межах двох клітин прибирається лише локальна стрілка.
+
+---
+
+[ru](API-UO-GetQuestArrow) · [en](API-UO-GetQuestArrow-en) · [uk](API-UO-GetQuestArrow-uk) · [de](API-UO-GetQuestArrow-de) · [fr](API-UO-GetQuestArrow-fr) · [it](API-UO-GetQuestArrow-it) · [es](API-UO-GetQuestArrow-es) · [zh-tw](API-UO-GetQuestArrow-zh-tw) · [ja](API-UO-GetQuestArrow-ja) · [ko](API-UO-GetQuestArrow-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

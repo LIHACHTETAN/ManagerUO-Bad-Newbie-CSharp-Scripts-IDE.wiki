@@ -1,10 +1,9 @@
 # Cos
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Вычисляет косинус.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 Cos(radians:Any) -> Decimal
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -55,7 +52,7 @@ BasicDouble сохраняет Integer/Decimal, читает строку чер
 
 ## Примеры
 
-### Пример 1. Прямое вычисление
+### Прямое вычисление
 
 ```vb
 # Прямое вычисление
@@ -70,6 +67,7 @@ SUB Main()
     # radians = 0; ожидается 1 (~ означает приближённо). value хранит результат, CStr лишь
     # форматирует его для Print.
 
+    # radians = 0; ожидается 1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
     VAR value = Cos(0)
     UO.Print(CStr(value))
 END SUB
@@ -79,7 +77,7 @@ END SUB
 
 - radians = 0; ожидается 1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
 
-### Пример 2. Другой аргумент через переменную
+### Другой аргумент через переменную
 
 ```vb
 # Другой аргумент через переменную
@@ -94,6 +92,7 @@ SUB Main()
     # radians = 3.141592653589793; ожидается ~-1 (~ означает приближённо). value хранит результат,
     # CStr лишь форматирует его для Print.
 
+    # radians = 3.141592653589793; ожидается ~-1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
     VAR inputValue = 3.141592653589793
     VAR value = Cos(inputValue)
     UO.Print(CStr(value))
@@ -104,7 +103,7 @@ END SUB
 
 - radians = 3.141592653589793; ожидается ~-1 (~ означает приближённо). value хранит результат, CStr лишь форматирует его для Print.
 
-### Пример 3. Полная вспомогательная функция
+### Полная вспомогательная функция
 
 ```vb
 # Полная вспомогательная функция
@@ -131,3 +130,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - degrees — градусы; pi/180 переводит их в радианы перед Cos. CosineDegrees(60)≈0.5.
+
+---
+
+[ru](API-Cos) · [en](API-Cos-en) · [uk](API-Cos-uk) · [de](API-Cos-de) · [fr](API-Cos-fr) · [it](API-Cos-it) · [es](API-Cos-es) · [zh-tw](API-Cos-zh-tw) · [ja](API-Cos-ja) · [ko](API-Cos-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

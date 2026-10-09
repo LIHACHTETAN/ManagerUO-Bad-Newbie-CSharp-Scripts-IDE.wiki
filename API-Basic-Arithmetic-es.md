@@ -37,6 +37,7 @@ Integer para +, -, * y menos unario con enteros; Decimal si algún operando num�
 - Las operaciones enteras +, -, * y negación conservan los 32 bits bajos al desbordarse; no amplían el tipo automáticamente. Para cálculos grandes convierta antes un operando a Decimal si acepta aproximaciones. La aritmética flotante tiene redondeos binarios.
 - Los operadores numéricos ordinarios no interpretan texto automáticamente. String+String concatena, String+Integer falla. Elija una conversión explícita, por ejemplo CDbl. MOD infijo analiza texto entero de forma más estricta que la función BasicMod.
 - El evaluador calcula los operandos en el orden de la expresión, selecciona el token del operador y crea una InjectionValue. Las expresiones entre paréntesis terminan primero. Solo hay movimiento, espera o red si un operando llama a una API que los realiza.
+- MOD: Primero se trunca el valor flotante hacia cero. El entero obtenido debe caber en -2147483648..2147483647; NaN, infinito y desbordamiento generan un error capturable con TRY/CATCH. Se comprueba antes de usar el resultado; el valor no se limita al extremo más cercano.
 
 ## Ejemplos
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-es)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

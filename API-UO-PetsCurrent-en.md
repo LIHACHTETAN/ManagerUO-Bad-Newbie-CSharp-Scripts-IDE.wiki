@@ -1,8 +1,6 @@
 # UO.PetsCurrent
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: en -->
@@ -201,4 +199,8 @@ END SUB
 
 - CanAddFollower is the fully defined user helper, not a new UO command. It returns 1/True if cached capacity is sufficient, otherwise 0/False. extraSlots is the additional creature cost, not type/ID. The example 2 is configurable; the helper neither tames nor summons. Recheck immediately before the action.
 
-[Русский](API-UO-PetsCurrent) · [English](API-UO-PetsCurrent-en) · [Українська](API-UO-PetsCurrent-uk) · [Deutsch](API-UO-PetsCurrent-de) · [Français](API-UO-PetsCurrent-fr) · [Italiano](API-UO-PetsCurrent-it) · [Español](API-UO-PetsCurrent-es) · [繁體中文](API-UO-PetsCurrent-zh-tw) · [日本語](API-UO-PetsCurrent-ja) · [한국어](API-UO-PetsCurrent-ko)
+---
+
+[ru](API-UO-PetsCurrent) · [en](API-UO-PetsCurrent-en) · [uk](API-UO-PetsCurrent-uk) · [de](API-UO-PetsCurrent-de) · [fr](API-UO-PetsCurrent-fr) · [it](API-UO-PetsCurrent-it) · [es](API-UO-PetsCurrent-es) · [zh-tw](API-UO-PetsCurrent-zh-tw) · [ja](API-UO-PetsCurrent-ja) · [ko](API-UO-PetsCurrent-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

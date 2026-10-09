@@ -139,6 +139,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-TradeName-en) · [ru](API-UO-TradeName) · [uk](API-UO-TradeName-uk) · [fr](API-UO-TradeName-fr) · [de](API-UO-TradeName-de) · [it](API-UO-TradeName-it) · [es](API-UO-TradeName-es) · [zh-tw](API-UO-TradeName-zh-tw) · [ja](API-UO-TradeName-ja) · [ko](API-UO-TradeName-ko)
+[ru](API-UO-TradeName) · [en](API-UO-TradeName-en) · [uk](API-UO-TradeName-uk) · [de](API-UO-TradeName-de) · [fr](API-UO-TradeName-fr) · [it](API-UO-TradeName-it) · [es](API-UO-TradeName-es) · [zh-tw](API-UO-TradeName-zh-tw) · [ja](API-UO-TradeName-ja) · [ko](API-UO-TradeName-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

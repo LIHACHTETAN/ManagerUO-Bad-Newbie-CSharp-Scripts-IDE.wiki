@@ -1,80 +1,136 @@
 # UO.ClearChatUserIgnore
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Очищает список игнорируемых имён пользователей для входящих сообщений чата (список, заполненный через AddChatUserIgnore ).
+Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ClearChatUserIgnore() -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Unit — возвращаемого значения нет.
 
-No parameters; no argument defaults apply.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Удаление фильтров не удаляет записи истории и не отменяет текстовые фильтры AddJournalIgnore.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Удаляет все регистронезависимые фильтры имён отправителей JournalManager. В этой стадии вызываются `ClearChatUserIgnore`. Удаление фильтров не удаляет записи истории и не отменяет текстовые фильтры AddJournalIgnore.
+
+```csharp
+case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ClearChatUserIgnore
+
+Метод `ClearChatUserIgnore` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ClearChatUserIgnore() => Invoke(JournalManager.ClearYokoIgnoredUsers);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClearChatUserIgnore`.
+
+#### 3. ClearYokoIgnoredUsers
+
+Метод `ClearYokoIgnoredUsers` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static void ClearYokoIgnoredUsers() => _yokoIgnoredUsers.Clear();
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `ClearYokoIgnoredUsers`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Очистить состояние
 
 ```vb
+# Очистить состояние
+#
+# Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
+
+    # Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
     UO.ClearChatUserIgnore()
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
+
+### Очистить после настройки
 
 ```vb
+# Очистить после настройки
+#
+# Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Снова разрешить отображение сообщений от имени Vendor.
+
+    # Снова разрешить отображение сообщений от имени Vendor.
+    UO.AddChatUserIgnore('Vendor')
     UO.ClearChatUserIgnore()
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Снова разрешить отображение сообщений от имени Vendor.
+
+### Повторная очистка
 
 ```vb
+# Повторная очистка
+#
+# Удаляет все регистронезависимые фильтры имён отправителей JournalManager.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+
+    # Очистка пустого набора допустима и не создаёт новую настройку.
+    UO.ClearChatUserIgnore()
     UO.ClearChatUserIgnore()
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    UO.ClearChatUserIgnore()
-END SUB
+- Очистка пустого набора допустима и не создаёт новую настройку.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-ClearChatUserIgnore) · [en](API-UO-ClearChatUserIgnore-en) · [uk](API-UO-ClearChatUserIgnore-uk) · [de](API-UO-ClearChatUserIgnore-de) · [fr](API-UO-ClearChatUserIgnore-fr) · [it](API-UO-ClearChatUserIgnore-it) · [es](API-UO-ClearChatUserIgnore-es) · [zh-tw](API-UO-ClearChatUserIgnore-zh-tw) · [ja](API-UO-ClearChatUserIgnore-ja) · [ko](API-UO-ClearChatUserIgnore-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.ClearChatUserIgnore(); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

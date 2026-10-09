@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: es -->
 
 Lee la descripción pública del personaje enviada para Profile, útil para notas/búsqueda de texto; no es el perfil de configuración del gestor.
 
@@ -39,13 +37,13 @@ String: cuerpo sin cabecera/pie. Vacío es válido y también vuelve tras 3 segu
 
 Código del proyecto: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; función `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 Texto y borrador permanecen en la sesión al cerrar gráficos sin publicar; reabrir restaura Profile. Cerrar explícitamente el propio Profile envía cambios una vez, nunca los ajenos. Una respuesta nueva sustituye datos; desconexión los borra. GetProfile no edita.
 
 SessionCharacterPanels valida paquetes completos y guarda datos en el hilo de sesión. El bridge lee sin gráficos. GetProfile envía 0xB8 y espera hasta 3 segundos cada 25 ms. Track cambia un marcador aparte. ProfileGump/QuestArrowGump muestran los datos; flechas excluidas de GetGumpsCount.
 
-Código del proyecto: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; función `SessionCharacterPanels`.
+Código del proyecto: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; función `Profile`.
 
 String: cuerpo sin cabecera/pie. Vacío es válido y también vuelve tras 3 segundos sin respuesta. No Boolean. Cada llamada envía una solicitud; el texto guardado, incluido borrador, vuelve inmediatamente sin garantía de actualidad.
 
@@ -140,3 +138,9 @@ END FUNCTION
 **Explicación de los parámetros y la ejecución:**
 
 - HasPublicNote verifica existencia y subcadena, devuelve true/false. "Guild" es ejemplo; vacío no prueba ausencia de nota en el servidor.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: en -->
 
 Creates a text messenger for Telegram, Discord, or Viber. A script can report that harvesting finished or inspect a stop request from an approved sender. Construction neither authenticates the bot nor sends a message.
 
@@ -181,3 +181,9 @@ END SUB
 
 - Create viber-settings.json beside the script: {"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}; configure HTTPS forwarding and viber-token.txt. Replace trusted-subscriber-id. Returns their text, or an empty string.
 - Configure your own bot. Examples were executed against local fixtures, without contacting real recipients.
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

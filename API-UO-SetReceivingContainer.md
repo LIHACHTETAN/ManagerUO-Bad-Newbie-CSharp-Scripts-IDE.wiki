@@ -1,12 +1,13 @@
 # UO.SetReceivingContainer
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Containers](UO-Topic-containers)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+Задаёт контейнер приёма для будущего Grab.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.SetReceivingContainer() -> Unit
@@ -14,87 +15,123 @@ UO.SetReceivingContainer(id:Integer) -> Unit
 UO.SetReceivingContainer(id:String) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `id` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `id` — Необязательный serial/алиас. "my"/"backpack" — текущий рюкзак. Положительный ID сохраняется без проверки существования; 0/отрицательный/нет аргумента очищает настройку.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`id` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Строка разрешается GetObject, кроме специальных my/backpack. Bridge.SetReceivingContainer присваивает State.ReceivingContainer. Перенос предмета этим вызовом не выполняется.
+- После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не подтверждает, что контейнер загружен или доступен серверу.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. SetReceivingContainer
+
+Задаёт контейнер приёма для будущего Grab.
+
+Строка разрешается GetObject, кроме специальных my/backpack. Bridge.SetReceivingContainer присваивает State.ReceivingContainer. Перенос предмета этим вызовом не выполняется.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `SetReceivingContainer`.
+
+#### 2. SetReceivingContainer
+
+Строка разрешается GetObject, кроме специальных my/backpack. Bridge.SetReceivingContainer присваивает State.ReceivingContainer. Перенос предмета этим вызовом не выполняется.
+
+После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не подтверждает, что контейнер загружен или доступен серверу.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetReceivingContainer`.
+
+#### 3. UnsetReceivingContainer
+
+После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не подтверждает, что контейнер загружен или доступен серверу.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UnsetReceivingContainer`.
+
+После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не подтверждает, что контейнер загружен или доступен серверу.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.SetReceivingContainer(0)
-END SUB
+# Прямой вызов
+#
+# Задаёт контейнер приёма для будущего Grab.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Задаёт контейнер приёма для будущего Grab.
+
+    # Задаёт контейнер приёма для будущего Grab.
+    UO.SetReceivingContainer("backpack")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Задаёт контейнер приёма для будущего Grab.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.SetReceivingContainer(0)
-END SUB
-```
+# Явный вариант
+#
+# Задаёт контейнер приёма для будущего Grab.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 3
+Sub Main()
+    # Строка разрешается GetObject, кроме специальных my/backpack. Bridge.SetReceivingContainer
+    # присваивает State.ReceivingContainer. Перенос предмета этим вызовом не выполняется.
 
-```vb
-SUB Main()
+    # Строка разрешается GetObject, кроме специальных my/backpack. Bridge.SetReceivingContainer присваивает State.ReceivingContainer. Перенос предмета этим вызовом не выполняется.
     UO.SetReceivingContainer()
-END SUB
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Строка разрешается GetObject, кроме специальных my/backpack. Bridge.SetReceivingContainer присваивает State.ReceivingContainer. Перенос предмета этим вызовом не выполняется.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = self # id
-    UO.SetReceivingContainer(arg1)
-END SUB
+# Полная вспомогательная функция
+#
+# Задаёт контейнер приёма для будущего Grab.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не
+    # подтверждает, что контейнер загружен или доступен серверу.
+
+    # После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не подтверждает, что контейнер загружен или доступен серверу.
+    Dim bag = UO.GetSerial("lastcontainer")
+    If UO.IsContainer(bag) Then
+        UO.SetReceivingContainer(bag)
+    End If
+End Sub
 ```
 
-### Пример 5
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        UO.SetReceivingContainer()
-    END IF
-END SUB
-```
+- После очистки Grab без явного назначения использует рюкзак. Положительный ID сам по себе не подтверждает, что контейнер загружен или доступен серверу.
 
-### Пример 6
+---
 
-```vb
-SUB RunAction()
-    UO.SetReceivingContainer()
-END SUB
+[ru](API-UO-SetReceivingContainer) · [en](API-UO-SetReceivingContainer-en) · [uk](API-UO-SetReceivingContainer-uk) · [de](API-UO-SetReceivingContainer-de) · [fr](API-UO-SetReceivingContainer-fr) · [it](API-UO-SetReceivingContainer-it) · [es](API-UO-SetReceivingContainer-es) · [zh-tw](API-UO-SetReceivingContainer-zh-tw) · [ja](API-UO-SetReceivingContainer-ja) · [ko](API-UO-SetReceivingContainer-ko)
 
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

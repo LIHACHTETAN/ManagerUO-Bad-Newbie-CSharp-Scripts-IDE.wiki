@@ -32,6 +32,8 @@ DIM name AS type [= value]
 - AS Boolean сравнивает исходное значение с числовым нулём: ненулевое число даёт 1, ноль — 0. Слова не распознаются: даже текст "false" превращается в 1. CBool сначала выполняет числовое преобразование. Используйте числа/логические значения либо явно сравнивайте текст с нужным словом.
 - AS String использует текстовое представление движка. AS Double/Single/Decimal разбирает числовой текст с точкой. Числовое AS превращает Array в 0, но для Object и неверного числового текста выдаёт ошибку, обрабатываемую TRY/CATCH. CInt/CLng/CDbl/CSng/CBool используют более мягкое чтение: непонятная строка, Array, Object или Unit сначала превращаются в 0. Проверяйте IsNumeric(value), прежде чем полагаться на преобразование текста.
 - Движок вычисляет инициализатор, выбирает преобразование AS и сохраняет результат с именем типа. Следующее присваивание повторяет преобразование. Дробные значения приблизительные; не рассчитывайте на точную денежную десятичную арифметику. Области видимости описаны в VAR / DIM, защита привязки — в CONST.
+- Дробное значение сначала усекается к нулю. Полученное целое должно быть в диапазоне -2147483648..2147483647; NaN, бесконечность и переполнение вызывают ошибку, которую можно обработать через TRY/CATCH. Это проверка до использования результата, а не ограничение числа ближайшей границей.
+- Для AS Integer/Long/Short/Byte проверка действует при присваивании, передаче типизированного параметра, записи поля и возврате типизированной функции. Ошибка присваивания сохраняет прежнее значение; FINALLY выполняется. Уже выполненные действия внутри вычисляемого выражения не откатываются.
 - После As также поддерживается имя объявленной Structure. VAR и DIM с этим типом без инициализатора создают поля по умолчанию. Принимается именно этот объявленный тип структуры; разные структурные типы друг в друга не преобразуются. Копирование вложенных значений и ссылочные поля описаны в Structure / New.
 
 ## Примеры
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant сначала хранит Integer 7, затем String "ore". text AS String начинается с пустой строки. CStr(12) даёт текст "12"; соединение двух строк даёт "ore12", которое возвращает Main. Variant допускает смену вида значения.
 
+### 4. Сохранить рабочую задержку при неверном числе
+
+```vb
+# delay начинается с 350 миллисекунд. CDbl("1e40") даёт число, которое не помещается в Integer. Присваивание вызывает ошибку, CATCH ставит rejected=TRUE, delay остаётся 350. Main возвращает "350:1". Пример не ждёт и не двигает персонажа; он показывает обработку ошибочного расчёта.
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+delay начинается с 350 миллисекунд. CDbl("1e40") даёт число, которое не помещается в Integer. Присваивание вызывает ошибку, CATCH ставит rejected=TRUE, delay остаётся 350. Main возвращает "350:1". Пример не ждёт и не двигает персонажа; он показывает обработку ошибочного расчёта.
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

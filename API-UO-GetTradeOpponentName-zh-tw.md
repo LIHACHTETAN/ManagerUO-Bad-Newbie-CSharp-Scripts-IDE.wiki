@@ -137,6 +137,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-GetTradeOpponentName-en) · [ru](API-UO-GetTradeOpponentName) · [uk](API-UO-GetTradeOpponentName-uk) · [fr](API-UO-GetTradeOpponentName-fr) · [de](API-UO-GetTradeOpponentName-de) · [it](API-UO-GetTradeOpponentName-it) · [es](API-UO-GetTradeOpponentName-es) · [zh-tw](API-UO-GetTradeOpponentName-zh-tw) · [ja](API-UO-GetTradeOpponentName-ja) · [ko](API-UO-GetTradeOpponentName-ko)
+[ru](API-UO-GetTradeOpponentName) · [en](API-UO-GetTradeOpponentName-en) · [uk](API-UO-GetTradeOpponentName-uk) · [de](API-UO-GetTradeOpponentName-de) · [fr](API-UO-GetTradeOpponentName-fr) · [it](API-UO-GetTradeOpponentName-it) · [es](API-UO-GetTradeOpponentName-es) · [zh-tw](API-UO-GetTradeOpponentName-zh-tw) · [ja](API-UO-GetTradeOpponentName-ja) · [ko](API-UO-GetTradeOpponentName-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,8 @@
 # ArrayContains
 
-[Русский](API-ArrayContains) · [English](API-ArrayContains-en) · [Українська](API-ArrayContains-uk) · [Deutsch](API-ArrayContains-de) · [Français](API-ArrayContains-fr) · [Italiano](API-ArrayContains-it) · [Español](API-ArrayContains-es) · [繁體中文](API-ArrayContains-zh-tw) · [日本語](API-ArrayContains-ja) · [한국어](API-ArrayContains-ko)
-
-[API](Runtime-API-Manual) · [Basic](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
 <!-- yoko-locale: ru -->
 
 Проверяет, входит ли значение в разрешённые или уже обработанные элементы массива.
@@ -80,6 +77,7 @@ SUB Main()
     # Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив.
     # В примерах заданы учебные данные, а не живой инвентарь.
 
+    # Числовой graphic 0x0EED есть в списке: Main возвращает allowed. Проверяется graphic; предметы не ищутся и не переносятся.
     Dim allowed(1)
     allowed[0] = 0x0EED
     allowed[1] = 0x0F7A
@@ -112,6 +110,7 @@ SUB Main()
     # Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив.
     # В примерах заданы учебные данные, а не живой инвентарь.
 
+    # ASC явно переводит настройку hex в Integer serial. Известный serial даёт already queued. Исходная строка с числом не совпала бы с Integer.
     Dim queued(1)
     queued[0] = 0x40001234
     queued[1] = 0x40005678
@@ -148,6 +147,7 @@ SUB Main()
     # Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив.
     # В примерах заданы учебные данные, а не живой инвентарь.
 
+    # route содержит именно ссылку point, а не sameCoordinates. Одинаковые координаты не делают разные массивы одной ссылкой: результат 1|0.
     Dim point(1)
     point[0] = 100
     point[1] = 200
@@ -164,3 +164,9 @@ END SUB
 
 - route содержит именно ссылку point, а не sameCoordinates. Одинаковые координаты не делают разные массивы одной ссылкой: результат 1|0.
 - Локальная проверка: не отправляет запрос серверу, не перемещает предметы и не изменяет массив. В примерах заданы учебные данные, а не живой инвентарь.
+
+---
+
+[ru](API-ArrayContains) · [en](API-ArrayContains-en) · [uk](API-ArrayContains-uk) · [de](API-ArrayContains-de) · [fr](API-ArrayContains-fr) · [it](API-ArrayContains-it) · [es](API-ArrayContains-es) · [zh-tw](API-ArrayContains-zh-tw) · [ja](API-ArrayContains-ja) · [ko](API-ArrayContains-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC-ko) · [Chr](API-Chr-ko) · [len](API-len-ko) · [StrComp](API-StrComp-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 이름이나 명령의 정확한 일치 여부와 순서를 비교합니다.
 
@@ -35,13 +31,13 @@ Integer -1/0/1은 앞/같음/뒤입니다. 대소문자를 구분하는 UTF-16 �
 
 String.Compare의 Ordinal 비교 후 Math.Sign으로 -1, 0 또는 1을 만듭니다.
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 String.Compare의 Ordinal 비교 후 Math.Sign으로 -1, 0 또는 1을 만듭니다.
 
 Integer -1/0/1은 앞/같음/뒤입니다. 대소문자를 구분하는 UTF-16 서수 비교입니다. Boolean이 아니므로 일치는 result = 0입니다. If StrComp(...)는 서로 다를 때 참입니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 함수 `BasicStrComp / String.Compare / Math.Sign`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 함수 `BasicStrComp`.
 
 언어에 의존하거나 언어별 정렬을 하지 않습니다. 대소문자를 무시하려면 LCase/UCase를 명시적으로 사용하세요. 입력은 바뀌지 않습니다.
 
@@ -136,3 +132,9 @@ End Function
 
 - ContainsExact가 | 목록을 순회해 Ore와 정확히 일치하면 True (1)입니다. ore는 Ore와 다릅니다.
 - 예제 데이터를 로컬에서 처리하고 값을 반환합니다. 채팅 전송, 스크립트 중지, 아이템 이동, 서버 통신은 하지 않습니다.
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

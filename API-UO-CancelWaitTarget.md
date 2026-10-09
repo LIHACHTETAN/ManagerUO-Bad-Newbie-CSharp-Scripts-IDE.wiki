@@ -1,10 +1,9 @@
 # UO.CancelWaitTarget
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Очищает подготовленные ответы на прицел.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.CancelWaitTarget() -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,36 @@ Unit — возвращаемого значения нет. Вызывайте 
 - Открытый курсор остаётся активным; позднее его можно обработать вручную.
 - Очередь общая для клиента: её очистка относится к подготовленным ответам всех процедур.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Очищает подготовленные ответы на прицел. В этой стадии вызываются `CancelWaitTarget`. Уже отправленные серверу ответы не отзываются. Открытый курсор остаётся активным; позднее его можно обработать вручную. Очередь общая для клиента: её очистка относится к подготовленным ответам всех процедур.
+
+```csharp
+case "cancelwaittarget": bridge.CancelWaitTarget(); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. CancelWaitTarget
+
+Метод `CancelWaitTarget` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void CancelWaitTarget() => Invoke(_manager.ClearPendingTargets);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `CancelWaitTarget`.
+
+Итог внешней команды: Unit — возвращаемого значения нет. Вызывайте отдельной строкой; не используйте как true/false, serial или type. Метадата Any у совместимых форм не меняет фактический результат Unit.
+
+
 ## Примеры
 
-### Пример 1. Снять подготовку
+### Снять подготовку
 
 ```vb
 # Снять подготовку
@@ -46,6 +70,7 @@ SUB Main()
     # Аргументов нет.
     # Отложенный ответ на self удаляется.
 
+    # Аргументов нет.
     UO.WaitTargetSelf()
     UO.CancelWaitTarget()
 END SUB
@@ -56,7 +81,7 @@ END SUB
 - Аргументов нет.
 - Отложенный ответ на self удаляется.
 
-### Пример 2. Заменить ранее подготовленную точку
+### Заменить ранее подготовленную точку
 
 ```vb
 # Заменить ранее подготовленную точку
@@ -70,6 +95,7 @@ SUB Main()
     # 1445/1690/0 — пример новой точки мира.
     # Старые ответы убираются до постановки новой цели.
 
+    # 1445/1690/0 — пример новой точки мира.
     UO.CancelWaitTarget()
     UO.WaitTargetXYZ(1445, 1690, 0)
 END SUB
@@ -80,7 +106,7 @@ END SUB
 - 1445/1690/0 — пример новой точки мира.
 - Старые ответы убираются до постановки новой цели.
 
-### Пример 3. Отказаться после тайм-аута
+### Отказаться после тайм-аута
 
 ```vb
 # Отказаться после тайм-аута
@@ -95,6 +121,7 @@ SUB Main()
     # Проверяется оставшаяся очередь, а не успешность навыка. При отсутствии серверного прицела
     # следующая посторонняя команда не получит старый ответ.
 
+    # WAIT=1000 мс — ограничение этого примера.
     UO.WaitTargetSelf()
     UO.UseSkill('Anatomy')
     WAIT(1000)
@@ -108,3 +135,9 @@ END SUB
 
 - WAIT=1000 мс — ограничение этого примера.
 - Проверяется оставшаяся очередь, а не успешность навыка. При отсутствии серверного прицела следующая посторонняя команда не получит старый ответ.
+
+---
+
+[ru](API-UO-CancelWaitTarget) · [en](API-UO-CancelWaitTarget-en) · [uk](API-UO-CancelWaitTarget-uk) · [de](API-UO-CancelWaitTarget-de) · [fr](API-UO-CancelWaitTarget-fr) · [it](API-UO-CancelWaitTarget-it) · [es](API-UO-CancelWaitTarget-es) · [zh-tw](API-UO-CancelWaitTarget-zh-tw) · [ja](API-UO-CancelWaitTarget-ja) · [ko](API-UO-CancelWaitTarget-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

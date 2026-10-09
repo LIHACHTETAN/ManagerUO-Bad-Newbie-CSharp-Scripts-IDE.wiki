@@ -1,10 +1,9 @@
 # UO.FindCount
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает количество единиц в указанной стопке, если передан ID. Форма без аргументов сохраняет отдельный смысл: число объектов последнего поиска.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.FindCount() -> Integer
 UO.FindCount(id:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -33,9 +30,56 @@ Integer: FindCount(id) — количество единиц в указанно
 - Данные принадлежат последнему обычному поиску этого скрипта. FindType с 1–5 аргументами, FindTypeEx, Count/CountEx/CountGround заменяют результаты. Расширенные фильтрованные команды персонажей не обязаны менять этот снимок.
 - Новый поиск без совпадений обнуляет FindItem, FindCount и FindFullQuantity и очищает GetFoundItems. Чтение результата само по себе новый поиск не запускает.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. FindCount
+
+Читает количество единиц в указанной стопке, если передан ID. Форма без аргументов сохраняет отдельный смысл: число объектов последнего поиска. В этой стадии вызываются `FindCount`. FindCount(id) эквивалентна чтению GetQuantity(id), не запускает поиск и не изменяет FindItem/FindCount()/FindFullQuantity/GetFoundItems. ID означает serial конкретного предмета, не type. Изменение количества отражается при следующем вызове FindCount(id). Количество в удалённом предмете равно 0; это не автоматический поиск другой стопки. Исходная совместимость без аргументов сохранена: FindCount() считает объекты. FindQuantity() читает одну найденную стопку, FindFullQuantity() суммирует единицы по последнему поиску. Данные принадлежат последнему обычному поиску этого скрипта. FindType с 1–5 аргументами, FindTypeEx, Count/CountEx/CountGround заменяют результаты. Расширенные фильтрованные команды персонажей не обязаны менять этот снимок. Новый поиск без совпадений обнуляет FindItem, FindCount и FindFullQuantity и очищает GetFoundItems. Чтение результата само по себе новый поиск не запускает.
+
+```csharp
+public int FindCount() => bridge.FindCount();
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindCount`.
+
+#### 2. FindCount
+
+Метод `FindCount` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `GetQuantity`.
+
+```csharp
+public int FindCount(InjectionValue id) => bridge.GetQuantity(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindCount`.
+
+#### 3. FindCount
+
+Метод `FindCount` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int FindCount() => _findCount;
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindCount`.
+
+#### 4. GetQuantity
+
+Метод `GetQuantity` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int GetQuantity(int id) => Invoke(() => _world.Items.Get((uint)id) is Item item && !item.IsDestroyed ? item.Amount : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetQuantity`.
+
+Итог внешней команды: Integer: FindCount(id) — количество единиц в указанной стопке (Amount); обычный одиночный предмет даёт 1, неизвестный/удалённый предмет, ошибочный алиас или Mobile дают 0. FindCount() без ID — число объектов в последнем поиске: одна стопка считается одним объектом независимо от Amount. Например, три стопки по 20, 50 и 100: FindCount()=3, FindCount(ID второй стопки)=50, FindFullQuantity()=170.
+
+
 ## Примеры
 
-### Пример 1. Количество в конкретной стопке по ID
+### Количество в конкретной стопке по ID
 
 ```vb
 # Количество в конкретной стопке по ID
@@ -53,6 +97,7 @@ SUB Main()
     # id=0x40001234 — пример serial стопки. Замените своим ID предмета.
     # Стопка из 50 единиц вернёт 50; одиночный предмет — 1; неизвестный ID — 0.
 
+    # id=0x40001234 — пример serial стопки. Замените своим ID предмета.
     VAR amount = UO.FindCount('0x40001234')
     UO.Print('Units: ' + STR(amount))
 END SUB
@@ -63,7 +108,7 @@ END SUB
 - id=0x40001234 — пример serial стопки. Замените своим ID предмета.
 - Стопка из 50 единиц вернёт 50; одиночный предмет — 1; неизвестный ID — 0.
 
-### Пример 2. Найти предмет и прочитать его количество
+### Найти предмет и прочитать его количество
 
 ```vb
 # Найти предмет и прочитать его количество
@@ -81,6 +126,7 @@ SUB Main()
     # FindType получает type золота 0x0EED, любой hue=-1, область backpack и возвращает serial.
     # В FindCount передаётся возвращённый serial item. Сам type 0x0EED сюда передавать нельзя.
 
+    # FindType получает type золота 0x0EED, любой hue=-1, область backpack и возвращает serial.
     VAR item = UO.FindType(0x0EED, -1, 'backpack')
     IF item <> '' THEN
         VAR units = UO.FindCount(item)
@@ -94,7 +140,7 @@ END SUB
 - FindType получает type золота 0x0EED, любой hue=-1, область backpack и возвращает serial.
 - В FindCount передаётся возвращённый serial item. Сам type 0x0EED сюда передавать нельзя.
 
-### Пример 3. Количество в последней цели и в сохранённом имени
+### Количество в последней цели и в сохранённом имени
 
 ```vb
 # Количество в последней цели и в сохранённом имени
@@ -113,6 +159,7 @@ SUB Main()
     # selected_stack.
     # FindCount разрешает имя в ID и читает Amount. Если выбрана цель-персонаж, возвращается 0.
 
+    # lasttarget должен указывать на предмет. AddObject сохраняет этот serial под именем selected_stack.
     VAR item = UO.GetSerial('lasttarget')
     IF UO.Exists(item) THEN
         UO.AddObject('selected_stack', item)
@@ -126,7 +173,7 @@ END SUB
 - lasttarget должен указывать на предмет. AddObject сохраняет этот serial под именем selected_stack.
 - FindCount разрешает имя в ID и читает Amount. Если выбрана цель-персонаж, возвращается 0.
 
-### Пример 4. Измерить результат поиска золота
+### Измерить результат поиска золота
 
 ```vb
 # Измерить результат поиска золота
@@ -146,6 +193,7 @@ SUB Main()
     # Integer — число найденных items/персонажей, 0 без совпадений. Одна стопка из 1000 единиц
     # считается одним объектом. Это не сумма единиц, для неё нужен FindFullQuantity.
 
+    # type=0x0EED — золото; color=-1 — любой hue; backpack — только прямое содержимое рюкзака в этой форме FindType.
     VAR found = UO.FindType(0x0EED, -1, 'backpack')
     VAR value = UO.FindCount()
     UO.Print(STR(value))
@@ -157,7 +205,7 @@ END SUB
 - type=0x0EED — золото; color=-1 — любой hue; backpack — только прямое содержимое рюкзака в этой форме FindType.
 - Integer — число найденных items/персонажей, 0 без совпадений. Одна стопка из 1000 единиц считается одним объектом. Это не сумма единиц, для неё нужен FindFullQuantity.
 
-### Пример 5. Сравнить предметы и единицы
+### Сравнить предметы и единицы
 
 ```vb
 # Сравнить предметы и единицы
@@ -176,6 +224,7 @@ SUB Main()
     # Например, две стопки по 50: Items=2, First stack=50, All units=100; First ID содержит
     # уникальный ID одной стопки.
 
+    # Все четыре чтения относятся к одному поиску, пока между ними не вызван другой поиск.
     VAR found = UO.FindType(0x0EED, -1, 'backpack')
     UO.Print('Items: ' + STR(UO.FindCount()))
     UO.Print('First stack: ' + STR(UO.FindQuantity()))
@@ -189,7 +238,7 @@ END SUB
 - Все четыре чтения относятся к одному поиску, пока между ними не вызван другой поиск.
 - Например, две стопки по 50: Items=2, First stack=50, All units=100; First ID содержит уникальный ID одной стопки.
 
-### Пример 6. Сохранить результат до следующего поиска
+### Сохранить результат до следующего поиска
 
 ```vb
 # Сохранить результат до следующего поиска
@@ -209,6 +258,7 @@ SUB Main()
     # saved остаётся числом из первого поиска. Второе чтение относится к реагенту даже при
     # отсутствии совпадений.
 
+    # Первый type — золото, второй 0x0F7A — отдельный тип реагента. Новая команда меняет общий снимок.
     VAR found = UO.FindType(0x0EED, -1, 'backpack')
     VAR saved = UO.FindCount()
     found = UO.FindType(0x0F7A, -1, 'backpack')
@@ -221,3 +271,9 @@ END SUB
 
 - Первый type — золото, второй 0x0F7A — отдельный тип реагента. Новая команда меняет общий снимок.
 - saved остаётся числом из первого поиска. Второе чтение относится к реагенту даже при отсутствии совпадений.
+
+---
+
+[ru](API-UO-FindCount) · [en](API-UO-FindCount-en) · [uk](API-UO-FindCount-uk) · [de](API-UO-FindCount-de) · [fr](API-UO-FindCount-fr) · [it](API-UO-FindCount-it) · [es](API-UO-FindCount-es) · [zh-tw](API-UO-FindCount-zh-tw) · [ja](API-UO-FindCount-ja) · [ko](API-UO-FindCount-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

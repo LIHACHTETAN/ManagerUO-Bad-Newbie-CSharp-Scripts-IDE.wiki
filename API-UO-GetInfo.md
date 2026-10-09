@@ -1,70 +1,126 @@
 # UO.GetInfo
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Diagnostics & Introspection](UO-Topic-diagnostics-introspection)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-В текущей реализации принимает точную строку "character" и возвращает имя своего персонажа. Для любого другого значения возвращает строку "UNKNOWN". Это не команда окна Info и не универсальный запрос произвольного свойства.
+Возвращает имя персонажа только для точного селектора character.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetInfo(arg:String) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `arg` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `arg` — String. Точное регистрозависимое значение character вызывает GetName("self"); любое другое значение не распознаётся.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+String — имя своего персонажа для character; строковый литерал UNKNOWN для всех остальных аргументов. При отсутствии персонажа имя может быть пустым.
+
+## Поведение
+
+- Сравнение StringComparison.Ordinal регистрозависимо. Поддерживается только селектор character. Команда не отправляет сетевых запросов: она читает имя из локальной модели персонажа. Окно FillInfoWindow управляется отдельно.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetInfo
+
+Возвращает имя персонажа только для точного селектора character. Сравнение StringComparison.Ordinal регистрозависимо. Поддерживается только селектор character. Команда не отправляет сетевых запросов: она читает имя из локальной модели персонажа. Окно FillInfoWindow управляется отдельно.
+
+```csharp
+private string GetInfo(string arg)
+        {
+            if (arg.Equals("character", StringComparison.Ordinal))
+                return GetName("self");
+
+            return "UNKNOWN";
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetInfo`.
+
+Итог внешней команды: String — имя своего персонажа для character; строковый литерал UNKNOWN для всех остальных аргументов. При отсутствии персонажа имя может быть пустым.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Имя персонажа
 
 ```vb
+# Имя персонажа
+#
+# Возвращает имя персонажа только для точного селектора character.
+#
+# String — имя своего персонажа для character; строковый литерал UNKNOWN для всех остальных
+# аргументов. При отсутствии персонажа имя может быть пустым.
+
 SUB Main()
-    UO.Print(UO.GetInfo('character'))
+    # Точный литерал character читает self.
+
+    # Точный литерал character читает self.
+    VAR name = UO.GetInfo('character')
+    UO.Print(name)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Точный литерал character читает self.
+
+### Другой регистр
 
 ```vb
+# Другой регистр
+#
+# Возвращает имя персонажа только для точного селектора character.
+#
+# String — имя своего персонажа для character; строковый литерал UNKNOWN для всех остальных
+# аргументов. При отсутствии персонажа имя может быть пустым.
+
 SUB Main()
-    VAR arg1 = 'example' # arg
-    VAR result = UO.GetInfo(arg1)
-    IF len(result) > 0 THEN
-        UO.Print(result)
-    ELSE
-        UO.Print('Empty')
-    END IF
+    # Character не совпадает и возвращает UNKNOWN.
+
+    # Character не совпадает и возвращает UNKNOWN.
+    VAR value = UO.GetInfo('Character')
+    UO.Print(value)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Character не совпадает и возвращает UNKNOWN.
+
+### Неизвестный селектор
 
 ```vb
+# Неизвестный селектор
+#
+# Возвращает имя персонажа только для точного селектора character.
+#
+# String — имя своего персонажа для character; строковый литерал UNKNOWN для всех остальных
+# аргументов. При отсутствии персонажа имя может быть пустым.
+
 SUB Main()
-    VAR arg1 = 'example' # arg
-    VAR result = UO.GetInfo(arg1)
-    IF contains(LCase(result), 'example') THEN
-        UO.Print('Match')
-    END IF
+    # profile не поддерживается этой реализацией.
+
+    # profile не поддерживается этой реализацией.
+    VAR value = UO.GetInfo('profile')
+    UO.Print(value)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetInfo`
+- profile не поддерживается этой реализацией.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetInfo) · [en](API-UO-GetInfo-en) · [uk](API-UO-GetInfo-uk) · [de](API-UO-GetInfo-de) · [fr](API-UO-GetInfo-fr) · [it](API-UO-GetInfo-it) · [es](API-UO-GetInfo-es) · [zh-tw](API-UO-GetInfo-zh-tw) · [ja](API-UO-GetInfo-ja) · [ko](API-UO-GetInfo-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

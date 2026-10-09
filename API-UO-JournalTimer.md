@@ -1,10 +1,9 @@
 # UO.JournalTimer
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает поле timestamp строки по текущему индексу, не меняя выбранную запись.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.JournalTimer(index:Integer) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,34 @@ Integer — метка записи в миллисекундах от нача�
 - Каждый вызов читает текущую позицию. Для согласованного текста и полей одной записи сначала Journal(index), затем GetFoundedText/Line*. Нулевые значения могут быть настоящими данными.
 - Семейство Basic Journal: https://forum.yoko.com.ua/viewtopic.php?p=27633 . Миллисекундная метка — адаптация к Now() этого runtime.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. JournalTimer
+
+Читает поле timestamp строки по текущему индексу, не меняя выбранную запись.
+
+Зарегистрированные формы:
+```text
+UO.JournalTimer(index:Integer) -> Integer
+```
+
+Каждый вызов читает текущую позицию. Для согласованного текста и полей одной записи сначала Journal(index), затем GetFoundedText/Line*. Нулевые значения могут быть настоящими данными.
+
+Проверенный фрагмент C#:
+```csharp
+public int JournalTimer(int index) => JournalEntryTime(index);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `JournalTimer`.
+
+Integer — метка записи в миллисекундах от начала runtime, совместимая с Now(). 0 для записи до запуска runtime; -1 для неверного индекса/времени. Это не возраст записи и не десятые секунды UO.Timer().
+
+
 ## Примеры
 
-### Пример 1. Поле новой записи
+### Поле новой записи
 
 ```vb
 # Поле новой записи
@@ -60,7 +82,7 @@ END SUB
 - 0 — индекс новой строки. Проверяется наличие буфера.
 - Integer — метка записи в миллисекундах от начала runtime, совместимая с Now(). 0 для записи до запуска runtime; -1 для неверного индекса/времени. Это не возраст записи и не десятые секунды UO.Timer().
 
-### Пример 2. Поле предыдущей записи
+### Поле предыдущей записи
 
 ```vb
 # Поле предыдущей записи
@@ -87,7 +109,7 @@ END SUB
 - 1 — предыдущая строка, не serial=1.
 - Выбранная поиском запись GetFoundedText/Line* не изменяется.
 
-### Пример 3. Сохранить значение перед следующим действием
+### Сохранить значение перед следующим действием
 
 ```vb
 # Сохранить значение перед следующим действием
@@ -113,3 +135,9 @@ END SUB
 
 - value копирует поле на момент вызова. Ожидание не обновляет переменную.
 - Чтобы снова читать текущую строку 0, вызовите команду ещё раз; это уже может быть другая запись.
+
+---
+
+[ru](API-UO-JournalTimer) · [en](API-UO-JournalTimer-en) · [uk](API-UO-JournalTimer-uk) · [de](API-UO-JournalTimer-de) · [fr](API-UO-JournalTimer-fr) · [it](API-UO-JournalTimer-it) · [es](API-UO-JournalTimer-es) · [zh-tw](API-UO-JournalTimer-zh-tw) · [ja](API-UO-JournalTimer-ja) · [ko](API-UO-JournalTimer-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

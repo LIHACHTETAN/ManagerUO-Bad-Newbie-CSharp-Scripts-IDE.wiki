@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: it -->
 
 Legge la descrizione pubblica del personaggio ricevuta per Profile, per note/ricerca di testo; non il profilo di configurazione del gestore.
 
@@ -39,13 +37,13 @@ String: testo senza intestazione/piede. Vuoto è valido e restituito anche dopo 
 
 Sorgente del progetto: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; funzione `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 Testo e bozza restano nella sessione chiudendo la grafica senza pubblicare; riaprire ripristina Profile. Chiudere esplicitamente il proprio Profile invia modifiche una volta, mai quelle altrui. Una nuova risposta sostituisce i dati; disconnessione li cancella. GetProfile non modifica.
 
 SessionCharacterPanels valida pacchetti completi e salva dati nel thread di sessione. Il bridge legge senza grafica. GetProfile invia 0xB8 e aspetta fino a 3 secondi a intervalli di 25 ms. Track cambia un marcatore separato. ProfileGump/QuestArrowGump mostrano i dati; frecce escluse da GetGumpsCount.
 
-Sorgente del progetto: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; funzione `SessionCharacterPanels`.
+Sorgente del progetto: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; funzione `Profile`.
 
 String: testo senza intestazione/piede. Vuoto è valido e restituito anche dopo 3 secondi senza risposta. Non Boolean. Ogni chiamata invia una richiesta; testo conservato, inclusa bozza, torna subito senza garanzia di aggiornamento.
 
@@ -140,3 +138,9 @@ END FUNCTION
 **Spiegazione dei parametri e dell’esecuzione:**
 
 - HasPublicNote controlla esistenza e sottostringa, restituisce true/false. "Guild" è un esempio; vuoto non prova assenza di nota server.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

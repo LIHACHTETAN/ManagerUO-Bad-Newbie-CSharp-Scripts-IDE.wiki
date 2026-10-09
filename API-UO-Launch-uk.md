@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec-uk) · [UO.Launch](API-UO-Launch-uk) · [UO.CallSub](API-UO-CallSub-uk) · [UO.FunRunning](API-UO-FunRunning-uk) · [UO.SubExists](API-UO-SubExists-uk)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: uk -->
 
 Просить ОС відкрити локальну програму або документ: звіт про здобич чи зовнішню утиліту. Для Basic-скрипта потрібна StartScript.
 
@@ -47,13 +45,13 @@ Integer: 1 (True), якщо Process.Start повернув об’єкт про�
 
 Код проєкту: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функція `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 Launch не чекає завершення, не читає stdout/stderr й не закриває програму при зупинці скрипта. hidden не гарантує відсутності всіх GUI-вікон. Об’єкт Process звільняється після запиту, сама програма працює далі.
 
 Integer: 1 (True), якщо Process.Start повернув об’єкт процесу; інакше 0 (False). Це не PID, код виходу чи завершення роботи. Виняток дає повідомлення та 0. Документ може відкритися у вже запущеній програмі без нового процесу, тому 0 не завжди означає відмову.
 
-Код проєкту: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функція `Launch / Process.Start`.
+Код проєкту: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функція `Launch`.
 
 Це етапи реалізації клієнта, а не додаткові команди Basic. Допоміжні процедури наведено повністю.
 
@@ -140,3 +138,9 @@ END SUB
 **Пояснення параметрів і виконання:**
 
 - Windows/cmd.exe створює або перезаписує log-files.txt зі списком *.log у папці скрипта. Порожній третій аргумент обирає цю папку, True приховує консоль. Повернене True означає лише старт: файл ще може бути не готовий; відсутність журналів або помилка утиліти не змінює результат Launch.
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

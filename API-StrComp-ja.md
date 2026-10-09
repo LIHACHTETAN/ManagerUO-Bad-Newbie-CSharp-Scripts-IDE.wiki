@@ -1,13 +1,9 @@
 # StrComp
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-StrComp) · [English](API-StrComp-en) · [Українська](API-StrComp-uk) · [Deutsch](API-StrComp-de) · [Français](API-StrComp-fr) · [Italiano](API-StrComp-it) · [Español](API-StrComp-es) · [繁體中文](API-StrComp-zh-tw) · [日本語](API-StrComp-ja) · [한국어](API-StrComp-ko)
-
-[ASC](API-ASC-ja) · [Chr](API-Chr-ja) · [len](API-len-ja) · [StrComp](API-StrComp-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 名前やコマンドの完全一致と順序を比較します。
 
@@ -35,13 +31,13 @@ Integer -1/0/1 は前／一致／後。大文字小文字を区別する UTF-16 
 
 String.Compare の Ordinal 比較後、Math.Sign で -1、0、1 にします。
 
-#### 1. BasicStrComp / String.Compare / Math.Sign
+#### 1. BasicStrComp
 
 String.Compare の Ordinal 比較後、Math.Sign で -1、0、1 にします。
 
 Integer -1/0/1 は前／一致／後。大文字小文字を区別する UTF-16 序数比較です。Boolean ではなく、一致は result = 0。If StrComp(...) は不一致で真になります。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 関数 `BasicStrComp / String.Compare / Math.Sign`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 関数 `BasicStrComp`.
 
 言語に依存せず、言語的な並べ替えもしません。大文字小文字を無視する規則なら明示的に LCase/UCase を使います。入力は変わりません。
 
@@ -136,3 +132,9 @@ End Function
 
 - ContainsExact は | 区切りを走査し、Ore に完全一致して True (1)。ore は Ore と一致しません。
 - サンプルデータをローカルで処理して値を返します。チャット送信、スクリプト停止、アイテム移動、サーバー通信は行いません。
+
+---
+
+[ru](API-StrComp) · [en](API-StrComp-en) · [uk](API-StrComp-uk) · [de](API-StrComp-de) · [fr](API-StrComp-fr) · [it](API-StrComp-it) · [es](API-StrComp-es) · [zh-tw](API-StrComp-zh-tw) · [ja](API-StrComp-ja) · [ko](API-StrComp-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

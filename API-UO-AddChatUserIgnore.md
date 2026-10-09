@@ -1,86 +1,165 @@
 # UO.AddChatUserIgnore
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Добавляет имя мобайла в список игнорируемых в чате.
+Добавляет имя отправителя в локальный список фильтрации сообщений журнала. Фильтр действует в этом клиенте и не отправляет запрос на сервер.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.AddChatUserIgnore(UserName:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `UserName` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `UserName` — имя отправителя журнала. Пустое или состоящее из пробелов значение игнорируется; пробелы по краям удаляются.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+`Unit`. Команда не возвращает признак успешного добавления.
 
-`UserName` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Сравнение имени отправителя выполняется без учёта регистра. Сообщения от совпавшего имени скрываются локальным фильтром журнала; это не блокировка игрока на сервере. `UO.ClearChatUserIgnore()` очищает весь локальный список имён. Очистка фильтра не восстанавливает записи, уже исключённые из отображения.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Добавляет имя отправителя в локальный список фильтрации сообщений журнала. Фильтр действует в этом клиенте и не отправляет запрос на сервер. В этой стадии вызываются `AddChatUserIgnore`. Сравнение имени отправителя выполняется без учёта регистра. Сообщения от совпавшего имени скрываются локальным фильтром журнала; это не блокировка игрока на сервере. `UO.ClearChatUserIgnore()` очищает весь локальный список имён. Очистка фильтра не восстанавливает записи, уже исключённые из отображения.
+
+```csharp
+case "addchatuserignore": bridge.AddChatUserIgnore(Text(0)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. AddChatUserIgnore
+
+Метод `AddChatUserIgnore` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void AddChatUserIgnore(string name) => Invoke(() => JournalManager.AddYokoIgnoredUser(name));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `AddChatUserIgnore`.
+
+#### 3. AddYokoIgnoredUser
+
+Метод `AddYokoIgnoredUser` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static void AddYokoIgnoredUser(string name)
+        {
+            if (!string.IsNullOrWhiteSpace(name))
+                _yokoIgnoredUsers.Add(name.Trim());
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `AddYokoIgnoredUser`.
+
+#### 4. ShouldDisplay
+
+Метод `ShouldDisplay` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static bool ShouldDisplay(JournalEntry entry)
+        {
+            if (entry == null)
+                return false;
+            if (!string.IsNullOrWhiteSpace(entry.Name) && _yokoIgnoredUsers.Contains(entry.Name.Trim()))
+                return false;
+            foreach (string ignored in _yokoIgnoredText)
+            {
+                if ((entry.Text ?? string.Empty).IndexOf(ignored, StringComparison.OrdinalIgnoreCase) >= 0)
+                    return false;
+            }
+            return true;
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/JournalManager.cs`; функция `ShouldDisplay`.
+
+Итог внешней команды: `Unit`. Команда не возвращает признак успешного добавления.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Скрывать новые записи журнала от этого имени в текущем клиенте.
 
 ```vb
+# Скрывать новые записи журнала от этого имени в текущем клиенте.
+#
+# Добавляет имя отправителя в локальный список фильтрации сообщений журнала. Фильтр действует в
+# этом клиенте и не отправляет запрос на сервер.
+#
+# `Unit`. Команда не возвращает признак успешного добавления.
+
 SUB Main()
-    UO.AddChatUserIgnore('example')
+    # Скрывать новые записи журнала от этого имени в текущем клиенте.
+
+    # Скрывать новые записи журнала от этого имени в текущем клиенте.
+    UO.AddChatUserIgnore('ExampleVendor')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Скрывать новые записи журнала от этого имени в текущем клиенте.
+
+### Передать имя через строковую переменную.
 
 ```vb
+# Передать имя через строковую переменную.
+#
+# Добавляет имя отправителя в локальный список фильтрации сообщений журнала. Фильтр действует в
+# этом клиенте и не отправляет запрос на сервер.
+#
+# `Unit`. Команда не возвращает признак успешного добавления.
+
 SUB Main()
-    UO.AddChatUserIgnore(1)
+    # Передать имя через строковую переменную.
+
+    # Передать имя через строковую переменную.
+    VAR sender = 'ExampleVendor'
+    UO.AddChatUserIgnore(sender)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Передать имя через строковую переменную.
+
+### Добавить два имени в локальный фильтр; вызов не блокирует их на сервере.
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # UserName
-    UO.AddChatUserIgnore(arg1)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # UserName
-    UO.AddChatUserIgnore(arg1)
-END SUB
+# Добавить два имени в локальный фильтр; вызов не блокирует их на сервере.
+#
+# Добавляет имя отправителя в локальный список фильтрации сообщений журнала. Фильтр действует в
+# этом клиенте и не отправляет запрос на сервер.
+#
+# `Unit`. Команда не возвращает признак успешного добавления.
 
 SUB Main()
-    ReadResult()
+    # Добавить два имени в локальный фильтр; вызов не блокирует их на сервере.
+
+    # Добавить два имени в локальный фильтр; вызов не блокирует их на сервере.
+    UO.AddChatUserIgnore('ExampleVendor')
+    UO.AddChatUserIgnore('ExamplePlayer')
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Добавить два имени в локальный фильтр; вызов не блокирует их на сервере.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.AddChatUserIgnore(Text(0)); return InjectionValue.Unit;
-```
+[ru](API-UO-AddChatUserIgnore) · [en](API-UO-AddChatUserIgnore-en) · [uk](API-UO-AddChatUserIgnore-uk) · [de](API-UO-AddChatUserIgnore-de) · [fr](API-UO-AddChatUserIgnore-fr) · [it](API-UO-AddChatUserIgnore-it) · [es](API-UO-AddChatUserIgnore-es) · [zh-tw](API-UO-AddChatUserIgnore-zh-tw) · [ja](API-UO-AddChatUserIgnore-ja) · [ko](API-UO-AddChatUserIgnore-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

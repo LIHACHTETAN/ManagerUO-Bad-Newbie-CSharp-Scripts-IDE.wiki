@@ -32,6 +32,8 @@ AS no devuelve nada. Leer la variable devuelve el tipo y valor almacenados. Los 
 - AS Boolean compara el valor original con cero numérico: número no nulo → 1, cero → 0. No interpreta palabras: incluso el texto "false" da 1. CBool convierte primero a número. Use números/valores lógicos o compare explícitamente el texto con la palabra esperada.
 - AS String usa la representación textual del motor. AS Double/Single/Decimal interpreta números con punto decimal. AS numérico convierte Array en 0, pero rechaza Object y texto numérico inválido con un error tratable mediante TRY/CATCH. CInt/CLng/CDbl/CSng/CBool son permisivos: texto no reconocido, Array, Object o Unit pasan primero a 0. Compruebe IsNumeric(value) antes de confiar en la conversión del texto.
 - La declaración evalúa el inicializador, aplica AS y guarda resultado y nombre de tipo. Cada asignación repite la conversión. Los flotantes son aproximados, sin garantía de cálculos monetarios decimales exactos. VAR / DIM describe ámbitos y CONST protege asociaciones.
+- Primero se trunca el valor flotante hacia cero. El entero obtenido debe caber en -2147483648..2147483647; NaN, infinito y desbordamiento generan un error capturable con TRY/CATCH. Se comprueba antes de usar el resultado; el valor no se limita al extremo más cercano.
+- Para AS Integer/Long/Short/Byte se aplica a asignaciones, parámetros tipados, campos y resultados de funciones tipadas. Una asignación fallida conserva el valor anterior; FINALLY se ejecuta. Los efectos ya producidos al evaluar la expresión no se deshacen.
 - As también acepta el nombre de una Structure declarada. VAR y DIM de ese tipo sin inicializador crean sus campos predeterminados. Solo es compatible el mismo tipo declarado; no se convierten tipos de estructura distintos. Structure / New describe copias anidadas y referencias.
 
 ## Ejemplos
@@ -93,6 +95,27 @@ END SUB
 
 value AS Variant contiene primero Integer 7 y luego String "ore". text AS String empieza vacío. CStr(12) produce "12"; unir los textos da "ore12", devuelto por Main. Variant permite el cambio de tipo.
 
+### 4. Conservar el retraso válido tras un número incorrecto
+
+```vb
+# delay comienza en 350 milisegundos. CDbl("1e40") excede Integer. La asignación falla, CATCH pone rejected=TRUE y delay sigue en 350. Main devuelve "350:1". No espera ni mueve al personaje: muestra cómo tratar un cálculo incorrecto.
+Option Explicit On
+SUB Main()
+    VAR delay AS Integer = 350
+    VAR rejected = FALSE
+    TRY
+        delay = CDbl("1e40")
+    CATCH problem
+        rejected = TRUE
+    END TRY
+    RETURN CStr(delay) & ":" & CStr(rejected)
+END SUB
+```
+
+**Explicación de los parámetros y la ejecución:**
+
+delay comienza en 350 milisegundos. CDbl("1e40") excede Integer. La asignación falla, CATCH pone rejected=TRUE y delay sigue en 350. Main devuelve "350:1". No espera ni mueve al personaje: muestra cómo tratar un cálculo incorrecto.
+
 <!-- implementation references (not callable script procedures):
 Runtime/InjectionValueKind.cs
 Runtime/SemanticScope.cs: Coerce
@@ -103,6 +126,6 @@ Runtime/InjectionApi.cs: CInt / CLng / CDbl / CStr / CBool
 
 ---
 
-[en](API-Basic-Types-en) · [ru](API-Basic-Types) · [uk](API-Basic-Types-uk) · [fr](API-Basic-Types-fr) · [de](API-Basic-Types-de) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
+[ru](API-Basic-Types) · [en](API-Basic-Types-en) · [uk](API-Basic-Types-uk) · [de](API-Basic-Types-de) · [fr](API-Basic-Types-fr) · [it](API-Basic-Types-it) · [es](API-Basic-Types-es) · [zh-tw](API-Basic-Types-zh-tw) · [ja](API-Basic-Types-ja) · [ko](API-Basic-Types-ko)
 
-[Basic](Basic-Language-Manual-es)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

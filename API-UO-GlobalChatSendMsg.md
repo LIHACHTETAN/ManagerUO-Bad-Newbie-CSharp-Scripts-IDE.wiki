@@ -1,86 +1,133 @@
 # UO.GlobalChatSendMsg
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Отправляет сообщение в глобальный чат.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GlobalChatSendMsg(MsgText:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `MsgText` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `MsgText` — Текст через ToString; сохраняется как передан.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`MsgText` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Отправляет Send_ChatMessageCommand с переданным текстом. Канал использует состояние чата клиента/сервера; команда не выбирает канал сама.
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Отправляет сообщение в глобальный чат.
+
+Отправляет Send_ChatMessageCommand с переданным текстом. Канал использует состояние чата клиента/сервера; команда не выбирает канал сама.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GlobalChatSend
+
+Отправляет Send_ChatMessageCommand с переданным текстом. Канал использует состояние чата клиента/сервера; команда не выбирает канал сама.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GlobalChatSend`.
+
+Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.GlobalChatSendMsg(1000)
-END SUB
+# Прямой вызов
+#
+# Отправляет сообщение в глобальный чат.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Отправляет сообщение в глобальный чат.
+
+    # Отправляет сообщение в глобальный чат.
+    UO.GlobalChatSendMsg("Hello")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Отправляет сообщение в глобальный чат.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.GlobalChatSendMsg(1)
-END SUB
+# Явный вариант
+#
+# Отправляет сообщение в глобальный чат.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Отправляет Send_ChatMessageCommand с переданным текстом. Канал использует состояние чата
+    # клиента/сервера; команда не выбирает канал сама.
+
+    # Отправляет Send_ChatMessageCommand с переданным текстом. Канал использует состояние чата клиента/сервера; команда не выбирает канал сама.
+    Dim message = "Hello"
+    If UO.IsOnline() Then
+        UO.GlobalChatSendMsg(message)
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Отправляет Send_ChatMessageCommand с переданным текстом. Канал использует состояние чата клиента/сервера; команда не выбирает канал сама.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # MsgText
-    UO.GlobalChatSendMsg(arg1)
-END SUB
+# Полная вспомогательная функция
+#
+# Отправляет сообщение в глобальный чат.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания
+    # подтверждения нет.
+
+    # Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+    SendText("Hello")
+End Sub
+
+Sub SendText(message)
+    # Пустую строку здесь пропускает пример, не API
+    If Len(message) > 0 Then
+        UO.GlobalChatSendMsg(message)
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # MsgText
-    UO.GlobalChatSendMsg(arg1)
-END SUB
+- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-GlobalChatSendMsg) · [en](API-UO-GlobalChatSendMsg-en) · [uk](API-UO-GlobalChatSendMsg-uk) · [de](API-UO-GlobalChatSendMsg-de) · [fr](API-UO-GlobalChatSendMsg-fr) · [it](API-UO-GlobalChatSendMsg-it) · [es](API-UO-GlobalChatSendMsg-es) · [zh-tw](API-UO-GlobalChatSendMsg-zh-tw) · [ja](API-UO-GlobalChatSendMsg-ja) · [ko](API-UO-GlobalChatSendMsg-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.GlobalChatSend(Text(0)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

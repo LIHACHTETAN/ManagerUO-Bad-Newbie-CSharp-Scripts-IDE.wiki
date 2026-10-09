@@ -180,6 +180,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindVertical-en) · [ru](API-UO-FindVertical) · [uk](API-UO-FindVertical-uk) · [fr](API-UO-FindVertical-fr) · [de](API-UO-FindVertical-de) · [it](API-UO-FindVertical-it) · [es](API-UO-FindVertical-es) · [zh-tw](API-UO-FindVertical-zh-tw) · [ja](API-UO-FindVertical-ja) · [ko](API-UO-FindVertical-ko)
+[ru](API-UO-FindVertical) · [en](API-UO-FindVertical-en) · [uk](API-UO-FindVertical-uk) · [de](API-UO-FindVertical-de) · [fr](API-UO-FindVertical-fr) · [it](API-UO-FindVertical-it) · [es](API-UO-FindVertical-es) · [zh-tw](API-UO-FindVertical-zh-tw) · [ja](API-UO-FindVertical-ja) · [ko](API-UO-FindVertical-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

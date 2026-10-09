@@ -37,6 +37,7 @@ Integer for integer +, -, * and unary minus. If a participating numeric operand 
 - Integer +, -, * and negation use 32-bit wraparound on overflow; they do not promote automatically to a larger Integer. Convert an operand to Decimal before a large calculation when approximation is acceptable. Floating arithmetic has binary rounding error.
 - Ordinary numeric operators do not silently parse text. String+String joins text, while String+Integer fails. Use a deliberate conversion such as CDbl when accepting numeric text. Infix MOD uses stricter text-to-integer conversion than the separate BasicMod function.
 - The evaluator visits operands in expression order, dispatches the operator token and produces an InjectionValue. Parentheses cause their nested expression to finish first. No movement, waiting or network request happens unless an operand itself calls an API that does such work.
+- MOD: A floating value is first truncated toward zero. The resulting integer must fit -2147483648..2147483647; NaN, infinity and overflow raise an error catchable by TRY/CATCH. Validation happens before the result is used; the value is not clamped to a boundary.
 
 ## Examples
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-en)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

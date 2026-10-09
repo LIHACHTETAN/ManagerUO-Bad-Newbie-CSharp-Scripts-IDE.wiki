@@ -70,12 +70,6 @@ GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade
 # Проверяет наличие открытого окна безопасного обмена.
 #
 # Integer: 1 = TRUE — есть открытый обмен; 0 = FALSE — нет.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # Вызов сделан один раз, результат сохранён в value/result. 0 — первый индекс, 1 — первый номер
@@ -98,12 +92,6 @@ END SUB
 # Проверяет наличие открытого окна безопасного обмена.
 #
 # Integer: 1 = TRUE — есть открытый обмен; 0 = FALSE — нет.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # before/after — два отдельных снимка с интервалом 500 миллисекунд. Пауза не ждёт конкретный
@@ -128,12 +116,6 @@ END SUB
 # Проверяет наличие открытого окна безопасного обмена.
 #
 # Integer: 1 = TRUE — есть открытый обмен; 0 = FALSE — нет.
-#
-# Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF
-# result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE
-# THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и
-# сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся
-# состояние.
 
 SUB Main()
     # Помощник приведён полностью и действительно вызывается из Main. Проверки диапазона/ID снижают
@@ -155,6 +137,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-IsTrade-en) · [ru](API-UO-IsTrade) · [uk](API-UO-IsTrade-uk) · [fr](API-UO-IsTrade-fr) · [de](API-UO-IsTrade-de) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
+[ru](API-UO-IsTrade) · [en](API-UO-IsTrade-en) · [uk](API-UO-IsTrade-uk) · [de](API-UO-IsTrade-de) · [fr](API-UO-IsTrade-fr) · [it](API-UO-IsTrade-it) · [es](API-UO-IsTrade-es) · [zh-tw](API-UO-IsTrade-zh-tw) · [ja](API-UO-IsTrade-ja) · [ko](API-UO-IsTrade-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

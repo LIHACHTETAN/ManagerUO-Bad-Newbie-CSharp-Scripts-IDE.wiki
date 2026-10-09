@@ -202,6 +202,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language
 
 ---
 
-[en](API-Basic-Structure-en) · [ru](API-Basic-Structure) · [uk](API-Basic-Structure-uk) · [fr](API-Basic-Structure-fr) · [de](API-Basic-Structure-de) · [it](API-Basic-Structure-it) · [es](API-Basic-Structure-es) · [zh-tw](API-Basic-Structure-zh-tw) · [ja](API-Basic-Structure-ja) · [ko](API-Basic-Structure-ko)
+[ru](API-Basic-Structure) · [en](API-Basic-Structure-en) · [uk](API-Basic-Structure-uk) · [de](API-Basic-Structure-de) · [fr](API-Basic-Structure-fr) · [it](API-Basic-Structure-it) · [es](API-Basic-Structure-es) · [zh-tw](API-Basic-Structure-zh-tw) · [ja](API-Basic-Structure-ja) · [ko](API-Basic-Structure-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

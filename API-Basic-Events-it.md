@@ -160,6 +160,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Events-en) · [ru](API-Basic-Events) · [uk](API-Basic-Events-uk) · [fr](API-Basic-Events-fr) · [de](API-Basic-Events-de) · [it](API-Basic-Events-it) · [es](API-Basic-Events-es) · [zh-tw](API-Basic-Events-zh-tw) · [ja](API-Basic-Events-ja) · [ko](API-Basic-Events-ko)
+[ru](API-Basic-Events) · [en](API-Basic-Events-en) · [uk](API-Basic-Events-uk) · [de](API-Basic-Events-de) · [fr](API-Basic-Events-fr) · [it](API-Basic-Events-it) · [es](API-Basic-Events-es) · [zh-tw](API-Basic-Events-zh-tw) · [ja](API-Basic-Events-ja) · [ko](API-Basic-Events-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

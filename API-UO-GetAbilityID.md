@@ -1,73 +1,158 @@
 # UO.GetAbilityID
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Разрешает название способности оружия в её числовой ID через каталог способностей клиента. Для обратного преобразования служит GetAbilityName.
+Разрешает имя способности оружия или числовую строку в ID каталога клиента.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetAbilityID(abilityName:String) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `abilityName` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `abilityName` — String: имя AbilityData, имя enum Ability или десятичный ID. Пробелы/пунктуация удаляются при сравнении имён, регистр не учитывается.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer 1..AbilityData.Abilities.Length — известная способность; 0 — неизвестное имя, пустая нормализованная строка или числовой ID вне каталога.
+
+## Поведение
+
+- ResolveClassicUOAbilityId сначала разбирает десятичный int, затем сравнивает нормализованные имена каталога и enum. Команда не активирует способность и не проверяет соответствие текущему оружию.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetAbilityID
+
+Разрешает имя способности оружия или числовую строку в ID каталога клиента. В этой стадии вызываются `ResolveAbility`. ResolveClassicUOAbilityId сначала разбирает десятичный int, затем сравнивает нормализованные имена каталога и enum. Команда не активирует способность и не проверяет соответствие текущему оружию.
+
+```csharp
+public int GetAbilityID(string abilityName) => bridge.ResolveAbility(abilityName);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetAbilityID`.
+
+#### 2. ResolveAbility
+
+Метод `ResolveAbility` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int ResolveAbility(string abilityNameOrId) => ResolveClassicUOAbilityId(abilityNameOrId);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ResolveAbility`.
+
+#### 3. ResolveClassicUOAbilityId
+
+Метод `ResolveClassicUOAbilityId` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static int ResolveClassicUOAbilityId(string abilityNameOrId)
+        {
+            string requested = (abilityNameOrId ?? string.Empty).Trim();
+            if (int.TryParse(requested, NumberStyles.Integer, CultureInfo.InvariantCulture, out int numericId))
+                return numericId >= 1 && numericId <= AbilityData.Abilities.Length ? numericId : 0;
+
+            string normalized = NormalizeAbilityName(requested);
+            if (normalized.Length == 0)
+                return 0;
+
+            for (int index = 0; index < AbilityData.Abilities.Length; index++)
+            {
+                if (NormalizeAbilityName(AbilityData.Abilities[index].Name) == normalized
+                    || NormalizeAbilityName(((Ability)(index + 1)).ToString()) == normalized)
+                    return index + 1;
+            }
+
+            return 0;
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ResolveClassicUOAbilityId`.
+
+Итог внешней команды: Integer 1..AbilityData.Abilities.Length — известная способность; 0 — неизвестное имя, пустая нормализованная строка или числовой ID вне каталога.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Разрешить имя
 
 ```vb
+# Разрешить имя
+#
+# Разрешает имя способности оружия или числовую строку в ID каталога клиента.
+#
+# Integer 1..AbilityData.Abilities.Length — известная способность; 0 — неизвестное имя, пустая
+# нормализованная строка или числовой ID вне каталога.
+
 SUB Main()
-    VAR result = UO.GetAbilityID('example')
-    UO.Print(CStr(result))
+    # Число обозначает ID каталога, а не применение способности.
+
+    # Число обозначает ID каталога, а не применение способности.
+    VAR id = UO.GetAbilityID('Armor Ignore')
+    UO.Print(STR(id))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Число обозначает ID каталога, а не применение способности.
+
+### Числовая строка
 
 ```vb
+# Числовая строка
+#
+# Разрешает имя способности оружия или числовую строку в ID каталога клиента.
+#
+# Integer 1..AbilityData.Abilities.Length — известная способность; 0 — неизвестное имя, пустая
+# нормализованная строка или числовой ID вне каталога.
+
 SUB Main()
-    VAR arg1 = 'example' # abilityName
-    VAR result = UO.GetAbilityID(arg1)
-    # Пример порога; выберите подходящий смыслу команды.
-    IF result > 0 THEN
-        UO.Print(CStr(result))
-    END IF
+    # Строка 1 проходит числовой путь резолвера.
+
+    # Строка 1 проходит числовой путь резолвера.
+    VAR id = UO.GetAbilityID('1')
+    UO.Print(STR(id))
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Строка 1 проходит числовой путь резолвера.
+
+### Неизвестное имя
 
 ```vb
-FUNCTION ReadResult()
-    VAR arg1 = 'example' # abilityName
-    VAR result = UO.GetAbilityID(arg1)
-    RETURN result
-END FUNCTION
+# Неизвестное имя
+#
+# Разрешает имя способности оружия или числовую строку в ID каталога клиента.
+#
+# Integer 1..AbilityData.Abilities.Length — известная способность; 0 — неизвестное имя, пустая
+# нормализованная строка или числовой ID вне каталога.
 
 SUB Main()
-    VAR answer = ReadResult()
-    UO.Print(CStr(answer))
+    # Отсутствующее имя возвращает 0.
+
+    # Отсутствующее имя возвращает 0.
+    VAR id = UO.GetAbilityID('unknown-example-ability')
+    UO.Print(STR(id))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetAbilityID`
+- Отсутствующее имя возвращает 0.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetAbilityID) · [en](API-UO-GetAbilityID-en) · [uk](API-UO-GetAbilityID-uk) · [de](API-UO-GetAbilityID-de) · [fr](API-UO-GetAbilityID-fr) · [it](API-UO-GetAbilityID-it) · [es](API-UO-GetAbilityID-es) · [zh-tw](API-UO-GetAbilityID-zh-tw) · [ja](API-UO-GetAbilityID-ja) · [ko](API-UO-GetAbilityID-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

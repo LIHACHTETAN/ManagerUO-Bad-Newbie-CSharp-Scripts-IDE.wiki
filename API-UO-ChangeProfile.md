@@ -1,101 +1,176 @@
 # UO.ChangeProfile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Profiles & Configuration](UO-Topic-profiles-configuration)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Switches the **disconnected** Basic/ClassicUO profile selection to another existing character profile on the current server. Character metadata saved with the profile is used to configure the next login/reconnect. The current profile is saved and unloaded before the new selection is accepted.
+Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия отключена.
 
-Profiles are stored under the connected server display name:
-
-`Data/Profiles/<server name>/<0xSerial>/`
-
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ChangeProfile(Name:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Name` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `ProfileName` — Имя сохранённого профиля/персонажа, разрешаемое TryResolveProfileCharacter для выбранного shard. Пустое/неизвестное имя даёт -4.
+- `Name` — Имя сохранённого профиля/персонажа, разрешаемое TryResolveProfileCharacter для выбранного shard. Пустое/неизвестное имя даёт -4.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Integer: 0 — выбор подготовлен; -2 — менеджерская сессия либо подключение/игровой мир активны; -3 — выполняется более одного скрипта; -4 — имя профиля/shard не разрешается.
 
-`Name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-## Ограничения
+- ChangeProfile передаёт пустые shard/character; ExtChangeProfile допускает явный shard и character. В менеджерской сессии нужно выбрать другую сессию в ClassicUO Manager — работающая сессия сохраняет свой профиль.
+- При успехе сохраняет и выгружает текущий профиль, меняет LastServerName, сохраняет настройки и назначает следующий character. Само подключение не начинается; для него отдельно вызывается Connect.
 
-The client must be disconnected; an in-game or connecting client returns `-2`.
-- Only one Basic script may be active; otherwise `-3` is returned.
-- `Name` is case-sensitive at the API level and must resolve to an existing canonical character profile; missing profiles return `-4`.
-- The command selects the profile/reconnect target; it does not itself force an immediate network connection. Use `UO.Connect()` when appropriate.
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия отключена. В этой стадии вызываются `ChangeProfileSelection`. ChangeProfile передаёт пустые shard/character; ExtChangeProfile допускает явный shard и character. В менеджерской сессии нужно выбрать другую сессию в ClassicUO Manager — работающая сессия сохраняет свой профиль. При успехе сохраняет и выгружает текущий профиль, меняет LastServerName, сохраняет настройки и назначает следующий character. Само подключение не начинается; для него отдельно вызывается Connect.
+
+```csharp
+case "changeprofile":
+                    return new InjectionValue(bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. ChangeProfileSelection
+
+Метод `ChangeProfileSelection` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public int ChangeProfileSelection(string profileName, string shardName, string characterName) => Invoke(() =>
+        {
+            if (_world.SessionControl != null)
+            {
+                ReportStatus("Choose another profile in ClassicUO Manager. A running session keeps its own profile.");
+                return -2;
+            }
+            if (NetClient.Socket.IsConnected || NetClient.Socket.IsConnecting || _world.InGame)
+                return -2;
+            if (_manager.RunningScriptCount > 1)
+                return -3;
+            if (string.IsNullOrWhiteSpace(profileName))
+                return -4;
+
+            string targetShard = !string.IsNullOrWhiteSpace(shardName)
+                ? shardName.Trim()
+                : !string.IsNullOrWhiteSpace(ProfileManager.CurrentProfile?.ServerName)
+                    ? ProfileManager.CurrentProfile.ServerName
+                    : !string.IsNullOrWhiteSpace(_world.ServerName) && _world.ServerName != "_"
+                        ? _world.ServerName
+                        : Settings.GlobalSettings.LastServerName;
+            if (string.IsNullOrWhiteSpace(targetShard))
+                return -4;
+
+            if (!ProfileManager.TryResolveProfileCharacter(targetShard, profileName.Trim(), out string storedCharacter))
+                return -4;
+
+            string targetCharacter = !string.IsNullOrWhiteSpace(characterName)
+                ? characterName.Trim()
+                : storedCharacter;
+
+            ProfileManager.SaveCurrentProfile();
+            ProfileManager.UnLoadProfile();
+            Settings.GlobalSettings.LastServerName = targetShard;
+            Settings.GlobalSettings.Save();
+            if (!string.IsNullOrWhiteSpace(targetCharacter))
+                LastCharacterManager.OverrideLastCharacter(targetCharacter, false);
+            return 0;
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ChangeProfileSelection`.
+
+Итог внешней команды: Integer: 0 — выбор подготовлен; -2 — менеджерская сессия либо подключение/игровой мир активны; -3 — выполняется более одного скрипта; -4 — имя профиля/shard не разрешается.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Проверить код отказа
 
 ```vb
+# Проверить код отказа
+#
+# Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия
+# отключена.
+#
+# Integer: 0 — выбор подготовлен; -2 — менеджерская сессия либо подключение/игровой мир активны;
+# -3 — выполняется более одного скрипта; -4 — имя профиля/shard не разрешается.
+
 SUB Main()
-    VAR rc = UO.ChangeProfile('0x12345678')
-    IF rc = 0 THEN
+    # Используйте фактическое сохранённое имя профиля; отрицательный код описывает отказ.
+
+    # Используйте фактическое сохранённое имя профиля; отрицательный код описывает отказ.
+    VAR status = UO.ChangeProfile('ExampleProfile')
+    UO.Print(STR(status))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Используйте фактическое сохранённое имя профиля; отрицательный код описывает отказ.
+
+### Пустое имя
+
+```vb
+# Пустое имя
+#
+# Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия
+# отключена.
+#
+# Integer: 0 — выбор подготовлен; -2 — менеджерская сессия либо подключение/игровой мир активны;
+# -3 — выполняется более одного скрипта; -4 — имя профиля/shard не разрешается.
+
+SUB Main()
+    # Отключённый standalone клиент без другого нарушения возвращает -4 для пустого имени.
+
+    # Отключённый standalone клиент без другого нарушения возвращает -4 для пустого имени.
+    VAR status = UO.ChangeProfile('')
+    UO.Print(STR(status))
+END SUB
+```
+
+**Разбор параметров и выполнения:**
+
+- Отключённый standalone клиент без другого нарушения возвращает -4 для пустого имени.
+
+### Подключение после успешного выбора
+
+```vb
+# Подключение после успешного выбора
+#
+# Меняет выбранный профиль следующего подключения самостоятельного клиента, когда сессия
+# отключена.
+#
+# Integer: 0 — выбор подготовлен; -2 — менеджерская сессия либо подключение/игровой мир активны;
+# -3 — выполняется более одного скрипта; -4 — имя профиля/shard не разрешается.
+
+SUB Main()
+    # Connect вызывается только после кода 0; ответ сервера ещё не подтверждён.
+
+    # Connect вызывается только после кода 0; ответ сервера ещё не подтверждён.
+    VAR status = UO.ChangeProfile('ExampleProfile')
+    IF status = 0 THEN
         UO.Connect()
     END IF
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR result = UO.ChangeProfile('example')
-    UO.Print(CStr(result))
-END SUB
-```
+- Connect вызывается только после кода 0; ответ сервера ещё не подтверждён.
 
-### Пример 3
+---
 
-```vb
-SUB Main()
-    VAR arg1 = 'example' # Name
-    VAR result = UO.ChangeProfile(arg1)
-    UO.Print(CStr(result))
-END SUB
-```
+[ru](API-UO-ChangeProfile) · [en](API-UO-ChangeProfile-en) · [uk](API-UO-ChangeProfile-uk) · [de](API-UO-ChangeProfile-de) · [fr](API-UO-ChangeProfile-fr) · [it](API-UO-ChangeProfile-it) · [es](API-UO-ChangeProfile-es) · [zh-tw](API-UO-ChangeProfile-zh-tw) · [ja](API-UO-ChangeProfile-ja) · [ko](API-UO-ChangeProfile-ko)
 
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 'example' # Name
-    VAR result = UO.ChangeProfile(arg1)
-    UO.Print(CStr(result))
-END SUB
-
-SUB Main()
-    ReadResult()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

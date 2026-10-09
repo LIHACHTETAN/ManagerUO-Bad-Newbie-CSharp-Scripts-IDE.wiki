@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-ko) · [UO.Launch](API-UO-Launch-ko) · [UO.CallSub](API-UO-CallSub-ko) · [UO.FunRunning](API-UO-FunRunning-ko) · [UO.SubExists](API-UO-SubExists-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 콘솔 형식의 문자열 명령 하나를 실행합니다. 이름이나 인수를 동적으로 조합할 때 사용합니다. 보통 UO.UseSkill("Hiding")처럼 직접 호출하는 편이 명확합니다. 임의의 Basic 소스 코드를 평가하지 않습니다.
 
@@ -42,13 +40,13 @@ Windows/UNC의 역슬래시는 유지됩니다. 닫는 따옴표 바로 앞의 �
 
 프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 함수 `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 맞는 UO 처리기를 먼저 찾고, 없으면 현재 runtime에서 인수 개수가 맞는 지역 Sub/Function을 찾습니다. 지역 호출은 동기식입니다. 특수 형식 exec 프로시저이름은 관리자에게 인수 없는 별도 작업을 요청합니다. 이 형식의 알 수 없는 이름은 아무것도 시작하지 않습니다. 이름은 파일 경로가 아닙니다.
 
 Unit: 반환값 없음. 내부 명령이나 지역 Function의 결과도 버립니다. 결과가 필요하면 직접 호출하십시오. 반환 자체는 서버 동작 완료를 확인하지 않습니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 함수 `Exec / CallNativeSubrutine`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 함수 `Exec`.
 
 클라이언트 구현 단계이며 추가 Basic 명령이 아닙니다. 예제의 보조 프로시저는 모두 정의되어 있습니다.
 
@@ -156,3 +154,9 @@ END SUB
 **매개변수 및 실행 설명:**
 
 - Main이 있는 실제 Basic 파일 경로로 바꾸십시오. startscript는 로드와 Main 시작을 요청합니다. 내부 따옴표는 콘솔 명령용입니다. Exec는 시작 확인을 반환하지 않으므로 IDE 오류를 확인하십시오.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,149 +1,163 @@
 # UO.WaitMenu
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Menus & Context Menus](UO-Topic-menus-context-menus)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads or updates the current client UI/Gump state through the registered Basic/ClassicUO UI route.
+Регистрирует до трёх одноразовых menu hooks.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
-UO.WaitMenu(prompt:String, choice:String) -> Unit
 UO.WaitMenu(MenuCaption:Any, ElementCaption:Any) -> Unit
 UO.WaitMenu(prompt1:String, choice1:String, prompt2:String, choice2:String) -> Unit
 UO.WaitMenu(prompt1:String, choice1:String, prompt2:String, choice2:String, prompt3:String, choice3:String) -> Unit
+UO.WaitMenu(prompt:String, choice:String) -> Unit
 ```
-
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
 
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `prompt` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `choice` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `MenuCaption` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `ElementCaption` | Named runtime value (runtime value); use the exact registered/saved name expected by WaitMenu. |
-| `prompt1` | Text/String value (String); pass literal text as a quoted BASIC string. |
-| `choice1` | Text/String value (String); pass literal text as a quoted BASIC string. |
-| `prompt2` | Text/String value (String); pass literal text as a quoted BASIC string. |
-| `choice2` | Text/String value (String); pass literal text as a quoted BASIC string. |
-| `prompt3` | Text/String value (String); pass literal text as a quoted BASIC string. |
-| `choice3` | Text/String value (String); pass literal text as a quoted BASIC string. |
+- `prompt` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
+- `MenuCaption` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
+- `prompt1` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
+- `prompt2` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
+- `prompt3` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
+- `choice` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
+- `ElementCaption` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
+- `choice1` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
+- `choice2` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
+- `choice3` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`MenuCaption` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `ElementCaption` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `prompt1` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `choice1` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `prompt2` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `choice2` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `prompt3` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
-- `choice3` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы — 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu используют постоянный hook.
+- Не блокирует скрипт до появления меню. Hook расходуется менеджером при подходящем меню; результат выполнения сервером не возвращается. Для наличия меню используйте WaitingMenu, для hooks — MenuHookPresent.
+- Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. WaitMenu
+
+Регистрирует до трёх одноразовых menu hooks.
+
+Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы — 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu используют постоянный hook.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `WaitMenu`.
+
+#### 2. WaitMenu
+
+Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы — 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu используют постоянный hook.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `WaitMenu`.
+
+#### 3. ProcessMenuHooks
+
+Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs`; функция `ProcessMenuHooks`.
+
+#### 4. TrySelectYokoItem
+
+Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/SessionMenus.cs`; функция `TrySelectYokoItem`.
+
+#### 5. Select
+
+Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/SessionMenus.cs`; функция `Select`.
+
+Не блокирует скрипт до появления меню. Hook расходуется менеджером при подходящем меню; результат выполнения сервером не возвращается. Для наличия меню используйте WaitingMenu, для hooks — MenuHookPresent.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.WaitMenu(0, 0)
-END SUB
+# Прямой вызов
+#
+# Регистрирует до трёх одноразовых menu hooks.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Регистрирует до трёх одноразовых menu hooks.
+
+    # Регистрирует до трёх одноразовых menu hooks.
+    UO.WaitMenu("Craft", "Tools")
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Регистрирует до трёх одноразовых menu hooks.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    UO.WaitMenu(0, 0, 0, 0)
-END SUB
+# Явный вариант
+#
+# Регистрирует до трёх одноразовых menu hooks.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы —
+    # 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu
+    # используют постоянный hook.
+
+    # Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы — 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu используют постоянный hook.
+    UO.WaitMenu("Craft", "Tools", "Tools", "Shovel")
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы — 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu используют постоянный hook.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    UO.WaitMenu(0, 0, 0, 0, 0, 0)
-END SUB
+# Полная вспомогательная функция
+#
+# Регистрирует до трёх одноразовых menu hooks.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Не блокирует скрипт до появления меню. Hook расходуется менеджером при подходящем меню;
+    # результат выполнения сервером не возвращается. Для наличия меню используйте WaitingMenu, для
+    # hooks — MenuHookPresent.
+
+    # Не блокирует скрипт до появления меню. Hook расходуется менеджером при подходящем меню; результат выполнения сервером не возвращается. Для наличия меню используйте WaitingMenu, для hooks — MenuHookPresent.
+    UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One")
+    UO.Print(UO.MenuHookPresent())
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    UO.WaitMenu('example', 'example')
-END SUB
-```
+- Не блокирует скрипт до появления меню. Hook расходуется менеджером при подходящем меню; результат выполнения сервером не возвращается. Для наличия меню используйте WaitingMenu, для hooks — MenuHookPresent.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    VAR arg1 = 'example' # prompt1
-    VAR arg2 = 'example' # choice1
-    VAR arg3 = 'example' # prompt2
-    VAR arg4 = 'example' # choice2
-    VAR arg5 = 'example' # prompt3
-    VAR arg6 = 'example' # choice3
-    UO.WaitMenu(arg1, arg2, arg3, arg4, arg5, arg6)
-END SUB
-```
+[ru](API-UO-WaitMenu) · [en](API-UO-WaitMenu-en) · [uk](API-UO-WaitMenu-uk) · [de](API-UO-WaitMenu-de) · [fr](API-UO-WaitMenu-fr) · [it](API-UO-WaitMenu-it) · [es](API-UO-WaitMenu-es) · [zh-tw](API-UO-WaitMenu-zh-tw) · [ja](API-UO-WaitMenu-ja) · [ko](API-UO-WaitMenu-ko)
 
-### Пример 6
-
-```vb
-SUB Main()
-    UO.WaitMenu('example', 'example', 'example', 'example')
-END SUB
-```
-
-### Пример 7
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'example' # prompt
-        VAR arg2 = 'example' # choice
-        UO.WaitMenu(arg1, arg2)
-    END IF
-END SUB
-```
-
-### Пример 8
-
-```vb
-SUB RunAction()
-    VAR arg1 = 'example' # prompt
-    VAR arg2 = 'example' # choice
-    UO.WaitMenu(arg1, arg2)
-END SUB
-
-SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-- `InjectionScript.Runtime.InjectionApiUO.WaitMenu`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray()); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

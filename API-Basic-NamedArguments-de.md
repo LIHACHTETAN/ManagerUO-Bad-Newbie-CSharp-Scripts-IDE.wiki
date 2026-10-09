@@ -105,6 +105,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/language
 
 ---
 
-[en](API-Basic-NamedArguments-en) · [ru](API-Basic-NamedArguments) · [uk](API-Basic-NamedArguments-uk) · [fr](API-Basic-NamedArguments-fr) · [de](API-Basic-NamedArguments-de) · [it](API-Basic-NamedArguments-it) · [es](API-Basic-NamedArguments-es) · [zh-tw](API-Basic-NamedArguments-zh-tw) · [ja](API-Basic-NamedArguments-ja) · [ko](API-Basic-NamedArguments-ko)
+[ru](API-Basic-NamedArguments) · [en](API-Basic-NamedArguments-en) · [uk](API-Basic-NamedArguments-uk) · [de](API-Basic-NamedArguments-de) · [fr](API-Basic-NamedArguments-fr) · [it](API-Basic-NamedArguments-it) · [es](API-Basic-NamedArguments-es) · [zh-tw](API-Basic-NamedArguments-zh-tw) · [ja](API-Basic-NamedArguments-ja) · [ko](API-Basic-NamedArguments-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

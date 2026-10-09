@@ -154,6 +154,6 @@ End Function
 
 ---
 
-[en](API-UO-Dist-en) · [ru](API-UO-Dist) · [uk](API-UO-Dist-uk) · [fr](API-UO-Dist-fr) · [de](API-UO-Dist-de) · [it](API-UO-Dist-it) · [es](API-UO-Dist-es) · [zh-tw](API-UO-Dist-zh-tw) · [ja](API-UO-Dist-ja) · [ko](API-UO-Dist-ko)
+[ru](API-UO-Dist) · [en](API-UO-Dist-en) · [uk](API-UO-Dist-uk) · [de](API-UO-Dist-de) · [fr](API-UO-Dist-fr) · [it](API-UO-Dist-it) · [es](API-UO-Dist-es) · [zh-tw](API-UO-Dist-zh-tw) · [ja](API-UO-Dist-ja) · [ko](API-UO-Dist-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

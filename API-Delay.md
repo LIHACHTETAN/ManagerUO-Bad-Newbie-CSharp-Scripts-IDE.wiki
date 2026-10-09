@@ -11,7 +11,22 @@ Async Function создаёт задачу скрипта. Await приоста�
 ## Точный синтаксис
 
 ```text
-Delay(milliseconds:Any) -> Object
+Async Function Work(ByVal value As Integer) As Task(Of Integer)
+    Await Delay(100)
+    Return value
+End Function
+Async Function Work() As Task
+    Await Delay(100)
+End Function
+Delay(milliseconds) -> Object (ScriptTask)
+Await task
+Dim value = Await task
+value = Await task
+Return Await task
+task.IsCompleted() -> Integer (0/1)
+task.IsFaulted() -> Integer (0/1)
+task.IsCanceled() -> Integer (0/1)
+task.Result() -> T / Unit
 ```
 
 ## Параметры
@@ -207,6 +222,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/operato
 
 ---
 
-[en](API-Delay-en) · [ru](API-Delay) · [uk](API-Delay-uk) · [fr](API-Delay-fr) · [de](API-Delay-de) · [it](API-Delay-it) · [es](API-Delay-es) · [zh-tw](API-Delay-zh-tw) · [ja](API-Delay-ja) · [ko](API-Delay-ko)
+[ru](API-Delay) · [en](API-Delay-en) · [uk](API-Delay-uk) · [de](API-Delay-de) · [fr](API-Delay-fr) · [it](API-Delay-it) · [es](API-Delay-es) · [zh-tw](API-Delay-zh-tw) · [ja](API-Delay-ja) · [ko](API-Delay-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.TargetToObject
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Немедленно отвечает на уже активный серверный прицел serial объекта.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.TargetToObject(ObjID:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,47 @@ Unit — возвращаемого значения нет. Вызывайте 
 - Локальные ClientRequest* и другие callback-прицелы этой командой не обрабатываются.
 - Сервер определяет допустимость цели. Для отсутствующего в памяти serial отправляется ID с нулевыми полями графики/координат.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Немедленно отвечает на уже активный серверный прицел serial объекта.
+
+Зарегистрированные формы:
+```text
+UO.TargetToObject(ObjID:Any) -> Unit
+```
+
+Без активного серверного курсора ничего не делает и не создаёт отложенного ответа. Для предварительной подготовки используйте WaitTargetObject/WaitTargetTile/WaitTargetXYZ.
+
+Проверенный фрагмент C#:
+```csharp
+case "targettoobject": bridge.TargetToObject(Arg(0)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. TargetToObject
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Локальные ClientRequest* и другие callback-прицелы этой командой не обрабатываются.
+
+Проверенный фрагмент C#:
+```csharp
+public void TargetToObject(int id) => Invoke(() => _world.TargetManager.TargetServerObject(unchecked((uint)id)));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `TargetToObject`.
+
+Unit — возвращаемого значения нет. Вызывайте отдельной строкой; не используйте как true/false, serial или type. Метадата Any у совместимых форм не меняет фактический результат Unit.
+
+
 ## Примеры
 
-### Пример 1. Ответить на открытый прицел
+### Ответить на открытый прицел
 
 ```vb
 # Ответить на открытый прицел
@@ -57,7 +92,7 @@ END SUB
 - Параметры задают самого персонажа.
 - В очередь будущих прицелов ничего не добавляется.
 
-### Пример 2. Сначала дождаться прицела
+### Сначала дождаться прицела
 
 ```vb
 # Сначала дождаться прицела
@@ -86,7 +121,7 @@ END SUB
 - 3000 — максимум ожидания в миллисекундах; запросившее прицел действие должно быть выполнено ранее.
 - Команда вызывается только после появления прицела; игровое действие может затем завершиться отказом сервера.
 
-### Пример 3. Проверить отсутствие отложенного ответа
+### Проверить отсутствие отложенного ответа
 
 ```vb
 # Проверить отсутствие отложенного ответа
@@ -111,3 +146,9 @@ END SUB
 
 - CancelTarget закрывает старый прицел и очищает очередь.
 - При отсутствии нового прицела вызов не создаёт ожидание. Вывод очереди остаётся 0, если другой скрипт её не изменил.
+
+---
+
+[ru](API-UO-TargetToObject) · [en](API-UO-TargetToObject-en) · [uk](API-UO-TargetToObject-uk) · [de](API-UO-TargetToObject-de) · [fr](API-UO-TargetToObject-fr) · [it](API-UO-TargetToObject-it) · [es](API-UO-TargetToObject-es) · [zh-tw](API-UO-TargetToObject-zh-tw) · [ja](API-UO-TargetToObject-ja) · [ko](API-UO-TargetToObject-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

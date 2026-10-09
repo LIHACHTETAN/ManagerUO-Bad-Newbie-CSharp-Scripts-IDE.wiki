@@ -26,6 +26,24 @@ Integer 1, если регистрация существует, иначе 0. �
 
 - Регистр имён не важен. InjectionApi регистрирует библиотеку Basic без префикса, InjectionApiUO — игровые вызовы с UO. При старом коротком вызове анализатор выдаёт SC005 и подсказывает зарегистрированную замену UO.; скрытого выполнения старого вызова нет. Значения характеристик персонажа тоже требуют UO. ApiNameExists, ApiSignatureExists и ApiParameterExists убирают пробелы по краям и проверяют точное зарегистрированное имя, не дописывая префикс. Это проверка метаданных, не состояния сервера. Оператор рефлексии VB.NET GetType(TypeName) в движке не реализован.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ApiSignatureExists
+
+Проверяет регистрацию имени с заданным числом аргументов. Регистр имён не важен. InjectionApi регистрирует библиотеку Basic без префикса, InjectionApiUO — игровые вызовы с UO. При старом коротком вызове анализатор выдаёт SC005 и подсказывает зарегистрированную замену UO.; скрытого выполнения старого вызова нет. Значения характеристик персонажа тоже требуют UO. ApiNameExists, ApiSignatureExists и ApiParameterExists убирают пробелы по краям и проверяют точное зарегистрированное имя, не дописывая префикс. Это проверка метаданных, не состояния сервера. Оператор рефлексии VB.NET GetType(TypeName) в движке не реализован.
+
+```csharp
+public int ApiSignatureExists(string name, int argumentCount)
+            => metadata.NativeSubrutineExists(NormalizeApiName(name), argumentCount) ? 1 : 0;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ApiSignatureExists`.
+
+Итог внешней команды: Integer 1, если регистрация существует, иначе 0. Допустимы сравнения с TRUE/FALSE либо 1/0. Результат не подтверждает существование игрового объекта, успех действия или разрешение сервера.
+
+
 ## Примеры
 
 ### UO.ApiSignatureExists — 1
@@ -43,6 +61,7 @@ SUB Main()
     # Первый пример проверяет игровое имя с явным UO. и возвращает 1. Точное проверяемое имя и
     # количество аргументов, когда оно требуется, видны в вызове.
 
+    # Первый пример проверяет игровое имя с явным UO. и возвращает 1. Точное проверяемое имя и количество аргументов, когда оно требуется, видны в вызове.
     RETURN UO.ApiSignatureExists('UO.GetType',1)
 END SUB
 ```
@@ -67,6 +86,7 @@ SUB Main()
     # Int() — нет; backpack является селектором. Скрипт возвращает 1 либо "1:0" согласно показанным
     # вызовам.
 
+    # Второй пример проверяет Basic либо сохранённый селектор аргумента. Int(value) существует, Int() — нет; backpack является селектором. Скрипт возвращает 1 либо "1:0" согласно показанным вызовам.
     RETURN CStr(UO.ApiSignatureExists('Int',1)) + ':' + CStr(UO.ApiSignatureExists('Int',0))
 END SUB
 ```
@@ -92,6 +112,7 @@ SUB Main()
     # передают имена/количество без изменений. Результат — 0 для проверок вызова и "0:1" для
     # проверки значений.
 
+    # Третий пример содержит полную вспомогательную функцию. Он сравнивает удалённую короткую форму или неподдерживаемую арность с доступной формой. Параметры name, first, second и count передают имена/количество без изменений. Результат — 0 для проверок вызова и "0:1" для проверки значений.
     RETURN CheckForm('UO.GetType',0)
 END SUB
 
@@ -106,6 +127,6 @@ END FUNCTION
 
 ---
 
-[ru](API-UO-ApiSignatureExists) · [en](API-UO-ApiSignatureExists-en) · [uk](API-UO-ApiSignatureExists-uk) · [fr](API-UO-ApiSignatureExists-fr) · [de](API-UO-ApiSignatureExists-de) · [it](API-UO-ApiSignatureExists-it) · [es](API-UO-ApiSignatureExists-es) · [zh-tw](API-UO-ApiSignatureExists-zh-tw) · [ja](API-UO-ApiSignatureExists-ja) · [ko](API-UO-ApiSignatureExists-ko)
+[ru](API-UO-ApiSignatureExists) · [en](API-UO-ApiSignatureExists-en) · [uk](API-UO-ApiSignatureExists-uk) · [de](API-UO-ApiSignatureExists-de) · [fr](API-UO-ApiSignatureExists-fr) · [it](API-UO-ApiSignatureExists-it) · [es](API-UO-ApiSignatureExists-es) · [zh-tw](API-UO-ApiSignatureExists-zh-tw) · [ja](API-UO-ApiSignatureExists-ja) · [ko](API-UO-ApiSignatureExists-ko)
 
-[Правила имён](API-Basic-ApiNames) · [Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

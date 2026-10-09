@@ -1,83 +1,140 @@
 # UO.Click
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Mouse & Keyboard](UO-Topic-mouse-keyboard)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Делает одинарный щелчок (не путать с применением прицела) на обьект, что обычно вызывает имя обьекта.
+Отправляет одиночный щелчок по объекту через GameActions.SingleClick.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Click(name:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `name` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `name` — Serial объекта или поддерживаемое имя self/backpack/lasttarget/сохранённого объекта; числовые строки и 0x-строки разрешаются runtime.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — возвращаемого значения нет.
 
-`name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Click разрешает ссылку через ObjectChecked. ClickOnObject сначала использует Arg для serial и вызывает Click(int). Это запрос подписи/информации объекта, а не DoubleClick и не использование предмета. Серверный ответ приходит асинхронно.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. Click
+
+Отправляет одиночный щелчок по объекту через GameActions.SingleClick. Click разрешает ссылку через ObjectChecked. ClickOnObject сначала использует Arg для serial и вызывает Click(int). Это запрос подписи/информации объекта, а не DoubleClick и не использование предмета. Серверный ответ приходит асинхронно.
+
+```csharp
+public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Click`.
+
+#### 2. Click
+
+Метод `Click` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Click`.
+
+```csharp
+public void Click(int id) => bridge.Click(id);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Click`.
+
+#### 3. Click
+
+Метод `Click` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void Click(int id) => Invoke(() => GameActions.SingleClick(_world, (uint)id));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Click`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Щёлкнуть по персонажу
 
 ```vb
+# Щёлкнуть по персонажу
+#
+# Отправляет одиночный щелчок по объекту через GameActions.SingleClick.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.Click(0)
+    # Одиночный щелчок отправляется по self.
+
+    # Одиночный щелчок отправляется по self.
+    UO.Click('self')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Одиночный щелчок отправляется по self.
+
+### Щёлкнуть по последней цели
 
 ```vb
-SUB Main()
-    UO.Click('example')
-END SUB
-```
+# Щёлкнуть по последней цели
+#
+# Отправляет одиночный щелчок по объекту через GameActions.SingleClick.
+#
+# Unit — возвращаемого значения нет.
 
-### Пример 3
-
-```vb
 SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'example' # name
-        UO.Click(arg1)
+    # Перед отправкой проверяется локальное существование цели.
+
+    # Перед отправкой проверяется локальное существование цели.
+    VAR target = UO.LastTarget()
+    IF UO.Exists(target) THEN
+        UO.Click(target)
     END IF
 END SUB
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- Перед отправкой проверяется локальное существование цели.
+
+### Щёлкнуть по рюкзаку
 
 ```vb
-SUB RunAction()
-    VAR arg1 = 'example' # name
-    UO.Click(arg1)
-END SUB
+# Щёлкнуть по рюкзаку
+#
+# Отправляет одиночный щелчок по объекту через GameActions.SingleClick.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Одиночный щелчок по рюкзаку не открывает его как двойной щелчок.
+
+    # Одиночный щелчок по рюкзаку не открывает его как двойной щелчок.
+    VAR bag = UO.Backpack()
+    IF bag <> 0 THEN
+        UO.Click(bag)
+    END IF
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.Click`
+- Одиночный щелчок по рюкзаку не открывает его как двойной щелчок.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-Click) · [en](API-UO-Click-en) · [uk](API-UO-Click-uk) · [de](API-UO-Click-de) · [fr](API-UO-Click-fr) · [it](API-UO-Click-it) · [es](API-UO-Click-es) · [zh-tw](API-UO-Click-zh-tw) · [ja](API-UO-Click-ja) · [ko](API-UO-Click-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

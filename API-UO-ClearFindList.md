@@ -1,10 +1,9 @@
 # UO.ClearFindList
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Удаляет определения одного именованного набора поиска или всех наборов AddFindList текущего runtime. Используется перед повторной настройкой фильтров, чтобы правила не накапливались.
 
@@ -14,8 +13,6 @@
 UO.ClearFindList() -> Unit
 UO.ClearFindList(list:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -58,7 +55,7 @@ Unit: возвращаемого значения нет. Не присваив�
 
 ## Примеры
 
-### Пример 1. Повторная настройка одного набора
+### Повторная настройка одного набора
 
 ```vb
 SUB BuildLoot()
@@ -80,7 +77,7 @@ END SUB
 
 - Внутри BuildLoot очищается только loot. Другие именованные наборы этого скрипта сохраняются.
 
-### Пример 2. Заменить сезонный набор, сохранить запасной
+### Заменить сезонный набор, сохранить запасной
 
 ```vb
 SUB Main()
@@ -97,7 +94,7 @@ END SUB
 
 - Регистр SEASON не важен. reserve остаётся; в season теперь только новый type/hue. После очистки сначала добавляется запись, затем разрешён поиск по имени.
 
-### Пример 3. Полный сброс перед новым режимом скрипта
+### Полный сброс перед новым режимом скрипта
 
 ```vb
 SUB Main()
@@ -117,3 +114,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - ClearFindList() действует на все определения текущего runtime, поэтому для библиотечной процедуры обычно лучше форма с собственным именем.
+
+---
+
+[ru](API-UO-ClearFindList) · [en](API-UO-ClearFindList-en) · [uk](API-UO-ClearFindList-uk) · [de](API-UO-ClearFindList-de) · [fr](API-UO-ClearFindList-fr) · [it](API-UO-ClearFindList-it) · [es](API-UO-ClearFindList-es) · [zh-tw](API-UO-ClearFindList-zh-tw) · [ja](API-UO-ClearFindList-ja) · [ko](API-UO-ClearFindList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

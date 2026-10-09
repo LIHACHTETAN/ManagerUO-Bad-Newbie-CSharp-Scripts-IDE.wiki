@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC) · [Chr](API-Chr) · [len](API-len) · [StrComp](API-StrComp)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет длину текста для настроек и подписей либо длину текстовой записи числа.
 
@@ -36,13 +32,13 @@ Integer — количество единиц UTF-16. Пустая строка 
 
 Для String читается Length. Для Integer и Decimal сначала создаётся текст с независимым от языка форматированием, затем читается Length. Исходное значение не сокращается и не изменяется.
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 Для String читается Length. Для Integer и Decimal сначала создаётся текст с независимым от языка форматированием, затем читается Length. Исходное значение не сокращается и не изменяется.
 
 Integer — количество единиц UTF-16. Пустая строка даёт 0. Emoji может занимать 2, комбинируемые знаки тоже считаются отдельно. Len числа — длина его текста, а не размер в памяти. Для Array используйте GetArrayLength.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; функция `InternalSubrutines.Len`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; функция `Len`.
 
 Не считает байты, пиксели, видимые знаки или элементы вложенных массивов. Обрезка по такому количеству может разрезать пару суррогатов; пример сокращения специально использует ASCII-имя.
 
@@ -66,6 +62,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # LongCharacterName длиннее 8 единиц. Пять первых ASCII-букв и три точки дают LongC..., ровно 8 единиц.
     Dim label = "LongCharacterName"
     If Len(label) > 8 Then
         Return Left(label, 5) & "..."
@@ -96,6 +93,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # Trim удаляет заданные пробелы. Len возвращает 0, поэтому Main возвращает missing; непустая настройка вернулась бы без изменений.
     Dim setting = Trim("   ")
     If Len(setting) = 0 Then
         Return "missing"
@@ -126,6 +124,7 @@ SUB Main()
     # Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не
     # отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
 
+    # Emoji имеет длину 2. Текст -125 содержит четыре знака, включая минус. Main возвращает 2|4; это не количество байтов.
     Dim symbol = Chr(0x1F600)
     Dim quantity = -125
     Return CStr(Len(symbol)) & "|" & CStr(Len(quantity))
@@ -136,3 +135,9 @@ END SUB
 
 - Emoji имеет длину 2. Текст -125 содержит четыре знака, включая минус. Main возвращает 2|4; это не количество байтов.
 - Выполняется локально. Примеры обрабатывают заданные данные и возвращают результат; не отправляют чат, не останавливают скрипты, не перемещают предметы и не обращаются к серверу.
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

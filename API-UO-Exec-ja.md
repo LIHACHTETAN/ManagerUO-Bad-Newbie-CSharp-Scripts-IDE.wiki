@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-ja) · [UO.Launch](API-UO-Launch-ja) · [UO.CallSub](API-UO-CallSub-ja) · [UO.FunRunning](API-UO-FunRunning-ja) · [UO.SubExists](API-UO-SubExists-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 コンソール形式の文字列で1つの命令を実行します。命令名や引数を動的に組み立てる用途です。通常は UO.UseSkill("Hiding") の直接呼び出しが明確です。任意の Basic ソースは評価しません。
 
@@ -42,13 +40,13 @@ Windows/UNC のバックスラッシュは保持します。閉じ引用符の�
 
 プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 関数 `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 対応する UO ハンドラーを優先し、なければこの runtime の引数数が一致するローカル Sub/Function を探します。ローカル呼び出しは同期です。特殊形式 exec プロシージャ名 は引数なしの独立タスクをマネージャーに要求します。この形式で未知の名前なら起動しません。名前はファイルパスではありません。
 
 Unit：戻り値なし。内部命令やローカル Function の結果も捨てます。値が必要なら直接呼び出してください。戻っただけではサーバー操作の完了を確認できません。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 関数 `Exec / CallNativeSubrutine`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; 関数 `Exec`.
 
 以下はクライアントの実装段階で、追加の Basic 命令ではありません。補助プロシージャはすべて定義されています。
 
@@ -155,3 +153,9 @@ END SUB
 **パラメーターと実行の説明:**
 
 - Main を持つ実在の Basic ファイルに置き換えます。startscript が読み込みと Main 起動を要求します。内側の引用符はコンソール形式用です。Exec は起動確認を返さないため IDE のエラーを確認してください。
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

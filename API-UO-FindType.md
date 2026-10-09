@@ -1,10 +1,9 @@
 # UO.FindType
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Константы и значения](Constants-and-Special-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Ищет среди уже загруженных клиентом предметов и персонажей. Можно искать по типу, цвету, контейнеру, расстоянию и дополнительным фильтрам. Результат — hex-строка serial выбранного объекта; пустая строка означает отсутствие совпадения. Команда сама не открывает контейнеры, не подбирает предмет и не атакует найденную цель.
 
@@ -26,8 +25,6 @@ UO.FindType(type:Any, color:Any, container:Any, distance:Any, notoriety:Any, nea
 UO.FindType(type:Any, color:Any, container:Any, distance:Any, recursive:Any) -> String
 UO.FindType(type:Any, color:Any, container:Any, range:Any) -> String
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -60,9 +57,396 @@ String: например, "0x40001234". Если ничего не найден�
 - Форма из шести аргументов сначала ищет подходящего персонажа; при отсутствии фильтра notoriety и подходящего персонажа возможен поиск предметов. Формы 7–14 объединяют разрешённых кандидатов и применяют дополнительные фильтры.
 - Изменение количества аргументов с пяти на шесть особенно важно: recursive заменяется на notoriety, а nearest становится шестым аргументом. Значение 1 на позиции 5 тогда означает innocent, а не рекурсивный обход.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. FindType
+
+Ищет среди уже загруженных клиентом предметов и персонажей. Можно искать по типу, цвету, контейнеру, расстоянию и дополнительным фильтрам. Результат — hex-строка serial выбранного объекта; пустая строка означает отсутствие совпадения. Команда сама не открывает контейнеры, не подбирает предмет и не атакует найденную цель. Существуют формы с 1–14 аргументами, но это не одна длинная сигнатура с произвольно пропускаемыми параметрами. Выберите точную строку синтаксиса; аргументы передаются позиционно. Формы 1–5 используют обычный поиск и обновляют FindItem / FindCount / список результатов. Для форм 6–14 используйте непосредственно возвращённую строку: фильтрация персонажей выполняется отдельным путём и не обещает обновления этих общих значений. У коротких форм по умолчанию поиск идёт в мире, любой цвет, расстояние FindDistance, без рекурсии. Строка "my" — специальная сокращённая форма для рюкзака с подконтейнерами. Форма из шести аргументов сначала ищет подходящего персонажа; при отсутствии фильтра notoriety и подходящего персонажа возможен поиск предметов. Формы 7–14 объединяют разрешённых кандидатов и применяют дополнительные фильтры. Изменение количества аргументов с пяти на шесть особенно важно: recursive заменяется на notoriety, а nearest становится шестым аргументом. Значение 1 на позиции 5 тогда означает innocent, а не рекурсивный обход.
+
+```csharp
+public string FindType(InjectionValue type)
+            => FindType(ResolveType(type));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 2. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string FindType(int type)
+            => FindType(type, -1, -1);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 3. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string FindType(InjectionValue type, InjectionValue color)
+        {
+            if (color.Kind == InjectionValueKind.String
+                && (color.String.Equals("ground", StringComparison.OrdinalIgnoreCase)
+                    || color.String.Equals("backpack", StringComparison.OrdinalIgnoreCase)
+                    || color.String.Equals("my", StringComparison.OrdinalIgnoreCase)))
+            {
+                return FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase));
+            }
+
+            return FindType(ResolveType(type), NumberConversions.ToInt(color), -1, -1, false);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 4. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `FindType`.
+
+```csharp
+return FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase));
+            }
+
+            return FindType(ResolveType(type), NumberConversions.ToInt(color), -1, -1, false);
+        }
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container)
+            => FindType(type, color, container, new InjectionValue(-1));
+
+        public string FindType(int type, int color, int containerId)
+            => FindType(type, color, containerId, -1, false);
+
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range)
+        {
+            if (container.Kind == InjectionValueKind.String && container.String.Equals("my", StringComparison.OrdinalIgnoreCase))
+                return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true);
+            else
+                return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), false);
+        }
+
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range, InjectionValue recursive)
+            => FindType(
+                ResolveType(type),
+                NumberConversions.ToInt(color),
+                ConvertContainer(container),
+                NumberConversions.ToInt(range),
+                NumberConversions.ToInt(recursive) != 0);
+
+        public string FindType(int type, int color, int containerId, int range, bool recursive)
+        {
+            var result = bridge.FindType(type, color, containerId, range, recursive);
+            if (result == 0)
+                return string.Empty;
+
+            return NumberConversions.ToHex(result);
+        }
+
+        private void RegisterCompactSearchApi(Metadata targetMetadata)
+        {
+            RegisterClassMaskApi(targetMetadata);
+            // FindNotoriety(type, notoriety [, distance [, nearest [, maxZ [, color [, container]]]]])
+            for (int arity = 2; arity <= 7; arity++)
+            {
+                int capturedArity = arity;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 5. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+return FindType(ResolveType(type), NumberConversions.ToInt(color), -1, -1, false);
+        }
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container)
+            => FindType(type, color, container, new InjectionValue(-1));
+
+        public string FindType(int type, int color, int containerId)
+            => FindType(type, color, containerId, -1, false);
+
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range)
+        {
+            if (container.Kind == InjectionValueKind.String && container.String.Equals("my", StringComparison.OrdinalIgnoreCase))
+                return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 6. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string FindType(InjectionValue type, InjectionValue color, InjectionValue container)
+            => FindType(type, color, container, new InjectionValue(-1));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 7. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string FindType(int type, int color, int containerId)
+            => FindType(type, color, containerId, -1, false);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 8. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range)
+        {
+            if (container.Kind == InjectionValueKind.String && container.String.Equals("my", StringComparison.OrdinalIgnoreCase))
+                return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true);
+            else
+                return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), false);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 9. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `FindType`.
+
+```csharp
+return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true);
+            else
+                return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), false);
+        }
+
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range, InjectionValue recursive)
+            => FindType(
+                ResolveType(type),
+                NumberConversions.ToInt(color),
+                ConvertContainer(container),
+                NumberConversions.ToInt(range),
+                NumberConversions.ToInt(recursive) != 0);
+
+        public string FindType(int type, int color, int containerId, int range, bool recursive)
+        {
+            var result = bridge.FindType(type, color, containerId, range, recursive);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 10. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `FindType`.
+
+```csharp
+return FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), false);
+        }
+
+        public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range, InjectionValue recursive)
+            => FindType(
+                ResolveType(type),
+                NumberConversions.ToInt(color),
+                ConvertContainer(container),
+                NumberConversions.ToInt(range),
+                NumberConversions.ToInt(recursive) != 0);
+
+        public string FindType(int type, int color, int containerId, int range, bool recursive)
+        {
+            var result = bridge.FindType(type, color, containerId, range, recursive);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 11. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string FindType(InjectionValue type, InjectionValue color, InjectionValue container, InjectionValue range, InjectionValue recursive)
+            => FindType(
+                ResolveType(type),
+                NumberConversions.ToInt(color),
+                ConvertContainer(container),
+                NumberConversions.ToInt(range),
+                NumberConversions.ToInt(recursive) != 0);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 12. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `FindType`.
+
+```csharp
+public string FindType(int type, int color, int containerId, int range, bool recursive)
+        {
+            var result = bridge.FindType(type, color, containerId, range, recursive);
+            if (result == 0)
+                return string.Empty;
+
+            return NumberConversions.ToHex(result);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `FindType`.
+
+#### 13. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 14. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            // Public Basic contract: argument 5 is notoriety and argument 6 is nearest.
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 15. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            // Public Basic contract: argument 5 is notoriety and argument 6 is nearest.
+            // Legacy recursive semantics stay available internally through IApiBridge.FindType
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 16. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", (Func<InjectionValue, InjectionValue, InjectionValue, InjectionValue, string>)FindType));
+            // Public Basic contract: argument 5 is notoriety and argument 6 is nearest.
+            // Legacy recursive semantics stay available internally through IApiBridge.FindType
+            // for Stealth compatibility calls (FindTypeEx/CountEx/etc.).
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 17. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+            // notoriety/nearest search remains available in the six-argument overload.
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", 5, values =>
+                new InjectionValue(FindType(values[0], values[1], values[2], values[3], values[4])),
+                new[] { "type", "color", "container", "distance", "recursive" },
+                CompactRoute("FindType", new[] { "type", "color", "container", "distance", "recursive" }, 5,
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 18. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+                InjectionValueKind.String));
+            metadata.Add(new NativeSubrutineDefinition("UO.FindType", 6, values =>
+                CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5]),
+                new[] { "type", "color", "container", "distance", "notoriety", "nearest" },
+                CompactRoute("CompactFindType", new[] { "type", "color", "container", "distance", "notoriety", "nearest" }, 6,
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 19. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+                string[] names = { "type", "color", "container", "distance", "notoriety", "nearest", "maxZ", "mobileOnly", "itemOnly", "includeIgnored", "includeSelf", "aliveOnly", "visibleOnly", "nameMask" };
+                metadata.Add(new NativeSubrutineDefinition("UO.FindType", capturedArity,
+                    values => CompactFindTypeExtended(values), names.Take(capturedArity).ToArray(),
+                    CompactRoute("CompactFindTypeExtended", names, capturedArity,
+                        "BRIDGE CONTRACT -> IApiBridge.GetMobiles",
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 20. FindType
+
+Метод `FindType` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. Читается или изменяется состояние `IgnoreTypeLists`, `SelectedIgnoreList`.
+
+```csharp
+public int FindType(int type, int color, int containerId, int range, bool recursive)
+        {
+            return Invoke(() =>
+            {
+                ResetFindResults();
+                IgnoreTypeFilter ignoredTypes = State.IgnoreTypeLists.FilterFor(State.SelectedIgnoreList);
+                int effectiveRange = ResolveFindRange(range);
+
+                foreach (Item item in _world.Items.Values)
+                {
+                    if (!MatchesFindIdentity(item, type, color, ignoredTypes)
+                        || !MatchesFindContainer(item, containerId, effectiveRange, recursive))
+                    {
+                        continue;
+                    }
+
+                    RegisterFound(item);
+                }
+
+                // Mobiles (players, NPCs and monsters) live in World.Mobiles rather
+                // than World.Items. Basic treats a mobile as a ground/world object,
+                // so include it whenever FindType searches the ground.
+                if (IsGroundFindContainer(containerId))
+                {
+                    foreach (Mobile mobile in _world.Mobiles.Values)
+                    {
+                        if (!MatchesFindMobile(mobile, type, color, effectiveRange, ignoredTypes))
+                        {
+                            continue;
+                        }
+
+                        RegisterFound(mobile);
+                    }
+                }
+
+                return _findItem;
+            });
+        }
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `FindType`.
+
+Итог внешней команды: String: например, "0x40001234". Если ничего не найдено — "". Проверяйте результат сравнением с пустой строкой. Не путайте его с количеством найденных объектов или числом шагов до них.
+
+
 ## Примеры
 
-### Пример 1. Найти золото в верхнем уровне рюкзака и обработать отсутствие результата
+### Найти золото в верхнем уровне рюкзака и обработать отсутствие результата
 
 ```vb
 # Найти золото в верхнем уровне рюкзака и обработать отсутствие результата
@@ -82,6 +466,7 @@ SUB Main()
     # gold получает строку serial. Проверка gold="" отделяет отсутствие предмета от найденного
     # объекта. Info(gold) выводит информацию; золото не перемещается.
 
+    # 1: type=0x0EED — ищем золото.
     VAR gold = UO.FindType(0x0EED, -1, 'backpack')
     IF gold = '' THEN
         UO.Print('Gold was not found in the loaded backpack')
@@ -99,7 +484,7 @@ END SUB
 - 3: container="backpack" — только прямое содержимое своего рюкзака.
 - gold получает строку serial. Проверка gold="" отделяет отсутствие предмета от найденного объекта. Info(gold) выводит информацию; золото не перемещается.
 
-### Пример 2. Рекурсивно искать предмет в загруженных сумках рюкзака
+### Рекурсивно искать предмет в загруженных сумках рюкзака
 
 ```vb
 # Рекурсивно искать предмет в загруженных сумках рюкзака
@@ -121,6 +506,7 @@ SUB Main()
     # сумки, которое сервер ещё не прислал, так не загружается.
     # AddObject сохраняет найденный serial под именем found_gold только после проверки результата.
 
+    # 1: wantedType содержит graphic 0x0EED.
     VAR wantedType = 0x0EED
     VAR recursive = 1
     VAR found = UO.FindType(wantedType, -1, 'backpack', -1, recursive)
@@ -142,7 +528,7 @@ END SUB
 - 5: recursive=1 включает обход подконтейнеров; это пятиаргументная форма. Содержимое закрытой сумки, которое сервер ещё не прислал, так не загружается.
 - AddObject сохраняет найденный serial под именем found_gold только после проверки результата.
 
-### Пример 3. Найти ближайшего персонажа с одной из двух репутаций
+### Найти ближайшего персонажа с одной из двух репутаций
 
 ```vb
 # Найти ближайшего персонажа с одной из двух репутаций
@@ -164,6 +550,7 @@ SUB Main()
     # 6: nearest=1 просит выбрать ближайшего. Фильтр репутации исключает предметы. Пример только
     # показывает информацию и не атакует цель.
 
+    # 1: body=-1 разрешает любой body.
     VAR body = -1
     VAR radius = 10
     VAR reputation = '3|6'
@@ -187,7 +574,7 @@ END SUB
 - 5: reputation="3|6" — attackable или murderer. Это notoriety, не recursive.
 - 6: nearest=1 просит выбрать ближайшего. Фильтр репутации исключает предметы. Пример только показывает информацию и не атакует цель.
 
-### Пример 4. Все четырнадцать параметров: живой видимый моб с подходящим именем
+### Все четырнадцать параметров: живой видимый моб с подходящим именем
 
 ```vb
 # Все четырнадцать параметров: живой видимый моб с подходящим именем
@@ -212,6 +599,7 @@ SUB Main()
     # 14 names="orc|troll" требует подстроку orc либо troll в уже известном клиенту имени. Все
     # фильтры должны выполняться одновременно.
 
+    # 1 body=-1 и 2 hue=-1 не ограничивают тип и цвет.
     VAR body = -1
     VAR hue = -1
     VAR scope = 'ground'
@@ -247,7 +635,7 @@ END SUB
 - 12 aliveOnly=1 и 13 visibleOnly=1 оставляют живых видимых кандидатов.
 - 14 names="orc|troll" требует подстроку orc либо troll в уже известном клиенту имени. Все фильтры должны выполняться одновременно.
 
-### Пример 5. Сокращённая форма поиска в рюкзаке
+### Сокращённая форма поиска в рюкзаке
 
 ```vb
 # Сокращённая форма поиска в рюкзаке
@@ -267,6 +655,7 @@ SUB Main()
     # Для верхнего уровня вместо "my" передайте "backpack"; для мира — "ground". Число на второй
     # позиции, напротив, будет фильтром цвета.
 
+    # 1 wantedType=0x0EED — золото.
     VAR wantedType = 0x0EED
     VAR found = UO.FindType(wantedType, 'my')
     IF found <> '' THEN
@@ -282,3 +671,9 @@ END SUB
 - 1 wantedType=0x0EED — золото.
 - 2 "my" — специальная строка двухаргументной формы: выбирает рюкзак, включает рекурсию и любой цвет. Здесь второй аргумент не является hue.
 - Для верхнего уровня вместо "my" передайте "backpack"; для мира — "ground". Число на второй позиции, напротив, будет фильтром цвета.
+
+---
+
+[ru](API-UO-FindType) · [en](API-UO-FindType-en) · [uk](API-UO-FindType-uk) · [de](API-UO-FindType-de) · [fr](API-UO-FindType-fr) · [it](API-UO-FindType-it) · [es](API-UO-FindType-es) · [zh-tw](API-UO-FindType-zh-tw) · [ja](API-UO-FindType-ja) · [ko](API-UO-FindType-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

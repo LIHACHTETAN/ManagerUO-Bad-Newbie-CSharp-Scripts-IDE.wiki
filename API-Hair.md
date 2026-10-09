@@ -1,18 +1,17 @@
 # Hair
 
-[Constants & Special Values](Constants-and-Special-Values#character-layers) · [UO.ObjAtLayer](API-UO-ObjAtLayer) · [UO.ObjAtLayerEx](API-UO-ObjAtLayerEx)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 `Hair` — строковое обозначение слоя 11 (0x0B): волосы. Это специальное значение BASIC, а не команда UO.
 
 ## Точный синтаксис
 
 ```text
-Hair -> String (чтение без скобок)
+Hair -> String (runtime value; read without parentheses)
 ```
-
-Значение читается без круглых скобок. Способы передачи в команды и отличие от числового ID описаны ниже.
 
 ## Параметры
 
@@ -71,7 +70,7 @@ String "Hair" при чтении без скобок. Соответствую�
 
 ## Примеры
 
-### Пример 1. Прочитать свой слой по имени
+### Прочитать свой слой по имени
 
 ```vb
 SUB Main()
@@ -92,7 +91,7 @@ END SUB
 - Hair передаётся без скобок в параметр layer команды ObjAtLayer. Слой читается у self.
 - item проверяется на 0. При наличии предмета выводится ID и отдельно graphic.
 
-### Пример 2. Прочитать слой выбранного персонажа по номеру
+### Прочитать слой выбранного персонажа по номеру
 
 ```vb
 SUB Main()
@@ -117,7 +116,7 @@ END SUB
 - LayerType=11; PlayerID=lasttarget. ObjAtLayerEx всегда возвращает Integer serial/0.
 - Команда не создаёт новый target. Если выбран предмет вместо mobile, слой не находится.
 
-### Пример 3. Полная функция чтения слоя с проверкой
+### Полная функция чтения слоя с проверкой
 
 ```vb
 SUB Main()
@@ -144,4 +143,8 @@ END FUNCTION
 - ReadLayer объявлена целиком. layerNumber — номер 1..29; character — serial; результат — Integer serial/0.
 - В Main передано 11 и self. Нулевой слой helper отсекает до вызова API.
 
-Проверка примеров: скрипты загружены и выполнены в тестовом окружении движка с известными объектами и без выбранной цели/слоя. Отдельно проверены границы расстояния и высоты. Это не тест торговли на игровом сервере.
+---
+
+[ru](API-Hair)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

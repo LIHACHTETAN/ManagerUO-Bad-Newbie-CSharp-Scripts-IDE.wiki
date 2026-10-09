@@ -83,6 +83,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Запускайте Sub Main. Число 0, где оно передано, обозначает индекс; пустые скобки означают отсутствие аргументов. Текст Print — только сообщение примера.
     Dim index=0
     Dim name=UO.GetScriptName(index)
     UO.Print(name)
@@ -117,6 +118,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Это отдельный пример совместного использования команд. Индексация массива начинается с нуля; перед обращением проверяйте длину. Wait(250), где он используется, ждёт 250 миллисекунд.
     Dim indices=UO.GetScriptsList()
     For Each index In indices
         Dim name=UO.GetScriptName(index)
@@ -153,6 +155,7 @@ SUB Main()
     # отрицательного или отсутствующего индекса возвращается описанный пустой/неизвестный результат.
     # Не передавайте serial предмета, имя процедуры или ID запуска из IDE.
 
+    # Под Main приведена функция целиком. Её параметры и результат объясняются отдельно от API-команды, которую она вызывает.
     UO.Print(DescribeScript(0))
 END SUB
 
@@ -173,6 +176,6 @@ End Function
 
 ---
 
-[en](API-UO-GetScriptName-en) · [ru](API-UO-GetScriptName) · [uk](API-UO-GetScriptName-uk) · [fr](API-UO-GetScriptName-fr) · [de](API-UO-GetScriptName-de) · [it](API-UO-GetScriptName-it) · [es](API-UO-GetScriptName-es) · [zh-tw](API-UO-GetScriptName-zh-tw) · [ja](API-UO-GetScriptName-ja) · [ko](API-UO-GetScriptName-ko)
+[ru](API-UO-GetScriptName) · [en](API-UO-GetScriptName-en) · [uk](API-UO-GetScriptName-uk) · [de](API-UO-GetScriptName-de) · [fr](API-UO-GetScriptName-fr) · [it](API-UO-GetScriptName-it) · [es](API-UO-GetScriptName-es) · [zh-tw](API-UO-GetScriptName-zh-tw) · [ja](API-UO-GetScriptName-ja) · [ko](API-UO-GetScriptName-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

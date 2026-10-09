@@ -1,90 +1,126 @@
 # UO.MoveBoat
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Boats](UO-Topic-boats)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Управляет лодкой, которой правит персонаж, через пакетное HS-управление (тот же механизм, что и управление мышью в официальном клиенте; пакет 0xBF, субкоманда 0x33).
+Запрашивает направление и скорость движения лодки.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.MoveBoat(Direction:Any, Speed:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Direction` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `Speed` | Boat speed enum: 0=stop, 1=slow, 2=fast; values above 2 are clamped to 2. |
+- `Direction` — Integer, младшие 3 бита задают направление 0..7: N,NE,E,SE,S,SW,W,NW.
+- `Speed` — Integer, ограничивается до 0..255 и приводится к byte; 0 — запрос остановки. Код протокола, не скорость в клетках/секунду.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`Direction` — 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW; string aliases only where Behavior lists them.
-- `Speed` — Boat speed enum: 0=stop, 1=slow, 2=fast; values above 2 are clamped to 2.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Bridge.MoveBoat вызывает BoatMovingManager.MoveRequest((Direction)(direction&7), clamp(speed,0,255)). Текущая лодка и право управления определяются клиентом/сервером.
+- Не перемещает персонажа по Pathfinder, не ждёт шага и не возвращает координаты лодки. Сервер может отклонить запрос.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает направление и скорость движения лодки.
+
+Bridge.MoveBoat вызывает BoatMovingManager.MoveRequest((Direction)(direction&7), clamp(speed,0,255)). Текущая лодка и право управления определяются клиентом/сервером.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. MoveBoat
+
+Bridge.MoveBoat вызывает BoatMovingManager.MoveRequest((Direction)(direction&7), clamp(speed,0,255)). Текущая лодка и право управления определяются клиентом/сервером.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `MoveBoat`.
+
+Не перемещает персонажа по Pathfinder, не ждёт шага и не возвращает координаты лодки. Сервер может отклонить запрос.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
+# Прямой вызов
+#
+# Запрашивает направление и скорость движения лодки.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Запрашивает направление и скорость движения лодки.
+
+    # Запрашивает направление и скорость движения лодки.
+    UO.MoveBoat(0, 1)
+End Sub
+```
+
+**Разбор параметров и выполнения:**
+
+- Запрашивает направление и скорость движения лодки.
+
+### Явный вариант
+
+```vb
+# Явный вариант
+#
+# Запрашивает направление и скорость движения лодки.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Bridge.MoveBoat вызывает BoatMovingManager.MoveRequest((Direction)(direction&7),
+    # clamp(speed,0,255)). Текущая лодка и право управления определяются клиентом/сервером.
+
+    # Bridge.MoveBoat вызывает BoatMovingManager.MoveRequest((Direction)(direction&7), clamp(speed,0,255)). Текущая лодка и право управления определяются клиентом/сервером.
+    UO.MoveBoat(2, 1)
+    UO.Wait(500)
+    UO.StopBoat()
+End Sub
+```
+
+**Разбор параметров и выполнения:**
+
+- Bridge.MoveBoat вызывает BoatMovingManager.MoveRequest((Direction)(direction&7), clamp(speed,0,255)). Текущая лодка и право управления определяются клиентом/сервером.
+
+### Полная вспомогательная функция
+
+```vb
+# Полная вспомогательная функция
+#
+# Запрашивает направление и скорость движения лодки.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # Не перемещает персонажа по Pathfinder, не ждёт шага и не возвращает координаты лодки. Сервер
+    # может отклонить запрос.
+
+    # Не перемещает персонажа по Pathfinder, не ждёт шага и не возвращает координаты лодки. Сервер может отклонить запрос.
     UO.MoveBoat(0, 0)
-END SUB
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    UO.MoveBoat(1, 2)
-END SUB
-```
+- Не перемещает персонажа по Pathfinder, не ждёт шага и не возвращает координаты лодки. Сервер может отклонить запрос.
 
-### Пример 3
+---
 
-```vb
-SUB Main()
-    VAR arg1 = 1 # Direction
-    VAR arg2 = 2 # Speed
-    UO.MoveBoat(arg1, arg2)
-END SUB
-```
+[ru](API-UO-MoveBoat) · [en](API-UO-MoveBoat-en) · [uk](API-UO-MoveBoat-uk) · [de](API-UO-MoveBoat-de) · [fr](API-UO-MoveBoat-fr) · [it](API-UO-MoveBoat-it) · [es](API-UO-MoveBoat-es) · [zh-tw](API-UO-MoveBoat-zh-tw) · [ja](API-UO-MoveBoat-ja) · [ko](API-UO-MoveBoat-ko)
 
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Direction
-    VAR arg2 = 2 # Speed
-    UO.MoveBoat(arg1, arg2)
-END SUB
-
-SUB Main()
-    ReadResult()
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-bridge.MoveBoat(Arg(0), Arg(1)); return InjectionValue.Unit;
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

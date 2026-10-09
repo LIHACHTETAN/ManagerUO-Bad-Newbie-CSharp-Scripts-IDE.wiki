@@ -221,6 +221,6 @@ END FUNCTION
 
 ---
 
-[en](API-UO-FindTypesArrayEx-en) · [ru](API-UO-FindTypesArrayEx) · [uk](API-UO-FindTypesArrayEx-uk) · [fr](API-UO-FindTypesArrayEx-fr) · [de](API-UO-FindTypesArrayEx-de) · [it](API-UO-FindTypesArrayEx-it) · [es](API-UO-FindTypesArrayEx-es) · [zh-tw](API-UO-FindTypesArrayEx-zh-tw) · [ja](API-UO-FindTypesArrayEx-ja) · [ko](API-UO-FindTypesArrayEx-ko)
+[ru](API-UO-FindTypesArrayEx) · [en](API-UO-FindTypesArrayEx-en) · [uk](API-UO-FindTypesArrayEx-uk) · [de](API-UO-FindTypesArrayEx-de) · [fr](API-UO-FindTypesArrayEx-fr) · [it](API-UO-FindTypesArrayEx-it) · [es](API-UO-FindTypesArrayEx-es) · [zh-tw](API-UO-FindTypesArrayEx-zh-tw) · [ja](API-UO-FindTypesArrayEx-ja) · [ko](API-UO-FindTypesArrayEx-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.GetSkillLockState
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает локальный режим изменения навыка.
 
@@ -13,8 +12,6 @@
 ```text
 UO.GetSkillLockState(SkillName:Any) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -71,7 +68,7 @@ Integer: 0 — повышение, 1 — понижение, 2 — блокир�
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести
+### Прочитать и вывести
 
 ```vb
 # Прочитать и вывести
@@ -85,6 +82,7 @@ SUB Main()
     # В примере явно заданы selector и, при записи, mode. Первая строка выбирает навык по имени или
     # характеристику по номеру. Print только выводит результат.
 
+    # В примере явно заданы selector и, при записи, mode. Первая строка выбирает навык по имени или характеристику по номеру. Print только выводит результат.
     VAR selector = 'Mining'
     VAR mode = UO.GetSkillLockState(selector)
     UO.Print(CStr(mode))
@@ -95,7 +93,7 @@ END SUB
 
 - В примере явно заданы selector и, при записи, mode. Первая строка выбирает навык по имени или характеристику по номеру. Print только выводит результат.
 
-### Пример 2. Применить в условии или сравнении
+### Применить в условии или сравнении
 
 ```vb
 # Применить в условии или сравнении
@@ -109,6 +107,7 @@ SUB Main()
     # Порог 95.1 и режимы 0/1/2 заданы для примера. −1 проверяется до изменения режима. После записи
     # читается только локальная копия; это не ожидание ответа сервера.
 
+    # Порог 95.1 и режимы 0/1/2 заданы для примера. −1 проверяется до изменения режима. После записи читается только локальная копия; это не ожидание ответа сервера.
     VAR mode = UO.GetSkillLockState('Mining')
     IF mode = 2 THEN
         UO.Print("Locked")
@@ -126,7 +125,7 @@ END SUB
 
 - Порог 95.1 и режимы 0/1/2 заданы для примера. −1 проверяется до изменения режима. После записи читается только локальная копия; это не ожидание ответа сервера.
 
-### Пример 3. Полная вспомогательная функция
+### Полная вспомогательная функция
 
 ```vb
 # Полная вспомогательная функция
@@ -141,6 +140,7 @@ SUB Main()
     # режим записи. ReadValue/ReadMode возвращают исходное число; ApplyMode проверяет аргументы,
     # выполняет действие и не возвращает значение. WAIT(1000) в примере чтения разделяет два снимка.
 
+    # Весь код помощника приведён ниже Main. selector выбирает навык/характеристику, mode задаёт режим записи. ReadValue/ReadMode возвращают исходное число; ApplyMode проверяет аргументы, выполняет действие и не возвращает значение. WAIT(1000) в примере чтения разделяет два снимка.
     VAR before = ReadMode('Mining')
     WAIT(1000)
     VAR after = ReadMode('Mining')
@@ -159,3 +159,9 @@ END SUB
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-GetSkillLockState) · [en](API-UO-GetSkillLockState-en) · [uk](API-UO-GetSkillLockState-uk) · [de](API-UO-GetSkillLockState-de) · [fr](API-UO-GetSkillLockState-fr) · [it](API-UO-GetSkillLockState-it) · [es](API-UO-GetSkillLockState-es) · [zh-tw](API-UO-GetSkillLockState-zh-tw) · [ja](API-UO-GetSkillLockState-ja) · [ko](API-UO-GetSkillLockState-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

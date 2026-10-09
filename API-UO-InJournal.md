@@ -1,27 +1,24 @@
 # UO.InJournal
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Ищет сообщение в локальном журнале и сохраняет найденную запись с её полями.
 
 ## Точный синтаксис
 
 ```text
-UO.InJournal(pattern:String) -> Integer
 UO.InJournal(Str:Any) -> Any
-UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any) -> Integer
 UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any, caseSensitive:Any) -> Integer
+UO.InJournal(pattern:String) -> Integer
+UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -46,9 +43,122 @@ Integer — 0, если совпадения нет; иначе текущий �
 - Форма из двух аргументов задаёт лимит/регистр, а не serial. Для serial обязательно передать также color. Одноаргументный SetJournalLine может ограничить область поиска.
 - https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  .
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. InJournal
+
+Ищет сообщение в локальном журнале и сохраняет найденную запись с её полями.
+
+Зарегистрированные формы:
+```text
+UO.InJournal(pattern:String) -> Integer
+UO.InJournal(Str:Any) -> Any
+UO.InJournal(pattern:String, maxLinesOrIgnoreCase:Integer) -> Integer
+UO.InJournal(pattern:Any, serial:Any, color:Any) -> Integer
+UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any) -> Integer
+UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any) -> Integer
+UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any) -> Integer
+UO.InJournal(pattern:Any, serial:Any, color:Any, startTime:Any, endTime:Any, newestOnly:Any, caseSensitive:Any) -> Integer
+```
+
+Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+
+Проверенный фрагмент C#:
+```csharp
+public int InJournal(string pattern)
+            => InJournalCore(pattern, -1, ignoreCase: false);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InJournal`.
+
+#### 2. InJournal
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Поиск не ожидает нового текста. Пустой шаблон в текущем InJournal подходит любой строке, но не задаёт ID альтернативы; для проверки наличия строк используйте HighJournal/LowJournal.
+
+Проверенный фрагмент C#:
+```csharp
+public int InJournal(string pattern, int maxLinesOrIgnoreCase)
+            => InJournalCore(pattern,
+                maxLinesOrIgnoreCase == -1 ? -1 : Math.Max(0, maxLinesOrIgnoreCase),
+                ignoreCase: maxLinesOrIgnoreCase == -1);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `InJournal`.
+
+#### 3. ExecuteClientApiCompatibility
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Форма из двух аргументов задаёт лимит/регистр, а не serial. Для serial обязательно передать также color. Одноаргументный SetJournalLine может ограничить область поиска.
+
+Проверенный фрагмент C#:
+```csharp
+case "injournal": return new InjectionValue(InJournal(Text(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 4. Register
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Первичные справочники: https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  .
+
+Проверенный фрагмент C#:
+```csharp
+
+            metadata.Add(new NativeSubrutineDefinition("UO.InJournal", (Func<string, int>)InJournal));
+            metadata.Add(new NativeSubrutineDefinition("UO.InJournal", (Func<string, int, int>)InJournal));
+            // Compact journal search keeps the historical 1/2-argument meanings intact and
+            // extends arities 3..7 with real serial/color/time/newest/case filters.
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 5. Register
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Первичные справочники: https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  .
+
+Проверенный фрагмент C#:
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("UO.InJournal", (Func<string, int>)InJournal));
+            metadata.Add(new NativeSubrutineDefinition("UO.InJournal", (Func<string, int, int>)InJournal));
+            // Compact journal search keeps the historical 1/2-argument meanings intact and
+            // extends arities 3..7 with real serial/color/time/newest/case filters.
+            for (int arity = 3; arity <= 7; arity++)
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+#### 6. Register
+
+Входные значения и вызовы берутся из предыдущего этапа. Конкретный метод читает/меняет только показанные ниже данные.
+
+Первичные справочники: https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  .
+
+Проверенный фрагмент C#:
+```csharp
+                string[] names = { "pattern", "serial", "color", "startTime", "endTime", "newestOnly", "caseSensitive" };
+                metadata.Add(new NativeSubrutineDefinition("UO.InJournal", capturedArity,
+                    values => new InjectionValue(CompactInJournal(values)),
+                    names.Take(capturedArity).ToArray(),
+                    CompactRoute("CompactInJournal", names, capturedArity,
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Register`.
+
+Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1 — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
+
+
 ## Примеры
 
-### Пример 1. Проверить сообщение с учётом регистра
+### Проверить сообщение с учётом регистра
 
 ```vb
 # Проверить сообщение с учётом регистра
@@ -57,8 +167,8 @@ Integer — 0, если совпадения нет; иначе текущий �
 #
 # Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
 # — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). Внешний
-# В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
+# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
+# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
 
 SUB Main()
     # pattern=You see — подстрока, регистр важен. found=0 означает отсутствие.
@@ -77,7 +187,7 @@ END SUB
 - pattern=You see — подстрока, регистр важен. found=0 означает отсутствие.
 - Текст копируется из найденной записи; приход нового сообщения не заменяет его.
 
-### Пример 2. Несколько исходов без учёта регистра
+### Несколько исходов без учёта регистра
 
 ```vb
 # Несколько исходов без учёта регистра
@@ -86,8 +196,8 @@ END SUB
 #
 # Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
 # — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). Внешний
-# В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
+# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
+# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
 
 SUB Main()
     # Второй аргумент -1 снимает лимит строк и отключает учёт регистра.
@@ -106,7 +216,7 @@ END SUB
 - Второй аргумент -1 снимает лимит строк и отключает учёт регистра.
 - outcome=0 для success, 1 для failed; это номер альтернативы, не ID говорящего.
 
-### Пример 3. Проверить только двадцать последних строк
+### Проверить только двадцать последних строк
 
 ```vb
 # Проверить только двадцать последних строк
@@ -115,8 +225,8 @@ END SUB
 #
 # Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
 # — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). Внешний
-# В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
+# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
+# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
 
 SUB Main()
     # 20 — максимум проверяемых строк, регистр важен. matches — количество подходящих строк в
@@ -135,7 +245,7 @@ END SUB
 - 20 — максимум проверяемых строк, регистр важен. matches — количество подходящих строк в проверенной области.
 - found содержит позицию плюс 1, а не matches. Запись диагностического текста тоже может пополнить журнал.
 
-### Пример 4. Все расширенные параметры
+### Все расширенные параметры
 
 ```vb
 # Все расширенные параметры
@@ -144,8 +254,8 @@ END SUB
 #
 # Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
 # — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). Внешний
-# В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
+# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
+# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
 
 SUB Main()
     # serial=0x00001234 — пример автора, color=0x0044 — hue. Замените реальными значениями.
@@ -167,7 +277,7 @@ END SUB
 - serial=0x00001234 — пример автора, color=0x0044 — hue. Замените реальными значениями. started/endTime — миллисекундные метки.
 - TRUE останавливает поиск на первой строке; FALSE не учитывает регистр. Ожидание 350 мс отдельно, InJournal сам не ждёт.
 
-### Пример 5. Фильтр только по времени
+### Фильтр только по времени
 
 ```vb
 # Фильтр только по времени
@@ -176,8 +286,8 @@ END SUB
 #
 # Integer — 0, если совпадения нет; иначе текущий индекс самой новой подходящей строки плюс 1 (1
 # — самая новая запись, 2 — предыдущая). Это не количество совпадений и не serial. Проверяйте
-# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). Внешний
-# В этом BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
+# result > 0. Для текста используйте GetFoundedText(), для количества — LineCount(). В этом
+# BASIC API используется индекс плюс 1; ноль означает отсутствие совпадения.
 
 SUB Main()
     # serial=-1 и color=-1 отключают оба фильтра. Две метки ограничивают время.
@@ -196,3 +306,9 @@ END SUB
 
 - serial=-1 и color=-1 отключают оба фильтра. Две метки ограничивают время.
 - newestOnly и caseSensitive опущены: FALSE и FALSE. Без совпадения возвращается 0.
+
+---
+
+[ru](API-UO-InJournal) · [en](API-UO-InJournal-en) · [uk](API-UO-InJournal-uk) · [de](API-UO-InJournal-de) · [fr](API-UO-InJournal-fr) · [it](API-UO-InJournal-it) · [es](API-UO-InJournal-es) · [zh-tw](API-UO-InJournal-zh-tw) · [ja](API-UO-InJournal-ja) · [ko](API-UO-InJournal-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

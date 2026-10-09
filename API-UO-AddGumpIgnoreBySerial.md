@@ -1,82 +1,116 @@
 # UO.AddGumpIgnoreBySerial
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Gumps](UO-Topic-gumps)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Добавляет серийный номер гампа в список игнорируемых.
+Добавляет serial gump в локальный список исключений, используемый `UO.GetGumpInfo`.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.AddGumpIgnoreBySerial(Serial:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Serial` | Идентификатор объекта/контейнера или селектор, указанный в описании команды. 0 и -1 не являются универсальными заменителями serial. |
+- `Serial` — числовой serial gump, который возвращает `UO.GetGumpInfo`.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+`Unit`. Добавление serial не закрывает окно и не подтверждает его обработку сервером.
+
+## Поведение
+
+- Список хранится в состоянии текущего BASIC runtime. Если serial текущего gump совпадает, последующий `UO.GetGumpInfo(index)` возвращает пустой массив. Команда не закрывает gump и не изменяет список видимых окон. `UO.ClearGumpsIgnore()` очищает исключения и по serial, и по ID.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteClientApiCompatibility
+
+Добавляет serial gump в локальный список исключений, используемый `UO.GetGumpInfo`. Читается или изменяется состояние `IgnoredGumpSerials`. Список хранится в состоянии текущего BASIC runtime. Если serial текущего gump совпадает, последующий `UO.GetGumpInfo(index)` возвращает пустой массив. Команда не закрывает gump и не изменяет список видимых окон. `UO.ClearGumpsIgnore()` очищает исключения и по serial, и по ID.
+
+```csharp
+case "addgumpignorebyserial": state.IgnoredGumpSerials.Add(Arg(0)); return InjectionValue.Unit;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Итог внешней команды: `Unit`. Добавление serial не закрывает окно и не подтверждает его обработку сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Исключить gump с serial 1073741824 из результата UO.GetGumpInfo.
 
 ```vb
+# Исключить gump с serial 1073741824 из результата UO.GetGumpInfo.
+#
+# Добавляет serial gump в локальный список исключений, используемый `UO.GetGumpInfo`.
+#
+# `Unit`. Добавление serial не закрывает окно и не подтверждает его обработку сервером.
+
 SUB Main()
-    UO.AddGumpIgnoreBySerial(self)
+    # Исключить gump с serial 1073741824 из результата UO.GetGumpInfo.
+
+    # Исключить gump с serial 1073741824 из результата UO.GetGumpInfo.
+    UO.AddGumpIgnoreBySerial(1073741824)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Исключить gump с serial 1073741824 из результата UO.GetGumpInfo.
+
+### Передать serial из переменной.
 
 ```vb
+# Передать serial из переменной.
+#
+# Добавляет serial gump в локальный список исключений, используемый `UO.GetGumpInfo`.
+#
+# `Unit`. Добавление serial не закрывает окно и не подтверждает его обработку сервером.
+
 SUB Main()
-    UO.AddGumpIgnoreBySerial(self)
+    # Передать serial из переменной.
+
+    # Передать serial из переменной.
+    VAR ignoredSerial = 1073741824
+    UO.AddGumpIgnoreBySerial(ignoredSerial)
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Передать serial из переменной.
+
+### Исключить два serial gump из выдачи GetGumpInfo.
 
 ```vb
-SUB Main()
-    VAR arg1 = self # Serial
-    UO.AddGumpIgnoreBySerial(arg1)
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB ReadResult()
-    VAR arg1 = self # Serial
-    UO.AddGumpIgnoreBySerial(arg1)
-END SUB
+# Исключить два serial gump из выдачи GetGumpInfo.
+#
+# Добавляет serial gump в локальный список исключений, используемый `UO.GetGumpInfo`.
+#
+# `Unit`. Добавление serial не закрывает окно и не подтверждает его обработку сервером.
 
 SUB Main()
-    ReadResult()
+    # Исключить два serial gump из выдачи GetGumpInfo.
+
+    # Исключить два serial gump из выдачи GetGumpInfo.
+    UO.AddGumpIgnoreBySerial(1073741824)
+    UO.AddGumpIgnoreBySerial(1073741825)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Исключить два serial gump из выдачи GetGumpInfo.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-state.IgnoredGumpSerials.Add(Arg(0)); return InjectionValue.Unit;
-```
+[ru](API-UO-AddGumpIgnoreBySerial) · [en](API-UO-AddGumpIgnoreBySerial-en) · [uk](API-UO-AddGumpIgnoreBySerial-uk) · [de](API-UO-AddGumpIgnoreBySerial-de) · [fr](API-UO-AddGumpIgnoreBySerial-fr) · [it](API-UO-AddGumpIgnoreBySerial-it) · [es](API-UO-AddGumpIgnoreBySerial-es) · [zh-tw](API-UO-AddGumpIgnoreBySerial-zh-tw) · [ja](API-UO-AddGumpIgnoreBySerial-ja) · [ko](API-UO-AddGumpIgnoreBySerial-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

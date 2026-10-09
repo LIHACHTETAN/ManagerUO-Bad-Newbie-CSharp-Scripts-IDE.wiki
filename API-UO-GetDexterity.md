@@ -1,10 +1,9 @@
 # UO.GetDexterity
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает текущую ловкость (Dexterity, DEX) персонажа.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetDexterity() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -75,7 +72,7 @@ World.Clear удаляет Player. Далее возвращается 0, пок
 
 ## Примеры
 
-### Пример 1. Прочитать и вывести очки
+### Прочитать и вывести очки
 
 ```vb
 # Прочитать и вывести очки
@@ -91,6 +88,7 @@ SUB Main()
     # value сохраняет числовой результат; CStr лишь форматирует его для журнала. Аргументов и
     # действия персонажа нет.
 
+    # value сохраняет числовой результат; CStr лишь форматирует его для журнала. Аргументов и действия персонажа нет.
     VAR value = UO.GetDexterity()
     UO.Print('Dexterity: ' + CStr(value))
 END SUB
@@ -100,7 +98,7 @@ END SUB
 
 - value сохраняет числовой результат; CStr лишь форматирует его для журнала. Аргументов и действия персонажа нет.
 
-### Пример 2. Сравнить два снимка
+### Сравнить два снимка
 
 ```vb
 # Сравнить два снимка
@@ -117,6 +115,7 @@ SUB Main()
     # положительным, нулевым или отрицательным. Сам по себе он не различает все промежуточные
     # обновления и выход из мира.
 
+    # before и after разделяет 1000 мс; WAIT добавлен в пример. change=after-before бывает положительным, нулевым или отрицательным. Сам по себе он не различает все промежуточные обновления и выход из мира.
     VAR before = UO.GetDexterity()
     WAIT(1000)
     VAR after = UO.GetDexterity()
@@ -129,7 +128,7 @@ END SUB
 
 - before и after разделяет 1000 мс; WAIT добавлен в пример. change=after-before бывает положительным, нулевым или отрицательным. Сам по себе он не различает все промежуточные обновления и выход из мира.
 
-### Пример 3. Полная функция проверки требования
+### Полная функция проверки требования
 
 ```vb
 # Полная функция проверки требования
@@ -146,6 +145,7 @@ SUB Main()
     # отсутствующего персонажа, один раз читает характеристику и возвращает Integer Boolean: 1=TRUE
     # или 0=FALSE по условию >= minimum. Логическое значение даёт сравнение, не сама характеристика.
 
+    # minimum=80 — пример требования, не предел клиента. AttributeAtLeast(minimum) отвергает отсутствующего персонажа, один раз читает характеристику и возвращает Integer Boolean: 1=TRUE или 0=FALSE по условию >= minimum. Логическое значение даёт сравнение, не сама характеристика.
     IF AttributeAtLeast(80) = TRUE THEN
         UO.Print('Requirement met')
     ELSE
@@ -165,3 +165,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - minimum=80 — пример требования, не предел клиента. AttributeAtLeast(minimum) отвергает отсутствующего персонажа, один раз читает характеристику и возвращает Integer Boolean: 1=TRUE или 0=FALSE по условию >= minimum. Логическое значение даёт сравнение, не сама характеристика.
+
+---
+
+[ru](API-UO-GetDexterity) · [en](API-UO-GetDexterity-en) · [uk](API-UO-GetDexterity-uk) · [de](API-UO-GetDexterity-de) · [fr](API-UO-GetDexterity-fr) · [it](API-UO-GetDexterity-it) · [es](API-UO-GetDexterity-es) · [zh-tw](API-UO-GetDexterity-zh-tw) · [ja](API-UO-GetDexterity-ja) · [ko](API-UO-GetDexterity-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

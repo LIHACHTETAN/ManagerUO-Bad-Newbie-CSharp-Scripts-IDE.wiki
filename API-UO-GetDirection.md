@@ -1,10 +1,9 @@
 # UO.GetDirection
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает направление персонажа из модели клиента.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.GetDirection() -> Integer
 UO.GetDirection(ObjID:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,58 @@ Integer — направление mobile без бита бега: 0=N, 1=NE, 2
 - Читаются уже полученные локальные данные. Запрос не открывает status и не заставляет сервер прислать обновление. После смерти, перехода карты или удаления объекта значения могут измениться между двумя вызовами.
 - Это функции чтения: присваивание результата переменной сохраняет снимок. Оно не изменяет характеристику персонажа. Имена нечувствительны к регистру; используйте именно показанную форму с нужным числом аргументов.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. RegisterCharacterGetterAliases
+
+Читает направление персонажа из модели клиента. Читаются уже полученные локальные данные. Запрос не открывает status и не заставляет сервер прислать обновление. После смерти, перехода карты или удаления объекта значения могут измениться между двумя вызовами. Это функции чтения: присваивание результата переменной сохраняет снимок. Оно не изменяет характеристику персонажа. Имена нечувствительны к регистру; используйте именно показанную форму с нужным числом аргументов.
+
+```csharp
+void AddInteger(Func<int> getter, params string[] names)
+            {
+                foreach (string shortName in names)
+                {
+                    string name = "UO." + shortName;
+                    if (!metadata.NativeSubrutineExists(name, 0))
+                        metadata.Add(new NativeSubrutineDefinition(name, getter));
+                    if (!metadata.IntrinsicVariableExists(name))
+                        metadata.AddIntrinsicVariable(new NativeSubrutineDefinition(name, getter));
+                }
+            }
+
+AddInteger(() => bridge.GetDir(bridge.Self), "Dir", "Direction", "GetDir", "GetDirection");
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `RegisterCharacterGetterAliases`.
+
+#### 2. ExecuteClientApiCompatibility
+
+Метод `ExecuteClientApiCompatibility` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `GetDir`.
+
+```csharp
+case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 3. GetDir
+
+Метод `GetDir` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int GetDir(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mobile) is Mobile m ? (int)(m.Direction & Direction.Mask) : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetDir`.
+
+Итог внешней команды: Integer — направление mobile без бита бега: 0=N, 1=NE, 2=E, 3=SE, 4=S, 5=SW, 6=W, 7=NW. Для неизвестного mobile возвращается 0, которое также означает север.
+
+
 ## Примеры
 
-### Пример 1. Вывести текущее значение своего персонажа
+### Вывести текущее значение своего персонажа
 
 ```vb
 # Вывести текущее значение своего персонажа
@@ -46,6 +92,7 @@ SUB Main()
     # Вызов без аргументов относится к self. Направление персонажа сохраняется в value.
     # STR преобразует число для вывода и не меняет смысл результата.
 
+    # Вызов без аргументов относится к self. Направление персонажа сохраняется в value.
     VAR value = UO.GetDirection()
     UO.Print('GetDirection: ' + STR(value))
 END SUB
@@ -56,7 +103,7 @@ END SUB
 - Вызов без аргументов относится к self. Направление персонажа сохраняется в value.
 - STR преобразует число для вывода и не меняет смысл результата.
 
-### Пример 2. Использовать значение в прикладной проверке
+### Использовать значение в прикладной проверке
 
 ```vb
 # Использовать значение в прикладной проверке
@@ -72,6 +119,7 @@ SUB Main()
     # Числовые пороги — пример условий скрипта, а не новые пределы клиента. Поле сохраняет серверные
     # единицы и ограничения, описанные выше.
 
+    # Значение читается один раз без аргументов. Направление персонажа используется в показанном расчёте или условии.
     VAR value = UO.GetDirection()
     IF value = 2 THEN
         UO.Print('Facing east')
@@ -84,7 +132,7 @@ END SUB
 - Значение читается один раз без аргументов. Направление персонажа используется в показанном расчёте или условии.
 - Числовые пороги — пример условий скрипта, а не новые пределы клиента. Поле сохраняет серверные единицы и ограничения, описанные выше.
 
-### Пример 3. Прочитать свойство выбранного объекта
+### Прочитать свойство выбранного объекта
 
 ```vb
 # Прочитать свойство выбранного объекта
@@ -100,6 +148,7 @@ SUB Main()
     # Данные другого объекта могут быть неизвестны даже при положительном Exists. Для координат
     # предмета в сумке получается позиция контейнера, а не точка мира.
 
+    # Единственный аргумент выбирает объект lasttarget; его serial должен быть известен клиенту. Graphic/type сюда не передаётся.
     IF UO.Exists('lasttarget') THEN
         VAR targetValue = UO.GetDirection('lasttarget')
         UO.Print('Selected value: ' + STR(targetValue))
@@ -113,3 +162,9 @@ END SUB
 
 - Единственный аргумент выбирает объект lasttarget; его serial должен быть известен клиенту. Graphic/type сюда не передаётся.
 - Данные другого объекта могут быть неизвестны даже при положительном Exists. Для координат предмета в сумке получается позиция контейнера, а не точка мира.
+
+---
+
+[ru](API-UO-GetDirection) · [en](API-UO-GetDirection-en) · [uk](API-UO-GetDirection-uk) · [de](API-UO-GetDirection-de) · [fr](API-UO-GetDirection-fr) · [it](API-UO-GetDirection-it) · [es](API-UO-GetDirection-es) · [zh-tw](API-UO-GetDirection-zh-tw) · [ja](API-UO-GetDirection-ja) · [ko](API-UO-GetDirection-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

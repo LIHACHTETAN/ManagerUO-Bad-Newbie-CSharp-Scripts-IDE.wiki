@@ -1,10 +1,9 @@
 # UO.IsWorldCellPassable
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [World & Geometry](UO-Topic-world-geometry)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет один переход в соседнюю мировую клетку и возвращает флаг проходимости вместе с высотой.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.IsWorldCellPassable(CurrX:Any, CurrY:Any, CurrZ:Any, DestX:Any, DestY:Any, DestZ:Any, WorldNum:Any) -> Array
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -101,7 +98,7 @@ CanWalk проверяет основной шаг и, при диагонали
 
 ## Примеры
 
-### Пример 1. Проверить клетку к востоку
+### Проверить клетку к востоку
 
 ```vb
 # Проверить клетку к востоку
@@ -134,7 +131,7 @@ END SUB
 
 - x/y/z — исходная позиция, x+1/y — соседняя клетка, шестой параметр z — запасной Z, последний — текущая карта. result[0] проверяется до использования result[1].
 
-### Пример 2. Прочитать Z без изменения входного аргумента
+### Прочитать Z без изменения входного аргумента
 
 ```vb
 # Прочитать Z без изменения входного аргумента
@@ -167,7 +164,7 @@ END SUB
 
 - proposedZ остаётся 0 после вызова. targetZ берётся из result[1], а не из аргумента. При отказе пример не делает выводов о высоте.
 
-### Пример 3. Полная функция IsCellOpen
+### Полная функция IsCellOpen
 
 ```vb
 # Полная функция IsCellOpen
@@ -205,3 +202,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - Полный помощник ниже Main принимает исходные X/Y/Z, целевые X/Y и карту. Он добавляет обязательный шестой аргумент и возвращает только Integer 1/0, а не массив. Поэтому результат IsCellOpen можно сравнивать с TRUE. Код не двигает персонажа.
+
+---
+
+[ru](API-UO-IsWorldCellPassable) · [en](API-UO-IsWorldCellPassable-en) · [uk](API-UO-IsWorldCellPassable-uk) · [de](API-UO-IsWorldCellPassable-de) · [fr](API-UO-IsWorldCellPassable-fr) · [it](API-UO-IsWorldCellPassable-it) · [es](API-UO-IsWorldCellPassable-es) · [zh-tw](API-UO-IsWorldCellPassable-zh-tw) · [ja](API-UO-IsWorldCellPassable-ja) · [ko](API-UO-IsWorldCellPassable-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

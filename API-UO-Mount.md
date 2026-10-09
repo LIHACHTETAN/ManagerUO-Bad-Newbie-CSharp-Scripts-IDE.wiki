@@ -1,8 +1,9 @@
 # UO.Mount
 
-[UO API](UO-API-by-Topic) · [Все команды](Runtime-API-All-Commands) · [Возвращаемые значения](Runtime-API-Return-Values)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Запрашивает посадку на выбранное верховое животное/предмет.
 
@@ -12,8 +13,6 @@
 UO.Mount() -> Unit
 UO.Mount(mount:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -35,13 +34,13 @@ Unit — возвращаемого значения нет. Вызывайте 
 
 Ниже описана реализация этого движка. Имена внутренних методов не являются дополнительными командами BASIC.
 
-#### 1. ExecuteClientApiCompatibility
+#### 1. ExecuteLegacyManualAlias
 
 Ветка Mount вызывает выделенный метод bridge.Mount.
 
 Общий UseObject/GameActions.DoubleClick не используется.
 
-Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
 
 #### 2. Mount
 
@@ -64,7 +63,7 @@ Unit — возвращаемого значения нет. Вызывайте 
 
 ## Примеры
 
-### Пример 1. Посадка на lasttarget без параметров
+### Посадка на lasttarget без параметров
 
 ```vb
 # Посадка на lasttarget без параметров
@@ -91,7 +90,7 @@ END SUB
 
 - Аргументов нет: используется LastTarget. Print не подтверждает согласие сервера.
 
-### Пример 2. Передать явный ID и проверить слой
+### Передать явный ID и проверить слой
 
 ```vb
 # Передать явный ID и проверить слой
@@ -119,7 +118,7 @@ END SUB
 
 - mount=target, номер 25 относится к слою собственного персонажа. Если уже верхом, новый запрос не требуется.
 
-### Пример 3. Полная функция с ограниченным ожиданием
+### Полная функция с ограниченным ожиданием
 
 ```vb
 # Полная функция с ограниченным ожиданием
@@ -162,3 +161,9 @@ END FUNCTION
 
 - target — ID цели. Один запрос, затем до 20 ожиданий по 50 мс. TRUE/FALSE возвращает наш helper, сама UO.Mount возвращает Unit.
 - FALSE означает, что слой не появился за этот срок; запоздалый ответ сервера всё ещё возможен.
+
+---
+
+[ru](API-UO-Mount) · [en](API-UO-Mount-en) · [uk](API-UO-Mount-uk) · [de](API-UO-Mount-de) · [fr](API-UO-Mount-fr) · [it](API-UO-Mount-it) · [es](API-UO-Mount-es) · [zh-tw](API-UO-Mount-zh-tw) · [ja](API-UO-Mount-ja) · [ko](API-UO-Mount-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

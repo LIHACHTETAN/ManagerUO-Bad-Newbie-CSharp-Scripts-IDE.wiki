@@ -1,8 +1,6 @@
 # UO.GetFollowers
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: it -->
@@ -198,4 +196,8 @@ END SUB
 
 - CanAddFollower è la funzione BASIC definita nell’esempio. extraSlots è il costo aggiuntivo, non type/ID. Restituisce 1/True o 0/False dai dati memorizzati; non addomestica né evoca. Ricontrollare prima dell’azione.
 
-[Русский](API-UO-GetFollowers) · [English](API-UO-GetFollowers-en) · [Українська](API-UO-GetFollowers-uk) · [Deutsch](API-UO-GetFollowers-de) · [Français](API-UO-GetFollowers-fr) · [Italiano](API-UO-GetFollowers-it) · [Español](API-UO-GetFollowers-es) · [繁體中文](API-UO-GetFollowers-zh-tw) · [日本語](API-UO-GetFollowers-ja) · [한국어](API-UO-GetFollowers-ko)
+---
+
+[ru](API-UO-GetFollowers) · [en](API-UO-GetFollowers-en) · [uk](API-UO-GetFollowers-uk) · [de](API-UO-GetFollowers-de) · [fr](API-UO-GetFollowers-fr) · [it](API-UO-GetFollowers-it) · [es](API-UO-GetFollowers-es) · [zh-tw](API-UO-GetFollowers-zh-tw) · [ja](API-UO-GetFollowers-ja) · [ko](API-UO-GetFollowers-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

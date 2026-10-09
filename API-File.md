@@ -1,10 +1,9 @@
 # File
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Создаёт объект для построчного чтения целых чисел и записи локального файла. Сам вызов File ещё не открывает файл.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 File(fileName:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -31,9 +28,93 @@ Object с методами Open(), Create(), Close(), WriteLn(value), ReadNumber
 - ReadNumber() читает следующую строку и возвращает Integer. Нечисловая строка, пустая строка, переполнение или конец файла дают 0. Отдельного признака EOF у этого метода нет; используйте известное количество записей.
 - Open/Create/Close возвращают Unit. Close освобождает файл; повторный Close безопасен. Явно закрывайте файл по завершении работы. Открытие скрипта в редакторе IDE выполняют отдельные кнопки File/Open, а не этот объект.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Разобраны создание File и последующие операции примеров. File(path) создаёт закрытый дескриптор. Open, Create и Close являются отдельными вызовами методов этого объекта.
+
+#### 1. File
+
+Создаёт объект для построчного чтения целых чисел и записи локального файла. Сам вызов File ещё не открывает файл. Open() открывает существующий файл для чтения с начала. Create() создаёт файл для записи или полностью обнуляет прежнее содержимое; это не append. Повторное Open/Create сначала закрывает прежний режим. WriteLn(value) пишет строковое представление значения и перевод строки, затем сбрасывает буфер. Метод возвращает Unit. Без режима Create вызывает ошибку, а не молча теряет запись. ReadNumber() читает следующую строку и возвращает Integer. Нечисловая строка, пустая строка, переполнение или конец файла дают 0. Отдельного признака EOF у этого метода нет; используйте известное количество записей. Open/Create/Close возвращают Unit. Close освобождает файл; повторный Close безопасен. Явно закрывайте файл по завершении работы. Открытие скрипта в редакторе IDE выполняют отдельные кнопки File/Open, а не этот объект.
+
+```csharp
+public InjectionValue File(InjectionValue fileName) => new InjectionValue(FileObject.Create((string)fileName));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `File`.
+
+#### 2. Create
+
+Метод `Create` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+internal static FileObject Create(string fileName)
+            => new FileObject(fileName);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/ObjectTypes/FileObject.cs`; функция `Create`.
+
+#### 3. Create
+
+Метод `Create` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void Create()
+        {
+            Close();
+            stream = File.Create(fileName);
+            writer = new StreamWriter(stream);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/ObjectTypes/FileObject.cs`; функция `Create`.
+
+#### 4. Open
+
+Метод `Open` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void Open()
+        {
+            Close();
+            stream = File.OpenRead(fileName);
+            reader = new StreamReader(stream);
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/ObjectTypes/FileObject.cs`; функция `Open`.
+
+#### 5. Close
+
+Метод `Close` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void Close()
+        {
+            try
+            {
+                // Dispose the wrappers before the underlying stream: a writer
+                // still needs its stream to flush when changing access mode.
+                writer?.Dispose();
+                reader?.Dispose();
+            }
+            finally
+            {
+                stream?.Dispose();
+                stream = null;
+                reader = null;
+                writer = null;
+            }
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/ObjectTypes/FileObject.cs`; функция `Close`.
+
+Итог внешней команды: Object с методами Open(), Create(), Close(), WriteLn(value), ReadNumber(). Это объект скрипта, не serial, не текст содержимого и не Integer-дескриптор. Ошибки пути/доступа возникают при открытии или записи.
+
+
 ## Примеры
 
-### Пример 1. Создать файл с двумя числовыми строками
+### Создать файл с двумя числовыми строками
 
 ```vb
 # Создать файл с двумя числовыми строками
@@ -51,6 +132,7 @@ SUB Main()
     # Два WriteLn создают строки 50 и 350. Эти методы не возвращают число записанных строк. Close
     # завершает работу.
 
+    # fileName — относительный примерный путь. Create полностью перезаписывает этот файл; выберите имя, которое не содержит нужных данных.
     VAR file = File('yoko-counts-example.txt')
     file.Create()
     file.WriteLn(50)
@@ -64,7 +146,7 @@ END SUB
 - fileName — относительный примерный путь. Create полностью перезаписывает этот файл; выберите имя, которое не содержит нужных данных.
 - Два WriteLn создают строки 50 и 350. Эти методы не возвращают число записанных строк. Close завершает работу.
 
-### Пример 2. Прочитать известные две строки
+### Прочитать известные две строки
 
 ```vb
 # Прочитать известные две строки
@@ -81,6 +163,7 @@ SUB Main()
     # ReadNumber возвращает число каждой строки по очереди. 0 не доказывает успех: он также означает
     # EOF или неверную строку.
 
+    # Перед запуском файл должен содержать две числовые строки, как в предыдущем примере.
     VAR file = File('yoko-counts-example.txt')
     file.Open()
     VAR count = file.ReadNumber()
@@ -95,7 +178,7 @@ END SUB
 - Перед запуском файл должен содержать две числовые строки, как в предыдущем примере.
 - ReadNumber возвращает число каждой строки по очереди. 0 не доказывает успех: он также означает EOF или неверную строку.
 
-### Пример 3. Переключиться с записи на чтение тем же объектом
+### Переключиться с записи на чтение тем же объектом
 
 ```vb
 # Переключиться с записи на чтение тем же объектом
@@ -112,6 +195,7 @@ SUB Main()
     # Open закрывает режим записи и открывает чтение с начала. value получает 7. Не требуется
     # создавать второй объект File для того же пути.
 
+    # Create перезаписывает отдельный примерный файл, WriteLn записывает 7.
     VAR file = File('yoko-switch-example.txt')
     file.Create()
     file.WriteLn(7)
@@ -126,3 +210,9 @@ END SUB
 
 - Create перезаписывает отдельный примерный файл, WriteLn записывает 7.
 - Open закрывает режим записи и открывает чтение с начала. value получает 7. Не требуется создавать второй объект File для того же пути.
+
+---
+
+[ru](API-File) · [en](API-File-en) · [uk](API-File-uk) · [de](API-File-de) · [fr](API-File-fr) · [it](API-File-it) · [es](API-File-es) · [zh-tw](API-File-zh-tw) · [ja](API-File-ja) · [ko](API-File-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # Rnd
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [BASIC built-ins](Basic-Language-Manual)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает псевдослучайную дробь с управлением последовательностью.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 Rnd() -> Decimal
 Rnd(seedMode:Any) -> Decimal
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -30,9 +27,80 @@ Decimal в полуинтервале [0,1): 0 допустим, 1 не возв
 - Отрицательное значение каждый раз сбрасывает генератор. Для продолжения после Rnd(-123) вызывайте Rnd() либо Rnd(1), а не снова Rnd(-123).
 - Для целых чисел в включительном диапазоне используйте Random(min,max).
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. BasicRnd
+
+Возвращает псевдослучайную дробь с управлением последовательностью. Отрицательное значение каждый раз сбрасывает генератор. Для продолжения после Rnd(-123) вызывайте Rnd() либо Rnd(1), а не снова Rnd(-123). Для целых чисел в включительном диапазоне используйте Random(min,max).
+
+```csharp
+private double BasicRnd() => BasicRnd(1d);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicRnd`.
+
+#### 2. BasicRnd
+
+Метод `BasicRnd` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+private double BasicRnd(double seedMode)
+        {
+            lock (RandomLock)
+            {
+                if (seedMode < 0d)
+                {
+                    long bits = BitConverter.DoubleToInt64Bits(seedMode);
+                    BasicRandom = new Random(unchecked((int)(bits ^ (bits >> 32))));
+                }
+                if (seedMode != 0d || !hasRandom)
+                {
+                    lastRandom = BasicRandom.NextDouble();
+                    hasRandom = true;
+                }
+                return lastRandom;
+            }
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `BasicRnd`.
+
+#### 3. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+                    "RESULT -> natural logarithm as Decimal" }, InjectionValueKind.Decimal));
+            metadata.Add(new NativeSubrutineDefinition("Rnd", (Func<double>)BasicRnd));
+            metadata.Add(new NativeSubrutineDefinition("Rnd", 1,
+                values => new InjectionValue(BasicRnd(BasicDouble(values[0]))), new[] { "seedMode" },
+                new[] { "CALCULATION -> positive: next value; zero: repeat last value; negative: restart a deterministic runtime-local sequence",
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `Register`.
+
+#### 4. Register
+
+Метод `Register` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+            metadata.Add(new NativeSubrutineDefinition("Rnd", (Func<double>)BasicRnd));
+            metadata.Add(new NativeSubrutineDefinition("Rnd", 1,
+                values => new InjectionValue(BasicRnd(BasicDouble(values[0]))), new[] { "seedMode" },
+                new[] { "CALCULATION -> positive: next value; zero: repeat last value; negative: restart a deterministic runtime-local sequence",
+                    "ARGUMENT -> position 1 seedMode: BASIC-compatible seed/repetition selector",
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; функция `Register`.
+
+Итог внешней команды: Decimal в полуинтервале [0,1): 0 допустим, 1 не возвращается. Это не случайное целое. Последовательность принадлежит текущему runtime и не предназначена для криптографии.
+
+
 ## Примеры
 
-### Пример 1. Новая случайная дробь
+### Новая случайная дробь
 
 ```vb
 # Новая случайная дробь
@@ -46,6 +114,7 @@ SUB Main()
     # Аргументов нет: берётся следующий элемент последовательности.
     # Результат не меньше 0 и строго меньше 1.
 
+    # Аргументов нет: берётся следующий элемент последовательности.
     VAR value = Rnd()
     UO.Print(CStr(value))
 END SUB
@@ -56,7 +125,7 @@ END SUB
 - Аргументов нет: берётся следующий элемент последовательности.
 - Результат не меньше 0 и строго меньше 1.
 
-### Пример 2. Повторить последний результат
+### Повторить последний результат
 
 ```vb
 # Повторить последний результат
@@ -70,6 +139,7 @@ SUB Main()
     # seedMode=0 повторяет уже созданный результат.
     # Сравнение даст 1, если между этими строками не было другого вызова Rnd в том же runtime.
 
+    # seedMode=0 повторяет уже созданный результат.
     VAR first = Rnd()
     VAR same = Rnd(0)
     UO.Print(STR(first = same))
@@ -81,7 +151,7 @@ END SUB
 - seedMode=0 повторяет уже созданный результат.
 - Сравнение даст 1, если между этими строками не было другого вызова Rnd в том же runtime.
 
-### Пример 3. Воспроизводимая последовательность
+### Воспроизводимая последовательность
 
 ```vb
 # Воспроизводимая последовательность
@@ -95,6 +165,7 @@ SUB Main()
     # -123 сбрасывает последовательность; вызов без аргумента продолжает её.
     # Первое и repeated совпадут. Повторный сброс не выдаёт second.
 
+    # -123 сбрасывает последовательность; вызов без аргумента продолжает её.
     VAR first = Rnd(-123)
     VAR second = Rnd()
     VAR repeated = Rnd(-123)
@@ -106,3 +177,9 @@ END SUB
 
 - -123 сбрасывает последовательность; вызов без аргумента продолжает её.
 - Первое и repeated совпадут. Повторный сброс не выдаёт second.
+
+---
+
+[ru](API-Rnd) · [en](API-Rnd-en) · [uk](API-Rnd-uk) · [de](API-Rnd-de) · [fr](API-Rnd-fr) · [it](API-Rnd-it) · [es](API-Rnd-es) · [zh-tw](API-Rnd-zh-tw) · [ja](API-Rnd-ja) · [ko](API-Rnd-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

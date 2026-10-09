@@ -1,71 +1,131 @@
 # UO.GetAbilityName
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Combat](UO-Topic-combat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Возвращает имя способности оружия по ID, начиная с 1. Неизвестный ID возвращает пустую строку.
+Возвращает имя способности оружия по её ID каталога.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GetAbilityName(abilityId:Integer) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `abilityId` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `abilityId` — Integer: индексация ID начинается с 1; bridge читает AbilityData.Abilities[abilityId-1].
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+String имени каталога. Для ID меньше 1 или больше длины каталога возвращается пустая строка.
+
+## Поведение
+
+- Чтение локальное и не активирует способность. ID каталога не означает, что способность присутствует у текущего оружия.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. GetAbilityName
+
+Возвращает имя способности оружия по её ID каталога. В этой стадии вызываются `GetAbilityName`. Чтение локальное и не активирует способность. ID каталога не означает, что способность присутствует у текущего оружия.
+
+```csharp
+public string GetAbilityName(int abilityId) => bridge.GetAbilityName(abilityId);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `GetAbilityName`.
+
+#### 2. GetAbilityName
+
+Метод `GetAbilityName` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public string GetAbilityName(int abilityId) => abilityId >= 1 && abilityId <= AbilityData.Abilities.Length
+            ? AbilityData.Abilities[abilityId - 1].Name
+            : string.Empty;
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetAbilityName`.
+
+Итог внешней команды: String имени каталога. Для ID меньше 1 или больше длины каталога возвращается пустая строка.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Первое имя
 
 ```vb
+# Первое имя
+#
+# Возвращает имя способности оружия по её ID каталога.
+#
+# String имени каталога. Для ID меньше 1 или больше длины каталога возвращается пустая строка.
+
 SUB Main()
-    VAR result = UO.GetAbilityName(1)
-    UO.Print(CStr(result))
+    # ID 1 соответствует первому элементу каталога.
+
+    # ID 1 соответствует первому элементу каталога.
+    VAR name = UO.GetAbilityName(1)
+    UO.Print(name)
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- ID 1 соответствует первому элементу каталога.
+
+### Обратное разрешение
 
 ```vb
+# Обратное разрешение
+#
+# Возвращает имя способности оружия по её ID каталога.
+#
+# String имени каталога. Для ID меньше 1 или больше длины каталога возвращается пустая строка.
+
 SUB Main()
-    VAR arg1 = 1 # abilityId
-    VAR result = UO.GetAbilityName(arg1)
-    IF len(result) > 0 THEN
-        UO.Print(result)
-    ELSE
-        UO.Print('Empty')
+    # Имя возвращается по ID, найденному резолвером.
+
+    # Имя возвращается по ID, найденному резолвером.
+    VAR id = UO.GetAbilityID('Armor Ignore')
+    IF id > 0 THEN
+        UO.Print(UO.GetAbilityName(id))
     END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Имя возвращается по ID, найденному резолвером.
+
+### Неверный ID
 
 ```vb
+# Неверный ID
+#
+# Возвращает имя способности оружия по её ID каталога.
+#
+# String имени каталога. Для ID меньше 1 или больше длины каталога возвращается пустая строка.
+
 SUB Main()
-    VAR arg1 = 1 # abilityId
-    VAR result = UO.GetAbilityName(arg1)
-    IF contains(LCase(result), 'example') THEN
-        UO.Print('Match')
-    END IF
+    # ID 0 возвращает строку длины 0.
+
+    # ID 0 возвращает строку длины 0.
+    VAR name = UO.GetAbilityName(0)
+    UO.Print(STR(Len(name)))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.GetAbilityName`
+- ID 0 возвращает строку длины 0.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-GetAbilityName) · [en](API-UO-GetAbilityName-en) · [uk](API-UO-GetAbilityName-uk) · [de](API-UO-GetAbilityName-de) · [fr](API-UO-GetAbilityName-fr) · [it](API-UO-GetAbilityName-it) · [es](API-UO-GetAbilityName-es) · [zh-tw](API-UO-GetAbilityName-zh-tw) · [ja](API-UO-GetAbilityName-ja) · [ko](API-UO-GetAbilityName-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

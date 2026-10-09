@@ -1,8 +1,6 @@
 # UO.GetSkillValue
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [API A–Z](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: en -->
@@ -157,3 +155,9 @@ END SUB
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-GetSkillValue) · [en](API-UO-GetSkillValue-en) · [uk](API-UO-GetSkillValue-uk) · [de](API-UO-GetSkillValue-de) · [fr](API-UO-GetSkillValue-fr) · [it](API-UO-GetSkillValue-it) · [es](API-UO-GetSkillValue-es) · [zh-tw](API-UO-GetSkillValue-zh-tw) · [ja](API-UO-GetSkillValue-ja) · [ko](API-UO-GetSkillValue-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

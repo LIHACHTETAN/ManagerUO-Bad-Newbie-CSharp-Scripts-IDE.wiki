@@ -124,6 +124,6 @@ End Sub
 
 ---
 
-[en](API-JsonLoad-en) · [ru](API-JsonLoad) · [uk](API-JsonLoad-uk) · [fr](API-JsonLoad-fr) · [de](API-JsonLoad-de) · [it](API-JsonLoad-it) · [es](API-JsonLoad-es) · [zh-tw](API-JsonLoad-zh-tw) · [ja](API-JsonLoad-ja) · [ko](API-JsonLoad-ko)
+[ru](API-JsonLoad) · [en](API-JsonLoad-en) · [uk](API-JsonLoad-uk) · [de](API-JsonLoad-de) · [fr](API-JsonLoad-fr) · [it](API-JsonLoad-it) · [es](API-JsonLoad-es) · [zh-tw](API-JsonLoad-zh-tw) · [ja](API-JsonLoad-ja) · [ko](API-JsonLoad-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

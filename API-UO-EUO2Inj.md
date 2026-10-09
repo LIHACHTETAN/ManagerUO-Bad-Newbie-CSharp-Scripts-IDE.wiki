@@ -1,71 +1,127 @@
 # UO.EUO2Inj
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Conversion & Compatibility](UO-Topic-conversion-compatibility)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Преобразует буквенную запись serial EasyUO (основание 26, A=0) в hex-строку Injection. Буквы нечувствительны к регистру; небуквенные символы пропускаются. Обратная функция — Inj2EUO.
+Декодирует буквенную запись EasyUO по основанию 26 с A=0.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.EUO2Inj(easyValue:Any) -> String
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `easyValue` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `easyValue` — Строка/значение EasyUO. Буквы приводятся к верхнему регистру; небуквенные символы пропускаются.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+String — hex-строка Injection полученного serial.
+
+## Поведение
+
+- Последовательно вычисляет value=value*26+(letter-A). Аккумулятор uint работает unchecked, поэтому переполнение оборачивается по 32 битам. Пустая строка и строка без букв дают 0. Никаких объектов мира не ищет.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. EUO2Inj
+
+Декодирует буквенную запись EasyUO по основанию 26 с A=0. Последовательно вычисляет value=value*26+(letter-A). Аккумулятор uint работает unchecked, поэтому переполнение оборачивается по 32 битам. Пустая строка и строка без букв дают 0. Никаких объектов мира не ищет.
+
+```csharp
+public string EUO2Inj(InjectionValue easyValue)
+        {
+            uint value = 0;
+            foreach (char c in easyValue.ToString().ToUpperInvariant())
+            {
+                if (c < 'A' || c > 'Z')
+                    continue;
+                value = unchecked(value * 26 + (uint)(c - 'A'));
+            }
+            return NumberConversions.ToHex(unchecked((int)value));
+        }
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `EUO2Inj`.
+
+Итог внешней команды: String — hex-строка Injection полученного serial.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Однобуквенное значение
 
 ```vb
+# Однобуквенное значение
+#
+# Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+#
+# String — hex-строка Injection полученного serial.
+
 SUB Main()
-    VAR result = UO.EUO2Inj(1)
-    UO.Print(CStr(result))
+    # B кодирует число 1.
+
+    # B кодирует число 1.
+    VAR value = UO.EUO2Inj('B')
+    UO.Print(CStr(value))
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- B кодирует число 1.
+
+### Небуквенные символы
 
 ```vb
+# Небуквенные символы
+#
+# Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+#
+# String — hex-строка Injection полученного serial.
+
 SUB Main()
-    VAR arg1 = 1 # easyValue
-    VAR result = UO.EUO2Inj(arg1)
-    IF len(result) > 0 THEN
-        UO.Print(result)
-    ELSE
-        UO.Print('Empty')
-    END IF
+    # Регистр не важен; дефис и восклицательный знак пропускаются.
+
+    # Регистр не важен; дефис и восклицательный знак пропускаются.
+    VAR value = UO.EUO2Inj('b-!')
+    UO.Print(CStr(value))
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Регистр не важен; дефис и восклицательный знак пропускаются.
+
+### Нулевая запись
 
 ```vb
+# Нулевая запись
+#
+# Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+#
+# String — hex-строка Injection полученного serial.
+
 SUB Main()
-    VAR arg1 = 1 # easyValue
-    VAR result = UO.EUO2Inj(arg1)
-    IF contains(LCase(result), 'example') THEN
-        UO.Print('Match')
-    END IF
+    # A кодирует ноль; результат не обозначает найденный объект.
+
+    # A кодирует ноль; результат не обозначает найденный объект.
+    VAR value = UO.EUO2Inj('A')
+    UO.Print(CStr(value))
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.EUO2Inj`
+- A кодирует ноль; результат не обозначает найденный объект.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-EUO2Inj) · [en](API-UO-EUO2Inj-en) · [uk](API-UO-EUO2Inj-uk) · [de](API-UO-EUO2Inj-de) · [fr](API-UO-EUO2Inj-fr) · [it](API-UO-EUO2Inj-it) · [es](API-UO-EUO2Inj-es) · [zh-tw](API-UO-EUO2Inj-zh-tw) · [ja](API-UO-EUO2Inj-ja) · [ko](API-UO-EUO2Inj-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

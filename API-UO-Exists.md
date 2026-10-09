@@ -1,10 +1,9 @@
 # UO.Exists
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Проверяет наличие не удалённого объекта в локальном мире клиента.
 
@@ -15,11 +14,10 @@ UO.Exists(id:Integer) -> Integer
 UO.Exists(id:String) -> Integer
 ```
 
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
-
 ## Параметры
 
-- `id / ObjID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает.
+- `id` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает.
+- `ObjID` — Обязательный serial/ID конкретного объекта: Integer, hex-строка либо алиас self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse или имя AddObject. Это не graphic/type. Неустановленное имя разрешается в 0; никакой новый target команда не открывает.
 
 ## Возвращает
 
@@ -32,9 +30,46 @@ Integer 1 — serial сейчас разрешается в загруженны
 - Читается локальная модель клиента; запросов серверу, ожидания и перемещения нет.
 - Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться.
 
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. Exists
+
+Проверяет наличие не удалённого объекта в локальном мире клиента. Читается локальная модель клиента; запросов серверу, ожидания и перемещения нет. Результат относится к моменту чтения. После WAIT или другого действия объект и его флаги могут измениться.
+
+```csharp
+public int Exists(string id) => Exists(GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Exists`.
+
+#### 2. Exists
+
+Метод `Exists` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Exists`.
+
+```csharp
+public int Exists(int id) => bridge.Exists(id);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `Exists`.
+
+#### 3. Exists
+
+Метод `Exists` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде. В этой стадии вызываются `Get`.
+
+```csharp
+public int Exists(int id) => Invoke(() => _world.Get((uint)id) != null ? 1 : 0);
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `Exists`.
+
+Итог внешней команды: Integer 1 — serial сейчас разрешается в загруженный предмет или mobile. Integer 0 — объект неизвестен клиенту, удалён либо алиас не установлен. Это не ответ сервера о существовании объекта: предмет вне видимой области может существовать на сервере и давать 0 здесь.
+
+
 ## Примеры
 
-### Пример 1. Проверить, доступен ли рюкзак
+### Проверить, доступен ли рюкзак
 
 ```vb
 # Проверить, доступен ли рюкзак
@@ -55,6 +90,7 @@ SUB Main()
     # Аргумент backpack — алиас serial рюкзака собственного персонажа.
     # 1 не означает, что содержимое рюкзака уже полностью получено или что он открыт.
 
+    # Аргумент backpack — алиас serial рюкзака собственного персонажа.
     VAR present = UO.Exists('backpack')
     IF present THEN
         UO.Print('Backpack is loaded')
@@ -69,7 +105,7 @@ END SUB
 - Аргумент backpack — алиас serial рюкзака собственного персонажа.
 - 1 не означает, что содержимое рюкзака уже полностью получено или что он открыт.
 
-### Пример 2. Повторно проверить сохранённый serial
+### Повторно проверить сохранённый serial
 
 ```vb
 # Повторно проверить сохранённый serial
@@ -90,6 +126,7 @@ SUB Main()
     # target сохраняет конкретный serial. Новое значение lasttarget не подменит его.
     # После паузы 500 мс объект мог уйти из видимости, поэтому проверка выполняется заново.
 
+    # target сохраняет конкретный serial. Новое значение lasttarget не подменит его.
     VAR target = UO.GetSerial('lasttarget')
     WAIT(500)
     IF UO.Exists(target) THEN
@@ -105,7 +142,7 @@ END SUB
 - target сохраняет конкретный serial. Новое значение lasttarget не подменит его.
 - После паузы 500 мс объект мог уйти из видимости, поэтому проверка выполняется заново.
 
-### Пример 3. Отличить форматирование ID от наличия объекта
+### Отличить форматирование ID от наличия объекта
 
 ```vb
 # Отличить форматирование ID от наличия объекта
@@ -126,6 +163,7 @@ SUB Main()
     # GetSerial форматирует число 1073746484 как 0x40001234, даже если объекта нет.
     # Только следующая проверка сообщает о наличии этого serial в текущем локальном мире.
 
+    # GetSerial форматирует число 1073746484 как 0x40001234, даже если объекта нет.
     VAR serial = UO.GetSerial('1073746484')
     UO.Print('Serial: ' + serial)
     VAR present = UO.Exists(serial)
@@ -137,3 +175,9 @@ END SUB
 
 - GetSerial форматирует число 1073746484 как 0x40001234, даже если объекта нет.
 - Только следующая проверка сообщает о наличии этого serial в текущем локальном мире.
+
+---
+
+[ru](API-UO-Exists) · [en](API-UO-Exists-en) · [uk](API-UO-Exists-uk) · [de](API-UO-Exists-de) · [fr](API-UO-Exists-fr) · [it](API-UO-Exists-it) · [es](API-UO-Exists-es) · [zh-tw](API-UO-Exists-zh-tw) · [ja](API-UO-Exists-ja) · [ko](API-UO-Exists-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

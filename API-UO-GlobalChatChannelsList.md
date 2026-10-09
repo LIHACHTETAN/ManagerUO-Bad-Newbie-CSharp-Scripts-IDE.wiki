@@ -1,81 +1,134 @@
 # UO.GlobalChatChannelsList
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.GlobalChatChannelsList() -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
+## Параметры
 
-## Допустимые значения
+Параметров нет.
 
-None; this command's registered overload takes no positional arguments.
+## Возвращает
 
-## Пропущенные аргументы
+Array строк имён каналов, отсортированный по имени. Пустая локальная таблица даёт пустой массив.
 
-No parameters; no argument defaults apply.
+## Поведение
+
+- Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name). Список известен клиенту и может быть неполным до серверного обновления.
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+
+Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name). Список известен клиенту и может быть неполным до серверного обновления.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. GlobalChatChannels
+
+Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name). Список известен клиенту и может быть неполным до серверного обновления.
+
+Array строк имён каналов, отсортированный по имени. Пустая локальная таблица даёт пустой массив.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GlobalChatChannels`.
+
+Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.GlobalChatChannelsList()
-END SUB
+# Прямой вызов
+#
+# Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+#
+# Array строк имён каналов, отсортированный по имени. Пустая локальная таблица даёт пустой
+# массив.
+
+Sub Main()
+    # Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+
+    # Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+    Dim channels = UO.GlobalChatChannelsList()
+    UO.Print(UO.GetArrayLength(channels))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.GlobalChatChannelsList()
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+#
+# Array строк имён каналов, отсортированный по имени. Пустая локальная таблица даёт пустой
+# массив.
+
+Sub Main()
+    # Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name). Список известен клиенту и
+    # может быть неполным до серверного обновления.
+
+    # Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name). Список известен клиенту и может быть неполным до серверного обновления.
+    Dim channels = UO.GlobalChatChannelsList()
+    If UO.GetArrayLength(channels) > 0 Then
+        UO.Print(channels[0])
+    End If
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name). Список известен клиенту и может быть неполным до серверного обновления.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.GlobalChatChannelsList()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
+#
+# Array строк имён каналов, отсортированный по имени. Пустая локальная таблица даёт пустой
+# массив.
+
+Sub Main()
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные
+    # чтения могут видеть разные состояния.
+
+    # Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+    Dim before = UO.GlobalChatChannelsList()
+    UO.Wait(500)
+    Dim after = UO.GlobalChatChannelsList()
+    UO.Print(before)
+    UO.Print(after)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR result = UO.GlobalChatChannelsList()
-    UO.Print(CStr(result))
-END SUB
+- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-GlobalChatChannelsList) · [en](API-UO-GlobalChatChannelsList-en) · [uk](API-UO-GlobalChatChannelsList-uk) · [de](API-UO-GlobalChatChannelsList-de) · [fr](API-UO-GlobalChatChannelsList-fr) · [it](API-UO-GlobalChatChannelsList-it) · [es](API-UO-GlobalChatChannelsList-es) · [zh-tw](API-UO-GlobalChatChannelsList-zh-tw) · [ja](API-UO-GlobalChatChannelsList-ja) · [ko](API-UO-GlobalChatChannelsList-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return StringArray(bridge.GlobalChatChannels());
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

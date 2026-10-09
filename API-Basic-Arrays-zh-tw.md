@@ -39,6 +39,7 @@ DIM 與 REDIM 不回傳值（Unit）。items[i] 回傳儲存值及其實際種�
 - 只支援從零開始的索引。DIM items[2]=5 及 REDIM 的行內初始化式會以 SC014 拒絕；請逐格另行指派。錯誤索引、缺少元素或未初始化的讀取會產生可捕捉錯誤。
 - 這是本專案的 Basic 方言；動態元素種類及多維 PRESERVE 與 VB.NET 型別化陣列不同。儲存的布林值使用 1/0；一般數字或陣列長度並非成功旗標。
 - RETURN array 回傳陣列參照，建立函式結束後資料仍有效。將結果指定給其他變數不會複製元素，因此共用函式可為 Module 欄位建立陣列。不同的腳本啟動在重新執行 DIM 時會建立各自的新陣列。
+- DIM / index: 浮點值先向零截去小數，所得整數必須落在 -2147483648..2147483647。NaN、無限大或溢位會引發可由 TRY/CATCH 處理的錯誤。檢查在使用結果前進行，不會將數字限制為最接近的邊界值。
 
 ## 範例
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-zh-tw)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

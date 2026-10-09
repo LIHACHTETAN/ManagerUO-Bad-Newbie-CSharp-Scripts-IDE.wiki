@@ -37,6 +37,7 @@ left MOD right
 - 정수 +, -, *, 부호 반전은 오버플로 시 하위 32비트를 유지하며 더 큰 정수형으로 자동 확장하지 않습니다. 근삿값을 허용하는 큰 계산은 먼저 피연산자를 Decimal로 바꿀 수 있습니다. 부동소수점에는 이진 반올림 오차가 있습니다.
 - 일반 숫자 연산자는 텍스트를 자동으로 해석하지 않습니다. String+String은 문자열을 연결하고 String+Integer는 실패합니다. 숫자 텍스트는 CDbl 등으로 명시적으로 변환하세요. 중위 MOD는 별도 BasicMod 함수보다 정수 텍스트를 엄격하게 해석합니다.
 - 평가기에서 식의 순서대로 피연산자를 계산하고 연산자 토큰을 선택하여 InjectionValue를 만듭니다. 괄호 안의 식은 먼저 끝납니다. 피연산자 자체가 해당 API를 호출하지 않는 한 이동, 대기, 네트워크 요청은 발생하지 않습니다.
+- MOD: 부동소수점 값은 먼저 0 방향으로 소수부를 버립니다. 결과 정수는 -2147483648..2147483647 안에 있어야 합니다. NaN, 무한대, 오버플로는 TRY/CATCH로 처리할 수 있는 오류입니다. 결과 사용 전에 검사하며 경계값으로 강제 제한하지 않습니다.
 
 ## 예제
 
@@ -107,6 +108,6 @@ Runtime/NumberConversions.cs: ToInt
 
 ---
 
-[en](API-Basic-Arithmetic-en) · [ru](API-Basic-Arithmetic) · [uk](API-Basic-Arithmetic-uk) · [fr](API-Basic-Arithmetic-fr) · [de](API-Basic-Arithmetic-de) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
+[ru](API-Basic-Arithmetic) · [en](API-Basic-Arithmetic-en) · [uk](API-Basic-Arithmetic-uk) · [de](API-Basic-Arithmetic-de) · [fr](API-Basic-Arithmetic-fr) · [it](API-Basic-Arithmetic-it) · [es](API-Basic-Arithmetic-es) · [zh-tw](API-Basic-Arithmetic-zh-tw) · [ja](API-Basic-Arithmetic-ja) · [ko](API-Basic-Arithmetic-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

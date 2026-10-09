@@ -1,96 +1,141 @@
 # UO.LastTile
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Targeting](UO-Topic-targeting)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+Читает сохранённую последнюю tile-цель.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.LastTile() -> String
 UO.LastTile(index:Any) -> Integer
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `index` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `index` — Необязательный Integer 0..3: 0=graphic, 1=X, 2=Y, 3=Z. Вне диапазона — 0. Без индекса возвращается строка всей записи.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Без аргументов String "graphic X Y Z" с десятичными полями; с index — Integer одного поля. Отсутствующая/короткая запись дополняется нулями.
+
+## Поведение
+
+- NormalizeLastTile дополняет недостающие поля до четырёх. Строка не содержит map/hue/serial. Значение 0 может означать настоящий graphic/координату либо отсутствие поля.
+- Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку. WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. LastTile
+
+Читает сохранённую последнюю tile-цель.
+
+NormalizeLastTile дополняет недостающие поля до четырёх. Строка не содержит map/hue/serial. Значение 0 может означать настоящий graphic/координату либо отсутствие поля.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `LastTile`.
+
+#### 2. NormalizeLastTile
+
+NormalizeLastTile дополняет недостающие поля до четырёх. Строка не содержит map/hue/serial. Значение 0 может означать настоящий graphic/координату либо отсутствие поля.
+
+Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку. WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `NormalizeLastTile`.
+
+#### 3. LastTile
+
+Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку. WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
+
+Без аргументов String "graphic X Y Z" с десятичными полями; с index — Integer одного поля. Отсутствующая/короткая запись дополняется нулями.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `LastTile`.
+
+Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку. WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    VAR result = UO.LastTile()
-END SUB
+# Прямой вызов
+#
+# Читает сохранённую последнюю tile-цель.
+#
+# Без аргументов String "graphic X Y Z" с десятичными полями; с index — Integer одного поля.
+# Отсутствующая/короткая запись дополняется нулями.
+
+Sub Main()
+    # Читает сохранённую последнюю tile-цель.
+
+    # Читает сохранённую последнюю tile-цель.
+    UO.Print(UO.LastTile())
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Читает сохранённую последнюю tile-цель.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.LastTile(0)
-END SUB
+# Явный вариант
+#
+# Читает сохранённую последнюю tile-цель.
+#
+# Без аргументов String "graphic X Y Z" с десятичными полями; с index — Integer одного поля.
+# Отсутствующая/короткая запись дополняется нулями.
+
+Sub Main()
+    # NormalizeLastTile дополняет недостающие поля до четырёх. Строка не содержит map/hue/serial.
+    # Значение 0 может означать настоящий graphic/координату либо отсутствие поля.
+
+    # NormalizeLastTile дополняет недостающие поля до четырёх. Строка не содержит map/hue/serial. Значение 0 может означать настоящий graphic/координату либо отсутствие поля.
+    UO.Print(UO.LastTile(1))
+    UO.Print(UO.LastTile(2))
+    UO.Print(UO.LastTile(3))
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- NormalizeLastTile дополняет недостающие поля до четырёх. Строка не содержит map/hue/serial. Значение 0 может означать настоящий graphic/координату либо отсутствие поля.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR result = UO.LastTile()
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Читает сохранённую последнюю tile-цель.
+#
+# Без аргументов String "graphic X Y Z" с десятичными полями; с index — Integer одного поля.
+# Отсутствующая/короткая запись дополняется нулями.
+
+Sub Main()
+    # Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку.
+    # WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
+
+    # Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку. WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
+    Dim graphic = UO.LastTile(0)
+    Dim x = UO.LastTile(1)
+    Dim y = UO.LastTile(2)
+    Dim z = UO.LastTile(3)
+    UO.Print(STR(graphic) & " " & STR(x) & " " & STR(y) & " " & STR(z))
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB Main()
-    VAR arg1 = 0 # index
-    VAR result = UO.LastTile(arg1)
-    UO.Print(CStr(result))
-END SUB
-```
+- Команда только читает сохранённую tile-цель; не создаёт target и не выбирает новую клетку. WaitTargetTile("lasttile") использует отдельную проверку наличия записи.
 
-### Пример 5
+---
 
-```vb
-SUB Main()
-    VAR result = UO.LastTile()
-    IF len(result) > 0 THEN
-        UO.Print(result)
-    ELSE
-        UO.Print('Empty')
-    END IF
-END SUB
-```
+[ru](API-UO-LastTile) · [en](API-UO-LastTile-en) · [uk](API-UO-LastTile-uk) · [de](API-UO-LastTile-de) · [fr](API-UO-LastTile-fr) · [it](API-UO-LastTile-it) · [es](API-UO-LastTile-es) · [zh-tw](API-UO-LastTile-zh-tw) · [ja](API-UO-LastTile-ja) · [ko](API-UO-LastTile-ko)
 
-### Пример 6
-
-```vb
-SUB Main()
-    VAR result = UO.LastTile()
-    IF contains(LCase(result), 'example') THEN
-        UO.Print('Match')
-    END IF
-END SUB
-```
-
-<details>
-<summary>Реализация и проверка контракта </summary>
-
-- `InjectionScript.Runtime.InjectionApiUO.LastTile`
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

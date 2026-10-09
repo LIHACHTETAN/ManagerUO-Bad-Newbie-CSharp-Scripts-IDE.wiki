@@ -1,83 +1,130 @@
 # UO.UseVirtue
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Quests & Virtues](UO-Topic-quests-virtues)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Активирует указанную добродетель.
+Запрашивает применение добродетели.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.UseVirtue(VirtueName:Any) -> Any
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `VirtueName` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `VirtueName` — Имя honor/sacrifice/valor/compassion/honesty/humility/justice/spirituality без учёта регистра, с удалением крайних пробелов, либо decimal-текст ID 1..8.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
+
+Integer Boolean: 1 — допустимый ID 1..8 отправлен через Send_InvokeVirtueRequest; 0 — неизвестное имя/неверный ID. Это не подтверждение эффекта сервера.
+
+## Поведение
+
+- Имена соответствуют ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing этой функции использует int.TryParse, не 0x-конвертацию.
+- Сама команда не ставит последующую цель и не проверяет очки/доступность добродетели; это определяет сервер.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Запрашивает применение добродетели.
+
+Имена соответствуют ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing этой функции использует int.TryParse, не 0x-конвертацию.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. UseVirtue
+
+Имена соответствуют ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing этой функции использует int.TryParse, не 0x-конвертацию.
+
+Integer Boolean: 1 — допустимый ID 1..8 отправлен через Send_InvokeVirtueRequest; 0 — неизвестное имя/неверный ID. Это не подтверждение эффекта сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `UseVirtue`.
+
+Сама команда не ставит последующую цель и не проверяет очки/доступность добродетели; это определяет сервер.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.UseVirtue('example')
-END SUB
+# Прямой вызов
+#
+# Запрашивает применение добродетели.
+#
+# Integer Boolean: 1 — допустимый ID 1..8 отправлен через Send_InvokeVirtueRequest; 0 —
+# неизвестное имя/неверный ID. Это не подтверждение эффекта сервера.
+
+Sub Main()
+    # Запрашивает применение добродетели.
+
+    # Запрашивает применение добродетели.
+    UO.Print(UO.UseVirtue("Honor"))
+End Sub
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Запрашивает применение добродетели.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR result = UO.UseVirtue(1)
-    UO.Print(CStr(result))
-END SUB
+# Явный вариант
+#
+# Запрашивает применение добродетели.
+#
+# Integer Boolean: 1 — допустимый ID 1..8 отправлен через Send_InvokeVirtueRequest; 0 —
+# неизвестное имя/неверный ID. Это не подтверждение эффекта сервера.
+
+Sub Main()
+    # Имена соответствуют ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6,
+    # Justice=7, Spirituality=8. Numeric parsing этой функции использует int.TryParse, не
+    # 0x-конвертацию.
+
+    # Имена соответствуют ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing этой функции использует int.TryParse, не 0x-конвертацию.
+    UO.Print(UO.UseVirtue("1"))
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Имена соответствуют ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing этой функции использует int.TryParse, не 0x-конвертацию.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # VirtueName
-    VAR result = UO.UseVirtue(arg1)
-    UO.Print(CStr(result))
-END SUB
+# Полная вспомогательная функция
+#
+# Запрашивает применение добродетели.
+#
+# Integer Boolean: 1 — допустимый ID 1..8 отправлен через Send_InvokeVirtueRequest; 0 —
+# неизвестное имя/неверный ID. Это не подтверждение эффекта сервера.
+
+Sub Main()
+    # Сама команда не ставит последующую цель и не проверяет очки/доступность добродетели; это
+    # определяет сервер.
+
+    # Сама команда не ставит последующую цель и не проверяет очки/доступность добродетели; это определяет сервер.
+    Dim accepted = UO.UseVirtue("Honor")
+    If accepted Then
+        UO.Print("Virtue request sent")
+    End If
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
 
-```vb
-SUB ReadResult()
-    VAR arg1 = 1 # VirtueName
-    VAR result = UO.UseVirtue(arg1)
-    UO.Print(CStr(result))
-END SUB
+- Сама команда не ставит последующую цель и не проверяет очки/доступность добродетели; это определяет сервер.
 
-SUB Main()
-    ReadResult()
-END SUB
-```
+---
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+[ru](API-UO-UseVirtue) · [en](API-UO-UseVirtue-en) · [uk](API-UO-UseVirtue-uk) · [de](API-UO-UseVirtue-de) · [fr](API-UO-UseVirtue-fr) · [it](API-UO-UseVirtue-it) · [es](API-UO-UseVirtue-es) · [zh-tw](API-UO-UseVirtue-zh-tw) · [ja](API-UO-UseVirtue-ja) · [ko](API-UO-UseVirtue-ko)
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
-
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
-
-```csharp
-return new InjectionValue(bridge.UseVirtue(Text(0)));
-```
-
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

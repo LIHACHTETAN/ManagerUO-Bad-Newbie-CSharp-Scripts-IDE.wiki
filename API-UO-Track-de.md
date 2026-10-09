@@ -1,11 +1,9 @@
 # UO.Track
 
-[Русский](API-UO-Track) · [English](API-UO-Track-en) · [Українська](API-UO-Track-uk) · [Deutsch](API-UO-Track-de) · [Français](API-UO-Track-fr) · [Italiano](API-UO-Track-it) · [Español](API-UO-Track-es) · [繁體中文](API-UO-Track-zh-tw) · [日本語](API-UO-Track-ja) · [한국어](API-UO-Track-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Setzt oder entfernt einen lokalen Richtungspfeil zum Rückkehrpunkt. Kein Tracking-Skill, keine Kreaturensuche und keine Bewegung.
 
@@ -19,8 +17,10 @@ UO.Track(flagRaw:Any, x:Any, y:Any) -> Unit
 
 ## Parameter
 
-- `flag / flagRaw` — 0 entfernt, jeder andere Integer zeigt den lokalen Pfeil. Track() und Track(1) markieren aktuelle X/Y; Track(1,x,y) die Zielstelle, Track(0,x,y) ignoriert Koordinaten. Keine registrierte Form mit zwei Argumenten.
-- `x, y` — Zellenkoordinaten der aktuellen Karte, keine Pixel. Kein Z/Kartenargument. Gültige Stelle wählen; keine Prüfung der Begehbarkeit, Route oder bewegten Ziele.
+- `flag` — 0 entfernt, jeder andere Integer zeigt den lokalen Pfeil. Track() und Track(1) markieren aktuelle X/Y; Track(1,x,y) die Zielstelle, Track(0,x,y) ignoriert Koordinaten. Keine registrierte Form mit zwei Argumenten.
+- `flagRaw` — 0 entfernt, jeder andere Integer zeigt den lokalen Pfeil. Track() und Track(1) markieren aktuelle X/Y; Track(1,x,y) die Zielstelle, Track(0,x,y) ignoriert Koordinaten. Keine registrierte Form mit zwei Argumenten.
+- `x` — Zellenkoordinaten der aktuellen Karte, keine Pixel. Kein Z/Kartenargument. Gültige Stelle wählen; keine Prüfung der Begehbarkeit, Route oder bewegten Ziele.
+- `y` — Zellenkoordinaten der aktuellen Karte, keine Pixel. Kein Z/Kartenargument. Gültige Stelle wählen; keine Prüfung der Begehbarkeit, Route oder bewegten Ziele.
 
 ## Rückgabewert
 
@@ -134,3 +134,9 @@ END SUB
 **Erläuterung der Parameter und Ausführung:**
 
 - MarkIfDistant markiert nur Ziele weiter als zwei Zellen, sonst entfernt es den Marker. Keine Bewegung/Ankunftswarteschleife.
+
+---
+
+[ru](API-UO-Track) · [en](API-UO-Track-en) · [uk](API-UO-Track-uk) · [de](API-UO-Track-de) · [fr](API-UO-Track-fr) · [it](API-UO-Track-it) · [es](API-UO-Track-es) · [zh-tw](API-UO-Track-zh-tw) · [ja](API-UO-Track-ja) · [ko](API-UO-Track-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

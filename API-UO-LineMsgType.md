@@ -1,10 +1,9 @@
 # UO.LineMsgType
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Journal](UO-Topic-journal)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Возвращает тип сетевого сообщения выбранной записи журнала.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.LineMsgType() -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,9 +26,34 @@ Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 L
 - Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
 - Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска.
 
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Возвращает тип сетевого сообщения выбранной записи журнала.
+
+Зарегистрированные формы:
+```text
+UO.LineMsgType() -> Any
+```
+
+Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
+
+Проверенный фрагмент C#:
+```csharp
+case "linemsgtype": return new InjectionValue(selectedJournalEntry?.MessageType ?? 0);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8 Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255 Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних примеров.
+
+
 ## Примеры
 
-### Пример 1. Читать поле после поиска
+### Читать поле после поиска
 
 ```vb
 # Читать поле после поиска
@@ -63,7 +85,7 @@ END SUB
 - notice — пример искомого текста. Getter вызывается без параметров только после успешного поиска.
 - Integer — код MessageType: 0 Regular, 1 System, 2 Emote, 3 Limit3Spell, 6 Label, 7 Focus, 8 Whisper, 9 Yell, 10 Spell, 13 Guild, 14 Alliance, 15 Command, 16 GmChat, 192 Encoded, 255 Party. Без выбора 0. Это коды Classic UO; не заменяйте их отличающимися числами из сторонних примеров.
 
-### Пример 2. Прочитать поле конкретной строки
+### Прочитать поле конкретной строки
 
 ```vb
 # Прочитать поле конкретной строки
@@ -93,7 +115,7 @@ END SUB
 - Journal(0) выбирает новую запись. index и value читаются до Print.
 - Проверка index позволяет отличить отсутствие записи от допустимого нулевого или пустого поля.
 
-### Пример 3. Сохранить поле перед следующим поиском
+### Сохранить поле перед следующим поиском
 
 ```vb
 # Сохранить поле перед следующим поиском
@@ -122,3 +144,9 @@ END SUB
 
 - Первый поиск выбирает success, второй заменяет или сбрасывает выбор. saved уже содержит копию нужного поля.
 - Сохранённая VAR не меняется при новом поиске, очистке или поступлении сообщений.
+
+---
+
+[ru](API-UO-LineMsgType) · [en](API-UO-LineMsgType-en) · [uk](API-UO-LineMsgType-uk) · [de](API-UO-LineMsgType-de) · [fr](API-UO-LineMsgType-fr) · [it](API-UO-LineMsgType-it) · [es](API-UO-LineMsgType-es) · [zh-tw](API-UO-LineMsgType-zh-tw) · [ja](API-UO-LineMsgType-ja) · [ko](API-UO-LineMsgType-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

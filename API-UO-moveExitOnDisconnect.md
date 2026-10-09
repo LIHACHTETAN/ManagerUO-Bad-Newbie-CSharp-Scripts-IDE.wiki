@@ -1,10 +1,9 @@
 # UO.moveExitOnDisconnect
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Movement](UO-Topic-movement)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Прекращение/отказ движения при отключённом соединении.
 
@@ -14,8 +13,6 @@ ClassicUO • Runtime API
 UO.moveExitOnDisconnect() -> Any
 UO.moveExitOnDisconnect(value:Any) -> Any
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -29,10 +26,37 @@ Integer — текущее сохранённое значение. Без ар�
 
 - Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
 - Возврат исходного значения показан для обычного завершения. После аварийной остановки следующие строки восстановления не выполняются.
+- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Прекращение/отказ движения при отключённом соединении.
+
+Зарегистрированные формы:
+```text
+UO.moveExitOnDisconnect() -> Any
+UO.moveExitOnDisconnect(value:Any) -> Any
+```
+
+Настройка хранится в состоянии runtime и используется соответствующими командами при запуске; изменение не переписывает уже построенный путь автоматически.
+
+Проверенный фрагмент C#:
+```csharp
+case "moveexitondisconnect": if (arguments.Length > 0) state.MoveExitOnDisconnect = Arg(0) != 0 ? 1 : 0; return new InjectionValue(state.MoveExitOnDisconnect);
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+Integer — текущее сохранённое значение. Без аргумента только читает; с аргументом возвращает значение после применения правил выше. Это настройка, не результат движения.
+
 
 ## Примеры
 
-### Пример 1. Прочитать настройку
+### Прочитать настройку
 
 ```vb
 # Прочитать настройку
@@ -56,7 +80,7 @@ END SUB
 - Аргументов нет, состояние не меняется.
 - value — числовое значение этой настройки.
 
-### Пример 2. Установить явное значение
+### Установить явное значение
 
 ```vb
 # Установить явное значение
@@ -81,7 +105,7 @@ END SUB
 - value=1. 0 выключает, ненулевое становится 1. Отключение проверки не позволяет двигаться на сервере без соединения.
 - applied показывает сохранённое значение, а не успешное достижение цели.
 
-### Пример 3. Применить на один участок скрипта
+### Применить на один участок скрипта
 
 ```vb
 # Применить на один участок скрипта
@@ -107,3 +131,9 @@ END SUB
 
 - previous хранит исходную настройку; NewMoveXY ограничен 3000 мс.
 - Последняя команда восстанавливает настройку после обычного возврата движения.
+
+---
+
+[ru](API-UO-moveExitOnDisconnect) · [en](API-UO-moveExitOnDisconnect-en) · [uk](API-UO-moveExitOnDisconnect-uk) · [de](API-UO-moveExitOnDisconnect-de) · [fr](API-UO-moveExitOnDisconnect-fr) · [it](API-UO-moveExitOnDisconnect-it) · [es](API-UO-moveExitOnDisconnect-es) · [zh-tw](API-UO-moveExitOnDisconnect-zh-tw) · [ja](API-UO-moveExitOnDisconnect-ja) · [ko](API-UO-moveExitOnDisconnect-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

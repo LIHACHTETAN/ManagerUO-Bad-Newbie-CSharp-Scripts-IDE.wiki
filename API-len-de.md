@@ -1,13 +1,9 @@
 # len
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-len) · [English](API-len-en) · [Українська](API-len-uk) · [Deutsch](API-len-de) · [Français](API-len-fr) · [Italiano](API-len-it) · [Español](API-len-es) · [繁體中文](API-len-zh-tw) · [日本語](API-len-ja) · [한국어](API-len-ko)
-
-[ASC](API-ASC-de) · [Chr](API-Chr-de) · [len](API-len-de) · [StrComp](API-StrComp-de)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Prüft Textlänge oder die Länge der Textdarstellung einer Zahl.
 
@@ -36,13 +32,13 @@ Integer: Anzahl UTF-16-Einheiten, bei leerem Text 0. Emoji können 2 belegen; ko
 
 String liest Length; Zahlen werden erst kulturunabhängig formatiert. Der Ausgangswert bleibt unverändert.
 
-#### 1. InternalSubrutines.Len
+#### 1. Len
 
 String liest Length; Zahlen werden erst kulturunabhängig formatiert. Der Ausgangswert bleibt unverändert.
 
 Integer: Anzahl UTF-16-Einheiten, bei leerem Text 0. Emoji können 2 belegen; kombinierende Zeichen zählen getrennt. Zahlen liefern Textlänge statt Speichergröße. Für Arrays GetArrayLength verwenden.
 
-Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; Funktion `InternalSubrutines.Len`.
+Projektquelle: `external/InjectionScript/src/InjectionScript/Runtime/InternalSubrutines.cs`; Funktion `Len`.
 
 Keine Bytes, Pixel oder sichtbaren Glyphen. Abschneiden kann Surrogatpaare teilen; das Kürzungsbeispiel verwendet ASCII.
 
@@ -133,3 +129,9 @@ END SUB
 
 - Emoji-Länge 2, Text -125 mit Minuszeichen Länge 4: Ergebnis 2|4.
 - Lokale Verarbeitung von Beispieldaten mit Rückgabewert. Es werden weder Chatnachrichten gesendet noch Skripte gestoppt, Gegenstände bewegt oder Server angesprochen.
+
+---
+
+[ru](API-len) · [en](API-len-en) · [uk](API-len-uk) · [de](API-len-de) · [fr](API-len-fr) · [it](API-len-it) · [es](API-len-es) · [zh-tw](API-len-zh-tw) · [ja](API-len-ja) · [ko](API-len-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

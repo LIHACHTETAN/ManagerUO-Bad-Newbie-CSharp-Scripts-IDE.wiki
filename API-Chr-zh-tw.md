@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-zh-tw) · [Chr](API-Chr-zh-tw) · [len](API-len-zh-tw) · [StrComp](API-StrComp-zh-tw)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 建立 Unicode 或控制字元，用來組合文字。
 
@@ -34,13 +30,13 @@ Chr(value:Integer) -> String
 
 BasicChr 限制代碼後呼叫 ConvertFromUtf32；大於 0xFFFF 的有效代碼建立代理對。
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr 限制代碼後呼叫 ConvertFromUtf32；大於 0xFFFF 的有效代碼建立代理對。
 
 包含一或兩個 UTF-16 碼元的 String。Chr(0) 是 NUL，不是空字串；emoji 佔兩碼元，ASC 不會還原其完整代碼。
 
-專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 函式 `BasicChr / Char.ConvertFromUtf32`.
+專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 函式 `BasicChr`.
 
 需要 Integer，不能直接傳 Decimal。Tab 與換行是文字字元，不是按鍵；呈現方式取決於顯示元件。
 
@@ -124,3 +120,9 @@ End Function
 
 - SafeCharacter 在錯誤時傳回空文字。0x1F600 有效，Len 得到 2，雖然只有一個 Unicode 純量。
 - 僅在本機處理範例資料並傳回值；不傳送聊天、不停止腳本、不移動物品，也不連線至伺服器。
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

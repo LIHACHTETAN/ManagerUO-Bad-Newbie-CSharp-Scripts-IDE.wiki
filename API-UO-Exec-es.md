@@ -1,11 +1,9 @@
 # UO.Exec
 
-[Русский](API-UO-Exec) · [English](API-UO-Exec-en) · [Українська](API-UO-Exec-uk) · [Deutsch](API-UO-Exec-de) · [Français](API-UO-Exec-fr) · [Italiano](API-UO-Exec-it) · [Español](API-UO-Exec-es) · [繁體中文](API-UO-Exec-zh-tw) · [日本語](API-UO-Exec-ja) · [한국어](API-UO-Exec-ko)
-
-[UO.Exec](API-UO-Exec-es) · [UO.Launch](API-UO-Launch-es) · [UO.CallSub](API-UO-CallSub-es) · [UO.FunRunning](API-UO-FunRunning-es) · [UO.SubExists](API-UO-SubExists-es)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: es -->
 
 Ejecuta un comando escrito en formato de consola, útil para construir su nombre o argumentos como texto. Una llamada directa UO.UseSkill("Hiding") suele ser más clara. No evalúa código Basic arbitrario.
 
@@ -42,13 +40,13 @@ Se conservan las barras inversas de Windows/UNC. Duplique una barra final justo 
 
 Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; función `Tokenize`.
 
-#### 2. Exec / CallNativeSubrutine
+#### 2. Exec
 
 Primero busca un manejador UO compatible; después una Sub/Function local del runtime con el número correcto de argumentos. La llamada local es síncrona. La forma especial exec NombreProcedimiento solicita al gestor una tarea independiente sin argumentos; un nombre desconocido en esa forma no inicia nada. No es una ruta de archivo.
 
 Unit: sin valor. Descarta el resultado del comando o Function local; para obtenerlo use una llamada directa. El retorno no confirma ninguna acción del servidor.
 
-Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; función `Exec / CallNativeSubrutine`.
+Código del proyecto: `external/InjectionScript/src/InjectionScript/Runtime/InjectionRuntime.cs`; función `Exec`.
 
 Son etapas de implementación del cliente, no comandos Basic adicionales. Los procedimientos auxiliares se definen completos.
 
@@ -167,3 +165,9 @@ END SUB
 **Explicación de los parámetros y la ejecución:**
 
 - Sustituya por un archivo Basic existente con Main. startscript carga el archivo y solicita Main. Las comillas internas pertenecen al comando de consola. Revise errores en IDE: Exec no confirma el inicio.
+
+---
+
+[ru](API-UO-Exec) · [en](API-UO-Exec-en) · [uk](API-UO-Exec-uk) · [de](API-UO-Exec-de) · [fr](API-UO-Exec-fr) · [it](API-UO-Exec-it) · [es](API-UO-Exec-es) · [zh-tw](API-UO-Exec-zh-tw) · [ja](API-UO-Exec-ja) · [ko](API-UO-Exec-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

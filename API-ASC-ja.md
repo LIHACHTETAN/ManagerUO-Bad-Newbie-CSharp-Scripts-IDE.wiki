@@ -1,13 +1,9 @@
 # ASC
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-ASC) · [English](API-ASC-en) · [Українська](API-ASC-uk) · [Deutsch](API-ASC-de) · [Français](API-ASC-fr) · [Italiano](API-ASC-it) · [Español](API-ASC-es) · [繁體中文](API-ASC-zh-tw) · [日本語](API-ASC-ja) · [한국어](API-ASC-ko)
-
-[ASC](API-ASC-ja) · [Chr](API-Chr-ja) · [len](API-len-ja) · [StrComp](API-StrComp-ja)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ja -->
 
 文字コードまたは整数設定を読み取ります。引数の数で処理が変わります。
 
@@ -20,7 +16,8 @@ ASC(value:String) -> Integer
 
 ## パラメーター
 
-- `value / text` — String。1 引数は最初の UTF-16 コード単位、2 引数は符号と前後の空白を許す十進数または 0x 十六進文字列全体を読み取ります。
+- `value` — String。1 引数は最初の UTF-16 コード単位、2 引数は符号と前後の空白を許す十進数または 0x 十六進文字列全体を読み取ります。
+- `text` — String。1 引数は最初の UTF-16 コード単位、2 引数は符号と前後の空白を許す十進数または 0x 十六進文字列全体を読み取ります。
 - `defaultValue` — 解析失敗時の Integer 代替値。2 引数形式でのみ必須です。
 
 ## 戻り値
@@ -36,13 +33,13 @@ Integer。文字コード 0..65535、空文字列は 0。2 引数形式は Int32
 
 1 引数では text[0] またはゼロ。2 引数では TryStr2Int を呼び、数値または代替値を返します。
 
-#### 1. BasicAsc / Asc / NumberConversions.TryStr2Int
+#### 1. BasicAsc
 
 1 引数では text[0] またはゼロ。2 引数では TryStr2Int を呼び、数値または代替値を返します。
 
 Integer。文字コード 0..65535、空文字列は 0。2 引数形式は Int32 または代替値。十進オーバーフローは失敗し、0xFFFFFFFF までの十六進数は符号付き 32 ビットとして扱うため 0xFFFFFFFF は -1 です。小数や接尾文字は拒否します。
 
-プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 関数 `BasicAsc / Asc / NumberConversions.TryStr2Int`.
+プロジェクトのソース: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 関数 `BasicAsc`.
 
 成功フラグではありません。地域依存の ANSI ではなく Unicode です。絵文字では先頭サロゲートを返します。代替値と正常値が重ならないよう、設定の許容範囲外を選んでください。
 
@@ -134,3 +131,9 @@ End Function
 
 - ReadQuantity は 1..100 を要求します。"invalid" は -1、"50" なら 50。スタックは変更しません。
 - サンプルデータをローカルで処理して値を返します。チャット送信、スクリプト停止、アイテム移動、サーバー通信は行いません。
+
+---
+
+[ru](API-ASC) · [en](API-ASC-en) · [uk](API-ASC-uk) · [de](API-ASC-de) · [fr](API-ASC-fr) · [it](API-ASC-it) · [es](API-ASC-es) · [zh-tw](API-ASC-zh-tw) · [ja](API-ASC-ja) · [ko](API-ASC-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

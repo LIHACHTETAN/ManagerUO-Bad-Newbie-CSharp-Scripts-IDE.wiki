@@ -2,7 +2,7 @@
 
 [Home](Home) · [BASIC](Basic-Language-Manual) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Examples](Examples-and-Recipes) · [Languages](Languages)
 
-![ClassicUO Age of Power — 키이우, 전사, 우크라이나 상징](images/wiki-hero-kyiv-warrior.png)
+
 
 ## 상세 안내
 

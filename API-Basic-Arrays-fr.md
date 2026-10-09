@@ -39,6 +39,7 @@ DIM et REDIM ne renvoient aucune valeur (Unit). items[i] renvoie la valeur et so
 - Indices à partir de zéro uniquement. DIM items[2]=5 et les initialiseurs REDIM sont refusés avec SC014 ; affecter les cases séparément. Mauvais indice ou lecture non initialisée provoquent des erreurs interceptables.
 - Ce dialecte diffère des tableaux typés VB.NET par les types dynamiques et PRESERVE multidimensionnel. Un booléen stocké utilise 1/0 ; un nombre quelconque ou une longueur n’est pas un indicateur de succès.
 - RETURN array renvoie la référence du tableau ; son stockage survit à la fonction créatrice. Affecter le résultat ne copie pas les éléments. Une fonction partagée peut créer un tableau pour un champ Module. Chaque nouveau lancement crée ses propres tableaux lorsque DIM est exécuté.
+- DIM / index: Un nombre flottant est d’abord tronqué vers zéro. L’entier obtenu doit tenir dans -2147483648..2147483647 ; NaN, l’infini et le dépassement provoquent une erreur interceptable par TRY/CATCH. La vérification précède l’utilisation ; le nombre n’est pas ramené à la borne la plus proche.
 
 ## Exemples
 
@@ -116,6 +117,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-Arrays-en) · [ru](API-Basic-Arrays) · [uk](API-Basic-Arrays-uk) · [fr](API-Basic-Arrays-fr) · [de](API-Basic-Arrays-de) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
+[ru](API-Basic-Arrays) · [en](API-Basic-Arrays-en) · [uk](API-Basic-Arrays-uk) · [de](API-Basic-Arrays-de) · [fr](API-Basic-Arrays-fr) · [it](API-Basic-Arrays-it) · [es](API-Basic-Arrays-es) · [zh-tw](API-Basic-Arrays-zh-tw) · [ja](API-Basic-Arrays-ja) · [ko](API-Basic-Arrays-ko)
 
-[Basic](Basic-Language-Manual-fr)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

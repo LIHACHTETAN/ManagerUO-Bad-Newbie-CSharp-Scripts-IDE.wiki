@@ -1,11 +1,9 @@
 # UO.Launch
 
-[Русский](API-UO-Launch) · [English](API-UO-Launch-en) · [Українська](API-UO-Launch-uk) · [Deutsch](API-UO-Launch-de) · [Français](API-UO-Launch-fr) · [Italiano](API-UO-Launch-it) · [Español](API-UO-Launch-es) · [繁體中文](API-UO-Launch-zh-tw) · [日本語](API-UO-Launch-ja) · [한국어](API-UO-Launch-ko)
-
-[UO.Exec](API-UO-Exec-zh-tw) · [UO.Launch](API-UO-Launch-zh-tw) · [UO.CallSub](API-UO-CallSub-zh-tw) · [UO.FunRunning](API-UO-FunRunning-zh-tw) · [UO.SubExists](API-UO-SubExists-zh-tw)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: zh-tw -->
 
 要求作業系統開啟本機程式或文件，例如戰利品報告或外部工具。Basic 腳本應使用 StartScript。
 
@@ -47,13 +45,13 @@ Integer：Process.Start 回傳程序物件時為 1（True），否則 0（False�
 
 專案原始碼: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; 函式 `CompactLaunch`.
 
-#### 2. Launch / Process.Start
+#### 2. Launch
 
 Launch 不等待結束、不讀取 stdout/stderr，也不因腳本停止而終止外部程式。hidden 不保證所有 GUI 視窗不可見。要求後會釋放 Process 物件，已啟動的程式繼續執行。
 
 Integer：Process.Start 回傳程序物件時為 1（True），否則 0（False）；可比較 1/True。不是 PID、結束代碼或完成確認。例外會顯示錯誤並回傳 0。文件可能由既有程式開啟而沒有新程序，所以 0 不一定代表文件未開啟。
 
-專案原始碼: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 函式 `Launch / Process.Start`.
+專案原始碼: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; 函式 `Launch`.
 
 以下是用戶端的實作階段，不是額外的 Basic 命令。範例輔助程序都有完整定義。
 
@@ -130,3 +128,9 @@ END SUB
 **參數與執行說明:**
 
 - Windows/cmd.exe 在腳本目錄建立或覆寫 log-files.txt，列出 *.log。第三個空參數使用腳本目錄，True 隱藏主控台。Main 的 True 只確認程序啟動：檔案可能尚未完成；找不到日誌或工具錯誤不會改變已回傳的結果。
+
+---
+
+[ru](API-UO-Launch) · [en](API-UO-Launch-en) · [uk](API-UO-Launch-uk) · [de](API-UO-Launch-de) · [fr](API-UO-Launch-fr) · [it](API-UO-Launch-it) · [es](API-UO-Launch-es) · [zh-tw](API-UO-Launch-zh-tw) · [ja](API-UO-Launch-ja) · [ko](API-UO-Launch-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,10 +1,9 @@
 # UO.AddFindList
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Search](UO-Topic-search)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Добавляет правило type/hue в именованный набор для UO.FindList. Набор позволяет повторно искать несколько видов предметов или тел mobiles и задавать приоритет типов порядком добавления.
 
@@ -14,8 +13,6 @@
 UO.AddFindList(list:Any, type:Any) -> Unit
 UO.AddFindList(list:Any, type:Any, color:Any) -> Unit
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -60,7 +57,7 @@ Unit: возвращаемого значения нет. Не присваив�
 
 ## Примеры
 
-### Пример 1. Подготовить собственный набор добычи и получить результаты
+### Подготовить собственный набор добычи и получить результаты
 
 ```vb
 SUB BuildLoot()
@@ -91,7 +88,7 @@ END SUB
 - 0x0EED — золото, 0x0F7A — второй graphic набора. При других данных сервера замените graphics. Полная процедура BuildLoot приведена выше.
 - FindCount(item) читает количество единиц конкретного стека; GetFoundItems содержит distinct serial. Никакого переноса этот пример не выполняет.
 
-### Пример 2. Искать только предмет нужной окраски в рюкзаке
+### Искать только предмет нужной окраски в рюкзаке
 
 ```vb
 SUB Main()
@@ -109,7 +106,7 @@ END SUB
 
 - 0x0044 фильтрует hue; это не serial. backpack ищет прямое содержимое рюкзака. AddObject сохраняет выбранный объект под именем в этом runtime.
 
-### Пример 3. Типы тел и несколько значений notoriety
+### Типы тел и несколько значений notoriety
 
 ```vb
 SUB Main()
@@ -127,3 +124,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - В каждой записи отсутствующий color означает любой hue. Строка "5|6" разрешает два кода notoriety; этот фильтр исключает обычные Item. Поиск не атакует и не запускает Follow.
+
+---
+
+[ru](API-UO-AddFindList) · [en](API-UO-AddFindList-en) · [uk](API-UO-AddFindList-uk) · [de](API-UO-AddFindList-de) · [fr](API-UO-AddFindList-fr) · [it](API-UO-AddFindList-it) · [es](API-UO-AddFindList-es) · [zh-tw](API-UO-AddFindList-zh-tw) · [ja](API-UO-AddFindList-ja) · [ko](API-UO-AddFindList-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

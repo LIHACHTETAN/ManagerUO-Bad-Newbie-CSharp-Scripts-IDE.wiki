@@ -1,86 +1,128 @@
 # UO.SetPauseScriptOnDisconnectStatus
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Scripts & Runtime](UO-Topic-scripts-runtime)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Operates on the active Basic/ClassicUO runtime, network or profile state through the registered implementation route.
+Меняет правило паузы скриптов при потере соединения.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.SetPauseScriptOnDisconnectStatus(Value:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `Value` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `Value` — 0 выключает; любое ненулевое целое включает.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-`Value` — TRUE/FALSE or 1/0.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
+- Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
+
+### Внутренние функции: от вызова до результата
+
+Этапы ниже указывают реальные методы проекта и поток данных этой команды. Функции скрипта определены в примерах.
+
+#### 1. ExecuteClientApiCompatibility
+
+Меняет правило паузы скриптов при потере соединения.
+
+SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteClientApiCompatibility`.
+
+#### 2. SetPauseScriptOnDisconnectStatus
+
+SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
+
+Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `SetPauseScriptOnDisconnectStatus`.
+
+Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Прямой вызов
 
 ```vb
-SUB Main()
-    UO.SetPauseScriptOnDisconnectStatus(TRUE)
-END SUB
-```
+# Прямой вызов
+#
+# Меняет правило паузы скриптов при потере соединения.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-### Пример 2
+Sub Main()
+    # Меняет правило паузы скриптов при потере соединения.
 
-```vb
-SUB Main()
+    # Меняет правило паузы скриптов при потере соединения.
     UO.SetPauseScriptOnDisconnectStatus(1)
-END SUB
+End Sub
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Меняет правило паузы скриптов при потере соединения.
+
+### Явный вариант
 
 ```vb
-SUB Main()
-    VAR arg1 = 1 # Value
-    UO.SetPauseScriptOnDisconnectStatus(arg1)
-END SUB
+# Явный вариант
+#
+# Меняет правило паузы скриптов при потере соединения.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+Sub Main()
+    # SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже
+    # запущенные скрипты не получают здесь команду PauseResumeScript.
+
+    # SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
+    UO.SetPauseScriptOnDisconnectStatus(0)
+End Sub
 ```
 
-### Пример 4
+**Разбор параметров и выполнения:**
+
+- SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
+
+### Полная вспомогательная функция
 
 ```vb
-SUB ReadResult()
-    VAR arg1 = 1 # Value
-    UO.SetPauseScriptOnDisconnectStatus(arg1)
-END SUB
+# Полная вспомогательная функция
+#
+# Меняет правило паузы скриптов при потере соединения.
+#
+# Unit — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
 
-SUB Main()
-    ReadResult()
-END SUB
+Sub Main()
+    # Меняет настройку клиента. Значение не является результатом проверки соединения и не
+    # подтверждает обработку сервером.
+
+    # Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
+    ApplyMode(1)
+End Sub
+
+Sub ApplyMode(mode)
+    # mode передаётся отдельным аргументом
+    UO.SetPauseScriptOnDisconnectStatus(mode)
+End Sub
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass38_0.<RegisterClientApiCompatibility>b__0`
+- Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.SetPauseScriptOnDisconnectStatus(Arg(0)); return InjectionValue.Unit;
-```
+[ru](API-UO-SetPauseScriptOnDisconnectStatus) · [en](API-UO-SetPauseScriptOnDisconnectStatus-en) · [uk](API-UO-SetPauseScriptOnDisconnectStatus-uk) · [de](API-UO-SetPauseScriptOnDisconnectStatus-de) · [fr](API-UO-SetPauseScriptOnDisconnectStatus-fr) · [it](API-UO-SetPauseScriptOnDisconnectStatus-it) · [es](API-UO-SetPauseScriptOnDisconnectStatus-es) · [zh-tw](API-UO-SetPauseScriptOnDisconnectStatus-zh-tw) · [ja](API-UO-SetPauseScriptOnDisconnectStatus-ja) · [ko](API-UO-SetPauseScriptOnDisconnectStatus-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

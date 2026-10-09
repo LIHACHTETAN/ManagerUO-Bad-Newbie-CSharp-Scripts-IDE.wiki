@@ -1,97 +1,117 @@
 # UO.Forget
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Items](UO-Topic-items)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Удаляет обьект из памяти Injection.
+Без сообщения удаляет сохранённое имя из runtime Objects.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.Forget(name:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `name` | Значение для данной позиции; назначение и поддерживаемые варианты показаны в описании и примерах. |
+- `name` — Имя записи, преобразуемое в String.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-## Допустимые значения
+Unit — возвращаемого значения нет.
 
-`name` — Quoted BASIC string. Fixed keywords/enums, when present, are listed in Behavior/Notes.
+## Поведение
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+- Ветка вызывает state.Objects.Remove. В отличие от DeleteObject, эта форма не печатает подтверждение и не сообщает об отсутствующем имени. Объект игрового мира не удаляется.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteLegacyManualAlias
+
+Без сообщения удаляет сохранённое имя из runtime Objects. Читается или изменяется состояние `Objects`. Ветка вызывает state.Objects.Remove. В отличие от DeleteObject, эта форма не печатает подтверждение и не сообщает об отсутствующем имени. Объект игрового мира не удаляется.
+
+```csharp
+case "forget": if (arguments.Length > 0) state.Objects.Remove(Text(0)); break;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Удалить временное имя
 
 ```vb
+# Удалить временное имя
+#
+# Без сообщения удаляет сохранённое имя из runtime Objects.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    VAR result = UO.Forget(0)
+    # Удаляется только связь имени с serial.
+
+    # Удаляется только связь имени с serial.
+    UO.EasyObject('temporary',UO.Self())
+    UO.Forget('temporary')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Удаляется только связь имени с serial.
+
+### Отсутствующее имя
 
 ```vb
+# Отсутствующее имя
+#
+# Без сообщения удаляет сохранённое имя из runtime Objects.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.Forget('example')
+    # Отсутствующее имя допускается без сообщения.
+
+    # Отсутствующее имя допускается без сообщения.
+    UO.Forget('missing-example-name')
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Отсутствующее имя допускается без сообщения.
+
+### Имя из переменной
 
 ```vb
-SUB Main()
-    UO.Forget('example')
-END SUB
-```
-
-### Пример 4
-
-```vb
-SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 'example' # name
-        UO.Forget(arg1)
-    END IF
-END SUB
-```
-
-### Пример 5
-
-```vb
-SUB RunAction()
-    VAR arg1 = 'example' # name
-    UO.Forget(arg1)
-END SUB
+# Имя из переменной
+#
+# Без сообщения удаляет сохранённое имя из runtime Objects.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Удаление относится к точной строке name.
+
+    # Удаление относится к точной строке name.
+    VAR name = 'temporary'
+    UO.EasyObject(name,UO.Self())
+    UO.Forget(name)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Удаление относится к точной строке name.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-if (arguments.Length > 0) state.Objects.Remove(Text(0)); break;
-```
+[ru](API-UO-Forget) · [en](API-UO-Forget-en) · [uk](API-UO-Forget-uk) · [de](API-UO-Forget-de) · [fr](API-UO-Forget-fr) · [it](API-UO-Forget-it) · [es](API-UO-Forget-es) · [zh-tw](API-UO-Forget-zh-tw) · [ja](API-UO-Forget-ja) · [ko](API-UO-Forget-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

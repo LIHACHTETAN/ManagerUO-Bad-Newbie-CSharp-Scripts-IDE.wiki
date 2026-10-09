@@ -1,8 +1,6 @@
 # UO.GetPetsCurrent
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: zh-tw -->
@@ -185,4 +183,8 @@ END SUB
 
 - CanAddFollower 是範例完整定義的 BASIC 輔助函式。extraSlots 是新增生物所需欄位，不是 type/ID。依快取回傳 1/True 或 0/False；不會馴服或召喚。實際行動前應再次檢查。
 
-[Русский](API-UO-GetPetsCurrent) · [English](API-UO-GetPetsCurrent-en) · [Українська](API-UO-GetPetsCurrent-uk) · [Deutsch](API-UO-GetPetsCurrent-de) · [Français](API-UO-GetPetsCurrent-fr) · [Italiano](API-UO-GetPetsCurrent-it) · [Español](API-UO-GetPetsCurrent-es) · [繁體中文](API-UO-GetPetsCurrent-zh-tw) · [日本語](API-UO-GetPetsCurrent-ja) · [한국어](API-UO-GetPetsCurrent-ko)
+---
+
+[ru](API-UO-GetPetsCurrent) · [en](API-UO-GetPetsCurrent-en) · [uk](API-UO-GetPetsCurrent-uk) · [de](API-UO-GetPetsCurrent-de) · [fr](API-UO-GetPetsCurrent-fr) · [it](API-UO-GetPetsCurrent-it) · [es](API-UO-GetPetsCurrent-es) · [zh-tw](API-UO-GetPetsCurrent-zh-tw) · [ja](API-UO-GetPetsCurrent-ja) · [ko](API-UO-GetPetsCurrent-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

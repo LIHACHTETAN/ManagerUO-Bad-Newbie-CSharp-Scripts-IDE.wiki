@@ -128,6 +128,6 @@ End Sub
 
 ---
 
-[en](API-JsonStringify-en) · [ru](API-JsonStringify) · [uk](API-JsonStringify-uk) · [fr](API-JsonStringify-fr) · [de](API-JsonStringify-de) · [it](API-JsonStringify-it) · [es](API-JsonStringify-es) · [zh-tw](API-JsonStringify-zh-tw) · [ja](API-JsonStringify-ja) · [ko](API-JsonStringify-ko)
+[ru](API-JsonStringify) · [en](API-JsonStringify-en) · [uk](API-JsonStringify-uk) · [de](API-JsonStringify-de) · [fr](API-JsonStringify-fr) · [it](API-JsonStringify-it) · [es](API-JsonStringify-es) · [zh-tw](API-JsonStringify-zh-tw) · [ja](API-JsonStringify-ja) · [ko](API-JsonStringify-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,77 +1,125 @@
 # UO.EmoteAction
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Speech & Chat](UO-Topic-speech-chat)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Передаёт строковое имя анимации/действия в GameActions.EmoteAction. Это действие персонажа, а не печать обычного текста в журнал.
+Отправляет строковое имя действия/анимации персонажа в GameActions.EmoteAction.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.EmoteAction(action:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `action` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
+- `action` — Имя действия, например bow или salute; преобразуется в String. Распознавание действия выполняет GameActions.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет.
+
+## Поведение
+
+- Это действие персонажа, не печать фразы в журнал. Команда не возвращает подтверждение сервера и не ждёт анимации.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ExecuteLegacyManualAlias
+
+Отправляет строковое имя действия/анимации персонажа в GameActions.EmoteAction. В этой стадии вызываются `EmoteAction`. Это действие персонажа, не печать фразы в журнал. Команда не возвращает подтверждение сервера и не ждёт анимации.
+
+```csharp
+case "emoteaction": bridge.EmoteAction(Text(0)); break;
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ExecuteLegacyManualAlias`.
+
+#### 2. EmoteAction
+
+Метод `EmoteAction` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void EmoteAction(string action) => Invoke(() => GameActions.EmoteAction(action ?? string.Empty));
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `EmoteAction`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Поклон
 
 ```vb
+# Поклон
+#
+# Отправляет строковое имя действия/анимации персонажа в GameActions.EmoteAction.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.EmoteAction(1)
+    # Передаётся имя действия bow.
+
+    # Передаётся имя действия bow.
+    UO.EmoteAction('bow')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Передаётся имя действия bow.
+
+### Приветствие
 
 ```vb
+# Приветствие
+#
+# Отправляет строковое имя действия/анимации персонажа в GameActions.EmoteAction.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 1 # action
-        UO.EmoteAction(arg1)
-    END IF
+    # Передаётся имя действия salute.
+
+    # Передаётся имя действия salute.
+    UO.EmoteAction('salute')
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Передаётся имя действия salute.
+
+### Имя из переменной
 
 ```vb
-SUB RunAction()
-    VAR arg1 = 1 # action
-    UO.EmoteAction(arg1)
-END SUB
+# Имя из переменной
+#
+# Отправляет строковое имя действия/анимации персонажа в GameActions.EmoteAction.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Строка action передаётся без назначения объектной цели.
+
+    # Строка action передаётся без назначения объектной цели.
+    VAR action = 'bow'
+    UO.EmoteAction(action)
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO+<>c__DisplayClass62_0.<RegisterLegacyManualAliases>b__1`
+- Строка action передаётся без назначения объектной цели.
 
-Соответствующая ветвь совместимого обработчика в `InjectionApiUO.cs`. `Arg(i)`/`Text(i)` читают позицию с нуля; `bridge` обращается к клиенту. Прямые типизированные перегрузки перечислены выше и могут иметь отдельный маршрут.
+---
 
-```csharp
-bridge.EmoteAction(Text(0)); break;
-```
+[ru](API-UO-EmoteAction) · [en](API-UO-EmoteAction-en) · [uk](API-UO-EmoteAction-uk) · [de](API-UO-EmoteAction-de) · [fr](API-UO-EmoteAction-fr) · [it](API-UO-EmoteAction-it) · [es](API-UO-EmoteAction-es) · [zh-tw](API-UO-EmoteAction-zh-tw) · [ja](API-UO-EmoteAction-ja) · [ko](API-UO-EmoteAction-ko)
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
-
-</details>
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

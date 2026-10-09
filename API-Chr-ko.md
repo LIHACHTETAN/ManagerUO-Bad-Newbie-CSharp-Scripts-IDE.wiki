@@ -1,13 +1,9 @@
 # Chr
 
-[API](Runtime-API-Manual) · [BASIC](Basic-Language-Manual)
-
-[Русский](API-Chr) · [English](API-Chr-en) · [Українська](API-Chr-uk) · [Deutsch](API-Chr-de) · [Français](API-Chr-fr) · [Italiano](API-Chr-it) · [Español](API-Chr-es) · [繁體中文](API-Chr-zh-tw) · [日本語](API-Chr-ja) · [한국어](API-Chr-ko)
-
-[ASC](API-ASC-ko) · [Chr](API-Chr-ko) · [len](API-len-ko) · [StrComp](API-StrComp-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ko -->
 
 텍스트 조합용 Unicode 문자나 제어 문자를 만듭니다.
 
@@ -34,13 +30,13 @@ UTF-16 코드 단위 하나 또는 둘인 String. Chr(0)은 빈 문자열이 아
 
 BasicChr가 코드를 제한하고 ConvertFromUtf32를 호출합니다. 0xFFFF보다 큰 유효 코드는 서로게이트 쌍이 됩니다.
 
-#### 1. BasicChr / Char.ConvertFromUtf32
+#### 1. BasicChr
 
 BasicChr가 코드를 제한하고 ConvertFromUtf32를 호출합니다. 0xFFFF보다 큰 유효 코드는 서로게이트 쌍이 됩니다.
 
 UTF-16 코드 단위 하나 또는 둘인 String. Chr(0)은 빈 문자열이 아닌 NUL입니다. 이모지는 두 단위이며 ASC로 원래 전체 코드를 복구할 수 없습니다.
 
-프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 함수 `BasicChr / Char.ConvertFromUtf32`.
+프로젝트 소스: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApi.cs`; 함수 `BasicChr`.
 
 Integer가 필요하며 Decimal을 직접 받지 않습니다. 탭과 줄바꿈은 키 입력이 아닌 문자입니다. 표시는 출력 위젯에 따라 다릅니다.
 
@@ -124,3 +120,9 @@ End Function
 
 - SafeCharacter는 오류 시 빈 텍스트를 반환합니다. 0x1F600은 유효하며 Unicode 스칼라 하나여도 Len은 2입니다.
 - 예제 데이터를 로컬에서 처리하고 값을 반환합니다. 채팅 전송, 스크립트 중지, 아이템 이동, 서버 통신은 하지 않습니다.
+
+---
+
+[ru](API-Chr) · [en](API-Chr-en) · [uk](API-Chr-uk) · [de](API-Chr-de) · [fr](API-Chr-fr) · [it](API-Chr-it) · [es](API-Chr-es) · [zh-tw](API-Chr-zh-tw) · [ja](API-Chr-ja) · [ko](API-Chr-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

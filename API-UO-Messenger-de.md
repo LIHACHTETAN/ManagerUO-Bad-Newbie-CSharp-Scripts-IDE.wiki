@@ -1,9 +1,9 @@
 # UO.Messenger
 
-[Русский](API-UO-Messenger) · [English](API-UO-Messenger-en) · [Українська](API-UO-Messenger-uk) · [Deutsch](API-UO-Messenger-de) · [Français](API-UO-Messenger-fr) · [Italiano](API-UO-Messenger-it) · [Español](API-UO-Messenger-es) · [繁體中文](API-UO-Messenger-zh-tw) · [日本語](API-UO-Messenger-ja) · [한국어](API-UO-Messenger-ko)
-
 ClassicUO • Runtime API
 
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: de -->
 
 Erzeugt ein Objekt für Textnachrichten über Telegram, Discord oder Viber. Ein Skript kann das Ende einer Sammlung melden oder eine Stoppanfrage eines erlaubten Absenders prüfen. Die Erzeugung meldet keinen Bot an und sendet nichts.
 
@@ -180,3 +180,9 @@ END SUB
 
 - Neben dem Skript: viber-token.txt und viber-settings.json mit {"port":8787,"publicUrl":"https://YOUR-HOST/viber/"}. HTTPS-Weiterleitung einrichten und trusted-subscriber-id ersetzen. Ergebnis: Text oder leerer String.
 - Einen eigenen Bot konfigurieren. Beispiele wurden mit lokalen Testantworten ohne reale Empfänger ausgeführt.
+
+---
+
+[ru](API-UO-Messenger) · [en](API-UO-Messenger-en) · [uk](API-UO-Messenger-uk) · [de](API-UO-Messenger-de) · [fr](API-UO-Messenger-fr) · [it](API-UO-Messenger-it) · [es](API-UO-Messenger-es) · [zh-tw](API-UO-Messenger-zh-tw) · [ja](API-UO-Messenger-ja) · [ko](API-UO-Messenger-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,11 +1,9 @@
 # UO.GetProfile
 
-[Русский](API-UO-GetProfile) · [English](API-UO-GetProfile-en) · [Українська](API-UO-GetProfile-uk) · [Deutsch](API-UO-GetProfile-de) · [Français](API-UO-GetProfile-fr) · [Italiano](API-UO-GetProfile-it) · [Español](API-UO-GetProfile-es) · [繁體中文](API-UO-GetProfile-zh-tw) · [日本語](API-UO-GetProfile-ja) · [한국어](API-UO-GetProfile-ko)
-
 ClassicUO • Runtime API
 
-
-
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает публичное описание персонажа, которое сервер присылает для окна Profile. Полезно для чтения заметок или поиска текста в описании выбранного персонажа. Это не настройки профиля менеджера.
 
@@ -39,13 +37,13 @@ String — текст основного описания, без заголов
 
 Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `GetProfile`.
 
-#### 2. SessionCharacterPanels
+#### 2. Profile
 
 Описание и его черновик принадлежат сеансу. Закрытие игрового окна сохраняет их без публикации, открытие восстанавливает окно Profile. Явное закрытие собственного Profile отправляет изменённый текст один раз; чужой текст не отправляется. Новый ответ сервера заменяет старые данные, разрыв соединения их очищает. GetProfile сам ничего не редактирует.
 
 SessionCharacterPanels проверяет полный пакет описания/стрелки и сохраняет данные на потоке сеанса. Bridge читает записи без создания графики. GetProfile посылает запрос 0xB8 и ждёт доступный текст до 3 секунд с ожиданиями по 25 мс. Track меняет отдельный локальный маркер. ProfileGump и QuestArrowGump отображают те же записи. Стрелки исключены из списка серверных диалогов GetGumpsCount.
 
-Исходник проекта: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функция `SessionCharacterPanels`.
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/SessionCharacterPanels.cs`; функция `Profile`.
 
 String — текст основного описания, без заголовка и подписи. Пустое описание законно; пустой результат также возможен при отсутствии ответа за 3 секунды. Это не true/false. Запрос посылается при каждом вызове; если описание уже сохранено в сеансе, оно возвращается сразу, включая черновик открытого окна. Это не гарантия свежего ответа сервера.
 
@@ -70,6 +68,7 @@ SUB Main()
     # "self" — описание своего персонажа; не конфигурация аккаунта. Выводится текст, полученный от
     # сервера или уже сохранённый в сеансе.
 
+    # "self" — описание своего персонажа; не конфигурация аккаунта. Выводится текст, полученный от сервера или уже сохранённый в сеансе.
     VAR note = UO.GetProfile("self")
     IF note <> "" THEN
         UO.Print(note)
@@ -100,6 +99,7 @@ SUB Main()
     # тексте. При совпадении AddObject сохраняет выбранный serial под именем healerNote. Это заметка
     # пользователя, не доказательство профессии NPC.
 
+    # Нужен существующий lasttarget. InStr ищет регистрозависимое слово "Healer" в произвольном тексте. При совпадении AddObject сохраняет выбранный serial под именем healerNote. Это заметка пользователя, не доказательство профессии NPC.
     IF NOT UO.Exists("lasttarget") THEN
         RETURN
     END IF
@@ -133,6 +133,7 @@ SUB Main()
     # возвращает true/false. "Guild" — демонстрационный текст; пустой ответ не подтверждает
     # отсутствие такой записи на сервере.
 
+    # Вся функция HasPublicNote приведена ниже. Проверяет существование объекта и подстроку, возвращает true/false. "Guild" — демонстрационный текст; пустой ответ не подтверждает отсутствие такой записи на сервере.
     IF HasPublicNote("lasttarget", "Guild") THEN
         UO.AddObject("guildNote", "lasttarget")
     END IF
@@ -149,3 +150,9 @@ END FUNCTION
 **Разбор параметров и выполнения:**
 
 - Вся функция HasPublicNote приведена ниже. Проверяет существование объекта и подстроку, возвращает true/false. "Guild" — демонстрационный текст; пустой ответ не подтверждает отсутствие такой записи на сервере.
+
+---
+
+[ru](API-UO-GetProfile) · [en](API-UO-GetProfile-en) · [uk](API-UO-GetProfile-uk) · [de](API-UO-GetProfile-de) · [fr](API-UO-GetProfile-fr) · [it](API-UO-GetProfile-it) · [es](API-UO-GetProfile-es) · [zh-tw](API-UO-GetProfile-zh-tw) · [ja](API-UO-GetProfile-ja) · [ko](API-UO-GetProfile-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

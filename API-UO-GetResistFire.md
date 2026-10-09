@@ -1,10 +1,9 @@
 # UO.GetResistFire
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Character](UO-Topic-character)
-
 ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Читает поле сопротивления текущего персонажа: огонь.
 
@@ -13,8 +12,6 @@ ClassicUO • Runtime API
 ```text
 UO.GetResistFire() -> Integer
 ```
-
-Выберите одну из зарегистрированных форм. Параметры передаются позиционно. Any означает значение BASIC с преобразованием внутри команды; Unit — отсутствие возвращаемого значения.
 
 ## Параметры
 
@@ -74,7 +71,7 @@ Integer — знаковое значение статуса, -32768..32767 в �
 
 ## Примеры
 
-### Пример 1. Вывести сохранённое значение
+### Вывести сохранённое значение
 
 ```vb
 # Вывести сохранённое значение
@@ -90,6 +87,7 @@ SUB Main()
     # value хранит результат одного вызова. CStr форматирует число для журнала. Аргументов нет:
     # читается свой персонаж.
 
+    # value хранит результат одного вызова. CStr форматирует число для журнала. Аргументов нет: читается свой персонаж.
     VAR value = UO.GetResistFire()
     UO.Print('FireResistance: ' + CStr(value))
 END SUB
@@ -99,7 +97,7 @@ END SUB
 
 - value хранит результат одного вызова. CStr форматирует число для журнала. Аргументов нет: читается свой персонаж.
 
-### Пример 2. Сравнить два снимка
+### Сравнить два снимка
 
 ```vb
 # Сравнить два снимка
@@ -115,6 +113,7 @@ SUB Main()
     # Между before и after стоит WAIT(500) миллисекунд; difference может быть отрицательной.
     # Промежуточные обновления могут быть пропущены. Пауза относится к примеру, не к задержке API.
 
+    # Между before и after стоит WAIT(500) миллисекунд; difference может быть отрицательной. Промежуточные обновления могут быть пропущены. Пауза относится к примеру, не к задержке API.
     VAR before = UO.GetResistFire()
     WAIT(500)
     VAR after = UO.GetResistFire()
@@ -127,7 +126,7 @@ END SUB
 
 - Между before и after стоит WAIT(500) миллисекунд; difference может быть отрицательной. Промежуточные обновления могут быть пропущены. Пауза относится к примеру, не к задержке API.
 
-### Пример 3. Полная функция проверки минимального сопротивления
+### Полная функция проверки минимального сопротивления
 
 ```vb
 # Полная функция проверки минимального сопротивления
@@ -144,6 +143,7 @@ SUB Main()
     # Player, читает одно значение и возвращает Integer Boolean: 1=TRUE либо 0=FALSE по условию
     # value >= minimum. Само сопротивление не Boolean. Функция полностью объявлена ниже.
 
+    # minimum=50 — пример требования, не предел клиента. ResistanceAtLeast отвергает отсутствующий Player, читает одно значение и возвращает Integer Boolean: 1=TRUE либо 0=FALSE по условию value >= minimum. Само сопротивление не Boolean. Функция полностью объявлена ниже.
     IF ResistanceAtLeast(50) = TRUE THEN
         UO.Print('Local resistance requirement met')
     ELSE
@@ -163,3 +163,9 @@ END SUB
 **Разбор параметров и выполнения:**
 
 - minimum=50 — пример требования, не предел клиента. ResistanceAtLeast отвергает отсутствующий Player, читает одно значение и возвращает Integer Boolean: 1=TRUE либо 0=FALSE по условию value >= minimum. Само сопротивление не Boolean. Функция полностью объявлена ниже.
+
+---
+
+[ru](API-UO-GetResistFire) · [en](API-UO-GetResistFire-en) · [uk](API-UO-GetResistFire-uk) · [de](API-UO-GetResistFire-de) · [fr](API-UO-GetResistFire-fr) · [it](API-UO-GetResistFire-it) · [es](API-UO-GetResistFire-es) · [zh-tw](API-UO-GetResistFire-zh-tw) · [ja](API-UO-GetResistFire-ja) · [ko](API-UO-GetResistFire-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

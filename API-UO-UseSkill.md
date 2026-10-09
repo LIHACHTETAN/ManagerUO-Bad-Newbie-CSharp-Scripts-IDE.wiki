@@ -1,10 +1,9 @@
 # UO.UseSkill
 
-**ClassicUO / Basic IDE**
-
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Skills](UO-Topic-skills)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
 Просит сервер применить навык по названию. Ровно один параметр: skillName. UO.UseSkill("Hiding") пытается скрыть собственного персонажа. Если навыку нужна цель, выберите её игровым прицелом или заранее отдельной командой WaitTargetObject.
 
@@ -13,8 +12,6 @@
 ```text
 UO.UseSkill(skillName:String) -> Integer
 ```
-
-Единственная форма вызова: ровно одно название в кавычках. Дополнительных параметров нет.
 
 ## Параметры
 
@@ -67,7 +64,7 @@ Integer: 1/TRUE — клиент принял запрос; 0/FALSE — неиз
 
 ## Примеры
 
-### Пример 1. Скрыться через Hiding
+### Скрыться через Hiding
 
 ```vb
 SUB Main()
@@ -92,7 +89,7 @@ END SUB
 
 - Hiding — единственный аргумент. WAIT(1000) даёт время для ответа; Hidden читает полученный флаг. Возврат 1 у UseSkill ещё не означает, что вы скрылись.
 
-### Пример 2. Anatomy с отдельно подготовленной целью
+### Anatomy с отдельно подготовленной целью
 
 ```vb
 SUB Main()
@@ -117,7 +114,7 @@ END SUB
 
 - Anatomy — единственный параметр UseSkill; mobile относится к WaitTargetObject. ASC переводит hex-строку GetSerial в число для проверки диапазона. 1500 — миллисекунды ожидания в примере. Finally убирает оставшуюся очередь; результат Anatomy смотрите в игре.
 
-### Пример 3. Meditation и наблюдение за маной
+### Meditation и наблюдение за маной
 
 ```vb
 SUB Main()
@@ -146,3 +143,9 @@ END SUB
 ## Skills / Навыки
 
 [Skills / Навыки](Skill-Catalog)
+
+---
+
+[ru](API-UO-UseSkill) · [en](API-UO-UseSkill-en) · [uk](API-UO-UseSkill-uk) · [de](API-UO-UseSkill-de) · [fr](API-UO-UseSkill-fr) · [it](API-UO-UseSkill-it) · [es](API-UO-UseSkill-es) · [zh-tw](API-UO-UseSkill-zh-tw) · [ja](API-UO-UseSkill-ja) · [ko](API-UO-UseSkill-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

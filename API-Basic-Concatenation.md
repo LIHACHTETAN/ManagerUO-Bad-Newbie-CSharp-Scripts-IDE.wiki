@@ -88,6 +88,6 @@ Runtime/InjectionApi.cs: CStr
 
 ---
 
-[en](API-Basic-Concatenation-en) · [ru](API-Basic-Concatenation) · [uk](API-Basic-Concatenation-uk) · [fr](API-Basic-Concatenation-fr) · [de](API-Basic-Concatenation-de) · [it](API-Basic-Concatenation-it) · [es](API-Basic-Concatenation-es) · [zh-tw](API-Basic-Concatenation-zh-tw) · [ja](API-Basic-Concatenation-ja) · [ko](API-Basic-Concatenation-ko)
+[ru](API-Basic-Concatenation) · [en](API-Basic-Concatenation-en) · [uk](API-Basic-Concatenation-uk) · [de](API-Basic-Concatenation-de) · [fr](API-Basic-Concatenation-fr) · [it](API-Basic-Concatenation-it) · [es](API-Basic-Concatenation-es) · [zh-tw](API-Basic-Concatenation-zh-tw) · [ja](API-Basic-Concatenation-ja) · [ko](API-Basic-Concatenation-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -151,6 +151,6 @@ https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/stateme
 
 ---
 
-[en](API-Basic-SelectCase-en) · [ru](API-Basic-SelectCase) · [uk](API-Basic-SelectCase-uk) · [fr](API-Basic-SelectCase-fr) · [de](API-Basic-SelectCase-de) · [it](API-Basic-SelectCase-it) · [es](API-Basic-SelectCase-es) · [zh-tw](API-Basic-SelectCase-zh-tw) · [ja](API-Basic-SelectCase-ja) · [ko](API-Basic-SelectCase-ko)
+[ru](API-Basic-SelectCase) · [en](API-Basic-SelectCase-en) · [uk](API-Basic-SelectCase-uk) · [de](API-Basic-SelectCase-de) · [fr](API-Basic-SelectCase-fr) · [it](API-Basic-SelectCase-it) · [es](API-Basic-SelectCase-es) · [zh-tw](API-Basic-SelectCase-zh-tw) · [ja](API-Basic-SelectCase-ja) · [ko](API-Basic-SelectCase-ko)
 
-[Basic](Basic-Language-Manual-es)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

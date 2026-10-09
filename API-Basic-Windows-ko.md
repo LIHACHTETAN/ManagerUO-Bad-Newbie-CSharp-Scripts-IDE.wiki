@@ -338,6 +338,6 @@ https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getsystem
 
 ---
 
-[en](API-Basic-Windows-en) · [ru](API-Basic-Windows) · [uk](API-Basic-Windows-uk) · [fr](API-Basic-Windows-fr) · [de](API-Basic-Windows-de) · [it](API-Basic-Windows-it) · [es](API-Basic-Windows-es) · [zh-tw](API-Basic-Windows-zh-tw) · [ja](API-Basic-Windows-ja) · [ko](API-Basic-Windows-ko)
+[ru](API-Basic-Windows) · [en](API-Basic-Windows-en) · [uk](API-Basic-Windows-uk) · [de](API-Basic-Windows-de) · [fr](API-Basic-Windows-fr) · [it](API-Basic-Windows-it) · [es](API-Basic-Windows-es) · [zh-tw](API-Basic-Windows-zh-tw) · [ja](API-Basic-Windows-ja) · [ko](API-Basic-Windows-ko)
 
-[Basic](Basic-Language-Manual-ko)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

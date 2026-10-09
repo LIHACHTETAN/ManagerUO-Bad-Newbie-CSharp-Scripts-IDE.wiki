@@ -78,6 +78,7 @@ SUB Main()
     # север, увеличение X — восток. Если меняются обе координаты, выбирается диагональ независимо от
     # величины разностей. Если обе разности нулевые — 100.
 
+    # Исходная точка (100,100), назначение (101,100): X увеличивается, Y не меняется. Main возвращает Integer 2 — восток. Команда передвижения не вызывается.
     Return UO.CalcDir(100,100,101,100)
 END SUB
 ```
@@ -111,6 +112,7 @@ SUB Main()
     # север, увеличение X — восток. Если меняются обе координаты, выбирается диагональ независимо от
     # величины разностей. Если обе разности нулевые — 100.
 
+    # Обе точки равны (100,100). direction=100 означает совпадение, поэтому Main возвращает String "already there". При разных точках сработает другая ветка. Проверяется именно 100, а не True.
     Dim direction=UO.CalcDir(100,100,100,100)
     If direction=100 Then
         Return "already there"
@@ -149,6 +151,7 @@ SUB Main()
     # север, увеличение X — восток. Если меняются обе координаты, выбирается диагональ независимо от
     # величины разностей. Если обе разности нулевые — 100.
 
+    # При переходе от (20,20) к (19,21) X уменьшается, Y увеличивается: UO.CalcDir возвращает 5. RebuildDirection показывает все ветви этого алгоритма и тоже даёт 5. Main возвращает "5:5". Все четыре параметра помощника имеют тот же смысл координат.
     Dim actual=UO.CalcDir(20,20,19,21)
     Dim rebuilt=RebuildDirection(20,20,19,21)
     Return CStr(actual) & ":" & CStr(rebuilt)
@@ -193,6 +196,6 @@ End Function
 
 ---
 
-[en](API-UO-CalcDir-en) · [ru](API-UO-CalcDir) · [uk](API-UO-CalcDir-uk) · [fr](API-UO-CalcDir-fr) · [de](API-UO-CalcDir-de) · [it](API-UO-CalcDir-it) · [es](API-UO-CalcDir-es) · [zh-tw](API-UO-CalcDir-zh-tw) · [ja](API-UO-CalcDir-ja) · [ko](API-UO-CalcDir-ko)
+[ru](API-UO-CalcDir) · [en](API-UO-CalcDir-en) · [uk](API-UO-CalcDir-uk) · [de](API-UO-CalcDir-de) · [fr](API-UO-CalcDir-fr) · [it](API-UO-CalcDir-it) · [es](API-UO-CalcDir-es) · [zh-tw](API-UO-CalcDir-zh-tw) · [ja](API-UO-CalcDir-ja) · [ko](API-UO-CalcDir-ko)
 
-[Basic](Basic-Language-Manual)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

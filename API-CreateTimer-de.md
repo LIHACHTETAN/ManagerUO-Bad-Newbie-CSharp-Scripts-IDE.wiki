@@ -220,6 +220,6 @@ https://learn.microsoft.com/en-us/dotnet/api/system.threading.timer (comparison 
 
 ---
 
-[en](API-CreateTimer-en) · [ru](API-CreateTimer) · [uk](API-CreateTimer-uk) · [fr](API-CreateTimer-fr) · [de](API-CreateTimer-de) · [it](API-CreateTimer-it) · [es](API-CreateTimer-es) · [zh-tw](API-CreateTimer-zh-tw) · [ja](API-CreateTimer-ja) · [ko](API-CreateTimer-ko)
+[ru](API-CreateTimer) · [en](API-CreateTimer-en) · [uk](API-CreateTimer-uk) · [de](API-CreateTimer-de) · [fr](API-CreateTimer-fr) · [it](API-CreateTimer-it) · [es](API-CreateTimer-es) · [zh-tw](API-CreateTimer-zh-tw) · [ja](API-CreateTimer-ja) · [ko](API-CreateTimer-ko)
 
-[Basic](Basic-Language-Manual-de)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

@@ -1,8 +1,6 @@
 # UO.FollowersMax
 
-**ClassicUO / Basic IDE**
-
-[Home](Home) · [Все команды](Runtime-API-Alphabetical-Index) · [Каталоги](Reference-Catalogs)
+ClassicUO • Runtime API
 
 <!-- yoko-manual: 1 -->
 <!-- yoko-locale: ko -->
@@ -188,4 +186,8 @@ END SUB
 
 - CanAddFollower는 예시에 완전히 정의된 BASIC 보조 함수입니다. extraSlots는 추가로 필요한 칸이며 type/ID가 아닙니다. 캐시에 따라 1/True 또는 0/False를 반환하며 길들이기나 소환은 하지 않습니다. 행동 직전에 다시 확인하세요.
 
-[Русский](API-UO-FollowersMax) · [English](API-UO-FollowersMax-en) · [Українська](API-UO-FollowersMax-uk) · [Deutsch](API-UO-FollowersMax-de) · [Français](API-UO-FollowersMax-fr) · [Italiano](API-UO-FollowersMax-it) · [Español](API-UO-FollowersMax-es) · [繁體中文](API-UO-FollowersMax-zh-tw) · [日本語](API-UO-FollowersMax-ja) · [한국어](API-UO-FollowersMax-ko)
+---
+
+[ru](API-UO-FollowersMax) · [en](API-UO-FollowersMax-en) · [uk](API-UO-FollowersMax-uk) · [de](API-UO-FollowersMax-de) · [fr](API-UO-FollowersMax-fr) · [it](API-UO-FollowersMax-it) · [es](API-UO-FollowersMax-es) · [zh-tw](API-UO-FollowersMax-zh-tw) · [ja](API-UO-FollowersMax-ja) · [ko](API-UO-FollowersMax-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

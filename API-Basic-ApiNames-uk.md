@@ -95,6 +95,6 @@ Runtime/ScriptBindings.cs: Builder.CallName
 
 ---
 
-[en](API-Basic-ApiNames-en) · [ru](API-Basic-ApiNames) · [uk](API-Basic-ApiNames-uk) · [fr](API-Basic-ApiNames-fr) · [de](API-Basic-ApiNames-de) · [it](API-Basic-ApiNames-it) · [es](API-Basic-ApiNames-es) · [zh-tw](API-Basic-ApiNames-zh-tw) · [ja](API-Basic-ApiNames-ja) · [ko](API-Basic-ApiNames-ko)
+[ru](API-Basic-ApiNames) · [en](API-Basic-ApiNames-en) · [uk](API-Basic-ApiNames-uk) · [de](API-Basic-ApiNames-de) · [fr](API-Basic-ApiNames-fr) · [it](API-Basic-ApiNames-it) · [es](API-Basic-ApiNames-es) · [zh-tw](API-Basic-ApiNames-zh-tw) · [ja](API-Basic-ApiNames-ja) · [ko](API-Basic-ApiNames-ko)
 
-[Basic](Basic-Language-Manual-uk)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

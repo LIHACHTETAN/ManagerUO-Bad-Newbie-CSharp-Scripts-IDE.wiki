@@ -185,6 +185,6 @@ End Function
 
 ---
 
-[en](API-UO-CalcDir-en) · [ru](API-UO-CalcDir) · [uk](API-UO-CalcDir-uk) · [fr](API-UO-CalcDir-fr) · [de](API-UO-CalcDir-de) · [it](API-UO-CalcDir-it) · [es](API-UO-CalcDir-es) · [zh-tw](API-UO-CalcDir-zh-tw) · [ja](API-UO-CalcDir-ja) · [ko](API-UO-CalcDir-ko)
+[ru](API-UO-CalcDir) · [en](API-UO-CalcDir-en) · [uk](API-UO-CalcDir-uk) · [de](API-UO-CalcDir-de) · [fr](API-UO-CalcDir-fr) · [it](API-UO-CalcDir-it) · [es](API-UO-CalcDir-es) · [zh-tw](API-UO-CalcDir-zh-tw) · [ja](API-UO-CalcDir-ja) · [ko](API-UO-CalcDir-ko)
 
-[Basic](Basic-Language-Manual-it)
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)

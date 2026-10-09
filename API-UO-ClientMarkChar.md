@@ -1,74 +1,143 @@
 # UO.ClientMarkChar
 
-**ClassicUO / Basic IDE**
+ClassicUO • Runtime API
 
-[Оглавление](Runtime-API-Manual) · [Алфавитный указатель](Runtime-API-Alphabetical-Index) · [Client UI](UO-Topic-client-ui)
+<!-- yoko-manual: 1 -->
+<!-- yoko-locale: ru -->
 
-Обновляет клиентскую сохранённую цель: actionIndex=1 — LastTarget, 2 — LastAttack, 3 — обе. Другие значения сообщают об ошибке. Само обновление метки не атакует и не отвечает на серверный target.
+Обновляет клиентские метки LastTarget и/или LastAttack.
 
-## Синтаксис
+## Точный синтаксис
 
 ```text
 UO.ClientMarkChar(actionIndex:Any, id:Any) -> Unit
 ```
 
-Регистр имени не важен. `Any` — динамическое значение Basic; `Unit` — отсутствие возвращаемого значения. `Integer` — знаковое 32-битное число, `Decimal` — число с плавающей точкой. [Правила типов, serial, индексов и ожиданий](Runtime-API-Usage).
-
 ## Параметры
 
-| Имя | Назначение |
-| --- | --- |
-| `actionIndex` | Позиционный аргумент этой перегрузки. Подробности использования указаны в описании/фактической ветви runtime ниже. |
-| `id` | Object/mobile serial or a supported Basic object reference such as self/backpack/lasttarget/saved object name; hexadecimal and decimal serials are accepted by Variant overloads. |
+- `actionIndex` — Integer: 1 — LastTarget; 2 — LastAttack; 3 — обе. Другие значения печатают ошибку.
+- `id` — Serial объекта или поддерживаемое имя self/backpack/lasttarget/сохранённого объекта; числовые строки и 0x-строки разрешаются runtime.
 
-Параметры обязательны внутри каждой показанной сигнатуры. Опустить аргумент можно только при наличии более короткой перегрузки; пропуск позиции посередине не подразумевается.
+## Возвращает
 
-**Возвращает:** `Unit` — значения нет. Выполняйте вызов отдельной строкой; его нельзя использовать как проверку успеха. Эффект и ограничения зависят от команды.
+Unit — возвращаемого значения нет.
+
+## Поведение
+
+- ClientMarkChar изменяет сохранённые цели, не отправляя атаку и не отвечая на серверный target. Последующие команды могут использовать новую метку.
+
+### Внутренние функции: параметры, состояние и фактическая реализация
+
+Ниже показаны реальные C#-методы и исполняемая ветка этой команды. BASIC-вызов использует контракт параметров выше; C#-имена приведены для проверки реализации и не являются дополнительными UO-командами.
+
+#### 1. ClientMarkChar
+
+Обновляет клиентские метки LastTarget и/или LastAttack. В этой стадии вызываются `ClientMarkChar`. ClientMarkChar изменяет сохранённые цели, не отправляя атаку и не отвечая на серверный target. Последующие команды могут использовать новую метку.
+
+```csharp
+public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
+            => bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id));
+```
+
+Исходник проекта: `external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs`; функция `ClientMarkChar`.
+
+#### 2. ClientMarkChar
+
+Метод `ClientMarkChar` выполняет следующий участок клиентской реализации; его аргументы и ветви результата видны в исходном коде.
+
+```csharp
+public void ClientMarkChar(int actionIndex, int id) => Invoke(() =>
+        {
+            if (actionIndex is 1 or 3)
+            {
+                _world.TargetManager.LastTargetInfo.SetEntity((uint)id);
+            }
+            if (actionIndex is 2 or 3)
+            {
+                _world.TargetManager.LastAttack = (uint)id;
+            }
+            if (actionIndex < 1 || actionIndex > 3)
+            {
+                Error("UO.ClientMarkChar: ActionIndex must be 1 (LastTarget), 2 (LastAttack), or 3 (both)");
+            }
+        });
+```
+
+Исходник проекта: `src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs`; функция `ClientMarkChar`.
+
+Итог внешней команды: Unit — возвращаемого значения нет.
+
 
 ## Примеры
 
-Каждый блок — самостоятельный скрипт из мануала проекта. Параметры демонстрационного объекта/контейнера и условия действия необходимо сопоставить с вашей игровой ситуацией.
-
-### Пример 1
+### Обновить LastTarget
 
 ```vb
+# Обновить LastTarget
+#
+# Обновляет клиентские метки LastTarget и/или LastAttack.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    UO.ClientMarkChar(0, self)
+    # Сохранённой целью становится собственный персонаж.
+
+    # Сохранённой целью становится собственный персонаж.
+    UO.ClientMarkChar(1,'self')
 END SUB
 ```
 
-### Пример 2
+**Разбор параметров и выполнения:**
+
+- Сохранённой целью становится собственный персонаж.
+
+### Обновить обе метки
 
 ```vb
+# Обновить обе метки
+#
+# Обновляет клиентские метки LastTarget и/или LastAttack.
+#
+# Unit — возвращаемого значения нет.
+
 SUB Main()
-    IF UO.Connected THEN
-        VAR arg1 = 0 # actionIndex
-        VAR arg2 = self # id
-        UO.ClientMarkChar(arg1, arg2)
+    # Последняя цель используется для обеих клиентских меток.
+
+    # Последняя цель используется для обеих клиентских меток.
+    VAR target = UO.LastTarget()
+    IF UO.Exists(target) THEN
+        UO.ClientMarkChar(3,target)
     END IF
 END SUB
 ```
 
-### Пример 3
+**Разбор параметров и выполнения:**
+
+- Последняя цель используется для обеих клиентских меток.
+
+### Неверное действие
 
 ```vb
-SUB RunAction()
-    VAR arg1 = 0 # actionIndex
-    VAR arg2 = self # id
-    UO.ClientMarkChar(arg1, arg2)
-END SUB
+# Неверное действие
+#
+# Обновляет клиентские метки LastTarget и/или LastAttack.
+#
+# Unit — возвращаемого значения нет.
 
 SUB Main()
-    # Запуск процедуры выполняет действие:
-    RunAction()
+    # Ноль не входит в набор действий и приводит к сообщению об ошибке.
+
+    # Ноль не входит в набор действий и приводит к сообщению об ошибке.
+    UO.ClientMarkChar(0,'self')
 END SUB
 ```
 
-<details>
-<summary>Реализация и проверка контракта </summary>
+**Разбор параметров и выполнения:**
 
-- `InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`
+- Ноль не входит в набор действий и приводит к сообщению об ошибке.
 
-[Источник реестра и отчёт сверки](Runtime-API-Audit). Примеры проверяются загрузчиком/парсером включённого runtime. Действия на игровом сервере этой проверкой не исполняются.
+---
 
-</details>
+[ru](API-UO-ClientMarkChar) · [en](API-UO-ClientMarkChar-en) · [uk](API-UO-ClientMarkChar-uk) · [de](API-UO-ClientMarkChar-de) · [fr](API-UO-ClientMarkChar-fr) · [it](API-UO-ClientMarkChar-it) · [es](API-UO-ClientMarkChar-es) · [zh-tw](API-UO-ClientMarkChar-zh-tw) · [ja](API-UO-ClientMarkChar-ja) · [ko](API-UO-ClientMarkChar-ko)
+
+[API](Runtime-API-Manual) · [A–Z](Runtime-API-Alphabetical-Index)
