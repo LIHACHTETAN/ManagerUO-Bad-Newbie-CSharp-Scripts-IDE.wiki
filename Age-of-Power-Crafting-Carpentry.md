@@ -1,17 +1,19 @@
-# Age of Power — Carpentry
+[Українська](Age-of-Power-Crafting-Carpentry) · [Русский](RU-Age-of-Power-Crafting-Carpentry) · [English](EN-Age-of-Power-Crafting-Carpentry) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry) · [Français](FR-Age-of-Power-Crafting-Carpentry) · [Italiano](IT-Age-of-Power-Crafting-Carpentry) · [Español](ES-Age-of-Power-Crafting-Carpentry) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry) · [日本語](JA-Age-of-Power-Crafting-Carpentry) · [한국어](KO-Age-of-Power-Crafting-Carpentry)
+
+# Age of Power — Столярство
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Доски](#доски) · [Столы и стойки](#столы-и-стойки) · [Ящики и мебель](#ящики-и-мебель) · [Стулья и скамьи](#стулья-и-скамьи) · [Мебель из цветных досок](#мебель-из-цветных-досок) · [Части пианино](#части-пианино) · [Вывески](#вывески) · [Щиты и прочее](#щиты-и-прочее) · [Посохи и инструменты](#посохи-и-инструменты) · [Addons](#addons)
+[Дошки](#дошки) · [Столи та стійки](#столи-та-стійки) · [Ящики та меблі](#ящики-та-меблі) · [Стільці та лави](#стільці-та-лави) · [Меблі з кольорових дощок](#меблі-з-кольорових-дощок) · [Частини піаніно](#частини-піаніно) · [Вивіски](#вивіски) · [Щити та інше](#щити-та-інше) · [Палиці та інструменти](#палиці-та-інструменти) · [Addons](#аддони)
 
 
-> Визуальные варианты с одинаковым именем и рецептом сведены в одну строку с количеством вариантов.
+> Візуальні варіанти з однаковим ім'ям та рецептом зведені в один рядок з кількістю варіантів.
 
-[Галерея доступных изображений →](Age-of-Power-Crafting-Carpentry-Gallery)
+[Галерея доступних зображень →](Age-of-Power-Crafting-Carpentry-Gallery)
 
-## Доски
+## Дошки
 
-Для каждого дерева можно изготовить `1 / 5 / 10 / 20 boards` из `2 / 7 / 10 / 20 logs` соответственно.
+Для кожного дерева можна виготовити `1 / 5 / 10 / 20 boards` з `2 / 7 / 10 / 20 logs` відповідно.
 
 | Дерево | Carpentry для 1 / 5 / 10 / 20 boards |
 | --- | --- |
@@ -34,11 +36,11 @@
 | Fumed | 90 / 91 / 93 / 94% |
 | Holy | 95 / 96 / 98 / 99% |
 
-Пропуски `92` у Fumed и `97` у Holy сохранены без заполнения.
+Пропуски `92` у Fumed та `97` у Holy збережені без заповнення.
 
-## Столы и стойки
+## Столи та стійки
 
-| Изделие | Варианты | Ресурсы | Навык |
+| Виріб | Варіанти | Ресурси | Навичка |
 | --- | ---: | --- | --- |
 | Counter block | 2 | 15 boards | Carpentry 43% |
 | Counter section | 2 | 11 boards | Carpentry 43% |
@@ -47,11 +49,11 @@
 | Oak table | 4 | 50 boards | Carpentry 61% |
 | Oak section | 2 | 40 boards | Carpentry 61% |
 | Sparkling Bar | 8 | 18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 Sparkling boards | Carpentry 78% |
-| Стол с тканью | 14 | 50 boards + 6 cut cloth | Carpentry 80%, Tailoring 60% |
+| Стіл із тканиною | 14 | 50 boards + 6 cut cloth | Carpentry 80%, Tailoring 60% |
 
-## Ящики и мебель
+## Ящики та меблі
 
-| Изделие | Варианты | Ресурсы | Навык |
+| Виріб | Варіанти | Ресурси | Навичка |
 | --- | ---: | --- | --- |
 | Wooden Box | 2 | 8 Pitch boards + 10 iron ingots | Carpentry 35%, Tinkering 35% |
 | Small Crate | 2 | 9 boards | Carpentry 15% |
@@ -69,19 +71,19 @@
 | Globe | 2 | 15 Redwood boards | Carpentry 90%, Cartography 60% |
 | Piano | 2 | 100 boards + Black Piano Boards + Big Piano Board + Black Piano Legs + Piano Parts | Carpentry 96%, Musicianship 85% |
 
-### Где взять Piano Scheme
+### Де взяти Piano Scheme
 
-Для изготовления `Piano Parts` требуется специальный `Piano Scheme`. Его продаёт магазинный NPC в **Britain** за `50 000 gp`. Имя NPC, точное здание и координаты тайла не указаны.
+Для виготовлення `Piano Parts` потрібен спеціальний `Piano Scheme`. Його продає магазинний NPC у **Britain** за `50 000 gp`. Ім'я NPC, точна будівля та координати тайлу не вказані.
 
-![Магазинный NPC с Piano Scheme в Britain](images/aop/npc/npc-piano-scheme-britain.png)
+![Магазинний NPC з Piano Scheme в Britain](images/aop/npc/npc-piano-scheme-britain.png)
 
-На скриншоте показаны магазин, положение NPC на локальной карте и строка `piano scheme at 50000gp`.
+На скріншоті показано магазин, положення NPC на локальній карті та рядок `piano scheme at 50000gp`.
 
-## Стулья и скамьи
+## Стільці та лави
 
-| Изделие | Варианты | Ресурсы | Carpentry |
+| Виріб | Варіанти | Ресурси | Carpentry |
 | --- | ---: | --- | ---: |
-| Barstool small / big | по 1 | 9 / 10 boards | 20% |
+| Barstool small/big | по 1 | 9 / 10 boards | 20% |
 | Chair | 4 | 13 boards | 21% |
 | Cushioned Chair | 8 | 15 boards + 5 cut cloth | 42% |
 | Dark Bench | 2 | 17 boards | 43% |
@@ -91,11 +93,11 @@
 | Wooden Throne | 2 | 12 Pitch boards + 5 leather | 63% |
 | Stone Throne | 4 | 15 / 16 / 17 / 18 Orcish boards | 89% |
 
-## Мебель из цветных досок
+## Меблі з кольорових дощок
 
-Для каждого дерева указаны 4 Chair по 10 boards; 6 Table (`4 × 12`, `2 × 10` boards); 2 Chest drawers по 18; 2 Armorie по 20. Вторая цифра навыка относится к drawers/armorie.
+Для кожного дерева вказані 4 Chair по 10 boards; 6 Table (`4 × 12`, `2 × 10` boards); 2 Chest drawers по 18; 2 Armorie по 20. Друга цифра досвіду відноситься до drawers/armorie.
 
-| Дерево | Carpentry Chair/Table | Carpentry drawers/armorie |
+| Дерево | Столярний стілець/стіл | Столярні ящики/зброя |
 | --- | ---: | ---: |
 | Sulfuric | 84% | 85% |
 | Fragrant | 86% | 87% |
@@ -106,25 +108,25 @@
 | Gnome | 96% | 97% |
 | Fumed | 98% | 99% |
 
-## Части пианино
+## Частини піаніно
 
-| Изделие | Ресурсы | Carpentry |
+| Виріб | Ресурси | Carpentry |
 | --- | --- | ---: |
 | Black Piano Boards | 150 boards + 100 Fumed boards | 80% |
 | Big Piano Board | 150 boards + 110 Fumed + 1 Black Piano Boards | 90% |
 | Black Piano Legs | 200 boards + 1 Black Piano Boards | 95% |
 
-## Вывески
+## Вивіски
 
-| Изделие | Варианты | Ресурсы | Carpentry |
+| Виріб | Варіанти | Ресурси | Carpentry |
 | --- | ---: | --- | ---: |
 | Sign | 2 | 10 boards | 45% |
 | Wooden Sign | 2 | 10 boards | 47% |
 | Brass Sign | 2 | 10 boards | 55% |
 
-## Щиты и прочее
+## Щити та інше
 
-| Изделие | Ресурсы | Навык / свойство |
+| Виріб | Ресурси | Навичка / властивість |
 | --- | --- | --- |
 | Buckler | 10 iron ingots | Blacksmithy 10%, armor 2 |
 | Metal Shield | 14 iron ingots | Blacksmithy 32%, armor 7 |
@@ -139,9 +141,9 @@
 | Standard Shield N-S / E-W | 12 Olive boards + 1 skull | Carpentry 60% |
 | Standard Skull N-S / E-W | 15 Limber boards + 1 skull | Carpentry 60% |
 
-## Посохи и инструменты
+## Палиці та інструменти
 
-| Изделие | Ресурсы | Навык |
+| Виріб | Ресурси | Навичка |
 | --- | --- | --- |
 | Fishing Pole | 2 boards | Carpentry 30% |
 | Quarter Staff | 5 Pitch boards | Carpentry 32% |
@@ -153,11 +155,11 @@
 | Draconian Staff | 15 Dracaena + 3 Holy boards + 1 Bloodspawn | Carpentry 97%, Magery 89% |
 | Harmful Staff | 15 Gnome + 3 Holy boards + 1 Volcanic Ash | Carpentry 98%, Magery 90% |
 
-## Addons
+## Аддони
 
-Свойства и stat requirements, не приведённые ниже, не указаны.
+Властивості та stat requirements, не наведені нижче, не вказані.
 
-| Изделие | Варианты | Ресурсы | Навык |
+| Виріб | Варіанти | Ресурси | Навичка |
 | --- | ---: | --- | --- |
 | Trash | 1 | 35 boards | Carpentry 90% |
 | Dart Board N/S, E/W | 2 | 5 boards | 15% |
@@ -167,18 +169,18 @@
 | Large Bed N/S, E/W | 2 | 200 boards | 99% |
 | Loom N/S, E/W | 2 | 100 boards | 99% |
 | Bulletin Board | 1 | 100 boards | 99% |
-| Palisade straight / corner | несколько | 80 / 100 boards | 80% |
-| Wooden Walls straight / corner | несколько | 80 / 100 boards | 85% |
-| Stone + wood walls straight / corner | несколько | 80 / 100 boards | 90% |
+| Palisade straight/corner | кілька | 80 / 100 boards | 80% |
+| Wooden Walls straight/corner | кілька | 80 / 100 boards | 85% |
+| Stone + wood walls straight / corner | кілька | 80 / 100 boards | 90% |
 | Doors | 4 | 40 Pitch boards + 10 iron ingots | Carpentry 97%, Tinkering 35% |
 | Bear / Polar / Troll trophy | по 2 | 8 Sonorous boards + 3 hides | 70% |
 | Deer trophy | 2 | 6 Sonorous boards + 3 hides | 70% |
 | Fish trophy | 2 | 10 Sonorous boards + 1 fish | 72% |
-| Wood fences | 12 | 50–75 boards, точное значение зависит от варианта | 80–85% |
+| Wood fences | 12 | 50–75 boards, точне значення залежить від варіанта | 80–85% |
 | Wood gates | 4 | 25 Pitch boards + 6 iron ingots | Carpentry 96%, Tinkering 35% |
 
-Название `Folded blanket poo` сохранено дословно: не разъяснено, опечатка ли это.
+Назва `Folded blanket poo` збережена дослівно: не роз'яснено, чи це помилка.
 
-См. также: [крафт](Age-of-Power-Crafting), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+Також дивіться: [крафт](Age-of-Power-Crafting), [зброю](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурси](Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

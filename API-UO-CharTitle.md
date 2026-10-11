@@ -1,26 +1,111 @@
+[Українська](API-UO-CharTitle) · [Русский](RU-API-UO-CharTitle) · [English](EN-API-UO-CharTitle) · [Deutsch](DE-API-UO-CharTitle) · [Français](FR-API-UO-CharTitle) · [Italiano](IT-API-UO-CharTitle) · [Español](ES-API-UO-CharTitle) · [繁體中文](ZH-TW-API-UO-CharTitle) · [日本語](JA-API-UO-CharTitle) · [한국어](KO-API-UO-CharTitle)
+
 # UO.CharTitle
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.CharTitle();
 ```
 
-Читает титул персонажа.
+Читає титул персонажа.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-String — известное клиенту титул. Пустая строка означает пустое/неизвестное значение либо отсутствие объекта. Это не serial и не путь профиля. Игровое имя/титул не переводится по языку IDE.
+string - відомий клієнту титул. Порожній рядок означає порожнє/невідоме значення або відсутність об'єкта. Це не serial та не шлях профілю. Ігрове ім'я/титул не перекладається мовою IDE.
 
-## Поведение
+## Поведінка
 
-- Читаются уже полученные локальные данные. Запрос не открывает status и не заставляет сервер прислать обновление. После смерти, перехода карты или удаления объекта значения могут измениться между двумя вызовами.
-- Это функции чтения: присваивание результата переменной сохраняет снимок. Оно не изменяет характеристику персонажа. Имена нечувствительны к регистру; используйте именно показанную форму с нужным числом аргументов.
+- Читаються вже отримані локальні дані. Запит не відкриває статус і не змушує сервер надіслати оновлення. Після смерті, переходу на карту або видалення об'єкта значення можуть змінитися між двома викликами.
+- Це функції читання: надання результату змінної зберігає знімок. Воно не змінює характеристику персонажа. Імена нечутливі до регістру; використовуйте саме показану форму з необхідною кількістю аргументів.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Показати текст після входу – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Параметрів немає: читається self.
+- Порожній рядок опрацьовується явно; це не текст "0".
+
+```csharp
+var text = UO.CharTitle();
+if (Truth(text != ""))
+{
+    UO.Print(text);
+}
+else
+{
+    UO.Print("Text is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Додати текст до повідомлення журналу — функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Читається свій персонаж, значення зберігається рядком.
+- Оператор + з'єднує рядки; Convert.ToString для цього результату не потрібний.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.CharTitle();
+    UO.Print("Player титул: " + text);
+    return null;
+}
+```
+
+### 3. Порівняти два знімки – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Обидва виклики відносяться до self; UO.Wait задає паузу 1000 мс.
+- Різниця може означати оновлення даних або вихід зі світу. Приклад не змінює ім'я чи титул.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.CharTitle();
+        await Delay(1000);
+        var current = UO.CharTitle();
+        if (Truth(previous != current))
+        {
+            UO.Print("Updated text: " + current);
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

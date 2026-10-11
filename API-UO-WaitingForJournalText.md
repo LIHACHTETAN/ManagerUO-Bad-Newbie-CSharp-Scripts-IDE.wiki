@@ -1,8 +1,10 @@
+[Українська](API-UO-WaitingForJournalText) · [Русский](RU-API-UO-WaitingForJournalText) · [English](EN-API-UO-WaitingForJournalText) · [Deutsch](DE-API-UO-WaitingForJournalText) · [Français](FR-API-UO-WaitingForJournalText) · [Italiano](IT-API-UO-WaitingForJournalText) · [Español](ES-API-UO-WaitingForJournalText) · [繁體中文](ZH-TW-API-UO-WaitingForJournalText) · [日本語](JA-API-UO-WaitingForJournalText) · [한국어](KO-API-UO-WaitingForJournalText)
+
 # UO.WaitingForJournalText
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2);
@@ -11,24 +13,109 @@ void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? 
 void UO.WaitingForJournalText(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
 ```
 
-Ожидает текст с дополнительными режимами сравнения и необязательным запуском навыка/предмета.
+Очікує текст із додатковими режимами порівняння та необов'язковим запуском навички/предмету.
 
-## Параметры
+## Параметри
 
-- `startTime` — Обязательная метка Now(), Integer миллисекунд от начала runtime. Проверяются строки с меткой не меньше startTime; 0 включает записи с нулевой меткой.
-- `maxDelay` — Обязательный максимум ожидания в миллисекундах. 0 и отрицательные значения означают один немедленный проход, а не бесконечное ожидание.
-- `text` — Искомая подстрока или несколько альтернатив через |, например success|failed. Пробелы по краям каждой альтернативы удаляются, пустые альтернативы пропускаются. Это обычный текст, не регулярное выражение. Используйте непустой шаблон.
-- `equals` — Необязательный Integer: 0 (по умолчанию) — подстрока; ненулевое значение — весь текст должен совпасть с одной альтернативой.
-- `ignoreCase` — Необязательный Integer: 0 (по умолчанию) — учитывать регистр; ненулевое — не учитывать.
-- `skillNameOrObjectId` — Необязательный навык по имени, serial/hex-строка или разрешаемый алиас объекта. Сначала распознаётся название навыка, иначе используется объект. 0/пустая строка отключают действие. Навык/предмет запускается один раз перед поиском.
+- `startTime` - Обов'язкова мітка Now(), int мілісекунд від початку runtime. Перевіряються рядки з міткою не менше startTime; 0 включає записи з нульовою міткою.
+- `maxDelay` — Обов'язковий максимум очікування в мілісекундах. 0 та негативні значення означають один негайний прохід, а не нескінченне очікування.
+- `text` - Шуканий підрядок або кілька альтернатив через |, наприклад success | failed. Прогалини з обох боків кожної альтернативи видаляються, порожні альтернативи пропускаються. Це звичайний текст, не регулярний вираз. Використовуйте непустий шаблон.
+- `equals` - Необов'язковий int: 0 (за замовчуванням) - підрядок; ненульове значення - весь текст має збігатися з однією альтернативою.
+- `ignoreCase` - Необов'язковий int: 0 (за замовчуванням) - враховувати регістр; ненульове - не враховувати.
+- `skillNameOrObjectId` — Необов'язкова навичка по імені, serial/hex-рядок або аліас об'єкта, що дозволяється. Спочатку розпізнається назва навички, інакше використовується об'єкт. 0/порожній рядок відключають дію. Навичка/предмет запускається один раз перед пошуком.
 
-## Возвращает
+## Повернене значення
 
-void — возвращаемого значения нет, не присваивайте вызов переменной. После завершения GetFoundedTextIndex >= 0 означает, что выбранная запись ещё доступна; -1 — не найдено/запись удалена. GetFoundedTextID показывает совпавшую альтернативу только при успешном выборе.
+void - значення, що повертається немає, не привласнюйте виклик змінної. Після завершення GetFoundedTextIndex >= 0 означає, що вибраний запис ще доступний; -1 — не знайдено/запис видалено. GetFoundedTextID показує відповідну альтернативу тільки при успішному виборі.
 
-## Поведение
+## Поведінка
 
-- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
-- Опрос с паузой до 25 мс; остановка скрипта прерывает его. Пустой список альтернатив не находит текст. Для Boolean результата используйте WaitJournalLine с его собственными параметрами и смыслом нулевого тайм-аута.
+- Пошук та Journal/GetJournal/LastJournalMessage зберігають текст і поля одного запису в поточному скрипті. Нові повідомлення не підміняють ці поля. Якщо запис витіснено з обмеженого журналу, збережені поля залишаються, але LineIndex/GetFoundedTextIndex повертають -1. Наступний пошук чи читання вибирає інший запис; невдалий пошук, неправильний індекс та очищення через цей скрипт скидають вибір.
+- Опитування з паузою до 25 мс; зупинка скрипта перериває його. Порожній список альтернатив не знаходить тексту. Для bool результату використовуйте WaitJournalLine з його власними параметрами та змістом нульового тайм-ауту.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Чекати на один підрядок — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- startTime - мітка до очікування; maxDelay=2000 мс; порівняння підрядки з урахуванням регістру.
+- Команда не повертає true/false: перевіряється обраний запис.
+
+```csharp
+var started = Now();
+UO.WaitingForJournalText(started, 2000, "notice");
+if (Truth(UO.GetFoundedTextIndex() >= 0))
+{
+    UO.Print(UO.GetFoundedText());
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Точний збіг без регістру – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- startTime=0; maxDelay=0 - один прохід. equals = 1 - весь текст, ignoreCase - 1 - без регістра.
+- Виводиться номер альтернативи 0 або 1; довгий рядок із додатковими словами не підійде.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WaitingForJournalText(0, 0, "success|failed", 1, 1);
+    if (Truth(UO.GetFoundedTextIndex() >= 0))
+    {
+        UO.Print(Convert.ToString(UO.GetFoundedTextID()));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Запустити навичку та чекати на результат — клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Шостий аргумент Hiding запускає навичку один раз. equals = 0 - підрядок, ignoreCase - 1 - без регістра.
+- Слова hidden/failed – приклади, замініть текст свого сервера. Замість навички можна вказати serial або lastobject для використання предмета.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var started = Now();
+        UO.WaitingForJournalText(started, 3000, "hidden|failed", 0, 1, "Hiding");
+        if (Truth(UO.GetFoundedTextIndex() >= 0))
+        {
+            UO.Print(UO.GetFoundedText());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    private int Now() => global::ClassicUO.CSharp.CSharpScriptContext.Current.Now();
+}
+```

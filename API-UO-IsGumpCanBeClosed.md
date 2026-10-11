@@ -1,26 +1,100 @@
+[Українська](API-UO-IsGumpCanBeClosed) · [Русский](RU-API-UO-IsGumpCanBeClosed) · [English](EN-API-UO-IsGumpCanBeClosed) · [Deutsch](DE-API-UO-IsGumpCanBeClosed) · [Français](FR-API-UO-IsGumpCanBeClosed) · [Italiano](IT-API-UO-IsGumpCanBeClosed) · [Español](ES-API-UO-IsGumpCanBeClosed) · [繁體中文](ZH-TW-API-UO-IsGumpCanBeClosed) · [日本語](JA-API-UO-IsGumpCanBeClosed) · [한국어](KO-API-UO-IsGumpCanBeClosed)
+
 # UO.IsGumpCanBeClosed
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 int UO.IsGumpCanBeClosed(object? arg0);
 ```
 
-Проверяет, разрешено ли локальное закрытие серверного гампа правой кнопкой.
+Перевіряє, чи локальне закриття серверного гампу дозволено правою кнопкою.
 
-## Параметры
+## Параметри
 
-- `GumpIndex` — Обязательный Integer — индекс активного серверного гампа, от 0 до GetGumpsCount()-1. Это не GumpID/serial. Отрицательное число и индекс вне списка недействительны. Открытие, закрытие и изменение порядка окон могут изменить индекс; перед действием проверяйте GetGumpID/GetGumpSerial.
+- `GumpIndex` — Обов'язковий int — індекс активного серверного гампа, від 0 до GetGumpsCount()-1. Це не GumpID/serial. Негативне число та індекс поза списком недійсні. Відкриття, закриття та зміна порядку вікон можуть змінити індекс; перед дією перевіряйте GetGumpID/GetGumpSerial.
 
-## Возвращает
+## Повернене значення
 
-Integer — 1, если окно существует и CanCloseWithRightClick включён; иначе 0. Это не результат закрытия и не наличие кнопки Cancel.
+int - 1, якщо вікно існує і CanCloseWithRightClick включений; інакше 0. Це не результат закриття та не наявність кнопки Cancel.
 
-## Поведение
+## Поведінка
 
-- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
-- NoClose запрещает CloseSimpleGump; возможность отправить серверу ButtonID — отдельное действие.
+- Працює з активними серверними гампами. Рюкзак, карта, налаштування та інші локальні вікна не входять до цього списку. Один виклик читає дані у ігровому потоці; різні дзвінки можуть побачити різні стани списку.
+- NoClose забороняє CloseSimpleGump; можливість надіслати серверу ButtonID - окрема дія.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Умовне закриття – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- 0 - індекс вікна. Перевірка та закриття – різні виклики; індекс може змінитися з-поміж них.
+
+```csharp
+if (Truth(UO.IsGumpCanBeClosed(0)))
+{
+    UO.CloseSimpleGump(0);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Показати заборону закриття – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- closable=0 у існуючого вікна означає заборону закриття, а не відсутність вікна.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.GetGumpsCount() > 0))
+    {
+        var closable = UO.IsGumpCanBeClosed(0);
+        UO.Print(Convert.ToString(closable));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Недійсний індекс – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- -1 недійсний для цієї індексної команди і дає 0; це не вибір останнього вікна.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var result = UO.IsGumpCanBeClosed(-1);
+        UO.Print(Convert.ToString(result));
+        return null;
+    }
+}
+```

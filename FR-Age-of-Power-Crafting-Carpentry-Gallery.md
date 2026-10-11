@@ -1,16 +1,19 @@
-# Age of Power — galerie de Carpentry
+[Українська](Age-of-Power-Crafting-Carpentry-Gallery) · [Русский](RU-Age-of-Power-Crafting-Carpentry-Gallery) · [English](EN-Age-of-Power-Crafting-Carpentry-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry-Gallery) · [Français](FR-Age-of-Power-Crafting-Carpentry-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Carpentry-Gallery) · [Español](ES-Age-of-Power-Crafting-Carpentry-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) · [日本語](JA-Age-of-Power-Crafting-Carpentry-Gallery) · [한국어](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 
-[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - galerie de menuiserie
 
-[Outils et bâtons](#outils-et-bâtons) · [Boucliers de Blacksmithing répertoriés dans Carpentry](#boucliers-de-blacksmithing-répertoriés-dans-carpentry) · [Mobilier](#mobilier) · [Chaises et bancs](#chaises-et-bancs) · [Boucliers de Carpentry et autres objets](#boucliers-de-carpentry-et-autres-objets) · [Addons](#addons)
+[Age of Power](FR-Age-of-Power) · [Sources](FR-Age-of-Power-Sources)
+
+[Tools and staves](#outils-et-douves) · [Blacksmith shields listed in Carpentry page](#boucliers-de-forgeron-répertoriés-dans-la-page-menuiserie) · [Furniture](#meubles) · [Chairs and benches](#chaises-et-bancs) · [Carpentry shields and other](#boucliers-de-menuiserie-et-autres) · [Addons](#modules-complémentaires)
 
 
-> Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
+Galerie d'articles finis de menuiserie Age of Power.
 
+[← Recettes et paramètres](FR-Age-of-Power-Crafting-Carpentry) · [Toutes les sections de fabrication](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
 
-## Outils et bâtons
+## Outils et douves
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Fishing Pole — Age of Power](images/aop/crafting/carpentry/fishing-pole.bmp) | **Fishing Pole** |
 | ![Quarter Staff — Age of Power](images/aop/crafting/carpentry/quarter-staff.bmp) | **Quarter Staff** |
@@ -22,18 +25,18 @@
 | ![Draconian Staff — Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
 | ![Harmful Staff — Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
 
-## Boucliers de Blacksmithing répertoriés dans Carpentry
+## Boucliers de forgeron répertoriés dans la page Menuiserie
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Buckler — Age of Power](images/aop/crafting/carpentry/buckler.jpg) | **Buckler** |
 | ![Metal Shield — Age of Power](images/aop/crafting/carpentry/metal-shield.jpg) | **Metal Shield** |
 | ![Bronze Shield — Age of Power](images/aop/crafting/carpentry/bronze-shield.jpg) | **Bronze Shield** |
 | ![Kite Shield — Age of Power](images/aop/crafting/carpentry/kite-shield.jpg) | **Kite Shield** |
 
-## Mobilier
+## Meubles
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10** |
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2)** |
@@ -52,21 +55,21 @@
 
 ## Chaises et bancs
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
 
-## Boucliers de Carpentry et autres objets
+## Boucliers de menuiserie et autres
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Wooden Shield — Boards 9 — Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
 
-## Addons
+## Modules complémentaires
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

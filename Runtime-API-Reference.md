@@ -1,3 +1,5 @@
-# Runtime API Reference
+[Українська](Runtime-API-Reference) · [Русский](RU-Runtime-API-Reference) · [English](EN-Runtime-API-Reference) · [Deutsch](DE-Runtime-API-Reference) · [Français](FR-Runtime-API-Reference) · [Italiano](IT-Runtime-API-Reference) · [Español](ES-Runtime-API-Reference) · [繁體中文](ZH-TW-Runtime-API-Reference) · [日本語](JA-Runtime-API-Reference) · [한국어](KO-Runtime-API-Reference)
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+# Час виконання API Посилання
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

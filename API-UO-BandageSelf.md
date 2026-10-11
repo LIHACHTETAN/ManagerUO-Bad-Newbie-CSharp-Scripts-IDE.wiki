@@ -1,25 +1,97 @@
+[Українська](API-UO-BandageSelf) · [Русский](RU-API-UO-BandageSelf) · [English](EN-API-UO-BandageSelf) · [Deutsch](DE-API-UO-BandageSelf) · [Français](FR-API-UO-BandageSelf) · [Italiano](IT-API-UO-BandageSelf) · [Español](ES-API-UO-BandageSelf) · [繁體中文](ZH-TW-API-UO-BandageSelf) · [日本語](JA-API-UO-BandageSelf) · [한국어](KO-API-UO-BandageSelf)
+
 # UO.BandageSelf
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.BandageSelf();
 ```
 
-Ставит персонажа в качестве wait-target и использует на себе бинт типа `0x0E21`, выбранный из рюкзака. Операция отправляется клиентом и выполняется сервером асинхронно.
+Ставить персонажа як UO.Wait-target і використовує на собі бинт типу `0x0E21`, вибраний з рюкзака. Операція надсилається клієнтом і виконується сервером асинхронно.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-`Unit`. Метод не возвращает статус лечения и не ждёт завершения бинтования.
+`void`. Метод не повертає статус лікування та не чекає завершення бинтування.
 
-## Поведение
+## Поведінка
 
-- Runtime задаёт цель `Self`, затем ищет в рюкзаке ближайший подходящий предмет типа `0x0E21` с любым hue и использует его. Если бинт не найден, поиск сообщает об этом в системный журнал; результат поиска не возвращается вызывающему скрипту. Возможность и результат лечения зависят от серверного состояния персонажа.
+- Runtime ставить мету `Self`, потім шукає в рюкзаку найближчий відповідний предмет типу `0x0E21` з будь-яким hue і використовує його. Якщо бинт не знайдено, пошук повідомляє про це системний журнал; результат пошуку не повертається скрипту, що викликає. Можливість та результат лікування залежать від серверного стану персонажа.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Одноразово використати знайдений у рюкзаку бинт на собі. - Прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Одноразово використати знайдений у рюкзаку бинт на собі.
+
+```csharp
+UO.BandageSelf();
+```
+
+### 2. Спочатку перевірити з'єднання, потім відправити дію; виклик не чекає на закінчення лікування. - Функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Спочатку перевірити з'єднання, потім відправити дію; виклик не чекає на закінчення лікування.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Connected()))
+    {
+        UO.BandageSelf();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Процедура тільки надсилає використання бинта і не повідомляє про успіх лікування. - Клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Процедура тільки надсилає використання бинта і не повідомляє про успіх лікування.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyBandage();
+        return null;
+    }
+
+    void ApplyBandage()
+    {
+        UO.BandageSelf();
+    }
+}
+```

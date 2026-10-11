@@ -1,5 +1,7 @@
-# Игровой API C#
+[Українська](Runtime-API-Manual) · [Русский](RU-Runtime-API-Manual) · [English](EN-Runtime-API-Manual) · [Deutsch](DE-Runtime-API-Manual) · [Français](FR-Runtime-API-Manual) · [Italiano](IT-Runtime-API-Manual) · [Español](ES-Runtime-API-Manual) · [繁體中文](ZH-TW-Runtime-API-Manual) · [日本語](JA-Runtime-API-Manual) · [한국어](KO-Runtime-API-Manual)
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+# Ігровий API C#
 
-[Все команды](Runtime-API-Alphabetical-Index). Контракты игровых действий перенесены из 55.0.28; C#-сигнатуры сформированы из текущей оболочки.
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)
+
+[Всі команди](Runtime-API-Alphabetical-Index). Контракти ігрових дій перенесені з 55.0.28; C#-сигнатури сформовані з поточної оболонки.

@@ -1,0 +1,35 @@
+[Українська](CSharp-IDE) · [Русский](RU-CSharp-IDE) · [English](EN-CSharp-IDE) · [Deutsch](DE-CSharp-IDE) · [Français](FR-CSharp-IDE) · [Italiano](IT-CSharp-IDE) · [Español](ES-CSharp-IDE) · [繁體中文](ZH-TW-CSharp-IDE) · [日本語](JA-CSharp-IDE) · [한국어](KO-CSharp-IDE)
+
+# C# Scripts IDE
+
+El editor Monaco se ejecuta en el shell Eclipse Theia. Roslyn proporciona verificación de compilación, sugerencias de reemplazo de fragmentos actuales, información de tipo de desplazamiento, salto a definición, estructura de archivos y firmas de sobrecarga.
+
+## Crear, abrir y guardar
+
+| Formato | Cómo utilizar |
+| --- | --- |
+| `.csx` | C#-escenario de la sesión de juego actual. `UO`, `Args`, `Cancellation`, `WaitAsync` y `Checkpoint` están disponibles. |
+| `.cs` | Un típico programa C# completo con espacios de nombres y clases: `ICSharpScript`, `Main` u operadores de nivel superior. |
+| `.csproj` | Proyecto SDK con `NuGet`, `ProjectReference` y compilación/ejecución normal. |
+| `.sln`, `.slnx` | Archivos de texto del espacio de trabajo: abrir y guardar. No son scripts independientes para ejecutar. |
+| `.dll` | Biblioteca a través del proyecto `Reference`/`HintPath` o la directiva de script `#r`. DLL no se ejecuta como script y no se guarda como texto C#. |
+| Otros formatos de texto | Cree, abra y guarde con la extensión original, sin verse obligado a cambiarle el nombre a `.csx`. |
+| Formatos binarios | Disponible visualización o aplicación asociada. No decodifique ni almacene datos binarios como texto C#. |
+
+## Trabajando con el guión
+
+- Cree un archivo del formato seleccionado o abra uno existente.
+- `Validate` muestra errores de compilación.
+- `Run` ejecuta un script o proyecto compatible en la sesión actual.
+- `Pause`/`Resume` controla la ejecución actual; `Stop` solicita la cancelación.
+- La información sobre herramientas después de `UO.` muestra los métodos del juego, después de la variable, los miembros de su tipo C#. Al pasar el cursor, se ve información sobre el tipo y la firma; Ir a la definición abre la ubicación del código correspondiente.
+
+## Depuración por líneas de código fuente
+
+Para `.csx` y `.cs` normal, deténgase en la primera línea ejecutable, archivo y línea actuales, puntos de interrupción, `Pause`/`Continue`, vaya a la siguiente línea (`Step`) y cancele (`Stop`) están disponibles.
+
+Pausa y deja de interactuar con puntos de ejecución controlados. Una llamada de bloqueo arbitraria a una biblioteca de terceros requiere soporte de cancelación nativo. Entrar y salir de métodos arbitrarios de terceros, observar cualquier variable local y evaluar expresiones arbitrarias requiere un depurador CLR separado; estas posibilidades no se implementan aquí. Línea por línea `Step` no debe considerarse completa `StepInto`/`StepOut`.
+
+El archivo del editor y el conjunto de ejecución automática se administran por separado. Para ejecutar la próxima vez que inicie el perfil de administrador, guarde el script compatible en el conjunto de scripts de este perfil.
+
+[Estructura del programa](ES-CSharp-Structure) · [Manual C#](ES-CSharp-Language-Manual) · [Referencia completa C#](ES-CSharp-Complete-Reference) · [Comandos del juego](ES-UO-API-by-Topic)

@@ -1,16 +1,19 @@
-# Age of Power — Tinkering 갤러리
+[Українська](Age-of-Power-Crafting-Tinkering-Gallery) · [Русский](RU-Age-of-Power-Crafting-Tinkering-Gallery) · [English](EN-Age-of-Power-Crafting-Tinkering-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering-Gallery) · [Français](FR-Age-of-Power-Crafting-Tinkering-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Tinkering-Gallery) · [Español](ES-Age-of-Power-Crafting-Tinkering-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) · [日本語](JA-Age-of-Power-Crafting-Tinkering-Gallery) · [한국어](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — 팅커링 갤러리
 
-[부품과 장치](#부품과-장치) · [열쇠](#열쇠) · [장신구](#장신구) · [재생 반지](#재생-반지) · [능력치 장신구](#능력치-장신구) · [Carpentry 도구](#carpentry-도구) · [도구](#도구) · [철사](#철사) · [용기](#용기) · [기구](#기구) · [조명](#조명) · [Daemon Bone Armor](#daemon-bone-armor) · [집 추가 설치물](#집-추가-설치물) · [Wyrm Bone Armor](#wyrm-bone-armor)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[부품 및 메커니즘](#부품-및-메커니즘) · [열쇠](#열쇠) · [보석](#보석류) · [재생 반지](#재생-링) · [스탯 장신구](#스텟-쥬얼리) · [목공 도구](#목공-도구) · [도구](#도구) · [전선](#전선) · [용기](#컨테이너) · [기구](#기구) · [조명](#조명) · [데몬 뼈 Armor](#데몬-본-armor) · [하우스 애드온](#하우스-애드온) · [웜 뼈 Armor](#벌레-뼈-armor)
 
 
-> Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
+완성된 Tinkering Age of Power 아이템 갤러리입니다.
 
+[← 레시피 및 매개변수](KO-Age-of-Power-Crafting-Tinkering) · [모든 제작 섹션](KO-Age-of-Power-Crafting) · [리소스](KO-Age-of-Power-Resources)
 
-## 부품과 장치
+## 부품 및 메커니즘
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Gears — Age of Power](images/aop/crafting/tinkering/gears.jpg) | **Gears** |
 | ![Hinge — Age of Power](images/aop/crafting/tinkering/hinge.jpg) | **Hinge** |
@@ -21,16 +24,16 @@
 
 ## 열쇠
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Iron Key — Age of Power](images/aop/crafting/tinkering/iron-key.png) | **Iron Key** |
 | ![Bronze Key — Age of Power](images/aop/crafting/tinkering/bronze-key.png) | **Bronze Key** |
 | ![Golden Key — Age of Power](images/aop/crafting/tinkering/golden-key.png) | **Golden Key** |
 | ![Magik Key — Age of Power](images/aop/crafting/tinkering/magik-key.png) | **Magik Key** |
 
-## 장신구
+## 보석류
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Beads — Age of Power](images/aop/crafting/tinkering/beads.jpg) | **Beads** |
 | ![Silver Necklace — Age of Power](images/aop/crafting/tinkering/silver-necklace.jpg) | **Silver Necklace** |
@@ -45,17 +48,17 @@
 | ![Bracelet of reflection — Age of Power](images/aop/crafting/tinkering/bracelet-of-reflection.jpg) | **Bracelet of reflection** |
 | ![Improved Bracelet of reflection — Age of Power](images/aop/crafting/tinkering/bracelet-of-reflection.jpg) | **Improved Bracelet of reflection** |
 
-## 재생 반지
+## 재생 링
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Ring of mana regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg) | **Ring of mana regeneration** |
 | ![Ring of life regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-life-regeneration.jpg) | **Ring of life regeneration** |
 | ![Ring of move regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-move-regeneration.jpg) | **Ring of move regeneration** |
 
-## 능력치 장신구
+## 스텟 쥬얼리
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Ring of Energy (+1 ring) — Age of Power](images/aop/crafting/tinkering/ring-of-energy-1-ring.jpg) | **Ring of Energy (+1 ring)** |
 | ![Ring of Virtue (+1 ring) — Age of Power](images/aop/crafting/tinkering/ring-of-energy-1-ring.jpg) | **Ring of Virtue (+1 ring)** |
@@ -82,9 +85,9 @@
 | ![Bracelet of Ability (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Ability (+2 bracelet)** |
 | ![Bracelet of Legerity (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Legerity (+2 bracelet)** |
 
-## Carpentry 도구
+## 목공 도구
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Draw Knife — Age of Power](images/aop/crafting/tinkering/draw-knife.jpg) | **Draw Knife** |
 | ![Froe — Age of Power](images/aop/crafting/tinkering/froe.jpg) | **Froe** |
@@ -95,7 +98,7 @@
 
 ## 도구
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Tinker Tools — Age of Power](images/aop/crafting/tinkering/tinker-tools.jpg) | **Tinker Tools** |
 | ![Skinning Knife — Age of Power](images/aop/crafting/tinkering/skinning-knife.jpg) | **Skinning Knife** |
@@ -114,9 +117,9 @@
 | ![Pickaxe — Age of Power](images/aop/crafting/tinkering/pickaxe.jpg) | **Pickaxe** |
 | ![Showel — Age of Power](images/aop/crafting/tinkering/showel.jpg) | **Showel** |
 
-## 철사
+## 전선
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Iron Wire — Age of Power](images/aop/crafting/tinkering/iron-wire.jpg) | **Iron Wire** |
 | ![Copper Wire — Age of Power](images/aop/crafting/tinkering/copper-wire.jpg) | **Copper Wire** |
@@ -125,9 +128,9 @@
 | ![Valorite Wire — Age of Power](images/aop/crafting/tinkering/valorite-wire.jpg) | **Valorite Wire** |
 | ![Holy Wire — Age of Power](images/aop/crafting/tinkering/holy-wire.jpg) | **Holy Wire** |
 
-## 용기
+## 컨테이너
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Brass Box — Age of Power](images/aop/crafting/tinkering/brass-box.jpg) | **Brass Box** |
 | ![Silver Chest — Age of Power](images/aop/crafting/tinkering/silver-chest.jpg) | **Silver Chest** |
@@ -140,7 +143,7 @@
 
 ## 기구
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Sceptre — Age of Power](images/aop/crafting/tinkering/sceptre.jpg) | **Sceptre** |
 | ![Goblet — Age of Power](images/aop/crafting/tinkering/goblet.jpg) | **Goblet** |
@@ -155,7 +158,7 @@
 
 ## 조명
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Small Candle — Age of Power](images/aop/crafting/tinkering/small-candle.jpg) | **Small Candle** |
 | ![Candles — Age of Power](images/aop/crafting/tinkering/candles.jpg) | **Candles** |
@@ -170,9 +173,9 @@
 | ![Round Lamppost — Age of Power](images/aop/crafting/tinkering/round-lamppost.jpg) | **Round Lamppost** |
 | ![Fancy Lamppost — Age of Power](images/aop/crafting/tinkering/fancy-lamppost.jpg) | **Fancy Lamppost** |
 
-## Daemon Bone Armor
+## 데몬 본 Armor
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Daemon Bone Helm — Age of Power](images/aop/crafting/tinkering/daemon-bone-helm.png) | **Daemon Bone Helm** |
 | ![Daemon Bone Chest — Age of Power](images/aop/crafting/tinkering/daemon-bone-chest.png) | **Daemon Bone Chest** |
@@ -180,18 +183,18 @@
 | ![Daemon Bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Daemon Bone Arms** |
 | ![Daemon Bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Daemon Bone Leggings** |
 
-## 집 추가 설치물
+## 하우스 애드온
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Anvil — Age of Power](images/aop/crafting/tinkering/anvil.png) | **Anvil** |
 | ![Small Forge — Age of Power](images/aop/crafting/tinkering/small-forge.png) | **Small Forge** |
 | ![Large Forge — Age of Power](images/aop/crafting/tinkering/large-forge.png) | **Large Forge** |
 | ![Fireplace — Age of Power](images/aop/crafting/tinkering/fireplace.jpg) | **Fireplace** |
 
-## Wyrm Bone Armor
+## 벌레 뼈 Armor
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Wyrm bone helmet — Age of Power](images/aop/crafting/tinkering/daemon-bone-helm.png) | **Wyrm bone helmet** |
 | ![Wyrm bone Chest — Age of Power](images/aop/crafting/tinkering/daemon-bone-chest.png) | **Wyrm bone Chest** |
@@ -199,4 +202,4 @@
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

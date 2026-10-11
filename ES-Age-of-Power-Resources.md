@@ -1,22 +1,26 @@
-# Age of Power — recursos
+[Українська](Age-of-Power-Resources) · [Русский](RU-Age-of-Power-Resources) · [English](EN-Age-of-Power-Resources) · [Deutsch](DE-Age-of-Power-Resources) · [Français](FR-Age-of-Power-Resources) · [Italiano](IT-Age-of-Power-Resources) · [Español](ES-Age-of-Power-Resources) · [繁體中文](ZH-TW-Age-of-Power-Resources) · [日本語](JA-Age-of-Power-Resources) · [한국어](KO-Age-of-Power-Resources)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - recursos
 
-[Metales e ingots](#metales-e-ingots) · [Madera y boards](#madera-y-boards) · [Cuero, tela y restos](#cuero-tela-y-restos) · [Reactivos estándar de Alchemy](#reactivos-estándar-de-alchemy) · [Reactivos únicos](#reactivos-únicos) · [Gemstones y Alchemy stones](#gemstones-y-alchemy-stones) · [Componentes mecánicos](#componentes-mecánicos) · [Componentes de misión y raros](#componentes-de-misión-y-raros) · [Notas adicionales](#notas-adicionales)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
 
+[Metales y lingotes](#metales-y-lingotes) · [Madera y tableros](#árbol-y-tablas) · [Cuero, telas y restos](#piel-tejido-y-restos) · [Reactivos alquímicos comunes](#reactivos-alquímicos-comunes) · [Reactivos únicos](#reactivos-únicos) · [Piedras preciosas y piedras de alquimia](#piedras-preciosas-y-piedras-de-alquimia) · [Componentes mecánicos](#componentes-mecánicos) · [Misión y componentes raros](#misión-y-componentes-raros) · [Valores no especificados](#valores-no-especificados)
+
+
+> Este es un índice de materiales de las recetas especificadas. El método de extracción se indica sólo cuando se conoce. La probabilidad y el número de gotas no se adivinan.
 
 <a id="metals-and-ingots"></a>
-## Metales e ingots
+## Metales y lingotes
 
-| Familia | Materiales | Se usa para |
+| Familia | Materiales | ¿Dónde se utilizan? |
 | --- | --- | --- |
-| Metal básico | Iron | Armas y armaduras estándar, Tinkering, mecanismos, herramientas y addons de Carpentry |
-| Metales de colores | Rusty, Old Copper/Cooper, Dull Copper/Cooper, Shadow, Merkite, Copper/Cooper, Bronze, Silver, Golden, Rose, Agapite, Blood Rock, Verite, Valorite, Mythril/Mythrill, Black Rock | Ring/Chain/Plate, armas mejoradas, joyería, elixires de resistencia y armaduras de hueso |
-| Metal raro | Holy | Holy Wire, Magic Key, joyería de atributos y recetas especiales |
+| Metales comunes | Hierro | Armas y armaduras convencionales, Retoques, mecanismos, herramientas, Complementos de carpintería |
+| Metales checos | Oxidado, Cobre/Cobre viejo, Cobre/Cobre opaco, Sombra, Merkita, Cobre/Cobre, Bronce, Plata, Oro, Rosa, Agapita, Roca Sangrienta, Verita, Valorita, Mithril/Mythrill, Roca Negra | Anillo/Cadena/Placa, armas mejoradas, joyas, elixires resistentes, armadura de hueso |
+| Metales raros | Santo | Holy Wire, Magic Key, joyería de estadísticas, recetas especiales |
 
-Las grafías `Copper/Cooper`, `Coper` y `Mythril/Mythrill` aparecen en las recetas y se conservan allí donde se utilizan. Para consultar todas las cantidades, véanse [armaduras](ES-Age-of-Power-Crafting-Armor), [armas](ES-Age-of-Power-Crafting-Weapons) y [Tinkering](ES-Age-of-Power-Crafting-Tinkering).
+Se utilizan varias grafías: `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; La opción especificada se conserva en las recetas. Cantidades completas: [armadura](ES-Age-of-Power-Crafting-Armor), [arma](ES-Age-of-Power-Crafting-Weapons), [Retoques](ES-Age-of-Power-Crafting-Tinkering).
 
-### Apariencia de los ingots estándar
+### Tipo de lingotes estándar
 
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
@@ -28,70 +32,70 @@ Las grafías `Copper/Cooper`, `Coper` y `Mythril/Mythrill` aparecen en las recet
 | --- | --- | --- |
 | ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
 
-Estas imágenes muestran la apariencia estándar de sus respectivos tipos de ingot. No representan los metales únicos de Age of Power.
+Estas imágenes muestran el aspecto estándar de los respectivos tipos de lingotes. Para metales únicos de Age of Power, no se sustituye una imagen similar de otro material.
 
 <a id="wood-and-boards"></a>
-## Madera y boards
+## Árbol y tablas
 
 | Nivel | Tipos |
 | --- | --- |
-| Básico | Normal, Pitch, Flexible, Olive, Burnt |
-| Medio | Orcish, Limber, Sonorous, Sulfuric, Redwood, Fragrant |
-| Alto | Sparkling, Dracaena, Elven, Glacial, Gnome, Fumed, Holy |
-| Nombre adicional de Bowcraft | logs “of the gods” |
+| Base | Normal, Pitch, Flexible, Olive, Burnt |
+| Middle | Orcish, Limber, Sonorous, Sulfuric, Redwood, Fragrant |
+| High | Sparkling, Dracaena, Elven, Glacial, Gnome, Fumed, Holy |
+| Título adicional: Bowcraft | registros de "dioses" - nombre guardado sin corrección |
 
-Cada tipo de boards se fabrica con los logs correspondientes. Los resultados, los requisitos de habilidad y los muebles se enumeran en [Carpentry](ES-Age-of-Power-Crafting-Carpentry); los arcos se enumeran en [armas y Bowcraft](ES-Age-of-Power-Crafting-Weapons).
+Cada tablero se crea a partir de los registros correspondientes. Las salidas exactas, habilidad y mobiliario están en [Carpintería](ES-Age-of-Power-Crafting-Carpentry); arcos - en [armas y arqueros](ES-Age-of-Power-Crafting-Weapons).
 
-### Materiales de madera básicos
+### Tipo de materiales de madera base.
 
 | Plain Log | Boards |
 | --- | --- |
 | ![Plain Log](images/aop/resources/log-plain.gif) | ![Boards](images/aop/resources/boards-standard.gif) |
 
-Estas imágenes básicas no representan los tipos de madera de colores o únicos de Age of Power.
+Para razas únicas y coloreadas de Age of Power, estas imágenes base no se utilizan como sustitutos.
 
 <a id="leather-cloth-and-remains"></a>
-## Cuero, tela y restos
+## Piel, tejido y restos
 
-| Recurso | Uso o nota |
+| Recurso | Aplicación/Nota |
 | --- | --- |
-| cut up lealters / ordinary leather | Armadura estándar leather/studded, calzado y bolsas; se conserva la grafía `lealters` |
-| Ophidian leather | Mage leather armor: protección poison + energy |
-| Basilisk leather | Mage leather armor: protección poison + energy |
-| Cyclopedian leather | Mage leather armor: protección fire + cold |
-| Draconian leather | Mage leather armor: protección fire + cold |
-| Nightmare leather | Mage leather armor de nivel alto |
-| Wyrm leather | Kilt, female studded y boots; la receta también requiere ordinary leather |
-| cut cloth | Ropa, ropa de cama, estandartes, alfombras y muebles acolchados |
-| hides | Wooden throne y trophies de Carpentry |
+| cueros cortados / cueros ordinarios | Armadura simple de cuero/tachuelas, calzado, bolsos; ortografía `lealters` conservada sin corrección |
+| Ophidian leather | Mage leather armor: poison + energy protection |
+| Basilisk leather | Mage leather armor: poison + energy protection |
+| Cyclopedian leather | Mage leather armor: fire + cold protection |
+| Draconian leather | Mage leather armor: fire + cold protection |
+| Nightmare leather | High-tier mage leather armor |
+| Cuero de Wyrm | Falda escocesa, botas con tachuelas femeninas; parche también requiere cuero común, pero no indica la cantidad/habilidad |
+| cortar tela | Ropa, ropa de cama, pancartas, alfombras, muebles acolchados |
+| se esconde | Trono de madera y trofeos en Carpintería |
 | Daemon bones | Daemon Bone Armor |
-| Wyrm bone + Wyrm heart | Wyrm Bone Armor; Wyrm heart también se utiliza en Shrink |
+| Hueso de Wyrm + Corazón de Wyrm | Hueso de Wyrm Armor; El corazón de Wyrm también se utiliza en Shrink |
 
-### Hides básicos
+### Vista de pieles básicas.
 
 | Plain Hides |
 | --- |
 | ![Plain Hides](images/aop/resources/leather-plain-hides.gif) |
 
-Esta imagen representa únicamente los hides normales, no Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare ni Wyrm leather.
+Esta imagen solo se aplica a pieles normales y no representa cuero de Ofidiano, Basilisco, Ciclopedia, Draconiano, Pesadilla o Wyrm.
 
 <a id="ordinary-alchemical-reagents"></a>
-## Reactivos estándar de Alchemy
+## Reactivos alquímicos comunes
 
-| Reactivo | Obtención | Uso principal |
+| Reactivo | Método de obtención especificado | Aplicación principal |
 | --- | --- | --- |
 | Black Pearl | Fishing | Refresh |
-| Blood Moss | Skinning de cadáveres | Agility; Bandana Agility; joyería de atributos |
+| Blood Moss | Skinning corpses | Agility; Bandana Agility; stat jewelry |
 | Garlic | Gardening | Cure |
 | Ginseng | Gardening | Heal |
-| Mandrake | Gardening y Lumberjacking | Strength; joyería de atributos |
-| Nightshade | Gardening y Lumberjacking | Poison; joyería de atributos |
-| Spider Silk | Skinning de spiders | Nightsight |
+| Mandrágora | Jardinería y leñador | Strength; joyería de estadísticas |
+| Belladona | Jardinería y leñador | Poison; joyería de estadísticas |
+| Spider Silk | Skinning spiders | Nightsight |
 | Sulfurous Ash | Mining | Explosion |
 
-### Imágenes de reactivos estándar
+### Imágenes de reactivos comunes.
 
-Cada imagen corresponde al recurso de la misma fila.
+Cada imagen corresponde a un recurso en la misma fila.
 
 | Imagen | Recurso |
 | --- | --- |
@@ -107,18 +111,20 @@ Cada imagen corresponde al recurso de la misma fila.
 <a id="unique-reagents"></a>
 ## Reactivos únicos
 
-| Reactivo | Obtención | Uso |
+| Reactivo | Método de obtención especificado | Solicitud |
 | --- | --- | --- |
-| Blackmoor | Skinning de cadáveres | Mana regeneration ring |
+| Blackmoor | Skinning corpses | Mana regeneration ring |
 | Bloodspawn | Fire Wyrm | Draconian Staff |
-| Eye of Newt / Eyes Newt | Skinning de cadáveres | Joyería de atributos +2 |
-| Fertile Dirt | Terathan Queen en Tarantula | Move regeneration ring |
+| Eye of Newt / Eyes Newt | Skinning corpses | +2 stat jewelry |
+| Tierra fértil | Reina Terathan en Tarántula | Move anillo de regeneración |
 | Serpent Scales | Basilisk | Staff Basilisk |
 | Volcanic Ash | Lord of Abyss | Harmful Staff, Reflection Bracelet |
-| Obsidian | NPC mágicos “on orns” | Unicorn Staff |
-| Dead Wood | NPC mágicos “on orns” y Drevodriada | Life regeneration ring |
+| Obsidiana | Mágico NPC “on orns” - redacción conservada palabra por palabra | Bastón de unicornio |
+| Dead Madera | Mágico NPC “on orns” y Drevodriada | Life anillo de regeneración |
 
-### Imágenes de reactivos únicos
+No se especifican la cantidad ni la tasa de caída de estos reactivos.
+
+### Imágenes de reactivos únicos.
 
 | Imagen | Recurso |
 | --- | --- |
@@ -132,18 +138,18 @@ Cada imagen corresponde al recurso de la misma fila.
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
 <a id="gemstones-and-alchemy-stones"></a>
-## Gemstones y Alchemy stones
+## Piedras preciosas y piedras de alquimia
 
-| Recurso | Receta o uso |
+| Recurso | Receta/aplicación |
 | --- | --- |
-| Emeralds | 100 → Stone of Justice con Alchemy 90% |
-| Rubies | 100 → Stone of Valor con Alchemy 90% |
-| Star Sapphires | 100 → Sapphire Stone con Alchemy 90% |
-| Stone of Justice | Componente de Elven robe |
-| Stone of Valor | Componente de Nightmare robe |
-| Sapphire Stone | Componente de Katana of Spirit |
+| Emeralds | 100 → Piedra de la Justicia en Alquimia 90% |
+| Rubies | 100 → Piedra del Valor en Alquimia 90% |
+| Zafiros estrella | 100 → Piedra de zafiro en Alquimia 90% |
+| Piedra de la Justicia | Componente de la túnica élfica |
+| Piedra del Valor | Componente de la bata de pesadilla |
+| Piedra de zafiro | Componente Katana del Espíritu |
 
-### Imágenes de Alchemy stones
+### Imágenes de piedras de alquimia
 
 | Imagen | Recurso |
 | --- | --- |
@@ -154,15 +160,15 @@ Cada imagen corresponde al recurso de la misma fila.
 <a id="mechanical-components"></a>
 ## Componentes mecánicos
 
-| Recurso | Fabricación o uso |
+| Recurso | Cómo se crea/dónde se utiliza |
 | --- | --- |
-| Gears, Springs, Hinge | Piezas de Tinkering |
+| Gears, Springs, Hinge | Tinkering parts |
 | Iron / Agapite / Mythril Crossbow Gears | Crossbows |
-| Iron, Copper, Silver, Gold, Valorite, Holy Wire | Crossbows, armaduras especiales y otros objetos |
-| Bowstring | La mayoría de los arcos mejorados |
-| Heating Stand + Empty Vessel | Elixires para armaduras con resistencia mágica |
+| Hierro, Cobre, Plata, Gold, Valorita, Alambre Sagrado | Ballestas, armaduras especiales y objetos |
+| Cuerda de arco | Arcos más mejorados |
+| Soporte calefactor + recipiente vacío | Elixires de armadura resistentes a la magia |
 
-Las recetas exactas se enumeran en [Tinkering](ES-Age-of-Power-Crafting-Tinkering).
+Las recetas exactas están en [Tinkering](ES-Age-of-Power-Crafting-Tinkering).
 
 ### Imágenes de componentes mecánicos
 
@@ -183,24 +189,23 @@ Las recetas exactas se enumeran en [Tinkering](ES-Age-of-Power-Crafting-Tinkerin
 | ![Heating Stand](images/aop/resources/component-heating-stand.jpg) | Heating Stand |
 | ![Empty Vessel](images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
 
-## Componentes de misión y raros
+## Misión y componentes raros.
 
-| Recurso | Finalidad |
+| Recurso | Destino |
 | --- | --- |
-| essence of fireproof | Cadena de armas Arcane; Benedict también lo entrega en un intercambio |
-| essence of poisonous blood | Mejora Poison Blood Crossbow |
-| essence of boiling blood | Mejora Fire Blood Crossbow |
-| Green Band | Elven Armor y Bandana Agility |
-| Scroll / instruction scroll | Dwarven/Elven armor y algunas armas únicas; el punto de obtención depende de la receta |
-| skull | Standard Shield / Standard Skull de Carpentry |
+| esencia de incombustible | Cadena de armas arcanas; también recompensa/intercambio de Benedict según la página de misiones |
+| essence of poisonous blood | Poison Blood Crossbow upgrade |
+| essence of boiling blood | Fire Blood Crossbow upgrade |
+| Banda Verde | Élfico Armor y Bandana Agility; texto sobre minería se interrumpe |
+| Desplazamiento/desplazamiento de instrucciones | Armadura enana/élfica y algunas armas únicas; el lugar de recogida específico depende de la prescripción médica |
+| skull | Standard Shield / Standard Skull Carpentry |
 | Piano Parts, Black Piano Boards, Big Piano Board, Black Piano Legs | Piano |
 
-## Notas adicionales
+## Valores no especificados
 
-- Las recetas de Wyrm leather no indican cantidades, requisitos de habilidad ni propiedades.
-- Los materiales finales de un arma Arcane después de Vanquishing se muestran en el juego en lugar de enumerarse aquí.
-- Los siguientes grupos no tienen una imagen distinta e inequívoca en esta guía: metales únicos no ilustrados arriba; logs/boards de colores y únicos; cut leather, colored leather, Wyrm leather, Wyrm bone y Wyrm heart; gemstones sin procesar; Bowstring; essences; Green Band; y Piano Parts.
+- Los métodos para obtener la mayoría de los lingotes, troncos y cueros coloreados no se describen en las tablas utilizadas.
+- Las cantidades, habilidades y propiedades no se especifican para el cuero Wyrm.
+- Para reactivos raros, no se indican la tasa de caída ni la cantidad promedio.
+- Los materiales finales de las armas Arcanas después de Vencer se muestran en el juego, pero no se enumeran públicamente.
 
-Véase también: [fabricación](ES-Age-of-Power-Crafting), [armaduras](ES-Age-of-Power-Crafting-Armor), [armas](ES-Age-of-Power-Crafting-Weapons), [Carpentry](ES-Age-of-Power-Crafting-Carpentry), [Tinkering](ES-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](ES-Age-of-Power-Crafting-Consumables).
-
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

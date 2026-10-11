@@ -1,0 +1,28 @@
+[Українська](Runtime-API-05-Stored-Objects) · [Русский](RU-Runtime-API-05-Stored-Objects) · [English](EN-Runtime-API-05-Stored-Objects) · [Deutsch](DE-Runtime-API-05-Stored-Objects) · [Français](FR-Runtime-API-05-Stored-Objects) · [Italiano](IT-Runtime-API-05-Stored-Objects) · [Español](ES-Runtime-API-05-Stored-Objects) · [繁體中文](ZH-TW-Runtime-API-05-Stored-Objects) · [日本語](JA-Runtime-API-05-Stored-Objects) · [한국어](KO-Runtime-API-05-Stored-Objects)
+
+# ランタイム API — 保存されたオブジェクト
+
+[家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
+
+各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
+
+<a id="api-uo-addobject"></a>
+### [UO.AddObject](JA-API-UO-AddObject)
+
+[アイテム](JA-UO-Topic-items)
+
+オブジェクトのリストは「オブジェクト」タブにあります。
+
+<a id="api-uo-easyobject"></a>
+### [UO.EasyObject](JA-API-UO-EasyObject)
+
+[アイテム](JA-UO-Topic-items)
+
+オブジェクトのシリアルをEasyUO形式で出力します。
+
+<a id="api-uo-userobject"></a>
+### [UO.UserObject](JA-API-UO-UserObject)
+
+[アイテム](JA-UO-Topic-items)
+
+serial または保存された名前を解決し、UseObject (ダブルクリック) でオブジェクトを適用します。 UseWorldObject は UserObject のエイリアスです。これは新しい世界オブジェクトの作成ではありません。

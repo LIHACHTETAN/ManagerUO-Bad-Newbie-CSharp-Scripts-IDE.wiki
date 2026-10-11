@@ -1,287 +1,301 @@
-# Age of Power — クエスト
+[Українська](Age-of-Power-Quests) · [Русский](RU-Age-of-Power-Quests) · [English](EN-Age-of-Power-Quests) · [Deutsch](DE-Age-of-Power-Quests) · [Français](FR-Age-of-Power-Quests) · [Italiano](IT-Age-of-Power-Quests) · [Español](ES-Age-of-Power-Quests) · [繁體中文](ZH-TW-Age-of-Power-Quests) · [日本語](JA-Age-of-Power-Quests) · [한국어](KO-Age-of-Power-Quests)
 
-[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - クエスト
 
-[Hunter Guild の基本](#hunter-guild-の基本) · [クエスト NPC の場所](#クエスト-npc-の場所) · [常設依頼](#常設依頼) · [Britain — Benedict のポーション交換](#britain--benedict-のポーション交換) · [常設 Cult システム — Mortram、Van、Mika](#常設-cult-システム--mortramvanmika) · [Shards of the Cult — Mortram（19.08.2025 追加）](#shards-of-the-cult--mortram19082025-追加)
+[Age of Power](JA-Age-of-Power) · [出典](JA-Age-of-Power-Sources)
+
+[ハンターズギルドの仕組み](#ハンターズギルドはどのように機能しますか) · [クエストはどこですか NPC](#クエストnpcはどこですか) · [常設クエスト](#永続的なタスク) · [英国 - ベネディクト: クエストポーションの交換](#英国---ベネディクト-クエストポーションの交換) · [常設カルトシステム - モートラム、ヴァン、ミカ](#永久カルト-システム---モートラムヴァンミカ) · [「カルトの破片」 - モートラム (追加19.08.2025)](#カルトの破片---モートラム-19082025追加)
 
 
-## Hunter Guild の基本
+## ハンターズギルドはどのように機能しますか?
 
-1. 必要な Hunter Guild NPC を探します。Xenos、Barton、Nolan、Tyrone は依頼を販売し、Mark は依頼を提供します。Mortram は別系統の Cult 依頼を扱います。
-2. 受注できるクエスト NPC は名前の前に `!` を表示します。依頼を受けると `?` に変わり、完了後は `v` に変わります。
-3. 依頼対象の mutant には赤い髑髏と交差した骨の印があります。
-4. quest deed はバックパックに入れたままにします。取り出すと進行が取り消されますが、死亡後も deed はキャラクターに残ります。
-5. 目標を達成したら、`v` を表示している NPC のところへ戻ります。
+1. 適切な NPC ハンター ギルドを見つけてください。ゼノス、バートン、ノーラン、ティロンはクエストを**販売**します。タスクはマークから取得でき、モートラムは個々のカルトのタスクを割り当てます。受付のための別途の音声コマンドは規定されていない。
+2. `!`には、選択可能なクエスト名NPCが表示されます。タスクを受信すると、記号は `?` に変わり、完了後は `v` に変わります。
+3. このタスクに必要なミュータントには、赤いドクロとクロスボーンが付いています。
+4. backpack からクエスト証書を投稿しないでください。進行が停止するという警告があります。死亡しても、その行為はキャラクターに残ります。
+5. 各ミュータントの出現の正確な場所と個々の降伏コマンドは指定されていません。完了したら、タスクを発行した人 NPC からのサイン `v` に誘導されます。
 
-クエストアイコンには `AOP-fonts.zip` が必要です。依頼の間には待ち時間があり、02.06.2025 に短縮されました。
+タスクアイコンは、アーカイブ `AOP-fonts.zip` がインストールされている場合にのみ表示されます。 2018 にリストされているタスクは永続的に利用できると言われています。ジョブ間にタイムアウトがあります: 更新 02.06.2025 はタイムアウトが短縮されたと言っていますが、正確な期間は指定されていません。
 
-## クエスト NPC の場所
+## クエストNPCはどこですか
 
-| NPC | 場所 | 座標 | 役割 |
+| NPC |場所 |座標 | | とはどういう意味ですか?
 | --- | --- | --- | --- |
-| Benedict | Britain | — | quest potions を受け取ります。 |
-| Xenos | Yew | `475, 846` | Hunter Guild の依頼を三件販売します。 |
-| Barton | Skara Brae | `891, 2390` | Hunter Guild の依頼を三件販売します。 |
-| Nolan | Trinsic, Paladin Island | `1983, 2735` | Hunter Guild の依頼を三件販売します。 |
-| Tyrone | Britain | — | Hunter Guild の依頼を四件販売します。 |
-| Mark | Orc Fort | — | fort を支配するギルドのメンバーに依頼を三件提供します。 |
-| Mortram | Vesper、中央広場の西 | `2857, 808` | Cultist 依頼、Blood Crossbow blueprint、Shards of the Cult。 |
-| Van | Vesper、中央広場の西 | `2857, 808` | Blood Crossbow の poison および fire 強化レシピを販売します。 |
-| Mika | Vesper、中央広場の西 | `2857, 808` | Cultist の secret manuscripts を受け取り、近くの altar を進行させます。 |
+|ベネディクト |イギリス | — |クエストポーションを受け取ります。 |
+|ゼノス |イチイ | `475, 846` | 3つのハンターギルドクエストを販売します。 |
+|バートン |スカラ・ブレイ | `891, 2390` | 3つのハンターギルドクエストを販売します。 |
+| Nolan | パラディンの島、トリンシック | `1983, 2735` | 3つのハンターギルドクエストを販売します。 |
+|ティロン |イギリス | — | 4つのハンターギルドクエストを販売します。 |
+|マーク |オーク砦 | — |彼から 3 つのタスクを受け取ることができます。これらは、砦を所有するギルドのプレイヤーのみが利用できます。価格は明記されていません。 |
+|モートラム |ヴェスパー、中央広場の西 | `2857, 808` | 2025で追加されたカルト信者向けのクエスト、ブラッドクロスボウの設計図、およびクエスト「カルトの破片」。 |
+|ヴァン |ヴェスパー、中央広場の西 | `2857, 808` |ブラッドクロスボウの毒/炎アップグレードのレシピを販売。 |
+|ミカ |ヴェスパー、中央広場の西 | `2857, 808` |カルト信者の秘密原稿を受け入れる。彼らの全体的な進歩は、彼女の隣にある祭壇の活性化に結びついています。 |
 
-### NPC と目印のギャラリー
+### NPC とランドマークのギャラリー
 
-| 画像 | NPC | 場所と座標 |
+ベネディクト、ゼノス、バートン、ノーラン、ティロンの場合は、図またはランドマークの位置が表示されます。マーク、モートラム、ヴァン、ミカ用 - ゲームのスクリーンショット NPC。座標は既知の場合にのみ示されます。
+
+|画像 | NPC |場所と座標 |
 | --- | --- | --- |
-| ![Benedict — Britain の NPC](images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain |
-| ![Xenos — Yew の NPC](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae の NPC](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan — Trinsic の NPC](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, Paladin Island; `1983, 2735` |
-| ![Tyrone — Britain の NPC](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain |
-| ![Mark — Orc Fort の NPC](images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort |
-| ![Mortram — Vesper の NPC](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper、中央広場の西; `2857, 808` |
-| ![Van — Vesper の NPC](images/aop/npc/npc-van-vesper.png) | Van | Vesper、中央広場の西; `2857, 808` |
-| ![Mika — Vesper の NPC](images/aop/npc/npc-mika-vesper.png) | Mika | Vesper、中央広場の西; `2857, 808` |
+| ![ベネディクト - イギリス](images/aop/npc/npc-benedict-britain.jpeg) |ベネディクト |英国;座標が指定されていません |
+| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![Nolan — Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | トリンシック、パラディンの島。 `1983, 2735` |
+| ![ティロン - 英国](images/aop/npc/npc-tyrone-britain.jpeg) |ティロン |英国;座標が指定されていません |
+| ![マーク - オーク砦](images/aop/npc/npc-mark-orc-fort.png) |マーク |オークの砦。座標が指定されていません |
+| ![モートラム - ヴェスパー](images/aop/npc/npc-mortram-vesper.png) ​​|モートラム |ヴェスパー、中央広場の西。 `2857, 808` |
+| ![ヴァン-ヴェスパー](images/aop/npc/npc-van-vesper.png) ​​|ヴァン |ヴェスパー、中央広場の西。 `2857, 808` |
+| ![ミカ - ヴェスパー](images/aop/npc/npc-mika-vesper.png) ​​|ミカ |ヴェスパー、中央広場の西。 `2857, 808` |
 
-## 常設依頼
+## 永続的なタスク
 
-### Mutant Lord of Abyss
+### ミュータントロード・オブ・アビス
 
 - **NPC:** `Xenos`
-- **場所:** Yew
+- **場所:** イチイ
 - **座標:** `475, 846`
-- **取得:** Xenos から依頼を購入し、quest deed をバックパックに入れたままにします。
-- **目標:** `10 Mutant Lord of Abyss` を倒します。有効な対象には赤い髑髏と交差した骨の印があります。
-- **完了:** `v` の印が現れたら Xenos のところへ戻ります。
-- **報酬:** `60 000` gold、`2 000` fame、6 日間使える名前付きクラス武器。warrior — `No-Dachi`、mage — `Amethyst Staff`、archer — `Composite bow`。
+- **受け取り:** Xenos からタスクを購入します。クエスト証書はbackpackに保管しなければなりません。
+- **目標:** `10 Mutant Lord of Abyss` を破壊します。目的のターゲットには赤いドクロとクロスボーンがマークされます。
+- **降伏:** 完了すると、Xenos に `v` サインが表示されます。
+- **報酬:** `60 000` ゴールド、`2 000` 名声、6 日間のカスタマイズされたクラス武器: ウォリアー - `No-Dachi`、メイジ - `Amethyst Staff`、アーチャー - `Composite bow`。
 
-#### 報酬アイテムの種類
+#### 2つの賞のイラスト
+
+基本タイプ`No-Dachi`と`Composite Bow`を以下に示します。一時的な 6 日間の報酬の色と追加のプロパティは異なる場合があります。
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi のイラスト](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow のイラスト](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![イラスト野太刀](images/aop/quest/reward-no-dachi-illustration.jpg) | ![イラスト合成 Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+
+#### 基本的な報酬タイプのアイコン
+
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi のアイコン](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow のアイコン](images/aop/quest/reward-composite-bow.gif) |
+| ![野太刀アイコン](images/aop/quest/reward-no-dachi.gif) | ![複合アイコン Bow](images/aop/quest/reward-composite-bow.gif) |
 
-画像は基本アイテム種を示します。一時的なクエスト報酬は、色、名前、追加特性が異なる場合があります。
+アイコンは、特定のキャラクターの報酬の色、名前、追加プロパティを除いて、アイテムの基本的なタイプを示しています。
 
-### Mutant elder gazer
-
-- **NPC:** `Xenos`
-- **場所:** Yew
-- **座標:** `475, 846`
-- **取得:** Xenos から `3 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `15 Mutant elder gazer` を倒します。
-- **完了:** `v` の印が現れたら Xenos のところへ戻ります。
-- **報酬:** `38 000` gold と `850` fame。
-
-### Mutant ogre lord
+### ミュータント・エルダー・ゲイザー
 
 - **NPC:** `Xenos`
-- **場所:** Yew
+- **場所:** イチイ
 - **座標:** `475, 846`
-- **取得:** Xenos から `3 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `15 Mutant ogre lord` を倒します。
-- **完了:** `v` の印が現れたら Xenos のところへ戻ります。
-- **報酬:** `31 500` gold と `700` fame。
+- **入手方法:** `3 000` ゴールドで Xenos からタスクを購入します。証書はbackpackに保管されています。
+- **目標:** `15 Mutant elder gazer` を破壊します。
+- **降伏:** 完了すると、Xenos に `v` サインが表示されます。
+- **賞品:** `38 000` ゴールドと `850` 名声。
 
-### Mutant Collector of souls
+### ミュータントオーガロード
 
-- **NPC:** `Barton`
-- **場所:** Skara Brae
-- **座標:** `891, 2390`
-- **取得:** Barton から `5 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `10 Mutant Collector of souls` を倒します。
-- **完了:** `v` の印が現れたら Barton のところへ戻ります。
-- **報酬:** `60 000` gold、`2 000` fame、`Lesser potion of weapon master`。別の報酬案には `No-Dachi`、`Amber staff`、`Composite bow` があり、クラス対応とアイテム数量は記載されていません。
+- **NPC:** `Xenos`
+- **場所:** イチイ
+- **座標:** `475, 846`
+- **入手方法:** `3 000` ゴールドで Xenos からタスクを購入します。証書はbackpackに保管されています。
+- **目標:** `15 Mutant ogre lord` を破壊します。
+- **降伏:** 完了すると、Xenos に `v` サインが表示されます。
+- **賞品:** `31 500` ゴールドと `700` 名声。
 
-### Mutant basilisk
-
-- **NPC:** `Barton`
-- **場所:** Skara Brae
-- **座標:** `891, 2390`
-- **取得:** Barton から `3 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `15 Mutant basilisk` を倒します。
-- **完了:** `v` の印が現れたら Barton のところへ戻ります。
-- **報酬:** `36 000` gold と `800` fame。
-
-### Mutant Fire gargoyle
+### ミュータント 魂のコ​​レクター
 
 - **NPC:** `Barton`
-- **場所:** Skara Brae
+- **場所:** Brae Grill
 - **座標:** `891, 2390`
-- **取得:** Barton から `1 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `20 Mutant Fire gargoyle` を倒します。
-- **完了:** `v` の印が現れたら Barton のところへ戻ります。
-- **報酬:** `21 000` gold と `360` fame。
+- **入手方法:** Barton からタスクを `5 000` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `10 Mutant Collector of souls` を破壊します。
+- **降伏:** 完了後、Barton に `v` の標識が表示されます。
+- **報酬:** 報酬には 2 つの異なるバージョンがあります: `60 000` ゴールド、`2 000` 名声、`Lesser potion of weapon master`。 2 番目では、クラスの対応と項目の数を説明せずに、`No-Dachi`、`Amber staff`、`Composite bow` を追加でリストします。
 
-### Mutant stone harpy
+### ミュータントバジリスク
+
+- **NPC:** `Barton`
+- **場所:** Brae Grill
+- **座標:** `891, 2390`
+- **入手方法:** Barton からタスクを `3 000` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `15 Mutant basilisk` を破壊します。
+- **降伏:** 完了後、Barton に `v` の標識が表示されます。
+- **賞品:** `36 000` ゴールドと `800` 名声。
+
+### ミュータント ファイアー ガーゴイル
+
+- **NPC:** `Barton`
+- **場所:** Brae Grill
+- **座標:** `891, 2390`
+- **入手方法:** Barton からタスクを `1 000` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `20 Mutant Fire gargoyle` を破壊します。
+- **降伏:** 完了後、Barton に `v` の標識が表示されます。
+- **賞品:** `21 000` ゴールドと `360` 名声。
+
+### ミュータント・ストーン・ハーピー
 
 - **NPC:** `Nolan`
-- **場所:** Trinsic, Paladin Island
+- **場所:** トリンシック、パラディン島
 - **座標:** `1983, 2735`
-- **取得:** Nolan から `1 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `20 Mutant stone harpy` を倒します。
-- **完了:** `v` の印が現れたら Nolan のところへ戻ります。
-- **報酬:** `18 000` gold と `300` fame。
+- **領収書:** Nolan からタスクを `1 000` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `20 Mutant stone harpy` を破壊します。
+- **降伏:** 完了後、ノーランの `v` サインが表示されます。
+- **賞品:** `18 000` ゴールドと `300` 名声。
 
-### Mutant ancient brown wyrm
+### 突然変異した古代の褐色の竜竜
 
 - **NPC:** `Nolan`
-- **場所:** Trinsic, Paladin Island
+- **場所:** トリンシック、パラディン島
 - **座標:** `1983, 2735`
-- **取得:** Nolan から `5 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `10 Mutant ancient brown wyrm` を倒します。
-- **完了:** `v` の印が現れたら Nolan のところへ戻ります。
-- **報酬:** `120 000` gold、`4 000` fame、6 日間使える名前付きクラス武器。warrior — `No-Dachi`、mage — `Amber staff`、archer — `Composite bow`。
+- **領収書:** Nolan からタスクを `5 000` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `10 Mutant ancient brown wyrm` を破壊します。
+- **降伏:** 完了後、ノーランの `v` サインが表示されます。
+- **報酬:** `120 000` ゴールド、`4 000` 名声、6 日間のカスタマイズされたクラス武器: ウォリアー - `No-Dachi`、メイジ - `Amber staff`、アーチャー - `Composite bow`。
 
-### Mutant elder lich
+### ミュータントエルダーリッチ
 
 - **NPC:** `Nolan`
-- **場所:** Trinsic, Paladin Island
+- **場所:** トリンシック、パラディン島
 - **座標:** `1983, 2735`
-- **取得:** Nolan から `3 000` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `15 Mutant elder lich` を倒します。
-- **完了:** `v` の印が現れたら Nolan のところへ戻ります。
-- **報酬:** `45 000` gold と `1 000` fame。
+- **領収書:** Nolan からタスクを `3 000` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `15 Mutant elder lich` を破壊します。
+- **降伏:** 完了後、ノーランの `v` サインが表示されます。
+- **賞品:** `45 000` ゴールドと `1 000` 名声。
 
-### Giant rat
-
-- **NPC:** `Tyrone`
-- **場所:** Britain
-- **座標:** —
-- **取得:** Tyrone から依頼を受け、deed をバックパックに入れたままにします。
-- **目標:** `10 Giant rat` を倒します。
-- **完了:** `v` の印が現れたら Tyrone のところへ戻ります。
-- **報酬:** —
-
-### Mutant bone Magi
+### 巨大ネズミ
 
 - **NPC:** `Tyrone`
-- **場所:** Britain
-- **座標:** —
-- **取得:** Tyrone から `500` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `10 Mutant bone Magi` を倒します。
-- **完了:** `v` の印が現れたら Tyrone のところへ戻ります。
-- **報酬:** `3 600` gold と `70` fame。
+- **場所:** イギリス
+- **入手方法:** ティロンから入手;価格や正確なやり取り方法は示されていません。証書はbackpackに保管されています。
+- **目標:** `10 Giant rat` を破壊します。
+- **降伏:** 完了後、Tyrone に `v` の標識が表示されます。
 
-### Mutant skeletal knight
+### ミュータント・ボーン・マギ
 
 - **NPC:** `Tyrone`
-- **場所:** Britain
-- **座標:** —
-- **取得:** Tyrone から `500` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `15 Mutant skeletal knight` を倒します。
-- **完了:** `v` の印が現れたら Tyrone のところへ戻ります。
-- **報酬:** `15 700` gold と `350` fame。
+- **場所:** イギリス
+- **領収書:** Tyrone からタスクを `500` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `10 Mutant bone Magi` を破壊します。
+- **降伏:** 完了後、Tyrone に `v` の標識が表示されます。
+- **賞品:** `3 600` ゴールドと `70` 名声。
 
-### Mutant mummy
+### ミュータント骸骨騎士
 
 - **NPC:** `Tyrone`
-- **場所:** Britain
-- **座標:** —
-- **取得:** Tyrone から `500` gold で依頼を購入し、deed をバックパックに入れたままにします。
-- **目標:** `15 Mutant mummy` を倒します。
-- **完了:** `v` の印が現れたら Tyrone のところへ戻ります。
-- **報酬:** `11 200` gold と `245` fame。
+- **場所:** イギリス
+- **領収書:** Tyrone からタスクを `500` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `15 Mutant skeletal knight` を破壊します。
+- **降伏:** 完了後、Tyrone に `v` の標識が表示されます。
+- **賞品:** `15 700` ゴールドと `350` 名声。
 
-### Fire lord
+### 突然変異のミイラ
+
+- **NPC:** `Tyrone`
+- **場所:** イギリス
+- **領収書:** Tyrone からタスクを `500` ゴールドで購入します。証書はbackpackに保管されています。
+- **目標:** `15 Mutant mummy` を破壊します。
+- **降伏:** 完了後、Tyrone に `v` の標識が表示されます。
+- **賞品:** `11 200` ゴールドと `245` 名声。
+
+### 火の王
 
 - **NPC:** `Mark`
-- **場所:** Orc Fort
-- **座標:** —
-- **取得:** Orc Fort を支配するギルドのメンバーとして Mark から依頼を受け、deed をバックパックに入れたままにします。
-- **目標:** `20 Fire lord` を倒します。
-- **完了:** `v` の印が現れたら Mark のところへ戻ります。
-- **報酬:** —
+- **場所:** オーク砦
+- **アクセス条件:** オーク砦を所有するギルドのプレイヤーのみ。
+- **入手:** マークから入手;コストや対話の正確な方法は示されていません。証書はbackpackに保管されています。
+- **目標:** `20 Fire lord` を破壊します。
+- **降参:** 完了後、マークに`v`の標識が表示されます。
+- **報酬:** Gold、このクエストにはリストされていない名声と特別なアイテム。
 
-### White wyrm
-
-- **NPC:** `Mark`
-- **場所:** Orc Fort
-- **座標:** —
-- **取得:** Orc Fort を支配するギルドのメンバーとして Mark から依頼を受け、deed をバックパックに入れたままにします。
-- **目標:** `15 White wyrm` を倒します。
-- **完了:** `v` の印が現れたら Mark のところへ戻ります。
-- **報酬:** —
-
-### Flame bird
+### ホワイトワーム
 
 - **NPC:** `Mark`
-- **場所:** Orc Fort
-- **座標:** —
-- **取得:** Orc Fort を支配するギルドのメンバーとして Mark から依頼を受け、deed をバックパックに入れたままにします。
-- **目標:** `15 Flame bird` を倒します。
-- **完了:** `v` の印が現れたら Mark のところへ戻ります。
-- **報酬:** Gold、fame、`Orc's warrior mask`、`Orc's archer mask`、`Orc's mage mask`。数量と選択規則は記載されていません。
+- **場所:** オーク砦
+- **アクセス条件:** オーク砦を所有するギルドのプレイヤーのみ。
+- **入手:** マークから入手;コストや対話の正確な方法は示されていません。証書はbackpackに保管されています。
+- **目標:** `15 White wyrm` を破壊します。
+- **降参:** 完了後、マークに`v`の標識が表示されます。
+- **報酬:** Gold、このクエストにはリストされていない名声と特別なアイテム。
 
-## Britain — Benedict のポーション交換
+### 炎の鳥
+
+- **NPC:** `Mark`
+- **場所:** オーク砦
+- **アクセス条件:** オーク砦を所有するギルドのプレイヤーのみ。
+- **入手:** マークから入手;コストや対話の正確な方法は示されていません。証書はbackpackに保管されています。
+- **目標:** `15 Flame bird` を破壊します。
+- **降参:** 完了後、マークに`v`の標識が表示されます。
+- **報酬:** にはゴールド、名声、`Orc's warrior mask`、`Orc's archer mask`、`Orc's mage mask` がリストされていますが、金額、マスクの数、選択ルールは指定されていません。
+
+## 英国 - ベネディクト: クエストポーションの交換
 
 - **NPC:** `Benedict`
-- **場所:** Britain
-- **座標:** —
-- **取得:** quest potions を Benedict へ持っていきます。
-- **目標:** quest potions を Benedict に渡します。
-- **完了:** Benedict と交換します。
-- **報酬:** `essence of fireproof` と `10 000` gold。
+- **場所:** イギリス;座標が指定されていません
+- **受領書:** これはベネディクトとのクエストポーションの交換です。このセクションでは、ポーション自体の入手方法については説明しません。
+- **持参するもの:** クエストポーション;正確な名前と数量は指定されていません
+- **実行場所:** 特定の実行領域や強制終了ターゲットは指定されていません。
+- **報酬:** ラインリスト `essence of fireproof` および `10 000` ゴールド;エッセンスの量は指定されていません
+ゲーム内のスクリーンショットには、個々のクエスト ポーションのアイコンではなく、NPC ベネディクトが表示されています。
 
-![Britain のクエスト NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
-## 常設 Cult システム — Mortram、Van、Mika
+## 永久カルト システム - モートラム、ヴァン、ミカ
 
-三人の NPC は全員、Vesper の中央広場から西、`2857, 808` にいます。
+この記事では、このシステムは永続的であり、個々のタスクを完了するための期限を除いて、時間に制限がないと直接呼んでいます。 3 つすべては中央広場の西のヴェスパー、座標 `2857, 808` にあります。
 
-### Cultist
+### カルト信者たちの登場
 
-![Cultist のバリエーション](images/aop/quest/cultist-reference.png)
+画像には、象徴的な NPC の 3 つのバリエーションが示されています。名前のスペルは修正せずに保存されています。
 
-### Mortram
+![狂信者オプション](images/aop/quest/cultist-reference.png)
+
+### モートラム
 
 - **NPC:** `Mortram`
-- **場所:** Vesper、中央広場の西
+- **場所：** ヴェスパー、中央広場の西
 - **座標:** `2857, 808`
-- **取得:** Mortram と話します。
-- **目標:** Britain の主要ダンジョンにいる特に危険な Cult 構成員を狩ります。
-- **完了:** 依頼を達成したら Mortram のところへ戻ります。
-- **報酬:** Gold と Blood Crossbow 作製用の blueprint。
+- **内容:** 特に危険なカルトメンバーを殺すためのハンターギルドのクエスト
+- **個々のタスクのリスト:** 名前、割り当ての数、および正確な目標は示されていません。
+- **領収書:** モートラム経由。個別のコマンド、価格、および正確なアクションは指定されていません。
+- **目標を探す場所:** 新しい象徴的な NPC は、英国のほぼすべての主要なダンジョンで見つかります。正確な座標は示されていません
+- **受け入れ/降伏コマンド:** 指定されていません。特定のフレーズや通常の狩猟行為が使用されていると主張することはできません。
+- **報酬:** Gold、正確な金額は指定されていません、およびブラッド クロスボウを作成するための設計図
 
-### Van
+### バン
 
 - **NPC:** `Van`
-- **場所:** Vesper、中央広場の西
-- **座標:** `2857, 808`
-- **取得:** Blood Crossbow 用の poison 強化レシピ、または hot-blood/fire 強化レシピを購入します。
-- **目標:** 危険で tameable な poisonous creatures から poison 部品を得るか、強力な fire creatures から hot blood を得ます。
-- **完了:** 選んだ Blood Crossbow 強化を作製します。
-- **報酬:** ダメージ、速度、追加特性が向上する一方、lifetime が大幅に短い Blood Crossbow。[武器レシピ](JA-Age-of-Power-Crafting-Weapons)も参照してください。
+- **場所:** ヴェスパー、中央広場の西。 `2857, 808`
+- **販売内容:** ブラッドクロスボウの毒強化レシピと熱血・炎強化レシピ
+- **毒成分の入手場所:** 最も危険な飼いならされた有毒生物から。正確なNPC/ドロップ率は指定されていません
+- **熱血を入手できる場所:** 最強の火の生き物から。正確なNPC/ドロップ率は指定されていません
+- **効果:** ダメージと速度を増加させ、特性を追加します。武器の寿命が著しく短縮される
+- **価格と正確な数量:** —;さまざまなクラフトスキームは[武器](JA-Age-of-Power-Crafting-Weapons)ページに表示されます。
 
-### Mika と altar
+### ミカと祭壇
 
 - **NPC:** `Mika`
-- **場所:** Vesper、中央広場の西
-- **座標:** `2857, 808`
-- **取得:** Britain の主要ダンジョンにいる Cult NPC が落とす secret manuscripts を集めます。
-- **目標:** manuscripts を Mika に渡し、共有 altar の起動を進めます。
-- **完了:** altar の炎が 4 本すべて燃え、pentagram が血で覆われます。その後、pentagram の中央にボスの場所を示すヒントが現れます。
-- **報酬:** Mika は manuscript ごとに支払います。
+- **場所:** ヴェスパー、中央広場の西。 `2857, 808`
+- **持参するもの:** カルト信者を倒すとドロップする可能性がある秘密の文書
+- **入手/完了場所:** 原稿は、英国のほぼすべての主要なダンジョンにある新しい象徴的な NPC からドロップできます。正確な座標とドロップ率は示されていません。
+- **開始方法:** 個別の正式なタスクの受け入れ、コスト、口頭での指示については説明されていません。
+- **アクション/納品コマンド:** 原稿をミカに渡します。個々の音声コマンドと正確なインターフェイスは指定されていません。
+- **支払い:** ミカはコピーごとに支払います。金額は明記されていない
+- **一般目的:** 写本の転送により、祭壇の研究と活性化の全体的なプロセスが前進します。正確な会計計算式は指定されていません。
+- **ボスが現れたとき:** 祭壇のすべての 4 の火が燃え上がり、五芒星が血で覆われたとき。原稿の正確な数値閾値は指定されていない
+- **出現場所:** 手がかりはミカの隣の五芒星の中心に表示されます。ボスの座標は事前に指定されていません
 
-#### Altar の状態
+#### 祭壇の状態
 
-| 非起動の altar | 起動した altar |
+祭壇は起動前と全体的な進行を完了した後に表示されます。これらの画像は、原稿の正確な数値閾値ではなく、システムの状態を伝えます。
+
+|非アクティブな祭壇 |活性化された祭壇 |
 | --- | --- |
-| ![非起動の Cult altar](images/aop/quest/cult-altar-inactive.png) | ![起動した Cult altar](images/aop/quest/cult-altar-active.png) |
+| ![非アクティブなカルト祭壇](images/aop/quest/cult-altar-inactive.png) | ![活性化されたカルト祭壇](images/aop/quest/cult-altar-active.png) ​​|
 
-## Shards of the Cult — Mortram（19.08.2025 追加）
+## 「カルトの破片」 - モートラム (19.08.2025追加)
 
 - **NPC:** `Mortram`
-- **場所:** Vesper、中央広場の西
+- **場所：** ヴェスパー、中央広場の西
 - **座標:** `2857, 808`
-- **取得:** Mortram から Hunter Guild の依頼を受けます。
-- **目標:** 各地のダンジョンにいる Cult の魂の幽霊のような残骸、`Void Remnant` を破壊します。
-- **完了:** Mortram のところへ戻ります。
-- **報酬:** Gold。archer — balanced bow、warrior — shield、mage — wizard's hat。
+- **獲得:** モートラムに関連する新しいハンターズ ギルド クエストとして名付けられました。正確なインタラクション、音声コマンド、価格は指定されていません。
+- **目的:** `Void Remnant` - さまざまなダンジョンに現れるカルト信者の魂の幽霊のような残骸を破壊します。
+- **場所:** さまざまなダンジョン。正確なリストと座標は示されていません
+- **受賞者:** モートラム;降伏という正確な行動は特定されていない。
+- **報酬:** Gold、正確な金額は指定されていません。射手 - バランスのとれた弓、戦士 - 盾、魔術師 - 魔術師の帽子。正確な名前と特徴は示されていません
 
-過去の日付付きイベントは[クエストアーカイブ](JA-Age-of-Power-Quest-Archive)にあります。関連項目: [Age of Power](JA-Age-of-Power)、[コンソールコマンド](JA-Age-of-Power-Console-Commands)、[クラフト](JA-Age-of-Power-Crafting)。
+過去のイベントは[クエストアーカイブ](JA-Age-of-Power-Quest-Archive)にあります。参照: [Age of Power](JA-Age-of-Power)、[コンソールコマンド](JA-Age-of-Power-Console-Commands)、[クラフト](JA-Age-of-Power-Crafting)。
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)

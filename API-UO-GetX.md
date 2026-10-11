@@ -1,35 +1,120 @@
+[Українська](API-UO-GetX) · [Русский](RU-API-UO-GetX) · [English](EN-API-UO-GetX) · [Deutsch](DE-API-UO-GetX) · [Français](FR-API-UO-GetX) · [Italiano](IT-API-UO-GetX) · [Español](ES-API-UO-GetX) · [繁體中文](ZH-TW-API-UO-GetX) · [日本語](JA-API-UO-GetX) · [한국어](KO-API-UO-GetX)
+
 # UO.GetX
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 int UO.GetX();
 int UO.GetX(object? arg0);
 ```
 
-Читает поле X загруженного объекта или текущего персонажа.
+Читає поле X завантаженого об'єкта чи поточного персонажа.
 
-## Параметры
+## Параметри
 
-- `id` — Serial/ID объекта, а не graphic/type. Число, hex-строка, стандартное имя self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse или имя AddObject. Алиас должен быть установлен; существование проверяется Exists. В зарегистрированной форме без аргументов используется self.
-- `ObjID` — Serial/ID объекта, а не graphic/type. Число, hex-строка, стандартное имя self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse или имя AddObject. Алиас должен быть установлен; существование проверяется Exists. В зарегистрированной форме без аргументов используется self.
+- `id` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
+- `ObjID` — Serial/ID об'єкта, а не graphic/type. Число, hex-рядок, стандартне ім'я self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse або ім'я AddObject. Аліас має бути встановлений; існування перевіряється Exists. У зареєстрованій формі без аргументів використається self.
 
-## Возвращает
+## Повернене значення
 
-Integer — координата X. Для неизвестного объекта возвращается 0. Ноль также является допустимой координатой. Измеряется в клетках для объектов мира; это не экранные пиксели.
+int — координата X. Для невідомого об'єкта повертається 0. Нуль також є допустимою координатою. Вимірюється у клітинах для об'єктів світу; це не екранні пікселі.
 
-## Поведение
+## Поведінка
 
-- Читаются последние данные, уже известные клиенту; запрос обновления серверу не отправляется.
-- Неизвестный объект и ещё не полученное свойство могут иметь нулевое/пустое значение. Проверяйте Exists и условия конкретного действия.
-- Для персонажа или предмета на земле это координата мира. У предмета внутри контейнера X/Y задают положение внутри гампа; команда не переводит их в мировые координаты владельца.
-- Читается текущая координата объекта. Ожидающие подтверждения шаги не превращаются этой командой в расчёт маршрута.
+- Читаються останні дані, які вже відомі клієнту; запит на оновлення серверу не надсилається.
+- Невідомий об'єкт та ще не отримана властивість можуть мати нульове/порожнє значення. Перевіряйте Exists та умови конкретної дії.
+- Для персонажа чи предмета землі це координата світу. У предмета всередині контейнера X/Y задають положення всередині гампа; команда не переводить їх у світові координати власника.
+- Читається поточна координата об'єкта. Очікуючі підтвердження кроки не перетворюються цією командою на розрахунок маршруту.
 
-## Пример .csx
+## Приклад .csx
 
 ```csharp
 int x = UO.GetX();
 UO.Print($"X = {x}");
+```
+
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прочитати свою координату — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Форма без аргументу вибирає self, поточного персонажа.
+- position містить координати X, а не serial.
+
+```csharp
+var position = UO.GetX();
+UO.Print("X: " + Convert.ToString(position));
+```
+
+### 2. Порівняти з вибраним персонажем – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- lasttarget повинен вказувати на завантаженого персонажа чи предмет землі.
+- delta - Різниця по одній осі. Вона не є довжиною маршруту; Значення може бути негативним.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var other = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(other)))
+    {
+        var delta = UO.GetX(other) - UO.GetX();
+        UO.Print("Difference: " + Convert.ToString(delta));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Запам'ятати точку та порівняти пізніше – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- id="self" - явна форма вибору персонажа. UO.Wait=500 мілісекунд.
+- Порівняння показує зміну тільки осі X. Зміна іншої осі або поворот тут не враховуються.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetX("self");
+        await Delay(500);
+        var after = UO.GetX("self");
+        if (Truth(before != after))
+        {
+            UO.Print("Coordinate changed");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

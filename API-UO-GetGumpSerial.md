@@ -1,26 +1,102 @@
+[Українська](API-UO-GetGumpSerial) · [Русский](RU-API-UO-GetGumpSerial) · [English](EN-API-UO-GetGumpSerial) · [Deutsch](DE-API-UO-GetGumpSerial) · [Français](FR-API-UO-GetGumpSerial) · [Italiano](IT-API-UO-GetGumpSerial) · [Español](ES-API-UO-GetGumpSerial) · [繁體中文](ZH-TW-API-UO-GetGumpSerial) · [日本語](JA-API-UO-GetGumpSerial) · [한국어](KO-API-UO-GetGumpSerial)
+
 # UO.GetGumpSerial
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 int UO.GetGumpSerial(object? arg0);
 ```
 
-Читает serial экземпляра/владельца окна по индексу серверного гампа.
+Читає serial екземпляра/власника вікна за індексом серверного гампа.
 
-## Параметры
+## Параметри
 
-- `GumpIndex` — Обязательный Integer — индекс активного серверного гампа, от 0 до GetGumpsCount()-1. Это не GumpID/serial. Отрицательное число и индекс вне списка недействительны. Открытие, закрытие и изменение порядка окон могут изменить индекс; перед действием проверяйте GetGumpID/GetGumpSerial.
+- `GumpIndex` — Обов'язковий int — індекс активного серверного гампа, від 0 до GetGumpsCount()-1. Це не GumpID/serial. Негативне число та індекс поза списком недійсні. Відкриття, закриття та зміна порядку вікон можуть змінити індекс; перед дією перевіряйте GetGumpID/GetGumpSerial.
 
-## Возвращает
+## Повернене значення
 
-Integer — 32-битный serial экземпляра/владельца окна. 0 — недействительный индекс (serial=0 также может присутствовать в самом окне). При установленном старшем бите Integer отрицателен: используйте Hex(value) для отображения. Это не type предмета и не индекс.
+int — 32-бітний serial екземпляра/власника вікна. 0 — недійсний індекс (serial=0 також може бути у самому вікні). При встановленому старшому биті int від'ємний: використовуйте Hex(value) для відображення. Це не type предмета і не індекс.
 
-## Поведение
+## Поведінка
 
-- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
-- Для согласованной пары serial/GumpID используйте один GetGumpInfo: поля info[0] и info[1].
+- Працює з активними серверними гампами. Рюкзак, карта, налаштування та інші локальні вікна не входять до цього списку. Один виклик читає дані у ігровому потоці; різні дзвінки можуть побачити різні стани списку.
+- Для узгодженої пари serial/GumpID використовуйте один GetGumpInfo: поля info[0] та info[1].
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Показати ID у hex — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- 0 - перший індекс серверного списку. Hex зберігає бітове уявлення негативного int.
+
+```csharp
+var value = UO.GetGumpSerial(0);
+UO.Print(Hex(value));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+### 2. Перевірити межу списку – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- При незмінному списку count знаходиться за останнім індексом, тому missing = 0. Останній допустимий індекс - count-1.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var count = UO.GetGumpsCount();
+    var missing = UO.GetGumpSerial(count);
+    UO.Print(Hex(missing));
+    return null;
+}
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+### 3. Показати власників усіх завантажених серверних вікон – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Serial належить серверному вікну або його власнику за контрактом команди. Його не можна використовувати замість індексу гампа.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        int count = UO.GetGumpsCount();
+        for (int index = 0; index < count; index++)
+        {
+            if (index >= UO.GetGumpsCount())
+                break;
+            int serial = UO.GetGumpSerial(index);
+            UO.Print($"Window {index}: serial={UO.Int2Hex(serial)}, ID={UO.GetGumpID(index)}");
+        }
+
+        return null;
+    }
+}
+```

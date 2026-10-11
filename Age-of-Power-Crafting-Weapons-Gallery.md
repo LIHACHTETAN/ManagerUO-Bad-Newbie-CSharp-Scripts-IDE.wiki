@@ -1,15 +1,17 @@
-# Age of Power — галерея оружия
+[Українська](Age-of-Power-Crafting-Weapons-Gallery) · [Русский](RU-Age-of-Power-Crafting-Weapons-Gallery) · [English](EN-Age-of-Power-Crafting-Weapons-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Weapons-Gallery) · [Français](FR-Age-of-Power-Crafting-Weapons-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Weapons-Gallery) · [Español](ES-Age-of-Power-Crafting-Weapons-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) · [日本語](JA-Age-of-Power-Crafting-Weapons-Gallery) · [한국어](KO-Age-of-Power-Crafting-Weapons-Gallery)
+
+# Age of Power - галерея зброї
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Blacksmith weapons](#blacksmith-weapons) · [Golden works](#golden-works) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [Instruction-scroll weapons](#instruction-scroll-weapons)
+[Blacksmith weapons](#ковальська-зброя) · [Golden works](#золоті-роботи) · [Bowcraft](#лукове-мистецтво) · [Blood Crossbow](#кривавий-арбалет) · [Instruction-scroll weapons](#інструкція-прокрутка-зброї)
 
 
-Галерея готового оружия Age of Power.
+Галерея готової зброї Age of Power.
 
-[← Рецепты и параметры](Age-of-Power-Crafting-Weapons) · [Все разделы крафта](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+[← Рецепти та параметри](Age-of-Power-Crafting-Weapons) · [Всі розділи крафту](Age-of-Power-Crafting) · [Ресурси](Age-of-Power-Resources)
 
-## Blacksmith weapons
+## Ковальська зброя
 
 | Вид | Результат |
 |---|---|
@@ -45,7 +47,7 @@
 | ![exhanced large battle axe — Age of Power](images/aop/crafting/weapons/exhanced-large-battle-axe.jpg) | **exhanced large battle axe** |
 | ![Katana of Spirit — Age of Power](images/aop/crafting/weapons/katana-of-spirit.jpg) | **Katana of Spirit** |
 
-## Golden works
+## Золоті роботи
 
 | Вид | Результат |
 |---|---|
@@ -58,7 +60,7 @@
 | ![40 Gold Coins — Age of Power](images/aop/crafting/weapons/10-gold-coins.jpg) | **40 Gold Coins** |
 | ![80 Gold Coins — Age of Power](images/aop/crafting/weapons/10-gold-coins.jpg) | **80 Gold Coins** |
 
-## Bowcraft
+## Лукове мистецтво
 
 | Вид | Результат |
 |---|---|
@@ -82,7 +84,7 @@
 | ![Heavy Yew Crossbow — Age of Power](images/aop/crafting/weapons/heavy-yew-crossbow.jpg) | **Heavy Yew Crossbow** |
 | ![Improved Heavy Yew Crossbow — Age of Power](images/aop/crafting/weapons/improved-heavy-yew-crossbow.png) | **Improved Heavy Yew Crossbow** |
 
-## Blood Crossbow
+## Кривавий арбалет
 
 | Вид | Результат |
 |---|---|
@@ -90,11 +92,11 @@
 | ![Poison Blood Crossbow — Age of Power](images/aop/crafting/weapons/poison-blood-crossbow.png) | **Poison Blood Crossbow** |
 | ![Fire Blood Crossbow — Age of Power](images/aop/crafting/weapons/fire-blood-crossbow.png) | **Fire Blood Crossbow** |
 
-## Instruction-scroll weapons
+## Інструкція-прокрутка зброї
 
 | Вид | Результат |
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

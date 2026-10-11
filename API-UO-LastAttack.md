@@ -1,26 +1,100 @@
+[Українська](API-UO-LastAttack) · [Русский](RU-API-UO-LastAttack) · [English](EN-API-UO-LastAttack) · [Deutsch](DE-API-UO-LastAttack) · [Français](FR-API-UO-LastAttack) · [Italiano](IT-API-UO-LastAttack) · [Español](ES-API-UO-LastAttack) · [繁體中文](ZH-TW-API-UO-LastAttack) · [日本語](JA-API-UO-LastAttack) · [한국어](KO-API-UO-LastAttack)
+
 # UO.LastAttack
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.LastAttack();
 ```
 
-Читает serial последней цели атаки.
+Читає serial останньої мети атаки.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-Integer — сохранённый serial; 0 означает, что serial не установлен. Это не Boolean и не graphic/type; ненулевой ID может уже отсутствовать в мире.
+int - збережений serial; 0 означає, що serial не встановлено. Це не bool та не graphic/type; ненульовий ID може вже бути відсутнім у світі.
 
-## Поведение
+## Поведінка
 
-- Источник поля: bridge.LastAttack. Команда не выбирает, не использует и не атакует объект.
-- Читает текущее локальное состояние. Пакета, target и автоматического обновления нет; отдельные чтения могут видеть разные состояния.
+- Джерело поля: bridge. LastAttack. Команда не вибирає, не використовує та не атакує об'єкт.
+- Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Читає serial останньої мети атаки.
+
+```csharp
+var id = UO.LastAttack();
+UO.Print(Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Джерело поля: bridge. LastAttack. Команда не вибирає, не використовує та не атакує об'єкт.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastAttack();
+    if (Truth(id != 0) && Truth(UO.Exists(id)))
+    {
+        UO.Print(UO.GetName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.LastAttack();
+        UO.Wait(500);
+        var after = UO.LastAttack();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```

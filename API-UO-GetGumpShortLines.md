@@ -1,27 +1,113 @@
+[Українська](API-UO-GetGumpShortLines) · [Русский](RU-API-UO-GetGumpShortLines) · [English](EN-API-UO-GetGumpShortLines) · [Deutsch](DE-API-UO-GetGumpShortLines) · [Français](FR-API-UO-GetGumpShortLines) · [Italiano](IT-API-UO-GetGumpShortLines) · [Español](ES-API-UO-GetGumpShortLines) · [繁體中文](ZH-TW-API-UO-GetGumpShortLines) · [日本語](JA-API-UO-GetGumpShortLines) · [한국어](KO-API-UO-GetGumpShortLines)
+
 # UO.GetGumpShortLines
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.GetGumpShortLines(object? arg0);
 ```
 
-Возвращает описания текстовых элементов и кнопок серверного гампа.
+Повертає описи текстових елементів та кнопок серверного гампа.
 
-## Параметры
+## Параметри
 
-- `GumpIndex` — Обязательный Integer — индекс активного серверного гампа, от 0 до GetGumpsCount()-1. Это не GumpID/serial. Отрицательное число и индекс вне списка недействительны. Открытие, закрытие и изменение порядка окон могут изменить индекс; перед действием проверяйте GetGumpID/GetGumpSerial.
+- `GumpIndex` — Обов'язковий int — індекс активного серверного гампа, від 0 до GetGumpsCount()-1. Це не GumpID/serial. Негативне число та індекс поза списком недійсні. Відкриття, закриття та зміна порядку вікон можуть змінити індекс; перед дією перевіряйте GetGumpID/GetGumpSerial.
 
-## Возвращает
+## Повернене значення
 
-Array<String> — описания текстовых элементов и кнопок. [] — недействительный индекс или отсутствие подходящих элементов. Индекс строки начинается с 0; он не является ID контроля.
+Array<string> — опис текстових елементів та кнопок. [] - Недійсний індекс або відсутність відповідних елементів. Індекс рядка починається з 0; він не є ID контролю.
 
-## Поведение
+## Поведінка
 
-- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
-- Краткий список исключает декорации без текста и без типа Button; включает радиокнопки.
-- При SilentMode=0 непустой результат также добавляется в текстовое окно и открывает его. SetSilentMode(1) оставляет только возврат массива.
+- Працює з активними серверними гампами. Рюкзак, карта, налаштування та інші локальні вікна не входять до цього списку. Один виклик читає дані у ігровому потоці; різні дзвінки можуть побачити різні стани списку.
+- Короткий список унеможливлює декорації без тексту і без типу Button; включає радіокнопки.
+- При SilentMode=0 непустий результат також додається до текстового вікна та відкриває його. SetSilentMode(1) залишає лише повернення масиву.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прочитати перший рядок — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- 0 - індекс вікна. ArrayLength перевіряє наявність рядка до звернення до lines[0].
+
+```csharp
+var lines = UO.GetGumpShortLines(0);
+if (Truth(ArrayLength(lines) > 0))
+{
+    UO.Print(lines[0]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Обійти всі рядки без автоматичного вікна – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- SetSilentMode(1) вимикає додаткове текстове вікно. Явний Print у прикладі все одно виводить рядки.
+- i - індекс масиву; ID потрібної кнопки/перемикача беріть із відповідного опису.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetSilentMode(1);
+    var lines = UO.GetGumpShortLines(0);
+    var i = 0;
+    while (Truth(i < ArrayLength(lines)))
+    {
+        UO.Print(lines[i]);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Прочитати дані останнього відкритого серверного вікна – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Кількість перетворюється на індекс останнього вікна. Дані читаються із завантаженого серверного гампа; локальні вікна сюди не входять.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        int count = UO.GetGumpsCount();
+        if (count == 0)
+            return null;
+        int index = count - 1;
+        var lines = UO.GetGumpShortLines(index);
+        foreach (object? line in (object? [])lines)
+            UO.Print(Convert.ToString(line) ?? "");
+        return null;
+    }
+}
+```

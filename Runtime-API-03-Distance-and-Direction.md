@@ -1,7 +1,28 @@
-# Runtime API — Расстояние и направление
+[Українська](Runtime-API-03-Distance-and-Direction) · [Русский](RU-Runtime-API-03-Distance-and-Direction) · [English](EN-Runtime-API-03-Distance-and-Direction) · [Deutsch](DE-Runtime-API-03-Distance-and-Direction) · [Français](FR-Runtime-API-03-Distance-and-Direction) · [Italiano](IT-Runtime-API-03-Distance-and-Direction) · [Español](ES-Runtime-API-03-Distance-and-Direction) · [繁體中文](ZH-TW-Runtime-API-03-Distance-and-Direction) · [日本語](JA-Runtime-API-03-Distance-and-Direction) · [한국어](KO-Runtime-API-03-Distance-and-Direction)
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+# Runtime API — Відстань та напрямок
 
-- [UO.CalcDir](API-UO-CalcDir)
-- [UO.FindDistance](API-UO-FindDistance)
-- [UO.GetDistance](API-UO-GetDistance)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
+
+Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
+
+<a id="api-uo-calcdir"></a>
+### [UO.CalcDir](API-UO-CalcDir)
+
+[Рух](UO-Topic-movement)
+
+Обчислює напрямок для кроку з точки ( Xfrom , Yfrom ) до точки ( Xto , Yto ).
+
+<a id="api-uo-finddistance"></a>
+### [UO.FindDistance](API-UO-FindDistance)
+
+[Пошук](UO-Topic-search)
+
+Задає горизонтальний радіус пошуку (у тайлах) для пошуку на землі методами FindType, FindTypeEx, FindTypesArrayEx і пов'язаними.
+
+<a id="api-uo-getdistance"></a>
+### [UO.GetDistance](API-UO-GetDistance)
+
+[Світ і геометрія](UO-Topic-world-geometry)
+
+Calculates tile distance. The 4-coordinate overload consumes both coordinate pairs; object forms resolve the object from the currently loaded world.

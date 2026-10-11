@@ -1,49 +1,58 @@
-# C# в скриптах ClassicUO
+[Українська](CSharp-Language-Manual) · [Русский](RU-CSharp-Language-Manual) · [English](EN-CSharp-Language-Manual) · [Deutsch](DE-CSharp-Language-Manual) · [Français](FR-CSharp-Language-Manual) · [Italiano](IT-CSharp-Language-Manual) · [Español](ES-CSharp-Language-Manual) · [繁體中文](ZH-TW-CSharp-Language-Manual) · [日本語](JA-CSharp-Language-Manual) · [한국어](KO-CSharp-Language-Manual)
 
-Формат сценария — `.csx`. Roslyn компилирует обычный синтаксис C# для выполнения в .NET.
+# Детальний посібник C#
 
-## Переменные, условия и циклы
+Керівництво організоване на теми офіційної документації Microsoft. Приклади написані для користувача клієнта та стандартного C#; кожен розділ має посилання на офіційний довідник.
 
-```csharp
-int attempts = 3;
-for (int i = 0; i < attempts; i++)
-{
-    UO.Print($"Attempt {i + 1}");
-    await WaitAsync(100);
-}
-```
+## Структура програми та мова
 
-Используйте `int`, `double`, `bool`, `string`, `var`, `if`, `switch`, `for`, `foreach`, `while`, классы и методы. Текст можно форматировать интерполяцией `$"...{value}..."`.
+- [Структура програми та скрипта](CSharp-Structure)
+- [Синтаксис, коментарі та імена](CSharp-Syntax)
+- [Всі вбудовані типи](CSharp-Types)
+- [Змінні, константи та області видимості](CSharp-Variables)
+- [Перетворення та розбір значень](CSharp-Conversions)
+- [Оператори та порядок обчислення](CSharp-Operators)
+- [Умови та switch](CSharp-Conditions)
+- [Зіставлення зі зразком](CSharp-Patterns)
+- [Цикли, break, continue та return](CSharp-Loops)
+- [Масиви, індекси та діапазони](CSharp-Arrays)
+- [List, Dictionary, HashSet, черги та стеки](CSharp-Collections)
+- [Методи, параметри та локальні функції](CSharp-Methods)
+- [Класи, об'єкти та конструктори](CSharp-Classes)
+- [Поля, властивості, індексатори та модифікатори](CSharp-Members)
+- [Структури, записи, кортежі та порівняння](CSharp-Structs-Records)
+- [Спадкування, інтерфейси та поліморфізм](CSharp-Inheritance-Interfaces)
+- [Узагальнення та обмеження типів](CSharp-Generics)
+- [Перерахування та бітові прапори](CSharp-Enums)
+- [Делегати, лямбди та замикання](CSharp-Delegates-Lambdas)
+- [Події та обробники](CSharp-Events)
+- [LINQ, вибірка та перетворення даних](CSharp-LINQ)
+- [null, nullable-типи та перевірки](CSharp-Nullability)
+- [Винятки, try/catch/finally та throw](CSharp-Exceptions)
+- [Звільнення ресурсів: `IDisposable`, `using` та `await using`](CSharp-Resources)
+- [async, await, Task та ValueTask](CSharp-Async)
+- [Скасування, пауза та фонові сценарії](CSharp-Cancellation)
+- [Рядки, форматування та регулярні вирази](CSharp-Strings)
+- [Файли, потоки та JSON](CSharp-Files-JSON)
+- [Дата, час, інтервали та таймери](CSharp-Time)
+- [Потоки, завдання та синхронізація](CSharp-Concurrency)
+- [Ітератори, yield та async-послідовності](CSharp-Iterators)
+- [Простори імен, using та методи розширення](CSharp-Namespaces-Extensions)
+- [Атрибути, reflection та dynamic](CSharp-Attributes-Reflection)
+- [Пам'ять: `ref`, `Span`, `ref struct` та `unsafe`](CSharp-Memory-Unsafe)
+- [Перевантаження операторів та partial-типи](CSharp-Operators-Partial)
+- [Директиви, версія мови та параметри компіляції](CSharp-Directives)
+- [Бібліотеки, проекти та NuGet](CSharp-Libraries-NuGet)
+- [Повний довідник мови Microsoft](CSharp-Language-Reference)
 
-## Коллекции и стандартная библиотека
+## Ігрові команди
 
-```csharp
-var values = new List<int> { 2, 3, 4 };
-UO.Print($"Sum = {values.Sum()}");
-```
+- [Команди по групам](UO-API-by-Topic)
+- [Алфавітний каталог](Runtime-API-Alphabetical-Index)
+- [Практичні сценарії](Examples-and-Recipes)
 
-Для файлов используйте `System.IO`, для коллекций — `System.Collections.Generic`, для асинхронного кода — `Task` и `await`. Пространства `System`, `System.Linq`, `System.Threading` и `System.Threading.Tasks` подключены по умолчанию.
+Приклади `.csx` використовують ігровий API поточної сесії. Блоки з позначкою `PROJECT-EXAMPLE` показують стандартну структуру `.cs`-проекту. Мова C# та API ігрових команд описуються окремо: доступність ігрової дії залежить від поточного стану клієнта та контракту команди.
 
-## Ошибки и освобождение ресурсов
+## Повний довідник конструкцій
 
-```csharp
-try
-{
-    await WaitAsync(100);
-    UO.Print("Finished");
-}
-finally
-{
-    // Dispose owned resources here. Keep cleanup independent from game calls.
-}
-```
-
-`using` освобождает ресурсы при выходе. `finally` сохраняется при остановке сценария. Ошибки компиляции показываются с файлом, строкой и колонкой.
-
-## Игровой API
-
-`UO` — объект игровых команд. Часть адаптеров принимает `object`, поскольку допускает несколько форм serial и аргументов. Компилятор проверяет обычный код C#, а допустимые игровые значения дополнительно проверяет API.
-
-[Сигнатуры UO](Runtime-API-Alphabetical-Index) · [Среда выполнения](CSharp-Runtime)
-
-Официальные материалы: [C#](https://learn.microsoft.com/en-us/dotnet/csharp/), [стандартная библиотека .NET](https://learn.microsoft.com/en-us/dotnet/standard/class-library-overview).
+[Повний довідник конструкцій C#](CSharp-Complete-Reference) — ключові слова, оператори та директиви з окремими повними прикладами.

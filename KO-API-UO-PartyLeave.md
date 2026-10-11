@@ -1,0 +1,95 @@
+[Українська](API-UO-PartyLeave) · [Русский](RU-API-UO-PartyLeave) · [English](EN-API-UO-PartyLeave) · [Deutsch](DE-API-UO-PartyLeave) · [Français](FR-API-UO-PartyLeave) · [Italiano](IT-API-UO-PartyLeave) · [Español](ES-API-UO-PartyLeave) · [繁體中文](ZH-TW-API-UO-PartyLeave) · [日本語](JA-API-UO-PartyLeave) · [한국어](KO-API-UO-PartyLeave)
+
+# UO.PartyLeave
+
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
+
+## C# 시그니처
+
+```csharp
+void UO.PartyLeave();
+```
+
+현재 캐릭터에게 그룹 탈퇴를 요청합니다.
+
+## 매개변수
+
+매개변수가 없습니다.
+
+## 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+## 동작
+
+- PartyLeave 플레이어가 있으면 GameActions.RequestPartyQuit(_world.Player)를 호출합니다. 플레이어가 없으면 아무 것도 보내지 않습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+## 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 현재 캐릭터에게 그룹 탈퇴를 요청합니다.
+
+```csharp
+UO.PartyLeave();
+```
+
+### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyLeave 플레이어가 있으면 GameActions.RequestPartyQuit(_world.Player)를 호출합니다. 플레이어가 없으면 아무 것도 보내지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.InParty()))
+    {
+        UO.PartyLeave();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.PartyLeave();
+        UO.Wait(500);
+        UO.Print(UO.InParty());
+        return null;
+    }
+}
+```

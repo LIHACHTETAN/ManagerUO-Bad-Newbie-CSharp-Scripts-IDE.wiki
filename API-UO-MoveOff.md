@@ -1,27 +1,95 @@
+[Українська](API-UO-MoveOff) · [Русский](RU-API-UO-MoveOff) · [English](EN-API-UO-MoveOff) · [Deutsch](DE-API-UO-MoveOff) · [Français](FR-API-UO-MoveOff) · [Italiano](IT-API-UO-MoveOff) · [Español](ES-API-UO-MoveOff) · [繁體中文](ZH-TW-API-UO-MoveOff) · [日本語](JA-API-UO-MoveOff) · [한국어](KO-API-UO-MoveOff)
+
 # UO.MoveOff
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.MoveOff();
 ```
 
-Запрещает совместимые клавишные шаги PMove.
+Забороняє сумісні кроки PMove.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-void — возвращаемого значения нет. Вызывайте отдельной строкой; это не true/false и не число шагов.
+void - значення, що повертається немає. Викликайте окремим рядком; це не true/false та не число кроків.
 
-## Поведение
+## Поведінка
 
-- Меняет флаг MoveEnabled в состоянии runtime. Это не универсальная блокировка персонажа: NewMoveXY, MoveXYZ, Step и мышь не управляются этим флагом.
-- MoveOff не останавливает уже работающий Pathfinder; для него нужна MoverStop.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Змінює прапор MoveEnabled у стані runtime. Це не універсальне блокування персонажа: NewMoveXY, MoveXYZ, Step і миша не керуються цим прапором.
+- MoveOff не зупиняє вже працюючий Pathfinder; йому потрібна MoverStop.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Змінити роздільну здатність клавіш — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Аргументів немає.
+- Змінюється прапор PMove, без значення, що повертається.
+
+```csharp
+UO.MoveOff();
+```
+
+### 2. Очевидно дозволити наступний PMove - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- MoveOn включає клавішні кроки перед PMove; MoveOff вимикає після його звичайного завершення.
+- Це послідовні команди; вимкнений прапор не є аварійною зупинкою всіх процедур.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MoveOn();
+    UO.PMove(UO.GetX() + 1, UO.GetY());
+    UO.MoveOff();
+    return null;
+}
+```
+
+### 3. Вимкнути кроки та окремо зняти автоматичний маршрут – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Дві команди керують різними механізмами руху.
+- Move() читає автоматичний маршрут; не вважайте його перевіркою MoveEnabled.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.MoveOff();
+        UO.MoverStop();
+        UO.Print(Convert.ToString(UO.Move()));
+        return null;
+    }
+}
+```

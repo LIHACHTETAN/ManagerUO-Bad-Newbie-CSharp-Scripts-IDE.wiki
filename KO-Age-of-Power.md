@@ -1,33 +1,37 @@
-# Age of Power — 서버 안내서
+[Українська](Age-of-Power) · [Русский](RU-Age-of-Power) · [English](EN-Age-of-Power) · [Deutsch](DE-Age-of-Power) · [Français](FR-Age-of-Power) · [Italiano](IT-Age-of-Power) · [Español](ES-Age-of-Power) · [繁體中文](ZH-TW-Age-of-Power) · [日本語](JA-Age-of-Power) · [한국어](KO-Age-of-Power)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
-
-[섹션](#섹션) · [명령어에 관한 중요 사항](#명령어에-관한-중요-사항)
+# Age of Power
 
 
-이 섹션에서는 **Age of Power** 게임 서버를 ClassicUO 및 C# Scripts IDE 문서와 별도로 다룹니다.
+서버별 참조: 플레이어 팀, NPC, 작업, 아이템, 제작 및 리소스. GitHub Wiki에서 사용할 수 있으며 API 클라이언트 매뉴얼에는 포함되어 있지 않습니다.
 
 ## 섹션
 
-
-
-| 섹션 | 내용 |
+| 섹션 | 당신은 무엇을 찾을 것인가 |
 | --- | --- |
-| [플레이어 콘솔 명령어](KO-Age-of-Power-Console-Commands) | 서버 발화 명령어의 정확한 철자와 용도. |
-| [상시 퀘스트](KO-Age-of-Power-Quests) | 퀘스트 NPC, 이미지와 지형지물, 좌표, 비용, 목표, 완료 순서 및 보상. |
-| [퀘스트 및 이벤트 보관함](KO-Age-of-Power-Quest-Archive) | 과거 또는 날짜가 지정된 이벤트이며 상시 이용 가능 항목으로 안내하지 않습니다. |
-| [제작과 자원](KO-Age-of-Power-Crafting) | 아이템, 기술 및 재료 표를 찾아가는 안내. |
-| [방어구](KO-Age-of-Power-Crafting-Armor) | Ring Mail, Chain Mail, Plate Mail, 가죽 및 특수 방어구. |
-| [무기와 Bowcraft](KO-Age-of-Power-Crafting-Weapons) | 일반, Golden, 마법 및 원거리 무기. |
-| [Carpentry](KO-Age-of-Power-Crafting-Carpentry) | Boards, 가구, 용기, 방패, 지팡이 및 부속물. |
-| [Tinkering](KO-Age-of-Power-Crafting-Tinkering) | 기계공 표, 도구 및 기계 제품. |
-| [Tailoring, Cooking 및 Alchemy](KO-Age-of-Power-Crafting-Consumables) | 천, 가죽, 음식, 물약, 돌 및 관련 시약. |
-| [자원 안내서](KO-Age-of-Power-Resources) | 재료 이름, 이용 가능한 자원 이미지 및 해당 재료를 사용하는 조리법 링크. |
-| 아이템 카탈로그: 자원·스킬·도구 | [아이템 카탈로그: 자원·스킬·도구](KO-Item-Guide-Age-of-Power) |
+| [개요](KO-Age-of-Power) | 검토 및 빠른 작업 선택. |
+| [콘솔 명령](KO-Age-of-Power-Console-Commands) | 게임에서 말할 내용: 정확한 철자법, 매개변수 및 목적. |
+| [퀘스트 & NPC](KO-Age-of-Power-Quests) | NPC, 영구 작업의 좌표, 목표, 조건 및 보상. |
+| [제작](KO-Age-of-Power-Crafting) | 직업, 요리법, 재료, 기술 및 도구. |
+| [아이템](KO-Item-Guide-Age-of-Power) | 사물 카탈로그 및 제조 테이블로의 전환. |
+| [리소스](KO-Age-of-Power-Resources) | 재료, 이미지 및 관련 레시피. |
+| [가이드](KO-Age-of-Power-Guides) | 작업 순서 및 정보 출처. |
 
-## 명령어에 관한 중요 사항
+## 작업으로 시작
+
+| 내가 원하는 | 어디로 갈까 |
+| --- | --- |
+| 상태 확인, 좌표 확인 또는 은행 개설 | [서버 명령어](KO-Age-of-Power-Console-Commands) |
+| NPC를 찾아 영구 작업 선택 | [헌터 길드와 퀘스트 NPC](KO-Age-of-Power-Quests) |
+| 필요한 레시피와 기술 찾기 | [제작](KO-Age-of-Power-Crafting) → [아이템 카탈로그](KO-Item-Guide-Age-of-Power) |
+| 재료가 어디에 사용되는지 알아보세요 | [리소스](KO-Age-of-Power-Resources) |
+| 무기 또는 방어구 보기 | [무기](KO-Age-of-Power-Crafting-Weapons) · [방어구](KO-Age-of-Power-Crafting-Armor) |
+| 이전 이벤트 확인 | [날짜가 기록된 퀘스트 기록](KO-Age-of-Power-Quest-Archive) |
+| 정보 출처 확인 | [서버 소스](KO-Age-of-Power-Sources) |
+
+## 서버 명령 및 클라이언트 명령
 
 
-함께 보기: [한국어 안내서](Manual-KO).
+날짜는 이벤트 아카이브에 저장됩니다. 역사적 퀘스트 항목은 현재 사용 가능한지 확인하지 않습니다. 지정된 서버 소스에 대해 정확한 숫자, 좌표 및 레시피가 확인됩니다.
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

@@ -1,5 +1,19 @@
-# Solución de problemas — Español
+[Українська](Troubleshooting) · [Русский](RU-Troubleshooting) · [English](EN-Troubleshooting) · [Deutsch](DE-Troubleshooting) · [Français](FR-Troubleshooting) · [Italiano](IT-Troubleshooting) · [Español](ES-Troubleshooting) · [繁體中文](ZH-TW-Troubleshooting) · [日本語](JA-Troubleshooting) · [한국어](KO-Troubleshooting)
 
-Актуальное руководство: [C# Scripts IDE](Troubleshooting).
+# Solución de problemas
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+## El archivo no se ejecutará
+
+Guárdelo como `.csx`, ejecute Validar y corrija el diagnóstico de Roslyn. El código va de arriba a abajo; la clase `Program` no es necesaria.
+
+## Sin pistas
+
+Utilice C# Scripts IDE de la sesión completa conectada. Compruebe que el archivo se reconozca como un script C#. Las sugerencias provienen de Roslyn a través del puente de sesión.
+
+## Deja de esperar a que se complete la operación.
+
+Utilice `WaitAsync` y pase `Cancellation` a operaciones asincrónicas. No se requiere un bloqueo arbitrario de una llamada de terceros para respaldar la cancelación.
+
+## El administrador y el cliente independiente son diferentes
+
+Verifique los directorios de perfil, sesión e instalación seleccionados. No mezcle archivos ejecutables de diferentes ensamblados. [Composición](ES-Installation)

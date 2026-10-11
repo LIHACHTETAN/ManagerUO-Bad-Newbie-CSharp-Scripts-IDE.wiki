@@ -1,0 +1,28 @@
+[Українська](Runtime-API-17-World-Speech) · [Русский](RU-Runtime-API-17-World-Speech) · [English](EN-Runtime-API-17-World-Speech) · [Deutsch](DE-Runtime-API-17-World-Speech) · [Français](FR-Runtime-API-17-World-Speech) · [Italiano](IT-Runtime-API-17-World-Speech) · [Español](ES-Runtime-API-17-World-Speech) · [繁體中文](ZH-TW-Runtime-API-17-World-Speech) · [日本語](JA-Runtime-API-17-World-Speech) · [한국어](KO-Runtime-API-17-World-Speech)
+
+# Runtime API - Discours dans le monde du jeu
+
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
+
+Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
+
+<a id="api-uo-partysay"></a>
+### [UO.PartySay](FR-API-UO-PartySay)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+
+<a id="api-uo-say"></a>
+### [UO.Say](FR-API-UO-Say)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+
+<a id="api-uo-uosay"></a>
+### [UO.UOSay](FR-API-UO-UOSay)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.

@@ -1,32 +1,140 @@
+[Українська](API-UO-GetInt) · [Русский](RU-API-UO-GetInt) · [English](EN-API-UO-GetInt) · [Deutsch](DE-API-UO-GetInt) · [Français](FR-API-UO-GetInt) · [Italiano](IT-API-UO-GetInt) · [Español](ES-API-UO-GetInt) · [繁體中文](ZH-TW-API-UO-GetInt) · [日本語](JA-API-UO-GetInt) · [한국어](KO-API-UO-GetInt)
+
 # UO.GetInt
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 int UO.GetInt();
 int UO.GetInt(object? arg0);
 ```
 
-Читает текущий интеллект (Intelligence, INT) персонажа.
+Читає поточний інтелект (Intelligence, INT) персонажа.
 
-## Параметры
+## Параметри
 
-- `ObjID` — ObjID только в показанной форме с одним аргументом: serial персонажа числом, десятичной/0x hex-строкой, "self", "lasttarget" или именем AddObject. Выбирает объект, не graphic/type. Без аргумента читается текущий персонаж.
+- `ObjID` — ObjID тільки у показаній формі з одним аргументом: serial персонажа числом, десятковим/0x hex-рядком, "self", "lasttarget" або ім'ям AddObject. Вибирає об'єкт, не graphic/type. Без аргументів читається поточний персонаж.
 
-## Возвращает
+## Повернене значення
 
-Integer — текущие очки характеристики, 0..65535 в модели клиента; не процент, ID, навык, режим блокировки или Boolean. 0 также означает отсутствие/удаление персонажа или недоступный объект. Сравнивайте с числовым требованием, не = TRUE. Это не предел характеристики и не гарантированное базовое значение без модификаторов.
+int — поточні окуляри характеристики, 0..65535 у моделі клієнта; не відсоток, ID, навичка, режим блокування або bool. 0 також означає відсутність/видалення персонажа або недоступний об'єкт. Порівнюйте з числовою вимогою, не == true. Це не межа характеристики та не гарантоване базове значення без модифікаторів.
 
-## Поведение
+## Поведінка
 
-- Поддерживаются () для self и (ObjID) для явного объекта. Других необязательных аргументов нет.
-- Читает Player.Intelligence, если Player существует и не уничтожен; иначе 0. Присутствующий мёртвый персонаж не является удалённым объектом. Характеристика не вычисляется из HP, маны или выносливости.
-- GetStr/GetInt/GetDex принимают ObjID. Данные PlayerMobile доступны только для self; для другого serial — 0, даже для загруженного mobile. Чужая характеристика не подставляется и не угадывается.
-- Invoke читает на игровом потоке с возможностью отменить ожидание скриптом. Не запрашивает status, не открывает target, не посылает пакет, не меняет характеристику и не добавляет задержку.
-- Каждый вызов читает локальные данные заново. Переменная хранит снимок; отдельные чтения могут получить разные обновления сервера. Ненулевой результат не проверяет подключение. Ноль может быть значением либо отсутствием данных.
-- Равнозначные имена характеристики с UO. и без него, без учёта регистра: `Int Intelligence GetInt GetIntelligence`.
-- ExecuteClientApiCompatibility.Arg сначала разрешает имя объекта, затем преобразует число. Неизвестная нечисловая строка вызывает ошибку преобразования, не прицел. Decimal приводится к Integer, Array/void — к 0. Для выбора персонажа используйте корректный serial, не такие преобразования.
+- Підтримуються () для self та (ObjID) для явного об'єкта. Інших додаткових аргументів немає.
+- Читає Player.Intelligence, якщо Player існує й не знищений; інакше 0. Присутній мертвий персонаж не є видаленим об’єктом. Характеристика не обчислюється з HP, мани чи витривалості.
+- GetStr/GetInt/GetDex приймають ObjID. Дані PlayerMobile доступні лише для self; для іншого serial - 0, навіть для завантаженого mobile. Чужа характеристика не підставляється і вгадується.
+- Invoke читає на ігровому потоці з можливістю скасувати очікування на скрипт. Чи не запитує status, не відкриває target, не посилає пакет, не змінює характеристику і не додає затримку.
+- Кожен дзвінок читає локальні дані заново. Змінна зберігає знімок; окремі читання можуть отримати різні оновлення сервера. Ненульовий результат не перевіряє підключення. Нуль може бути значенням чи відсутністю даних.
+- Рівнозначні імена характеристики з UO. і без нього, без урахування регістру: `Int Intelligence GetInt GetIntelligence`.
+- ExecuteClientApiCompatibility.Arg спочатку дозволяє ім'я об'єкта, потім перетворює число. Невідомий нечисловий рядок викликає помилку перетворення, не приціл. double наводиться до int, Array/void - до 0. Для вибору персонажа використовуйте коректний serial, не такі перетворення.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прочитати та вивести окуляри — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- value зберігає числовий результат; Convert.ToString лише форматує його для журналу. Аргументів та дії персонажа немає.
+
+```csharp
+var value = UO.GetInt();
+UO.Print("Intelligence: " + Convert.ToString(value));
+```
+
+### 2. Порівняти два знімки – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- before та after поділяє 1000 мс; UO.Wait доданий у приклад. change=after-before буває позитивним, нульовим чи негативним. Сам собою він не розрізняє всі проміжні оновлення і вихід зі світу.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.GetInt();
+    await Delay(1000);
+    var after = UO.GetInt();
+    var change = after - before;
+    UO.Print("Change: " + Convert.ToString(change));
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+### 3. Повна функція перевірки вимоги – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- minimum = 80 - приклад вимоги, не межа клієнта. AttributeAtLeast(minimum) відкидає відсутнього персонажа, один раз читає характеристику та повертає bool: true або false за умовою >= minimum. Логічне значення дає порівняння, не сама характеристика.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(Truth(AttributeAtLeast(80)) == true))
+        {
+            UO.Print("Requirement met");
+        }
+        else
+        {
+            UO.Print("Requirement not met or no player");
+        }
+
+        return null;
+    }
+
+    dynamic AttributeAtLeast(dynamic minimum)
+    {
+        if (Truth(UO.Self() == 0))
+        {
+            return false;
+        }
+
+        var value = UO.GetInt();
+        return value >= minimum;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+### 4. Вибрати персонажа по serial та імені об'єкта — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- id - результат UO.Self(), не type. AddObject зберігає ID під ім'ям statSubject без прицілу, оскільки другий аргумент вказано. Обидва виклики обирають одного персонажа, але читання не є атомарними.
+
+```csharp
+var id = UO.Self();
+if (Truth(id != 0))
+{
+    UO.AddObject("statSubject", id);
+    var direct = UO.GetInt(id);
+    var byName = UO.GetInt("statSubject");
+    UO.Print("Direct: " + Convert.ToString(direct) + "; alias: " + Convert.ToString(byName));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```

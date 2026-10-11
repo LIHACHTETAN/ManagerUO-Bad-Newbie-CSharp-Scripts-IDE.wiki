@@ -1,16 +1,18 @@
-# Установка
+[Українська](Installation) · [Русский](RU-Installation) · [English](EN-Installation) · [Deutsch](DE-Installation) · [Français](FR-Installation) · [Italiano](IT-Installation) · [Español](ES-Installation) · [繁體中文](ZH-TW-Installation) · [日本語](JA-Installation) · [한국어](KO-Installation)
 
-Целевая платформа — Windows x64. Распакуйте комплект целиком в отдельный каталог с правом записи. Игровые данные Ultima Online поставляются отдельно.
+# Встановлення
 
-| Каталог | Назначение |
+Цільова платформа – Windows x64. Розпакуйте комплект повністю в окремий каталог із правом запису. Ігрові дані Ultima Online постачаються окремо.
+
+| Каталог | Призначення |
 | --- | --- |
-| `Manager` | Менеджер профилей и сессий |
-| `Full_Client` | Полный клиент с C# Scripts IDE |
-| `Client` | Игровой клиент с Bad Newbie |
-| `Project_Manager` | Исходники менеджера и SessionHost |
-| `Project_Full` | Исходники полной редакции |
-| `Project_Client` | Исходники обычной редакции |
+| `Manager` | Менеджер профілів та сесій |
+| `Full_Client` | Повний клієнт з C# Scripts IDE |
+| `Client` | Ігровий клієнт із Bad Newbie |
+| `Project_Manager` | Вихідники менеджера та SessionHost |
+| `Project_Full` | Вихідники повної редакції |
+| `Project_Client` | Вихідники звичайної редакції |
 
-Обычный .NET включается в переносимую поставку клиентов. Для веб-интерфейсов менеджера и IDE требуется Microsoft Edge WebView2 Runtime.
+Звичайний .NET включається в постачання клієнтів, що переноситься. Для веб-інтерфейсів менеджера та IDE потрібен Microsoft Edge WebView2 Runtime.
 
-Запуск менеджера: `Manager/ClassicUO.Manager.exe`. Автономный запуск: `Full_Client/ClassicUO.exe` или `Client/ClassicUO.exe`.
+Запуск менеджера: `Manager/ClassicUO.Manager.exe`. Автономний запуск: `Full_Client/ClassicUO.exe` або `Client/ClassicUO.exe`.

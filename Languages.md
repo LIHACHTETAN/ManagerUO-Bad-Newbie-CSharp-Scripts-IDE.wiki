@@ -1,16 +1,16 @@
-# Языки документации
+[Українська](Languages) · [Русский](RU-Languages) · [English](EN-Languages) · [Deutsch](DE-Languages) · [Français](FR-Languages) · [Italiano](IT-Languages) · [Español](ES-Languages) · [繁體中文](ZH-TW-Languages) · [日本語](JA-Languages) · [한국어](KO-Languages)
 
-Новое руководство C# доступно на русском. Краткое введение на английском: [C# overview](CSharp-Overview-en).
+# Мови
 
-Игровые руководства сохранены на существующих языках:
+Виберіть мову посібника. На кожній сторінці є перемикач мов; всі переходи зберігають вибрану мову.
 
-- [Русский](Manual-RU)
-- [English](Manual-EU)
-- [Українська](Manual-UA)
-- [Deutsch](Manual-DE)
-- [Français](Manual-FR)
-- [Italiano](Manual-IT)
-- [Español](Manual-ES)
-- [繁體中文](Manual-ZH)
-- [日本語](Manual-JA)
-- [한국어](Manual-KO)
+- [Українська](Home)
+- [Русский](RU-Home)
+- [English](EN-Home)
+- [Deutsch](DE-Home)
+- [Français](FR-Home)
+- [Italiano](IT-Home)
+- [Español](ES-Home)
+- [繁體中文](ZH-TW-Home)
+- [日本語](JA-Home)
+- [한국어](KO-Home)

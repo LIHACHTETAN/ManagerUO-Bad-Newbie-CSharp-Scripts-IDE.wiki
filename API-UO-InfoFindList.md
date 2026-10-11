@@ -1,32 +1,123 @@
+[Українська](API-UO-InfoFindList) · [Русский](RU-API-UO-InfoFindList) · [English](EN-API-UO-InfoFindList) · [Deutsch](DE-API-UO-InfoFindList) · [Français](FR-API-UO-InfoFindList) · [Italiano](IT-API-UO-InfoFindList) · [Español](ES-API-UO-InfoFindList) · [繁體中文](ZH-TW-API-UO-InfoFindList) · [日本語](JA-API-UO-InfoFindList) · [한국어](KO-API-UO-InfoFindList)
+
 # UO.InfoFindList
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.InfoFindList();
 ```
 
-Выводит сохранённые определения AddFindList в локальный журнал клиента. Полезна для проверки имени, порядка, type и hue после добавления или удаления правил. Не показывает объекты, найденные в мире.
+Виводить збережені визначення AddFindList у локальний журнал клієнта. Корисна для перевірки імені, порядку, type та hue після додавання чи видалення правил. Не відображає об'єктів, знайдених у світі.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-Unit: возвращаемого значения нет. Не присваивайте вызов переменной и не проверяйте его на TRUE/1. Состояние определений можно вывести UO.InfoFindList(); сам поиск запускается отдельно через UO.FindList().
+void: значення, що повертається, немає. Не привласнюйте виклик змінною та не перевіряйте його на true/1. Стан визначень можна вивести UO.InfoFindList(); сам пошук запускається окремо через UO.FindList().
 
-## Поведение
+## Поведінка
 
-- Не принимает аргументов; печатает все наборы текущего runtime одной строкой.
-- В записи list|type|color цвет отсутствует, если AddFindList вызывали с двумя аргументами. Между записями используется " | ". Числовые литералы отображаются десятичным текстом; порядок соответствует добавлению.
-- Не запускает FindList и не меняет FindItem/FindCount. Для пустого хранилища в канал сообщений передаётся пустая строка; это не явное сообщение "список пуст".
-- Определения находятся в состоянии данного скриптового runtime. Самостоятельный другой runtime имеет свой набор; закрытие окна IDE не является очисткой этих правил. Это не файл настроек и не список глобальных объектов игры.
-- AddFindList дописывает запись в конец; повторения не удаляются. Для повторной подготовки своего набора сначала вызывайте ClearFindList("имя"). Изменение определений не очищает уже полученные FindItem/FindCount/GetFoundItems.
-- Запись хранит текстовые поля. Числовой литерал 0x0EED сохраняется как "3821", строка "0x0EED" — как "0x0EED". Поиск преобразует оба варианта в число, а DeleteFindList сравнивает именно сохранённый текст. Используйте одинаковую форму при добавлении и удалении.
-- Неизвестное имя в FindList не является пустым зарегистрированным набором: движок пытается разобрать его как список числовых типов. Нечисловое имя вызывает ошибку преобразования. После удаления последней записи создайте новый набор до поиска по этому имени.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Чи не приймає аргументів; друкує всі набори поточного runtime одним рядком.
+- У записі list|type|color колір відсутній, якщо AddFindList викликали з двома аргументами. Між записами використовується "|". Числові літерали відображаються десятковим текстом; порядок відповідає доданню.
+- Не запускає FindList і не змінює FindItem/FindCount. Для порожнього сховища канал повідомлень передається порожній рядок; це не явне повідомлення "список порожній".
+- Визначення перебувають у стані даного скриптового runtime. Самостійний інший runtime має свій набір; закриття вікна IDE не є очищенням цих правил. Це не файл налаштувань та не список глобальних об'єктів гри.
+- AddFindList дописує запис до кінця; повторення не видаляються. Для повторної підготовки свого набору спершу викликайте ClearFindList("ім'я"). Зміна визначень не очищає вже отримані FindItem/FindCount/GetFoundItems.
+- Запис зберігає текстові поля. Числовий літерал "0x0EED" зберігається як "3821", рядок "0x0EED" - як "0x0EED". Пошук перетворює обидва варіанти на число, а DeleteFindList порівнює саме збережений текст. Використовуйте однакову форму при додаванні та видаленні.
+- Невідоме ім'я в FindList не є порожнім зареєстрованим набором: двигун намагається розібрати його як список числових типів. Число ім'я викликає помилку перетворення. Після видалення останнього запису створіть новий набір до пошуку цього імені.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Перевірити створені правила - прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Для цього набору видно рядок loot|3821|-1| loot|3962|-1: 3821 = 0x0EED, 3962 = 0x0F7A. Це type, а не serial знайденої речі.
+
+```csharp
+BuildLoot();
+UO.InfoFindList();
+
+void BuildLoot()
+{
+    UO.ClearFindList("loot");
+    UO.AddFindList("loot", 0x0EED, -1);
+    UO.AddFindList("loot", 0x0F7A, -1);
+}
+```
+
+### 2. Порівняти визначення до та після видалення – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Висновок Before/After дозволяє побачити видалення лише одного забарвлення; інші іменовані набори будуть показані, якщо існують.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ClearFindList("check");
+    UO.AddFindList("check", 0x0EED, 0);
+    UO.AddFindList("check", 0x0EED, 0x0044);
+    UO.Print("Before:");
+    UO.InfoFindList();
+    UO.DeleteFindList("check", 0x0EED, 0x0044);
+    UO.Print("After:");
+    UO.InfoFindList();
+    return null;
+}
+```
+
+### 3. Розрізнити правила та фактичну наявність речей — клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Наявність рядка stock|3821 підтверджує правило, але не наявність золота. Кількість serial та сума одиниць читаються після успішного пошуку.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ClearFindList("stock");
+        UO.AddFindList("stock", 0x0EED);
+        UO.InfoFindList();
+        var first = UO.FindList("stock", "backpack");
+        if (Truth(first == ""))
+        {
+            UO.Print("Rule exists, but no matching item is loaded");
+        }
+        else
+        {
+            UO.Print("Objects: " + Convert.ToString(UO.FindCount()));
+            UO.Print("Units: " + Convert.ToString(UO.FindFullQuantity()));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

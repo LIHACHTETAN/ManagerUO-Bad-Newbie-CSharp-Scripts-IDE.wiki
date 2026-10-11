@@ -1,17 +1,19 @@
-# Age of Power — оружие и Bowcraft
+[Українська](Age-of-Power-Crafting-Weapons) · [Русский](RU-Age-of-Power-Crafting-Weapons) · [English](EN-Age-of-Power-Crafting-Weapons) · [Deutsch](DE-Age-of-Power-Crafting-Weapons) · [Français](FR-Age-of-Power-Crafting-Weapons) · [Italiano](IT-Age-of-Power-Crafting-Weapons) · [Español](ES-Age-of-Power-Crafting-Weapons) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Weapons) · [日本語](JA-Age-of-Power-Crafting-Weapons) · [한국어](KO-Age-of-Power-Crafting-Weapons)
+
+# Age of Power - зброя та Bowcraft
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Обычное оружие Blacksmithing](#обычное-оружие-blacksmithing) · [Golden works](#golden-works) · [Bowcraft — луки](#bowcraft--луки) · [Bowcraft — арбалеты](#bowcraft--арбалеты) · [Blood Crossbow](#blood-crossbow) · [Arcane weapon chain](#arcane-weapon-chain) · [Не крафтовые уникальные предметы](#не-крафтовые-уникальные-предметы)
+[Звичайна зброя Blacksmithing](#звичайна-зброя-blacksmithing) · [Golden works](#золоті-роботи) · [Bowcraft - луки](#bowcraft---луки) · [Bowcraft - арбалети](#bowcraft---арбалети) · [Blood Crossbow](#кривавий-арбалет) · [Arcane weapon chain](#ланцюг-таємної-зброї) · [Не крафтові унікальні предмети](#не-крафтові-унікальні-предмети)
 
 
-[галерея результатов крафта →](Age-of-Power-Crafting-Weapons-Gallery)
+[галерея результатів крафту →](Age-of-Power-Crafting-Weapons-Gallery)
 
-## Обычное оружие Blacksmithing
+## Звичайна зброя Blacksmithing
 
-Свойства и требования по статам на этой странице не указаны.
+Властивості та вимоги щодо статей на цій сторінці не вказані.
 
-| Изделие | Blacksmithy | Ресурсы |
+| Виріб | Blacksmithy | Ресурси |
 | --- | ---: | --- |
 | Dagger | 11% | 3 iron ingots |
 | Skining Knife | 26% | 3 iron ingots |
@@ -42,19 +44,19 @@
 | Haleberd | 39% | 20 iron ingots |
 | Cannon Ball | 40% | 10 iron ingots |
 
-Написания `Skining`, `Ballte` и `Haleberd` сохранены без исправлений.
+Написи `Skining`, `Ballte` та `Haleberd` збережені без виправлень.
 
-### Улучшенное оружие
+### Поліпшена зброя
 
-| Изделие | Blacksmithy | Ресурсы |
+| Виріб | Blacksmithy | Ресурси |
 | --- | ---: | --- |
 | Enhanced long sword | 96% | 12 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
 | Enhanced large battle axe | 96% | 14 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
 | Katana of Spirit | 97% | 1 Sapphire Stone + 8 iron + 200 dull cupper + 200 shadow + 10 silver + 10 mythril ingots |
 
-## Golden works
+## Золоті роботи
 
-| Изделие | Blacksmithy | Ресурсы |
+| Виріб | Blacksmithy | Ресурси |
 | --- | ---: | --- |
 | Golden Kryss | 89% | 8 golden ingots |
 | Golden Viking Sword | 89% | 14 golden ingots |
@@ -65,9 +67,9 @@
 | 40 Gold Coins | 93% | 40 golden ingots |
 | 80 Gold Coins | 93% | 80 golden ingots |
 
-## Bowcraft — луки
+## Bowcraft - луки
 
-| Лук | STR / DEX / INT | Урон | Скорость | Навык | Ресурсы |
+| Цибуля | STR / DEX / INT | Втрата | Швидкість | Навичка | Ресурси |
 | --- | --- | --- | ---: | --- | --- |
 | Newbybow | 20 / 40 / 20 | 5–20 | 17 | Bowcraft 30% | 6 normal logs |
 | Hunterbow | 70 / 60 / 50 | 10–25 | 17 | Bowcraft 55% | 8 normal + 1 pitch logs |
@@ -77,13 +79,13 @@
 | Longbow | 90 / 120 / 70 | 12–45 | 15 | Bowcraft 80% | 6 normal + 6 flexible + 6 limber logs + 1 bowstring |
 | Masterbow | 90 / 140 / 80 | 10–35 | 30 | Bowcraft 90% | 8 normal + 6 fragrant + 6 redwood logs + 1 bowstring |
 | Crusaderbow | 95 / 150 / 80 | 10–40 | 30 | Bowcraft 95% | 10 normal + 6 dracaena + 6 elven logs + 1 bowstring |
-| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 «богов» + 8 gnome logs + 1 bowstring |
-| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 «богов» logs + 1 bowstring |
-| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 «богов» + 12 dracaena logs + 1 bowstring |
+| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 «богів» + 8 gnome logs + 1 bowstring |
+| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 «богів» logs + 1 bowstring |
+| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 «богів» + 12 dracaena logs + 1 bowstring |
 
-## Bowcraft — арбалеты
+## Bowcraft - арбалети
 
-| Арбалет | STR / DEX / INT | Урон | Скорость | Навык | Ресурсы |
+| Арбалет | STR / DEX / INT | Втрата | Швидкість | Навичка | Ресурси |
 | --- | --- | --- | ---: | --- | --- |
 | Newbie Crossbow | 20 / 40 / 40 | 6–20 | 12 | Bowcraft 45% | 22 normal logs + 5 iron ingots |
 | Light Crossbow | 80 / 140 / 80 | 10–35 | 15 | Bowcraft 78%, Tinkering 66% | 1 iron wire + 1 iron gears + 12 normal + 6 burnt logs |
@@ -94,34 +96,34 @@
 | Heavy Yew Crossbow | 100 / 180 / 80 | 35–50 | 20 | Bowcraft 99.9%, Tinkering 90% | 1 iron wire + 1 Holy wire + 2 mythril gears + 18 normal + 12 fumed logs |
 | Improved Heavy Yew | 100 / 180 / 80 | 30–45 + bonus NPC damage | 20 | Bowcraft 99.9%, Tinkering 97.5% | 5 Heavy Yew + 5 Army + 5 Hunting Crossbows + 20 pitch logs |
 
-## Blood Crossbow
+## Кривавий арбалет
 
-Описания цепочки в Unique equipment и Bowcraft расходятся, поэтому обе версии сохранены.
+Описи ланцюжка в Unique equipment та Bowcraft розходяться, тому обидві версії збережені.
 
-| Раздел | Схема |
+| Розділ | Схема |
 | --- | --- |
-| Unique equipment | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 Heavy Yew Crossbows; recipe scroll — награда за Mutant Cultist. |
+| Унікальне обладнання | Кривавий арбалет: 100 Полювання + 100 Армія + 50 Важка облога + 50 Важкі тисові арбалети; сувій рецептів — нагорода за Mutant Cultist. |
 | Unique equipment | Poison upgrade: 2 Blood Crossbows + 50 essence of poisonous blood. Fire upgrade: 2 Blood Crossbows + 50 essence of boiling blood. |
-| Bowcraft table | 2 Blood Crossbows → Poison/Fire Charge level 2; затем соответствующий Charge + 25 essence → Poison/Fire Crossbow. |
+| Bowcraft table | 2 Blood Crossbows → Poison/Fire Charge level 2; потім відповідний Charge + 25 essence → Poison/Fire Crossbow. |
 
-Skill не указан; две схемы расходятся, поэтому проверьте текущий craft menu.
+Skill не вказано; дві схеми розходяться, тому перевірте поточний craft menu.
 
-## Arcane weapon chain
+## Ланцюг таємної зброї
 
-| Результат | Ресурсы |
+| Результат | Ресурси |
 | --- | --- |
-| Might | 2 одинаковых Ruin weapon + 1 essence of fireproof |
-| Force | 2 одинаковых Might weapon + 2 essence of fireproof |
-| Power | 2 одинаковых Force weapon + 3 essence of fireproof |
-| Vanquishing | 2 одинаковых Power weapon + 4 essence of fireproof |
-| Arcane | Vanquishing weapon + ресурсы, показываемые double-click; точный публичный список не указан |
+| Might | 2 однакових Ruin weapon + 1 essence of fireproof |
+| Force | 2 однакових Might weapon + 2 essence of fireproof |
+| Power | 2 однакових Force weapon + 3 essence of fireproof |
+| Vanquishing | 2 однакових Power weapon + 4 essence of fireproof |
+| Arcane | Vanquishing weapon + ресурси, що показуються double-click; точний публічний список не вказано |
 
-Оружие должно иметь одинаковые type, tier и lifetime. Поддержанные типы: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. Lifetime Arcane — 7 дней; skill не указан.
+Зброя повинна мати однакові type, tier та lifetime. Підтримані типи: "`Viking Sword`", "`Broad sword`", "`Scimitar`", "`Kryss`", "`Pithfork`", "`Spear`", "`Bardiche`", "`Halberd`". Lifetime Arcane - "7" днів; skill не вказано.
 
-## Не крафтовые уникальные предметы
+## Не крафтові унікальні предмети
 
-Страница Unique equipment перечисляет `Cold Bow`, `Venomstrike`, `Orc’s Blade` и `Secret Wizard’s Hat` как добычу, а не обычный рецепт. `Elven Glefa` и `Dragon bone bow` требуют instruction scroll, но полный публичный рецепт отсутствует. Они не помечены здесь как свободно крафтовые.
+Сторінка Unique equipment перераховує `Cold Bow`, `Venomstrike`, `Orc’s Blade` та `Secret Wizard’s Hat` як видобуток, а не звичайний рецепт. `Elven Glefa` та `Dragon bone bow` вимагають instruction scroll, але повного публічного рецепту немає. Вони не помічені тут як крафтові.
 
-См. также: [крафт](Age-of-Power-Crafting), [Carpentry](Age-of-Power-Crafting-Carpentry), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+також: [крафт](Age-of-Power-Crafting), [Carpentry](Age-of-Power-Crafting-Carpentry), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурси](Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

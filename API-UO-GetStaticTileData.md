@@ -1,45 +1,144 @@
+[Українська](API-UO-GetStaticTileData) · [Русский](RU-API-UO-GetStaticTileData) · [English](EN-API-UO-GetStaticTileData) · [Deutsch](DE-API-UO-GetStaticTileData) · [Français](FR-API-UO-GetStaticTileData) · [Italiano](IT-API-UO-GetStaticTileData) · [Español](ES-API-UO-GetStaticTileData) · [繁體中文](ZH-TW-API-UO-GetStaticTileData) · [日本語](JA-API-UO-GetStaticTileData) · [한국어](KO-API-UO-GetStaticTileData)
+
 # UO.GetStaticTileData
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.GetStaticTileData(object? arg0);
 ```
 
-Читает расширенную справочную запись static graphic из tiledata.
+Читає розширений довідковий запис static graphic з tiledata.
 
-## Параметры
+## Параметри
 
-- `Tile` — Graphic/type записи, не serial и не индекс внутри клетки. Таблица статики выбрана самим именем команды.
+- `Tile` — graphic/type запису, не serial і не індекс усередині клітинки. Таблицю статики визначає сама назва команди.
 
-## Возвращает
+## Повернене значення
 
-Array из 17 полей для допустимого graphic. Все поля Integer, кроме name (String):
+Array з 17 полів для допустимого graphic. Усі поля int, крім name (string):
 
-- `[0] graphic` — graphic/type записи.
-- `[1] flags` — младшие 32 бита флагов.
-- `[2] name` — название из tiledata (String).
-- `[3] weight` — вес из tiledata.
-- `[4] layer` — номер слоя экипировки.
-- `[5] count` — поле Count из tiledata, не количество предметов в мире.
-- `[6] animId` — ID анимации.
-- `[7] hue` — hue из tiledata.
-- `[8] lightIndex` — индекс источника света.
-- `[9] height` — высота graphic, не мировая Z.
-- `[10] wet` — 1 если установлен wet, иначе 0.
-- `[11] impassable` — 1 если impassable, иначе 0.
-- `[12] surface` — 1 если surface, иначе 0.
-- `[13] foliage` — 1 если foliage, иначе 0.
-- `[14] door` — 1 если door, иначе 0.
-- `[15] wall` — 1 если wall, иначе 0.
-- `[16] container` — 1 если container, иначе 0.
+- `[0] graphic` - graphic/type запису.
+- `[1] flags` — молодші 32 біта прапорів.
+- `[2] name` - назва з tiledata (string).
+- `[3] weight` - вага з tiledata.
+- `[4] layer` — номер шару екіпірування.
+- `[5] count` — поле Count з tiledata, не кількість предметів у світі.
+- `[6] animId` - ID анімації.
+- `[7] hue` - hue з tiledata.
+- `[8] lightIndex` - індекс джерела світла.
+- `[9] height` - висота graphic, не світова Z.
+- `[10] wet` — 1 якщо встановлено wet, інакше 0.
+- `[11] impassable` - 1 якщо impassable, інакше 0.
+- `[12] surface` — 1 якщо surface, інакше 0.
+- `[13] foliage` — 1 якщо foliage, інакше 0.
+- `[14] door` — 1 якщо door, інакше 0.
+- `[15] wall` — 1 якщо wall, інакше 0.
+- `[16] container` — 1 якщо container, інакше 0.
 
-Для недопустимого graphic справочные свойства отсутствуют: возвращается короткий массив `[переданный graphic, 0, ""]`. Проверяйте полную длину перед чтением свойств. Это не Pascal record и не список объектов.
+Для неприпустимого graphic довідкових властивостей немає: повертається короткий масив `[переданный graphic, 0, ""]`. Перевіряйте повну довжину перед читанням властивостей. Це не Pascal record та не список об'єктів.
 
-## Поведение
+## Поведінка
 
-- Команда читает tiledata и не требует предмета с этим graphic в мире. Флаги описывают ресурс; результат не заменяет полноценную проверку маршрута.
+- Команда читає tiledata і не вимагає предмета з цим graphic у світі. Прапори описують ресурс; результат не замінює повноцінну перевірку маршруту.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прочитати ім'я запису — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Tile - числовий graphic вибраної таблиці.
+- data[2] містить ім'я. Перевірка довжини відокремлює повноцінний запис від короткого запису неприпустимого graphic.
+
+```csharp
+var data = UO.GetStaticTileData(0x0CCA);
+if (Truth(ArrayLength(data) == 17))
+{
+    UO.Print(data[2]);
+}
+else
+{
+    UO.Print("Tiledata entry is unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Перевірте окремий логічний прапор - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- data[11] — окреме поле impassable: 1 (умова виконана), 0 (умова не виконана).
+- Ця перевірка не враховує інші об'єкти у клітині чи здібності персонажа.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var data = UO.GetStaticTileData(0x0CCA);
+    if (Truth(ArrayLength(data) == 17))
+    {
+        if (Truth(data[11]))
+        {
+            UO.Print("Impassable flag is set");
+        }
+        else
+        {
+            UO.Print("Impassable flag is not set");
+        }
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Вивести graphic та загальну маску прапорів - клас сценарію
+
+**Параметри та порядок виконання:**
+
+- data[0] повторює переданий graphic, data[1] - загальна маска прапорів.
+- Маска може одночасно містити кілька бітів; її числове значення не є serial.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var data = UO.GetStaticTileData(0x0CCA);
+        if (Truth(ArrayLength(data) == 17))
+        {
+            UO.Print("Graphic: " + Convert.ToString(data[0]));
+            UO.Print("Flags: " + Convert.ToString(data[1]));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

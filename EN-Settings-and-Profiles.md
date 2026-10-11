@@ -1,0 +1,43 @@
+[Українська](Settings-and-Profiles) · [Русский](RU-Settings-and-Profiles) · [English](EN-Settings-and-Profiles) · [Deutsch](DE-Settings-and-Profiles) · [Français](FR-Settings-and-Profiles) · [Italiano](IT-Settings-and-Profiles) · [Español](ES-Settings-and-Profiles) · [繁體中文](ZH-TW-Settings-and-Profiles) · [日本語](JA-Settings-and-Profiles) · [한국어](KO-Settings-and-Profiles)
+
+# Settings and profiles
+
+
+## Saving area
+
+Some parameters are global for installation, and some are stored in the character profile.
+
+### Character Profile
+
+- selected AutoLoad-file;
+- local signatures of objects;
+- most game interface settings;
+- layout and parameters of a specific character.
+
+### Global Settings
+
+- limit FPS and associated general installation parameters;
+- settings that should be saved when switching profiles.
+
+## Apply
+
+On the settings pages, **Apply** should:
+
+1. read the current state of fields and checkboxes;
+2. apply settings to the active client;
+3. write them down in the correct profile area;
+4. do not reset the checkboxes when opening the page again.
+
+## Important fixes
+
+- Experimental flags are saved after Apply;
+- FPS does not spontaneously return to 60 after restart;
+- disabling click automove stops an already scheduled continuation;
+- disabling standard UO hotkeys does not delete custom assignments;
+- Auto Open Doors uses a specific door serial and limits repeat requests.
+
+## Backup
+
+Before updating, copy the settings directory and your own scripts. Do not post your profile without clearing it: it may contain character name, server address, paths and custom macros.
+
+[Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [API](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes)

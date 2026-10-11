@@ -1,26 +1,92 @@
+[Українська](API-UO-SetWarMode) · [Русский](RU-API-UO-SetWarMode) · [English](EN-API-UO-SetWarMode) · [Deutsch](DE-API-UO-SetWarMode) · [Français](FR-API-UO-SetWarMode) · [Italiano](IT-API-UO-SetWarMode) · [Español](ES-API-UO-SetWarMode) · [繁體中文](ZH-TW-API-UO-SetWarMode) · [日本語](JA-API-UO-SetWarMode) · [한국어](KO-API-UO-SetWarMode)
+
 # UO.SetWarMode
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.SetWarMode(object? arg0);
 ```
 
-Запрашивает боевой или мирный режим персонажа.
+Запитує бойовий чи мирний режим персонажа.
 
-## Параметры
+## Параметри
 
-- `Value` — 0 — мирный режим; любое ненулевое целое — боевой режим.
+- `Value` - 0 - мирний режим; будь-яке ненульове ціле – бойовий режим.
 
-## Возвращает
+## Повернене значення
 
-void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
 
-## Поведение
+## Поведінка
 
-- WarMode передаёт режим в GameActions.ToggleWarMode: 0 выключает, любое ненулевое значение включает. Без Player действия нет.
-- Bridge посылает запрос на игровом потоке. Действуют правила сервера; встроенного ожидания подтверждения нет.
+- WarMode передає режим у GameActions.ToggleWarMode: 0 вимикає, будь-яке ненульове значення включає. Без Player дії немає.
+- Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Запитує бойовий чи мирний режим персонажа.
+
+```csharp
+UO.SetWarMode(1);
+```
+
+### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- WarMode передає режим у GameActions.ToggleWarMode: 0 вимикає, будь-яке ненульове значення включає. Без Player дії немає.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetWarMode(0);
+    return null;
+}
+```
+
+### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Bridge надсилає запит на ігровому потоці. Діють правила сервера; вбудованого очікування підтвердження немає.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(1);
+        return null;
+    }
+
+    void ApplyMode(dynamic mode)
+    {
+        UO.SetWarMode(mode);
+    }
+}
+```

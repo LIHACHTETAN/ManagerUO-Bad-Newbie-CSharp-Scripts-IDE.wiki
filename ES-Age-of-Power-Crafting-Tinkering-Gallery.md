@@ -1,16 +1,19 @@
-# Age of Power — galería de Tinkering
+[Українська](Age-of-Power-Crafting-Tinkering-Gallery) · [Русский](RU-Age-of-Power-Crafting-Tinkering-Gallery) · [English](EN-Age-of-Power-Crafting-Tinkering-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering-Gallery) · [Français](FR-Age-of-Power-Crafting-Tinkering-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Tinkering-Gallery) · [Español](ES-Age-of-Power-Crafting-Tinkering-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) · [日本語](JA-Age-of-Power-Crafting-Tinkering-Gallery) · [한국어](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — Galería de retoques
 
-[Piezas y mecanismos](#piezas-y-mecanismos) · [Llaves](#llaves) · [Joyería](#joyería) · [Anillos de regeneración](#anillos-de-regeneración) · [Joyas de estadísticas](#joyas-de-estadísticas) · [Herramientas de Carpentry](#herramientas-de-carpentry) · [Herramientas](#herramientas) · [Alambres](#alambres) · [Contenedores](#contenedores) · [Utensilios](#utensilios) · [Iluminación](#iluminación) · [Armadura Daemon Bone](#armadura-daemon-bone) · [Complementos para casas](#complementos-para-casas) · [Armadura Wyrm Bone](#armadura-wyrm-bone)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
+
+[Piezas y mecanismos](#piezas-y-mecanismos) · [Llaves](#llaves) · [Joyas](#joyas) · [Anillos de regeneración](#anillos-de-regeneración) · [Joyas estadísticas](#joyería-de-estadísticas) · [Herramientas de carpintería](#herramientas-de-carpinteria) · [Herramientas](#herramientas) · [Cables](#alambres) · [Contenedores](#contenedores) · [Utensilios](#utensilios) · [Iluminación](#iluminación) · [Daemon Bone Armor](#hueso-de-demonio-armor) · [Complementos de la casa](#complementos-de-la-casa) · [Wyrm Bone Armor](#hueso-de-wyrm-armor)
 
 
-> Galería de resultados de fabricación de Age of Power. Los ingredientes no aparecen como objetos terminados.
+Galería de artículos terminados de Tinkering Age of Power.
 
+[← Recetas y parámetros](ES-Age-of-Power-Crafting-Tinkering) · [Todas las secciones de elaboración](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
 
 ## Piezas y mecanismos
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Gears — Age of Power](images/aop/crafting/tinkering/gears.jpg) | **Gears** |
 | ![Hinge — Age of Power](images/aop/crafting/tinkering/hinge.jpg) | **Hinge** |
@@ -21,16 +24,16 @@
 
 ## Llaves
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Iron Key — Age of Power](images/aop/crafting/tinkering/iron-key.png) | **Iron Key** |
 | ![Bronze Key — Age of Power](images/aop/crafting/tinkering/bronze-key.png) | **Bronze Key** |
 | ![Golden Key — Age of Power](images/aop/crafting/tinkering/golden-key.png) | **Golden Key** |
 | ![Magik Key — Age of Power](images/aop/crafting/tinkering/magik-key.png) | **Magik Key** |
 
-## Joyería
+## Joyas
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Beads — Age of Power](images/aop/crafting/tinkering/beads.jpg) | **Beads** |
 | ![Silver Necklace — Age of Power](images/aop/crafting/tinkering/silver-necklace.jpg) | **Silver Necklace** |
@@ -47,15 +50,15 @@
 
 ## Anillos de regeneración
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Ring of mana regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg) | **Ring of mana regeneration** |
 | ![Ring of life regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-life-regeneration.jpg) | **Ring of life regeneration** |
 | ![Ring of move regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-move-regeneration.jpg) | **Ring of move regeneration** |
 
-## Joyas de estadísticas
+## joyería de estadísticas
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Ring of Energy (+1 ring) — Age of Power](images/aop/crafting/tinkering/ring-of-energy-1-ring.jpg) | **Ring of Energy (+1 ring)** |
 | ![Ring of Virtue (+1 ring) — Age of Power](images/aop/crafting/tinkering/ring-of-energy-1-ring.jpg) | **Ring of Virtue (+1 ring)** |
@@ -82,9 +85,9 @@
 | ![Bracelet of Ability (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Ability (+2 bracelet)** |
 | ![Bracelet of Legerity (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Legerity (+2 bracelet)** |
 
-## Herramientas de Carpentry
+## herramientas de carpinteria
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Draw Knife — Age of Power](images/aop/crafting/tinkering/draw-knife.jpg) | **Draw Knife** |
 | ![Froe — Age of Power](images/aop/crafting/tinkering/froe.jpg) | **Froe** |
@@ -95,7 +98,7 @@
 
 ## Herramientas
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Tinker Tools — Age of Power](images/aop/crafting/tinkering/tinker-tools.jpg) | **Tinker Tools** |
 | ![Skinning Knife — Age of Power](images/aop/crafting/tinkering/skinning-knife.jpg) | **Skinning Knife** |
@@ -114,9 +117,9 @@
 | ![Pickaxe — Age of Power](images/aop/crafting/tinkering/pickaxe.jpg) | **Pickaxe** |
 | ![Showel — Age of Power](images/aop/crafting/tinkering/showel.jpg) | **Showel** |
 
-## Alambres
+## alambres
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Iron Wire — Age of Power](images/aop/crafting/tinkering/iron-wire.jpg) | **Iron Wire** |
 | ![Copper Wire — Age of Power](images/aop/crafting/tinkering/copper-wire.jpg) | **Copper Wire** |
@@ -127,7 +130,7 @@
 
 ## Contenedores
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Brass Box — Age of Power](images/aop/crafting/tinkering/brass-box.jpg) | **Brass Box** |
 | ![Silver Chest — Age of Power](images/aop/crafting/tinkering/silver-chest.jpg) | **Silver Chest** |
@@ -138,9 +141,9 @@
 | ![Glass Pitcher — Age of Power](images/aop/crafting/tinkering/glass-pitcher.jpg) | **Glass Pitcher** |
 | ![Empty Flask — Age of Power](images/aop/crafting/tinkering/empty-flask.jpg) | **Empty Flask** |
 
-## Utensilios
+## utensilios
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Sceptre — Age of Power](images/aop/crafting/tinkering/sceptre.jpg) | **Sceptre** |
 | ![Goblet — Age of Power](images/aop/crafting/tinkering/goblet.jpg) | **Goblet** |
@@ -155,7 +158,7 @@
 
 ## Iluminación
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Small Candle — Age of Power](images/aop/crafting/tinkering/small-candle.jpg) | **Small Candle** |
 | ![Candles — Age of Power](images/aop/crafting/tinkering/candles.jpg) | **Candles** |
@@ -170,9 +173,9 @@
 | ![Round Lamppost — Age of Power](images/aop/crafting/tinkering/round-lamppost.jpg) | **Round Lamppost** |
 | ![Fancy Lamppost — Age of Power](images/aop/crafting/tinkering/fancy-lamppost.jpg) | **Fancy Lamppost** |
 
-## Armadura Daemon Bone
+## Hueso de demonio Armor
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Daemon Bone Helm — Age of Power](images/aop/crafting/tinkering/daemon-bone-helm.png) | **Daemon Bone Helm** |
 | ![Daemon Bone Chest — Age of Power](images/aop/crafting/tinkering/daemon-bone-chest.png) | **Daemon Bone Chest** |
@@ -180,18 +183,18 @@
 | ![Daemon Bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Daemon Bone Arms** |
 | ![Daemon Bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Daemon Bone Leggings** |
 
-## Complementos para casas
+## Complementos de la casa
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Anvil — Age of Power](images/aop/crafting/tinkering/anvil.png) | **Anvil** |
 | ![Small Forge — Age of Power](images/aop/crafting/tinkering/small-forge.png) | **Small Forge** |
 | ![Large Forge — Age of Power](images/aop/crafting/tinkering/large-forge.png) | **Large Forge** |
 | ![Fireplace — Age of Power](images/aop/crafting/tinkering/fireplace.jpg) | **Fireplace** |
 
-## Armadura Wyrm Bone
+## Hueso de Wyrm Armor
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Wyrm bone helmet — Age of Power](images/aop/crafting/tinkering/daemon-bone-helm.png) | **Wyrm bone helmet** |
 | ![Wyrm bone Chest — Age of Power](images/aop/crafting/tinkering/daemon-bone-chest.png) | **Wyrm bone Chest** |
@@ -199,4 +202,4 @@
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

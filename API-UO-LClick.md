@@ -1,27 +1,95 @@
+[Українська](API-UO-LClick) · [Русский](RU-API-UO-LClick) · [English](EN-API-UO-LClick) · [Deutsch](DE-API-UO-LClick) · [Français](FR-API-UO-LClick) · [Italiano](IT-API-UO-LClick) · [Español](ES-API-UO-LClick) · [繁體中文](ZH-TW-API-UO-LClick) · [日本語](JA-API-UO-LClick) · [한국어](KO-API-UO-LClick)
+
 # UO.LClick
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.LClick(object? arg0, object? arg1);
 ```
 
-Синтезирует одиночное нажатие мыши: левая кнопка.
+Синтезує поодиноке натискання миші: ліва кнопка.
 
-## Параметры
+## Параметри
 
-- `x` — Integer X в пикселях окна ClassicUO, не мировая координата.
-- `y` — Integer Y в пикселях окна ClassicUO, не мировая координата.
+- `x` — int X у пікселях вікна ClassicUO, не світова координата.
+- `y` — int Y у пікселях вікна ClassicUO, не світова координата.
 
-## Возвращает
+## Повернене значення
 
-void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
 
-## Поведение
+## Поведінка
 
-- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем один раз MouseButton down/up. Пауза между двойными кликами не добавляется.
-- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+- Bridge викликає WarpMouse(x,y), оновлює Mouse.Position та SDL_WarpMouseInWindow, потім один раз MouseButton down/up. Пауза між подвійними кліками не додається.
+- Потрібне відкрите графічне вікно ClassicUO із фокусом введення; інакше RequireGameInput кидає InvalidOperationException. user32 mouse_event доступний на Windows. Кнопка/об'єкт під точкою залежить від поточного інтерфейсу.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Синтезує поодиноке натискання миші: ліва кнопка.
+
+```csharp
+UO.LClick(100, 100);
+```
+
+### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Bridge викликає WarpMouse(x,y), оновлює Mouse.Position та SDL_WarpMouseInWindow, потім один раз MouseButton down/up. Пауза між подвійними кліками не додається.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.LClick(x, y);
+    return null;
+}
+```
+
+### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Потрібне відкрите графічне вікно ClassicUO із фокусом введення; інакше RequireGameInput кидає InvalidOperationException. user32 mouse_event доступний на Windows. Кнопка/об'єкт під точкою залежить від поточного інтерфейсу.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.LClick(x, y);
+    }
+}
+```

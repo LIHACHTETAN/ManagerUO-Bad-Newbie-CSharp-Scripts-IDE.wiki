@@ -1,17 +1,19 @@
-# Age of Power — armi e Bowcraft
+[Українська](Age-of-Power-Crafting-Weapons) · [Русский](RU-Age-of-Power-Crafting-Weapons) · [English](EN-Age-of-Power-Crafting-Weapons) · [Deutsch](DE-Age-of-Power-Crafting-Weapons) · [Français](FR-Age-of-Power-Crafting-Weapons) · [Italiano](IT-Age-of-Power-Crafting-Weapons) · [Español](ES-Age-of-Power-Crafting-Weapons) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Weapons) · [日本語](JA-Age-of-Power-Crafting-Weapons) · [한국어](KO-Age-of-Power-Crafting-Weapons)
 
-[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - armi e arcieri
 
-[Armi normali di Blacksmithing](#armi-normali-di-blacksmithing) · [Lavori in Golden](#lavori-in-golden) · [Bowcraft — archi](#bowcraft--archi) · [Bowcraft — balestre](#bowcraft--balestre) · [Creazione della Blood Crossbow](#creazione-della-blood-crossbow) · [Catena di armi Arcane](#catena-di-armi-arcane) · [Oggetti unici non creabili](#oggetti-unici-non-creabili)
+[Age of Power](IT-Age-of-Power) · [Fonti](IT-Age-of-Power-Sources)
+
+[Forgia armi normali](#armi-comuni-da-fabbro) · [Lavori d'oro](#opere-doro) · [Arco - archi](#bowcraft---archi) · [Arco - balestre](#bowcraft---balestre) · [Balestra insanguinata](#balestra-di-sangue) · [Catena di armi arcane](#catena-di-armi-arcane) · [Non artigianale unico elementi](#oggetti-unici-non-artigianali)
 
 
-[galleria dei risultati di crafting →](IT-Age-of-Power-Crafting-Weapons-Gallery)
+[Galleria dei risultati di creazione →](IT-Age-of-Power-Crafting-Weapons-Gallery)
 
-## Armi normali di Blacksmithing
+## Armi comuni da fabbro
 
-Le proprietà e i requisiti delle statistiche sono sconosciuti.
+Le proprietà e i requisiti statistici non sono elencati in questa pagina.
 
-| Oggetto | Blacksmithy | Risorse |
+| Prodotto | Fucina | Risorse |
 | --- | ---: | --- |
 | Dagger | 11% | 3 iron ingots |
 | Skining Knife | 26% | 3 iron ingots |
@@ -42,19 +44,19 @@ Le proprietà e i requisiti delle statistiche sono sconosciuti.
 | Haleberd | 39% | 20 iron ingots |
 | Cannon Ball | 40% | 10 iron ingots |
 
-Grafie usate qui: `Skining`, `Ballte` e `Haleberd`.
+Le grafie `Skining`, `Ballte` e `Haleberd` vengono mantenute senza correzione.
 
-### Armi potenziate
+### Armi migliorate
 
-| Oggetto | Blacksmithy | Risorse |
+| Prodotto | Fucina | Risorse |
 | --- | ---: | --- |
 | Enhanced long sword | 96% | 12 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
 | Enhanced large battle axe | 96% | 14 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
 | Katana of Spirit | 97% | 1 Sapphire Stone + 8 iron + 200 dull cupper + 200 shadow + 10 silver + 10 mythril ingots |
 
-## Lavori in Golden
+## Opere d'oro
 
-| Oggetto | Blacksmithy | Risorse |
+| Prodotto | Fucina | Risorse |
 | --- | ---: | --- |
 | Golden Kryss | 89% | 8 golden ingots |
 | Golden Viking Sword | 89% | 14 golden ingots |
@@ -65,7 +67,7 @@ Grafie usate qui: `Skining`, `Ballte` e `Haleberd`.
 | 40 Gold Coins | 93% | 40 golden ingots |
 | 80 Gold Coins | 93% | 80 golden ingots |
 
-## Bowcraft — archi
+## Bowcraft - archi
 
 | Arco | STR / DEX / INT | Danno | Velocità | Abilità | Risorse |
 | --- | --- | --- | ---: | --- | --- |
@@ -77,11 +79,11 @@ Grafie usate qui: `Skining`, `Ballte` e `Haleberd`.
 | Longbow | 90 / 120 / 70 | 12–45 | 15 | Bowcraft 80% | 6 normal + 6 flexible + 6 limber logs + 1 bowstring |
 | Masterbow | 90 / 140 / 80 | 10–35 | 30 | Bowcraft 90% | 8 normal + 6 fragrant + 6 redwood logs + 1 bowstring |
 | Crusaderbow | 95 / 150 / 80 | 10–40 | 30 | Bowcraft 95% | 10 normal + 6 dracaena + 6 elven logs + 1 bowstring |
-| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 gods + 8 gnome logs + 1 bowstring |
-| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 gods logs + 1 bowstring |
-| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 gods + 12 dracaena logs + 1 bowstring |
+| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 "dei" + 8 gnome logs + 1 bowstring |
+| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 «dio» ceppi + 1 bowstring |
+| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 "dei" + 12 dracaena logs + 1 bowstring |
 
-## Bowcraft — balestre
+## Bowcraft - balestre
 
 | Balestra | STR / DEX / INT | Danno | Velocità | Abilità | Risorse |
 | --- | --- | --- | ---: | --- | --- |
@@ -94,34 +96,34 @@ Grafie usate qui: `Skining`, `Ballte` e `Haleberd`.
 | Heavy Yew Crossbow | 100 / 180 / 80 | 35–50 | 20 | Bowcraft 99.9%, Tinkering 90% | 1 iron wire + 1 Holy wire + 2 mythril gears + 18 normal + 12 fumed logs |
 | Improved Heavy Yew | 100 / 180 / 80 | 30–45 + bonus NPC damage | 20 | Bowcraft 99.9%, Tinkering 97.5% | 5 Heavy Yew + 5 Army + 5 Hunting Crossbows + 20 pitch logs |
 
-## Creazione della Blood Crossbow
+## Balestra di sangue
 
-L'equipaggiamento unico e Bowcraft presentano catene di creazione discordanti:
+Le descrizioni della catena in Equipaggiamento unico e Bowcraft differiscono, quindi entrambe le versioni sono preservate.
 
 | Sezione | Schema |
 | --- | --- |
-| Equipaggiamento unico | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 Heavy Yew Crossbows; recipe scroll — ricompensa per Mutant Cultist. |
-| Equipaggiamento unico | Potenziamento Poison: 2 Blood Crossbows + 50 essence of poisonous blood. Potenziamento Fire: 2 Blood Crossbows + 50 essence of boiling blood. |
-| Tabella Bowcraft | 2 Blood Crossbows → Poison/Fire Charge level 2; quindi la Charge corrispondente + 25 essence → Poison/Fire Crossbow. |
+| Unique equipment | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 Balestre di tasso pesante; pergamena della ricetta: ricompensa per il Cultista mutante. |
+| Unique equipment | Poison upgrade: 2 Blood Crossbows + 50 essence of poisonous blood. Fire upgrade: 2 Blood Crossbows + 50 essence of boiling blood. |
+| Tavolo Bowcraft | 2 Balestre insanguinate → Poison/Livello carica di fuoco 2; poi la Carica corrispondente + 25 essenza → Poison/Balestra di fuoco. |
 
-Il requisito di abilità è sconosciuto; i due schemi sono discordanti, quindi controlla il menu di crafting attuale.
+Abilità non specificata; I due diagrammi sono divergenti, quindi controlla il menu di creazione corrente.
 
-## Catena di armi Arcane
+## Catena di armi arcane
 
 | Risultato | Risorse |
 | --- | --- |
-| Might | 2 armi Ruin identiche + 1 essence of fireproof |
-| Force | 2 armi Might identiche + 2 essence of fireproof |
-| Power | 2 armi Force identiche + 3 essence of fireproof |
-| Vanquishing | 2 armi Power identiche + 4 essence of fireproof |
-| Arcane | Arma Vanquishing + risorse visualizzate con doppio clic; l'elenco esatto è sconosciuto |
+| Potrebbe | 2 arma Rovina identica + 1 essenza ignifuga |
+| Forza | 2 arma Might identica + 2 essenza ignifuga |
+| Potenza | 2 arma della Forza identica + 3 essenza ignifuga |
+| Vincere | 2 identica arma potenziata + 4 essenza ignifuga |
+| Arcano | Arma di distruzione + risorse mostrate con double-click; elenco pubblico esatto non specificato |
 
-Le armi devono avere tipo, livello e durata identici. Tipi supportati: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. La durata Arcane è di 7 giorni; il requisito di abilità è sconosciuto.
+Le armi devono avere lo stesso type, livello e durata. Tipi supportati: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. Arcano a vita - 7 giorni; l'abilità non è specificata.
 
-## Oggetti unici non creabili
+## Oggetti unici non artigianali
 
-`Cold Bow`, `Venomstrike`, `Orc’s Blade` e `Secret Wizard’s Hat` sono bottino, non ricette normali. `Elven Glefa` e `Dragon bone bow` richiedono una instruction scroll, ma le ricette complete sono sconosciute.
+La pagina dell'equipaggiamento unico elenca `Cold Bow`, `Venomstrike`, `Orc’s Blade` e `Secret Wizard’s Hat` come bottino anziché come ricetta normale. `Elven Glefa` e `Dragon bone bow` richiedono lo scorrimento delle istruzioni, ma non esiste una ricetta pubblica completa. Non sono etichettati come liberamente creabili qui.
 
-Vedi anche: [crafting](IT-Age-of-Power-Crafting), [Carpentry](IT-Age-of-Power-Crafting-Carpentry), [Tinkering](IT-Age-of-Power-Crafting-Tinkering), [risorse](IT-Age-of-Power-Resources).
+Vedi anche: [artigianato](IT-Age-of-Power-Crafting), [Carpenteria](IT-Age-of-Power-Crafting-Carpentry), [Armeggiamento](IT-Age-of-Power-Crafting-Tinkering), [risorse](IT-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

@@ -1,17 +1,19 @@
-# Age of Power — 무기와 Bowcraft
+[Українська](Age-of-Power-Crafting-Weapons) · [Русский](RU-Age-of-Power-Crafting-Weapons) · [English](EN-Age-of-Power-Crafting-Weapons) · [Deutsch](DE-Age-of-Power-Crafting-Weapons) · [Français](FR-Age-of-Power-Crafting-Weapons) · [Italiano](IT-Age-of-Power-Crafting-Weapons) · [Español](ES-Age-of-Power-Crafting-Weapons) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Weapons) · [日本語](JA-Age-of-Power-Crafting-Weapons) · [한국어](KO-Age-of-Power-Crafting-Weapons)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 무기 및 보우크래프트
 
-[일반 Blacksmithing 무기](#일반-blacksmithing-무기) · [Golden 제작물](#golden-제작물) · [Bowcraft — 활](#bowcraft--활) · [Bowcraft — 석궁](#bowcraft--석궁) · [Blood Crossbow](#blood-crossbow) · [Arcane 무기 계통](#arcane-무기-계통) · [제작할 수 없는 고유 아이템](#제작할-수-없는-고유-아이템)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[대장기술 일반무기](#일반-대장기술-무기) · [황금세공품](#황금-작품) · [활제작 - 활](#bowcraft-활) · [활제작 - 석궁](#bowcraft-석궁) · [혈액석궁](#피의-석궁) · [아케인무기체인](#신비한-무기-사슬) · [제작 고유 아님 아이템](#비제작-고유-아이템)
 
 
 [제작 결과 갤러리 →](KO-Age-of-Power-Crafting-Weapons-Gallery)
 
-## 일반 Blacksmithing 무기
+## 일반 대장기술 무기
 
-속성과 능력치 요구 사항은 알 수 없습니다.
+속성 및 통계 요구 사항은 이 페이지에 나열되어 있지 않습니다.
 
-| 아이템 | Blacksmithy | 자원 |
+| 제품 | 대장간 | 자원 |
 | --- | ---: | --- |
 | Dagger | 11% | 3 iron ingots |
 | Skining Knife | 26% | 3 iron ingots |
@@ -42,19 +44,19 @@
 | Haleberd | 39% | 20 iron ingots |
 | Cannon Ball | 40% | 10 iron ingots |
 
-여기에 사용된 철자: `Skining`, `Ballte`, `Haleberd`.
+철자 `Skining`, `Ballte` 및 `Haleberd`는 수정 없이 그대로 유지됩니다.
 
-### 강화 무기
+### 향상된 무기
 
-| 아이템 | Blacksmithy | 자원 |
+| 제품 | 대장간 | 자원 |
 | --- | ---: | --- |
 | Enhanced long sword | 96% | 12 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
 | Enhanced large battle axe | 96% | 14 iron + 200 rusty + 200 old cupper + 20 verite + 20 valorite + 10 black rock ingots |
 | Katana of Spirit | 97% | 1 Sapphire Stone + 8 iron + 200 dull cupper + 200 shadow + 10 silver + 10 mythril ingots |
 
-## Golden 제작물
+## 황금 작품
 
-| 아이템 | Blacksmithy | 자원 |
+| 제품 | 대장간 | 자원 |
 | --- | ---: | --- |
 | Golden Kryss | 89% | 8 golden ingots |
 | Golden Viking Sword | 89% | 14 golden ingots |
@@ -65,9 +67,9 @@
 | 40 Gold Coins | 93% | 40 golden ingots |
 | 80 Gold Coins | 93% | 80 golden ingots |
 
-## Bowcraft — 활
+## Bowcraft-활
 
-| 활 | STR / DEX / INT | 피해 | 속도 | 기술 | 자원 |
+| 활 | STR / DEX / INT | 피해 | 속도 | 스킬 | 자원 |
 | --- | --- | --- | ---: | --- | --- |
 | Newbybow | 20 / 40 / 20 | 5–20 | 17 | Bowcraft 30% | 6 normal logs |
 | Hunterbow | 70 / 60 / 50 | 10–25 | 17 | Bowcraft 55% | 8 normal + 1 pitch logs |
@@ -77,13 +79,13 @@
 | Longbow | 90 / 120 / 70 | 12–45 | 15 | Bowcraft 80% | 6 normal + 6 flexible + 6 limber logs + 1 bowstring |
 | Masterbow | 90 / 140 / 80 | 10–35 | 30 | Bowcraft 90% | 8 normal + 6 fragrant + 6 redwood logs + 1 bowstring |
 | Crusaderbow | 95 / 150 / 80 | 10–40 | 30 | Bowcraft 95% | 10 normal + 6 dracaena + 6 elven logs + 1 bowstring |
-| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 gods + 8 gnome logs + 1 bowstring |
-| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 gods logs + 1 bowstring |
-| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 gods + 12 dracaena logs + 1 bowstring |
+| Glorybow | 100 / 160 / 80 | 17–45 | 32 | Bowcraft 99% | 10 normal + 6 "신들" + 8 gnome logs + 1 bowstring |
+| UndeadSlayer bow | 100 / 175 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 glacial + 12 sparkling + 6 «신» 로그 + 1 bowstring |
+| DragonSlayer bow | 100 / 180 / 80 | 12–35 | 30 | Bowcraft 99.5% | 12 fumed + 6 "신들" + 12 dracaena logs + 1 bowstring |
 
-## Bowcraft — 석궁
+## Bowcraft-석궁
 
-| 석궁 | STR / DEX / INT | 피해 | 속도 | 기술 | 자원 |
+| 석궁 | STR / DEX / INT | 피해 | 속도 | 스킬 | 자원 |
 | --- | --- | --- | ---: | --- | --- |
 | Newbie Crossbow | 20 / 40 / 40 | 6–20 | 12 | Bowcraft 45% | 22 normal logs + 5 iron ingots |
 | Light Crossbow | 80 / 140 / 80 | 10–35 | 15 | Bowcraft 78%, Tinkering 66% | 1 iron wire + 1 iron gears + 12 normal + 6 burnt logs |
@@ -92,36 +94,36 @@
 | Heavy Crossbow | 100 / 140 / 80 | 10–45 | 17 | Bowcraft 92.5%, Tinkering 80% | 1 iron wire + 1 gold wire + 1 iron gears + 8 sparkling + 18 fragrant logs |
 | Heavy Siege Crossbow | 100 / 160 / 80 | 15–48 | 18 | Bowcraft 97.5%, Tinkering 85% | 1 iron wire + 2 gold wires + 2 agapite gears + 18 normal + 10 glacial logs |
 | Heavy Yew Crossbow | 100 / 180 / 80 | 35–50 | 20 | Bowcraft 99.9%, Tinkering 90% | 1 iron wire + 1 Holy wire + 2 mythril gears + 18 normal + 12 fumed logs |
-| Improved Heavy Yew | 100 / 180 / 80 | 30–45 + NPC 추가 피해 | 20 | Bowcraft 99.9%, Tinkering 97.5% | 5 Heavy Yew + 5 Army + 5 Hunting Crossbows + 20 pitch logs |
+| Improved Heavy Yew | 100 / 180 / 80 | 30–45 + bonus NPC damage | 20 | Bowcraft 99.9%, Tinkering 97.5% | 5 Heavy Yew + 5 Army + 5 Hunting Crossbows + 20 pitch logs |
 
-## Blood Crossbow
+## 피의 석궁
 
-Unique equipment와 Bowcraft에는 서로 다른 제작 계통이 나옵니다.
+고유 장비와 Bowcraft의 체인 설명이 다르기 때문에 두 버전 모두 보존됩니다.
 
-| 구분 | 조리법 |
+| 섹션 | 계획 |
 | --- | --- |
-| Unique equipment | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 Heavy Yew Crossbows; recipe scroll — Mutant Cultist 보상. |
-| Unique equipment | Poison 업그레이드: 2 Blood Crossbows + 50 essence of poisonous blood. Fire 업그레이드: 2 Blood Crossbows + 50 essence of boiling blood. |
-| Bowcraft 표 | 2 Blood Crossbows → Poison/Fire Charge level 2; 이어서 해당 Charge + 25 essence → Poison/Fire Crossbow. |
+| Unique equipment | Blood Crossbow: 100 Hunting + 100 Army + 50 Heavy Siege + 50 무거운 주목 석궁; 레시피 스크롤 — Mutant Cultist에 대한 보상입니다. |
+| Unique equipment | Poison upgrade: 2 Blood Crossbows + 50 essence of poisonous blood. Fire upgrade: 2 Blood Crossbows + 50 essence of boiling blood. |
+| 보우크래프트 테이블 | 2 혈액 석궁 → Poison/화염 충전 레벨 2; 해당 충전 + 25 정수 → Poison/불 석궁. |
 
-기술 요구치는 알 수 없습니다. 두 방식이 서로 다르므로 현재 제작 메뉴를 확인하십시오.
+기술이 지정되지 않았습니다. 두 다이어그램이 서로 다르므로 현재 제작 메뉴를 확인하세요.
 
-## Arcane 무기 계통
+## 신비한 무기 사슬
 
 | 결과 | 자원 |
 | --- | --- |
-| Might | 동일한 Ruin 무기 2개 + 1 essence of fireproof |
-| Force | 동일한 Might 무기 2개 + 2 essence of fireproof |
-| Power | 동일한 Force 무기 2개 + 3 essence of fireproof |
-| Vanquishing | 동일한 Power 무기 2개 + 4 essence of fireproof |
-| Arcane | Vanquishing 무기 + 더블클릭 시 표시되는 자원; 정확한 목록은 알 수 없음 |
+| 수도 | 2 동일한 폐허 무기 + 1 방화의 정수 |
+| 힘 | 2 동일 마이트 무기 + 2 방화의 정수 |
+| 힘 | 2 동일한 포스 무기 + 3 방화의 정수 |
+| 정복 | 2 동일 파워무기 + 4 방화의 정수 |
+| 아케인 | double 클릭으로 무기 처치 + 자원 표시; 정확한 공개 목록이 지정되지 않았습니다 |
 
-무기는 종류, 단계 및 수명이 같아야 합니다. 지원 종류: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. Arcane 수명은 7일이며 기술 요구치는 알 수 없습니다.
+무기는 동일한 type, 등급 및 수명을 가져야 합니다. 지원되는 유형: `Viking Sword`, `Broad sword`, `Scimitar`, `Kryss`, `Pithfork`, `Spear`, `Bardiche`, `Halberd`. 평생 아케인 - 7일; 스킬은 지정되지 않습니다.
 
-## 제작할 수 없는 고유 아이템
+## 비제작 고유 아이템
 
-`Cold Bow`, `Venomstrike`, `Orc’s Blade`, `Secret Wizard’s Hat`은 일반 조리법이 아니라 전리품입니다. `Elven Glefa`와 `Dragon bone bow`에는 instruction scroll이 필요하지만 전체 조리법은 알 수 없습니다.
+고유 장비 페이지에는 일반 레시피가 아닌 전리품으로 `Cold Bow`, `Venomstrike`, `Orc’s Blade` 및 `Secret Wizard’s Hat`가 나열되어 있습니다. `Elven Glefa` 및 `Dragon bone bow`에는 지침 스크롤이 필요하지만 완전한 공개 레시피는 없습니다. 여기서는 자유롭게 제작할 수 있다고 표시되어 있지 않습니다.
 
-함께 보기: [제작](KO-Age-of-Power-Crafting), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+참조: [공예](KO-Age-of-Power-Crafting), [목공](KO-Age-of-Power-Crafting-Carpentry), [땜질](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

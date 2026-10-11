@@ -1,16 +1,19 @@
-# Age of Power — galerie des consommables et de Tailoring
+[Українська](Age-of-Power-Crafting-Consumables-Gallery) · [Русский](RU-Age-of-Power-Crafting-Consumables-Gallery) · [English](EN-Age-of-Power-Crafting-Consumables-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Consumables-Gallery) · [Français](FR-Age-of-Power-Crafting-Consumables-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Consumables-Gallery) · [Español](ES-Age-of-Power-Crafting-Consumables-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) · [日本語](JA-Age-of-Power-Crafting-Consumables-Gallery) · [한국어](KO-Age-of-Power-Crafting-Consumables-Gallery)
 
-[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - galerie de consommables et de couture
 
-[Vêtements en tissu de Tailoring](#vêtements-en-tissu-de-tailoring) · [Alchemy](#alchemy) · [Élixirs de résistance magique](#élixirs-de-résistance-magique) · [Cooking](#cooking)
+[Age of Power](FR-Age-of-Power) · [Sources](FR-Age-of-Power-Sources)
+
+[Tissu de couture](#tissu-de-couture) · [Alchimie](#alchimie) · [Élixirs de résistance magique](#élixirs-de-résistance-magique) · [Cuisine](#cuisson)
 
 
-> Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
+Galerie d'objets finis de couture, d'alchimie et de cuisine Age of Power.
 
+[← Recettes et paramètres](FR-Age-of-Power-Crafting-Consumables) · [Toutes les sections de fabrication](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
 
-## Vêtements en tissu de Tailoring
+## Tissu de couture
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Bandana — Age of Power](images/aop/crafting/consumables/bandana.jpg) | **Bandana** |
 | ![Skullcap — Age of Power](images/aop/crafting/consumables/skullcap.jpg) | **Skullcap** |
@@ -70,9 +73,9 @@
 | ![Fancy Pink Rugs — Age of Power](images/aop/crafting/consumables/fancy-pink-rugs.jpg) | **Fancy Pink Rugs** |
 | ![Fancy Pink/Blue Rugs — Age of Power](images/aop/crafting/consumables/fancy-pink-blue-rugs.jpg) | **Fancy Pink/Blue Rugs** |
 
-## Alchemy
+## Alchimie
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Greater Heal — Age of Power](images/aop/crafting/consumables/greater-heal.png) | **Greater Heal** |
 | ![Heal — Age of Power](images/aop/crafting/consumables/greater-heal.png) | **Heal** |
@@ -102,7 +105,7 @@
 
 ## Élixirs de résistance magique
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Lesser Cold Elixir — Age of Power](images/aop/crafting/consumables/lesser-cold-elixir.png) | **Lesser Cold Elixir** |
 | ![Medium Cold Elixir — Age of Power](images/aop/crafting/consumables/medium-cold-elixir.png) | **Medium Cold Elixir** |
@@ -117,9 +120,9 @@
 | ![Medium Energy Elixir — Age of Power](images/aop/crafting/consumables/medium-cold-elixir.png) | **Medium Energy Elixir** |
 | ![Huge Energy Elixir — Age of Power](images/aop/crafting/consumables/huge-cold-elixir.png) | **Huge Energy Elixir** |
 
-## Cooking
+## Cuisson
 
-| Image | Objet fabriqué |
+| Voir | Résultat |
 |---|---|
 | ![Sack of flour — Age of Power](images/aop/crafting/consumables/sack-of-flour.gif) | **Sack of flour** |
 | ![Dough — Age of Power](images/aop/crafting/consumables/dough.gif) | **Dough** |
@@ -153,4 +156,4 @@
 | ![Leg of Lamb — Age of Power](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — Age of Power](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

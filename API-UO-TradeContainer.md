@@ -1,27 +1,109 @@
+[Українська](API-UO-TradeContainer) · [Русский](RU-API-UO-TradeContainer) · [English](EN-API-UO-TradeContainer) · [Deutsch](DE-API-UO-TradeContainer) · [Français](FR-API-UO-TradeContainer) · [Italiano](IT-API-UO-TradeContainer) · [Español](ES-API-UO-TradeContainer) · [繁體中文](ZH-TW-API-UO-TradeContainer) · [日本語](JA-API-UO-TradeContainer) · [한국어](KO-API-UO-TradeContainer)
+
 # UO.TradeContainer
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 string UO.TradeContainer(object? arg0);
 ```
 
-Возвращает serial своего контейнера обмена как hex-строку.
+Повертає serial свого контейнера обміну як hex-рядок.
 
-## Параметры
+## Параметри
 
-- `windowIndex` — Целое число: текущий индекс окна от 0 до TradeCount()-1. Отрицательный или отсутствующий индекс даёт пустой результат. Это не serial.
+- `windowIndex` — Ціле число: поточний індекс вікна від 0 до TradeCount()-1. Негативний чи відсутній індекс дає порожній результат. Це не serial.
 
-## Возвращает
+## Повернене значення
 
-String: hex вида "0x40000011"; "0x00000000" при отсутствии окна. Это ID своего контейнера, не Boolean и не пустая строка.
+string: hex виду "0x40000011"; "0x00000000" за відсутності вікна. Це ID свого контейнера, не bool і не пустий рядок.
 
-## Поведение
+## Поведінка
 
-- GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade нумеруют окна с 1; TradeContainer/TradeOpponent/TradeName и все формы TradeCheck — с 0. Это явная совместимость данного клиента: внешние справочники разных движков используют разные начала отсчёта.
-- Чтение выполняется на игровом потоке по живым окнам текущего мира. Закрытые окна не считаются. Вызовы чтения не отправляют пакетов и не ждут ответа. Порядок UI может меняться при открытии, закрытии и переносе окна наверх; номер не является постоянным идентификатором.
-- ConfirmTrade и запись своего TradeCheck отправляют пакет только при изменении согласия. Чужое согласие задаёт сервер. CancelTrade отправляет отмену один раз. 1/TRUE — локальное состояние/обработка, а не гарантия завершения обмена. Имена и оба согласия не доказывают, что состав предметов не изменился.
+- GetTradeContainer/GetTradeOpponent/GetTradeOpponentName/ConfirmTrade/CancelTrade нумерують вікна з 1; TradeContainer/TradeOpponent/TradeName і всі форми TradeCheck — з 0. Це очевидна сумісність даного клієнта: зовнішні довідники різних двигунів застосовують різні початку відліку.
+- Читання виконується на ігровому потоці живими вікнами поточного світу. Закриті вікна не рахуються. Виклики читання не надсилають пакетів і не чекають на відповідь. Порядок UI може змінюватися під час відкриття, закриття та перенесення вікна нагору; номер не є незмінним ідентифікатором.
+- ConfirmTrade та запис свого TradeCheck відправляють пакет тільки при зміні згоди. Чужу згоду ставить сервер. CancelTrade відправляє скасування один раз. 1/true — локальний стан/обробка, а не гарантія завершення обміну. Імена та обидві згоди не доводять, що склад предметів не змінився.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Пряме читання чи дія – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Виклик зроблено один раз, результат збережено у value/result. 0 – перший індекс, 1 – перший номер (див. синтаксис цієї команди). HEX показує числовий serial; Convert.ToString — число чи рядок.
+
+```csharp
+var value = UO.TradeContainer(0);
+UO.Print(Convert.ToString(value));
+```
+
+### 2. Інший сценарій та параметри - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- total - знімок числа вікон; index – поточний індекс/номер. Приклад перебору нічого не підтверджує. У GetTradeContainer два виклики читають свій контейнер (1) та чужий (2) першого вікна (1).
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var total = UO.TradeCount();
+    for (int index = (int)(0); index <= total - 1; index += (int)(1))
+    {
+        var value = UO.TradeContainer(index);
+        UO.Print(Convert.ToString(index) + ": " + Convert.ToString(value));
+    }
+
+    return null;
+}
+```
+
+### 3. Повний помічник з усіма функціями клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Помічник наведений повністю і дійсно викликається з Main. Перевірки діапазону/ID знижують ризик помилки, але кілька викликів не атомарні: вікно може змінитися між ними. Для дії expectedPartner - збережений serial персонажа; це не є перевіркою ціни або вмісту обміну.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var value = ReadTradeValue(0);
+        UO.Print(Convert.ToString(value));
+        return null;
+    }
+
+    dynamic ReadTradeValue(dynamic index)
+    {
+        var total = UO.TradeCount();
+        if (Truth(index < 0) || Truth(index >= total + 0))
+        {
+            return "0x00000000";
+        }
+
+        return UO.TradeContainer(index);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

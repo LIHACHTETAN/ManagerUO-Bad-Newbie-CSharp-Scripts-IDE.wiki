@@ -1,16 +1,19 @@
-# Age of Power — 소모품 및 Tailoring 갤러리
+[Українська](Age-of-Power-Crafting-Consumables-Gallery) · [Русский](RU-Age-of-Power-Crafting-Consumables-Gallery) · [English](EN-Age-of-Power-Crafting-Consumables-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Consumables-Gallery) · [Français](FR-Age-of-Power-Crafting-Consumables-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Consumables-Gallery) · [Español](ES-Age-of-Power-Crafting-Consumables-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) · [日本語](JA-Age-of-Power-Crafting-Consumables-Gallery) · [한국어](KO-Age-of-Power-Crafting-Consumables-Gallery)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 소모품 및 재봉 갤러리
 
-[Tailoring 직물](#tailoring-직물) · [Alchemy 제작품](#alchemy-제작품) · [마법 저항 영약](#마법-저항-영약) · [Cooking 제작품](#cooking-제작품)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[재봉복](#재봉-천) · [연금술](#연금술) · [마법 저항의 비약](#마법-저항-비약) · [요리](#요리)
 
 
-> Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
+완성된 재봉술, 연금술, 요리 아이템 갤러리 Age of Power.
 
+[← 레시피 및 매개변수](KO-Age-of-Power-Crafting-Consumables) · [모든 제작 섹션](KO-Age-of-Power-Crafting) · [리소스](KO-Age-of-Power-Resources)
 
-## Tailoring 직물
+## 재봉 천
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Bandana — Age of Power](images/aop/crafting/consumables/bandana.jpg) | **Bandana** |
 | ![Skullcap — Age of Power](images/aop/crafting/consumables/skullcap.jpg) | **Skullcap** |
@@ -70,9 +73,9 @@
 | ![Fancy Pink Rugs — Age of Power](images/aop/crafting/consumables/fancy-pink-rugs.jpg) | **Fancy Pink Rugs** |
 | ![Fancy Pink/Blue Rugs — Age of Power](images/aop/crafting/consumables/fancy-pink-blue-rugs.jpg) | **Fancy Pink/Blue Rugs** |
 
-## Alchemy 제작품
+## 연금술
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Greater Heal — Age of Power](images/aop/crafting/consumables/greater-heal.png) | **Greater Heal** |
 | ![Heal — Age of Power](images/aop/crafting/consumables/greater-heal.png) | **Heal** |
@@ -100,9 +103,9 @@
 | ![Stone of Valor — Age of Power](images/aop/crafting/consumables/stone-of-valor.png) | **Stone of Valor** |
 | ![Sapphire Stone — Age of Power](images/aop/crafting/consumables/sapphire-stone.png) | **Sapphire Stone** |
 
-## 마법 저항 영약
+## 마법 저항 비약
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Lesser Cold Elixir — Age of Power](images/aop/crafting/consumables/lesser-cold-elixir.png) | **Lesser Cold Elixir** |
 | ![Medium Cold Elixir — Age of Power](images/aop/crafting/consumables/medium-cold-elixir.png) | **Medium Cold Elixir** |
@@ -117,9 +120,9 @@
 | ![Medium Energy Elixir — Age of Power](images/aop/crafting/consumables/medium-cold-elixir.png) | **Medium Energy Elixir** |
 | ![Huge Energy Elixir — Age of Power](images/aop/crafting/consumables/huge-cold-elixir.png) | **Huge Energy Elixir** |
 
-## Cooking 제작품
+## 요리
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Sack of flour — Age of Power](images/aop/crafting/consumables/sack-of-flour.gif) | **Sack of flour** |
 | ![Dough — Age of Power](images/aop/crafting/consumables/dough.gif) | **Dough** |
@@ -153,4 +156,4 @@
 | ![Leg of Lamb — Age of Power](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — Age of Power](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

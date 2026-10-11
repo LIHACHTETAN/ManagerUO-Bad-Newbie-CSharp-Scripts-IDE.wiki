@@ -1,16 +1,19 @@
-# Age of Power — galerie des armes
+[Українська](Age-of-Power-Crafting-Weapons-Gallery) · [Русский](RU-Age-of-Power-Crafting-Weapons-Gallery) · [English](EN-Age-of-Power-Crafting-Weapons-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Weapons-Gallery) · [Français](FR-Age-of-Power-Crafting-Weapons-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Weapons-Gallery) · [Español](ES-Age-of-Power-Crafting-Weapons-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) · [日本語](JA-Age-of-Power-Crafting-Weapons-Gallery) · [한국어](KO-Age-of-Power-Crafting-Weapons-Gallery)
 
-[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - galerie d'armes
 
-[Armes de Blacksmithing](#armes-de-blacksmithing) · [Ouvrages en Golden](#ouvrages-en-golden) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [Armes à instruction scroll](#armes-à-instruction-scroll)
+[Age of Power](FR-Age-of-Power) · [Sources](FR-Age-of-Power-Sources)
+
+[Blacksmith weapons](#armes-de-forgeron) · [Golden works](#œuvres-dor) · [Bowcraft](#bowcraft) · [Blood Crossbow](#arbalète-de-sang) · [Instruction-scroll weapons](#armes-à-défilement-dinstructions)
 
 
-> Galerie des objets fabriqués dans Age of Power. Les ingrédients ne sont pas présentés comme des objets finis.
+Galerie des armes Age of Power terminées.
 
+[← Recettes et paramètres](FR-Age-of-Power-Crafting-Weapons) · [Toutes les sections de fabrication](FR-Age-of-Power-Crafting) · [Ressources](FR-Age-of-Power-Resources)
 
-## Armes de Blacksmithing
+## Armes de forgeron
 
-| Image | Result |
+| Voir | Résultat |
 |---|---|
 | ![Dagger — Age of Power](images/aop/crafting/weapons/dagger.jpg) | **Dagger** |
 | ![Skining Knife — Age of Power](images/aop/crafting/weapons/skining-knife.jpg) | **Skining Knife** |
@@ -44,9 +47,9 @@
 | ![exhanced large battle axe — Age of Power](images/aop/crafting/weapons/exhanced-large-battle-axe.jpg) | **exhanced large battle axe** |
 | ![Katana of Spirit — Age of Power](images/aop/crafting/weapons/katana-of-spirit.jpg) | **Katana of Spirit** |
 
-## Ouvrages en Golden
+## Œuvres d'or
 
-| Image | Result |
+| Voir | Résultat |
 |---|---|
 | ![Golden Kryss — Age of Power](images/aop/crafting/weapons/golden-kryss.jpg) | **Golden Kryss** |
 | ![Golden Viking Sword — Age of Power](images/aop/crafting/weapons/golden-viking-sword.jpg) | **Golden Viking Sword** |
@@ -59,7 +62,7 @@
 
 ## Bowcraft
 
-| Image | Result |
+| Voir | Résultat |
 |---|---|
 | ![Newbybow — Age of Power](images/aop/crafting/weapons/newbybow.jpg) | **Newbybow** |
 | ![Hunterbow — Age of Power](images/aop/crafting/weapons/hunterbow.jpg) | **Hunterbow** |
@@ -81,19 +84,19 @@
 | ![Heavy Yew Crossbow — Age of Power](images/aop/crafting/weapons/heavy-yew-crossbow.jpg) | **Heavy Yew Crossbow** |
 | ![Improved Heavy Yew Crossbow — Age of Power](images/aop/crafting/weapons/improved-heavy-yew-crossbow.png) | **Improved Heavy Yew Crossbow** |
 
-## Blood Crossbow
+## Arbalète de sang
 
-| Image | Result |
+| Voir | Résultat |
 |---|---|
 | ![Blood Crossbow — Age of Power](images/aop/crafting/weapons/blood-crossbow.png) | **Blood Crossbow** |
 | ![Poison Blood Crossbow — Age of Power](images/aop/crafting/weapons/poison-blood-crossbow.png) | **Poison Blood Crossbow** |
 | ![Fire Blood Crossbow — Age of Power](images/aop/crafting/weapons/fire-blood-crossbow.png) | **Fire Blood Crossbow** |
 
-## Armes à instruction scroll
+## Armes à défilement d'instructions
 
-| Image | Result |
+| Voir | Résultat |
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

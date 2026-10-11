@@ -1,19 +1,21 @@
-# Age of Power — Tailoring, Alchemy y Cooking
+[Українська](Age-of-Power-Crafting-Consumables) · [Русский](RU-Age-of-Power-Crafting-Consumables) · [English](EN-Age-of-Power-Crafting-Consumables) · [Deutsch](DE-Age-of-Power-Crafting-Consumables) · [Français](FR-Age-of-Power-Crafting-Consumables) · [Italiano](IT-Age-of-Power-Crafting-Consumables) · [Español](ES-Age-of-Power-Crafting-Consumables) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables) · [日本語](JA-Age-of-Power-Crafting-Consumables) · [한국어](KO-Age-of-Power-Crafting-Consumables)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power: sastrería, alquimia y cocina
 
-[Tailoring — objetos de tela](#tailoring--objetos-de-tela) · [Alchemy — pociones y piedras](#alchemy--pociones-y-piedras) · [Infusión mágica de armaduras](#infusión-mágica-de-armaduras) · [Cooking](#cooking)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
+
+[Sastrería - artículos de tela](#sastrería---productos-textiles) · [Alquimia - pociones y piedras](#alquimia---pociones-y-piedras) · [Impregnación de armadura mágica](#impregnación-de-armadura-mágica) · [Cocina](#cocinando)
 
 
-[galería de resultados de fabricación →](ES-Age-of-Power-Crafting-Consumables-Gallery)
+[galería de resultados de elaboración →](ES-Age-of-Power-Crafting-Consumables-Gallery)
 
-## Tailoring — objetos de tela
+## Sastrería - productos textiles
 
-Formato de fila compacta: `item — Tailoring%; cut cloth`.
+Formato en cadenas compactas: `изделие — Tailoring%; cut cloth`.
 
-### Prendas para la cabeza
+### Sombreros
 
-| Objeto | Tailoring | Tela cortada |
+| Producto | Sastrería | Cortar tela |
 | --- | ---: | ---: |
 | Bandana | 1% | 2 |
 | Skullcap | 1% | 3 |
@@ -26,17 +28,17 @@ Formato de fila compacta: `item — Tailoring%; cut cloth`.
 
 ### Ropa y ropa de cama
 
-| Grupo | Objetos — Tailoring%; tela cortada |
+| Grupo | Productos - Sastrería%; cortar tela |
 | --- | --- |
-| Cuerpo | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
-| Especial | Quality Hood — `?%; ? cut cloth`; valores no especificados |
-| Ropa de cama | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
-| Pantalones | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
-| Ropa | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
+| Body | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
+| Especial | Capucha de calidad - `?%; ? cut cloth`; no se especifican valores |
+| Bedding | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
+| Pants | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
+| Clothes | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
 
 ### Decoraciones
 
-| Objeto | Variantes | Tailoring | Tela cortada |
+| Producto | Opciones | Sastrería | Cortar tela |
 | --- | ---: | --- | ---: |
 | Small Banner | 1 | 60% | 20 |
 | Banner | 3 | 65 / 70 / 75% | 30 |
@@ -45,56 +47,56 @@ Formato de fila compacta: `item — Tailoring%; cut cloth`.
 | Tapestry | 4 | 91% | 70 |
 | Rug | 8 | 80% | 30 |
 
-No hay más recetas independientes de Tailoring.
+La página de índice de Tailoring no indica recetas adicionales independientes.
 
-## Alchemy — pociones y piedras
+## Alquimia - pociones y piedras
 
-La fabricación estándar requiere un mortar/pestle, un reactivo y un recipiente.
+Para la elaboración normal necesitas un mortero, un reactivo y un recipiente.
 
-| Objeto | Alchemy | Reactivos | Función |
+| Producto | Alquimia | Reactivos | Destino |
 | --- | ---: | --- | --- |
 | Greater Heal / Heal / Lesser Heal | 85 / 45 / 30% | 7 / 3 / 1 Ginseng | HP |
 | Total Refresh / Refresh | 50 / 25% | 5 / 1 Black Pearl | Stamina |
-| Deadly / Greater / Poison / Lesser Poison | 95 / 70 / 35 / 25% | 8 / 4 / 2 / 1 Nightshade | Veneno |
-| Greater / Cure / Lesser Cure | 85 / 40 / 25% | 6 / 3 / 1 Garlic | Cura |
-| Greater Agility / Agility | 45 / 30% | 3 / 1 Blood Moss | Dexteridad |
-| Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | Fuerza |
-| Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | Explosión |
-| Nightsight | 1% | 1 Spider Silk | Visión nocturna |
-| Shrink | 90% | Batwing + Wyrm heart; cantidades no especificadas | Encoger mascota |
-| Lesser Shrink | 85% | Batwing; cantidad no especificada | Encoger mascota |
-| Stone of Justice | 90% | 100 Emeralds | componente de Elven robe |
-| Stone of Valor | 90% | 100 Rubies | componente de Nightmare robe |
-| Sapphire Stone | 90% | 100 Star Sapphires | componente de Katana of Spirit |
+| Deadly / Greater / Poison / Lesser Poison | 95 / 70 / 35 / 25% | 8 / 4 / 2 / 1 Nightshade | Poison |
+| Greater / Cure / Lesser Cure | 85 / 40 / 25% | 6 / 3 / 1 Garlic | Cure |
+| Greater Agility / Agility | 45 / 30% | 3 / 1 Blood Moss | Dexterity |
+| Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | Strength |
+| Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | Explosion |
+| Nightsight | 1% | 1 Spider Silk | Night sight |
+| Reducir | 90% | Ala de murciélago + corazón de Wyrm; cantidades no especificadas | Recogedor de mascotas |
+| Menor contracción | 85% | Ala de murciélago; cantidad no especificada | Recogedor de mascotas |
+| Stone of Justice | 90% | 100 Emeralds | Elven robe component |
+| Stone of Valor | 90% | 100 Rubies | Nightmare robe component |
+| Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit component |
 
-El Alchemy book se encuentra en Moonglow, en las coordenadas `4685, 1408`.
+El libro de Alquimia se encuentra en Moonglow, coordenadas `4685, 1408`.
 
-## Infusión mágica de armaduras
+## Impregnación de armadura mágica.
 
-Todas las variantes requieren `Heating Stand + Empty Vessel`.
+Todas las opciones requieren `Heating Stand + Empty Vessel`.
 
-| Tipo / nivel | Alchemy | Lingotes | Bonificación |
+| Tipo/Nivel | Alquimia | Lingotes | Bonificación |
 | --- | ---: | --- | ---: |
-| Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | frío +2 |
-| Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | frío +3 |
-| Cold Huge | 98% | 36 Dull Coper + 8 Agapite + 12 Bronze + 3 Gold + 4 Mithril | frío +4 |
-| Poison Lesser | 95% | 18 Old Copper + 6 Copper + 1 Gold + 2 Valorite + 4 Rose | veneno +2 |
-| Poison Medium | 96% | 27 Old Copper + 8 Copper + 2 Gold + 3 Valorite + 6 Rose | veneno +3 |
-| Poison Huge | 98% | 36 Old Copper + 12 Copper + 3 Gold + 3 Valorite + 8 Rose | veneno +4 |
-| Fire Lesser | 95% | 18 Rusty + 6 Merkit + 2 Gold + 2 Verite | fuego +2 |
-| Fire Medium | 96% | 27 Rusty + 8 Merkit + 4 Gold + 3 Verite | fuego +3 |
-| Fire Huge | 98% | 36 Rusty + 12 Merkit + 6 Gold + 4 Verite | fuego +4 |
-| Energy Lesser | 95% | 18 Shadow + 6 Silver + 4 Blood Rock + 2 Black Rock + 1 Gold | energía +2 |
-| Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | energía +3 |
-| Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | energía +4 |
+| Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | cold +2 |
+| Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | cold +3 |
+| Cold Huge | 98% | 36 Dull Coper + 8 Agapite + 12 Bronze + 3 Gold + 4 Mithril | cold +4 |
+| Poison Lesser | 95% | 18 Old Copper + 6 Copper + 1 Gold + 2 Valorite + 4 Rose | poison +2 |
+| Poison Medium | 96% | 27 Old Copper + 8 Copper + 2 Gold + 3 Valorite + 6 Rose | poison +3 |
+| Poison Huge | 98% | 36 Old Copper + 12 Copper + 3 Gold + 3 Valorite + 8 Rose | poison +4 |
+| Fire Lesser | 95% | 18 Rusty + 6 Merkit + 2 Gold + 2 Verite | fire +2 |
+| Fire Medium | 96% | 27 Rusty + 8 Merkit + 4 Gold + 3 Verite | fire +3 |
+| Fire Huge | 98% | 36 Rusty + 12 Merkit + 6 Gold + 4 Verite | fire +4 |
+| Energy Lesser | 95% | 18 Shadow + 6 Silver + 4 Blood Rock + 2 Black Rock + 1 Gold | energy +2 |
+| Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | energy +3 |
+| Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | energy +4 |
 
-## Cooking
+## Cocinando
 
-No se especifican las cantidades numéricas ni la habilidad necesaria.
+Las cantidades numéricas y las habilidades requeridas no se indican en los datos especificados.
 
-### Preparaciones
+### espacios en blanco
 
-| Primer componente | Acción / segundo componente | Resultado |
+| Primer componente | Acción/segundo componente | Resultado |
 | --- | --- | --- |
 | Wheat | Mill | Sack of flour |
 | Water | Flour | Dough |
@@ -102,7 +104,7 @@ No se especifican las cantidades numéricas ni la habilidad necesaria.
 | Flour | Sweet dough | Cake mix |
 | Sweet dough | Honey | Cookie mix |
 
-### Platos sin cocinar
+### platos crudos
 
 | Base | Segundo componente | Resultado |
 | --- | --- | --- |
@@ -115,15 +117,16 @@ No se especifican las cantidades numéricas ni la habilidad necesaria.
 | Dough | Apple | Unbaked apple pie |
 | Dough | Pumpkin | Unbaked pumpkin pie |
 
-El calor convierte Dough, Cookie mix, Cake mix, Sweet dough y los platos sin cocinar indicados en sus correspondientes objetos horneados. También cocina Raw Bird, Chicken leg, Fish steak, Eggs, Raw lamb y Raw ribs.
+El calor convierte la masa, la mezcla para galletas, la mezcla para pasteles, la masa dulce y los platos crudos enumerados en los productos horneados correspondientes. Heat también prepara Ave cruda, Muslo de pollo, Filete de pescado, Huevos, Cordero crudo y Costillas crudas.
 
-También se pueden elaborar French/loaf bread a partir de dough; quiche; tartas de apple, peach, Fruit Basket, ribs y pumpkin; pizzas de sausages, cheese y ribs; cake/muffins a partir de Sweet; Bowl corn; Bowl peaches; Bowl lettuce; Bird relleno de apple, coconut, banana, wine, lemon o grape; y bebidas.
+Además, se enumeran el pan francés/pan de masa; Quiche; empanadas de manzana, durazno, Fruit Basket, costillas y calabaza; pizzas con salchichas, queso y costillas; pastel/muffins de Sweet; Maíz en tazón; Cuenco de duraznos; Lechuga de tazón; Pájaro relleno con manzana, coco, plátano, vino, limón o uva; bebidas.
 
-### Datos de Cooking no especificados
+### Incertidumbres Cocinando
 
-- Para Cookie mix aparecen `Sweet dough + Honey → Cookie mix` y `Sweet dough + Bowl flour`, sin indicar cuál se aplica.
-- Ale/Pitcher ale aparecen ocultos como `…`, y Absent se presenta como un secreto.
+- La tabla de estructura dice `Sweet dough + Honey → Cookie mix` y el texto dice `Sweet dough + Bowl flour`; las formulaciones se contradicen entre sí.
+- Ale/Pitcher ale está oculta como `…`, Ausente se denomina secreta.
+- Sin las cantidades/habilidades especificadas, Wiki no sustituye valores.
 
-Véase también: [fabricación](ES-Age-of-Power-Crafting), [cuero y armaduras](ES-Age-of-Power-Crafting-Armor), [Tinkering](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
+Ver también: [elaboración](ES-Age-of-Power-Crafting), [cuero y armadura](ES-Age-of-Power-Crafting-Armor), [Retoques](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

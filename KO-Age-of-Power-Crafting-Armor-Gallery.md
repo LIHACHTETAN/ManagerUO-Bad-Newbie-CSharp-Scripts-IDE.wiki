@@ -1,16 +1,19 @@
-# Age of Power — 방어구 갤러리
+[Українська](Age-of-Power-Crafting-Armor-Gallery) · [Русский](RU-Age-of-Power-Crafting-Armor-Gallery) · [English](EN-Age-of-Power-Crafting-Armor-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Armor-Gallery) · [Français](FR-Age-of-Power-Crafting-Armor-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Armor-Gallery) · [Español](ES-Age-of-Power-Crafting-Armor-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) · [日本語](JA-Age-of-Power-Crafting-Armor-Gallery) · [한국어](KO-Age-of-Power-Crafting-Armor-Gallery)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 갑옷 갤러리
 
-[Iron 방어구](#iron-방어구) · [Ring Mail 방어구](#ring-mail-방어구) · [Chain Mail 방어구](#chain-mail-방어구) · [Plate Mail 방어구](#plate-mail-방어구) · [일반 leather](#일반-leather) · [유색 leather](#유색-leather) · [특수 제작 세트](#특수-제작-세트)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[Iron armor](#철갑옷) · [Ring Mail](#링메일) · [Chain Mail](#체인메일) · [Plate Mail](#플레이트-메일) · [Plain leather](#일반-가죽) · [Colored leather](#컬러-가죽) · [Special crafted sets](#특별-제작-세트)
 
 
-> Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
+완성된 Age of Power 방어구 갤러리입니다.
 
+[← 레시피 및 매개변수](KO-Age-of-Power-Crafting-Armor) · [모든 제작 섹션](KO-Age-of-Power-Crafting) · [리소스](KO-Age-of-Power-Resources)
 
-## Iron 방어구
+## 철갑옷
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Ringmail Tunic — Age of Power](images/aop/crafting/armor/ringmail-tunic.jpg) | **Ringmail Tunic** |
 | ![Ringmail Leggings — Age of Power](images/aop/crafting/armor/ringmail-leggings.jpg) | **Ringmail Leggings** |
@@ -32,9 +35,9 @@
 | ![Nose Helm — Age of Power](images/aop/crafting/armor/nose-helm.jpg) | **Nose Helm** |
 | ![Bascinet — Age of Power](images/aop/crafting/armor/bascinet.jpg) | **Bascinet** |
 
-## Ring Mail 방어구
+## 링메일
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Rusty Ringmail Gloves — Age of Power](images/aop/crafting/armor/rusty-ringmail-gloves.jpg) | **Rusty Ringmail Gloves** |
 | ![Rusty Ringmail Sleeves — Age of Power](images/aop/crafting/armor/rusty-ringmail-sleeves.jpg) | **Rusty Ringmail Sleeves** |
@@ -101,9 +104,9 @@
 | ![Black Rock Ringmail Leggings — Age of Power](images/aop/crafting/armor/black-rock-ringmail-leggings.jpg) | **Black Rock Ringmail Leggings** |
 | ![Black Rock Ringmail Tunic — Age of Power](images/aop/crafting/armor/black-rock-ringmail-tunic.jpg) | **Black Rock Ringmail Tunic** |
 
-## Chain Mail 방어구
+## 체인메일
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Rusty Chain Coife — Age of Power](images/aop/crafting/armor/rusty-chain-coife.jpg) | **Rusty Chain Coife** |
 | ![Rusty Chain Leggings — Age of Power](images/aop/crafting/armor/rusty-chain-leggings.jpg) | **Rusty Chain Leggings** |
@@ -154,9 +157,9 @@
 | ![Black Rock Chain Leggings — Age of Power](images/aop/crafting/armor/black-rock-chain-leggings.jpg) | **Black Rock Chain Leggings** |
 | ![Black Rock Chain Tunic — Age of Power](images/aop/crafting/armor/black-rock-chain-tunic.jpg) | **Black Rock Chain Tunic** |
 
-## Plate Mail 방어구
+## 플레이트 메일
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Rusty plate Helm — Age of Power](images/aop/crafting/armor/rusty-plate-helm.jpg) | **Rusty plate Helm** |
 | ![Rusty plate Gloves — Age of Power](images/aop/crafting/armor/rusty-plate-gloves.jpg) | **Rusty plate Gloves** |
@@ -287,9 +290,9 @@
 | ![Black Rock Female Plate — Age of Power](images/aop/crafting/armor/black-rock-female-plate.jpg) | **Black Rock Female Plate** |
 | ![Black Rock Heater Shield — Age of Power](images/aop/crafting/armor/black-rock-heater-shield.jpg) | **Black Rock Heater Shield** |
 
-## 일반 leather
+## 일반 가죽
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Leather Cap — Age of Power](images/aop/crafting/armor/leather-cap.jpg) | **Leather Cap** |
 | ![Leather Gloves — Age of Power](images/aop/crafting/armor/leather-gloves.jpg) | **Leather Gloves** |
@@ -320,9 +323,9 @@
 | ![Pouch — Age of Power](images/aop/crafting/armor/pouch.jpg) | **Pouch** |
 | ![Backpack — Age of Power](images/aop/crafting/armor/backpack.jpg) | **Backpack** |
 
-## 유색 leather
+## 컬러 가죽
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Ophidian Leather Cap — Age of Power](images/aop/crafting/armor/ophidian-leather-cap.jpg) | **Ophidian Leather Cap** |
 | ![Ophidian Leather Gloves — Age of Power](images/aop/crafting/armor/ophidian-leather-gloves.jpg) | **Ophidian Leather Gloves** |
@@ -353,11 +356,11 @@
 | ![Draconian Leather Tunic — Age of Power](images/aop/crafting/armor/draconian-leather-tunic.jpg) | **Draconian Leather Tunic** |
 | ![Draconian Female Leather Armor — Age of Power](images/aop/crafting/armor/draconian-female-leather-armor.jpg) | **Draconian Female Leather Armor** |
 
-## 특수 제작 세트
+## 특별 제작 세트
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

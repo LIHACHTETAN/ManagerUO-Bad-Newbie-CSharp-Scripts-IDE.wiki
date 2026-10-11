@@ -1,28 +1,97 @@
+[Українська](API-UO-LastStepQUsedDoor) · [Русский](RU-API-UO-LastStepQUsedDoor) · [English](EN-API-UO-LastStepQUsedDoor) · [Deutsch](DE-API-UO-LastStepQUsedDoor) · [Français](FR-API-UO-LastStepQUsedDoor) · [Italiano](IT-API-UO-LastStepQUsedDoor) · [Español](ES-API-UO-LastStepQUsedDoor) · [繁體中文](ZH-TW-API-UO-LastStepQUsedDoor) · [日本語](JA-API-UO-LastStepQUsedDoor) · [한국어](KO-API-UO-LastStepQUsedDoor)
+
 # UO.LastStepQUsedDoor
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.LastStepQUsedDoor();
 dynamic UO.LastStepQUsedDoor(object? arg0);
 ```
 
-Читает либо вручную изменяет отметку попытки открытия двери последней командой StepQ.
+Читає або вручну змінює позначку спроби відкриття дверей останньою командою StepQ.
 
-## Параметры
+## Параметри
 
-- `value` — Необязательное целое. С аргументом сохраняется ровно это число; без аргумента выполняется чтение.
+- `value` — Необов'язкове ціле. З аргументом зберігається це число; без аргументу виконується читання.
 
-## Возвращает
+## Повернене значення
 
-Integer — сохранённая отметка. Обычный StepQ сбрасывает её в 0 и при включённом moveOpenDoor записывает результат TryOpenDoorForStep: 1 при обнаруженной попытке, 0 иначе. Ручная форма допускает и другие числа. Это не serial двери и не подтверждение её открытия.
+int - збережена позначка. Звичайний StepQ скидає її в 0 і при включеному moveOpenDoor записує результат TryOpenDoorForStep: при 1 при виявленій спробі, 0 інакше. Ручна форма припускає й інші числа. Це не serial двері та не підтвердження її відкриття.
 
-## Поведение
+## Поведінка
 
-- Проверка не читает состояние двери с сервера. Резервный вызов OpenDoor не меняет нулевую отметку.
-- При раннем отказе StepQ из-за соединения/выносливости сброс ещё не выполняется, поэтому может остаться предыдущее значение.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Перевірка не читає стан дверей із сервера. Резервний виклик OpenDoor не змінює нульову позначку.
+- У разі ранньої відмови StepQ через з'єднання/витривалість скидання ще не виконується, тому може залишитися попереднє значення.
+- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прочитати позначку — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Без аргументів читається збережене число.
+- Не використовуйте його як ID для UseObject.
+
+```csharp
+UO.Print(Convert.ToString(UO.LastStepQUsedDoor()));
+```
+
+### 2. Скинути перед спробою кроку – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- value=0 очищає колишню позначку. direction = 2 - E; run = false.
+- Результат StepQ та позначка дверей мають різні значення.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.LastStepQUsedDoor(0);
+    var status = UO.StepQ(2, false);
+    UO.Print(Convert.ToString(UO.LastStepQUsedDoor()));
+    return null;
+}
+```
+
+### 3. Зберегти та відновити позначку – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- previous - збережене значення.
+- Ручне відновлення не виконує жодних дій із дверима.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.LastStepQUsedDoor();
+        UO.LastStepQUsedDoor(0);
+        UO.Print(Convert.ToString(UO.LastStepQUsedDoor()));
+        UO.LastStepQUsedDoor(previous);
+        return null;
+    }
+}
+```

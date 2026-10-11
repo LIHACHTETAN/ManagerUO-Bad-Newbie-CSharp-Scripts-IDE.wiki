@@ -1,0 +1,26 @@
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+
+# ClassicUO — Bad Newbie & C# Scripts IDE
+
+
+## Начало работы
+
+- [Установка и состав](RU-Installation)
+- [Первый C#-скрипт](RU-CSharp-Quick-Start)
+- [Редактор и подсказки](RU-CSharp-IDE)
+- [Язык C# и стандартная библиотека](RU-CSharp-Language-Manual)
+- [AutoLoad и менеджер](RU-AutoLoad-and-Macros)
+- [Игровой API по алфавиту](RU-Runtime-API-Alphabetical-Index)
+- [Примеры](RU-Examples-and-Recipes)
+
+## Клиент и мир игры
+
+- [Bad Newbie](RU-Bad-Newbie-Features)
+- [Профили и настройки](RU-Settings-and-Profiles)
+- [Age of Power](RU-Age-of-Power)
+- [Каталоги и справочники](RU-Reference-Catalogs)
+- [Многоязычные игровые руководства](RU-Languages)
+
+## Полный справочник конструкций
+
+[Полный справочник конструкций C#](RU-CSharp-Complete-Reference) — ключевые слова, операторы и директивы с отдельными полными примерами.

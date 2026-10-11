@@ -1,28 +1,106 @@
+[Українська](API-UO-WaitForTarget) · [Русский](RU-API-UO-WaitForTarget) · [English](EN-API-UO-WaitForTarget) · [Deutsch](DE-API-UO-WaitForTarget) · [Français](FR-API-UO-WaitForTarget) · [Italiano](IT-API-UO-WaitForTarget) · [Español](ES-API-UO-WaitForTarget) · [繁體中文](ZH-TW-API-UO-WaitForTarget) · [日本語](JA-API-UO-WaitForTarget) · [한국어](KO-API-UO-WaitForTarget)
+
 # UO.WaitForTarget
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.WaitForTarget(object? arg0);
 ```
 
-Ждёт появления активного курсора цели в пределах тайм-аута.
+Чекає на появу активного курсора мети в межах тайм-ауту.
 
-## Параметры
+## Параметри
 
-- `MaxWaitTimeMS` — Максимальное ожидание в миллисекундах. Ноль и отрицательные значения дают одну немедленную проверку; это не бесконечное ожидание.
+- `MaxWaitTimeMS` — Максимальне очікування в мілісекундах. Нуль та негативні значення дають одну негайну перевірку; це не нескінченне очікування.
 
-## Возвращает
+## Повернене значення
 
-Integer 1 — курсор был активен при проверке; 0 — тайм-аут без курсора. Локальный callback-прицел также удовлетворяет этой проверке. Это не подтверждение применения подготовленного WaitTarget: автоматический ответ может уже израсходовать курсор до проверки.
+int 1 - курсор був активний під час перевірки; 0 - тайм-аут без курсору. Локальний callback-приціл також задовольняє цю перевірку. Це не підтвердження застосування підготовленого WaitTarget: автоматична відповідь може вже витратити курсор до перевірки.
 
-Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся состояние.
+Результат команди — числовий прапор: 1 означає виконану умову, 0 — невиконану. Після var result = команда (...) перевіряйте if (result != 0) або if (result == 0). Збережіть результат одного виклику: повторний виклик може виконати дію знову або прочитати стан, що вже змінився.
 
-## Поведение
+## Поведінка
 
-- Проверка выполняется с паузами до 25 мс в потоке скрипта и может быть прервана его остановкой.
-- Сам метод не создаёт прицел и не выбирает цель.
+- Перевірка виконується з паузами до 25 мс у потоці скрипту і може бути перервана його зупинкою.
+- Сам метод не створює приціл і не вибирає ціль.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Чекати на приціл навички — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- MaxWaitTimeMS=3000, потім вибирається self.
+- WaitTargetSelf заздалегідь не ставиться: цей приклад відповідає явно.
+
+```csharp
+UO.UseSkill("Anatomy");
+if (Truth(UO.WaitForTarget(3000)))
+{
+    UO.TargetToObject("self");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Одна перевірка – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- MaxWaitTimeMS=0.
+- ready - 1 або 0; ніякої тривалої паузи немає.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ready = UO.WaitForTarget(0);
+    UO.Print(Convert.ToString(ready));
+    return null;
+}
+```
+
+### 3. Обробити тайм-аут – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- 500 - половина секунди.
+- Відсутність прицілу може означати відмову дії або її автоматичну обробку: звіряйте ігровий журнал.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.WaitForTarget(500) == 0))
+        {
+            UO.CancelWaitTarget();
+            UO.Print("Cursor did not arrive");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

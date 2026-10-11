@@ -1,10 +1,12 @@
-# Age of Power — источники
+[Українська](Age-of-Power-Sources) · [Русский](RU-Age-of-Power-Sources) · [English](EN-Age-of-Power-Sources) · [Deutsch](DE-Age-of-Power-Sources) · [Français](FR-Age-of-Power-Sources) · [Italiano](IT-Age-of-Power-Sources) · [Español](ES-Age-of-Power-Sources) · [繁體中文](ZH-TW-Age-of-Power-Sources) · [日本語](JA-Age-of-Power-Sources) · [한국어](KO-Age-of-Power-Sources)
 
-[Обзор сервера](Age-of-Power) · [Практические маршруты](Age-of-Power-Guides)
+# Age of Power - джерела
 
-Сведения в серверном разделе опираются на сохранённые страницы Age of Power. Ниже — исходные адреса этих материалов. Сохранённый текст описывает состояние на момент его публикации, а не подтверждает текущую доступность каждого события или неизменность цены. Внешний сайт во время этой реорганизации не удалось проверить; числовые данные не обновлялись без подтверждения.
+[Огляд сервера](Age-of-Power) · [Практичні маршрути](Age-of-Power-Guides)
 
-| Материал | Источник |
+Інформація в серверному розділі спирається на збережені сторінки Age of Power. Нижче вихідні адреси цих матеріалів. Збережений текст визначає стан на момент публікації, а не підтверджує поточну доступність кожної події або незмінність ціни. Зовнішній сайт під час цієї реорганізації не вдалося перевірити; числові дані не оновлювалися без підтвердження.
+
+| матеріал | Джерело |
 | --- | --- |
 | Alchemy | [Alchemy](https://aop-online.net/alchemy/) |
 | Animal Taming | [Animal Taming](https://aop-online.net/animal-taming/) |
@@ -20,24 +22,24 @@
 | Signs | [Signs](https://aop-online.net/signs/) |
 | Tinkering | [Tinkering](https://aop-online.net/tinkering/) |
 | Tools | [Tools](https://aop-online.net/tools/) |
-| Артефактное оружие | [Артефактное оружие](https://aop-online.net/art_img/) |
-| Доспехи из простого металла | [Доспехи из простого металла](https://aop-online.net/iron-armor/) |
-| Задания Гильдии Охотников | [Задания Гильдии Охотников](https://aop-online.net/zadaniya-gildii-ohotnikov/) |
-| Изготовление щитов | [Изготовление щитов](https://aop-online.net/shields/) |
-| Изделия из простой кожи | [Изделия из простой кожи](https://aop-online.net/tailoring-cut-up-lealters/) |
-| Изделия из ткани | [Изделия из ткани](https://aop-online.net/tailoring-cut-cloth/) |
-| Изделия из цветной кожи | [Изделия из цветной кожи](https://aop-online.net/tailoring-col-leathers/) |
-| Комплекты доспехов | [Комплекты доспехов](https://aop-online.net/unikalnye-dospekhi/) |
-| Консольные команды игроков | [Консольные команды игроков](https://aop-online.net/konsolnye-komandy-igrokov/) |
-| Оружие | [Оружие](https://aop-online.net/weapons/) |
-| Пропитка магических доспехов для повышение показателей защиты от магии стихий. | [Пропитка магических доспехов для повышение показателей защиты от магии стихий.](https://aop-online.net/magic_resist_armor/) |
-| Работа с золотыми инготами %) | [Работа с золотыми инготами %)](https://aop-online.net/golden-works/) |
-| Реагенты | [Реагенты](https://aop-online.net/reagenty/) |
-| Рецепты повара | [Рецепты повара](https://aop-online.net/retsepty-povara/) |
-| Таблица домов | [Таблица домов](https://aop-online.net/tablitsa-domov/) |
-| Уникальная амуниция | [Уникальная амуниция](https://aop-online.net/aopuniques/) |
-| Фурнитура | [Фурнитура](https://aop-online.net/addons/) |
+| Артефактна зброя | [Артефактна зброя](https://aop-online.net/art_img/) |
+| Обладнання з простого металу | [Зброя з простого металу](https://aop-online.net/iron-armor/) |
+| Завдання Гільдії Мисливців | [Завдання Гільдії Мисливців](https://aop-online.net/zadaniya-gildii-ohotnikov/) |
+| Виготовлення щитів | [Виготовлення щитів](https://aop-online.net/shields/) |
+| Вироби із простої шкіри | [Вироби із простої шкіри](https://aop-online.net/tailoring-cut-up-lealters/) |
+| Вироби із тканини | [Вироби із тканини](https://aop-online.net/tailoring-cut-cloth/) |
+| Вироби із кольорової шкіри | [Вироби із кольорової шкіри](https://aop-online.net/tailoring-col-leathers/) |
+| Комплекти обладунків | [Комплекти обладунків](https://aop-online.net/unikalnye-dospekhi/) |
+| Консольні команди гравців | [Консольні команди гравців](https://aop-online.net/konsolnye-komandy-igrokov/) |
+| Зброя | [Зброя](https://aop-online.net/weapons/) |
+| Просочення магічних обладунків для підвищення показників захисту від магії стихій. | [Просочення магічних обладунків для підвищення показників захисту від магії стихій.](https://aop-online.net/magic_resist_armor/) |
+| Робота із золотими інготами %) | [Робота із золотими інготами %)](https://aop-online.net/golden-works/) |
+| Реагенти | [Реагенти](https://aop-online.net/reagenty/) |
+| Рецепти кухарів | [Рецепти кухаря](https://aop-online.net/retsepty-povara/) |
+| Таблиця будинків | [Таблиця будинків](https://aop-online.net/tablitsa-domov/) |
+| Унікальна амуніція | [Унікальна амуніція](https://aop-online.net/aopuniques/) |
+| Фурнітура | [Фурнітура](https://aop-online.net/addons/) |
 
-[Архив заданий](Age-of-Power-Quest-Archive) хранится отдельно от [постоянных заданий](Age-of-Power-Quests).
+[Архів завдань](Age-of-Power-Quest-Archive) зберігається окремо від [постійних завдань](Age-of-Power-Quests).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

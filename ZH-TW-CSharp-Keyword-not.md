@@ -1,0 +1,62 @@
+[Українська](CSharp-Keyword-not) · [Русский](RU-CSharp-Keyword-not) · [English](EN-CSharp-Keyword-not) · [Deutsch](DE-CSharp-Keyword-not) · [Français](FR-CSharp-Keyword-not) · [Italiano](IT-CSharp-Keyword-not) · [Español](ES-CSharp-Keyword-not) · [繁體中文](ZH-TW-CSharp-Keyword-not) · [日本語](JA-CSharp-Keyword-not) · [한국어](KO-CSharp-Keyword-not)
+
+# C#: `not`
+
+[使用手冊C#](ZH-TW-CSharp-Complete-Reference) · [實用指南](ZH-TW-CSharp-Language-Manual)
+
+拒絕影像匹配。具有比 and 和 or 更高的優先權。
+
+## 句法
+
+```csharp
+value is not pattern
+```
+
+## 例1：基本形式
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        int value = 15;
+        Console.WriteLine(value is > 10 and < 20);
+        Console.WriteLine(value is 12 or 15);
+        Console.WriteLine(value is not 0);
+    }
+}
+```
+
+## 例2：另一種實用形式
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        string? text = "ore";
+        Console.WriteLine(text is not null and { Length: > 1 });
+        Console.WriteLine(text is "ore" or "wood");
+    }
+}
+```
+
+官方來源：[Microsoft學習](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/patterns#logical-patterns)。

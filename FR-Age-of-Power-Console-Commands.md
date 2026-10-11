@@ -1,97 +1,102 @@
-# Age of Power — commandes console des joueurs
+[Українська](Age-of-Power-Console-Commands) · [Русский](RU-Age-of-Power-Console-Commands) · [English](EN-Age-of-Power-Console-Commands) · [Deutsch](DE-Age-of-Power-Console-Commands) · [Français](FR-Age-of-Power-Console-Commands) · [Italiano](IT-Age-of-Power-Console-Commands) · [Español](ES-Age-of-Power-Console-Commands) · [繁體中文](ZH-TW-Age-of-Power-Console-Commands) · [日本語](JA-Age-of-Power-Console-Commands) · [한국어](KO-Age-of-Power-Console-Commands)
 
-[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - équipes de joueurs sur console
 
-[Fonctionnement de ces commandes](#fonctionnement-de-ces-commandes) · [Commandes principales](#commandes-principales) · [Vendeurs](#vendeurs) · [Commandes générales](#commandes-générales) · [Communication](#communication) · [Artisanat](#artisanat) · [Personnage et compétences](#personnage-et-compétences) · [Prison et caractéristiques](#prison-et-caractéristiques) · [Contrôle des animaux](#contrôle-des-animaux) · [Contrôle de la maison](#contrôle-de-la-maison) · [Contrôle du navire](#contrôle-du-navire) · [Compte bancaire](#compte-bancaire) · [Guilde](#guilde) · [Autres commandes du personnage](#autres-commandes-du-personnage)
+[Age of Power](FR-Age-of-Power) · [Sources](FR-Age-of-Power-Sources)
+
+[Quelles sont ces commandes](#quelles-sont-ces-commandes-) · [Commandes de base](#commandes-de-base) · [Commerçants](#marchands) · [Commandes générales](#commandes-générales) · [Communication](#communication) · [Artisanat](#artisanat) · [Caractère et compétences](#caractère-et-compétences) · [Prison et statistiques](#prison-et-statistiques) · [Gestion des animaux](#gestion-des-animaux) · [Gestion de la maison](#gestion-de-la-maison) · [Gestion des navires](#contrôle-des-navires) · [Compte bancaire](#compte-bancaire) · [Guilde](#guilde) · [Autres commandes personnage](#autres-commandes-de-caractères)
 
 
-## Fonctionnement de ces commandes
+> La liste est normalisée pour la copie et ne décrit pas l'implémentation interne du serveur.
 
+## Quelles sont ces commandes ?
 
-Utilisez l’apostrophe ASCII ordinaire `'` comme préfixe afin de pouvoir copier les commandes sans erreur.
+Les commandes Age of Power sont des phrases que le personnage prononce dans le jeu. ClassicUO les envoie au serveur sous forme de paquet vocal normal, et le serveur décide si la ligne est une commande ou un discours normal. Ils ne sont pas inclus dans le Runtime API C# Scripts IDE et ne doivent pas être ajoutés au [Runtime API Manual](FR-Runtime-API-Manual).
+
+Dans la liste originale, le caractère typographique `‘` est utilisé comme préfixe. Pour la copie, l'apostrophe ASCII habituelle `'` est utilisée ici.
 
 ### Saisie manuelle
 
-Ouvrez la ligne de saisie du jeu, entrez la commande complète et appuyez sur `Enter` :
+Ouvrez la ligne de saisie du jeu, écrivez la commande entière et appuyez sur `Enter` :
 
 ```text
 'pc status
 ```
 
 
-Utilisez `UO.Say` afin que la chaîne soit envoyée au serveur sous forme de parole :
+Utilisez `UO.Say` pour vous assurer que la ligne est envoyée au serveur sous forme vocale :
 
 
 
 
-## Commandes principales
+## Commandes de base
 
-| Commande ou phrase | Fonction |
+| Commande/expression | Destination |
 | --- | --- |
-| `bank` | Ouvre le coffre bancaire personnel du personnage près d’un banquier. |
-| `guards` | Appelle un garde contre un Murderer ou un Criminal dans une Guard Zone urbaine. |
+| `bank` | Près du banquier, il ouvre un coffre-fort bancaire personnel. |
+| `guards` | Dans la zone de garde de la ville, un garde est appelé contre les meurtriers et les criminels. |
 
-## Vendeurs
+## Marchands
 
-Remplacez `<name>` par le nom exact du NPC vendeur.
+Remplacez `<имя>` par le nom exact du commerçant NPC.
 
-| Commande ou phrase | Fonction et conditions |
+| Commande/expression | Objet et conditions |
 | --- | --- |
-| `<name> buy` | Ouvre la liste des marchandises du NPC proche. |
-| `<name> sell` | Affiche les objets du backpack que le NPC accepte d’acheter. |
-| `<name> balance` | Affiche le solde financier de votre propre vendeur. |
-| `<name> gold` | Récupère l’or gagné par votre propre vendeur. |
-| `<name> deed` | Retire votre propre vendeur ; cette action exige 40 000 gold sur le compte bancaire et déplace les objets invendus vers la banque. |
-| `'pc allprice` | Définit le prix de toutes les marchandises du sac. |
+| `<имя> buy` | Ouvrez une liste de produits NPC à proximité. |
+| `<имя> sell` | Afficher les articles de backpack que NPC est prêt à acheter. |
+| `<имя> balance` | Découvrez la situation financière de votre propre commerçant. |
+| `<имя> gold` | Prenez l'or gagné auprès de votre propre marchand. |
+| `<имя> deed` | Supprimez votre propre marchand ; l'exigence 40 000 d'or est spécifiée sur le compte bancaire et les articles invendus sont transférés à la banque. |
+| `'pc allprice` | Fixez un prix pour tous les articles du sac. |
 
 ## Commandes générales
 
-| Commande | Fonction |
+| Équipe | Destination |
 | --- | --- |
-| `'time` | Affiche l’heure actuelle. |
-| `'name` | Affiche le nom. |
-| `'where` | Affiche les coordonnées actuelles du personnage. |
-| `'changepack` | Change le backpack principal ; le nouveau backpack doit se trouver dans celui qui est utilisé actuellement. |
-| `'rstats <radius>` | Affiche le nombre d’objets dans le rayon indiqué. |
-| `'allnames` | Aucune description n’est indiquée. |
-| `'resend` | Actualise l’écran ; utilisez cette commande lorsque les textures s’affichent incorrectement. |
+| `'time` | Afficher l'heure actuelle. |
+| `'name` | Afficher le nom. |
+| `'where` | Afficher les coordonnées actuelles du personnage. |
+| `'changepack` | Changer le principal backpack ; le nouveau backpack doit être dans l'actuel. |
+| `'rstats <radius>` | Afficher le nombre de choses dans un rayon donné. |
+| `'allnames` | La commande est présente dans la liste, mais sa description n'y est pas indiquée. |
+| `'resend` | Actualiser l'écran ; dans l'aide, il est recommandé pour les erreurs d'affichage des textures. |
 
 ## Communication
 
-| Commande ou préfixe | Fonction |
+| Commande/préfixe | Destination |
 | --- | --- |
-| `! <text>` | Yell. Portée : `SumStat / 10` pas. |
-| `; <text>` | Whisper. Portée : quelques pas ou `SumStat / 100`. |
-| `'asay <text>` | Envoie un message à tous les membres des guildes alliées. |
-| `'gsay <text>` | Envoie un message aux membres connectés de votre guilde. |
-| `'rsay <text>` | Envoie un message aux membres de votre race : hobbits, elfes, nains, drow, vampires et orcs. |
+| `! <текст>` | Crier : crier. Plage - Pas `SumStat / 10`. |
+| `; <текст>` | Chuchoter : murmurer. Portée - plusieurs étapes ou `SumStat / 100`. |
+| `'asay <текст>` | Message à tous les membres des guildes alliées. |
+| `'gsay <текст>` | Message aux membres de votre guilde qui sont en ligne. |
+| `'rsay <текст>` | Un message aux membres de sa propre race ; les hobbits, les elfes, les nains, les drows, les vampires et les orcs sont répertoriés. |
 
 ## Artisanat
 
-| Commande | Fonction |
+| Équipe | Destination |
 | --- | --- |
-| `'pc craft <number>` | Après une tentative réussie, répète la fabrication de l’objet sélectionné le nombre de fois indiqué. |
-| `'craftcreate 0` | Détruit les objets fabriqués pour économiser des ressources pendant l’entraînement. |
-| `'craftcreate 1` | Conserve de nouveau les objets fabriqués. |
-| `'pc craft pack` | Sélectionne le sac destiné aux objets fabriqués. Limite : 241 objets par sac. |
+| `'pc craft <число>` | Après une tentative réussie, répétez la production de l'élément sélectionné le nombre de fois spécifié. |
+| `'craftcreate 0` | Détruisez les choses créées ; la description définit cela comme un mode d'économie de ressources lors de la formation. |
+| `'craftcreate 1` | Quittez à nouveau les choses créées. |
+| `'pc craft pack` | Sélectionnez un sac pour stocker les éléments créés. Limite - 241 article par sac. |
 
-## Personnage et compétences
+## Caractère et compétences
 
-| Commande | Fonction |
+| Équipe | Destination |
 | --- | --- |
-| `'pc heal self` | Utilise des bandages sur le personnage. |
-| `'pc heal lt` | Utilise des bandages sur la last target. |
-| `'pc quaf <type>` | Boit le type de potion indiqué : `agile`, `cure`, `expl`, `heal`, `ns`, `posion`, `refresh`, `str`, `mana` ou `lsd`. Les formes acceptées comprennent `quaf` et `posion`. |
-| `'pc follow start` | Sélectionne une cible à suivre ; un nouvel appel arrête le suivi. |
-| `'pc recharge on` / `'pc recharge off` | Active ou désactive la recharge des runes pendant Mark. Probabilité : 30%. |
-| `'pc repeat on` / `'pc repeat off` | Active ou désactive la répétition automatique de la collecte de ressources. |
-| `'pc autoarm on` / `'pc autoarm off` | Active ou désactive le rééquipement automatique de l’arme après `pc heal` et `pc quaf`. |
-| `'pc mine <direction>` | Extrait du minerai dans la direction choisie par rapport au personnage : `center\|n\|s\|e\|w\|ne\|se\|sw\|ne`. |
-| `'pc <skill>` | Utilise une compétence avec son nom complet ou l’une des abréviations du tableau suivant. |
+| `'pc heal self` | Offrez-vous des bandages. |
+| `'pc heal lt` | Traitez avec les derniers bandages cibles. |
+| `'pc quaf <тип>` | Buvez le type de potion indiqué. Types disponibles : `agile`, `cure`, `expl`, `heal`, `ns`, `posion`, `refresh`, `str`, `mana`, `lsd`. La commande est saisie exactement sous la forme `quaf` et le type de poison est saisi sous la forme `posion`. |
+| `'pc follow start` | Choisissez un objectif à suivre ; un appel répété cesse de suivre. |
+| `'pc recharge on` / `'pc recharge off` | Activez ou désactivez le mode de recharge des runes pour Mark. la chance indiquée est 30%. |
+| `'pc repeat on` / `'pc repeat off` | Activez ou désactivez l'extraction de ressources à répétition automatique. |
+| `'pc autoarm on` / `'pc autoarm off` | Activer ou désactiver l'équipement automatique des armes après `pc heal` et `pc quaf`. |
+| `'pc mine <направление>` | Extrayez le minerai dans la direction sélectionnée par rapport au personnage. La liste s'écrit `center\|n\|s\|e\|w\|ne\|se\|sw\|ne` ; répéter `ne` est conservé car l'option `nw` n'est pas spécifiée. |
+| `'pc <skill>` | Utilisez la compétence par son nom complet ou l'abréviation spécifiée dans le tableau suivant. |
 
 ### Noms et abréviations des compétences
 
-| Compétence | Formes acceptées |
+| Compétence | Options valides |
 | --- | --- |
 | Anatomy | `ANATOMY`, `ANAT` |
 | Animal Lore | `ANIMALLORE`, `ANLORE`, `ANL` |
@@ -106,7 +111,7 @@ Remplacez `<name>` par le nom exact du NPC vendeur.
 | Forensic Evaluation | `FORENSICS`, `FR` |
 | Hiding | `HIDING`, `HIDE` |
 | Inscription | `INSCRIPTION`, `INSCRIPT`, `INSCR` |
-| Item Identification | `ITEMID`, `II` |
+| Identification de l'article | `ITEMID`, `II` |
 | Meditation | `MEDITATION`, `MED` |
 | Peacemaking | `PEACEMAKING`, `PM` |
 | Poisoning | `POISONING`, `POISON` |
@@ -115,109 +120,109 @@ Remplacez `<name>` par le nom exact du NPC vendeur.
 | Spirit Speak | `SPIRITSPEAK`, `SPIRITS`, `SPIRIT`, `SS` |
 | Stealing | `STEALING`, `STEAL` |
 | Stealth | `STEALTH`, `STLTH` |
-| Taste Identification | `TASTEID`, `TASTE` |
+| Identification du goût | `TASTEID`, `TASTE` |
 | Tracking | `TRACKING`, `TRACK` |
 
-## Prison et caractéristiques
+## Prison et statistiques
 
-| Commande ou phrase | Fonction |
+| Commande/expression | Destination |
 | --- | --- |
-| `jail time left` | Affiche le temps de prison restant en secondes lorsque le personnage est emprisonné. |
-| `i want to be weakened` | Réduit Strength de un près d’un NPC humanoïde bleu. |
-| `i want to be slower` | Réduit Dexterity de un près du NPC approprié. |
-| `i want to be stupid` | Réduit Intelligence de un près du NPC approprié. |
-| `i want to lock my <str\|dex\|int>` | Bloque la progression de la caractéristique choisie. |
-| `i want to unlock my <str\|dex\|int>` | Débloque la progression de la caractéristique choisie. |
+| `jail time left` | En prison, affichez le temps restant en secondes. |
+| `i want to be weakened` | Diminuez Strength de un près de l'humanoïde bleu NPC. **Important :** la page imprime l'option `weaked`, et dans la description - `weakened` ; La version exacte acceptée par le serveur doit être vérifiée dans le jeu. |
+| `i want to be slower` | Diminuez l'Dexterity de un près du NPC approprié. |
+| `i want to be stupid` | Diminuez l'Intelligence de un près du NPC approprié. |
+| `i want to lock my <str\|dex\|int>` | Bloquez la croissance de la statistique sélectionnée. |
+| `i want to unlock my <str\|dex\|int>` | Débloquez la croissance de la statistique sélectionnée. |
 
-Le serveur peut traiter plusieurs répétitions d’une commande de réduction après un délai. Ne la répétez pas sans contrôle : cinq répétitions peuvent réduire la caractéristique de cinq points.
+Le serveur peut traiter plusieurs tentatives de la commande de rétrogradation avec un délai. Ne le répétez pas aveuglément : il y a un avertissement indiquant que cinq répétitions peuvent réduire la statistique de cinq unités.
 
-## Contrôle des animaux
+## Gestion des animaux
 
-Remplacez `<name>` par le nom de l’animal.
+Remplacez `<имя>` par le nom de votre animal.
 
-| Phrase | Fonction |
+| Phrase | Destination |
 | --- | --- |
-| `<name> come` | Appelle l’animal auprès de vous. |
-| `<name> kill` | Ordonne à l’animal d’attaquer la cible sélectionnée. |
-| `<name> follow` | Ordonne à l’animal de suivre son propriétaire. |
-| `<name> stop` | Arrête l’animal. |
-| `<name> release` | Libère l’animal. |
-| `<name> transfer` | Transfère l’animal à un autre propriétaire au moyen d’un curseur de cible. |
+| `<имя> come` | Appelez votre animal de compagnie. |
+| `<имя> kill` | Ordonnez une attaque sur la cible sélectionnée. |
+| `<имя> follow` | Ordre de suivre le propriétaire. |
+| `<имя> stop` | Arrêtez l'animal. |
+| `<имя> release` | Relâchez l'animal. |
+| `<имя> transfer` | Transférez votre animal à un autre propriétaire via Target. |
 
-## Contrôle de la maison
+## Gestion de la maison
 
-Prononcez ces phrases dans votre maison, puis sélectionnez l’objet requis avec le curseur de cible qui apparaît.
+Dites des phrases à l'intérieur de votre maison et sélectionnez l'objet souhaité parmi la cible qui apparaît.
 
-| Phrase | Fonction |
+| Phrase | Destination |
 | --- | --- |
-| `I wish to lock this down` | Verrouille un objet dans la maison. |
-| `I wish to secure this` | Rend un conteneur accessible uniquement au propriétaire et à ses amis. |
-| `I wish to release this` | Libère un objet verrouillé ou sécurisé. |
-| `I wish to remove this` | Retire l’objet sélectionné de la maison conformément aux règles du serveur. |
+| `I wish to lock this down` | Sécurisez l'objet dans la maison. |
+| `I wish to secure this` | Rendre le conteneur accessible uniquement au propriétaire et aux amis. |
+| `I wish to release this` | Détachez ou sécurisez. |
+| `I wish to remove this` | Supprimez l'élément sélectionné dans la maison selon les règles du serveur. |
 
-## Contrôle du navire
+## Contrôle des navires
 
-| Phrase | Fonction |
+| Phrase | Destination |
 | --- | --- |
-| `Forward` | Commence à avancer. |
-| `Backward` | Commence à reculer. |
-| `Turn left` | Tourne à gauche. |
-| `Turn right` | Tourne à droite. |
-| `Turn around` | Fait pivoter le navire de 180 degrés. |
-| `One left` | Se déplace d’une case vers la gauche. |
-| `One right` | Se déplace d’une case vers la droite. |
-| `Drop anchor` | Jette l’ancre et arrête le navire. |
-| `Raise anchor` | Relève l’ancre. |
-| `Convert to deed` | Reconvertit le navire en deed. |
+| `Forward` | Commencez à avancer. |
+| `Backward` | Commencez à reculer. |
+| `Turn left` | Tourner à gauche. |
+| `Turn right` | Tournez à droite. |
+| `Turn around` | Faites demi-tour de 180 degrés. |
+| `One left` | Déplacez une cellule vers la gauche. |
+| `One right` | Déplacez une cellule vers la droite. |
+| `Drop anchor` | Jetez l’ancre et arrêtez-vous. |
+| `Raise anchor` | Levez l’ancre. |
+| `Convert to deed` | Faites rouler le navire à l'acte. |
 
 ## Compte bancaire
 
-Ces commandes fonctionnent près d’un banquier.
+Ces équipes travaillent à proximité du banquier.
 
-| Commande | Fonction et conditions |
+| Équipe | Objet et conditions |
 | --- | --- |
-| `'bank add` | Sélectionne de l’or et le dépose sur le compte bancaire ; frais : 1%. |
-| `'bank withdraw` | Retire de l’or du compte ; frais : 4%. |
-| `'bank balance` | Affiche le solde du compte. |
-| `'bank bill <number>` | Crée un chèque du montant indiqué ; coût : 250 gold. |
+| `'bank add` | Choisissez l’or et déposez-le sur votre compte bancaire ; le tarif indiqué est de 1%. |
+| `'bank withdraw` | Retirer de l'or du compte ; le tarif indiqué est de 4%. |
+| `'bank balance` | Afficher le solde du compte. |
+| `'bank bill <число>` | Créez un chèque du montant spécifié ; Le prix indiqué est de 250 or. |
 
 ## Guilde
 
-Ces commandes fonctionnent près de la guild stone.
+Les équipes travaillent près de la pierre de guilde.
 
-| Commande | Fonction et conditions |
+| Équipe | Objet et conditions |
 | --- | --- |
-| `'guild cloak 1` | Achète une guild cloak ordinaire ; prix : 1 000 gold, dont 50% sont versés au trésor. |
-| `'guild cloak 2` | Achète une cloak avec `+5` physical defence et `+5` à toutes les magic resistances ; prix : 10 000 gold, dont 50% sont versés au trésor. |
-| `'guild cloak 3` | Possède les mêmes propriétés et le même prix que la variante 2. |
-| `'guild cloak 4` | Achète une cloak avec `+9` physical defence et `+9` à toutes les magic resistances ; prix : 100 000 gold, dont 50% sont versés au trésor. |
-| `'guild cloak 5` | Possède les mêmes propriétés et le même prix que la variante 2. |
-| `'guild pay` | Paie la taxe de guilde. |
-| `'guild pay 0` | Paie la totalité de la dette. |
-| `'guild pay <number>` | Paie le montant indiqué. |
-| `'guild balance` | Affiche le solde du trésor de la guilde. |
+| `'guild cloak 1` | Achetez une cape de guilde ordinaire ; le prix indiqué est 1 000 or, 50% - au trésor. |
+| `'guild cloak 2` | Achetez une cape avec `+5` défense physique et `+5` pour résister à toute magie ; le prix indiqué est 10 000 or, 50% - au trésor. |
+| `'guild cloak 3` | A les mêmes propriétés et prix que l'option 2. |
+| `'guild cloak 4` | Achetez une cape avec `+9` défense physique et `+9` pour résister à toute magie ; le prix indiqué est 100 000 or, 50% - au trésor. |
+| `'guild cloak 5` | A les mêmes propriétés et prix que l'option 2. |
+| `'guild pay` | Payez la taxe de guilde. |
+| `'guild pay 0` | Remboursez toutes les dettes. |
+| `'guild pay <число>` | Payez le montant spécifié. |
+| `'guild balance` | Montrez l'état du trésor de la guilde. |
 
-### Guild Master uniquement
+### Uniquement pour le maître de guilde
 
-| Commande | Fonction et conditions |
+| Équipe | Objet et conditions |
 | --- | --- |
-| `'guild tax` | Perçoit la taxe définie auprès de tous les membres. |
-| `'guild tax <number>` | Définit la taxe pour tous les membres. |
-| `'guild tax <number> <serial>` | Définit la taxe pour un personnage particulier. |
-| `'guild showtax` | Affiche le tableau des dettes. |
-| `'guild withdraw <number>` | Retire de l’argent du trésor sous forme de chèque. Minimum : 1 000 gold ; coût du chèque : 250 gold. |
+| `'guild tax` | Supprimez la taxe établie pour tous les participants. |
+| `'guild tax <число>` | Fixez une taxe pour tous les participants. |
+| `'guild tax <число> <serial>` | Fixez une taxe pour un personnage spécifique. |
+| `'guild showtax` | Afficher le tableau de la dette. |
+| `'guild withdraw <число>` | Retirez de l'argent du trésor par chèque. Minimum - 1 000 or ; le coût du chèque est de 250 or. |
 
-## Autres commandes du personnage
+## Autres commandes de caractères
 
-| Commande | Fonction |
+| Équipe | Destination |
 | --- | --- |
-| `'pc status` | Affiche karma, fame, kills, satiété et résistances magiques. |
-| `'pc net` | Ouvre les paramètres d’affichage des messages et objets du serveur. |
-| `'pc net all on` / `'pc net all off` | Active ou désactive tous les messages système. |
-| `'pc norrobe on` / `'pc norrobe off` | Active ou désactive la résurrection dans une resurrection robe. La forme `norrobe` est conservée. |
-| `'pc lock <password>` | Verrouille l’accès du personnage à la banque. Ne placez jamais le mot de passe dans le Wiki ou dans un script. |
-| `'pc unlock <password>` | Déverrouille l’accès à la banque. Ne placez jamais le mot de passe dans le Wiki ou dans un script. |
+| `'pc status` | Montrez le karma, la renommée, les meurtres, la satiété et la résistance magique. |
+| `'pc net` | Ouvrez un ensemble de paramètres pour afficher les messages et les objets du serveur. |
+| `'pc net all on` / `'pc net all off` | Activez ou désactivez tous les messages système. |
+| `'pc norrobe on` / `'pc norrobe off` | Activer ou désactiver la résurrection en robe de résurrection. L'orthographe `norrobe` a été conservée sans correction. |
+| `'pc lock <пароль>` | Bloquez l'accès d'un personnage à la banque. Le mot de passe ne peut pas être publié ou stocké dans le Wiki/script. |
+| `'pc unlock <пароль>` | Débloquez l'accès à la banque. Le mot de passe ne peut pas être publié ou stocké dans le Wiki/script. |
 
-Voir aussi : [Age of Power](FR-Age-of-Power), [quêtes](FR-Age-of-Power-Quests), [artisanat et ressources](FR-Age-of-Power-Crafting), [guide en français](Manual-FR).
+Voir aussi : [Age of Power](FR-Age-of-Power), [Quêtes](FR-Age-of-Power-Quests), [Artisanat et ressources](FR-Age-of-Power-Crafting), [Sécurité et règles](FR-Security-and-Server-Rules).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

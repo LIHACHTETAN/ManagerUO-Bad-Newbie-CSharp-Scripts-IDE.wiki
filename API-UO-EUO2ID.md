@@ -1,25 +1,89 @@
+[Українська](API-UO-EUO2ID) · [Русский](RU-API-UO-EUO2ID) · [English](EN-API-UO-EUO2ID) · [Deutsch](DE-API-UO-EUO2ID) · [Français](FR-API-UO-EUO2ID) · [Italiano](IT-API-UO-EUO2ID) · [Español](ES-API-UO-EUO2ID) · [繁體中文](ZH-TW-API-UO-EUO2ID) · [日本語](JA-API-UO-EUO2ID) · [한국어](KO-API-UO-EUO2ID)
+
 # UO.EUO2ID
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.EUO2ID(object? arg0);
 ```
 
-Декодирует буквенную запись EasyUO по основанию 26 с A=0.
+Декодує літерний запис EasyUO на основі 26 з A=0.
 
-## Параметры
+## Параметри
 
-- `EUO` — Строка/значение EasyUO. Буквы приводятся к верхнему регистру; небуквенные символы пропускаются.
+- `EUO` — Рядок/значення EasyUO. Літери наводяться до верхнього регістру; небуквенні символи пропускаються.
 
-## Возвращает
+## Повернене значення
 
-Integer — полученное 32-битное числовое значение; это не hex-строка.
+int - отримане 32-бітне числове значення; це не hex-рядок.
 
-## Поведение
+## Поведінка
 
-- Последовательно вычисляет value=value*26+(letter-A). Аккумулятор uint работает unchecked, поэтому переполнение оборачивается по 32 битам. Пустая строка и строка без букв дают 0. Никаких объектов мира не ищет.
+- Послідовно обчислює value=value*26+(letter-A). Акумулятор uint працює unchecked, тому переповнення обертається по 32 бітам. Порожній рядок і рядок без букв дають 0. Жодних об'єктів світу не шукає.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Однолітерне значення - прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- B кодує число 1.
+
+```csharp
+var value = UO.EUO2ID("B");
+UO.Print(Convert.ToString(value));
+```
+
+### 2. Небуквенні символи – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Реєстр не важливий; дефіс та знак оклику пропускаються.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.EUO2ID("b-!");
+    UO.Print(Convert.ToString(value));
+    return null;
+}
+```
+
+### 3. Нульовий запис – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- A кодує нуль; результат не означає знайдений об'єкт.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var value = UO.EUO2ID("A");
+        UO.Print(Convert.ToString(value));
+        return null;
+    }
+}
+```

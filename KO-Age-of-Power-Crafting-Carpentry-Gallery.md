@@ -1,16 +1,19 @@
-# Age of Power — Carpentry 갤러리
+[Українська](Age-of-Power-Crafting-Carpentry-Gallery) · [Русский](RU-Age-of-Power-Crafting-Carpentry-Gallery) · [English](EN-Age-of-Power-Crafting-Carpentry-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry-Gallery) · [Français](FR-Age-of-Power-Crafting-Carpentry-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Carpentry-Gallery) · [Español](ES-Age-of-Power-Crafting-Carpentry-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) · [日本語](JA-Age-of-Power-Crafting-Carpentry-Gallery) · [한국어](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – 가구 만드는 갤러리
 
-[도구와 지팡이](#도구와-지팡이) · [Carpentry 페이지에 나온 Blacksmith 방패](#carpentry-페이지에-나온-blacksmith-방패) · [가구](#가구) · [의자와 벤치](#의자와-벤치) · [Carpentry 방패와 기타 물품](#carpentry-방패와-기타-물품) · [추가 설치물](#추가-설치물)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[Tools and staves](#도구와-지팡이) · [Blacksmith shields listed in Carpentry page](#목공-페이지에-나열된-대장장이-방패) · [Furniture](#가구) · [Chairs and benches](#의자와-벤치) · [Carpentry shields and other](#목공-방패-및-기타) · [Addons](#애드온)
 
 
-> Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
+완성된 Carpentry Age of Power 아이템 갤러리입니다.
 
+[← 레시피 및 매개변수](KO-Age-of-Power-Crafting-Carpentry) · [모든 제작 섹션](KO-Age-of-Power-Crafting) · [리소스](KO-Age-of-Power-Resources)
 
 ## 도구와 지팡이
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Fishing Pole — Age of Power](images/aop/crafting/carpentry/fishing-pole.bmp) | **Fishing Pole** |
 | ![Quarter Staff — Age of Power](images/aop/crafting/carpentry/quarter-staff.bmp) | **Quarter Staff** |
@@ -22,9 +25,9 @@
 | ![Draconian Staff — Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
 | ![Harmful Staff — Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
 
-## Carpentry 페이지에 나온 Blacksmith 방패
+## 목공 페이지에 나열된 대장장이 방패
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Buckler — Age of Power](images/aop/crafting/carpentry/buckler.jpg) | **Buckler** |
 | ![Metal Shield — Age of Power](images/aop/crafting/carpentry/metal-shield.jpg) | **Metal Shield** |
@@ -33,7 +36,7 @@
 
 ## 가구
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10** |
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2)** |
@@ -52,21 +55,21 @@
 
 ## 의자와 벤치
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
 
-## Carpentry 방패와 기타 물품
+## 목공 방패 및 기타
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Wooden Shield — Boards 9 — Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
 
-## 추가 설치물
+## 애드온
 
-| 이미지 | 제작 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

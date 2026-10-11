@@ -1,24 +1,26 @@
-# Age of Power — ресурсы
+[Українська](Age-of-Power-Resources) · [Русский](RU-Age-of-Power-Resources) · [English](EN-Age-of-Power-Resources) · [Deutsch](DE-Age-of-Power-Resources) · [Français](FR-Age-of-Power-Resources) · [Italiano](IT-Age-of-Power-Resources) · [Español](ES-Age-of-Power-Resources) · [繁體中文](ZH-TW-Age-of-Power-Resources) · [日本語](JA-Age-of-Power-Resources) · [한국어](KO-Age-of-Power-Resources)
+
+# Age of Power - ресурси
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Металлы и ingots](#металлы-и-ingots) · [Дерево и boards](#дерево-и-boards) · [Кожа, ткань и останки](#кожа-ткань-и-останки) · [Обычные алхимические реагенты](#обычные-алхимические-реагенты) · [Уникальные реагенты](#уникальные-реагенты) · [Gemstones и Alchemy stones](#gemstones-и-alchemy-stones) · [Механические компоненты](#механические-компоненты) · [Квестовые и редкие компоненты](#квестовые-и-редкие-компоненты) · [Неуказанные значения](#неуказанные-значения)
+[Метали та ingots](#метали-та-ingots) · [Дерево та boards](#дерево-та-boards) · [Шкіра, тканина та останки](#шкіра-тканина-та-останки) · [Звичайні алхімічні реагенти](#звичайні-алхімічні-реагенти) · [Унікальні реагенти](#унікальні-реагенти) · [Gemstones та Alchemy stones](#gemstones-та-alchemy-stones) · [Механічні компоненти](#механічні-компоненти) · [Квестові та рідкісні компоненти](#квестові-та-рідкісні-компоненти) · [Невказані значення](#невказані-значення)
 
 
-> Это индекс материалов из указанных рецептов. Способ добычи указан только там, где он известен. Шанс и количество выпадения не угадываются.
+> Це індекс матеріалів із зазначених рецептів. Спосіб видобутку вказаний лише там, де він відомий. Шанс та кількість випадання не вгадуються.
 
 <a id="metals-and-ingots"></a>
-## Металлы и ingots
+## Метали та ingots
 
-| Семейство | Материалы | Где используются |
+| Сім'я | Матеріали | Де використовуються |
 | --- | --- | --- |
-| Базовый металл | Iron | Обычное оружие и armor, Tinkering, механизмы, инструменты, Carpentry addons |
-| Цветные металлы | Rusty, Old Copper/Cooper, Dull Copper/Cooper, Shadow, Merkite, Copper/Cooper, Bronze, Silver, Golden, Rose, Agapite, Blood Rock, Verite, Valorite, Mythril/Mythrill, Black Rock | Ring/Chain/Plate, enhanced weapons, jewelry, resist elixirs, bone armor |
-| Редкий металл | Holy | Holy Wire, Magic Key, stat jewelry, особые рецепты |
+| Базовий метал | Iron | Звичайна зброя та armor, Tinkering, механізми, інструменти, Carpentry addons |
+| Кольорові метали | Rusty, Old Copper/Cooper, Dull Copper/Cooper, Shadow, Merkite, Copper/Cooper, Bronze, Silver, Golden, Rose, Agapite, Blood Rock, Verite, Valorite, Mythril/Mythrill, Black Rock | Ring/Chain/Plate, enhanced weapons, jewelry, resist elixirs, bone armor |
+| Рідкісний метал | Holy | Holy Wire, Magic Key, stat jewelry, особливі рецепти |
 
-Используются несколько написаний `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; в рецептах сохранён указанный вариант. Полные количества: [доспехи](Age-of-Power-Crafting-Armor), [оружие](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering).
+Використовуються кілька написань `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; у рецептах збережено зазначений варіант. Повні кількості: [зброя](Age-of-Power-Crafting-Armor), [зброя](Age-of-Power-Crafting-Weapons), [Tinkering](Age-of-Power-Crafting-Tinkering).
 
-### Вид стандартных ingots
+### Вигляд стандартних ingots
 
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
@@ -30,72 +32,72 @@
 | --- | --- | --- |
 | ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
 
-Эти изображения показывают стандартный внешний вид соответствующих типов ingots. Для уникальных металлов Age of Power похожая картинка другого материала не подставляется.
+Ці зображення показують стандартний зовнішній вигляд відповідних типів ingots. Для унікальних металів Age of Power схоже зображення іншого матеріалу не підставляється.
 
 <a id="wood-and-boards"></a>
-## Дерево и boards
+## Дерево та boards
 
-| Уровень | Типы |
+| Рівень | Типи |
 | --- | --- |
 | Base | Normal, Pitch, Flexible, Olive, Burnt |
 | Middle | Orcish, Limber, Sonorous, Sulfuric, Redwood, Fragrant |
 | High | Sparkling, Dracaena, Elven, Glacial, Gnome, Fumed, Holy |
-| Дополнительное название Bowcraft | logs «богов» — название сохранено без исправления |
+| Додаткова назва Bowcraft | logs «богів» - назва збережена без виправлення |
 
-Каждые boards создаются из соответствующих logs. Точные выходы, skill и мебель находятся в [Carpentry](Age-of-Power-Crafting-Carpentry); луки — в [оружии и Bowcraft](Age-of-Power-Crafting-Weapons).
+Кожні boards утворюються з відповідних logs. Точні виходи, skill та меблі знаходяться в [Carpentry](Age-of-Power-Crafting-Carpentry); луки - у [зброї та Bowcraft](Age-of-Power-Crafting-Weapons).
 
-### Вид базовых древесных материалов
+### Вид базових деревних матеріалів
 
 | Plain Log | Boards |
 | --- | --- |
 | ![Plain Log](images/aop/resources/log-plain.gif) | ![Boards](images/aop/resources/boards-standard.gif) |
 
-Для цветных и уникальных пород Age of Power эти базовые изображения не используются как подмена.
+Для кольорових та унікальних порід Age of Power ці базові зображення не використовуються як заміна.
 
 <a id="leather-cloth-and-remains"></a>
-## Кожа, ткань и останки
+## Шкіра, тканина та останки
 
-| Ресурс | Применение / примечание |
+| Ресурс | Застосування/примітка |
 | --- | --- |
-| cut up lealters / ordinary leather | Простая leather/studded armor, footwear, bags; написание `lealters` сохранено без исправления |
+| cut up lealters / ordinary leather | Проста leather/studded armor, footwear, taggs; написання `lealters` збережено без виправлення |
 | Ophidian leather | Mage leather armor: poison + energy protection |
 | Basilisk leather | Mage leather armor: poison + energy protection |
 | Cyclopedian leather | Mage leather armor: fire + cold protection |
 | Draconian leather | Mage leather armor: fire + cold protection |
 | Nightmare leather | High-tier mage leather armor |
-| Wyrm leather | Kilt, female studded, boots; patch требует также ordinary leather, но количества/skill не указывает |
-| cut cloth | Одежда, bedding, banners, rugs, cushioned furniture |
-| hides | Wooden throne и trophies в Carpentry |
+| Wyrm leather | Kilt, female studded, boots; patch вимагає також ordinary leather, але кількість/skill не вказує |
+| cut cloth | Одяг, bedding, banners, rugs, cushioned furniture |
+| hides | Wooden throne та trophies у Carpentry |
 | Daemon bones | Daemon Bone Armor |
-| Wyrm bone + Wyrm heart | Wyrm Bone Armor; Wyrm heart также используется в Shrink |
+| Wyrm bone + Wyrm heart | Wyrm Bone Armor; Wyrm heart також використовується у Shrink |
 
-### Вид базовых hides
+### Вигляд базових hides
 
 | Plain Hides |
 | --- |
 | ![Plain Hides](images/aop/resources/leather-plain-hides.gif) |
 
-Это изображение относится только к обычным hides и не обозначает Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare или Wyrm leather.
+Це зображення відноситься тільки до звичайних hides і не позначає Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare або Wyrm leather.
 
 <a id="ordinary-alchemical-reagents"></a>
-## Обычные алхимические реагенты
+## Звичайні алхімічні реагенти
 
-| Реагент | Указанный способ получения | Основное применение |
+| Реагент | Зазначений спосіб отримання | Основне застосування |
 | --- | --- | --- |
 | Black Pearl | Fishing | Refresh |
 | Blood Moss | Skinning corpses | Agility; Bandana Agility; stat jewelry |
 | Garlic | Gardening | Cure |
 | Ginseng | Gardening | Heal |
-| Mandrake | Gardening и Lumberjacking | Strength; stat jewelry |
-| Nightshade | Gardening и Lumberjacking | Poison; stat jewelry |
+| Mandrake | Gardening та Lumberjacking | Strength; stat jewelry |
+| Nightshade | Gardening та Lumberjacking | Poison; stat jewelry |
 | Spider Silk | Skinning spiders | Nightsight |
 | Sulfurous Ash | Mining | Explosion |
 
-### Изображения обычных реагентов
+### Зображення звичайних реагентів
 
-Каждое изображение соответствует ресурсу в той же строке.
+Кожне зображення відповідає ресурсу у тому ж рядку.
 
-| Изображение | Ресурс |
+| Зображення | Ресурс |
 | --- | --- |
 | ![Black Pearl](images/aop/resources/reagent-black-pearl.png) | Black Pearl |
 | ![Blood Moss](images/aop/resources/reagent-blood-moss.png) | Blood Moss |
@@ -107,24 +109,24 @@
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
 <a id="unique-reagents"></a>
-## Уникальные реагенты
+## Унікальні реагенти
 
-| Реагент | Указанный способ получения | Применение |
+| Реагент | Зазначений спосіб одержання | Застосування |
 | --- | --- | --- |
 | Blackmoor | Skinning corpses | Mana regeneration ring |
 | Bloodspawn | Fire Wyrm | Draconian Staff |
 | Eye of Newt / Eyes Newt | Skinning corpses | +2 stat jewelry |
-| Fertile Dirt | Terathan Queen в Tarantula | Move regeneration ring |
+| Fertile Dirt | Terathan Queen у Tarantula | Move regeneration ring |
 | Serpent Scales | Basilisk | Staff Basilisk |
 | Volcanic Ash | Lord of Abyss | Harmful Staff, Reflection Bracelet |
-| Obsidian | Магические NPC «на орнах» — формулировка сохранена дословно | Unicorn Staff |
-| Dead Wood | Магические NPC «на орнах» и Drevodriada | Life regeneration ring |
+| Obsidian | Магічні NPC «на орнах» - формулювання збережене дослівно | Unicorn Staff |
+| Dead Wood | Магічні NPC «на орнах» та Drevodriada | Life regeneration ring |
 
-Количество и шанс выпадения этих реагентов не указаны.
+Кількість та шанс випадання цих реагентів не вказано.
 
-### Изображения уникальных реагентов
+### Зображення унікальних реагентів
 
-| Изображение | Ресурс |
+| Зображення | Ресурс |
 | --- | --- |
 | ![Blackmoor](images/aop/resources/reagent-blackmoor.png) | Blackmoor |
 | ![Bloodspawn](images/aop/resources/reagent-bloodspawn.png) | Bloodspawn |
@@ -136,41 +138,41 @@
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
 <a id="gemstones-and-alchemy-stones"></a>
-## Gemstones и Alchemy stones
+## Gemstones та Alchemy stones
 
-| Ресурс | Рецепт / применение |
+| Ресурс | Рецепт/застосування |
 | --- | --- |
 | Emeralds | 100 → Stone of Justice при Alchemy 90% |
 | Rubies | 100 → Stone of Valor при Alchemy 90% |
 | Star Sapphires | 100 → Sapphire Stone при Alchemy 90% |
 | Stone of Justice | Компонент Elven robe |
-| Stone of Valor | Компонент Nightmare robe |
-| Sapphire Stone | Компонент Katana of Spirit |
+| Stone of Valor | Компоненти Nightmare robe |
+| Sapphire Stone | Компоненти Katana of Spirit |
 
-### Изображения Alchemy stones
+### Зображення Alchemy stones
 
-| Изображение | Ресурс |
+| Зображення | Ресурс |
 | --- | --- |
 | ![Stone of Justice](images/aop/resources/stone-of-justice.png) | Stone of Justice |
 | ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
 <a id="mechanical-components"></a>
-## Механические компоненты
+## Механічні компоненти
 
-| Ресурс | Как создаётся / где используется |
+| Ресурс | Як створюється/де використовується |
 | --- | --- |
 | Gears, Springs, Hinge | Tinkering parts |
 | Iron / Agapite / Mythril Crossbow Gears | Crossbows |
-| Iron, Copper, Silver, Gold, Valorite, Holy Wire | Crossbows, особые armor и предметы |
-| Bowstring | Большинство улучшенных bows |
-| Heating Stand + Empty Vessel | Magic-resist armor elixirs |
+| Iron, Copper, Silver, Gold, Valorite, Holy Wire | Crossbows, особливі armor та предмети |
+| Bowstring | Більшість покращених bows |
+| Підставка для нагріву + порожня посудина | Еліксири броні проти магії |
 
-Точные рецепты находятся в [Tinkering](Age-of-Power-Crafting-Tinkering).
+Точні рецепти перебувають у [Tinkering](Age-of-Power-Crafting-Tinkering).
 
-### Изображения механических компонентов
+### Зображення механічних компонентів
 
-| Изображение | Компонент |
+| Зображення | Компоненти |
 | --- | --- |
 | ![Gears](images/aop/resources/component-gears.jpg) | Gears |
 | ![Hinge](images/aop/resources/component-hinge.jpg) | Hinge |
@@ -187,23 +189,23 @@
 | ![Heating Stand](images/aop/resources/component-heating-stand.jpg) | Heating Stand |
 | ![Empty Vessel](images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
 
-## Квестовые и редкие компоненты
+## Квестові та рідкісні компоненти
 
-| Ресурс | Назначение |
+| Ресурс | Призначення |
 | --- | --- |
-| essence of fireproof | Arcane weapon chain; также награда/обмен у Benedict согласно quest page |
+| essence of fireproof | Arcane weapon chain; також нагорода/обмін у Benedict згідно з quest page |
 | essence of poisonous blood | Poison Blood Crossbow upgrade |
 | essence of boiling blood | Fire Blood Crossbow upgrade |
-| Green Band | Elven Armor и Bandana Agility; текст о добыче обрывается |
-| Scroll / instruction scroll | Dwarven/Elven armor и некоторые unique weapons; конкретное место получения зависит от рецепта |
+| Green Band | Elven Armor та Bandana Agility; текст про видобуток обривається |
+| Scroll / instruction scroll | Dwarven/Elven armor та деякі unique weapons; конкретне місце отримання залежить від рецепту |
 | skull | Standard Shield / Standard Skull Carpentry |
 | Piano Parts, Black Piano Boards, Big Piano Board, Black Piano Legs | Piano |
 
-## Неуказанные значения
+## Невказані значення
 
-- Способы добычи большинства ingots, logs и colored leather не описаны в использованных таблицах.
-- Для Wyrm leather не указаны количества, skill и свойства.
-- Для редких реагентов не указаны drop rate и среднее количество.
-- Финальные материалы Arcane weapon после Vanquishing показываются в игре, но не перечислены публично.
+- Способи видобутку більшості ingots, logs та colored leather не описані у використаних таблицях.
+- Для Wyrm leather не вказано кількості, skill та властивості.
+- Для рідкісних реагентів не вказано drop rate та середню кількість.
+- Фінальні матеріали Arcane weapon після Vanquishing показуються у грі, але не перераховані публічно.
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

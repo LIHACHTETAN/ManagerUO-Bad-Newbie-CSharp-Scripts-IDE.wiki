@@ -1,16 +1,19 @@
-# Age of Power — galería de Carpentry
+[Українська](Age-of-Power-Crafting-Carpentry-Gallery) · [Русский](RU-Age-of-Power-Crafting-Carpentry-Gallery) · [English](EN-Age-of-Power-Crafting-Carpentry-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry-Gallery) · [Français](FR-Age-of-Power-Crafting-Carpentry-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Carpentry-Gallery) · [Español](ES-Age-of-Power-Crafting-Carpentry-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) · [日本語](JA-Age-of-Power-Crafting-Carpentry-Gallery) · [한국어](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - galería de carpintería
 
-[Herramientas y bastones](#herramientas-y-bastones) · [Escudos de herrería incluidos en la página de Carpentry](#escudos-de-herrería-incluidos-en-la-página-de-carpentry) · [Muebles](#muebles) · [Sillas y bancos](#sillas-y-bancos) · [Escudos de Carpentry y otros objetos](#escudos-de-carpentry-y-otros-objetos) · [Complementos](#complementos)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
+
+[Tools and staves](#herramientas-y-duelas) · [Blacksmith shields listed in Carpentry page](#escudos-de-herrero-listados-en-la-página-de-carpintería) · [Furniture](#muebles) · [Chairs and benches](#sillas-y-bancos) · [Carpentry shields and other](#escudos-de-carpintería-y-otros) · [Addons](#complementos)
 
 
-> Galería de resultados de fabricación de Age of Power. Los ingredientes no aparecen como objetos terminados.
+Galería de artículos terminados de Carpintería Age of Power.
 
+[← Recetas y parámetros](ES-Age-of-Power-Crafting-Carpentry) · [Todas las secciones de elaboración](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
 
-## Herramientas y bastones
+## Herramientas y duelas
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Fishing Pole — Age of Power](images/aop/crafting/carpentry/fishing-pole.bmp) | **Fishing Pole** |
 | ![Quarter Staff — Age of Power](images/aop/crafting/carpentry/quarter-staff.bmp) | **Quarter Staff** |
@@ -22,9 +25,9 @@
 | ![Draconian Staff — Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
 | ![Harmful Staff — Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
 
-## Escudos de herrería incluidos en la página de Carpentry
+## Escudos de herrero listados en la página de Carpintería
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Buckler — Age of Power](images/aop/crafting/carpentry/buckler.jpg) | **Buckler** |
 | ![Metal Shield — Age of Power](images/aop/crafting/carpentry/metal-shield.jpg) | **Metal Shield** |
@@ -33,7 +36,7 @@
 
 ## Muebles
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10** |
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2)** |
@@ -52,21 +55,21 @@
 
 ## Sillas y bancos
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
 
-## Escudos de Carpentry y otros objetos
+## Escudos de carpintería y otros.
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Wooden Shield — Boards 9 — Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
 
 ## Complementos
 
-| Imagen | Resultado fabricado |
+| Ver | Resultado |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

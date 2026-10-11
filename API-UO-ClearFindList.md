@@ -1,30 +1,116 @@
+[Українська](API-UO-ClearFindList) · [Русский](RU-API-UO-ClearFindList) · [English](EN-API-UO-ClearFindList) · [Deutsch](DE-API-UO-ClearFindList) · [Français](FR-API-UO-ClearFindList) · [Italiano](IT-API-UO-ClearFindList) · [Español](ES-API-UO-ClearFindList) · [繁體中文](ZH-TW-API-UO-ClearFindList) · [日本語](JA-API-UO-ClearFindList) · [한국어](KO-API-UO-ClearFindList)
+
 # UO.ClearFindList
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.ClearFindList();
 void UO.ClearFindList(object? arg0);
 ```
 
-Удаляет определения одного именованного набора поиска или всех наборов AddFindList текущего runtime. Используется перед повторной настройкой фильтров, чтобы правила не накапливались.
+Видаляє визначення одного найменованого набору пошуку або всіх наборів AddFindList поточного runtime. Використовується перед повторним налаштуванням фільтрів, щоб правила не накопичувалися.
 
-## Параметры
+## Параметри
 
-- `list` — Имя набора правил, например "loot". Передавайте строку без |: этот знак используется внутри записи как разделитель. Регистр имени не учитывается. Это не serial контейнера и не массив найденных предметов. Если аргумент отсутствует, удаляются ВСЕ определения AddFindList в этом runtime.
+- `list` - Ім'я набору правил, наприклад "loot". Передавайте рядок без |: цей знак використовується всередині запису як роздільник. Реєстр імені не враховується. Це не serial контейнер та не масив знайдених предметів. Якщо аргумент відсутній, видаляються ВСІ визначення AddFindList у цьому runtime.
 
-## Возвращает
+## Повернене значення
 
-Unit: возвращаемого значения нет. Не присваивайте вызов переменной и не проверяйте его на TRUE/1. Состояние определений можно вывести UO.InfoFindList(); сам поиск запускается отдельно через UO.FindList().
+void: значення, що повертається, немає. Не привласнюйте виклик змінною та не перевіряйте його на true/1. Стан визначень можна вивести UO.InfoFindList(); сам пошук запускається окремо через UO.FindList().
 
-## Поведение
+## Поведінка
 
-- Определения находятся в состоянии данного скриптового runtime. Самостоятельный другой runtime имеет свой набор; закрытие окна IDE не является очисткой этих правил. Это не файл настроек и не список глобальных объектов игры.
-- AddFindList дописывает запись в конец; повторения не удаляются. Для повторной подготовки своего набора сначала вызывайте ClearFindList("имя"). Изменение определений не очищает уже полученные FindItem/FindCount/GetFoundItems.
-- Запись хранит текстовые поля. Числовой литерал 0x0EED сохраняется как "3821", строка "0x0EED" — как "0x0EED". Поиск преобразует оба варианта в число, а DeleteFindList сравнивает именно сохранённый текст. Используйте одинаковую форму при добавлении и удалении.
-- Неизвестное имя в FindList не является пустым зарегистрированным набором: движок пытается разобрать его как список числовых типов. Нечисловое имя вызывает ошибку преобразования. После удаления последней записи создайте новый набор до поиска по этому имени.
-- Несуществующее имя безопасно: ничего не удаляется. Команда не удаляет игровые предметы, не очищает Ignore и не отменяет движение.
+- Визначення перебувають у стані даного скриптового runtime. Самостійний інший runtime має свій набір; закриття вікна IDE не є очищенням цих правил. Це не файл налаштувань та не список глобальних об'єктів гри.
+- AddFindList дописує запис до кінця; повторення не видаляються. Для повторної підготовки свого набору спершу викликайте ClearFindList("ім'я"). Зміна визначень не очищає вже отримані FindItem/FindCount/GetFoundItems.
+- Запис зберігає текстові поля. Числовий літерал "0x0EED" зберігається як "3821", рядок "0x0EED" - як "0x0EED". Пошук перетворює обидва варіанти на число, а DeleteFindList порівнює саме збережений текст. Використовуйте однакову форму при додаванні та видаленні.
+- Невідоме ім'я в FindList не є порожнім зареєстрованим набором: двигун намагається розібрати його як список числових типів. Число ім'я викликає помилку перетворення. Після видалення останнього запису створіть новий набір до пошуку цього імені.
+- Неіснуюче ім'я є безпечним: нічого не видаляється. Команда не видаляє ігрові предмети, не очищає Ignore та не скасовує рух.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Повторне налаштування одного набору – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Усередині BuildLoot очищається лише loot. Інші іменовані набори цього сценарію зберігаються.
+
+```csharp
+BuildLoot();
+BuildLoot();
+UO.InfoFindList();
+
+void BuildLoot()
+{
+    UO.ClearFindList("loot");
+    UO.AddFindList("loot", 0x0EED, -1);
+    UO.AddFindList("loot", 0x0F7A, -1);
+}
+```
+
+### 2. Замінити сезонний набір, зберегти запасний - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Реєстр SEASON не важливий. reserve залишається; у season тепер тільки новий type/hue. Після очищення спочатку додається запис, потім дозволено пошук на ім'я.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddFindList("reserve", 0x0EED);
+    UO.AddFindList("season", 0x0F7A);
+    UO.ClearFindList("SEASON");
+    UO.AddFindList("season", 0x0EED, 0x0044);
+    UO.InfoFindList();
+    return null;
+}
+```
+
+### 3. Повне скидання перед новим режимом скрипта – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- ClearFindList() діє на всі визначення поточного runtime, тому для бібліотечної процедури зазвичай краще форма з власним ім'ям.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AddFindList("old_loot", 0x0EED);
+        UO.AddFindList("old_watch", 0x0190);
+        UO.AddFindList("old_watch", 0x0191);
+        UO.ClearFindList();
+        UO.AddFindList("current", 0x0F7A, -1);
+        var found = UO.FindList("current", "backpack");
+        if (Truth(found != ""))
+        {
+            UO.AddObject("current_supply", found);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

@@ -1,23 +1,25 @@
-# Age of Power — 방어구 제작
+[Українська](Age-of-Power-Crafting-Armor) · [Русский](RU-Age-of-Power-Crafting-Armor) · [English](EN-Age-of-Power-Crafting-Armor) · [Deutsch](DE-Age-of-Power-Crafting-Armor) · [Français](FR-Age-of-Power-Crafting-Armor) · [Italiano](IT-Age-of-Power-Crafting-Armor) · [Español](ES-Age-of-Power-Crafting-Armor) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Armor) · [日本語](JA-Age-of-Power-Crafting-Armor) · [한국어](KO-Age-of-Power-Crafting-Armor)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 갑옷 제작
 
-[일반 금속 방어구](#일반-금속-방어구) · [Ring Mail 방어구](#ring-mail-방어구) · [Chain Mail 방어구](#chain-mail-방어구) · [Plate Mail 방어구](#plate-mail-방어구) · [일반 leather](#일반-leather) · [유색 leather](#유색-leather) · [특수 세트](#특수-세트)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[일반 금속 갑옷](#비금속-갑옷) · [링 메일](#링메일) · [체인 메일](#체인메일) · [플레이트 메일](#플레이트-메일) · [일반 가죽](#일반-가죽) · [유색 가죽](#유색-피부) · [특수 키트](#특수-키트)
 
 
-> 각 행의 재료는 모든 부위에 그 행에서 지정한 수량의 해당 재료 ingots가 필요하다는 뜻입니다.
+> 라인의 재료 이름은 각 부품에 해당 특정 재료의 지정된 수의 잉곳이 필요하다는 것을 의미합니다.
 
 [제작 결과 갤러리 →](KO-Age-of-Power-Crafting-Armor-Gallery)
 
-## 일반 금속 방어구
+## 비금속 갑옷
 
-| 분류 | 물품 | Blacksmithy | Iron ingots | STR | 물리 방어 | DEX 페널티 |
+| 그룹 | 주제 | 대장간 | 철괴 | STR | 물리. 보호 | DEX 페널티 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Ring | Ringmail Tunic | 31% | 18 | 25 | 7 | −2 |
 | Ring | Ringmail Leggings | 27% | 16 | 25 | 4 | −1 |
 | Ring | Ringmail Gloves | 17% | 10 | 25 | 2 | −1 |
 | Ring | Ringmail Sleeves | 24% | 14 | 25 | 4 | −1 |
-| Chain | Chain Coif | 27% | 10 | 30 | 4 | 알 수 없음(`—`) |
+| 체인 | 체인 코이프 | 27% | 10 | 30 | 4 | 표시되지 않음(`—`) |
 | Chain | Chain Tunic | 43% | 20 | 30 | 10 | −5 |
 | Chain | Chain Leggings | 40% | 18 | 30 | 6 | −3 |
 | Plate | Platemail Gorget | 48% | 10 | 120 | 2 | −1 |
@@ -26,122 +28,122 @@
 | Plate | Platemail Sleeves | 43% | 18 | 120 | 5 | −2 |
 | Plate | Platemail Legs | 46% | 20 | 120 | 7 | −6 |
 | Plate | Platemail Breast | 49% | 25 | 70 | 14 | −8 |
-| Plate | Platemail Heater | 40% | 18 | 120 | 11 | 알 수 없음(`—`) |
-| 기타 | Female Plate | 43% | 20 | 120 | 14 | −8 |
-| 기타 | Close helmet | 48% | 15 | 120 | 5 | −1 |
-| 기타 | Helmet | 48% | 15 | 120 | 5 | −1 |
-| 기타 | Nose Helm | 48% | 15 | 120 | 5 | −1 |
-| 기타 | Bascinet | 19% | 15 | 120 | 5 | −1 |
+| 임금 | 판금 히터 | 40% | 18 | 120 | 11 | 표시되지 않음(`—`) |
+| Other | Female Plate | 43% | 20 | 120 | 14 | −8 |
+| Other | Close helmet | 48% | 15 | 120 | 5 | −1 |
+| Other | Helmet | 48% | 15 | 120 | 5 | −1 |
+| Other | Nose Helm | 48% | 15 | 120 | 5 | −1 |
+| Other | Bascinet | 19% | 15 | 120 | 5 | −1 |
 
-합계: Ring 세트 — `58 iron`, `−5 DEX`, `+17 physical`; Chain — `48 iron`, `−8 DEX`, `+20 physical`; Plate — `118 iron`, `−20 DEX`, `+47 physical`. Platemail Breast에는 특이하게 `STR 70`이 필요합니다.
+결과: 링 세트 - `58 iron`, `−5 DEX`, `+17 physical`; 체인 - `48 iron`, `−8 DEX`, `+20 physical`; 플레이트 - `118 iron`, `−20 DEX`, `+47 physical`. 판금 가슴살의 특이한 요구 사항 `STR 70`은 지정된 대로 유지됩니다.
 
-## Ring Mail 방어구
+## 링메일
 
-모든 재료가 같은 구성을 사용합니다: `Gloves — 10`, `Sleeves — 14`, `Leggings — 16`, `Tunic — 18` ingots. 완전한 세트에는 `58` ingots가 필요합니다.
+각 재료는 하나의 패턴을 사용합니다: `Gloves — 10`, `Sleeves — 14`, `Leggings — 16`, `Tunic — 18` 주괴; 완전한 세트 - `58` 주괴.
 
-| 재료 | Blacksmithy | STR | 세트 물리 방어 | 세트 원소 방어 |
+| 소재 | 대장간 | STR | 키트의 물리적 보호 | 원소 방어 세트 |
 | --- | ---: | ---: | ---: | --- |
-| Rusty | 50% | 40 | 21 | 독 5 |
-| Old Cooper | 55% | 40 | 21 | 에너지 5 |
-| Dull Cooper | 60% | 40 | 21 | 화염 5 |
-| Shadow | 60% | 40 | 21 | 냉기 5 |
-| Merkite | 70% | 55 | 25 | 독 9 |
-| Cooper | 75% | 55 | 25 | 에너지 9 |
-| Bronze | 80% | 55 | 25 | 화염 9 |
-| Silver | 83% | 55 | 25 | 냉기 9 |
-| Golden | 86% | 75 | 29 | 독 13 |
-| Rose | 90% | 75 | 29 | 에너지 13 |
-| Agapite | 93% | 75 | 29 | 화염 13 |
-| Blood Rock | 95% | 75 | 29 | 냉기 13 |
-| Verite | 97% | 90 | 33 | 독 17 |
-| Valorite | 98% | 90 | 33 | 에너지 17 |
-| Mythril | 99% | 90 | 33 | 화염 17 |
-| Black Rock | 99% | 90 | 33 | 냉기 17 |
+| Rusty | 50% | 40 | 21 | poison 5 |
+| Old Cooper | 55% | 40 | 21 | energy 5 |
+| Dull Cooper | 60% | 40 | 21 | fire 5 |
+| Shadow | 60% | 40 | 21 | cold 5 |
+| Merkite | 70% | 55 | 25 | poison 9 |
+| Cooper | 75% | 55 | 25 | energy 9 |
+| Bronze | 80% | 55 | 25 | fire 9 |
+| Silver | 83% | 55 | 25 | cold 9 |
+| Golden | 86% | 75 | 29 | poison 13 |
+| Rose | 90% | 75 | 29 | energy 13 |
+| Agapite | 93% | 75 | 29 | fire 13 |
+| Blood Rock | 95% | 75 | 29 | cold 13 |
+| Verite | 97% | 90 | 33 | poison 17 |
+| Valorite | 98% | 90 | 33 | energy 17 |
+| Mythril | 99% | 90 | 33 | fire 17 |
+| Black Rock | 99% | 90 | 33 | cold 17 |
 
-## Chain Mail 방어구
+## 체인메일
 
-모든 재료의 구성: `Coif — 10`, `Leggings — 18`, `Tunic — 20` ingots. 완전한 세트에는 `48` ingots가 필요합니다.
+각 재료에 대한 구성표: `Coif — 10`, `Leggings — 18`, `Tunic — 20` 주괴; 완전한 세트 - `48` 주괴.
 
-| 재료 | Blacksmithy | STR | 세트 물리 방어 | 세트 원소 방어 |
+| 소재 | 대장간 | STR | 키트의 물리적 보호 | 원소 방어 세트 |
 | --- | ---: | ---: | ---: | --- |
-| Rusty | 52% | 50; Tunic — 90 | 24 | 독 6 |
-| Old Cooper | 57% | 50 | 24 | 에너지 8 |
-| Dull Cooper | 62% | 50 | 24 | 화염 8 |
-| Shadow | 67% | 50 | 24 | 냉기 8 |
-| Merkite | 72% | 70 | 27 | 독 9 |
-| Copper | 77% | 70 | 27 | 에너지 9 |
-| Bronze | 81% | 70 | 27 | 화염 9 |
-| Silver | 84% | 70 | 27 | 냉기 9 |
-| Golden | 87% | 90 | 31 | 독 12 |
-| Rose | 91% | 90 | 31 | 에너지 12 |
-| Agapite | 93% | 90 | 31 | 화염 12 |
-| Blood Rock | 95% | 90 | 31 | 냉기 12 |
-| Verite | 95% | 100 | 35 | 독 15 |
-| Valorite | 98% | 100 | 35 | 에너지 15 |
-| Mythril | 99% | 100 | 35 | 화염 15 |
-| Black Rock | 99% | 100 | 35 | 냉기 15 |
+| Rusty | 52% | 50; Tunic — 90 | 24 | poison 6 |
+| Old Cooper | 57% | 50 | 24 | energy 8 |
+| Dull Cooper | 62% | 50 | 24 | fire 8 |
+| Shadow | 67% | 50 | 24 | cold 8 |
+| Merkite | 72% | 70 | 27 | poison 9 |
+| Copper | 77% | 70 | 27 | energy 9 |
+| Bronze | 81% | 70 | 27 | fire 9 |
+| Silver | 84% | 70 | 27 | cold 9 |
+| Golden | 87% | 90 | 31 | poison 12 |
+| Rose | 91% | 90 | 31 | energy 12 |
+| Agapite | 93% | 90 | 31 | fire 12 |
+| Blood Rock | 95% | 90 | 31 | cold 12 |
+| Verite | 95% | 100 | 35 | poison 15 |
+| Valorite | 98% | 100 | 35 | energy 15 |
+| Mythril | 99% | 100 | 35 | fire 15 |
+| Black Rock | 99% | 100 | 35 | cold 15 |
 
-## Plate Mail 방어구
+## 플레이트 메일
 
-부위 구성: `Helm — 15`, `Gloves — 12`, `Gorget — 10`, `Sleeves — 18`, `Legs — 20`, `Platemail — 25` 또는 `Female Plate — 20`. Rusty–Silver의 `Heater Shield`에는 `18` ingots, Golden–Black Rock에는 `20`이 필요합니다. 주요 부위에는 DEX 90이 필요합니다.
+부품 다이어그램: `Helm — 15`, `Gloves — 12`, `Gorget — 10`, `Sleeves — 18`, `Legs — 20`, `Platemail — 25` 또는 `Female Plate — 20`. `Heater Shield`에는 Rusty–Silver의 경우 `18` 주괴가 필요하고 Golden–Black Rock의 경우 `20` 주괴가 필요합니다. 핵심 부품에는 DEX 90가 필요합니다.
 
-| 재료 | Blacksmithy | 주요 부위 / 방패 STR | 세트 물리 방어 | 세트 원소 방어 |
+| 소재 | 대장간 | STR 주요부품/쉴드 | 키트의 물리적 보호 | 원소 방어 세트 |
 | --- | ---: | --- | ---: | --- |
-| Rusty | 54% | 130 / 140 | 54 | 독 18 |
-| Old Cooper | 59% | 130 / 130 | 54 | 에너지 18 |
-| Dull Cooper | 64% | 140 / 130 | 56 | 화염 18 |
-| Shadow | 69% | 130 / 140 | 54 | 냉기 18 |
-| Merkite | 74% | 130 / 140 | 63 | 독 25 |
-| Cooper | 79% | 140 / 150 | 63 | 에너지 25 |
-| Bronze | 82% | 140 / 150 | 63 | 화염 25 |
-| Silver | 85% | 140 / 150 | 63 | 냉기 25 |
-| Golden | 88% | 155 / 155 | 72 | 독 32 |
-| Rose | 92% | 155 / 165 | 73 | 에너지 32 |
-| Agapite | 94% | 155 / 165 | 73 | 화염 32 |
-| Blood Rock | 96% | 155 / 165 | 73 | 냉기 32 |
-| Verite | 97% | 170 / 175 | 83 | 독 39 |
-| Valorite | 98% | 170 / 175 | 83 | 에너지 39 |
-| Mythril | 99% | 170 / 175 | 83 | 화염 39 |
-| Black Rock | 99% | 170 / 175 | 83 | 냉기 39 |
+| Rusty | 54% | 130 / 140 | 54 | poison 18 |
+| Old Cooper | 59% | 130 / 130 | 54 | energy 18 |
+| 둔한 쿠퍼 | 64% | 지정된 줄에 140 / 130 | 56 | 불 18 |
+| Shadow | 69% | 130 / 140 | 54 | cold 18 |
+| Merkite | 74% | 130 / 140 | 63 | poison 25 |
+| Cooper | 79% | 140 / 150 | 63 | energy 25 |
+| Bronze | 82% | 140 / 150 | 63 | fire 25 |
+| Silver | 85% | 140 / 150 | 63 | cold 25 |
+| Golden | 88% | 155 / 155 | 72 | poison 32 |
+| Rose | 92% | 155 / 165 | 73 | energy 32 |
+| Agapite | 94% | 155 / 165 | 73 | fire 32 |
+| Blood Rock | 96% | 155 / 165 | 73 | cold 32 |
+| Verite | 97% | 170 / 175 | 83 | poison 39 |
+| Valorite | 98% | 170 / 175 | 83 | energy 39 |
+| Mythril | 99% | 170 / 175 | 83 | fire 39 |
+| Black Rock | 99% | 170 / 175 | 83 | cold 39 |
 
-Golden–Black Rock의 `118/133 ingots`는 배합 총량과 일치하지 않습니다. Platemail+Shield는 `120`, Female Plate+Shield는 `115`입니다. 부위별 수량은 위 표를 따르십시오.
+Golden–Black Rock의 경우 결과 라인은 `118/133 ingots`라고 부르지만 주어진 레시피의 합은 Platemail+Shield의 경우 `120` 또는 Female Plate+Shield의 경우 `115`입니다. 이는 명시된 의미와 모순됩니다. 위에서는 라인별 수량이 저장됩니다.
 
-## 일반 leather
+## 일반 가죽
 
-| 분류 | 물품 | Tailoring | 자원 | 요구 조건 / 방어 |
+| 그룹 | 제품 | 재봉 | 자원 | 주장/방어 |
 | --- | --- | ---: | --- | --- |
 | Leather | Cap / Gloves / Gorget | 56 / 60 / 58% | 2 / 3 / 4 cut up lealters | STR 10; physical 1 |
 | Leather | Sleeves / Leggings / Tunic | 61 / 63 / 65% | 6 / 10 / 12 | STR 10; physical 2 / 3 / 5 |
 | Studded | Gloves / Gorget / Sleeves | 70 / 68 / 71% | 8 / 6 / 10 | STR 25; physical 2 / 2 / 3 |
 | Studded | Leggings / Tunic | 73 / 75% | 12 / 14 | STR 25; physical 4 / 6 |
-| Female | Skirt / Bustier / Shorts / Leather Armor | 62 / 64 / 62 / 65% | 6 / 6 / 7 / 8 | 속성을 알 수 없음 |
-| Female studded | Bustier / Female | 74 / 75% | 8 / 10 | 속성을 알 수 없음 |
-| 신발류 | Sandals / Shoes / Boots / Thigh | 30 / 25 / 35 / 45% | 4 / 5 / 8 / 10 | 속성을 알 수 없음 |
-| 기타 | Pillow small / medium / large | 35 / 45 / 55% | 6 / 8 / 12 | 속성을 알 수 없음 |
-| 기타 | Blank Map | 40% | 1 | 속성을 알 수 없음 |
-| 가방류 | Bag / Pouch / Backpack | 25 / 25 / 36% | 4 / 4 / 6 | 속성을 알 수 없음 |
+| 여성 | 스커트/뷔스티에/반바지/가죽 Armor | 62 / 64 / 62 / 65% | 6 / 6 / 7 / 8 | 속성이 지정되지 않았습니다 |
+| 여성 초호화 | 뷔스티에/여성 | 74 / 75% | 8 / 10 | 속성이 지정되지 않았습니다 |
+| 신발 | 샌들/신발/부츠/허벅지 | 30 / 25 / 35 / 45% | 4 / 5 / 8 / 10 | 속성이 지정되지 않았습니다 |
+| 기타 | 베개 소형/중형/대형 | 35 / 45 / 55% | 6 / 8 / 12 | 속성이 지정되지 않았습니다 |
+| 기타 | 빈 지도 | 40% | 1 | 속성이 지정되지 않았습니다 |
+| 가방 | 가방 / 파우치 / Backpack | 25 / 25 / 36% | 4 / 4 / 6 | 속성이 지정되지 않았습니다 |
 
-## 유색 leather
+## 유색 피부
 
-공통 수량 구성: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leggings 10`, `Tunic 12` 또는 `Female 12`. 흉부 부위 하나를 포함한 세트에는 해당 유형의 leather `37`이 필요합니다.
+일반 수량 체계: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leggings 10`, `Tunic 12` 또는 `Female 12`; 턱받이 1개 세트 - `37` 적절한 유형의 가죽.
 
-| 재료 | 부위 / 흉부의 Tailoring | 요구 조건 | 세트 전체 속성 |
+| 소재 | 부품/턱받이 재봉 | 요구사항 | 키트의 최종 속성 |
 | --- | --- | --- | --- |
-| Ophidian | 96% / 97% | INT 140 | 물리 25, 독 45, 에너지 45 |
-| Basilisk | 98% / 99% | INT 140 | 물리 37, 독 30, 에너지 30 |
-| Cyclopedian | 96% / 98% | INT 140 | 물리 31, 화염 30, 냉기 30 |
-| Draconian | 98% / 99% | INT 140 | 물리 43, 화염 30, 냉기 30 |
-| Nightmare | 99% / 99% | INT 170 | 물리 57, 화염 40, 에너지 40 |
+| Ophidian | 96% / 97% | INT 140 | physical 25, poison 45, energy 45 |
+| Basilisk | 98% / 99% | INT 140 | physical 37, poison 30, energy 30 |
+| Cyclopedian | 96% / 98% | INT 140 | physical 31, fire 30, cold 30 |
+| Draconian | 98% / 99% | INT 140 | physical 43, fire 30, cold 30 |
+| Nightmare | 99% / 99% | INT 170 | physical 57, fire 40, energy 40 |
 
-## 특수 세트
+## 특수 키트
 
-| 세트 | 요구 조건과 자원 |
+| 키트 | 요구 사항 및 리소스 |
 | --- | --- |
-| Dwarven Armor | 모든 부위에 위험한 던전에서 얻는 scroll, `Holy Wire`(Tinkering으로 10 Holy ingots를 사용해 제작), 그리고 해당 Blood Rock, Valorite, Verite, Mythrill, Black Rock 방어구 부위가 필요합니다. 요구 조건: STR 175, DEX 90; 수명: 7일. |
-| Elven Armor | 모든 부위에 scroll, `Green Band`, 그리고 해당 Valorite, Verite, Mythrill, Black Rock 방어구 부위가 필요합니다. 요구 조건: DEX 175, INT 80. Green Band 획득 방법은 제공되지 않습니다. |
-| Necromant Armor | INT 175가 필요합니다. 배합과 나머지 속성은 제공되지 않습니다. |
-| Wyrm leather | `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`를 제작할 수 있습니다. 일반 leather에 Tailor tools를 사용하고, 유색 leather는 backpack 안에 두어야 합니다. 기술 요구치, 수량, 속성은 제공되지 않습니다. |
+| 드워프 Armor | 각 부품에 대해: 위험한 던전, `Holy Wire`(10 신성한 주괴에서 Tinkering) 및 Blood Rock, Valorite, Verite, Mythrill 및 Black Rock 갑옷의 해당 부분을 스크롤합니다. 요구 사항 STR 175, DEX 90; 평생 7일. |
+| 엘프 Armor | 각 부품: 스크롤, `Green Band` 및 Valorite, Verite, Mythrill 및 Black Rock 방어구의 해당 부품. 요구사항 DEX 175, INT 80. 그린밴드 전리품에 대한 설명이 잘려서 완성되지 않았습니다. |
+| 네크로맨트 Armor | 속성 및 요구사항 INT 175는 표시되지만 레시피는 표시되지 않습니다. |
+| 웜 가죽 | 패치는 `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`를 추가합니다. 재단 도구는 일반 가죽에 적용되며, 유색 가죽은 backpack이어야 합니다. 스킬, 수량, 속성은 지정되지 않습니다. |
 
-함께 보기: [제작](KO-Age-of-Power-Crafting), [Tinkering과 뼈 방어구](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+참고: [제작](KO-Age-of-Power-Crafting), [땜질 및 뼈 갑옷](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

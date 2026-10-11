@@ -1,19 +1,21 @@
-# Age of Power — Tailoring、Alchemy、Cooking
+[Українська](Age-of-Power-Crafting-Consumables) · [Русский](RU-Age-of-Power-Crafting-Consumables) · [English](EN-Age-of-Power-Crafting-Consumables) · [Deutsch](DE-Age-of-Power-Crafting-Consumables) · [Français](FR-Age-of-Power-Crafting-Consumables) · [Italiano](IT-Age-of-Power-Crafting-Consumables) · [Español](ES-Age-of-Power-Crafting-Consumables) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables) · [日本語](JA-Age-of-Power-Crafting-Consumables) · [한국어](KO-Age-of-Power-Crafting-Consumables)
 
-[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — 仕立て、錬金術、料理
 
-[Tailoring — 布製品](#tailoring--布製品) · [Alchemy — ポーションと石](#alchemy--ポーションと石) · [防具への魔法注入](#防具への魔法注入) · [Cooking レシピ](#cooking-レシピ)
+[Age of Power](JA-Age-of-Power) · [出典](JA-Age-of-Power-Sources)
+
+[仕立て - 布製品](#仕立て---布製品) · [錬金術 - ポーションと石](#錬金術---ポーションと石) ​​· [魔法の鎧の含浸](#魔法の鎧の含浸) · [料理](#料理)
 
 
-[クラフト成果物ギャラリー →](JA-Age-of-Power-Crafting-Consumables-Gallery)
+[製作実績ギャラリー →](JA-Age-of-Power-Crafting-Consumables-Gallery)
 
-## Tailoring — 布製品
+## 仕立て - 布製品
 
-コンパクト行の形式: `item — Tailoring%; cut cloth`。
+コンパクトな文字列でフォーマットします: `изделие — Tailoring%; cut cloth`。
 
-### 頭装備
+### 帽子
 
-| アイテム | Tailoring | Cut cloth 数 |
+|製品 |仕立て |カット布 | 写真
 | --- | ---: | ---: |
 | Bandana | 1% | 2 |
 | Skullcap | 1% | 3 |
@@ -24,19 +26,19 @@
 | Jester Hat / Wizard Hat | 7% | 15 |
 | Bandana Agility | Tailoring 99%, Magery 99%, Archery 99% | 2 Green Band + 50 Bloodmoss + 50 Mandrake |
 
-### 衣服と寝具
+### 衣類と寝具
 
-| グループ | アイテム — Tailoring%; cut cloth 数 |
+|グループ | Products - Tailoring%; cut cloth |
 | --- | --- |
 | Body | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
-| Special | Quality Hood — `?%; ? cut cloth`。値は不明 |
+|スペシャル |高品質フード - `?%; ? cut cloth`;値が指定されていません |
 | Bedding | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
 | Pants | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
 | Clothes | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
 
-### 装飾
+### 装飾品
 
-| アイテム | バリエーション | Tailoring | Cut cloth 数 |
+|製品 |オプション |仕立て |カット布 | 写真
 | --- | ---: | --- | ---: |
 | Small Banner | 1 | 60% | 20 |
 | Banner | 3 | 65 / 70 / 75% | 30 |
@@ -45,13 +47,13 @@
 | Tapestry | 4 | 91% | 70 |
 | Rug | 8 | 80% | 30 |
 
-Tailoring の索引ページには、ほかの独立レシピはありません。
+Tailoring インデックス ページには、独立した追加レシピは示されていません。
 
-## Alchemy — ポーションと石
+## 錬金術 - ポーションと石
 
-通常のクラフトには mortar/pestle、試薬、容器が必要です。
+通常の工作には乳鉢・乳棒、試薬、容器が必要です。
 
-| アイテム | Alchemy | 試薬 | 用途 |
+|製品 |錬金術 |試薬 |目的地 |
 | --- | ---: | --- | --- |
 | Greater Heal / Heal / Lesser Heal | 85 / 45 / 30% | 7 / 3 / 1 Ginseng | HP |
 | Total Refresh / Refresh | 50 / 25% | 5 / 1 Black Pearl | Stamina |
@@ -61,19 +63,19 @@ Tailoring の索引ページには、ほかの独立レシピはありません�
 | Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | Strength |
 | Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | Explosion |
 | Nightsight | 1% | 1 Spider Silk | Night sight |
-| Shrink | 90% | Batwing + Wyrm heart。数量は不明 | ペット縮小 |
-| Lesser Shrink | 85% | Batwing。数量は不明 | ペット縮小 |
-| Stone of Justice | 90% | 100 Emeralds | Elven robe の部品 |
-| Stone of Valor | 90% | 100 Rubies | Nightmare robe の部品 |
-| Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit の部品 |
+|縮小 | 90% |バットウィング + ワームの心臓;数量は指定されていません |ペットシュリンク |
+|より少ない収縮 | 85% |バットウィング。数量は指定されていません |ペットシュリンク |
+| Stone of Justice | 90% | 100 Emeralds | Elven robe component |
+| Stone of Valor | 90% | 100 Rubies | Nightmare robe component |
+| Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit component |
 
-Alchemy の本は Moonglow の座標 `4685, 1408` にあります。
+錬金術の本はムーングロウ、座標`4685, 1408`にあります。
 
-## 防具への魔法注入
+## 魔法の鎧の含浸
 
-すべてのバリエーションに `Heating Stand + Empty Vessel` が必要です。
+すべてのオプションには `Heating Stand + Empty Vessel` が必要です。
 
-| 種類 / レベル | Alchemy | Ingots 素材 | ボーナス |
+| 種類/レベル | Alchemy | Ingots | ボーナス |
 | --- | ---: | --- | ---: |
 | Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | cold +2 |
 | Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | cold +3 |
@@ -88,13 +90,13 @@ Alchemy の本は Moonglow の座標 `4685, 1408` にあります。
 | Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | energy +3 |
 | Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | energy +4 |
 
-## Cooking レシピ
+## 料理
 
-数値の数量と必要スキルは不明です。
+指定されたデータには数値や必要なスキルが示されていません。
 
-### 下ごしらえ
+### ブランク
 
-| 最初の材料 | 操作 / 二つ目の材料 | 結果 |
+|最初のコンポーネント |アクション / 2 番目のコンポーネント |結果 |
 | --- | --- | --- |
 | Wheat | Mill | Sack of flour |
 | Water | Flour | Dough |
@@ -102,9 +104,9 @@ Alchemy の本は Moonglow の座標 `4685, 1408` にあります。
 | Flour | Sweet dough | Cake mix |
 | Sweet dough | Honey | Cookie mix |
 
-### 未加熱料理
+### 生の料理
 
-| ベース | 二つ目の材料 | 結果 |
+|ベース | 2 番目のコンポーネント |結果 |
 | --- | --- | --- |
 | Dough | Egg | Uncooked quiche |
 | Dough | Raw meat | Unbaked meat pie |
@@ -115,15 +117,16 @@ Alchemy の本は Moonglow の座標 `4685, 1408` にあります。
 | Dough | Apple | Unbaked apple pie |
 | Dough | Pumpkin | Unbaked pumpkin pie |
 
-加熱すると Dough、Cookie mix、Cake mix、Sweet dough、および上記の未加熱料理が対応する完成品になります。Raw Bird、Chicken leg、Fish steak、Eggs、Raw lamb、Raw ribs も加熱で調理できます。
+熱により、生地、クッキーミックス、ケーキミックス、スイート生地、およびリストに記載されている未調理の料理が、対応する焼き菓子に変わります。加熱調理では、生の鳥、鶏の脚、魚のステーキ、卵、生の子羊、生のリブも調理できます。
 
-一覧にはさらに、dough から作る French/loaf bread、quiche、apple・peach・Fruit Basket・ribs・pumpkin の pie、sausages・cheese・ribs の pizza、Sweet から作る cake/muffins、Bowl corn、Bowl peaches、Bowl lettuce、apple・coconut・banana・wine・lemon・grape を詰めた Bird、飲み物があります。
+さらに、生地から作るフランスパン/食パンもリストされています。キッシュ。リンゴ、桃、フルーツバスケット、リブ、カボチャのパイ。ソーセージ、チーズ、リブのピザ。 Sweet のケーキ/マフィン。ボウルコーン。ボウルの桃。レタスをボウルに入れます。リンゴ、ココナッツ、バナナ、ワイン、レモン、またはブドウを詰めた鳥。飲み物。
 
-### Cooking の不明点
+### 不確実性 料理
 
-- 構造化された表には `Sweet dough + Honey → Cookie mix` とありますが、本文には `Sweet dough + Bowl flour` とあり、内容が矛盾しています。
-- Ale/Pitcher ale は `…` の中に隠され、Absent は秘密と説明されています。
+- 構造表には `Sweet dough + Honey → Cookie mix` と記載されており、テキストには `Sweet dough + Bowl flour` と記載されています。定式化は互いに矛盾します。
+- エール/ピッチャーエールは`…`として非表示となり、欠席はシークレットとなります。
+- 数量/スキルが指定されていない場合、Wiki は値を置き換えません。
 
-関連項目: [クラフト](JA-Age-of-Power-Crafting)、[革と防具](JA-Age-of-Power-Crafting-Armor)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+参照：[クラフト](JA-Age-of-Power-Crafting)、[革と鎧](JA-Age-of-Power-Crafting-Armor)、[いじくり](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)

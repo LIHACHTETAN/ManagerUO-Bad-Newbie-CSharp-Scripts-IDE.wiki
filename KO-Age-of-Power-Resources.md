@@ -1,22 +1,26 @@
-# Age of Power — 자원
+[Українська](Age-of-Power-Resources) · [Русский](RU-Age-of-Power-Resources) · [English](EN-Age-of-Power-Resources) · [Deutsch](DE-Age-of-Power-Resources) · [Français](FR-Age-of-Power-Resources) · [Italiano](IT-Age-of-Power-Resources) · [Español](ES-Age-of-Power-Resources) · [繁體中文](ZH-TW-Age-of-Power-Resources) · [日本語](JA-Age-of-Power-Resources) · [한국어](KO-Age-of-Power-Resources)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 리소스
 
-[금속과 ingots](#금속과-ingots) · [목재와 boards](#목재와-boards) · [가죽, 천 및 잔해](#가죽-천-및-잔해) · [일반 Alchemy 시약](#일반-alchemy-시약) · [고유 시약](#고유-시약) · [Gemstones 및 Alchemy stones](#gemstones-및-alchemy-stones) · [기계 구성품](#기계-구성품) · [퀘스트 및 희귀 구성품](#퀘스트-및-희귀-구성품) · [추가 참고](#추가-참고)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
 
+[금속 및 주괴](#금속-및-잉곳) · [나무 및 판자](#나무와-보드) · [가죽, 천 및 잔해](#피부-직물-및-잔해) · [일반 연금 시약](#일반적인-연금술-시약) · [고유 시약](#독특한-시약) · [보석 및 연금석](#보석과-연금술-돌) · [기계 부품](#기계-부품) · [퀘스트 및 희귀 부품](#퀘스트-및-희귀-구성-요소) · [지정되지 않은 값](#지정되지-않은-값)
+
+
+> 지정된 레시피의 재료 색인입니다. 추출 방법은 알려진 경우에만 표시됩니다. 드롭 확률과 횟수는 추측되지 않습니다.
 
 <a id="metals-and-ingots"></a>
-## 금속과 ingots
+## 금속 및 잉곳
 
-| 계열 | 재료 | 용도 |
+| 가족 | 재료 | 어디에 사용되나요 |
 | --- | --- | --- |
-| 기본 금속 | Iron | 일반 무기와 방어구, Tinkering, 기계 장치, 도구, Carpentry addons |
-| 유색 금속 | Rusty, Old Copper/Cooper, Dull Copper/Cooper, Shadow, Merkite, Copper/Cooper, Bronze, Silver, Golden, Rose, Agapite, Blood Rock, Verite, Valorite, Mythril/Mythrill, Black Rock | Ring/Chain/Plate, 강화 무기, 장신구, 저항 영약, 뼈 방어구 |
-| 희귀 금속 | Holy | Holy Wire, Magic Key, 능력치 장신구 및 특수 조리법 |
+| 비금속 | 철 | 재래식 무기 및 갑옷, 땜질, 메커니즘, 도구, 목공 애드온 |
+| 금속 금속 | 러스티, 올드 구리/쿠퍼, 둔한 구리/쿠퍼, 섀도우, 머카이트, 구리/쿠퍼, 브론즈, 실버, 골든, 로즈, 아가파이트, 블러드 록, 베리테, 발로라이트, 미스릴/미스릴, 블랙 록 | 반지/체인/플레이트, 강화무기, 장신구, 저항 엘릭서, 뼈갑옷 |
+| 희귀금속 | 거룩한 | 홀리와이어, 마법의 열쇠, 능력치 장신구, 특별한 레시피 |
 
-`Copper/Cooper`, `Coper`, `Mythril/Mythrill` 철자는 모두 조리법에 등장하며 사용된 곳에서 그대로 유지합니다. 전체 수량은 [방어구](KO-Age-of-Power-Crafting-Armor), [무기](KO-Age-of-Power-Crafting-Weapons), [Tinkering](KO-Age-of-Power-Crafting-Tinkering)을 참고하십시오.
+여러 철자가 사용됩니다: `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; 지정된 옵션은 레시피에 유지됩니다. 전체 수량: [방어구](KO-Age-of-Power-Crafting-Armor), [무기](KO-Age-of-Power-Crafting-Weapons), [팅커링](KO-Age-of-Power-Crafting-Tinkering).
 
-### 일반 ingot 외형
+### 표준 잉곳의 종류
 
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
@@ -28,70 +32,70 @@
 | --- | --- | --- |
 | ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
 
-이 이미지는 각 ingot 유형의 일반 외형을 보여 줍니다. Age of Power 고유 금속을 나타내지는 않습니다.
+이 이미지는 각 유형의 잉곳의 표준 외관을 보여줍니다. 고유한 Age of Power 금속의 경우 다른 재료의 유사한 그림으로 대체되지 않습니다.
 
 <a id="wood-and-boards"></a>
-## 목재와 boards
+## 나무와 보드
 
-| 단계 | 유형 |
+| 레벨 | 유형 |
 | --- | --- |
-| 기본 | Normal, Pitch, Flexible, Olive, Burnt |
-| 중간 | Orcish, Limber, Sonorous, Sulfuric, Redwood, Fragrant |
-| 상위 | Sparkling, Dracaena, Elven, Glacial, Gnome, Fumed, Holy |
-| 추가 Bowcraft 이름 | logs “of the gods” |
+| Base | Normal, Pitch, Flexible, Olive, Burnt |
+| Middle | Orcish, Limber, Sonorous, Sulfuric, Redwood, Fragrant |
+| High | Sparkling, Dracaena, Elven, Glacial, Gnome, Fumed, Holy |
+| 추가 제목: Bowcraft | "신들"의 기록 - 수정 없이 저장된 이름 |
 
-각 boards 유형은 해당 logs로 만듭니다. 생산량, 기술 요구치 및 가구는 [Carpentry](KO-Age-of-Power-Crafting-Carpentry)에, 활은 [무기와 Bowcraft](KO-Age-of-Power-Crafting-Weapons)에 있습니다.
+각 보드는 해당 로그에서 생성됩니다. 정확한 출구와 스킬, 가구는 [목공](KO-Age-of-Power-Crafting-Carpentry)에 있습니다. 활 - [무기 및 활공예](KO-Age-of-Power-Crafting-Weapons).
 
-### 기본 목재 재료
+### 기본 목재 재료의 종류
 
 | Plain Log | Boards |
 | --- | --- |
 | ![Plain Log](images/aop/resources/log-plain.gif) | ![Boards](images/aop/resources/boards-standard.gif) |
 
-이 기본 이미지는 Age of Power의 유색 또는 고유 목재 유형을 대신하지 않습니다.
+Age of Power 색상 및 고유 품종의 경우, 본 기본 이미지는 대체 이미지로 사용되지 않습니다.
 
 <a id="leather-cloth-and-remains"></a>
-## 가죽, 천 및 잔해
+## 피부, 직물 및 잔해
 
-| 자원 | 용도 또는 참고 |
+| 자원 | 신청/참고사항 |
 | --- | --- |
-| cut up lealters / ordinary leather | 일반 leather/studded 방어구, 신발 및 가방; `lealters` 철자는 그대로 유지 |
-| Ophidian leather | Mage leather armor: poison + energy 보호 |
-| Basilisk leather | Mage leather armor: poison + energy 보호 |
-| Cyclopedian leather | Mage leather armor: fire + cold 보호 |
-| Draconian leather | Mage leather armor: fire + cold 보호 |
-| Nightmare leather | 상위 Mage leather armor |
-| Wyrm leather | Kilt, female studded 및 boots; 조리법에 ordinary leather도 필요 |
-| cut cloth | 의류, 침구, 깃발, 양탄자 및 쿠션 가구 |
-| hides | Carpentry의 Wooden throne 및 trophies |
+| 컷업 가죽 / 일반 가죽 | 단순한 가죽/초호화 갑옷, 신발, 가방; 철자 `lealters` 수정 없이 그대로 유지됨 |
+| Ophidian leather | Mage leather armor: poison + energy protection |
+| Basilisk leather | Mage leather armor: poison + energy protection |
+| Cyclopedian leather | Mage leather armor: fire + cold protection |
+| Draconian leather | Mage leather armor: fire + cold protection |
+| Nightmare leather | High-tier mage leather armor |
+| 웜 가죽 | 킬트, 여성 스터드, 부츠; 패치도 일반 가죽이 필요하지만 수량/기술을 나타내지 않습니다 |
+| 천을 잘라 | 장식품, 침구, 배너, 러그, 쿠션 가구 |
+| hides | 목공소의 나무 왕좌와 트로피 |
 | Daemon bones | Daemon Bone Armor |
-| Wyrm bone + Wyrm heart | Wyrm Bone Armor; Wyrm heart는 Shrink에도 사용 |
+| 웜 뼈 + 웜 심장 | 벌레 뼈 Armor; 웜 하트는 Shrink |
 
-### 기본 hides
+### 기본 가죽의 모습
 
 | Plain Hides |
 | --- |
 | ![Plain Hides](images/aop/resources/leather-plain-hides.gif) |
 
-이 이미지는 일반 hides만 나타내며 Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare 또는 Wyrm leather를 나타내지 않습니다.
+이 이미지는 일반 가죽에만 적용되며 Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare 또는 Wyrm 가죽을 나타내지 않습니다.
 
 <a id="ordinary-alchemical-reagents"></a>
-## 일반 Alchemy 시약
+## 일반적인 연금술 시약
 
-| 시약 | 획득 | 주요 용도 |
+| 시약 | 특정 획득 방법 | 주요 응용 프로그램 |
 | --- | --- | --- |
 | Black Pearl | Fishing | Refresh |
-| Blood Moss | 시체 Skinning | Agility; Bandana Agility; 능력치 장신구 |
+| Blood Moss | Skinning corpses | Agility; Bandana Agility; stat jewelry |
 | Garlic | Gardening | Cure |
 | Ginseng | Gardening | Heal |
-| Mandrake | Gardening 및 Lumberjacking | Strength; 능력치 장신구 |
-| Nightshade | Gardening 및 Lumberjacking | Poison; 능력치 장신구 |
-| Spider Silk | spiders Skinning | Nightsight |
+| 맨드레이크 | 원예 및 벌목 | Strength; 통계 보석 |
+| 밤의 그늘 | 원예 및 벌목 | Poison; 통계 보석 |
+| Spider Silk | Skinning spiders | Nightsight |
 | Sulfurous Ash | Mining | Explosion |
 
 ### 일반 시약 이미지
 
-각 이미지는 같은 행의 자원에 해당합니다.
+각 이미지는 동일한 행의 리소스에 해당합니다.
 
 | 이미지 | 자원 |
 | --- | --- |
@@ -105,20 +109,22 @@
 | ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
 <a id="unique-reagents"></a>
-## 고유 시약
+## 독특한 시약
 
-| 시약 | 획득 | 용도 |
+| 시약 | 특정 획득 방법 | 신청 |
 | --- | --- | --- |
-| Blackmoor | 시체 Skinning | Mana regeneration ring |
+| Blackmoor | Skinning corpses | Mana regeneration ring |
 | Bloodspawn | Fire Wyrm | Draconian Staff |
-| Eye of Newt / Eyes Newt | 시체 Skinning | +2 능력치 장신구 |
-| Fertile Dirt | Tarantula의 Terathan Queen | Move regeneration ring |
+| Eye of Newt / Eyes Newt | Skinning corpses | +2 stat jewelry |
+| Fertile Dirt | 타란툴라의 테라단 여왕 | Move regeneration ring |
 | Serpent Scales | Basilisk | Staff Basilisk |
 | Volcanic Ash | Lord of Abyss | Harmful Staff, Reflection Bracelet |
-| Obsidian | “on orns”의 마법 NPC | Unicorn Staff |
-| Dead Wood | “on orns”의 마법 NPC 및 Drevodriada | Life regeneration ring |
+| 흑요석 | 마법 같은 NPC "on orns" - 그대로 보존된 문구 | 유니콘 직원 |
+| Dead 나무 | 마법의 NPC “onns” 및 Drevodriada | Life 재생링 |
 
-### 고유 시약 이미지
+이 시약의 양과 드롭률은 명시되어 있지 않습니다.
+
+### 독특한 시약 이미지
 
 | 이미지 | 자원 |
 | --- | --- |
@@ -132,18 +138,18 @@
 | ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
 <a id="gemstones-and-alchemy-stones"></a>
-## Gemstones 및 Alchemy stones
+## 보석과 연금술 돌
 
-| 자원 | 조리법 또는 용도 |
+| 자원 | 레시피/적용 |
 | --- | --- |
-| Emeralds | 100 → Alchemy 90%에서 Stone of Justice |
-| Rubies | 100 → Alchemy 90%에서 Stone of Valor |
-| Star Sapphires | 100 → Alchemy 90%에서 Sapphire Stone |
-| Stone of Justice | Elven robe의 구성품 |
-| Stone of Valor | Nightmare robe의 구성품 |
-| Sapphire Stone | Katana of Spirit의 구성품 |
+| 에메랄드 | 100 → 연금술을 이용한 정의의 돌 90% |
+| 루비 | 100 → 연금술이 적용된 용맹의 돌 90% |
+| Star Sapphires | 100 → 연금술이 적용된 사파이어석 90% |
+| 정의의 돌 | 엘프 로브 구성 요소 |
+| 용맹의 돌 | 악몽 로브 구성요소 |
+| 사파이어 스톤 | 영혼 구성 요소의 카타나 |
 
-### Alchemy stone 이미지
+### 연금술 돌 이미지
 
 | 이미지 | 자원 |
 | --- | --- |
@@ -152,21 +158,21 @@
 | ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
 <a id="mechanical-components"></a>
-## 기계 구성품
+## 기계 부품
 
-| 자원 | 제작 또는 용도 |
+| 자원 | 생성 방법/사용 위치 |
 | --- | --- |
-| Gears, Springs, Hinge | Tinkering 부품 |
+| Gears, Springs, Hinge | Tinkering parts |
 | Iron / Agapite / Mythril Crossbow Gears | Crossbows |
-| Iron, Copper, Silver, Gold, Valorite, Holy Wire | Crossbows, 특수 방어구 및 기타 아이템 |
-| Bowstring | 대부분의 강화 bows |
-| Heating Stand + Empty Vessel | 마법 저항 방어구 영약 |
+| 철, 구리, 은, Gold, 발로라이트, 성선 | 석궁, 특수 갑옷 및 아이템 |
+| 현 | 가장 많이 업그레이드된 활 |
+| 가열 스탠드 + 빈 용기 | 마법 저항 갑옷 비약 |
 
-정확한 조리법은 [Tinkering](KO-Age-of-Power-Crafting-Tinkering)에 있습니다.
+정확한 레시피는 [팅커링](KO-Age-of-Power-Crafting-Tinkering)에 있습니다.
 
-### 기계 구성품 이미지
+### 기계 부품 이미지
 
-| 이미지 | 구성품 |
+| 이미지 | 구성요소 |
 | --- | --- |
 | ![Gears](images/aop/resources/component-gears.jpg) | Gears |
 | ![Hinge](images/aop/resources/component-hinge.jpg) | Hinge |
@@ -183,24 +189,23 @@
 | ![Heating Stand](images/aop/resources/component-heating-stand.jpg) | Heating Stand |
 | ![Empty Vessel](images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
 
-## 퀘스트 및 희귀 구성품
+## 퀘스트 및 희귀 구성 요소
 
-| 자원 | 용도 |
+| 자원 | 목적지 |
 | --- | --- |
-| essence of fireproof | Arcane 무기 계통; Benedict에게 교환으로도 획득 |
-| essence of poisonous blood | Poison Blood Crossbow 업그레이드 |
-| essence of boiling blood | Fire Blood Crossbow 업그레이드 |
-| Green Band | Elven Armor 및 Bandana Agility |
-| Scroll / instruction scroll | Dwarven/Elven armor 및 일부 고유 무기; 획득 지점은 조리법에 따라 다름 |
-| skull | Carpentry의 Standard Shield / Standard Skull |
+| 방화의 본질 | 신비한 무기 사슬; 퀘스트 페이지에 따라 베네딕트에게서도 보상/거래 |
+| essence of poisonous blood | Poison Blood Crossbow upgrade |
+| essence of boiling blood | Fire Blood Crossbow upgrade |
+| 그린밴드 | Elven Armor 및 반다나 민첩성; 채굴에 관한 텍스트가 중단됨 |
+| 스크롤/명령 스크롤 | 드워프/엘프 갑옷 및 일부 독특한 무기 구체적인 픽업 위치는 처방에 따라 다름 |
+| skull | Standard Shield / Standard Skull Carpentry |
 | Piano Parts, Black Piano Boards, Big Piano Board, Black Piano Legs | Piano |
 
-## 추가 참고
+## 지정되지 않은 값
 
-- Wyrm leather 조리법에는 수량, 기술 요구치 또는 속성이 없습니다.
-- Vanquishing 이후의 최종 Arcane 무기 재료는 여기에 나열되지 않고 게임에 표시됩니다.
-- 이 안내서에서 별도의 명확한 이미지가 없는 그룹: 위에 표시되지 않은 고유 금속; 유색 및 고유 logs/boards; cut leather, colored leather, Wyrm leather, Wyrm bone, Wyrm heart; 가공하지 않은 gemstones; Bowstring; essences; Green Band; Piano Parts.
+- 대부분의 주괴, 원목, 유색 가죽을 얻는 방법은 사용된 표에 설명되어 있지 않습니다.
+- Wyrm 가죽의 수량, 기술 및 속성은 지정되지 않습니다.
+- 희귀 시약의 경우 드롭률과 평균 수량은 표시되지 않습니다.
+- Vanquishing 이후 최종 아케인 무기 재료는 게임에 표시되지만 공개적으로 나열되지는 않습니다.
 
-함께 보기: [제작](KO-Age-of-Power-Crafting), [방어구](KO-Age-of-Power-Crafting-Armor), [무기](KO-Age-of-Power-Crafting-Weapons), [Carpentry](KO-Age-of-Power-Crafting-Carpentry), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [Tailoring/Alchemy/Cooking](KO-Age-of-Power-Crafting-Consumables).
-
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

@@ -1,15 +1,17 @@
-# Age of Power — галерея Tinkering
+[Українська](Age-of-Power-Crafting-Tinkering-Gallery) · [Русский](RU-Age-of-Power-Crafting-Tinkering-Gallery) · [English](EN-Age-of-Power-Crafting-Tinkering-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering-Gallery) · [Français](FR-Age-of-Power-Crafting-Tinkering-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Tinkering-Gallery) · [Español](ES-Age-of-Power-Crafting-Tinkering-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) · [日本語](JA-Age-of-Power-Crafting-Tinkering-Gallery) · [한국어](KO-Age-of-Power-Crafting-Tinkering-Gallery)
+
+# Age of Power - галерея Tinkering
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Parts and mechanisms](#parts-and-mechanisms) · [Keys](#keys) · [Jewelry](#jewelry) · [Regeneration rings](#regeneration-rings) · [Stat jewelry](#stat-jewelry) · [Carpentry tools](#carpentry-tools) · [Tools](#tools) · [Wires](#wires) · [Containers](#containers) · [Utensils](#utensils) · [Lighting](#lighting) · [Daemon Bone Armor](#daemon-bone-armor) · [House addons](#house-addons) · [Wyrm Bone Armor](#wyrm-bone-armor)
+[Частини та механізми](#частини-та-механізми) · [Ключі](#ключі) · [Ювелірні вироби](#ювелірні-вироби) · [Кільця регенерації](#регенераційні-кільця) · [Статистичні прикраси](#стат-ювелірні-вироби) · [Столярні інструменти](#столярні-інструменти) · [Інструменти](#інструменти) · [Дроти](#провід) · [Контейнери](#контейнери) · [Посуд](#посуд) · [Освітлення](#освітлення) · [Кістка демона Armor](#daemon-bone-armor) · [Будинок додатки](#додатки-до-будинку) · [Wyrm Bone Armor](#кістка-змея-armor)
 
 
-Галерея готовых предметов Tinkering Age of Power.
+Галерея готових предметів Tinkering Age of Power.
 
-[← Рецепты и параметры](Age-of-Power-Crafting-Tinkering) · [Все разделы крафта](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+[← Рецепти та параметри](Age-of-Power-Crafting-Tinkering) · [Всі розділи крафту](Age-of-Power-Crafting) · [Ресурси](Age-of-Power-Resources)
 
-## Parts and mechanisms
+## Частини та механізми
 
 | Вид | Результат |
 |---|---|
@@ -20,7 +22,7 @@
 | ![Agapite Crossbow Gears — Age of Power](images/aop/crafting/tinkering/agapite-crossbow-gears.jpg) | **Agapite Crossbow Gears** |
 | ![Mythril Crossbow Gears — Age of Power](images/aop/crafting/tinkering/mythril-crossbow-gears.jpg) | **Mythril Crossbow Gears** |
 
-## Keys
+## Ключі
 
 | Вид | Результат |
 |---|---|
@@ -29,7 +31,7 @@
 | ![Golden Key — Age of Power](images/aop/crafting/tinkering/golden-key.png) | **Golden Key** |
 | ![Magik Key — Age of Power](images/aop/crafting/tinkering/magik-key.png) | **Magik Key** |
 
-## Jewelry
+## Ювелірні вироби
 
 | Вид | Результат |
 |---|---|
@@ -46,7 +48,7 @@
 | ![Bracelet of reflection — Age of Power](images/aop/crafting/tinkering/bracelet-of-reflection.jpg) | **Bracelet of reflection** |
 | ![Improved Bracelet of reflection — Age of Power](images/aop/crafting/tinkering/bracelet-of-reflection.jpg) | **Improved Bracelet of reflection** |
 
-## Regeneration rings
+## Регенераційні кільця
 
 | Вид | Результат |
 |---|---|
@@ -54,7 +56,7 @@
 | ![Ring of life regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-life-regeneration.jpg) | **Ring of life regeneration** |
 | ![Ring of move regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-move-regeneration.jpg) | **Ring of move regeneration** |
 
-## Stat jewelry
+## Стат ювелірні вироби
 
 | Вид | Результат |
 |---|---|
@@ -83,7 +85,7 @@
 | ![Bracelet of Ability (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Ability (+2 bracelet)** |
 | ![Bracelet of Legerity (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Legerity (+2 bracelet)** |
 
-## Carpentry tools
+## Столярні інструменти
 
 | Вид | Результат |
 |---|---|
@@ -94,7 +96,7 @@
 | ![Dovetail Saw — Age of Power](images/aop/crafting/tinkering/dovetail-saw.jpg) | **Dovetail Saw** |
 | ![Dowetail Saw — Age of Power](images/aop/crafting/tinkering/dowetail-saw.jpg) | **Dowetail Saw** |
 
-## Tools
+## Інструменти
 
 | Вид | Результат |
 |---|---|
@@ -115,7 +117,7 @@
 | ![Pickaxe — Age of Power](images/aop/crafting/tinkering/pickaxe.jpg) | **Pickaxe** |
 | ![Showel — Age of Power](images/aop/crafting/tinkering/showel.jpg) | **Showel** |
 
-## Wires
+## Провід
 
 | Вид | Результат |
 |---|---|
@@ -126,7 +128,7 @@
 | ![Valorite Wire — Age of Power](images/aop/crafting/tinkering/valorite-wire.jpg) | **Valorite Wire** |
 | ![Holy Wire — Age of Power](images/aop/crafting/tinkering/holy-wire.jpg) | **Holy Wire** |
 
-## Containers
+## Контейнери
 
 | Вид | Результат |
 |---|---|
@@ -139,7 +141,7 @@
 | ![Glass Pitcher — Age of Power](images/aop/crafting/tinkering/glass-pitcher.jpg) | **Glass Pitcher** |
 | ![Empty Flask — Age of Power](images/aop/crafting/tinkering/empty-flask.jpg) | **Empty Flask** |
 
-## Utensils
+## Посуд
 
 | Вид | Результат |
 |---|---|
@@ -154,7 +156,7 @@
 | ![Jars — Age of Power](images/aop/crafting/tinkering/jars.jpg) | **Jars** |
 | ![Vials — Age of Power](images/aop/crafting/tinkering/vials.jpg) | **Vials** |
 
-## Lighting
+## Освітлення
 
 | Вид | Результат |
 |---|---|
@@ -181,7 +183,7 @@
 | ![Daemon Bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Daemon Bone Arms** |
 | ![Daemon Bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Daemon Bone Leggings** |
 
-## House addons
+## Додатки до будинку
 
 | Вид | Результат |
 |---|---|
@@ -190,7 +192,7 @@
 | ![Large Forge — Age of Power](images/aop/crafting/tinkering/large-forge.png) | **Large Forge** |
 | ![Fireplace — Age of Power](images/aop/crafting/tinkering/fireplace.jpg) | **Fireplace** |
 
-## Wyrm Bone Armor
+## Кістка змея Armor
 
 | Вид | Результат |
 |---|---|
@@ -200,4 +202,4 @@
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

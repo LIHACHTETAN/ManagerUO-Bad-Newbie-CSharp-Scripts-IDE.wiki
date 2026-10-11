@@ -1,8 +1,10 @@
+[Українська](API-UO-WaitingForMenu) · [Русский](RU-API-UO-WaitingForMenu) · [English](EN-API-UO-WaitingForMenu) · [Deutsch](DE-API-UO-WaitingForMenu) · [Français](FR-API-UO-WaitingForMenu) · [Italiano](IT-API-UO-WaitingForMenu) · [Español](ES-API-UO-WaitingForMenu) · [繁體中文](ZH-TW-API-UO-WaitingForMenu) · [日本語](JA-API-UO-WaitingForMenu) · [한국어](KO-API-UO-WaitingForMenu)
+
 # UO.WaitingForMenu
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 int UO.WaitingForMenu(object? arg0);
@@ -12,27 +14,93 @@ int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3);
 int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
 ```
 
-Ограниченно ждёт нужное количество появлений server menu.
+Обмежено чекає необхідну кількість появи server menu.
 
-## Параметры
+## Параметри
 
-- `delay` — Integer timeout в миллисекундах, отрицательный становится 0. Даже при 0 выполняется одна проверка.
-- `delayValue` — Integer timeout в миллисекундах, отрицательный становится 0. Даже при 0 выполняется одна проверка.
-- `menuCount` — Необязательное число появлений, минимум 1; по умолчанию 1. Это не число пунктов меню.
-- `menuCountValue` — Необязательное число появлений, минимум 1; по умолчанию 1. Это не число пунктов меню.
-- `blockMenu` — Необязательное ненулевое число закрывает menu, когда условие достигнуто; 0 оставляет его.
-- `blockMenuValue` — Необязательное ненулевое число закрывает menu, когда условие достигнуто; 0 оставляет его.
-- `menuName` — Необязательный точный заголовок с учётом регистра; пустой допускает любой.
-- `menuNameValue` — Необязательный точный заголовок с учётом регистра; пустой допускает любой.
-- `skillOrSerial` — Необязательный последний аргумент: TriggerWaitAction может сначала использовать навык по имени либо объект по serial. По умолчанию 0 — без действия.
+- `delay` — int timeout у мілісекундах, негативний стає 0. Навіть при 0 виконується одна перевірка.
+- `delayValue` — int timeout у мілісекундах, негативний стає 0. Навіть при 0 виконується одна перевірка.
+- `menuCount` — необов'язкова кількість появи, мінімум 1; за замовчуванням 1. Це не кількість пунктів меню.
+- `menuCountValue` — необов'язкова кількість появи, мінімум 1; за замовчуванням 1. Це не кількість пунктів меню.
+- `blockMenu` — Необов'язкове ненульове число закриває menu, коли умова досягнута; 0 залишає його.
+- `blockMenuValue` — Необов'язкове ненульове число закриває menu, коли умова досягнута; 0 залишає його.
+- `menuName` — необов'язковий точний заголовок з урахуванням регістру; порожній допускає будь-хто.
+- `menuNameValue` — необов'язковий точний заголовок з урахуванням регістру; порожній допускає будь-хто.
+- `skillOrSerial` — Необов'язковий останній аргумент: TriggerWaitAction може спочатку використовувати навичку на ім'я або об'єкт по serial. За замовчуванням 0 – без дії.
 
-## Возвращает
+## Повернене значення
 
-Integer Boolean: 1 — замечены минимум menuCount разных появлений и последнее имеет нужный заголовок; 0 — timeout. Существующее меню может засчитываться сразу.
+Числовий прапор int: 1 - помічені мінімум menuCount різних появ і останнє має потрібний заголовок; 0 - timeout. Існуюче меню може зараховуватися відразу.
 
-## Поведение
+## Поведінка
 
-- После TriggerWaitAction читает GetLastMenuIdentity; новое identity увеличивает счётчик. Пустое identity сбрасывает память предыдущего, поэтому то же меню после закрытия/переоткрытия может засчитаться снова.
-- Граница count проверяется только при новом identity. При совпадении и blockMenu закрывает menu. Между проверками Wait до 25 ms; заголовок проверяется Ordinal, не substring.
+- Після TriggerWaitAction читає GetLastMenuIdentity; нове identity збільшує лічильник. Порожня identity скидає пам'ять попереднього, тому те саме меню після закриття/перевідкриття може знову зарахуватися.
+- Кордон count перевіряється тільки за нової identity. При збігу та blockMenu закриває menu. Між перевірками UO.Wait до 25 ms; заголовок перевіряється Ordinal, не substring.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Обмежено чекає необхідну кількість появи server menu.
+
+```csharp
+UO.Print(UO.WaitingForMenu(3000));
+```
+
+### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Після TriggerWaitAction читає GetLastMenuIdentity; нове identity збільшує лічильник. Порожня identity скидає пам'ять попереднього, тому те саме меню після закриття/перевідкриття може знову зарахуватися.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.WaitingForMenu(3000, 1, 1, "Craft"));
+    return null;
+}
+```
+
+### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Кордон count перевіряється тільки за нової identity. При збігу та blockMenu закриває menu. Між перевірками UO.Wait до 25 ms; заголовок перевіряється Ordinal, не substring.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var found = UO.WaitingForMenu(3000, 1, 0, "Craft", "lasttarget");
+        if (Truth(found))
+        {
+            UO.Print(UO.GetLastMenuItems());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

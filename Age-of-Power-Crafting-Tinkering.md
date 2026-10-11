@@ -1,17 +1,19 @@
-# Age of Power — Tinkering
+[Українська](Age-of-Power-Crafting-Tinkering) · [Русский](RU-Age-of-Power-Crafting-Tinkering) · [English](EN-Age-of-Power-Crafting-Tinkering) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering) · [Français](FR-Age-of-Power-Crafting-Tinkering) · [Italiano](IT-Age-of-Power-Crafting-Tinkering) · [Español](ES-Age-of-Power-Crafting-Tinkering) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering) · [日本語](JA-Age-of-Power-Crafting-Tinkering) · [한국어](KO-Age-of-Power-Crafting-Tinkering)
+
+# Age of Power — Майстерня
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Parts и механизмы](#parts-и-механизмы) · [Ключи](#ключи) · [Обычная и золотая бижутерия](#обычная-и-золотая-бижутерия) · [Кольца регенерации](#кольца-регенерации) · [Бижутерия характеристик](#бижутерия-характеристик) · [Carpentry tools](#carpentry-tools) · [Инструменты](#инструменты) · [Wires](#wires) · [Контейнеры и сосуды](#контейнеры-и-сосуды) · [Посуда и мелкие предметы](#посуда-и-мелкие-предметы) · [Освещение](#освещение) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [House addons](#house-addons)
+[Parts та механізми](#parts-та-механізми) · [Ключі](#ключі) · [Звичайна та золота біжутерія](#звичайна-та-золота-біжутерія) · [Кільця регенерації](#кільця-регенерації) · [Біжутерія характеристик](#біжутерія-характеристик) · [Carpentry tools](#столярні-інструменти) · [Інструменти](#інструменти) · [Wires](#провід) · [Контейнери та посудини](#контейнери-та-посудини) · [Посуд та дрібні предмети](#посуд-та-дрібні-предмети) · [Освітлення](#освітлення) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#кістка-змея-armor) · [House addons](#додатки-до-будинку)
 
 
-> Пустой skill в исходной таблице обозначен **«не указано»**.
+> Порожнє поле skill у початковій таблиці позначено **«не вказано»**.
 
-[галерея результатов крафта →](Age-of-Power-Crafting-Tinkering-Gallery)
+[галерея результатів крафту →](Age-of-Power-Crafting-Tinkering-Gallery)
 
-## Parts и механизмы
+## Parts та механізми
 
-| Изделие | Tinkering | Ресурсы |
+| Виріб | Tinkering | Ресурси |
 | --- | ---: | --- |
 | Gears | 1% | 2 iron ingots |
 | Hinge | 15% | 2 iron ingots |
@@ -20,57 +22,57 @@
 | Agapite Crossbow Gears | 55% | 5 agapite ingots |
 | Mythril Crossbow Gears | 65% | 5 mythril ingots |
 
-## Ключи
+## Ключі
 
-| Изделие | Tinkering | Ресурсы |
+| Виріб | Tinkering | Ресурси |
 | --- | ---: | --- |
 | Iron Key | 35% | 10 iron ingots |
 | Bronze Key | 45% | 15 bronze ingots |
 | Golden Key | 60% | 18 golden ingots |
-| Magic Key | 99% | 3 holy + 15 golden ingots; ключ от newbie house |
+| Magic Key | 99% | 3 holy + 15 golden ingots; ключ від Newbie House |
 
-## Обычная и золотая бижутерия
+## Звичайна та золота біжутерія
 
-| Изделие | Tinkering | Ресурсы |
+| Виріб | Tinkering | Ресурси |
 | --- | ---: | --- |
 | Beads | 68% | 5 iron ingots |
 | Silver Necklace | 71% | 4 silver ingots |
 | Silver Earrings | 73% | 6 silver ingots |
 | Silver Ring | 74% | 3 silver ingots |
 | Silver Bracelet | 75% | 6 silver ingots |
-| Golden Necklace, 2 вида | Не указано | 4 golden ingots |
-| Golden Earrings | Не указано | 6 golden ingots |
-| Golden Ring | Не указано | 3 golden ingots |
-| Golden Bracelet | Не указано | 6 golden ingots |
+| Golden Necklace, 2 виду | Не вказано | 4 golden ingots |
+| Golden Earrings | Не вказано | 6 golden ingots |
+| Golden Ring | Не вказано | 3 golden ingots |
+| Golden Bracelet | Не вказано | 6 golden ingots |
 | Reflection Bracelet | 99% | 15 golden + 15 valorite + 15 verite ingots + Volcanic Ash |
-| Improved Bracelet | 99% / 99.8% — указаны оба значения | 5 bracelets + 15 golden + 15 holy ingots |
+| Improved Bracelet | 99% / 99.8% - вказані обидва значення | 5 bracelets + 15 golden + 15 holy ingots |
 
-## Кольца регенерации
+## Кільця регенерації
 
-Все требуют Tinkering 99%.
+Усі вимагають Tinkering 99%.
 
-| Изделие | Ресурсы |
+| Виріб | Ресурси |
 | --- | --- |
 | Mana regeneration ring | 15 golden + 12 valorite + 12 rose ingots + Blackmoor |
 | Life regeneration ring | 15 golden + 12 rose + 12 blood rock ingots + Dead Wood |
 | Move regeneration ring | 15 golden + 12 verite + 12 rose ingots + Fertile Dirt |
 
-## Бижутерия характеристик
+## Біжутерія характеристик
 
-Все варианты требуют Tinkering 95%. Эффекты: `Energy +STR/-DEX`, `Virtue +STR/-INT`, `Ability +DEX/-STR`, `Legerity +DEX/-INT`, `Mentality +INT/-STR`, `Wizdom +INT/-DEX`.
+Усі варіанти вимагають Tinkering 95%. Ефекти: "`Energy +STR/-DEX`", "`Virtue +STR/-INT`", "`Ability +DEX/-STR`", "`Legerity +DEX/-INT`", "`Mentality +INT/-STR`", "`Wizdom +INT/-DEX`".
 
-| Уровень / тип | Ресурсы | Величина эффекта |
+| Рівень/тип | Ресурси | Розмір ефекту |
 | --- | --- | --- |
 | +1 Ring | 6 Blood Rock + 2 Holy ingots + 50 Mandrake + 50 Nightshade | ±1 |
 | +1 Bracelet | 8 Blood Rock + 2 Holy ingots + 50 Mandrake + 50 Nightshade | ±1 |
 | +2 Ring | 6 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightsade + Eye of Newt | ±2 |
 | +2 Bracelet | 8 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightshade + Eye of Newt | ±2 |
 
-Для +2 Ability/Legerity Bracelet указано `50 Bloodmoss` вместо Nightshade.
+Для +2 Ability/Legerity Bracelet вказано `50 Bloodmoss` замість Nightshade.
 
-## Carpentry tools
+## Столярні інструменти
 
-| Изделие | Tinkering | Iron ingots |
+| Виріб | Tinkering | Iron ingots |
 | --- | ---: | ---: |
 | Draw Knife | 10% | 2 |
 | Froe | 10% | 2 |
@@ -79,11 +81,11 @@
 | Dovetail Saw | 20% | 4 |
 | Dowetail Saw | 24% | 4 |
 
-Оба написания saw сохранены как разные строки.
+Обидва написання saw збережені як різні рядки.
 
-## Инструменты
+## Інструменти
 
-| Изделие | Tinkering | Iron ingots / другие ресурсы |
+| Виріб | Tinkering | Iron ingots / інші ресурси |
 | --- | ---: | --- |
 | Tinker Tools | 10% | 4 iron |
 | Skinning Knife / Butcher | 15% | 3 iron |
@@ -101,9 +103,9 @@
 | Pickaxe | 28% | 4 iron |
 | Showel | 24% | 4 iron |
 
-## Wires
+## Провід
 
-Каждый wire требует `10` соответствующих ingots.
+Кожен wire вимагає `10` відповідних ingots.
 
 | Wire | Tinkering |
 | --- | ---: |
@@ -114,13 +116,13 @@
 | Valorite | 65% |
 | Holy | 70% |
 
-## Контейнеры и сосуды
+## Контейнери та посудини
 
-| Изделие | Tinkering | Ресурсы |
+| Виріб | Tinkering | Ресурси |
 | --- | ---: | --- |
 | Brass Box | 55% | 14 iron ingots |
 | Metal Chest | 65% | 18 iron ingots |
-| Silver Chest | 75% | 18 iron ingots — именно так указано |
+| Silver Chest | 75% | 18 iron ingots - саме так вказано |
 | Empty Bottle | 55% | 4 iron ingots |
 | Empty Vessel | 65% | 2 Merkite + 1 Silver ingot |
 | Empty Vial | 58% | 3 iron ingots |
@@ -128,22 +130,22 @@
 | Glass Pitcher | 60% | 6 iron ingots |
 | Empty Flask | 65% | 1 Silver + 2 Shadow ingots |
 
-## Посуда и мелкие предметы
+## Посуд та дрібні предмети
 
-| Изделие | Tinkering | Iron ingots |
+| Виріб | Tinkering | Iron ingots |
 | --- | ---: | ---: |
 | Sceptre | 60% | 7 |
 | Goblet | 10% | 3 |
 | Pewter Mug | 10% | 3 |
 | Pitcher | 65% | 7 |
-| Small Vase, 2 вида | 15% | 5 |
-| Vase, 2 вида | 17% | 7 |
+| Small Vase, 2 виду | 15% | 5 |
+| Vase, 2 виду | 17% | 7 |
 | Jars | 15% | 5 |
 | Vials | 15% | 5 |
 
-## Освещение
+## Освітлення
 
-| Изделие | Tinkering | Iron ingots |
+| Виріб | Tinkering | Iron ingots |
 | --- | ---: | ---: |
 | Small Candle / Candles | 10% | 2 |
 | Dipping Stick | 15% | 5 |
@@ -156,9 +158,9 @@
 
 ## Daemon Bone Armor
 
-Все части требуют Tinkering 95%.
+Усі частини вимагають Tinkering 95%.
 
-| Часть | Blood vials | Daemon bones | Blood Rock ingots |
+| Часть | Флакони крові | Кістки демона | Blood Rock злитки |
 | --- | ---: | ---: | ---: |
 | Helm | 3 | 6 | 5 |
 | Chest | 4 | 12 | 8 |
@@ -166,28 +168,28 @@
 | Arms | 4 | 8 | 6 |
 | Leggings | 4 | 10 | 6 |
 
-## Wyrm Bone Armor
+## Кістка змея Armor
 
-Колонка называется `Tinkering & Alchemy`, и для каждой части указано `95%`; не уточнено, обязательны ли оба навыка.
+Колонка називається `Tinkering & Alchemy`, і для кожної частини вказано `95%`; не уточнено, чи обов'язкові обидва навички.
 
-| Часть | Black Rock ingots | Wyrm bone | Wyrm heart | Mythril + Verite + Valorite ingots |
+| Часть | Black Rock злитки | Кістка змея | Wyrm серце | Міфрил + Верит + Валорит злитки |
 | --- | ---: | ---: | ---: | --- |
-| Helmet | 12 | 4 | 2 | по 6 каждого |
-| Chest | 25 | 12 | 2 | по 15 каждого |
-| Gloves | 14 | 4 | 2 | по 8 каждого |
-| Arms | 16 | 6 | 2 | по 10 каждого |
-| Leggings | 18 | 8 | 2 | по 12 каждого |
+| Helmet | 12 | 4 | 2 | по 6 кожного |
+| Чест | 25 | 12 | 2 | по 15 кожного |
+| Gloves | 14 | 4 | 2 | по 8 кожного |
+| Arms | 16 | 6 | 2 | по 10 кожного |
+| Leggings | 18 | 8 | 2 | по 12 кожного |
 
-## House addons
+## Додатки до будинку
 
-| Изделие | Tinkering | Ресурсы |
+| Виріб | Tinkering | Ресурси |
 | --- | ---: | --- |
 | Anvil | 60% | 150 iron ingots |
 | Small Forge | 70% | 200 iron ingots |
-| Large Forge | Не указано | 250 iron ingots |
-| Fireplace | Не указано | 200 iron ingots |
+| Large Forge | Не вказано | 250 iron ingots |
+| Fireplace | Не вказано | 200 iron ingots |
 | Oven | 80% | 200 iron ingots |
 
-См. также: [крафт](Age-of-Power-Crafting), [доспехи](Age-of-Power-Crafting-Armor), [Carpentry](Age-of-Power-Crafting-Carpentry), [ресурсы](Age-of-Power-Resources).
+також: [крафт](Age-of-Power-Crafting), [обладунки](Age-of-Power-Crafting-Armor), [Carpentry](Age-of-Power-Crafting-Carpentry), [ресурси](Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

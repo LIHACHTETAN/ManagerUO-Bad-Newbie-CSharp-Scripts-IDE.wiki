@@ -1,0 +1,10 @@
+[Українська](Runtime-API-Return-Values) · [Русский](RU-Runtime-API-Return-Values) · [English](EN-Runtime-API-Return-Values) · [Deutsch](DE-Runtime-API-Return-Values) · [Français](FR-Runtime-API-Return-Values) · [Italiano](IT-Runtime-API-Return-Values) · [Español](ES-Runtime-API-Return-Values) · [繁體中文](ZH-TW-Runtime-API-Return-Values) · [日本語](JA-Runtime-API-Return-Values) · [한국어](KO-Runtime-API-Return-Values)
+
+# 傳回值
+
+[家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
+
+- [UO.GetX](ZH-TW-API-UO-GetX)
+- [UO.GetY](ZH-TW-API-UO-GetY)
+- [UO.NewMoveXY](ZH-TW-API-UO-NewMoveXY)
+- [UO.Print](ZH-TW-API-UO-Print)

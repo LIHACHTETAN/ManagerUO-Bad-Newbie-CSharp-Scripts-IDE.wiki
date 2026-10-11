@@ -1,26 +1,27 @@
-# Каталоги: что можно указать в параметрах
+[Українська](Reference-Catalogs) · [Русский](RU-Reference-Catalogs) · [English](EN-Reference-Catalogs) · [Deutsch](DE-Reference-Catalogs) · [Français](FR-Reference-Catalogs) · [Italiano](IT-Reference-Catalogs) · [Español](ES-Reference-Catalogs) · [繁體中文](ZH-TW-Reference-Catalogs) · [日本語](JA-Reference-Catalogs) · [한국어](KO-Reference-Catalogs)
 
-[Home](Home) · [API по задачам](UO-API-by-Topic) · [Все команды A–Z](Runtime-API-Alphabetical-Index)
+# Каталоги: що можна вказати у параметрах
 
-Выберите, что хотите сделать. В каталоге — реальные названия и значения; по ссылке на команду — её синтаксис, параметры, результат и полные примеры.
+[Home](Home) · [API за завданнями](UO-API-by-Topic) · [Всі команди A–Z](Runtime-API-Alphabetical-Index)
 
-| Задача | Куда перейти | Что найдёте |
+Виберіть, що хочете зробити. У каталозі - реальні назви та значення; за посиланням на команду - її синтаксис, параметри, результат та повні приклади.
+
+| Завдання | Куди перейти | Що знайдете |
 | --- | --- | --- |
-| Применить заклинание | [Все заклинания](Spell-Catalog) | 182 записи восьми школ, точные имена, глобальные ID, слова, реагенты и вызов Cast |
-| Выбрать школу магии | [Magery](Spells-Magery) · [Necromancy](Spells-Necromancy) · [Chivalry](Spells-Chivalry) · [Bushido](Spells-Bushido) · [Ninjitsu](Spells-Ninjitsu) · [Spellweaving](Spells-Spellweaving) · [Mysticism](Spells-Mysticism) · [Mastery](Spells-Mastery) | Отдельный короткий список выбранной школы |
-| Использовать или проверить навык | [Навыки](Skill-Catalog) | Все имена словаря UseSkill, различие активации и чтения, индексы и примеры |
-| Купить или продать товары | [Списки магазина](Shop-Lists) | Как настроить правила, открыть магазин и обработать предложение; чем правила отличаются от GetShopList |
-| Выбрать вещь или контейнер | [Предметы](UO-Topic-items) · [Цели](UO-Topic-targeting) | Serial, type, контейнеры и действия с прицелом |
-| Разобраться с константой или слоем | [Константы и специальные значения](Constants-and-Special-Values) | Слои экипировки, объектные имена, направления и специальные значения |
+| Застосувати заклинання | [Всі заклинання](Spell-Catalog) | 182 записи восьми шкіл, точні імена, глобальні ID, слова, реагенти та виклик Cast |
+| Вибрати школу магії | [Magery](Spells-Magery) · [Necromancy](Spells-Necromancy) · [Chivalry](Spells-Chivalry) · [Bushido](Spells-Bushido) · [Ninjitsu](Spells-Ninjitsu) · [Spellweaving](Spells-Spellweaving) · [Mysticism](Spells-Mysticism) · [Mastery](Spells-Mastery) | Окремий короткий список вибраної школи |
+| Використовувати або перевірити навичку | [Навички](Skill-Catalog) | Усі імена словника UseSkill, відмінність активації та читання, індекси та приклади |
+| Купити чи продати товари | [Списки магазину](Shop-Lists) | Як налаштувати правила, відкрити магазин та обробити пропозицію; чим правила відрізняються від GetShopList |
+| Вибрати річ чи контейнер | [Предмети](UO-Topic-items) · [Цілі](UO-Topic-targeting) | Serial, type, контейнери та дії з прицілом |
+| Розібратися з константою чи шаром | [Константи та спеціальні значення](Constants-and-Special-Values) | Шари екіпірування, об'єктні імена, напрямки та спеціальні значення |
 
-## Часто непонятные ситуации
+## Часто незрозумілі ситуації
 
-- **Хочу скрыться сам:** [UseSkill("Hiding")](API-UO-UseSkill). Для этого не добавляют self, расстояние или notoriety.
-- **Хочу направить навык на персонажа:** [UseSkill](API-UO-UseSkill) принимает одно название; цель отдельно готовит WaitTargetObject.
-- **Хочу применить заклинание перемещения:** [Cast](API-UO-Cast) принимает название из [каталога заклинаний](Spell-Catalog); для руны отдельно задайте [цель](API-UO-WaitTargetObject).
-- **Хочу проверить полёт:** [Flying](API-UO-Flying) читает состояние; [ToggleFly](API-UO-ToggleFly) запрашивает переключение.
-- **Хочу несколько notoriety одновременно:** [FindNotoriety](API-UO-FindNotoriety) объясняет маску 5|6; Cast такие фильтры не принимает.
+- **Хочу втекти сам:** [UseSkill("Hiding")](API-UO-UseSkill). Для цього не додають self, відстань або notoriety.
+- **Хочу направити навичку на персонажа:** [UseSkill](API-UO-UseSkill) приймає одну назву; ціль окремо готує WaitTargetObject.
+- **Хочу застосувати заклинання переміщення:** [Cast](API-UO-Cast) приймає назву з [каталогу заклинань](Spell-Catalog); для руни окремо задайте [мету](API-UO-WaitTargetObject).
+- **Хочу перевірити політ:** [Flying](API-UO-Flying) читає стан; [ToggleFly](API-UO-ToggleFly) запитує перемикання.
+- **Хочу кілька notoriety одночасно:** [FindNotoriety](API-UO-FindNotoriety) пояснює маску 5|6; Cast такі фільтри не приймає.
 
-Полнота содержания всего справочника ещё проверяется. публикуются отдельно; наличие ссылки не означает завершённой проверки каждой карточки.
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

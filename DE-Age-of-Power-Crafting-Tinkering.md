@@ -1,17 +1,19 @@
-# Age of Power — Tinkering
+[Українська](Age-of-Power-Crafting-Tinkering) · [Русский](RU-Age-of-Power-Crafting-Tinkering) · [English](EN-Age-of-Power-Crafting-Tinkering) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering) · [Français](FR-Age-of-Power-Crafting-Tinkering) · [Italiano](IT-Age-of-Power-Crafting-Tinkering) · [Español](ES-Age-of-Power-Crafting-Tinkering) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering) · [日本語](JA-Age-of-Power-Crafting-Tinkering) · [한국어](KO-Age-of-Power-Crafting-Tinkering)
 
-[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – Basteln
 
-[Teile und Mechanismen](#teile-und-mechanismen) · [Schlüssel](#schlüssel) · [Gewöhnlicher und goldener Schmuck](#gewöhnlicher-und-goldener-schmuck) · [Regenerationsringe](#regenerationsringe) · [Attributsschmuck](#attributsschmuck) · [Carpentry-Werkzeuge](#carpentry-werkzeuge) · [Werkzeuge](#werkzeuge) · [Drähte](#drähte) · [Behälter und Gefäße](#behälter-und-gefäße) · [Geschirr und Kleinteile](#geschirr-und-kleinteile) · [Beleuchtung](#beleuchtung) · [Daemon Bone Armor](#daemon-bone-armor) · [Wyrm Bone Armor](#wyrm-bone-armor) · [Haus-Addons](#haus-addons)
+[Age of Power](DE-Age-of-Power) · [Quellen](DE-Age-of-Power-Sources)
+
+[Teile und Mechanismen](#teile-und-mechanismen) · [Schlüssel](#schlüssel) · [Normaler und Goldschmuck](#normaler-und-goldener-schmuck) · [Ringe der Regeneration](#ringe-der-regeneration) · [Statistikschmuck](#eigenschaften-von-modeschmuck) · [Zimmereiwerkzeuge](#tischlerwerkzeuge) · [Werkzeuge](#werkzeuge) · [Drähte](#drähte) · [Behälter und Gefäße](#container-und-gefäße) · [Utensilien und kleine Gegenstände](#geschirr-und-kleinteile) · [Beleuchtung](#beleuchtung) · [Dämonenknochen Armor](#dämonenknochen-armor) · [Wyrmknochen Armor](#wyrmknochen-armor) · [Haus-Addons](#haus-addons)
 
 
-> Ein leeres Fertigkeitsfeld wird als **unbekannt** angezeigt.
+> Ein leerer Skill in der Quelltabelle wird als **„nicht angegeben“** gekennzeichnet.
 
-[Galerie der hergestellten Gegenstände →](DE-Age-of-Power-Crafting-Tinkering-Gallery)
+[Galerie der Bastelergebnisse →](DE-Age-of-Power-Crafting-Tinkering-Gallery)
 
 ## Teile und Mechanismen
 
-| Gegenstand | Tinkering | Ressourcen |
+| Produkt | Basteln | Ressourcen |
 | --- | ---: | --- |
 | Gears | 1% | 2 iron ingots |
 | Hinge | 15% | 2 iron ingots |
@@ -22,55 +24,55 @@
 
 ## Schlüssel
 
-| Gegenstand | Tinkering | Ressourcen |
+| Produkt | Basteln | Ressourcen |
 | --- | ---: | --- |
 | Iron Key | 35% | 10 iron ingots |
 | Bronze Key | 45% | 15 bronze ingots |
 | Golden Key | 60% | 18 golden ingots |
-| Magic Key | 99% | 3 holy + 15 golden ingots; Schlüssel für ein Newbie-Haus |
+| Magischer Schlüssel | 99% | 3 heilig + 15 goldene Barren; Neuling-Hausschlüssel |
 
-## Gewöhnlicher und goldener Schmuck
+## Normaler und goldener Schmuck
 
-| Gegenstand | Tinkering | Ressourcen |
+| Produkt | Basteln | Ressourcen |
 | --- | ---: | --- |
 | Beads | 68% | 5 iron ingots |
 | Silver Necklace | 71% | 4 silver ingots |
 | Silver Earrings | 73% | 6 silver ingots |
 | Silver Ring | 74% | 3 silver ingots |
 | Silver Bracelet | 75% | 6 silver ingots |
-| Golden Necklace, 2 Varianten | Unbekannt | 4 golden ingots |
-| Golden Earrings | Unbekannt | 6 golden ingots |
-| Golden Ring | Unbekannt | 3 golden ingots |
-| Golden Bracelet | Unbekannt | 6 golden ingots |
+| Goldene Halskette, 2 anzeigen | Nicht angegeben | 4 Goldbarren |
+| Goldene Ohrringe | Nicht angegeben | 6 goldene Barren |
+| Goldener Ring | Nicht angegeben | 3 goldene Barren |
+| Goldenes Armband | Nicht angegeben | 6 goldene Barren |
 | Reflection Bracelet | 99% | 15 golden + 15 valorite + 15 verite ingots + Volcanic Ash |
-| Improved Bracelet | 99% / 99,8% — widersprüchliche Werte | 5 bracelets + 15 golden + 15 holy ingots |
+| Verbessertes Armband | 99% / 99.8% - beide Werte sind angegeben | 5 Armbänder + 15 Gold + 15 heilige Barren |
 
-## Regenerationsringe
+## Ringe der Regeneration
 
-Alle benötigen Tinkering 99%.
+Jeder verlangt nach Basteln 99%.
 
-| Gegenstand | Ressourcen |
+| Produkt | Ressourcen |
 | --- | --- |
 | Mana regeneration ring | 15 golden + 12 valorite + 12 rose ingots + Blackmoor |
 | Life regeneration ring | 15 golden + 12 rose + 12 blood rock ingots + Dead Wood |
 | Move regeneration ring | 15 golden + 12 verite + 12 rose ingots + Fertile Dirt |
 
-## Attributsschmuck
+## Eigenschaften von Modeschmuck
 
-Alle Varianten benötigen Tinkering 95%. Effekte: `Energy +STR/-DEX`, `Virtue +STR/-INT`, `Ability +DEX/-STR`, `Legerity +DEX/-INT`, `Mentality +INT/-STR`, `Wizdom +INT/-DEX`.
+Alle Optionen erfordern Bastelarbeiten 95%. Effekte: `Energy +STR/-DEX`, `Virtue +STR/-INT`, `Ability +DEX/-STR`, `Legerity +DEX/-INT`, `Mentality +INT/-STR`, `Wizdom +INT/-DEX`.
 
-| Stufe / Typ | Ressourcen | Effektstärke |
+| Ebene/Typ | Ressourcen | Effektgröße |
 | --- | --- | --- |
 | +1 Ring | 6 Blood Rock + 2 Holy ingots + 50 Mandrake + 50 Nightshade | ±1 |
 | +1 Bracelet | 8 Blood Rock + 2 Holy ingots + 50 Mandrake + 50 Nightshade | ±1 |
 | +2 Ring | 6 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightsade + Eye of Newt | ±2 |
 | +2 Bracelet | 8 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightshade + Eye of Newt | ±2 |
 
-Das +2 Ability/Legerity Bracelet verwendet `50 Bloodmoss` statt Nightshade.
++2 Fähigkeits-/Legeritätsarmband hat `50 Bloodmoss` anstelle von Nachtschatten.
 
-## Carpentry-Werkzeuge
+## Tischlerwerkzeuge
 
-| Gegenstand | Tinkering | Iron ingots |
+| Produkt | Basteln | Eisenbarren |
 | --- | ---: | ---: |
 | Draw Knife | 10% | 2 |
 | Froe | 10% | 2 |
@@ -79,11 +81,11 @@ Das +2 Ability/Legerity Bracelet verwendet `50 Bloodmoss` statt Nightshade.
 | Dovetail Saw | 20% | 4 |
 | Dowetail Saw | 24% | 4 |
 
-Die Tabelle enthält getrennte Einträge für beide Schreibweisen der Säge.
+Beide Saw-Schreibweisen werden als unterschiedliche Zeichenfolgen gespeichert.
 
 ## Werkzeuge
 
-| Gegenstand | Tinkering | Iron ingots / andere Ressourcen |
+| Produkt | Basteln | Eisenbarren / andere Ressourcen |
 | --- | ---: | --- |
 | Tinker Tools | 10% | 4 iron |
 | Skinning Knife / Butcher | 15% | 3 iron |
@@ -103,7 +105,7 @@ Die Tabelle enthält getrennte Einträge für beide Schreibweisen der Säge.
 
 ## Drähte
 
-Jeder Draht benötigt `10` Ingots des entsprechenden Materials.
+Für jeden Draht sind `10` entsprechende Barren erforderlich.
 
 | Wire | Tinkering |
 | --- | ---: |
@@ -114,13 +116,13 @@ Jeder Draht benötigt `10` Ingots des entsprechenden Materials.
 | Valorite | 65% |
 | Holy | 70% |
 
-## Behälter und Gefäße
+## Container und Gefäße
 
-| Gegenstand | Tinkering | Ressourcen |
+| Produkt | Basteln | Ressourcen |
 | --- | ---: | --- |
 | Brass Box | 55% | 14 iron ingots |
 | Metal Chest | 65% | 18 iron ingots |
-| Silver Chest | 75% | 18 iron ingots |
+| Silberne Truhe | 75% | 18 Eisenbarren – genau so steht es |
 | Empty Bottle | 55% | 4 iron ingots |
 | Empty Vessel | 65% | 2 Merkite + 1 Silver ingot |
 | Empty Vial | 58% | 3 iron ingots |
@@ -130,20 +132,20 @@ Jeder Draht benötigt `10` Ingots des entsprechenden Materials.
 
 ## Geschirr und Kleinteile
 
-| Gegenstand | Tinkering | Iron ingots |
+| Produkt | Basteln | Eisenbarren |
 | --- | ---: | ---: |
 | Sceptre | 60% | 7 |
 | Goblet | 10% | 3 |
 | Pewter Mug | 10% | 3 |
 | Pitcher | 65% | 7 |
-| Small Vase, 2 Varianten | 15% | 5 |
-| Vase, 2 Varianten | 17% | 7 |
+| Kleine Vase, 2 Ansicht | 15% | 5 |
+| Vase, 2 Ansicht | 17% | 7 |
 | Jars | 15% | 5 |
 | Vials | 15% | 5 |
 
 ## Beleuchtung
 
-| Gegenstand | Tinkering | Iron ingots |
+| Produkt | Basteln | Eisenbarren |
 | --- | ---: | ---: |
 | Small Candle / Candles | 10% | 2 |
 | Dipping Stick | 15% | 5 |
@@ -154,11 +156,11 @@ Jeder Draht benötigt `10` Ingots des entsprechenden Materials.
 | Round Lamppost | 85% | 100 |
 | Fancy Lamppost | 90% | 120 |
 
-## Daemon Bone Armor
+## Dämonenknochen Armor
 
-Alle Teile benötigen Tinkering 95%.
+Alle Teile erfordern Bastelarbeiten 95%.
 
-| Teil | Blood vials | Daemon bones | Blood Rock ingots |
+| Teil | Blutfläschchen | Dämonenknochen | Blood Rock-Barren |
 | --- | ---: | ---: | ---: |
 | Helm | 3 | 6 | 5 |
 | Chest | 4 | 12 | 8 |
@@ -166,28 +168,28 @@ Alle Teile benötigen Tinkering 95%.
 | Arms | 4 | 8 | 6 |
 | Leggings | 4 | 10 | 6 |
 
-## Wyrm Bone Armor
+## Wyrmknochen Armor
 
-Die Spalte heißt `Tinkering & Alchemy`, und für jedes Teil steht `95%`; ob beide Fertigkeiten erforderlich sind, ist unbekannt.
+Die Spalte heißt `Tinkering & Alchemy` und jeder Teil ist mit `95%` beschriftet; Es wird nicht angegeben, ob beide Fähigkeiten erforderlich sind.
 
-| Teil | Black Rock ingots | Wyrm bone | Wyrm heart | Mythril + Verite + Valorite ingots |
+| Teil | Black Rock-Barren | Wyrmknochen | Wyrmherz | Mythril + Verite + Valorite-Barren |
 | --- | ---: | ---: | ---: | --- |
-| Helmet | 12 | 4 | 2 | je 6 |
-| Chest | 25 | 12 | 2 | je 15 |
-| Gloves | 14 | 4 | 2 | je 8 |
-| Arms | 16 | 6 | 2 | je 10 |
-| Leggings | 18 | 8 | 2 | je 12 |
+| Helm | 12 | 4 | 2 | 6 jeweils |
+| Truhe | 25 | 12 | 2 | 15 jeweils |
+| Handschuhe | 14 | 4 | 2 | 8 jeweils |
+| Waffen | 16 | 6 | 2 | 10 jeweils |
+| Leggings | 18 | 8 | 2 | 12 jeweils |
 
 ## Haus-Addons
 
-| Gegenstand | Tinkering | Ressourcen |
+| Produkt | Basteln | Ressourcen |
 | --- | ---: | --- |
 | Anvil | 60% | 150 iron ingots |
 | Small Forge | 70% | 200 iron ingots |
-| Large Forge | Unbekannt | 250 iron ingots |
-| Fireplace | Unbekannt | 200 iron ingots |
+| Große Schmiede | Nicht angegeben | 250 Eisenbarren |
+| Kamin | Nicht angegeben | 200 Eisenbarren |
 | Oven | 80% | 200 iron ingots |
 
-Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Rüstungen](DE-Age-of-Power-Crafting-Armor), [Carpentry](DE-Age-of-Power-Crafting-Carpentry), [Ressourcen](DE-Age-of-Power-Resources).
+Siehe auch: [Handwerk](DE-Age-of-Power-Crafting), [Rüstung](DE-Age-of-Power-Crafting-Armor), [Zimmerei](DE-Age-of-Power-Crafting-Carpentry), [Ressourcen](DE-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

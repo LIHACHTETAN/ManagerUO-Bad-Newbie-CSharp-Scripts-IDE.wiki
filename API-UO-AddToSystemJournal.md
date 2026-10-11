@@ -1,27 +1,111 @@
+[Українська](API-UO-AddToSystemJournal) · [Русский](RU-API-UO-AddToSystemJournal) · [English](EN-API-UO-AddToSystemJournal) · [Deutsch](DE-API-UO-AddToSystemJournal) · [Français](FR-API-UO-AddToSystemJournal) · [Italiano](IT-API-UO-AddToSystemJournal) · [Español](ES-API-UO-AddToSystemJournal) · [繁體中文](ZH-TW-API-UO-AddToSystemJournal) · [日本語](JA-API-UO-AddToSystemJournal) · [한국어](KO-API-UO-AddToSystemJournal)
+
 # UO.AddToSystemJournal
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.AddToSystemJournal(object? arg0);
 ```
 
-Показывает локальное сообщение о ходе скрипта или условии остановки. Его видите вы, а не другие игроки.
+Показує локальне повідомлення про хід скрипта або умову зупинки. Його бачите ви, а чи не інші гравці.
 
-## Параметры
+## Параметри
 
+## Повернене значення
 
-## Возвращает
+Виклик методу з типом, що повертається `void` пишеться як самостійний оператор C#; привласнювати чи перевіряти результат не можна. Завершення оператора не є підтвердженням сервера.
 
-void — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя проверять как true/false, serial или количество. Окончание вызова не подтверждает ответ сервера.
+## Поведінка
 
-## Поведение
-
-- Сообщение идёт в нижнюю левую область игрового окна и локальный журнал. Копия доступна в выводе IDE. В общем журнале менеджера включите фильтр сообщений скриптов (script): запись доступна и без игрового окна. Фильтр серверных системных сообщений (system) такие записи не выбирает. Сетевой пакет речи не отправляется. Для надписи над головой есть UO.CharPrint.
-- Печать сама пополняет журнал. Сначала сохраните результат поиска/последнюю строку, затем выводите диагностику. Не печатайте на каждой итерации быстрого цикла: сообщайте об изменениях.
-- Используется цвет системных сообщений данного скриптового runtime: первоначально 0x0440, изменяется UO.ConColor. Это локальная запись; имя команды не означает отправку серверу.
+- Повідомлення йде в нижню ліву область ігрового вікна та локальний журнал. Копія доступна у виведенні IDE. У загальному журналі менеджера увімкніть фільтр повідомлень скриптів (script): запис доступний і без вікна. Фільтр серверних системних повідомлень (system) такі записи не вибирає. Мережевий пакет мови не надсилається. Для напису над головою є UO.CharPrint.
+- `UO.Print` додає новий запис до журналу ігрових повідомлень: спочатку прочитайте або збережіть потрібний рядок/результат пошуку, а потім запишіть діагностичне повідомлення. У швидкому циклі записуйте повідомлення за змін, а не на кожній ітерації.
+- Використовується колір системних повідомлень даного скриптового runtime: спочатку 0x0440, змінюється UO.ConColor. Це локальний запис; Ім'я команди не означає надсилання серверу.
 - [UO.Print](API-UO-Print) · [UO.CharPrint](API-UO-CharPrint) · [UO.Say](API-UO-Say) · [UO.ConColor](API-UO-ConColor)
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Короткий звіт - прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- processed = 12 - демонстраційне число вже оброблених предметів. Convert.ToString перетворює його на рядок. Цей приклад лише повідомляє число, що сам предмети не переносить.
+
+```csharp
+var processed = 12;
+UO.AddToSystemJournal("Processed item entries: " + Convert.ToString(processed));
+```
+
+### 2. Попередження про перевантаження – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Читаються вага та максимум персонажа. Нульовий/невідомий максимум не вважається перевантаженням. При weight >= maximum друкується один рядок та Main завершується; предмети не викидаються.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var weight = UO.Weight();
+    var maximum = UO.MaxWeight();
+    if (Truth(maximum > 0) && Truth(weight >= maximum))
+    {
+        UO.AddToSystemJournal("Too heavy: " + Convert.ToString(weight) + "/" + Convert.ToString(maximum));
+        return null;
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Повідомляти лише про зміну ваги – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Main запам'ятовує вагу, чекає 1000 мілісекунд і викликає повністю оголошений ReportWeight. Помічник друкує лише якщо вага змінилася і повертає нову вагу для наступної перевірки. Він не створює нескінченний цикл.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.Weight();
+        UO.Wait(1000);
+        previous = ReportWeight(previous, UO.Weight());
+        return null;
+    }
+
+    dynamic ReportWeight(dynamic previous, dynamic current)
+    {
+        if (Truth(previous != current))
+        {
+            UO.AddToSystemJournal("Weight changed: " + Convert.ToString(current));
+        }
+
+        return current;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

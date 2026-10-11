@@ -1,19 +1,21 @@
-# Age of Power — Carpentry
+[Українська](Age-of-Power-Crafting-Carpentry) · [Русский](RU-Age-of-Power-Crafting-Carpentry) · [English](EN-Age-of-Power-Crafting-Carpentry) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry) · [Français](FR-Age-of-Power-Crafting-Carpentry) · [Italiano](IT-Age-of-Power-Crafting-Carpentry) · [Español](ES-Age-of-Power-Crafting-Carpentry) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry) · [日本語](JA-Age-of-Power-Crafting-Carpentry) · [한국어](KO-Age-of-Power-Crafting-Carpentry)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — Carpintería
 
-[Tablones](#tablones) · [Mesas y mostradores](#mesas-y-mostradores) · [Contenedores y muebles](#contenedores-y-muebles) · [Sillas y bancos](#sillas-y-bancos) · [Muebles de tablones de color](#muebles-de-tablones-de-color) · [Piezas de piano](#piezas-de-piano) · [Letreros](#letreros) · [Escudos y objetos diversos](#escudos-y-objetos-diversos) · [Bastones y herramientas](#bastones-y-herramientas) · [Complementos](#complementos)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
+
+[Tableros](#tableros) · [Mesas y mostradores](#mesas-y-mostradores) · [Cajas y muebles](#cajas-y-muebles) · [Sillas y bancos](#sillas-y-bancos) · [Muebles de tableros de colores](#muebles-hechos-con-tableros-de-colores) · [Partes de piano](#partes-de-piano) · [Señales](#señales) · [Escudos y cosas](#escudos-y-esas-cosas) · [Barras y herramientas](#duelas-y-herramientas) · [Complementos](#complementos)
 
 
-> Las variantes visuales con el mismo nombre y la misma receta se agrupan en una sola fila con el número de variantes.
+> Las opciones visuales con el mismo nombre y receta se resumen en una línea con el número de opciones.
 
-[galería de imágenes disponibles →](ES-Age-of-Power-Crafting-Carpentry-Gallery)
+[Galería de imágenes disponibles →](ES-Age-of-Power-Crafting-Carpentry-Gallery)
 
-## Tablones
+## tableros
 
-Para cada tipo de madera, se pueden fabricar `1 / 5 / 10 / 20 boards` a partir de `2 / 7 / 10 / 20 logs`, respectivamente.
+Para cada árbol, `1 / 5 / 10 / 20 boards` se puede hacer a partir de `2 / 7 / 10 / 20 logs`, respectivamente.
 
-| Madera | Carpentry para 1 / 5 / 10 / 20 boards |
+| Árbol | Carpintería para tableros 1 / 5 / 10 / 20 |
 | --- | --- |
 | Normal | 1 / 10 / 15 / 30% |
 | Pitch | 30 / 31 / 32 / 33% |
@@ -34,11 +36,11 @@ Para cada tipo de madera, se pueden fabricar `1 / 5 / 10 / 20 boards` a partir d
 | Fumed | 90 / 91 / 93 / 94% |
 | Holy | 95 / 96 / 98 / 99% |
 
-Fumed no tiene un valor `92` y Holy no tiene un valor `97`.
+Los espacios `92` para Fumed y `97` para Holy quedan sin llenar.
 
 ## Mesas y mostradores
 
-| Objeto | Variantes | Recursos | Habilidad |
+| Producto | Opciones | Recursos | Habilidad |
 | --- | ---: | --- | --- |
 | Counter block | 2 | 15 boards | Carpentry 43% |
 | Counter section | 2 | 11 boards | Carpentry 43% |
@@ -47,11 +49,11 @@ Fumed no tiene un valor `92` y Holy no tiene un valor `97`.
 | Oak table | 4 | 50 boards | Carpentry 61% |
 | Oak section | 2 | 40 boards | Carpentry 61% |
 | Sparkling Bar | 8 | 18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 Sparkling boards | Carpentry 78% |
-| Table with cloth | 14 | 50 boards + 6 cut cloth | Carpentry 80%, Tailoring 60% |
+| Mesa con tela | 14 | 50 tableros + 6 tela cortada | Carpintería 80%, Sastrería 60% |
 
-## Contenedores y muebles
+## Cajas y muebles
 
-| Objeto | Variantes | Recursos | Habilidad |
+| Producto | Opciones | Recursos | Habilidad |
 | --- | ---: | --- | --- |
 | Wooden Box | 2 | 8 Pitch boards + 10 iron ingots | Carpentry 35%, Tinkering 35% |
 | Small Crate | 2 | 9 boards | Carpentry 15% |
@@ -69,19 +71,19 @@ Fumed no tiene un valor `92` y Holy no tiene un valor `97`.
 | Globe | 2 | 15 Redwood boards | Carpentry 90%, Cartography 60% |
 | Piano | 2 | 100 boards + Black Piano Boards + Big Piano Board + Black Piano Legs + Piano Parts | Carpentry 96%, Musicianship 85% |
 
-### Dónde obtener Piano Scheme
+### Dónde conseguir el esquema de piano
 
-La fabricación de `Piano Parts` requiere un `Piano Scheme` especial. Un NPC de tienda en **Britain** lo vende por `50,000 gp`. No se especifican el nombre exacto del NPC, el edificio ni las coordenadas.
+Para hacer `Piano Parts` se requiere un `Piano Scheme` especial. Lo vende la tienda NPC en **Gran Bretaña** por `50 000 gp`. Nombre NPC, no se proporcionan las coordenadas exactas del edificio ni de los mosaicos.
 
-![NPC de tienda con Piano Scheme en Britain](images/aop/npc/npc-piano-scheme-britain.png)
+![Tienda NPC de Piano Scheme en Gran Bretaña](images/aop/npc/npc-piano-scheme-britain.png)
 
-La captura muestra la tienda, la posición del NPC en el mapa local y la línea `piano scheme at 50000gp`.
+La captura de pantalla muestra la tienda, la ubicación de NPC en el mapa local y la línea `piano scheme at 50000gp`.
 
 ## Sillas y bancos
 
-| Objeto | Variantes | Recursos | Carpentry |
+| Producto | Opciones | Recursos | Carpintería |
 | --- | ---: | --- | ---: |
-| Barstool small / big | 1 cada uno | 9 / 10 boards | 20% |
+| Barstool small / big | por 1 | 9 / 10 boards | 20% |
 | Chair | 4 | 13 boards | 21% |
 | Cushioned Chair | 8 | 15 boards + 5 cut cloth | 42% |
 | Dark Bench | 2 | 17 boards | 43% |
@@ -91,11 +93,11 @@ La captura muestra la tienda, la posición del NPC en el mapa local y la línea 
 | Wooden Throne | 2 | 12 Pitch boards + 5 leather | 63% |
 | Stone Throne | 4 | 15 / 16 / 17 / 18 Orcish boards | 89% |
 
-## Muebles de tablones de color
+## Muebles hechos con tableros de colores.
 
-Para cada tipo de madera, el conjunto incluye 4 Chairs de 10 boards cada una; 6 Tables (`4 × 12`, `2 × 10` boards); 2 Chest drawers de 18 cada una; y 2 Armorie de 20 cada una. El segundo valor de habilidad corresponde a drawers/armorie.
+Para cada árbol, se indican desde 4 sillas hasta 10 tableros; 6 Mesa (tableros `4 × 12`, `2 × 10`); 2 Cajones cómoda por 18; 2 Armería a 20. El segundo número de habilidad se refiere a cajones/armario.
 
-| Madera | Carpentry para Chair/Table | Carpentry para drawers/armorie |
+| Árbol | Carpentry Chair/Table | Carpentry drawers/armorie |
 | --- | ---: | ---: |
 | Sulfuric | 84% | 85% |
 | Fragrant | 86% | 87% |
@@ -106,30 +108,30 @@ Para cada tipo de madera, el conjunto incluye 4 Chairs de 10 boards cada una; 6 
 | Gnome | 96% | 97% |
 | Fumed | 98% | 99% |
 
-## Piezas de piano
+## Partes de piano
 
-| Objeto | Recursos | Carpentry |
+| Producto | Recursos | Carpintería |
 | --- | --- | ---: |
 | Black Piano Boards | 150 boards + 100 Fumed boards | 80% |
 | Big Piano Board | 150 boards + 110 Fumed + 1 Black Piano Boards | 90% |
 | Black Piano Legs | 200 boards + 1 Black Piano Boards | 95% |
 
-## Letreros
+## Señales
 
-| Objeto | Variantes | Recursos | Carpentry |
+| Producto | Opciones | Recursos | Carpintería |
 | --- | ---: | --- | ---: |
 | Sign | 2 | 10 boards | 45% |
 | Wooden Sign | 2 | 10 boards | 47% |
 | Brass Sign | 2 | 10 boards | 55% |
 
-## Escudos y objetos diversos
+## Escudos y esas cosas
 
-| Objeto | Recursos | Habilidad / propiedad |
+| Producto | Recursos | Habilidad/Atributo |
 | --- | --- | --- |
-| Buckler | 10 iron ingots | Blacksmithy 10%, armadura 2 |
-| Metal Shield | 14 iron ingots | Blacksmithy 32%, armadura 7 |
-| Bronze Shield | 12 iron ingots | Blacksmithy 47%, armadura 5 |
-| Kite Shield | 16 iron ingots | Blacksmithy 35%, armadura 10 |
+| Buckler | 10 iron ingots | Blacksmithy 10%, armor 2 |
+| Metal Shield | 14 iron ingots | Blacksmithy 32%, armor 7 |
+| Bronze Shield | 12 iron ingots | Blacksmithy 47%, armor 5 |
+| Kite Shield | 16 iron ingots | Blacksmithy 35%, armor 10 |
 | Recall Rune | 5 Redwood boards | Carpentry 62% |
 | Wooden Shield | 9 boards | Carpentry 35% |
 | Wooden Kite | 15 boards | Carpentry 45% |
@@ -139,9 +141,9 @@ Para cada tipo de madera, el conjunto incluye 4 Chairs de 10 boards cada una; 6 
 | Standard Shield N-S / E-W | 12 Olive boards + 1 skull | Carpentry 60% |
 | Standard Skull N-S / E-W | 15 Limber boards + 1 skull | Carpentry 60% |
 
-## Bastones y herramientas
+## duelas y herramientas
 
-| Objeto | Recursos | Habilidad |
+| Producto | Recursos | Habilidad |
 | --- | --- | --- |
 | Fishing Pole | 2 boards | Carpentry 30% |
 | Quarter Staff | 5 Pitch boards | Carpentry 32% |
@@ -155,9 +157,9 @@ Para cada tipo de madera, el conjunto incluye 4 Chairs de 10 boards cada una; 6 
 
 ## Complementos
 
-Las propiedades y los requisitos de estadísticas no indicados no están especificados.
+Las propiedades y los requisitos de estadísticas que no se enumeran a continuación no se enumeran.
 
-| Objeto | Variantes | Recursos | Habilidad |
+| Producto | Opciones | Recursos | Habilidad |
 | --- | ---: | --- | --- |
 | Trash | 1 | 35 boards | Carpentry 90% |
 | Dart Board N/S, E/W | 2 | 5 boards | 15% |
@@ -167,18 +169,18 @@ Las propiedades y los requisitos de estadísticas no indicados no están especif
 | Large Bed N/S, E/W | 2 | 200 boards | 99% |
 | Loom N/S, E/W | 2 | 100 boards | 99% |
 | Bulletin Board | 1 | 100 boards | 99% |
-| Palisade straight / corner | varias | 80 / 100 boards | 80% |
-| Wooden Walls straight / corner | varias | 80 / 100 boards | 85% |
-| Stone + wood walls straight / corner | varias | 80 / 100 boards | 90% |
+| Empalizada recta / esquina | pocos | Tableros 80 / 100 | 80% |
+| Paredes de Madera rectas / esquineras | varios | Tableros 80 / 100 | 85% |
+| Paredes piedra + madera rectas / esquineras | pocos | Tableros 80 / 100 | 90% |
 | Doors | 4 | 40 Pitch boards + 10 iron ingots | Carpentry 97%, Tinkering 35% |
-| Bear / Polar / Troll trophy | 2 each | 8 Sonorous boards + 3 hides | 70% |
+| Bear / Polar / Troll trophy | por 2 | 8 Sonorous boards + 3 hides | 70% |
 | Deer trophy | 2 | 6 Sonorous boards + 3 hides | 70% |
 | Fish trophy | 2 | 10 Sonorous boards + 1 fish | 72% |
-| Wood fences | 12 | 50–75 boards; el valor exacto depende de la variante | 80–85% |
+| Vallas de madera | 12 | Tableros 50–75, el valor exacto depende de la variante | 80–85% |
 | Wood gates | 4 | 25 Pitch boards + 6 iron ingots | Carpentry 96%, Tinkering 35% |
 
-Nombre del objeto: `Folded blanket poo`.
+El nombre `Folded blanket poo` se mantiene textualmente: no se aclara si se trata de un error tipográfico.
 
-Véase también: [fabricación](ES-Age-of-Power-Crafting), [armas](ES-Age-of-Power-Crafting-Weapons), [Tinkering](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
+Ver también: [artesanía](ES-Age-of-Power-Crafting), [armas](ES-Age-of-Power-Crafting-Weapons), [Retoques](ES-Age-of-Power-Crafting-Tinkering), [recursos](ES-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

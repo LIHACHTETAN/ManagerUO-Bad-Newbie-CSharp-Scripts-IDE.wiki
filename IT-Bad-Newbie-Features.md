@@ -1,0 +1,59 @@
+[Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
+
+# Bad Newbie: panoramica delle funzionalità
+
+
+
+
+La sezione **Opzioni → Bad Newbie** combina le impostazioni avanzate per l'interfaccia, la visualizzazione del mondo, il movimento e l'automazione. Le modifiche vengono applicate tramite **Applica** e salvate nel profilo.
+
+## Movimento e visibilità
+
+- ignorare il controllo della resistenza;
+- intervallo di visibilità nelle tessere;
+- linea territoriale con raggio, spessore e colore variabili;
+- evitamento automatico degli ostacoli;
+- una fornitura di celle aggiuntive per il calcolo dell'attraversamento `1–5`.
+
+## Indicatori di fusione
+
+- impostazioni separate per il tuo personaggio;
+- impostazioni separate per gli altri giocatori;
+- impostazioni separate per NPC e mostri;
+- posizione a sinistra, a destra, in alto o in basso;
+- `0–200` lunghezza pixel e spessore regolabile;
+- colore, carattere e dimensione della firma separati;
+- orari per i circoli Magery e le scuole aggiuntive.
+
+## Tipografia
+
+Puoi configurare in modo indipendente il carattere, la dimensione e il colore per i gruppi di testo dell'interfaccia, il diario, la chat, il mondo, i nomi, i danni, i tooltip e le caste. I `.ttf`/`.otf` personalizzati vengono caricati da `Fonts`.
+
+## Mondo in bilico
+
+La scheda al passaggio del mouse può mostrare il nome del server, la didascalia locale, serial, graphic/body, hue, quantità, coordinate, contenitore, livello e proprietà dell'oggetto disponibili. Ritardo, layout, sfondo, trasparenza e testo regolabili.
+
+## Info Bar
+
+Sono supportati i parametri del gioco dei personaggi 25. Le celle vengono misurate in base al contenuto, separate da delimitatori e racchiuse quando la larghezza diminuisce. Per le armi viene mostrato l'intervallo di danno disponibile; se non sono disponibili dati, viene utilizzato `N/A` anziché un valore fittizio.
+
+## Automazione degli articoli
+
+- AutoLoot;
+- AutoBuy;
+- AutoSell;
+- regole per graphic, hue, quantità, prezzo e nome;
+- selezionando un oggetto attraverso il target del gioco.
+
+## Impostazioni sperimentali
+
+Il salvataggio dei flag viene effettuato tramite **Applica**. Questo gruppo include anche la gestione dei tasti di scelta rapida standard, l'apertura automatica delle porte, il movimento automatico dei clic e altre funzioni client aggiuntive.
+
+Maggiori dettagli:
+
+- [Caratteri e colori](IT-Typography-and-Fonts)
+- [Carte al passaggio del mouse è Info Barra](IT-Hover-Cards-and-Info-Bar)
+- [Indicatori di lancio e movimento](IT-Cast-Indicators-and-Movement)
+- [Impostazioni e Profili](IT-Settings-and-Profiles)
+
+[Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

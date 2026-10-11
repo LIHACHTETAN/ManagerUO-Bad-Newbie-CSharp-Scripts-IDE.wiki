@@ -1,15 +1,19 @@
-# Age of Power — 무기 갤러리
+[Українська](Age-of-Power-Crafting-Weapons-Gallery) · [Русский](RU-Age-of-Power-Crafting-Weapons-Gallery) · [English](EN-Age-of-Power-Crafting-Weapons-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Weapons-Gallery) · [Français](FR-Age-of-Power-Crafting-Weapons-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Weapons-Gallery) · [Español](ES-Age-of-Power-Crafting-Weapons-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) · [日本語](JA-Age-of-Power-Crafting-Weapons-Gallery) · [한국어](KO-Age-of-Power-Crafting-Weapons-Gallery)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 무기 갤러리
 
-[Blacksmith 무기](#blacksmith-무기) · [Golden 제작물](#golden-제작물) · [Bowcraft](#bowcraft) · [Blood Crossbow](#blood-crossbow) · [instruction scroll 무기](#instruction-scroll-무기)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[Blacksmith weapons](#대장장이-무기) · [Golden works](#황금-작품) · [Bowcraft](#보우크래프트) · [Blood Crossbow](#피의-석궁) · [Instruction-scroll weapons](#지시서-무기)
 
 
-> Age of Power 제작 결과 갤러리입니다. 재료는 완성품으로 표시하지 않습니다.
+완성된 Age of Power 무기 갤러리입니다.
 
-## Blacksmith 무기
+[← 레시피 및 매개변수](KO-Age-of-Power-Crafting-Weapons) · [모든 제작 섹션](KO-Age-of-Power-Crafting) · [리소스](KO-Age-of-Power-Resources)
 
-| 이미지 | 결과 |
+## 대장장이 무기
+
+| 보기 | 결과 |
 |---|---|
 | ![Dagger — Age of Power](images/aop/crafting/weapons/dagger.jpg) | **Dagger** |
 | ![Skining Knife — Age of Power](images/aop/crafting/weapons/skining-knife.jpg) | **Skining Knife** |
@@ -43,9 +47,9 @@
 | ![exhanced large battle axe — Age of Power](images/aop/crafting/weapons/exhanced-large-battle-axe.jpg) | **exhanced large battle axe** |
 | ![Katana of Spirit — Age of Power](images/aop/crafting/weapons/katana-of-spirit.jpg) | **Katana of Spirit** |
 
-## Golden 제작물
+## 황금 작품
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Golden Kryss — Age of Power](images/aop/crafting/weapons/golden-kryss.jpg) | **Golden Kryss** |
 | ![Golden Viking Sword — Age of Power](images/aop/crafting/weapons/golden-viking-sword.jpg) | **Golden Viking Sword** |
@@ -56,9 +60,9 @@
 | ![40 Gold Coins — Age of Power](images/aop/crafting/weapons/10-gold-coins.jpg) | **40 Gold Coins** |
 | ![80 Gold Coins — Age of Power](images/aop/crafting/weapons/10-gold-coins.jpg) | **80 Gold Coins** |
 
-## Bowcraft
+## 보우크래프트
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Newbybow — Age of Power](images/aop/crafting/weapons/newbybow.jpg) | **Newbybow** |
 | ![Hunterbow — Age of Power](images/aop/crafting/weapons/hunterbow.jpg) | **Hunterbow** |
@@ -80,19 +84,19 @@
 | ![Heavy Yew Crossbow — Age of Power](images/aop/crafting/weapons/heavy-yew-crossbow.jpg) | **Heavy Yew Crossbow** |
 | ![Improved Heavy Yew Crossbow — Age of Power](images/aop/crafting/weapons/improved-heavy-yew-crossbow.png) | **Improved Heavy Yew Crossbow** |
 
-## Blood Crossbow
+## 피의 석궁
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Blood Crossbow — Age of Power](images/aop/crafting/weapons/blood-crossbow.png) | **Blood Crossbow** |
 | ![Poison Blood Crossbow — Age of Power](images/aop/crafting/weapons/poison-blood-crossbow.png) | **Poison Blood Crossbow** |
 | ![Fire Blood Crossbow — Age of Power](images/aop/crafting/weapons/fire-blood-crossbow.png) | **Fire Blood Crossbow** |
 
-## instruction scroll 무기
+## 지시서 무기
 
-| 이미지 | 결과 |
+| 보기 | 결과 |
 |---|---|
 | ![Elven Glefa — Age of Power](images/aop/crafting/weapons/elven-glefa.jpg) | **Elven Glefa** |
 | ![Dragon bone bow — Age of Power](images/aop/crafting/weapons/dragon-bone-bow.jpg) | **Dragon bone bow** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

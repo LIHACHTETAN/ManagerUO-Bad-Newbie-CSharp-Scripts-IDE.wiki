@@ -1,0 +1,52 @@
+[Українська](UO-API-by-Topic) · [Русский](RU-UO-API-by-Topic) · [English](EN-UO-API-by-Topic) · [Deutsch](DE-UO-API-by-Topic) · [Français](FR-UO-API-by-Topic) · [Italiano](IT-UO-API-by-Topic) · [Español](ES-UO-API-by-Topic) · [繁體中文](ZH-TW-UO-API-by-Topic) · [日本語](JA-UO-API-by-Topic) · [한국어](KO-UO-API-by-Topic)
+
+# UO API nach Thema
+
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
+
+Wählen Sie ein Objekt oder eine Aktion aus. Jeder Link zu einem Team deckt dessen einzige vollständige Karte auf. Integrierte Funktionen ohne `UO.` finden Sie im Abschnitt [C#](DE-CSharp-Language-Manual).
+
+| Abschnitt | Ziel |
+| --- | --- |
+| [Zeichen](DE-UO-Topic-character) | Der Zustand Ihres Charakters, Ihrer Eigenschaften, Widerstände und Ihrer Ausrüstung. Verwenden Sie für eine bestimmte Entität eine Überladung mit serial, wenn sie sich auf der Befehlskarte befindet. |
+| [Charaktere und Kreaturen](DE-UO-Topic-mobiles) | Charaktere, NPC, Monster und Haustiere, die dem Kunden bereits bekannt sind. Serial definiert eine bestimmte Kreatur, body/type ihre Grafiken; das sind unterschiedliche Bedeutungen. |
+| [Gegenstände](DE-UO-Topic-items) | Eigenschaften, Nutzung und Überlassung von Gegenständen. Serial wählt einen bestimmten Artikel aus; type/graphic wählt die Ansicht aus. Die Übergabe der Stapeleinheiten und die Anzahl der überführten Artikel haben unterschiedliche Parameter. |
+| [Container](DE-UO-Topic-containers) | Inhalt lesen, Zielcontainer öffnen und auswählen. Ein geschlossener oder noch nicht beladener Container liefert dem Kunden keine vollständige Liste der Artikel. |
+| [Suchen](DE-UO-Topic-search) | Auswahl eines Suchbereichs und Filters, Bearbeitung des Ergebnisses, Liste der gefundenen Elemente und Ausnahmen. Überprüfen Sie den Wert „nicht gefunden“ auf der Befehlskarte: serial, Menge und Liste – unterschiedliche Ergebnisse. |
+| [Targeting](DE-UO-Topic-targeting) | Manuelle Reaktion mit Zielcursor und voreingestellter Reaktion WaitTarget. Das Festlegen eines erwarteten Ziels und das Ausführen einer Aktion sind separate Vorgänge. |
+| [Bewegung](DE-UO-Topic-movement) | Charakterbewegung, Wegaufbau, Türen, Hindernisse und Schrittverzögerungen. Befehle zum Bewegen von Gegenständen befinden sich unter Gegenstände → Moving Gegenstände. |
+| [Welt & Geometrie](DE-UO-Topic-world-geometry) | Koordinaten, Entfernungen, Sichtlinie, Geländegängigkeit und Kartendaten. Das Abrufen einer Route wird separat in Bewegung beschrieben. |
+| [Multis & Häuser](DE-UO-Topic-multis-houses) | Zusammengesetzte Objekte der Welt: Häuser und andere Multis, ihre Teile und Position auf der Karte. |
+| [Kampf](DE-UO-Topic-combat) | Angriff, Kampfmodus, Waffenfähigkeiten und Verbandsheilung. Die Anfrage des Clients und die vom Server ausgeführte Aktion sind unterschiedlich. |
+| [Magie](DE-UO-Topic-magic) | Zauber, Fähigkeiten und Bewegung mit Magie. Für gezieltes Handeln legen Sie vorab das Ziel fest und prüfen Sie die Einsatzbedingungen. |
+| [Fähigkeiten](DE-UO-Topic-skills) | Anwenden von Fertigkeiten, Lesen von Werten und Verwalten von Fertigkeitssperren. Der Name des Skills und die Verfügbarkeit der Aktion hängen von den vom Client/Server unterstützten Daten ab. |
+| [Buffs & Effekte](DE-UO-Topic-buffs-effects) | Bedienfeld für Effekte und Statusprüfung. Eine negative Statusprüfung bedeutet nicht, dass alle möglichen Auswirkungen fehlen. |
+| [Journal](DE-UO-Topic-journal) | Suchen und warten Sie auf Nachrichten, Zeilenindizes, Zeit, Farbe und serial-Autor. Trennen Sie alte Protokollzeilen von der Meldung, die Sie nach der Aktion erwarten. |
+| [Sprache & Chat](DE-UO-Topic-speech-chat) | Charaktersprache, Emotionen, Chatkanäle und Filter. Der lokale Nachrichtendruck im Client befindet sich im Client UI. |
+| [Gump-Fenster](DE-UO-Topic-gumps) | Serverfenster lesen und Antworten senden: Schaltflächen, Kontrollkästchen, Optionsfelder und Felder. Das Fenster ID, der Eigentümer serial und der Index des geöffneten Fensters sind nicht austauschbar. |
+| [Menüs und Kontextmenüs](DE-UO-Topic-menus-context-menus) | Alte Menüs, Kontextmenüs und Texteingabe. Dies sind separate Mechanismen; Entnehmen Sie die Artikelnummer aus der Antwort des gewünschten Menüs. |
+| [Geschäfte und Händler](DE-UO-Topic-shops-vendors) | Kauf, Verkauf, Store-Einträge, Verzögerungen und persönliche Händlerpreise. AllPrice und MassPriceMove verwenden das type des Elements, sofern in ihren Optionen angegeben. |
+| [Handel](DE-UO-Topic-trade) | Fenster zum sicheren Austausch zwischen Spielern: Teilnehmer, Container, Status, Bestätigung und Stornierung. |
+| [Gruppe](DE-UO-Topic-party) | Gruppeneinladungen, Mitglieder, Austritt und Nachrichten. Diese Transaktionen unterscheiden sich von der allgemeinen Rede und dem kommerziellen Austausch. |
+| [Bücher](DE-UO-Topic-books) | Spielbücher lesen und bearbeiten: Titel, Seiten und Text. Die gültigen Seitenzahlen und den Aufnahmeeffekt finden Sie auf der Karte. |
+| [Quests & Tugenden](DE-UO-Topic-quests-virtues) | Allgemeine Kundenanfragen zu Quests und Tugenden. Age of Power-Servermissionen werden in einem separaten Abschnitt des Wikis beschrieben. |
+| [Boote](DE-UO-Topic-boats) | Kontrolle der Bewegung und des Anhaltens des Bootes; Die Teamverfügbarkeit wird durch das aktuelle Boot und den Server bestimmt. |
+| [Client UI](DE-UO-Topic-client-ui) | Meldungen anzeigen, Fenster warten, Objekte anzeigen und IDE öffnen. Diese Schritte ersetzen nicht das Senden von Sprache an den Server. |
+| [Maus & Tastatur](DE-UO-Topic-mouse-keyboard) | Maus- und Tastatureingabe. Bildschirmkoordinaten, Weltzellen und Koordinaten innerhalb eines Gumps haben unterschiedliche Bedeutungen. |
+| [Sound & visuelle Umgebung](DE-UO-Topic-sound-visual-environment) | Geräusche, Beleuchtung, Jahreszeit und Kundenwettereffekte. |
+| [Client & Verbindung](DE-UO-Topic-client-connection) | Verbindung, Welteintragsstatus, Latenz, Serveradresse und Charakterliste. |
+| [Proxy](DE-UO-Topic-proxy) | Kompatible Namen API für Proxys. Das bloße Vorhandensein eines Namens im Register beweist noch nicht die Berechtigung für den Transport: Die tatsächlichen Einschränkungen sind in jeder Karte angegeben. |
+| [Profile & Konfiguration](DE-UO-Topic-profiles-configuration) | Profile, Speichereinstellungen, globale Werte und Hotkeys. Der globale Laufzeitwert und die lokale Prozedurvariable haben unterschiedliche Lebensdauern. |
+| [Skripte & Laufzeit](DE-UO-Topic-scripts-runtime) | Starten, Anhalten, Stoppen von Skripten und Prozeduren, Instanzinformationen, Ereignissen und Warten. Terminate und StopScript arbeiten auf unterschiedlichen Ausführungsebenen. |
+| [Aufnahme/Wiedergabe](DE-UO-Topic-record-playback) | Unterstützte Aktionen aufzeichnen und wiederholen. Die Zusammensetzung der Aufnahme- und Wiedergabebeschränkungen wird durch die Implementierung der Befehle bestimmt. |
+| [HTTP](DE-UO-Topic-http) | HTTP-Abfragen und Lesen der Antwort. Der Statuscode, der Header und der Antworttext sind separate Daten. [UO.Messenger](DE-API-UO-Messenger) – Textnachrichten auf Telegram, Discord und Viber. |
+| [Dateien/JSON/Daten](DE-UO-Topic-files-json-data) | Dateien, JSON-, C#-Arrays und -Sammlungen sowie kompatible UO-Helfer. Integrierte Funktionen C# werden ohne UO geschrieben. |
+| [Konvertierung & Kompatibilität](DE-UO-Topic-conversion-compatibility) | Konvertiert Zahlen, serial und ältere Skriptformate. Ein kompatibler Name kann Einschränkungen oder einen ausdrücklich verbotenen Vorgang aufweisen – dies ist auf der Karte angegeben. |
+| [Lokalisierung](DE-UO-Topic-localization) | Abrufen lokalisierter Cliloc-Text- und Codierungsinformationen. Die Befehlsnamen API werden beim Wechsel der Sprache nicht übersetzt. |
+| [Diagnose & Selbstbeobachtung](DE-UO-Topic-diagnostics-introspection) | Inspektion von Objekten, Fliesen und Gumpen, Überprüfung von Namen, Parametern und Signaturen API. Das Vorhandensein einer Signatur bestätigt nicht die Möglichkeit einer Spielaktion im aktuellen Zustand. |
+
+
+## Andere angemeldete Teams
+
+- UO.Equipt
+- UO.IsNPC

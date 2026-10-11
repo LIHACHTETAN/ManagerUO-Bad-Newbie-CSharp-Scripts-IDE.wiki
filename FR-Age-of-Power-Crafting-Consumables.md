@@ -1,19 +1,21 @@
-# Age of Power — Tailoring, Alchemy et Cooking
+[Українська](Age-of-Power-Crafting-Consumables) · [Русский](RU-Age-of-Power-Crafting-Consumables) · [English](EN-Age-of-Power-Crafting-Consumables) · [Deutsch](DE-Age-of-Power-Crafting-Consumables) · [Français](FR-Age-of-Power-Crafting-Consumables) · [Italiano](IT-Age-of-Power-Crafting-Consumables) · [Español](ES-Age-of-Power-Crafting-Consumables) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables) · [日本語](JA-Age-of-Power-Crafting-Consumables) · [한국어](KO-Age-of-Power-Crafting-Consumables)
 
-[Age of Power](FR-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — Couture, alchimie et cuisine
 
-[Tailoring — objets en tissu](#tailoring--objets-en-tissu) · [Alchemy — potions et stones](#alchemy--potions-et-stones) · [Infusion magique des armures](#infusion-magique-des-armures) · [Cooking](#cooking)
+[Age of Power](FR-Age-of-Power) · [Sources](FR-Age-of-Power-Sources)
+
+[Couture - articles en tissu](#couture---produits-en-tissu) · [Alchimie - potions et pierres](#alchimie---potions-et-pierres) · [Imprégnation d'armure magique](#imprégnation-darmure-magique) · [Cuisine](#cuisson)
 
 
-[Galerie des objets fabriqués →](FR-Age-of-Power-Crafting-Consumables-Gallery)
+[Galerie de résultats de fabrication →](FR-Age-of-Power-Crafting-Consumables-Gallery)
 
-## Tailoring — objets en tissu
+## Couture - produits en tissu
 
-Format des lignes compactes : `item — Tailoring%; cut cloth`.
+Format en chaînes compactes : `изделие — Tailoring%; cut cloth`.
 
-### Couvre-chefs
+### Chapeaux
 
-| Objet | Tailoring | Cut cloth |
+| Produit | Couture | Tissu coupé |
 | --- | ---: | ---: |
 | Bandana | 1% | 2 |
 | Skullcap | 1% | 3 |
@@ -26,17 +28,17 @@ Format des lignes compactes : `item — Tailoring%; cut cloth`.
 
 ### Vêtements et literie
 
-| Groupe | Objets — Tailoring%; cut cloth |
+| Groupe | Produits - Couture% ; tissu coupé |
 | --- | --- |
-| Corps | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
-| Spécial | Quality Hood — `?%; ? cut cloth` ; valeurs inconnues |
-| Literie | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
-| Pantalons | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
-| Vêtements | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
+| Body | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
+| Spécial | Capot de qualité - `?%; ? cut cloth` ; aucune valeur spécifiée |
+| Bedding | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
+| Pants | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
+| Clothes | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
 
 ### Décorations
 
-| Objet | Variantes | Tailoring | Cut cloth |
+| Produit | Options | Couture | Tissu coupé |
 | --- | ---: | --- | ---: |
 | Small Banner | 1 | 60% | 20 |
 | Banner | 3 | 65 / 70 / 75% | 30 |
@@ -45,13 +47,13 @@ Format des lignes compactes : `item — Tailoring%; cut cloth`.
 | Tapestry | 4 | 91% | 70 |
 | Rug | 8 | 80% | 30 |
 
-Aucune autre recette autonome ne figure dans l’index Tailoring.
+La page d'index de personnalisation n'indique pas de recettes supplémentaires indépendantes.
 
-## Alchemy — potions et stones
+## Alchimie - potions et pierres
 
-La fabrication ordinaire exige un mortar/pestle, un reagent et un vessel.
+Pour une fabrication normale, vous avez besoin d'un mortier/pilon, d'un réactif et d'un récipient.
 
-| Objet | Alchemy | Reagents | Fonction |
+| Produit | Alchimie | Réactifs | Destination |
 | --- | ---: | --- | --- |
 | Greater Heal / Heal / Lesser Heal | 85 / 45 / 30% | 7 / 3 / 1 Ginseng | HP |
 | Total Refresh / Refresh | 50 / 25% | 5 / 1 Black Pearl | Stamina |
@@ -61,19 +63,19 @@ La fabrication ordinaire exige un mortar/pestle, un reagent et un vessel.
 | Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | Strength |
 | Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | Explosion |
 | Nightsight | 1% | 1 Spider Silk | Night sight |
-| Shrink | 90% | Batwing + Wyrm heart ; quantités inconnues | Pet shrink |
-| Lesser Shrink | 85% | Batwing ; quantité inconnue | Pet shrink |
-| Stone of Justice | 90% | 100 Emeralds | Composant d’Elven robe |
-| Stone of Valor | 90% | 100 Rubies | Composant de Nightmare robe |
-| Sapphire Stone | 90% | 100 Star Sapphires | Composant de Katana of Spirit |
+| Rétrécir | 90% | Chauve-souris + cœur de wyrm ; quantités non précisées | Rétrécissement des animaux |
+| Moins de rétrécissement | 85% | Chauve-souris ; quantité non précisée | Rétrécissement des animaux |
+| Stone of Justice | 90% | 100 Emeralds | Elven robe component |
+| Stone of Valor | 90% | 100 Rubies | Nightmare robe component |
+| Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit component |
 
-Le livre d’Alchemy se trouve à Moonglow aux coordonnées `4685, 1408`.
+Le livre d'Alchimie est situé à Moonglow, coordonnées `4685, 1408`.
 
-## Infusion magique des armures
+## Imprégnation d'armure magique
 
-Toutes les variantes exigent `Heating Stand + Empty Vessel`.
+Toutes les options nécessitent `Heating Stand + Empty Vessel`.
 
-| Type / niveau | Alchemy | Ingots | Bonus |
+| Type/Niveau | Alchimie | Lingots | Bonus |
 | --- | ---: | --- | ---: |
 | Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | cold +2 |
 | Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | cold +3 |
@@ -88,13 +90,13 @@ Toutes les variantes exigent `Heating Stand + Empty Vessel`.
 | Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | energy +3 |
 | Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | energy +4 |
 
-## Cooking
+## Cuisson
 
-Les quantités numériques et la compétence requise sont inconnues.
+Les quantités numériques et les compétences requises ne sont pas indiquées dans les données spécifiées.
 
-### Préparations
+### Blancs
 
-| Premier composant | Action / second composant | Résultat |
+| Premier composant | Action / deuxième volet | Résultat |
 | --- | --- | --- |
 | Wheat | Mill | Sack of flour |
 | Water | Flour | Dough |
@@ -102,9 +104,9 @@ Les quantités numériques et la compétence requise sont inconnues.
 | Flour | Sweet dough | Cake mix |
 | Sweet dough | Honey | Cookie mix |
 
-### Plats non cuits
+### Plats crus
 
-| Base | Second composant | Résultat |
+| Socle | Deuxième composante | Résultat |
 | --- | --- | --- |
 | Dough | Egg | Uncooked quiche |
 | Dough | Raw meat | Unbaked meat pie |
@@ -115,15 +117,16 @@ Les quantités numériques et la compétence requise sont inconnues.
 | Dough | Apple | Unbaked apple pie |
 | Dough | Pumpkin | Unbaked pumpkin pie |
 
-La chaleur transforme Dough, Cookie mix, Cake mix, Sweet dough et les plats non cuits ci-dessus en objets cuits correspondants. Elle cuit également Raw Bird, Chicken leg, Fish steak, Eggs, Raw lamb et Raw ribs.
+La chaleur transforme la pâte, le mélange à biscuits, le mélange à gâteau, la pâte sucrée et les plats non cuits répertoriés en produits de boulangerie correspondants. Heat prépare également de la volaille crue, de la cuisse de poulet, du steak de poisson, des œufs, de l'agneau cru et des côtes levées crues.
 
-La liste comprend aussi French/loaf bread à partir de dough ; quiche ; pies avec apple, peach, Fruit Basket, ribs et pumpkin ; pizzas avec sausages, cheese et ribs ; cake/muffins à partir de Sweet ; Bowl corn ; Bowl peaches ; Bowl lettuce ; Bird farci avec apple, coconut, banana, wine, lemon ou grape ; ainsi que des boissons.
+Sont également répertoriés le pain français/pain à base de pâte ; Quiche; tartes aux pommes, pêches, corbeille de fruits, côtes levées et citrouille ; pizzas aux saucisses, fromage et côtes levées; gâteau/muffins de Sweet ; Bol de maïs ; Bol de pêches ; Bol de laitue ; Oiseau farci à la pomme, à la noix de coco, à la banane, au vin, au citron ou au raisin ; boissons.
 
-### Particularités de Cooking
+### Incertitudes Cuisine
 
-- Le tableau structuré indique `Sweet dough + Honey → Cookie mix`, tandis que le texte indique `Sweet dough + Bowl flour` ; ces indications sont contradictoires.
-- Ale/Pitcher ale sont masqués par `…`, et Absent est décrit comme un secret.
+- La table de structure dit `Sweet dough + Honey → Cookie mix` et le texte dit `Sweet dough + Bowl flour` ; les formulations se contredisent.
+- Ale/Pitcher ale est masqué sous le nom `…`, Absent est nommé secret.
+- Sans les quantités/compétences spécifiées, Wiki ne remplace pas les valeurs.
 
-Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [cuir et armures](FR-Age-of-Power-Crafting-Armor), [Tinkering](FR-Age-of-Power-Crafting-Tinkering), [ressources](FR-Age-of-Power-Resources).
+Voir aussi : [artisanat](FR-Age-of-Power-Crafting), [cuir et armure](FR-Age-of-Power-Crafting-Armor), [Bricolage](FR-Age-of-Power-Crafting-Tinkering), [ressources](FR-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

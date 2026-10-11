@@ -1,28 +1,114 @@
+[Українська](API-UO-Journal) · [Русский](RU-API-UO-Journal) · [English](EN-API-UO-Journal) · [Deutsch](DE-API-UO-Journal) · [Français](FR-API-UO-Journal) · [Italiano](IT-API-UO-Journal) · [Español](ES-API-UO-Journal) · [繁體中文](ZH-TW-API-UO-Journal) · [日本語](JA-API-UO-Journal) · [한국어](KO-API-UO-Journal)
+
 # UO.Journal
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 string UO.Journal(object? arg0);
 ```
 
-Читает текст строки по текущему индексу и выбирает эту запись для GetFoundedText/Line*.
+Читає текст рядка за поточним індексом та вибирає цей запис для GetFoundedText/Line*.
 
-## Параметры
+## Параметри
 
-- `index` — Обязательный Integer — текущий индекс: 0 означает самую новую строку, 1 — предыдущую. Индексы сдвигаются при приходе сообщений. Это не serial, не ID варианта шаблона и не положительный результат InJournal.
-- `StringIndex` — Обязательный Integer — текущий индекс: 0 означает самую новую строку, 1 — предыдущую. Индексы сдвигаются при приходе сообщений. Это не serial, не ID варианта шаблона и не положительный результат InJournal.
+- `index` — Обов'язковий int — поточний індекс: 0 означає найновіший рядок, 1 — попередній. Індекси зсуваються при надходженні повідомлень. Це не serial, не ID варіант шаблону і не позитивний результат InJournal.
+- `StringIndex` — Обов'язковий int — поточний індекс: 0 означає найновіший рядок, 1 — попередній. Індекси зсуваються при надходженні повідомлень. Це не serial, не ID варіант шаблону і не позитивний результат InJournal.
 
-## Возвращает
+## Повернене значення
 
-String — текст строки, либо пустая строка при неверном индексе/пустом журнале. У существующей строки текст тоже может быть пустым: после чтения LineIndex >= 0 подтверждает, что запись была выбрана. Это не количество строк.
+string — текст рядка або порожній рядок при неправильному індексі/порожньому журналі. У існуючому рядку текст може бути порожнім: після читання LineIndex >= 0 підтверджує, що запис був вибраний. Це не кількість рядків.
 
-## Поведение
+## Поведінка
 
-- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
-- Прямое чтение сбрасывает ID альтернативы; GetFoundedTextID/FoundedParamId после него дают 0. Сам Journal не пересчитывает LineCount.
+- Пошук та Journal/GetJournal/LastJournalMessage зберігають текст і поля одного запису в поточному скрипті. Нові повідомлення не підміняють ці поля. Якщо запис витіснено з обмеженого журналу, збережені поля залишаються, але LineIndex/GetFoundedTextIndex повертають -1. Наступний пошук чи читання вибирає інший запис; невдалий пошук, неправильний індекс та очищення через цей скрипт скидають вибір.
+- Пряме читання скидає ID альтернативи; GetFoundedTextID/FoundedParamId після нього дають 0. Сам Journal не перераховує LineCount.
 - https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  .
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Останній рядок та його автор — прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- 0 — найновіший рядок. Спочатку читаються текст та автор, потім виводиться результат.
+- Print може додати повідомлення; збережені text/author відносяться до попереднього вибраного запису.
+
+```csharp
+var text = UO.Journal(0);
+var author = UO.LineName();
+UO.Print(author + ": " + text);
+```
+
+### 2. Попередній рядок, якщо він існує, — функція сценарію.
+
+**Параметри та порядок виконання:**
+
+- 1 - попередній запис, HighJournal - максимальний доступний індекс.
+- Журнал може змінюватись між дзвінками. Для даних знайденого рядка використовуйте GetFoundedText.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.HighJournal() >= 1))
+    {
+        var text = UO.Journal(1);
+        UO.Print(text);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Відрізнити порожній текст від відсутності рядка – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- LineIndex=-1 означає відсутність/видалення вибраного запису. Len(text)=0 саме собою цього означає.
+- Зберігайте результат перевірки до діагностичного висновку, який поповнює журнал.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var text = UO.Journal(0);
+        var index = UO.LineIndex();
+        if (Truth(index < 0))
+        {
+            UO.Print("No record");
+        }
+        else
+        {
+            UO.Print("Text length: " + Convert.ToString(Len(text)));
+        }
+
+        return null;
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

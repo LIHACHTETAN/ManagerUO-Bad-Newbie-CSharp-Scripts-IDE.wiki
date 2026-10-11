@@ -1,3 +1,5 @@
-# Constants and Special Values
+[Українська](Constants-and-Special-Values) · [Русский](RU-Constants-and-Special-Values) · [English](EN-Constants-and-Special-Values) · [Deutsch](DE-Constants-and-Special-Values) · [Français](FR-Constants-and-Special-Values) · [Italiano](IT-Constants-and-Special-Values) · [Español](ES-Constants-and-Special-Values) · [繁體中文](ZH-TW-Constants-and-Special-Values) · [日本語](JA-Constants-and-Special-Values) · [한국어](KO-Constants-and-Special-Values)
 
-Актуальное руководство: [CSharp Language Manual](CSharp-Language-Manual).
+# Константи та спеціальні значення
+
+Актуальний посібник: [CSharp Language Manual](CSharp-Language-Manual).

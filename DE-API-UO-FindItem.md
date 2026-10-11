@@ -1,0 +1,102 @@
+[Українська](API-UO-FindItem) · [Русский](RU-API-UO-FindItem) · [English](EN-API-UO-FindItem) · [Deutsch](DE-API-UO-FindItem) · [Français](FR-API-UO-FindItem) · [Italiano](IT-API-UO-FindItem) · [Español](ES-API-UO-FindItem) · [繁體中文](ZH-TW-API-UO-FindItem) · [日本語](JA-API-UO-FindItem) · [한국어](KO-API-UO-FindItem)
+
+# UO.FindItem
+
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
+
+## C#-Signaturen
+
+```csharp
+dynamic UO.FindItem();
+```
+
+Liest serial des ersten Ergebnisses der letzten regulären Suche.
+
+## Parameter
+
+Es gibt keine Parameter.
+
+## Rückgabewert
+
+int - serial/ID des ersten gefundenen Objekts, 0 wenn kein Ergebnis vorliegt. Dies ist numerisch serial, wohingegen FindType eine Hexadezimalzeichenfolge oder die leere Zeichenfolge zurückgibt. Gibt type nicht zurück.
+
+## Verhalten
+
+- Die Daten gehören zur letzten normalen Suche dieses Skripts. FindType mit 1–5-Argumenten, FindTypeEx, Count/CountEx/CountGround ersetzen die Ergebnisse. Zum Ändern dieses Snapshots sind keine erweiterten gefilterten Zeichenbefehle erforderlich.
+- Eine neue Suche ohne Übereinstimmungen löscht FindItem, FindCount und FindFullQuantity sowie GetFoundItems. Das alleinige Lesen eines Ergebnisses löst keine neue Suche aus.
+
+## Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+### 1. Gold-Suchergebnisse messen – direktes Skript
+
+**Parameter und Ablauf:**
+
+- type=0x0EED – Gold; color=-1 – beliebig hue; backpack – nur der direkte Inhalt des Rucksacks in dieser Form FindType.
+- int - serial/ID des ersten gefundenen Objekts, 0 wenn kein Ergebnis vorliegt. Dies ist numerisch serial, wohingegen FindType eine Hexadezimalzeichenfolge oder die leere Zeichenfolge zurückgibt. Gibt type nicht zurück.
+
+```csharp
+var found = UO.FindType(0x0EED, -1, "backpack");
+var value = UO.FindItem();
+UO.Print(Convert.ToString(value));
+```
+
+### 2. Artikel und Einheiten vergleichen – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Alle vier Lesevorgänge gehören zu einer Suche, bis dazwischen eine weitere Suche aufgerufen wird.
+- Zum Beispiel zwei Stapel von 50: Artikel=2, Erster Stapel=50, Alle Einheiten=100; Zuerst enthält ID das eindeutige ID eines Stapels.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var found = UO.FindType(0x0EED, -1, "backpack");
+    UO.Print("Items: " + Convert.ToString(UO.FindCount()));
+    UO.Print("First stack: " + Convert.ToString(UO.FindQuantity()));
+    UO.Print("All units: " + Convert.ToString(UO.FindFullQuantity()));
+    UO.Print("First ID: 0x" + Hex(UO.FindItem()));
+    return null;
+}
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+### 3. Ergebnis bis zur nächsten Suche speichern – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Das erste type ist Gold, das zweite 0x0F7A ist ein separater Reagenztyp. Das neue Team verändert die Gesamtaufnahme.
+- Gespeichert bleibt die Nummer aus der ersten Suche. Der zweite Messwert gilt für das Reagenz, auch wenn keine Übereinstimmung vorliegt.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var found = UO.FindType(0x0EED, -1, "backpack");
+        var saved = UO.FindItem();
+        found = UO.FindType(0x0F7A, -1, "backpack");
+        UO.Print("Saved: " + Convert.ToString(saved));
+        UO.Print("Current: " + Convert.ToString(UO.FindItem()));
+        return null;
+    }
+}
+```

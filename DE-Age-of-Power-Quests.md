@@ -1,291 +1,301 @@
-# Age of Power — Quests
+[Українська](Age-of-Power-Quests) · [Русский](RU-Age-of-Power-Quests) · [English](EN-Age-of-Power-Quests) · [Deutsch](DE-Age-of-Power-Quests) · [Français](FR-Age-of-Power-Quests) · [Italiano](IT-Age-of-Power-Quests) · [Español](ES-Age-of-Power-Quests) · [繁體中文](ZH-TW-Age-of-Power-Quests) · [日本語](JA-Age-of-Power-Quests) · [한국어](KO-Age-of-Power-Quests)
 
-[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – Quests
 
-[Grundlagen der Hunter Guild](#grundlagen-der-hunter-guild) · [Standorte der Quest-NPCs](#standorte-der-quest-npcs) · [Permanente Aufträge](#permanente-aufträge) · [Britain — Tranktausch bei Benedict](#britain--tranktausch-bei-benedict) · [Permanentes Cult-System — Mortram, Van und Mika](#permanentes-cult-system--mortram-van-und-mika) · [Shards of the Cult — Mortram (hinzugefügt am 19.08.2025)](#shards-of-the-cult--mortram-hinzugefügt-am-19082025)
+[Age of Power](DE-Age-of-Power) · [Quellen](DE-Age-of-Power-Sources)
+
+[Wie die Jägergilde funktioniert](#wie-funktioniert-die-jägergilde) · [Wo sind die Quests NPC](#wo-sind-die-quests-npc) · [Permanente Quests](#permanente-aufgaben) · [Großbritannien – Benedict: Austausch von Questtränken](#großbritannien--benedict-austausch-von-questtränken) · [Permanentes Kultsystem – Mortram, Van und Mika](#permanentes-kultsystem--mortram-van-und-mika) · [„Cult Shards“ – Mortram (hinzugefügt 19.08.2025)](#kultsplitter--mortram-hinzugefügt-19082025)
 
 
-## Grundlagen der Hunter Guild
+## Wie funktioniert die Jägergilde?
 
-1. Finde den benötigten NPC der Hunter Guild. Xenos, Barton, Nolan und Tyrone verkaufen Aufträge; Mark vergibt Aufträge, während Mortram eigene Cult-Aufträge betreut.
-2. Ein verfügbarer Quest-NPC zeigt vor seinem Namen `!`. Nach Annahme eines Auftrags wechselt das Zeichen zu `?`, nach Abschluss zu `v`.
-3. Für einen Auftrag benötigte Mutants sind mit einem roten Totenkopf und gekreuzten Knochen markiert.
-4. Behalte die Quest-Deed im Backpack. Wird sie entfernt, geht der Fortschritt verloren; nach dem Tod bleibt die Deed beim Charakter.
-5. Kehre nach Erfüllung des Ziels zu dem NPC zurück, der `v` anzeigt.
+1. Finde die richtige NPC Jägergilde. Xenos, Barton, Nolan und Tyrone **verkaufen** Quests; Die Aufgabe kann von Mark erhalten werden und Mortram weist einzelne Kultaufgaben zu. Ein gesonderter Sprachbefehl zur Annahme ist nicht vorgesehen.
+2. Der Name der verfügbaren Quest NPC wird mit `!` angezeigt. Nach Erhalt der Aufgabe ändert sich das Vorzeichen auf `?`, nach Abschluss auf `v`.
+3. Die für die Aufgabe benötigten Mutanten sind mit einem roten Totenkopf gekennzeichnet.
+4. Veröffentlichen Sie keine Questurkunde von backpack: Es gibt eine Warnung, dass dadurch der Fortschritt gestoppt wird. Nach dem Tod verbleibt die Urkunde beim Charakter.
+5. Der genaue Ort des Auftauchens jedes Mutanten und der individuelle Kapitulationsbefehl werden nicht angegeben. Lassen Sie sich nach Abschluss von dem Zeichen `v` der Person leiten, die die Aufgabe ausgegeben hat NPC.
 
-Quest-Symbole benötigen `AOP-fonts.zip`. Zwischen Aufträgen gilt eine Abklingzeit; sie wurde am 02.06.2025 verkürzt.
+Aufgabensymbole werden nur angezeigt, wenn das Archiv `AOP-fonts.zip` installiert ist. Die in 2018 aufgeführten Aufgaben gelten als dauerhaft verfügbar. Es gibt eine Zeitüberschreitung zwischen den Jobs: Update 02.06.2025 gibt an, dass es reduziert wurde, gibt aber nicht die genaue Dauer an.
 
-## Standorte der Quest-NPCs
+## Wo sind die Quests NPC
 
-| NPC | Ort | Koordinaten | Rolle |
+| NPC | Ort | Koordinaten | Was bedeutet |
 | --- | --- | --- | --- |
-| Benedict | Britain | — | Nimmt Quest-Tränke entgegen. |
-| Xenos | Yew | `475, 846` | Verkauft drei Aufträge der Hunter Guild. |
-| Barton | Skara Brae | `891, 2390` | Verkauft drei Aufträge der Hunter Guild. |
-| Nolan | Trinsic, Paladin Island | `1983, 2735` | Verkauft drei Aufträge der Hunter Guild. |
-| Tyrone | Britain | — | Verkauft vier Aufträge der Hunter Guild. |
-| Mark | Orc Fort | — | Vergibt drei Aufträge an Mitglieder der Gilde, die das Fort kontrolliert. |
-| Mortram | Vesper, westlich des zentralen Platzes | `2857, 808` | Cultist-Aufträge, Bauplan für die Blood Crossbow und Shards of the Cult. |
-| Van | Vesper, westlich des zentralen Platzes | `2857, 808` | Verkauft Poison- und Fire-Upgrade-Rezepte für die Blood Crossbow. |
-| Mika | Vesper, westlich des zentralen Platzes | `2857, 808` | Nimmt geheime Manuskripte der Cultists entgegen und bringt den nahen Altar voran. |
+| Benedikt | Großbritannien | — | Akzeptiert Questtränke. |
+| Xenos | Eibe | `475, 846` | Verkauft drei Quests der Jägergilde. |
+| Barton | Skara Brae | `891, 2390` | Verkauft drei Quests der Jägergilde. |
+| Nolan | Trinsic, Insel der Paladine | `1983, 2735` | Verkauft drei Quests der Jägergilde. |
+| Tyrone | Großbritannien | — | Verkauft vier Quests der Jägergilde. |
+| Mark | Ork-Festung | — | Sie können von ihm drei Aufgaben erhalten, die nur Spielern der Gilde zur Verfügung stehen, der die Festung gehört; Preis nicht angegeben. |
+| Mortram | Vesper, westlich des zentralen Platzes | `2857, 808` | Quests für Kultisten, Blutarmbrust-Blaupause und die Quest „Fragmente des Kults“ hinzugefügt in 2025. |
+| Van | Vesper, westlich des zentralen Platzes | `2857, 808` | Verkauft Rezepte für Gift-/Feuer-Upgrades für Blutarmbrust. |
+| Mika | Vesper, westlich des zentralen Platzes | `2857, 808` | Akzeptiert geheime Manuskripte von Kultisten; Ihr Gesamtfortschritt ist an die Aktivierung des Altars neben ihr gebunden. |
 
-### Galerie der NPCs und Orientierungspunkte
+### Galerie von NPC und Sehenswürdigkeiten
 
-| Bild | NPC | Ort und Koordinaten |
+Für Benedict, Xenos, Barton, Nolan und Tyrone wird ein Diagramm oder ein Orientierungspunkt angezeigt; für Mark, Mortram, Van und Mika – Spiel-Screenshot NPC. Koordinaten werden nur angegeben, wenn sie bekannt sind.
+
+| Bild | NPC | Standort und Koordinaten |
 | --- | --- | --- |
-| ![Benedict — Britain](images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain |
+| ![Benedict - Großbritannien](images/aop/npc/npc-benedict-britain.jpeg) | Benedikt | Großbritannien; Koordinaten nicht angegeben |
 | ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
 | ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan — Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, Paladin Island; `1983, 2735` |
-| ![Tyrone — Britain](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain |
-| ![Mark — Orc Fort](images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort |
-| ![Mortram — Vesper](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, westlich des zentralen Platzes; `2857, 808` |
-| ![Van — Vesper](images/aop/npc/npc-van-vesper.png) | Van | Vesper, westlich des zentralen Platzes; `2857, 808` |
-| ![Mika — Vesper](images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, westlich des zentralen Platzes; `2857, 808` |
+| ![Nolan - Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, Insel der Paladine; `1983, 2735` |
+| ![Tyrone – Großbritannien](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Großbritannien; Koordinaten nicht angegeben |
+| ![Mark - Orkfestung](images/aop/npc/npc-mark-orc-fort.png) | Mark | Ork-Festung; Koordinaten nicht angegeben |
+| ![Mortram - Vesper](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, westlich des zentralen Platzes; `2857, 808` |
+| ![Van - Vesper](images/aop/npc/npc-van-vesper.png) | Van | Vesper, westlich des zentralen Platzes; `2857, 808` |
+| ![Mika - Vesper](images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, westlich des zentralen Platzes; `2857, 808` |
 
-## Permanente Aufträge
+## Permanente Aufgaben
 
-### Mutant Lord of Abyss
+### Mutanter Herr des Abgrunds
 
 - **NPC:** `Xenos`
-- **Ort:** Yew
+- **Standort:** Eibe
 - **Koordinaten:** `475, 846`
-- **Annahme:** Kaufe den Auftrag bei Xenos und behalte die Quest-Deed im Backpack.
-- **Ziel:** Töte `10 Mutant Lord of Abyss`; gültige Ziele tragen einen roten Totenkopf mit gekreuzten Knochen.
-- **Abschluss:** Kehre zu Xenos zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** `60 000` Gold, `2 000` Ruhm und eine benannte Klassenwaffe für 6 Tage: Krieger — `No-Dachi`; Magier — `Amethyst Staff`; Bogenschütze — `Composite bow`.
+- **Quittung:** Kaufen Sie die Aufgabe bei Xenos. Die Questurkunde muss in backpack aufbewahrt werden.
+- **Ziel:** Zerstöre `10 Mutant Lord of Abyss`. Die gewünschten Ziele sind mit einem roten Totenkopf und gekreuzten Knochen markiert.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen auf Xenos.
+- **Belohnung:** `60 000` Gold, `2 000` Ruhm und personalisierte Klassenwaffen für 6 Tage: Krieger – `No-Dachi`, Magier – `Amethyst Staff`, Bogenschütze – `Composite bow`.
 
-#### Gegenstandstypen der Belohnung
+#### Illustrationen von zwei Auszeichnungen
+
+Nachfolgend sind die Grundtypen `No-Dachi` und `Composite Bow` dargestellt. Die Farbe und weitere Eigenschaften der temporären Sechs-Tage-Prämie können variieren.
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi illustration](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow illustration](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![Illustration No-Dachi](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Illustrationsverbund Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+
+#### Symbole für grundlegende Belohnungsarten
+
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi icon](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow icon](images/aop/quest/reward-composite-bow.gif) |
+| ![No-Dachi-Symbol](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow Icon](images/aop/quest/reward-composite-bow.gif) |
 
-Die Bilder zeigen die grundlegenden Gegenstandstypen. Die zeitlich begrenzte Quest-Belohnung kann eine andere Farbe, einen anderen Namen oder zusätzliche Eigenschaften besitzen.
+Die Symbole zeigen die Grundtypen von Gegenständen ohne die Farbe, den Namen oder zusätzliche Eigenschaften der Belohnung des jeweiligen Charakters.
 
-### Mutant elder gazer
+### Mutierter älterer Betrachter
 
 - **NPC:** `Xenos`
-- **Ort:** Yew
+- **Standort:** Eibe
 - **Koordinaten:** `475, 846`
-- **Annahme:** Kaufe den Auftrag bei Xenos für `3 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Mutant elder gazer`.
-- **Abschluss:** Kehre zu Xenos zurück, sobald die Markierung `v` erscheint.
+- **Erhalt:** Kaufen Sie die Aufgabe von Xenos für `3 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Mutant elder gazer`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen auf Xenos.
 - **Belohnung:** `38 000` Gold und `850` Ruhm.
 
-### Mutant ogre lord
+### Mutierter Ogerlord
 
 - **NPC:** `Xenos`
-- **Ort:** Yew
+- **Standort:** Eibe
 - **Koordinaten:** `475, 846`
-- **Annahme:** Kaufe den Auftrag bei Xenos für `3 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Mutant ogre lord`.
-- **Abschluss:** Kehre zu Xenos zurück, sobald die Markierung `v` erscheint.
+- **Erhalt:** Kaufen Sie die Aufgabe von Xenos für `3 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Mutant ogre lord`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen auf Xenos.
 - **Belohnung:** `31 500` Gold und `700` Ruhm.
 
-### Mutant Collector of souls
+### Mutanter Seelensammler
 
 - **NPC:** `Barton`
-- **Ort:** Skara Brae
+- **Standort:** Skara Brae
 - **Koordinaten:** `891, 2390`
-- **Annahme:** Kaufe den Auftrag bei Barton für `5 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `10 Mutant Collector of souls`.
-- **Abschluss:** Kehre zu Barton zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** `60 000` Gold, `2 000` Ruhm und `Lesser potion of weapon master`. Eine weitere Belohnungsvariante nennt `No-Dachi`, `Amber staff` und `Composite bow`, jedoch ohne Klassenzuordnung oder Gegenstandsmenge.
+- **Erhalt:** Kaufen Sie die Aufgabe von Barton für `5 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `10 Mutant Collector of souls`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Schild bei Barton.
+- **Belohnung:** Es gibt zwei unterschiedliche Versionen der Belohnung: `60 000` Gold, `2 000` Ruhm und `Lesser potion of weapon master`; die zweite listet zusätzlich `No-Dachi`, `Amber staff`, `Composite bow` auf, ohne die Klassenentsprechung und die Anzahl der Elemente zu erläutern.
 
-### Mutant basilisk
+### Mutierter Basilisk
 
 - **NPC:** `Barton`
-- **Ort:** Skara Brae
+- **Standort:** Skara Brae
 - **Koordinaten:** `891, 2390`
-- **Annahme:** Kaufe den Auftrag bei Barton für `3 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Mutant basilisk`.
-- **Abschluss:** Kehre zu Barton zurück, sobald die Markierung `v` erscheint.
+- **Erhalt:** Kaufen Sie die Aufgabe von Barton für `3 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Mutant basilisk`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Schild bei Barton.
 - **Belohnung:** `36 000` Gold und `800` Ruhm.
 
-### Mutant Fire gargoyle
+### Mutierter Feuer-Wasserspeier
 
 - **NPC:** `Barton`
-- **Ort:** Skara Brae
+- **Standort:** Skara Brae
 - **Koordinaten:** `891, 2390`
-- **Annahme:** Kaufe den Auftrag bei Barton für `1 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `20 Mutant Fire gargoyle`.
-- **Abschluss:** Kehre zu Barton zurück, sobald die Markierung `v` erscheint.
+- **Erhalt:** Kaufen Sie die Aufgabe von Barton für `1 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `20 Mutant Fire gargoyle`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Schild bei Barton.
 - **Belohnung:** `21 000` Gold und `360` Ruhm.
 
-### Mutant stone harpy
+### Mutierte Steinharpyie
 
 - **NPC:** `Nolan`
-- **Ort:** Trinsic, Paladin Island
+- **Standort:** Trinsic, Paladininsel
 - **Koordinaten:** `1983, 2735`
-- **Annahme:** Kaufe den Auftrag bei Nolan für `1 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `20 Mutant stone harpy`.
-- **Abschluss:** Kehre zu Nolan zurück, sobald die Markierung `v` erscheint.
+- **Quittung:** Kaufen Sie die Aufgabe von Nolan für `1 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `20 Mutant stone harpy`.
+- **Kapitulation:** Nach Abschluss erscheint Nolans `v`-Zeichen.
 - **Belohnung:** `18 000` Gold und `300` Ruhm.
 
-### Mutant ancient brown wyrm
+### Mutierter uralter brauner Wyrm
 
 - **NPC:** `Nolan`
-- **Ort:** Trinsic, Paladin Island
+- **Standort:** Trinsic, Paladininsel
 - **Koordinaten:** `1983, 2735`
-- **Annahme:** Kaufe den Auftrag bei Nolan für `5 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `10 Mutant ancient brown wyrm`.
-- **Abschluss:** Kehre zu Nolan zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** `120 000` Gold, `4 000` Ruhm und eine benannte Klassenwaffe für 6 Tage: Krieger — `No-Dachi`; Magier — `Amber staff`; Bogenschütze — `Composite bow`.
+- **Quittung:** Kaufen Sie die Aufgabe von Nolan für `5 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `10 Mutant ancient brown wyrm`.
+- **Kapitulation:** Nach Abschluss erscheint Nolans `v`-Zeichen.
+- **Belohnung:** `120 000` Gold, `4 000` Ruhm und personalisierte Klassenwaffen für 6 Tage: Krieger – `No-Dachi`, Magier – `Amber staff`, Bogenschütze – `Composite bow`.
 
 ### Mutant elder lich
 
 - **NPC:** `Nolan`
-- **Ort:** Trinsic, Paladin Island
+- **Standort:** Trinsic, Paladininsel
 - **Koordinaten:** `1983, 2735`
-- **Annahme:** Kaufe den Auftrag bei Nolan für `3 000` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Mutant elder lich`.
-- **Abschluss:** Kehre zu Nolan zurück, sobald die Markierung `v` erscheint.
+- **Quittung:** Kaufen Sie die Aufgabe von Nolan für `3 000` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Mutant elder lich`.
+- **Kapitulation:** Nach Abschluss erscheint Nolans `v`-Zeichen.
 - **Belohnung:** `45 000` Gold und `1 000` Ruhm.
 
-### Giant rat
+### Riesenratte
 
 - **NPC:** `Tyrone`
-- **Ort:** Britain
-- **Koordinaten:** —
-- **Annahme:** Hole den Auftrag bei Tyrone und behalte die Deed im Backpack.
-- **Ziel:** Töte `10 Giant rat`.
-- **Abschluss:** Kehre zu Tyrone zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** —
+- **Ort:** Großbritannien
+- **Erhalten:** Von Tyrone erhalten; Der Preis und die genaue Art der Interaktion werden nicht angegeben. Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `10 Giant rat`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Tyrone.
 
-### Mutant bone Magi
+### Mutierte Knochenmagier
 
 - **NPC:** `Tyrone`
-- **Ort:** Britain
-- **Koordinaten:** —
-- **Annahme:** Kaufe den Auftrag bei Tyrone für `500` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `10 Mutant bone Magi`.
-- **Abschluss:** Kehre zu Tyrone zurück, sobald die Markierung `v` erscheint.
+- **Ort:** Großbritannien
+- **Quittung:** Kaufen Sie die Aufgabe von Tyrone für `500` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `10 Mutant bone Magi`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Tyrone.
 - **Belohnung:** `3 600` Gold und `70` Ruhm.
 
-### Mutant skeletal knight
+### Mutierter Skelettritter
 
 - **NPC:** `Tyrone`
-- **Ort:** Britain
-- **Koordinaten:** —
-- **Annahme:** Kaufe den Auftrag bei Tyrone für `500` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Mutant skeletal knight`.
-- **Abschluss:** Kehre zu Tyrone zurück, sobald die Markierung `v` erscheint.
+- **Ort:** Großbritannien
+- **Quittung:** Kaufen Sie die Aufgabe von Tyrone für `500` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Mutant skeletal knight`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Tyrone.
 - **Belohnung:** `15 700` Gold und `350` Ruhm.
 
-### Mutant mummy
+### Mutierte Mumie
 
 - **NPC:** `Tyrone`
-- **Ort:** Britain
-- **Koordinaten:** —
-- **Annahme:** Kaufe den Auftrag bei Tyrone für `500` Gold; behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Mutant mummy`.
-- **Abschluss:** Kehre zu Tyrone zurück, sobald die Markierung `v` erscheint.
+- **Ort:** Großbritannien
+- **Quittung:** Kaufen Sie die Aufgabe von Tyrone für `500` Gold; Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Mutant mummy`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Tyrone.
 - **Belohnung:** `11 200` Gold und `245` Ruhm.
 
-### Fire lord
+### Feuerlord
 
 - **NPC:** `Mark`
-- **Ort:** Orc Fort
-- **Koordinaten:** —
-- **Zugang:** Mitglieder der Gilde, die Orc Fort kontrolliert.
-- **Annahme:** Hole den Auftrag bei Mark und behalte die Deed im Backpack.
-- **Ziel:** Töte `20 Fire lord`.
-- **Abschluss:** Kehre zu Mark zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** —
+- **Standort:** Orkfestung
+- **Zugriffsbedingung:** Nur für Spieler der Gilde, die Orc Fort besitzt.
+- **Erhalten:** Erhalten Sie von Mark; Die Kosten und die genaue Art der Interaktion werden nicht angegeben. Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `20 Fire lord`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Mark.
+- **Belohnung:** Gold, Ruhm und besondere Gegenstände, die für diese Quest nicht aufgeführt sind.
 
-### White wyrm
-
-- **NPC:** `Mark`
-- **Ort:** Orc Fort
-- **Koordinaten:** —
-- **Zugang:** Mitglieder der Gilde, die Orc Fort kontrolliert.
-- **Annahme:** Hole den Auftrag bei Mark und behalte die Deed im Backpack.
-- **Ziel:** Töte `15 White wyrm`.
-- **Abschluss:** Kehre zu Mark zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** —
-
-### Flame bird
+### Weißer Wyrm
 
 - **NPC:** `Mark`
-- **Ort:** Orc Fort
-- **Koordinaten:** —
-- **Zugang:** Mitglieder der Gilde, die Orc Fort kontrolliert.
-- **Annahme:** Hole den Auftrag bei Mark und behalte die Deed im Backpack.
-- **Ziel:** Töte `15 Flame bird`.
-- **Abschluss:** Kehre zu Mark zurück, sobald die Markierung `v` erscheint.
-- **Belohnung:** Gold, Ruhm, `Orc's warrior mask`, `Orc's archer mask` und `Orc's mage mask`; Mengen und Auswahlregel sind unbekannt.
+- **Standort:** Orkfestung
+- **Zugriffsbedingung:** Nur für Spieler der Gilde, die Orc Fort besitzt.
+- **Erhalten:** Erhalten Sie von Mark; Die Kosten und die genaue Art der Interaktion werden nicht angegeben. Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 White wyrm`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Mark.
+- **Belohnung:** Gold, Ruhm und besondere Gegenstände, die für diese Quest nicht aufgeführt sind.
 
-## Britain — Tranktausch bei Benedict
+### Flammenvogel
+
+- **NPC:** `Mark`
+- **Standort:** Orkfestung
+- **Zugriffsbedingung:** Nur für Spieler der Gilde, die Orc Fort besitzt.
+- **Erhalten:** Erhalten Sie von Mark; Die Kosten und die genaue Art der Interaktion werden nicht angegeben. Urkunde in backpack gespeichert.
+- **Ziel:** Zerstöre `15 Flame bird`.
+- **Kapitulation:** Nach Abschluss erscheint das `v`-Zeichen bei Mark.
+- **Belohnung:** listet Gold, Ruhm, `Orc's warrior mask`, `Orc's archer mask`, `Orc's mage mask` auf, gibt jedoch keine Mengen, Anzahl der Masken oder Auswahlregel an.
+
+## Großbritannien – Benedict: Austausch von Questtränken
 
 - **NPC:** `Benedict`
-- **Ort:** Britain
-- **Koordinaten:** —
-- **Annahme:** Bringe Benedict die Quest-Tränke.
-- **Ziel:** Übergib Benedict die Quest-Tränke.
-- **Abschluss:** Tausche sie bei Benedict ein.
-- **Belohnung:** `essence of fireproof` und `10 000` Gold.
+- **Standort:** Großbritannien; Koordinaten nicht angegeben
+- **Quittung:** Dies ist ein Austausch von Questtränken mit Benedict; Der Abschnitt erklärt nicht, wie man die Tränke selbst erhält.
+- **Was Sie mitbringen sollten:** Questtränke; Genauer Name und Menge nicht angegeben
+- **Ausführungsort:** Kein spezifischer Ausführungsbereich oder Tötungsziel angegeben.
+- **Belohnung:** Zeilenlisten `essence of fireproof` und `10 000` Gold; Menge der Essenz nicht angegeben
+Der Screenshot im Spiel zeigt NPC Benedict, nicht das Symbol für den einzelnen Questtrank.
 
 ![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
-## Permanentes Cult-System — Mortram, Van und Mika
+## Permanentes Kultsystem – Mortram, Van und Mika
 
-Alle drei NPCs stehen in Vesper westlich des zentralen Platzes bei `2857, 808`.
+Der Artikel nennt das System direkt dauerhaft und zeitlich nicht begrenzt, mit Ausnahme der Frist für die Erledigung einzelner Aufgaben. Alle drei befinden sich in Vesper westlich des zentralen Platzes, Koordinaten `2857, 808`.
 
-### Cultists
+### Auftritt der Kultisten
 
-![Cultist-Varianten](images/aop/quest/cultist-reference.png)
+Das Bild zeigt drei Varianten des ikonischen NPC. Die Schreibweise der Namen ist ohne Korrekturen erhalten geblieben.
+
+![Kultistenoptionen](images/aop/quest/cultist-reference.png)
 
 ### Mortram
 
 - **NPC:** `Mortram`
-- **Ort:** Vesper, westlich des zentralen Platzes
+- **Standort:** Vesper, westlich des zentralen Platzes
 - **Koordinaten:** `2857, 808`
-- **Annahme:** Sprich mit Mortram.
-- **Ziel:** Jage besonders gefährliche Cult-Mitglieder in den großen Dungeons von Britain.
-- **Abschluss:** Kehre nach Erfüllung des Auftrags zu Mortram zurück.
-- **Belohnung:** Gold und ein Bauplan zur Herstellung einer Blood Crossbow.
+- **Was es gibt:** Quests der Jägergilde, um besonders gefährliche Kultmitglieder zu töten
+- **Auflistung der einzelnen Aufgaben:** Namen, Anzahl der Aufgaben und genaue Ziele werden nicht genannt.
+- **Quittung:** Via Mortram; separater Befehl, Preis und genaue Aktion sind nicht angegeben.
+- **Wo man nach Zielen suchen sollte:** Neue ikonische NPC sind in fast allen großen Dungeons Großbritanniens zu finden; genaue Koordinaten werden nicht angegeben
+- **Befehl annehmen/übergeben:** Nicht angegeben; Es kann nicht behauptet werden, dass eine bestimmte Phrase oder die übliche Jägertat verwendet wird.
+- **Belohnung:** Gold, genaue Menge nicht angegeben, und Bauplan für die Herstellung einer Blutarmbrust
 
 ### Van
 
 - **NPC:** `Van`
-- **Ort:** Vesper, westlich des zentralen Platzes
-- **Koordinaten:** `2857, 808`
-- **Annahme:** Kaufe ein Poison-Upgrade-Rezept oder ein Hot-Blood/Fire-Upgrade-Rezept für die Blood Crossbow.
-- **Ziel:** Beschaffe die Poison-Komponente von gefährlichen zähmbaren Giftkreaturen oder Hot Blood von mächtigen Feuerkreaturen.
-- **Abschluss:** Stelle das gewählte Upgrade für die Blood Crossbow her.
-- **Belohnung:** Eine Blood Crossbow mit höherem Schaden, höherer Geschwindigkeit und zusätzlichen Eigenschaften, jedoch deutlich kürzerer Lebensdauer.
-- **Rezepte:** Siehe [Waffen](DE-Age-of-Power-Crafting-Weapons).
+- **Standort:** Vesper, westlich des zentralen Platzes; `2857, 808`
+- **Was es verkauft:** Gift-Upgrade-Rezept und Heißblut-/Feuer-Upgrade-Rezept für Blutarmbrust
+- **Wo man die Giftkomponente bekommt:** Von den gefährlichsten gezähmten giftigen Kreaturen; genaue NPC/Drop-Rate nicht angegeben
+- **Wo man heißes Blut bekommt:** Von den stärksten Feuerkreaturen; genaue NPC/Drop-Rate nicht angegeben
+- **Effekt:** Erhöht Schaden und Geschwindigkeit, fügt Eigenschaften hinzu; Die Lebensdauer der Waffe wird spürbar verkürzt
+- **Preis und genaue Mengen:** —; Die verschiedenen Herstellungsschemata werden auf der Seite [Waffen](DE-Age-of-Power-Crafting-Weapons) angezeigt
 
 ### Mika und der Altar
 
 - **NPC:** `Mika`
-- **Ort:** Vesper, westlich des zentralen Platzes
-- **Koordinaten:** `2857, 808`
-- **Annahme:** Sammle geheime Manuskripte, die Cult-NPCs in den großen Dungeons von Britain fallen lassen.
-- **Ziel:** Übergib Mika die Manuskripte, um die gemeinsame Aktivierung des Altars voranzubringen.
-- **Abschluss:** Alle 4 Altarflammen brennen und das Pentagramm wird mit Blut bedeckt; anschließend erscheint in seiner Mitte ein Hinweis auf den Standort des Bosses.
-- **Belohnung:** Mika bezahlt jedes Manuskript.
+- **Standort:** Vesper, westlich des zentralen Platzes; `2857, 808`
+- **Was Sie mitbringen sollten:** Geheime Manuskripte, die beim Töten von Kultisten fallen gelassen werden können
+- **Wo erhältlich/vervollständigt:** Manuskripte können im neuen ikonischen NPC gefunden werden, das in fast allen großen Dungeons Großbritanniens zu finden ist; Genaue Koordinaten und Droprate werden nicht angegeben.
+- **So fangen Sie an:** Separate formale Aufgabenannahme, Kosten und verbale Befehle werden nicht beschrieben.
+- **Aktion/Befehl abliefern:** Manuskripte an Mika übergeben; Der einzelne Sprachbefehl und die genaue Schnittstelle werden nicht angegeben.
+- **Bezahlung:** Mika zahlt für jedes Exemplar; Betrag nicht angegeben
+- **Allgemeiner Zweck:** Die Übertragung von Manuskripten fördert den Gesamtprozess des Studiums und der Aktivierung des Altars; Die genaue Abrechnungsformel ist nicht angegeben.
+- **Wenn der Boss erscheint:** Wenn alle 4-Feuer am Altar brennen und das Pentagramm mit Blut bedeckt ist; der genaue zahlenmäßige Schwellenwert für Manuskripte ist nicht festgelegt
+- **Wo erscheint:** Der Hinweis erscheint in der Mitte des Pentagramms neben Mika; Die Koordinaten des Chefs werden nicht im Voraus angegeben
 
 #### Altarzustände
 
+Der Altar wird vor der Aktivierung und nach Abschluss des Gesamtfortschritts angezeigt. Diese Bilder vermitteln eher den Zustand des Systems als die genaue Zahlenschwelle der Manuskripte.
+
 | Inaktiver Altar | Aktivierter Altar |
 | --- | --- |
-| ![Inactive Cult altar](images/aop/quest/cult-altar-inactive.png) | ![Activated Cult altar](images/aop/quest/cult-altar-active.png) |
+| ![Inaktiver Kultaltar](images/aop/quest/cult-altar-inactive.png) | ![Aktivierter Kultaltar](images/aop/quest/cult-altar-active.png) |
 
-## Shards of the Cult — Mortram (hinzugefügt am 19.08.2025)
+## „Kultsplitter“ – Mortram (hinzugefügt 19.08.2025)
 
 - **NPC:** `Mortram`
-- **Ort:** Vesper, westlich des zentralen Platzes
+- **Standort:** Vesper, westlich des zentralen Platzes
 - **Koordinaten:** `2857, 808`
-- **Annahme:** Hole den Auftrag der Hunter Guild bei Mortram.
-- **Ziel:** Zerstöre `Void Remnant`, geisterhafte Überreste von Cult-Seelen in verschiedenen Dungeons.
-- **Abschluss:** Kehre zu Mortram zurück.
-- **Belohnung:** Gold; Bogenschütze — ein ausbalancierter Bogen; Krieger — ein Schild; Magier — ein Wizard's Hat.
+- **Erwerb:** benannt nach einer neuen Quest der Jägergilde im Zusammenhang mit Mortram; Genaue Interaktion, Sprachbefehl und Preis nicht angegeben.
+- **Ziel:** Zerstöre `Void Remnant` – die geisterhaften Überreste der Seelen von Kultisten, die in verschiedenen Dungeons auftauchen
+- **Ort:** Verschiedene Dungeons; Die genaue Liste und die Koordinaten sind nicht angegeben
+- **Wer vergibt:** Mortram; Die genaue Aktion der Übergabe ist nicht angegeben.
+- **Belohnung:** Gold, genaue Menge nicht angegeben; Bogenschütze – ausgewogener Bogen, Krieger – Schild, Magier – Zaubererhut; genaue Namen und Merkmale werden nicht angegeben
 
-Vergangene datierte Ereignisse stehen im [Quest-Archiv](DE-Age-of-Power-Quest-Archive). Siehe auch: [Age of Power](DE-Age-of-Power), [Konsolenbefehle](DE-Age-of-Power-Console-Commands), [Herstellung](DE-Age-of-Power-Crafting).
+Vergangene datierte Ereignisse befinden sich im [Quest-Archiv](DE-Age-of-Power-Quest-Archive). Siehe auch: [Age of Power](DE-Age-of-Power), [Konsolenbefehle](DE-Age-of-Power-Console-Commands), [Crafting](DE-Age-of-Power-Crafting).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

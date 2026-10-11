@@ -1,17 +1,19 @@
-# Age of Power — guida a Tinkering
+[Українська](Age-of-Power-Crafting-Tinkering) · [Русский](RU-Age-of-Power-Crafting-Tinkering) · [English](EN-Age-of-Power-Crafting-Tinkering) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering) · [Français](FR-Age-of-Power-Crafting-Tinkering) · [Italiano](IT-Age-of-Power-Crafting-Tinkering) · [Español](ES-Age-of-Power-Crafting-Tinkering) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering) · [日本語](JA-Age-of-Power-Crafting-Tinkering) · [한국어](KO-Age-of-Power-Crafting-Tinkering)
 
-[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — Armeggiare
 
-[Parti e meccanismi](#parti-e-meccanismi) · [Chiavi](#chiavi) · [Gioielli normali e Golden](#gioielli-normali-e-golden) · [Anelli di rigenerazione](#anelli-di-rigenerazione) · [Gioielli delle caratteristiche](#gioielli-delle-caratteristiche) · [Attrezzi di Carpentry](#attrezzi-di-carpentry) · [Attrezzi](#attrezzi) · [Fili metallici](#fili-metallici) · [Contenitori e recipienti](#contenitori-e-recipienti) · [Stoviglie e piccoli oggetti](#stoviglie-e-piccoli-oggetti) · [Illuminazione](#illuminazione) · [Armatura Daemon Bone Armor](#armatura-daemon-bone-armor) · [Armatura Wyrm Bone Armor](#armatura-wyrm-bone-armor) · [Addon per la casa](#addon-per-la-casa)
+[Age of Power](IT-Age-of-Power) · [Fonti](IT-Age-of-Power-Sources)
+
+[Parti e meccanismi](#parti-e-meccanismi) · [Chiavi](#chiavi) · [Gioielli normali e d'oro](#gioielli-regolari-e-dorati) · [Anelli della rigenerazione](#anelli-di-rigenerazione) · [Statistiche gioielli](#caratteristiche-della-bigiotteria) · [Strumenti di falegnameria](#strumenti-di-falegnameria) · [Strumenti](#utensili) · [Fili](#fili) · [Contenitori e recipienti](#contenitori-e-recipienti) · [Utensili e piccoli oggetti](#piatti-e-piccoli-oggetti) · [Illuminazione](#illuminazione) · [Osso di demone Armor](#osso-demoniaco-armor) · [Osso del Wyrm Armor](#osso-del-wyrm-armor) · [Componenti aggiuntivi della casa](#componenti-aggiuntivi-della-casa)
 
 
-> Un campo vuoto per l'abilità viene indicato come **sconosciuto**.
+> Una competenza vuota nella tabella di origine è designata **“non specificata”**.
 
-[galleria dei risultati di crafting →](IT-Age-of-Power-Crafting-Tinkering-Gallery)
+[Galleria dei risultati di creazione →](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 
 ## Parti e meccanismi
 
-| Oggetto | Tinkering | Risorse |
+| Prodotto | Armeggiare | Risorse |
 | --- | ---: | --- |
 | Gears | 1% | 2 iron ingots |
 | Hinge | 15% | 2 iron ingots |
@@ -22,55 +24,55 @@
 
 ## Chiavi
 
-| Oggetto | Tinkering | Risorse |
+| Prodotto | Armeggiare | Risorse |
 | --- | ---: | --- |
 | Iron Key | 35% | 10 iron ingots |
 | Bronze Key | 45% | 15 bronze ingots |
 | Golden Key | 60% | 18 golden ingots |
-| Magic Key | 99% | 3 holy + 15 golden ingots; chiave per una casa newbie |
+| Chiave magica | 99% | 3 sacro + 15 lingotti d'oro; chiave di casa per principianti |
 
-## Gioielli normali e Golden
+## Gioielli regolari e dorati
 
-| Oggetto | Tinkering | Risorse |
+| Prodotto | Armeggiare | Risorse |
 | --- | ---: | --- |
 | Beads | 68% | 5 iron ingots |
 | Silver Necklace | 71% | 4 silver ingots |
 | Silver Earrings | 73% | 6 silver ingots |
 | Silver Ring | 74% | 3 silver ingots |
 | Silver Bracelet | 75% | 6 silver ingots |
-| Golden Necklace, 2 varianti | Sconosciuto | 4 golden ingots |
-| Golden Earrings | Sconosciuto | 6 golden ingots |
-| Golden Ring | Sconosciuto | 3 golden ingots |
-| Golden Bracelet | Sconosciuto | 6 golden ingots |
+| Collana d'oro, 2 vida | Non indicato | 4 lingotti d'oro |
+| Orecchini dorati | Non indicato | 6 lingotti d'oro |
+| Anello d'Oro | Non indicato | 3 lingotti d'oro |
+| Bracciale d'oro | Non specificato | 6 lingotti d'oro |
 | Reflection Bracelet | 99% | 15 golden + 15 valorite + 15 verite ingots + Volcanic Ash |
-| Improved Bracelet | 99% / 99.8% — valori discordanti | 5 bracelets + 15 golden + 15 holy ingots |
+| Bracciale migliorato | 99% / 99.8% - entrambi i valori sono specificati | 5 braccialetti + 15 oro + 15 lingotti sacri |
 
 ## Anelli di rigenerazione
 
-Tutti richiedono Tinkering 99%.
+Tutti chiedono Tinkering 99%.
 
-| Oggetto | Risorse |
+| Prodotto | Risorse |
 | --- | --- |
 | Mana regeneration ring | 15 golden + 12 valorite + 12 rose ingots + Blackmoor |
 | Life regeneration ring | 15 golden + 12 rose + 12 blood rock ingots + Dead Wood |
 | Move regeneration ring | 15 golden + 12 verite + 12 rose ingots + Fertile Dirt |
 
-## Gioielli delle caratteristiche
+## Caratteristiche della bigiotteria
 
-Tutte le varianti richiedono Tinkering 95%. Effetti: `Energy +STR/-DEX`, `Virtue +STR/-INT`, `Ability +DEX/-STR`, `Legerity +DEX/-INT`, `Mentality +INT/-STR`, `Wizdom +INT/-DEX`.
+Tutte le opzioni richiedono modifiche 95%. Effetti: `Energy +STR/-DEX`, `Virtue +STR/-INT`, `Ability +DEX/-STR`, `Legerity +DEX/-INT`, `Mentality +INT/-STR`, `Wizdom +INT/-DEX`.
 
-| Livello / tipo | Risorse | Entità dell'effetto |
+| Livello/Tipo | Risorse | Dimensione dell'effetto |
 | --- | --- | --- |
 | +1 Ring | 6 Blood Rock + 2 Holy ingots + 50 Mandrake + 50 Nightshade | ±1 |
 | +1 Bracelet | 8 Blood Rock + 2 Holy ingots + 50 Mandrake + 50 Nightshade | ±1 |
 | +2 Ring | 6 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightsade + Eye of Newt | ±2 |
 | +2 Bracelet | 8 Mythril + 4 Holy ingots + 50 Mandrake + 50 Nightshade + Eye of Newt | ±2 |
 
-Il +2 Ability/Legerity Bracelet specifica `50 Bloodmoss` al posto di Nightshade.
++2 Il braccialetto Abilità/Legerità ha `50 Bloodmoss` invece di Nightshade.
 
-## Attrezzi di Carpentry
+## Strumenti di falegnameria
 
-| Oggetto | Tinkering | Iron ingots |
+| Prodotto | Armeggiare | Lingotti di ferro |
 | --- | ---: | ---: |
 | Draw Knife | 10% | 2 |
 | Froe | 10% | 2 |
@@ -79,11 +81,11 @@ Il +2 Ability/Legerity Bracelet specifica `50 Bloodmoss` al posto di Nightshade.
 | Dovetail Saw | 20% | 4 |
 | Dowetail Saw | 24% | 4 |
 
-La tabella contiene voci separate per entrambe le grafie di saw.
+Una stringa diversa viene salvata nello script saw.
 
-## Attrezzi
+## Utensili
 
-| Oggetto | Tinkering | Iron ingots / altre risorse |
+| Prodotto | Armeggiare | Lingotti di ferro / altre risorse |
 | --- | ---: | --- |
 | Tinker Tools | 10% | 4 iron |
 | Skinning Knife / Butcher | 15% | 3 iron |
@@ -101,11 +103,11 @@ La tabella contiene voci separate per entrambe le grafie di saw.
 | Pickaxe | 28% | 4 iron |
 | Showel | 24% | 4 iron |
 
-## Fili metallici
+## Fili
 
-Ogni filo richiede `10` lingotti del materiale corrispondente.
+Ogni filo richiede `10` lingotti corrispondenti.
 
-| Filo | Tinkering |
+| Wire | Tinkering |
 | --- | ---: |
 | Iron | 30% |
 | Copper | 40% |
@@ -116,11 +118,11 @@ Ogni filo richiede `10` lingotti del materiale corrispondente.
 
 ## Contenitori e recipienti
 
-| Oggetto | Tinkering | Risorse |
+| Prodotto | Armeggiare | Risorse |
 | --- | ---: | --- |
 | Brass Box | 55% | 14 iron ingots |
 | Metal Chest | 65% | 18 iron ingots |
-| Silver Chest | 75% | 18 iron ingots |
+| Petto d'argento | 75% | 18 lingotti di ferro - dice proprio così |
 | Empty Bottle | 55% | 4 iron ingots |
 | Empty Vessel | 65% | 2 Merkite + 1 Silver ingot |
 | Empty Vial | 58% | 3 iron ingots |
@@ -128,22 +130,22 @@ Ogni filo richiede `10` lingotti del materiale corrispondente.
 | Glass Pitcher | 60% | 6 iron ingots |
 | Empty Flask | 65% | 1 Silver + 2 Shadow ingots |
 
-## Stoviglie e piccoli oggetti
+## Piatti e piccoli oggetti
 
-| Oggetto | Tinkering | Iron ingots |
+| Prodotto | Armeggiare | Lingotti di ferro |
 | --- | ---: | ---: |
 | Sceptre | 60% | 7 |
 | Goblet | 10% | 3 |
 | Pewter Mug | 10% | 3 |
 | Pitcher | 65% | 7 |
-| Small Vase, 2 varianti | 15% | 5 |
-| Vase, 2 varianti | 17% | 7 |
+| Vaso piccolo, vista 2 | 15% | 5 |
+| Distinti saluti 2 vista | 17% | 7 |
 | Jars | 15% | 5 |
 | Vials | 15% | 5 |
 
 ## Illuminazione
 
-| Oggetto | Tinkering | Iron ingots |
+| Prodotto | Armeggiare | Lingotti di ferro |
 | --- | ---: | ---: |
 | Small Candle / Candles | 10% | 2 |
 | Dipping Stick | 15% | 5 |
@@ -154,11 +156,11 @@ Ogni filo richiede `10` lingotti del materiale corrispondente.
 | Round Lamppost | 85% | 100 |
 | Fancy Lamppost | 90% | 120 |
 
-## Armatura Daemon Bone Armor
+## Osso demoniaco Armor
 
-Tutti i pezzi richiedono Tinkering 95%.
+Tutte le parti richiedono ritocchi 95%.
 
-| Pezzo | Blood vials | Daemon bones | Blood Rock ingots |
+| Parte | Blood vials | Daemon bones | Blood Rock ingots |
 | --- | ---: | ---: | ---: |
 | Helm | 3 | 6 | 5 |
 | Chest | 4 | 12 | 8 |
@@ -166,28 +168,28 @@ Tutti i pezzi richiedono Tinkering 95%.
 | Arms | 4 | 8 | 6 |
 | Leggings | 4 | 10 | 6 |
 
-## Armatura Wyrm Bone Armor
+## Osso del Wyrm Armor
 
-La colonna si chiama `Tinkering & Alchemy` e ogni pezzo riporta `95%`; non è indicato se entrambe le abilità siano obbligatorie.
+La colonna si chiama `Tinkering & Alchemy` e ciascuna parte è etichettata `95%`; Non è specificato se siano richieste entrambe le competenze.
 
-| Pezzo | Black Rock ingots | Wyrm bone | Wyrm heart | Mythril + Verite + Valorite ingots |
+| Parte | Black Rock ingots | Wyrm bone | Wyrm heart | Mythril + Verite + Valorite ingots |
 | --- | ---: | ---: | ---: | --- |
-| Helmet | 12 | 4 | 2 | 6 ciascuno |
-| Chest | 25 | 12 | 2 | 15 ciascuno |
-| Gloves | 14 | 4 | 2 | 8 ciascuno |
-| Arms | 16 | 6 | 2 | 10 ciascuno |
-| Leggings | 18 | 8 | 2 | 12 ciascuno |
+| Casco | 12 | 4 | 2 | 6 ciascuno |
+| Petto | 25 | 12 | 2 | 15 ciascuno |
+| Guanti | 14 | 4 | 2 | da 8 di ciascuno |
+| Armi | 16 | 6 | 2 | da 10 di ciascuno |
+| Gambali | 18 | 8 | 2 | 12 ciascuno |
 
-## Addon per la casa
+## Componenti aggiuntivi della casa
 
-| Oggetto | Tinkering | Risorse |
+| Prodotto | Armeggiare | Risorse |
 | --- | ---: | --- |
 | Anvil | 60% | 150 iron ingots |
 | Small Forge | 70% | 200 iron ingots |
-| Large Forge | Sconosciuto | 250 iron ingots |
-| Fireplace | Sconosciuto | 200 iron ingots |
+| Fucina Grande | Non indicato | 250 lingotti di ferro |
+| Camino | Non indicato | 200 lingotti di ferro |
 | Oven | 80% | 200 iron ingots |
 
-Vedi anche: [crafting](IT-Age-of-Power-Crafting), [armature](IT-Age-of-Power-Crafting-Armor), [Carpentry](IT-Age-of-Power-Crafting-Carpentry), [risorse](IT-Age-of-Power-Resources).
+Vedi anche: [artigianato](IT-Age-of-Power-Crafting), [armatura](IT-Age-of-Power-Crafting-Armor), [Carpenteria](IT-Age-of-Power-Crafting-Carpentry), [risorse](IT-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

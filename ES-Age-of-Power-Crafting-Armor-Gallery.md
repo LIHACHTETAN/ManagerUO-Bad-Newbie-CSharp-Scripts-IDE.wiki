@@ -1,16 +1,19 @@
-# Age of Power — galería de armaduras
+[Українська](Age-of-Power-Crafting-Armor-Gallery) · [Русский](RU-Age-of-Power-Crafting-Armor-Gallery) · [English](EN-Age-of-Power-Crafting-Armor-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Armor-Gallery) · [Français](FR-Age-of-Power-Crafting-Armor-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Armor-Gallery) · [Español](ES-Age-of-Power-Crafting-Armor-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) · [日本語](JA-Age-of-Power-Crafting-Armor-Gallery) · [한국어](KO-Age-of-Power-Crafting-Armor-Gallery)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - galería de armaduras
 
-[Armaduras de hierro](#armaduras-de-hierro) · [Malla de anillas](#malla-de-anillas) · [Cota de malla](#cota-de-malla) · [Armadura de placas](#armadura-de-placas) · [Cuero común](#cuero-común) · [Cuero de color](#cuero-de-color) · [Conjuntos especiales fabricados](#conjuntos-especiales-fabricados)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
+
+[Iron armor](#armadura-de-hierro) · [Ring Mail](#correo-anular) · [Chain Mail](#correo-en-cadena) · [Plate Mail](#correo-de-placas) · [Plain leather](#cuero-liso) · [Colored leather](#cuero-coloreado) · [Special crafted sets](#conjuntos-elaborados-especialmente)
 
 
-> Galería de resultados de fabricación de Age of Power. Los ingredientes no aparecen como objetos terminados.
+Galería de armaduras de Age of Power terminadas.
 
+[← Recetas y parámetros](ES-Age-of-Power-Crafting-Armor) · [Todas las secciones de elaboración](ES-Age-of-Power-Crafting) · [Recursos](ES-Age-of-Power-Resources)
 
-## Armaduras de hierro
+## armadura de hierro
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Ringmail Tunic — Age of Power](images/aop/crafting/armor/ringmail-tunic.jpg) | **Ringmail Tunic** |
 | ![Ringmail Leggings — Age of Power](images/aop/crafting/armor/ringmail-leggings.jpg) | **Ringmail Leggings** |
@@ -32,9 +35,9 @@
 | ![Nose Helm — Age of Power](images/aop/crafting/armor/nose-helm.jpg) | **Nose Helm** |
 | ![Bascinet — Age of Power](images/aop/crafting/armor/bascinet.jpg) | **Bascinet** |
 
-## Malla de anillas
+## Correo anular
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Rusty Ringmail Gloves — Age of Power](images/aop/crafting/armor/rusty-ringmail-gloves.jpg) | **Rusty Ringmail Gloves** |
 | ![Rusty Ringmail Sleeves — Age of Power](images/aop/crafting/armor/rusty-ringmail-sleeves.jpg) | **Rusty Ringmail Sleeves** |
@@ -101,9 +104,9 @@
 | ![Black Rock Ringmail Leggings — Age of Power](images/aop/crafting/armor/black-rock-ringmail-leggings.jpg) | **Black Rock Ringmail Leggings** |
 | ![Black Rock Ringmail Tunic — Age of Power](images/aop/crafting/armor/black-rock-ringmail-tunic.jpg) | **Black Rock Ringmail Tunic** |
 
-## Cota de malla
+## Correo en cadena
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Rusty Chain Coife — Age of Power](images/aop/crafting/armor/rusty-chain-coife.jpg) | **Rusty Chain Coife** |
 | ![Rusty Chain Leggings — Age of Power](images/aop/crafting/armor/rusty-chain-leggings.jpg) | **Rusty Chain Leggings** |
@@ -154,9 +157,9 @@
 | ![Black Rock Chain Leggings — Age of Power](images/aop/crafting/armor/black-rock-chain-leggings.jpg) | **Black Rock Chain Leggings** |
 | ![Black Rock Chain Tunic — Age of Power](images/aop/crafting/armor/black-rock-chain-tunic.jpg) | **Black Rock Chain Tunic** |
 
-## Armadura de placas
+## Correo de placas
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Rusty plate Helm — Age of Power](images/aop/crafting/armor/rusty-plate-helm.jpg) | **Rusty plate Helm** |
 | ![Rusty plate Gloves — Age of Power](images/aop/crafting/armor/rusty-plate-gloves.jpg) | **Rusty plate Gloves** |
@@ -287,9 +290,9 @@
 | ![Black Rock Female Plate — Age of Power](images/aop/crafting/armor/black-rock-female-plate.jpg) | **Black Rock Female Plate** |
 | ![Black Rock Heater Shield — Age of Power](images/aop/crafting/armor/black-rock-heater-shield.jpg) | **Black Rock Heater Shield** |
 
-## Cuero común
+## Cuero liso
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Leather Cap — Age of Power](images/aop/crafting/armor/leather-cap.jpg) | **Leather Cap** |
 | ![Leather Gloves — Age of Power](images/aop/crafting/armor/leather-gloves.jpg) | **Leather Gloves** |
@@ -320,9 +323,9 @@
 | ![Pouch — Age of Power](images/aop/crafting/armor/pouch.jpg) | **Pouch** |
 | ![Backpack — Age of Power](images/aop/crafting/armor/backpack.jpg) | **Backpack** |
 
-## Cuero de color
+## cuero coloreado
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Ophidian Leather Cap — Age of Power](images/aop/crafting/armor/ophidian-leather-cap.jpg) | **Ophidian Leather Cap** |
 | ![Ophidian Leather Gloves — Age of Power](images/aop/crafting/armor/ophidian-leather-gloves.jpg) | **Ophidian Leather Gloves** |
@@ -353,11 +356,11 @@
 | ![Draconian Leather Tunic — Age of Power](images/aop/crafting/armor/draconian-leather-tunic.jpg) | **Draconian Leather Tunic** |
 | ![Draconian Female Leather Armor — Age of Power](images/aop/crafting/armor/draconian-female-leather-armor.jpg) | **Draconian Female Leather Armor** |
 
-## Conjuntos especiales fabricados
+## Conjuntos elaborados especialmente
 
-| Imagen | Resultado |
+| Ver | Resultado |
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

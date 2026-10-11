@@ -1,16 +1,19 @@
-# Age of Power — Carpentry-Galerie
+[Українська](Age-of-Power-Crafting-Carpentry-Gallery) · [Русский](RU-Age-of-Power-Crafting-Carpentry-Gallery) · [English](EN-Age-of-Power-Crafting-Carpentry-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry-Gallery) · [Français](FR-Age-of-Power-Crafting-Carpentry-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Carpentry-Gallery) · [Español](ES-Age-of-Power-Crafting-Carpentry-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) · [日本語](JA-Age-of-Power-Crafting-Carpentry-Gallery) · [한국어](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 
-[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – Tischlerei-Galerie
 
-[Werkzeuge und Stäbe](#werkzeuge-und-stäbe) · [Schmiedeschilde im Carpentry-Bereich](#schmiedeschilde-im-carpentry-bereich) · [Möbel](#möbel) · [Stühle und Bänke](#stühle-und-bänke) · [Carpentry-Schilde und Sonstiges](#carpentry-schilde-und-sonstiges) · [Addons](#addons)
+[Age of Power](DE-Age-of-Power) · [Quellen](DE-Age-of-Power-Sources)
+
+[Tools and staves](#werkzeuge-und-dauben) · [Blacksmith shields listed in Carpentry page](#schmiedeschilde-auf-der-seite-zimmerei-aufgeführt) · [Furniture](#möbel) · [Chairs and benches](#stühle-und-bänke) · [Carpentry shields and other](#tischlerschilde-und-andere) · [Addons](#add-ons)
 
 
-> Galerie der in Age of Power herstellbaren Gegenstände.
+Galerie fertiger Tischlerarbeiten Age of Power.
 
+[← Rezepte und Parameter](DE-Age-of-Power-Crafting-Carpentry) · [Alle Handwerksabschnitte](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
 
-## Werkzeuge und Stäbe
+## Werkzeuge und Dauben
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Fishing Pole — Age of Power](images/aop/crafting/carpentry/fishing-pole.bmp) | **Fishing Pole** |
 | ![Quarter Staff — Age of Power](images/aop/crafting/carpentry/quarter-staff.bmp) | **Quarter Staff** |
@@ -22,9 +25,9 @@
 | ![Draconian Staff — Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
 | ![Harmful Staff — Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
 
-## Schmiedeschilde im Carpentry-Bereich
+## Schmiedeschilde auf der Seite „Zimmerei“ aufgeführt
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Buckler — Age of Power](images/aop/crafting/carpentry/buckler.jpg) | **Buckler** |
 | ![Metal Shield — Age of Power](images/aop/crafting/carpentry/metal-shield.jpg) | **Metal Shield** |
@@ -33,7 +36,7 @@
 
 ## Möbel
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10** |
 | ![Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2)** |
@@ -52,21 +55,21 @@
 
 ## Stühle und Bänke
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
 
-## Carpentry-Schilde und Sonstiges
+## Tischlerschilde und andere
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Wooden Shield — Boards 9 — Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
 
-## Addons
+## Add-ons
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

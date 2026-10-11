@@ -1,72 +1,75 @@
-# Age of Power — galleria di Carpentry
+[Українська](Age-of-Power-Crafting-Carpentry-Gallery) · [Русский](RU-Age-of-Power-Crafting-Carpentry-Gallery) · [English](EN-Age-of-Power-Crafting-Carpentry-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry-Gallery) · [Français](FR-Age-of-Power-Crafting-Carpentry-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Carpentry-Gallery) · [Español](ES-Age-of-Power-Crafting-Carpentry-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) · [日本語](JA-Age-of-Power-Crafting-Carpentry-Gallery) · [한국어](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 
-[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – galleria di falegnameria
 
-[Attrezzi e bastoni](#attrezzi-e-bastoni) · [Scudi di Blacksmithing elencati in Carpentry](#scudi-di-blacksmithing-elencati-in-carpentry) · [Mobili](#mobili) · [Sedie e panche](#sedie-e-panche) · [Scudi di Carpentry e altri oggetti](#scudi-di-carpentry-e-altri-oggetti) · [Oggetti addon](#oggetti-addon)
+[Age of Power](IT-Age-of-Power) · [Fonti](IT-Age-of-Power-Sources)
+
+[Tools and staves](#strumenti-e-bastoni) · [Blacksmith shields listed in Carpentry page](#scudi-da-fabbro-elencati-nella-pagina-falegnameria) · [Furniture](#mobilia) · [Chairs and benches](#sedie-e-panche) · [Carpentry shields and other](#scudi-per-carpenteria-e-altro) · [Addons](#componenti-aggiuntivi)
 
 
-> Galleria degli oggetti creati in Age of Power. Gli ingredienti non vengono presentati come oggetti finiti.
+Galleria di oggetti finiti di Carpentry Age of Power.
 
+[← Ricette e parametri](IT-Age-of-Power-Crafting-Carpentry) · [Tutte le sezioni di creazione](IT-Age-of-Power-Crafting) · [Risorse](IT-Age-of-Power-Resources)
 
-## Attrezzi e bastoni
+## Strumenti e bastoni
 
-| Immagine | Oggetto creato |
+| Visualizza | Risultato |
 |---|---|
-| ![Fishing Pole — creazione di Age of Power](images/aop/crafting/carpentry/fishing-pole.bmp) | **Fishing Pole** |
-| ![Quarter Staff — creazione di Age of Power](images/aop/crafting/carpentry/quarter-staff.bmp) | **Quarter Staff** |
-| ![Gnarled Staff — creazione di Age of Power](images/aop/crafting/carpentry/gnarled-staff.bmp) | **Gnarled Staff** |
-| ![Black Staff — creazione di Age of Power](images/aop/crafting/carpentry/black-staff.bmp) | **Black Staff** |
-| ![Shepherd’s Crook — creazione di Age of Power](images/aop/crafting/carpentry/shepherds-crook.bmp) | **Shepherd’s Crook** |
-| ![Staff of Basilisk — creazione di Age of Power](images/aop/crafting/carpentry/staff-of-basilisk.jpg) | **Staff of Basilisk** |
-| ![Staff of Unicorn — creazione di Age of Power](images/aop/crafting/carpentry/staff-of-unicorn.jpg) | **Staff of Unicorn** |
-| ![Draconian Staff — creazione di Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
-| ![Harmful Staff — creazione di Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
+| ![Fishing Pole — Age of Power](images/aop/crafting/carpentry/fishing-pole.bmp) | **Fishing Pole** |
+| ![Quarter Staff — Age of Power](images/aop/crafting/carpentry/quarter-staff.bmp) | **Quarter Staff** |
+| ![Gnarled Staff — Age of Power](images/aop/crafting/carpentry/gnarled-staff.bmp) | **Gnarled Staff** |
+| ![Black Staff — Age of Power](images/aop/crafting/carpentry/black-staff.bmp) | **Black Staff** |
+| ![Shepherd’s Crook — Age of Power](images/aop/crafting/carpentry/shepherds-crook.bmp) | **Shepherd’s Crook** |
+| ![Staff of Basilisk — Age of Power](images/aop/crafting/carpentry/staff-of-basilisk.jpg) | **Staff of Basilisk** |
+| ![Staff of Unicorn — Age of Power](images/aop/crafting/carpentry/staff-of-unicorn.jpg) | **Staff of Unicorn** |
+| ![Draconian Staff — Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
+| ![Harmful Staff — Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
 
-## Scudi di Blacksmithing elencati in Carpentry
+## Scudi da fabbro elencati nella pagina Falegnameria
 
-| Immagine | Oggetto creato |
+| Visualizza | Risultato |
 |---|---|
-| ![Buckler — creazione di Age of Power](images/aop/crafting/carpentry/buckler.jpg) | **Buckler** |
-| ![Metal Shield — creazione di Age of Power](images/aop/crafting/carpentry/metal-shield.jpg) | **Metal Shield** |
-| ![Bronze Shield — creazione di Age of Power](images/aop/crafting/carpentry/bronze-shield.jpg) | **Bronze Shield** |
-| ![Kite Shield — creazione di Age of Power](images/aop/crafting/carpentry/kite-shield.jpg) | **Kite Shield** |
+| ![Buckler — Age of Power](images/aop/crafting/carpentry/buckler.jpg) | **Buckler** |
+| ![Metal Shield — Age of Power](images/aop/crafting/carpentry/metal-shield.jpg) | **Metal Shield** |
+| ![Bronze Shield — Age of Power](images/aop/crafting/carpentry/bronze-shield.jpg) | **Bronze Shield** |
+| ![Kite Shield — Age of Power](images/aop/crafting/carpentry/kite-shield.jpg) | **Kite Shield** |
 
-## Mobili
+## Mobilia
 
-| Immagine | Oggetto creato |
+| Visualizza | Risultato |
 |---|---|
-| ![Wooden Box — Pitch Boards 8 Iron ingots 10 — creazione di Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10** |
-| ![Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2)** |
-| ![Small Crate — Boards 9 — creazione di Age of Power](images/aop/crafting/carpentry/small-crate-boards-9.gif) | **Small Crate — Boards 9** |
-| ![Small Crate — Boards 9 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/small-crate-boards-9.gif) | **Small Crate — Boards 9 (variant 2)** |
-| ![Medium Crate — Boards 11 — creazione di Age of Power](images/aop/crafting/carpentry/medium-crate-boards-11.gif) | **Medium Crate — Boards 11** |
-| ![Medium Crate — Boards 11 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/medium-crate-boards-11.gif) | **Medium Crate — Boards 11 (variant 2)** |
-| ![Large Crate — Boards 15 — creazione di Age of Power](images/aop/crafting/carpentry/large-crate-boards-15.gif) | **Large Crate — Boards 15** |
-| ![Large Crate — Boards 15 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/large-crate-boards-15.gif) | **Large Crate — Boards 15 (variant 2)** |
-| ![Wooden Chest — Pitch Boards 15 Iron ingots 10 — creazione di Age of Power](images/aop/crafting/carpentry/wooden-chest-pitch-boards-15-iron-ingots-10.gif) | **Wooden Chest — Pitch Boards 15 Iron ingots 10** |
-| ![Wooden Chest — Pitch Boards 15I ron ingots 10 — creazione di Age of Power](images/aop/crafting/carpentry/wooden-chest-pitch-boards-15-iron-ingots-10.gif) | **Wooden Chest — Pitch Boards 15I ron ingots 10** |
-| ![Wooden Shelf — Olive Tree Boards 14 — creazione di Age of Power](images/aop/crafting/carpentry/wooden-shelf-olive-tree-boards-14.gif) | **Wooden Shelf — Olive Tree Boards 14** |
-| ![Wooden Shelf — Olive Tree Boards 14 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/wooden-shelf-olive-tree-boards-14.gif) | **Wooden Shelf — Olive Tree Boards 14 (variant 2)** |
-| ![Globe — Redwood Boards 15 — creazione di Age of Power](images/aop/crafting/carpentry/globe-redwood-boards-15.gif) | **Globe — Redwood Boards 15** |
-| ![Globe — Redwood Boards 15 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/globe-redwood-boards-15.gif) | **Globe — Redwood Boards 15 (variant 2)** |
+| ![Wooden Box — Pitch Boards 8 Iron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10** |
+| ![Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif) | **Wooden Box — Pitch Boards 8 Iron ingots 10 (variant 2)** |
+| ![Small Crate — Boards 9 — Age of Power](images/aop/crafting/carpentry/small-crate-boards-9.gif) | **Small Crate — Boards 9** |
+| ![Small Crate — Boards 9 (variant 2) — Age of Power](images/aop/crafting/carpentry/small-crate-boards-9.gif) | **Small Crate — Boards 9 (variant 2)** |
+| ![Medium Crate — Boards 11 — Age of Power](images/aop/crafting/carpentry/medium-crate-boards-11.gif) | **Medium Crate — Boards 11** |
+| ![Medium Crate — Boards 11 (variant 2) — Age of Power](images/aop/crafting/carpentry/medium-crate-boards-11.gif) | **Medium Crate — Boards 11 (variant 2)** |
+| ![Large Crate — Boards 15 — Age of Power](images/aop/crafting/carpentry/large-crate-boards-15.gif) | **Large Crate — Boards 15** |
+| ![Large Crate — Boards 15 (variant 2) — Age of Power](images/aop/crafting/carpentry/large-crate-boards-15.gif) | **Large Crate — Boards 15 (variant 2)** |
+| ![Wooden Chest — Pitch Boards 15 Iron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-chest-pitch-boards-15-iron-ingots-10.gif) | **Wooden Chest — Pitch Boards 15 Iron ingots 10** |
+| ![Wooden Chest — Pitch Boards 15I ron ingots 10 — Age of Power](images/aop/crafting/carpentry/wooden-chest-pitch-boards-15-iron-ingots-10.gif) | **Wooden Chest — Pitch Boards 15I ron ingots 10** |
+| ![Wooden Shelf — Olive Tree Boards 14 — Age of Power](images/aop/crafting/carpentry/wooden-shelf-olive-tree-boards-14.gif) | **Wooden Shelf — Olive Tree Boards 14** |
+| ![Wooden Shelf — Olive Tree Boards 14 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-shelf-olive-tree-boards-14.gif) | **Wooden Shelf — Olive Tree Boards 14 (variant 2)** |
+| ![Globe — Redwood Boards 15 — Age of Power](images/aop/crafting/carpentry/globe-redwood-boards-15.gif) | **Globe — Redwood Boards 15** |
+| ![Globe — Redwood Boards 15 (variant 2) — Age of Power](images/aop/crafting/carpentry/globe-redwood-boards-15.gif) | **Globe — Redwood Boards 15 (variant 2)** |
 
 ## Sedie e panche
 
-| Immagine | Oggetto creato |
+| Visualizza | Risultato |
 |---|---|
-| ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — creazione di Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
-| ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — creazione di Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
+| ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
+| ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
 
-## Scudi di Carpentry e altri oggetti
+## Scudi per carpenteria e altro
 
-| Immagine | Oggetto creato |
+| Visualizza | Risultato |
 |---|---|
-| ![Wooden Shield — Boards 9 — creazione di Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
+| ![Wooden Shield — Boards 9 — Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
 
-## Oggetti addon
+## Componenti aggiuntivi
 
-| Immagine | Oggetto creato |
+| Visualizza | Risultato |
 |---|---|
-| ![Bulletin Board — Boards 100 — creazione di Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
+| ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

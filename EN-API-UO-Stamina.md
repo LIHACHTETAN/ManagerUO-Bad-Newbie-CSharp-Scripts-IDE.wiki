@@ -1,0 +1,107 @@
+[Українська](API-UO-Stamina) · [Русский](RU-API-UO-Stamina) · [English](EN-API-UO-Stamina) · [Deutsch](DE-API-UO-Stamina) · [Français](FR-API-UO-Stamina) · [Italiano](IT-API-UO-Stamina) · [Español](ES-API-UO-Stamina) · [繁體中文](ZH-TW-API-UO-Stamina) · [日本語](JA-API-UO-Stamina) · [한국어](KO-API-UO-Stamina)
+
+# UO.Stamina
+
+[Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [UO API](EN-UO-API-by-Topic) · [A–Z](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes) · [Languages](EN-Languages)
+
+## C# signatures
+
+```csharp
+int UO.Stamina();
+```
+
+Reads the current stamina from the local model.
+
+## Parameters
+
+There are no parameters.
+
+## Return value
+
+int is the value of the Stamina field, not a percentage or a bool. 0 can be a real value or an indication of missing data. Zero maximum cannot be used as a divisor. Someone else's mobile may have unknown meanings. HP/HitsMax may contain relative server scale instead of exact points. HP=0 does not prove death; That's what Dead/IsDead is for.
+
+## Behavior
+
+- The command does not open status and does not request a server update. The client only reads the already loaded data. Does not change characteristics and does not send packets.
+- The result is a separate reading. The world can change between Exists and the next challenge; multiple queries do not form an atomic snapshot.
+- When reading an object, World.Get rejects the missing or IsDestroyed and produces 0. HP/HitsMax are read from the Entity, including items with these fields; Mana/Stamina - only for Mobile. Without an argument, self is read. The variant of the same name without parameters does not necessarily have a variant with ID: see signatures.
+- Reading without arguments also returns 0 for a missing or destroyed Player. This also applies to direct Mana/Stamina and their maximums, not just World.Get forms. A dead character present can retain values.
+
+## Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+### 1. Print your character's value - direct script
+
+**Parameters and execution flow:**
+
+- The call without arguments reads self. value stores one number, Convert.ToString converts it for message only.
+
+```csharp
+var value = UO.Stamina();
+UO.Print("Stamina: " + Convert.ToString(value));
+```
+
+### 2. Apply value in check or calculation - script function
+
+**Parameters and execution flow:**
+
+- The applied threshold or calculation for this field is shown. The numbers in the condition are example settings, not server limits. Before dividing by the maximum, its positivity is checked.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.Stamina();
+    if (Truth(value < 15))
+    {
+        UO.Print("Known stamina is below the movement threshold of 15");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Full Helper Function ReadValue - Script Class
+
+**Parameters and execution flow:**
+
+- This name does not have a form with ID. ReadValue without parameters reads self; the two calls are separated by UO.Wait(1000). Comparing two snapshots may miss intermediate changes.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = ReadValue();
+        await Delay(1000);
+        var after = ReadValue();
+        UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        return null;
+    }
+
+    dynamic ReadValue()
+    {
+        return UO.Stamina();
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
+```

@@ -1,0 +1,63 @@
+[Українська](CSharp-Keyword-double) · [Русский](RU-CSharp-Keyword-double) · [English](EN-CSharp-Keyword-double) · [Deutsch](DE-CSharp-Keyword-double) · [Français](FR-CSharp-Keyword-double) · [Italiano](IT-CSharp-Keyword-double) · [Español](ES-CSharp-Keyword-double) · [繁體中文](ZH-TW-CSharp-Keyword-double) · [日本語](JA-CSharp-Keyword-double) · [한국어](KO-CSharp-Keyword-double)
+
+# C#: `double`
+
+[ディレクトリ C#](JA-CSharp-Complete-Reference) · [実践的な指導](JA-CSharp-Language-Manual)
+
+64 ビットの浮動小数点 2 進数。近似算術。
+
+## 構文
+
+```csharp
+double value = 12.5D;
+```
+
+変数の型によって、演算の範囲と規則が決まります。 To check the overflow of integers, use checked; for text conversion — TryParse.
+
+## 例 1: 基本形式
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        double first = 12.5D;
+        double second = 2;
+        Console.WriteLine(first + second);
+    }
+}
+```
+
+## 例 2: 別の実用的な形式
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        double[] values = [12.5D, 2, 3];
+        foreach (double value in values) Console.WriteLine(value);
+        Console.WriteLine(double.MaxValue);
+    }
+}
+```
+
+公式ソース: [Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types)。

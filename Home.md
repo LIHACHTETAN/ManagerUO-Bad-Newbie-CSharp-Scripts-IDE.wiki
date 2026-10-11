@@ -1,20 +1,26 @@
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
 
-## Начало работы
+## Початок роботи
 
-- [Установка и состав](Installation)
-- [Первый C#-скрипт](CSharp-Quick-Start)
-- [Редактор и подсказки](CSharp-IDE)
-- [Язык C# и стандартная библиотека](CSharp-Language-Manual)
-- [AutoLoad и менеджер](AutoLoad-and-Macros)
-- [Игровой API по алфавиту](Runtime-API-Alphabetical-Index)
-- [Примеры](Examples-and-Recipes)
+- [Установка та склад](Installation)
+- [Перший C#-скрипт](CSharp-Quick-Start)
+- [Редактор та підказки](CSharp-IDE)
+- [Мова C# та стандартна бібліотека](CSharp-Language-Manual)
+- [AutoLoad та менеджер](AutoLoad-and-Macros)
+- [Ігровий API за абеткою](Runtime-API-Alphabetical-Index)
+- [Приклади](Examples-and-Recipes)
 
-## Клиент и мир игры
+## Клієнт та світ гри
 
 - [Bad Newbie](Bad-Newbie-Features)
-- [Профили и настройки](Settings-and-Profiles)
+- [Профілі та налаштування](Settings-and-Profiles)
 - [Age of Power](Age-of-Power)
-- [Каталоги и справочники](Reference-Catalogs)
-- [Многоязычные игровые руководства](Languages)
+- [Каталоги та довідники](Reference-Catalogs)
+- [Багатомовні ігрові посібники](Languages)
+
+## Повний довідник конструкцій
+
+[Повний довідник конструкцій C#](CSharp-Complete-Reference) — ключові слова, оператори та директиви з окремими повними прикладами.

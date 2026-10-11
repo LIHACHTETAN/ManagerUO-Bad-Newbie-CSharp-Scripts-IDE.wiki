@@ -1,15 +1,17 @@
-# Age of Power — галерея доспехов
+[Українська](Age-of-Power-Crafting-Armor-Gallery) · [Русский](RU-Age-of-Power-Crafting-Armor-Gallery) · [English](EN-Age-of-Power-Crafting-Armor-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Armor-Gallery) · [Français](FR-Age-of-Power-Crafting-Armor-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Armor-Gallery) · [Español](ES-Age-of-Power-Crafting-Armor-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) · [日本語](JA-Age-of-Power-Crafting-Armor-Gallery) · [한국어](KO-Age-of-Power-Crafting-Armor-Gallery)
+
+# Age of Power - галерея обладунків
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Iron armor](#iron-armor) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Plain leather](#plain-leather) · [Colored leather](#colored-leather) · [Special crafted sets](#special-crafted-sets)
+[Iron armor](#залізна-броня) · [Ring Mail](#кільцева-пошта) · [Chain Mail](#кольчуга) · [Plate Mail](#тарілка-пошта) · [Plain leather](#звичайна-шкіра) · [Colored leather](#кольорова-шкіра) · [Special crafted sets](#спеціально-виготовлені-набори)
 
 
-Галерея готовых доспехов Age of Power.
+Галерея готових обладунків Age of Power.
 
-[← Рецепты и параметры](Age-of-Power-Crafting-Armor) · [Все разделы крафта](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+[← Рецепти та параметри](Age-of-Power-Crafting-Armor) · [Всі розділи крафту](Age-of-Power-Crafting) · [Ресурси](Age-of-Power-Resources)
 
-## Iron armor
+## Залізна броня
 
 | Вид | Результат |
 |---|---|
@@ -33,7 +35,7 @@
 | ![Nose Helm — Age of Power](images/aop/crafting/armor/nose-helm.jpg) | **Nose Helm** |
 | ![Bascinet — Age of Power](images/aop/crafting/armor/bascinet.jpg) | **Bascinet** |
 
-## Ring Mail
+## Кільцева пошта
 
 | Вид | Результат |
 |---|---|
@@ -102,7 +104,7 @@
 | ![Black Rock Ringmail Leggings — Age of Power](images/aop/crafting/armor/black-rock-ringmail-leggings.jpg) | **Black Rock Ringmail Leggings** |
 | ![Black Rock Ringmail Tunic — Age of Power](images/aop/crafting/armor/black-rock-ringmail-tunic.jpg) | **Black Rock Ringmail Tunic** |
 
-## Chain Mail
+## Кольчуга
 
 | Вид | Результат |
 |---|---|
@@ -155,7 +157,7 @@
 | ![Black Rock Chain Leggings — Age of Power](images/aop/crafting/armor/black-rock-chain-leggings.jpg) | **Black Rock Chain Leggings** |
 | ![Black Rock Chain Tunic — Age of Power](images/aop/crafting/armor/black-rock-chain-tunic.jpg) | **Black Rock Chain Tunic** |
 
-## Plate Mail
+## Тарілка пошта
 
 | Вид | Результат |
 |---|---|
@@ -288,7 +290,7 @@
 | ![Black Rock Female Plate — Age of Power](images/aop/crafting/armor/black-rock-female-plate.jpg) | **Black Rock Female Plate** |
 | ![Black Rock Heater Shield — Age of Power](images/aop/crafting/armor/black-rock-heater-shield.jpg) | **Black Rock Heater Shield** |
 
-## Plain leather
+## Звичайна шкіра
 
 | Вид | Результат |
 |---|---|
@@ -321,7 +323,7 @@
 | ![Pouch — Age of Power](images/aop/crafting/armor/pouch.jpg) | **Pouch** |
 | ![Backpack — Age of Power](images/aop/crafting/armor/backpack.jpg) | **Backpack** |
 
-## Colored leather
+## Кольорова шкіра
 
 | Вид | Результат |
 |---|---|
@@ -354,11 +356,11 @@
 | ![Draconian Leather Tunic — Age of Power](images/aop/crafting/armor/draconian-leather-tunic.jpg) | **Draconian Leather Tunic** |
 | ![Draconian Female Leather Armor — Age of Power](images/aop/crafting/armor/draconian-female-leather-armor.jpg) | **Draconian Female Leather Armor** |
 
-## Special crafted sets
+## Спеціально виготовлені набори
 
 | Вид | Результат |
 |---|---|
 | ![Dwarven Armor set — Age of Power](images/aop/crafting/armor/dwarven-armor-set.png) | **Dwarven Armor set** |
 | ![Elven Armor set — Age of Power](images/aop/crafting/armor/elven-armor-set.png) | **Elven Armor set** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

@@ -1,0 +1,1309 @@
+[Українська](Runtime-API-24-Persistent-State) · [Русский](RU-Runtime-API-24-Persistent-State) · [English](EN-Runtime-API-24-Persistent-State) · [Deutsch](DE-Runtime-API-24-Persistent-State) · [Français](FR-Runtime-API-24-Persistent-State) · [Italiano](IT-Runtime-API-24-Persistent-State) · [Español](ES-Runtime-API-24-Persistent-State) · [繁體中文](ZH-TW-Runtime-API-24-Persistent-State) · [日本語](JA-Runtime-API-24-Persistent-State) · [한국어](KO-Runtime-API-24-Persistent-State)
+
+# Runtime API — État persistant
+
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
+
+Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
+
+<a id="api-uo-adddir"></a>
+### [UO.AddDir](FR-API-UO-AddDir)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Ajoute les valeurs transmises à la liste de compatibilité du même nom pour le runtime actuel. Les éléments sont sérialisés via |; Il s'agit d'une modification de la liste locale et non d'une action de jeu indépendante.
+
+<a id="api-uo-addfigure"></a>
+### [UO.AddFigure](FR-API-UO-AddFigure)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Creates a persistent client-side overlay entry used by the actual ClassicUO `WorldMapGump`. The map renders line, ellipse, rectangle, direction-arrow and text figure kinds. World-coordinate figures follow the current map transform/zoom; screen-coordinate figures are relative to the map gump. The returned ID is used by `UpdateFigure` and `RemoveFigure`.
+
+<a id="api-uo-addgate"></a>
+### [UO.AddGate](FR-API-UO-AddGate)
+
+[Magie](FR-UO-Topic-magic)
+
+La commande est utilisée pour ajouter des frais de porte au runbook Object standard.
+
+<a id="api-uo-alarm"></a>
+### [UO.Alarm](FR-API-UO-Alarm)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Imprime le mot Alarm dans le syslog local ClassicUO. À utiliser comme note sur l'occurrence d'une condition dans le script.
+
+<a id="api-uo-alwaysrun"></a>
+### [UO.AlwaysRun](FR-API-UO-AlwaysRun)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Modifie l'état de la case à cocher dans les options du client Always Run (si le client prend en charge cette option).
+
+<a id="api-uo-apinameexists"></a>
+### [UO.ApiNameExists](FR-API-UO-ApiNameExists)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Renvoie 1 si le nom de commande spécifié est enregistré au moment de l'exécution, 0 sinon. Pour vérifier le nombre d'arguments, utilisez ApiSignatureExists, pour les valeurs sans appel, utilisez ApiParameterExists.
+
+<a id="api-uo-apiparameterexists"></a>
+### [UO.ApiParameterExists](FR-API-UO-ApiParameterExists)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Vérifie une valeur d'exécution enregistrée ou un objet nommé. Renvoie 1 ou 0. Un nom vide donne 0 ; les options avec UO sont cochées. et sans préfixe.
+
+<a id="api-uo-apisignatureexists"></a>
+### [UO.ApiSignatureExists](FR-API-UO-ApiSignatureExists)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Renvoie 1 s'il existe un enregistrement du nom spécifié avec le nombre d'arguments donné. Il s'agit d'une vérification de nom et d'arité, et non d'une confirmation des types de valeur ou de la disponibilité des objets de jeu.
+
+<a id="api-uo-arm"></a>
+### [UO.Arm](FR-API-UO-Arm)
+
+[Personnage](FR-UO-Topic-character)
+
+Supprime toutes les armes, puis s'arme avec l'ensemble my_name, préalablement mémorisé par la commande SetArm.
+
+<a id="api-uo-autobuy"></a>
+### [UO.AutoBuy](FR-API-UO-AutoBuy)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Installe un hook automatique pour les achats auprès des fournisseurs.
+
+<a id="api-uo-autobuyex"></a>
+### [UO.AutoBuyEx](FR-API-UO-AutoBuyEx)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Version étendue de AutoBuy avec filtrage supplémentaire par prix et nom d'article.
+
+<a id="api-uo-autosell"></a>
+### [UO.AutoSell](FR-API-UO-AutoSell)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Configure un hook automatique pour vendre aux fournisseurs.
+
+<a id="api-uo-bandageself"></a>
+### [UO.BandageSelf](FR-API-UO-BandageSelf)
+
+[Combat](FR-UO-Topic-combat)
+
+Tente d'utiliser des bandages sur le personnage actuel.
+
+<a id="api-uo-booksetheader"></a>
+### [UO.BookSetHeader](FR-API-UO-BookSetHeader)
+
+[Livres](FR-UO-Topic-books)
+
+Finds the currently open `ModernBookGump`, verifies that it is editable, updates the visible title/author controls and sends `Send_BookHeaderChanged` (or the old-protocol header packet when required by the client version).
+
+<a id="api-uo-bow"></a>
+### [UO.Bow](FR-API-UO-Bow)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Effectue le geste « s'incliner » - le personnage s'incline.
+
+<a id="api-uo-boxhack"></a>
+### [UO.BoxHack](FR-API-UO-BoxHack)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Commande obsolète pour réparer un autre client natif. Dans ClassicUO, il imprime uniquement un message indiquant qu'un tel correctif n'est pas requis. N'altère pas le mouvement, la parole ou les contenants.
+
+<a id="api-uo-buy"></a>
+### [UO.Buy](FR-API-UO-Buy)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Au nom du vendeur name ajoute le mot-clé d'achat du fichier injection.ini (généralement acheter) et prononce cette phrase, après quoi il achète des choses selon la liste du menu d'achat, que le vendeur affichera.
+
+<a id="api-uo-canchangename"></a>
+### [UO.CanChangeName](FR-API-UO-CanChangeName)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Renvoie un pointeur vers la possibilité de modifier le nom du caractère spécifié.
+
+<a id="api-uo-checklag"></a>
+### [UO.CheckLag](FR-API-UO-CheckLag)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Sends a tokenized 0x73 ping packet and waits for the matching server echo up to timeoutMS. It does not substitute IsOnline() for a network round trip.
+
+<a id="api-uo-checklos"></a>
+### [UO.CheckLOS](FR-API-UO-CheckLOS)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Un résultat positif nécessite d’atteindre un point final. Le dépassement de la limite de traversée et les coordonnées invalides ne sont pas considérés comme un succès.
+
+<a id="api-uo-circletrans"></a>
+### [UO.CircleTrans](FR-API-UO-CircleTrans)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Modifie l'état de la case à cocher dans les options du client Transparency Circle.
+
+<a id="api-uo-clearfigures"></a>
+### [UO.ClearFigures](FR-API-UO-ClearFigures)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Clears every client-side map figure created through the C# `AddFigure` API. Normal World Map marker files/user markers are not affected.
+
+<a id="api-uo-clearinfowindow"></a>
+### [UO.ClearInfoWindow](FR-API-UO-ClearInfoWindow)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+
+<a id="api-uo-closeuo"></a>
+### [UO.CloseUO](FR-API-UO-CloseUO)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Fermez la fenêtre du client Ultima Online.
+
+<a id="api-uo-concolor"></a>
+### [UO.ConColor](FR-API-UO-ConColor)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Change la couleur du texte qu'Injection écrit dans la console.
+
+<a id="api-uo-connect"></a>
+### [UO.Connect](FR-API-UO-Connect)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-consoleentryreply"></a>
+### [UO.ConsoleEntryReply](FR-API-UO-ConsoleEntryReply)
+
+[Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
+
+Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+
+<a id="api-uo-consoleentryunicodereply"></a>
+### [UO.ConsoleEntryUnicodeReply](FR-API-UO-ConsoleEntryUnicodeReply)
+
+[Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
+
+Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+
+<a id="api-uo-convertintegertoflags"></a>
+### [UO.ConvertIntegerToFlags](FR-API-UO-ConvertIntegerToFlags)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-disarm"></a>
+### [UO.Disarm](FR-API-UO-Disarm)
+
+[Personnage](FR-UO-Topic-character)
+
+Enlève les objets des deux mains (droite et gauche) dans le sac à dos du personnage.
+
+<a id="api-uo-disconnect"></a>
+### [UO.Disconnect](FR-API-UO-Disconnect)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-dismount"></a>
+### [UO.Dismount](FR-API-UO-Dismount)
+
+[Personnage](FR-UO-Topic-character)
+
+Descendez de cheval et mettez une « selle » dans votre sac à dos - un objet associé au cheval, voyez-vous.
+
+<a id="api-uo-dist"></a>
+### [UO.Dist](FR-API-UO-Dist)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Renvoie la distance en tuiles entre deux points (X1, Y1) et (X2, Y2).
+
+<a id="api-uo-drag"></a>
+### [UO.Drag](FR-API-UO-Drag)
+
+[Objets](FR-UO-Topic-items)
+
+Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
+
+<a id="api-uo-dump"></a>
+### [UO.Dump](FR-API-UO-Dump)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Écrit toutes les choses connues dans le monde dans un fichier journal, indiquant les principaux paramètres.
+
+<a id="api-uo-dye"></a>
+### [UO.Dye](FR-API-UO-Dye)
+
+[Objets](FR-UO-Topic-items)
+
+Ancienne commande conservée pour des raisons de compatibilité.
+
+<a id="api-uo-emoteaction"></a>
+### [UO.EmoteAction](FR-API-UO-EmoteAction)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Passe le nom de chaîne de l'animation/action à GameActions.EmoteAction. Il s'agit d'une action de personnage, et non d'une impression de texte normal dans un journal.
+
+<a id="api-uo-euo2id"></a>
+### [UO.EUO2ID](FR-API-UO-EUO2ID)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Décode l'entrée de lettre EasyUO en un identifiant numérique. Les deux commandes utilisent DecodeEasyUoId ; le résultat est int, pas une chaîne hexadécimale.
+
+<a id="api-uo-euo2inj"></a>
+### [UO.EUO2Inj](FR-API-UO-EUO2Inj)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Convertit la notation littérale serial EasyUO (base 26, A=0) en chaîne hexadécimale Injection. Les lettres ne sont pas sensibles à la casse ; les caractères autres que des lettres sont ignorés. La fonction inverse est Inj2EUO.
+
+<a id="api-uo-exists"></a>
+### [UO.Exists](FR-API-UO-Exists)
+
+[Objets](FR-UO-Topic-items)
+
+Vérifie si serial est présent dans le monde client chargé : 1 - objet trouvé, 0 - non. La surcharge de chaîne résout d'abord le nom de l'objet. L'absence du monde client ne prouve pas la suppression sur le serveur.
+
+<a id="api-uo-extendedinfo"></a>
+### [UO.ExtendedInfo](FR-API-UO-ExtendedInfo)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Renvoie des informations étendues sur un caractère sous forme d'entrée TExtendedInfo.
+
+<a id="api-uo-fillinfowindow"></a>
+### [UO.FillInfoWindow](FR-API-UO-FillInfoWindow)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Writes to the Info Window through the client text-information route. It does not merely emit a normal in-game/system chat message.
+
+<a id="api-uo-fillnewwindow"></a>
+### [UO.FillNewWindow](FR-API-UO-FillNewWindow)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
+
+<a id="api-uo-filterspeech"></a>
+### [UO.FilterSpeech](FR-API-UO-FilterSpeech)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
+
+<a id="api-uo-filterweather"></a>
+### [UO.FilterWeather](FR-API-UO-FilterWeather)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Active/désactive l'autorisation de modifier la météo.
+
+<a id="api-uo-fixtalk"></a>
+### [UO.FixTalk](FR-API-UO-FixTalk)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Commande obsolète pour réparer un autre client natif. Dans ClassicUO, il imprime uniquement un message indiquant qu'un tel correctif n'est pas requis. N'altère pas le mouvement, la parole ou les contenants.
+
+<a id="api-uo-flying"></a>
+### [UO.Flying](FR-API-UO-Flying)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-fontcolor"></a>
+### [UO.FontColor](FR-API-UO-FontColor)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Définit la couleur de la parole de votre personnage.
+
+<a id="api-uo-forget"></a>
+### [UO.Forget](FR-API-UO-Forget)
+
+[Objets](FR-UO-Topic-items)
+
+Supprime un objet de la mémoire d'injection.
+
+<a id="api-uo-foundedparamid"></a>
+### [UO.FoundedParamId](FR-API-UO-FoundedParamId)
+
+[Journal](FR-UO-Topic-journal)
+
+Compatibility alias for the pattern-selection state used by journal searches. For `'first|second|third'`, matching `second` sets `FoundedParamId()` to `1`. It no longer exposes the internal ClassicUO journal text/message type.
+
+<a id="api-uo-frozen"></a>
+### [UO.Frozen](FR-API-UO-Frozen)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-funrunning"></a>
+### [UO.FunRunning](FR-API-UO-FunRunning)
+
+[Scripts et exécution](FR-UO-Topic-scripts-runtime)
+
+Renvoie 1 si la procédure a été trouvée par le manager C# et est en cours d'exécution, sinon 0. L'argument est le nom de la procédure.
+
+<a id="api-uo-gameserveripstring"></a>
+### [UO.GameServerIPString](FR-API-UO-GameServerIPString)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-getaltname"></a>
+### [UO.GetAltName](FR-API-UO-GetAltName)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie le "nom alternatif" de l'objet avec ObjID.
+
+<a id="api-uo-getautobuydelay"></a>
+### [UO.GetAutoBuyDelay](FR-API-UO-GetAutoBuyDelay)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Renvoie le délai (en millisecondes) appliqué après chaque opération d'achat automatique via AutoBuy ou AutoBuyEx .
+
+<a id="api-uo-getautoselldelay"></a>
+### [UO.GetAutoSellDelay](FR-API-UO-GetAutoSellDelay)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Renvoie le délai (en millisecondes) appliqué après chaque opération de vente automatique via AutoSell .
+
+<a id="api-uo-getbuffbarinfo"></a>
+### [UO.GetBuffBarInfo](FR-API-UO-GetBuffBarInfo)
+
+[Buffs et effets](FR-UO-Topic-buffs-effects)
+
+Renvoie une liste des buffs et débuffs actifs du personnage.
+
+<a id="api-uo-getcliloc"></a>
+### [UO.GetCliloc](FR-API-UO-GetCliloc)
+
+[Localisation](FR-UO-Topic-localization)
+
+Renvoie le texte de l'info-bulle d'un objet avec ObjID sous forme de chaîne prête à l'emploi.
+
+<a id="api-uo-getclilocbyid"></a>
+### [UO.GetClilocByID](FR-API-UO-GetClilocByID)
+
+[Localisation](FR-UO-Topic-localization)
+
+Renvoie une chaîne cliloc localisée au ClilocID spécifié.
+
+<a id="api-uo-getcolor"></a>
+### [UO.GetColor](FR-API-UO-GetColor)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie la couleur (hue) de l'objet avec ObjID .
+
+<a id="api-uo-getcontent"></a>
+### [UO.GetContent](FR-API-UO-GetContent)
+
+[Conteneurs](FR-UO-Topic-containers)
+
+Renvoie le contenu du conteneur avec ID sous forme de tableau d'entrées TContentItemData.
+
+<a id="api-uo-getdex"></a>
+### [UO.GetDex](FR-API-UO-GetDex)
+
+[Personnage](FR-UO-Topic-character)
+
+Reads Dexterity from `PlayerMobile`. `UO.GetDex()` is equivalent to reading the active player's value. `UO.GetDex(self)` reads the same value.
+
+<a id="api-uo-getdir"></a>
+### [UO.GetDir](FR-API-UO-GetDir)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Renvoie un paramètre objet (personnage du joueur par défaut) - direction, de 0 à 7
+
+<a id="api-uo-geteasyuo"></a>
+### [UO.GetEasyUO](FR-API-UO-GetEasyUO)
+
+[Profils et configuration](FR-UO-Topic-profiles-configuration)
+
+Renvoie la valeur de la variable globale EasyUO par son numéro d'index.
+
+<a id="api-uo-getflags"></a>
+### [UO.GetFlags](FR-API-UO-GetFlags)
+
+[Objets](FR-UO-Topic-items)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-getflying"></a>
+### [UO.GetFlying](FR-API-UO-GetFlying)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getfrozen"></a>
+### [UO.GetFrozen](FR-API-UO-GetFrozen)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getgraphic"></a>
+### [UO.GetGraphic](FR-API-UO-GetGraphic)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie un paramètre d'objet (personnage du joueur par défaut) - type d'objet
+
+<a id="api-uo-getinfo"></a>
+### [UO.GetInfo](FR-API-UO-GetInfo)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Dans l'implémentation actuelle, il prend la chaîne exacte « caractère » et renvoie le nom de son caractère. Pour toute autre valeur, renvoie la chaîne "UNKNOWN". Il ne s'agit pas d'une commande de fenêtre Info, ni d'une requête de propriété arbitraire à usage général.
+
+<a id="api-uo-getint"></a>
+### [UO.GetInt](FR-API-UO-GetInt)
+
+[Personnage](FR-UO-Topic-character)
+
+Reads Intelligence from `PlayerMobile`. `UO.GetInt()` is equivalent to reading the active player's value. `UO.GetInt(self)` reads the same value.
+
+<a id="api-uo-getlocked"></a>
+### [UO.GetLocked](FR-API-UO-GetLocked)
+
+[Objets](FR-UO-Topic-items)
+
+Lit le drapeau de paralysie du personnage chargé : 1 - IsParalyzed est défini, sinon 0. Ne vérifie pas les serrures du coffre ou des portes.
+
+<a id="api-uo-getmapcell"></a>
+### [UO.GetMapCell](FR-API-UO-GetMapCell)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-getmobile"></a>
+### [UO.GetMobile](FR-API-UO-GetMobile)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Renvoie des données détaillées sur le mobile à partir de ID sous la forme d'un enregistrement TMobileData.
+
+<a id="api-uo-getmobiles"></a>
+### [UO.GetMobiles](FR-API-UO-GetMobiles)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Énumère uniquement les World.Mobiles chargés ; Les objets Item ordinaires sont exclus. Les filtres facultatifs et l’ordre le plus proche sont appliqués par le Search Core partagé.
+
+<a id="api-uo-getname"></a>
+### [UO.GetName](FR-API-UO-GetName)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie le nom de l'objet avec ObjID .
+
+<a id="api-uo-getparalisa"></a>
+### [UO.GetParalisa](FR-API-UO-GetParalisa)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getparalysed"></a>
+### [UO.GetParalysed](FR-API-UO-GetParalysed)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getparalyzed"></a>
+### [UO.GetParalyzed](FR-API-UO-GetParalyzed)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getparent"></a>
+### [UO.GetParent](FR-API-UO-GetParent)
+
+[Conteneurs](FR-UO-Topic-containers)
+
+Renvoie ID du conteneur parent de l'objet avec ObjID .
+
+<a id="api-uo-getprice"></a>
+### [UO.GetPrice](FR-API-UO-GetPrice)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Renvoie le prix d'un objet avec ObjID .
+
+<a id="api-uo-getquantity"></a>
+### [UO.GetQuantity](FR-API-UO-GetQuantity)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie la taille de la pile (nombre) de l'objet avec ObjID .
+
+<a id="api-uo-getquestarrow"></a>
+### [UO.GetQuestArrow](FR-API-UO-GetQuestArrow)
+
+[Quêtes et vertus](FR-UO-Topic-quests-virtues)
+
+Returns the quest-arrow state directly as [exists, x, y]. This is the C# adaptation of the historical Pascal var/out point.
+
+<a id="api-uo-getresist"></a>
+### [UO.GetResist](FR-API-UO-GetResist)
+
+[Personnage](FR-UO-Topic-character)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-getrun"></a>
+### [UO.GetRun](FR-API-UO-GetRun)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Renvoie un paramètre de l'objet (par défaut - le personnage du joueur) - s'il est en cours d'exécution.
+
+<a id="api-uo-getstatlockstate"></a>
+### [UO.GetStatLockState](FR-API-UO-GetStatLockState)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie l'état de verrouillage de la caractéristique spécifiée.
+
+<a id="api-uo-getstr"></a>
+### [UO.GetStr](FR-API-UO-GetStr)
+
+[Personnage](FR-UO-Topic-character)
+
+Reads Strength from `PlayerMobile`. `UO.GetStr()` is equivalent to reading the active player's value. `UO.GetStr(self)` reads the same value.
+
+<a id="api-uo-getsurfacez"></a>
+### [UO.GetSurfaceZ](FR-API-UO-GetSurfaceZ)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Renvoie la hauteur moyenne de la surface (Z) des tuiles de paysage à un point de carte spécifié.
+
+<a id="api-uo-gettitle"></a>
+### [UO.GetTitle](FR-API-UO-GetTitle)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie le titre (suffixe) d'un objet ou d'un mobile avec l'ObjID spécifié.
+
+<a id="api-uo-gettooltip"></a>
+### [UO.GetTooltip](FR-API-UO-GetTooltip)
+
+[Objets](FR-UO-Topic-items)
+
+Reads the current Object Property List. If the OPL is not cached yet, C# requests it from the shard and waits up to approximately **200 ms**, polling without blocking the ClassicUO UI thread. If data arrives, the object name and property text are combined into one string.
+
+<a id="api-uo-gettooltiprec"></a>
+### [UO.GetTooltipRec](FR-API-UO-GetTooltipRec)
+
+[Objets](FR-UO-Topic-items)
+
+If structured OPL data is not cached, requests it and waits up to approximately **120 ms** without blocking the UI thread.
+
+<a id="api-uo-getusercodepage"></a>
+### [UO.GetUserCodepage](FR-API-UO-GetUserCodepage)
+
+[Localisation](FR-UO-Topic-localization)
+
+Renvoie l'encodage CodePage Encoding.Default du runtime .NET actuel. Il ne s'agit pas d'un changement de langue client ou d'une promesse d'encodage Windows ANSI ; moderne .NET renvoie généralement UTF-8 (65001).
+
+<a id="api-uo-getword"></a>
+### [UO.GetWord](FR-API-UO-GetWord)
+
+[Fichiers / JSON / Données](FR-UO-Topic-files-json-data)
+
+Divise une chaîne en mots et renvoie le mot avec l'index FROM ZERO. Sans délimiteur, des espaces sont utilisés, les parties vides sont supprimées. Un index inaccessible renvoie une chaîne vide.
+
+<a id="api-uo-ground"></a>
+### [UO.Ground](FR-API-UO-Ground)
+
+[Conteneurs](FR-UO-Topic-containers)
+
+Renvoie une valeur spéciale indiquant le sol comme cible ou destination dans les méthodes de gestion des objets et de recherche.
+
+<a id="api-uo-help"></a>
+### [UO.Help](FR-API-UO-Help)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Imprime un indice sur l'utilisation de UO.* et le chemin d'accès au Manuel dans les paramètres C#. Il s’agit d’une astuce rapide et non d’une aide à télécharger depuis Internet.
+
+<a id="api-uo-helprequest"></a>
+### [UO.HelpRequest](FR-API-UO-HelpRequest)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Envoie une demande au serveur pour afficher une fenêtre d'aide (similaire à l'appui sur le bouton « Help » dans le client du jeu).
+
+<a id="api-uo-hex2int"></a>
+### [UO.Hex2Int](FR-API-UO-Hex2Int)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-http-body"></a>
+### [UO.HTTP_Body](FR-API-UO-HTTP_Body)
+
+[HTTP](FR-UO-Topic-http)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-http-get"></a>
+### [UO.HTTP_Get](FR-API-UO-HTTP_Get)
+
+[HTTP](FR-UO-Topic-http)
+
+Performs an HTTP GET. The one-argument form returns/uses the registered text semantics; the LStream overload writes raw response bytes to a supported C# MemoryStream/File target.
+
+<a id="api-uo-http-header"></a>
+### [UO.HTTP_Header](FR-API-UO-HTTP_Header)
+
+[HTTP](FR-UO-Topic-http)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-http-post"></a>
+### [UO.HTTP_Post](FR-API-UO-HTTP_Post)
+
+[HTTP](FR-UO-Topic-http)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-info"></a>
+### [UO.Info](FR-API-UO-Info)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Sans argument, permet au ciblage local de sélectionner un élément ou un personnage chargé. Après la sélection, la fenêtre C# Object Information s'ouvre et affiche les informations dans le journal. Le formulaire Info(serial) affiche immédiatement le texte sur l'objet spécifié dans le journal et n'ouvre pas l'inspecteur. Si la sélection interactive n'est pas disponible, le formulaire sans argument utilise lasttarget. Pour les tuiles terrestres et statiques, utilisez InfoTile.
+
+<a id="api-uo-infocolor"></a>
+### [UO.InfoColor](FR-API-UO-InfoColor)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Enregistre la couleur de l'objet au format hexadécimal 0xHHHH. Sans argument, lasttarget est utilisé ; il n'y a pas de valeur de retour.
+
+<a id="api-uo-inj2euo"></a>
+### [UO.Inj2EUO](FR-API-UO-Inj2EUO)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Convertit 32-bit serial en notation littérale de base 26 (A=0). Serial=0 donne "A". La fonction inverse est EUO2Inj.
+
+<a id="api-uo-inparty"></a>
+### [UO.InParty](FR-API-UO-InParty)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-int"></a>
+### [UO.Int](FR-API-UO-Int)
+
+[Personnage](FR-UO-Topic-character)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-int2hex"></a>
+### [UO.Int2Hex](FR-API-UO-Int2Hex)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-invitetoparty"></a>
+### [UO.InviteToParty](FR-API-UO-InviteToParty)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-isfemale"></a>
+### [UO.IsFemale](FR-API-UO-IsFemale)
+
+[Personnage](FR-UO-Topic-character)
+
+true si le personnage ou la créature sélectionné a le drapeau de genre féminin défini ; sinon false.
+
+<a id="api-uo-isflying"></a>
+### [UO.IsFlying](FR-API-UO-IsFlying)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-isfrozen"></a>
+### [UO.IsFrozen](FR-API-UO-IsFrozen)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-ishouse"></a>
+### [UO.IsHouse](FR-API-UO-IsHouse)
+
+[Multis & Maisons](FR-UO-Topic-multis-houses)
+
+Renvoie true si l'objet spécifié est un multi-objet (maison, navire ou autre structure multi-tuiles), false sinon.
+
+<a id="api-uo-ismovable"></a>
+### [UO.IsMovable](FR-API-UO-IsMovable)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie true si l'objet spécifié est mobile, sinon false .
+
+<a id="api-uo-isparalysed"></a>
+### [UO.IsParalysed](FR-API-UO-IsParalysed)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-isparalyzed"></a>
+### [UO.IsParalyzed](FR-API-UO-IsParalyzed)
+
+[Personnage](FR-UO-Topic-character)
+
+true, si le personnage ou la créature sélectionné est paralysé (gelé) ; sinon false.
+
+<a id="api-uo-isrunning"></a>
+### [UO.IsRunning](FR-API-UO-IsRunning)
+
+[Mouvement](FR-UO-Topic-movement)
+
+true si le personnage ou la créature sélectionné est actuellement en cours d'exécution ; sinon false.
+
+<a id="api-uo-isyellowhits"></a>
+### [UO.IsYellowHits](FR-API-UO-IsYellowHits)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie true si le mobile spécifié a une barre de santé jaune (indiquant une invulnérabilité ou un statut spécial), sinon false .
+
+<a id="api-uo-keypress"></a>
+### [UO.KeyPress](FR-API-UO-KeyPress)
+
+[Souris et clavier](FR-UO-Topic-mouse-keyboard)
+
+Émule une frappe à l'aide du code de clé virtuelle Windows. Le nombre et le délai facultatifs précisent le nombre de répétitions et le délai après chaque pression : par défaut 1 et 105 ms. Press est un alias de KeyPress. L'entrée est reçue par la fenêtre active du système d'exploitation ; La commande elle-même n'active pas le client.
+
+<a id="api-uo-launch"></a>
+### [UO.Launch](FR-API-UO-Launch)
+
+[Scripts et exécution](FR-UO-Topic-scripts-runtime)
+
+Exécute le nom de fichier du programme externe avec le paramètre settings
+
+<a id="api-uo-light"></a>
+### [UO.Light](FR-API-UO-Light)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Change l'éclairage dans le jeu.
+
+<a id="api-uo-lineid"></a>
+### [UO.LineID](FR-API-UO-LineID)
+
+[Journal](FR-UO-Topic-journal)
+
+Renvoie le numéro de série (ID) du haut-parleur de la dernière entrée de journal trouvée.
+
+<a id="api-uo-lineindex"></a>
+### [UO.LineIndex](FR-API-UO-LineIndex)
+
+[Journal](FR-UO-Topic-journal)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-linename"></a>
+### [UO.LineName](FR-API-UO-LineName)
+
+[Journal](FR-UO-Topic-journal)
+
+Renvoie le nom du locuteur de la dernière entrée de journal trouvée.
+
+<a id="api-uo-losoptions"></a>
+### [UO.LOSOptions](FR-API-UO-LOSOptions)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+`LOSOptions` is no longer a state-only setting. `UO.CheckLOS(...)` consumes the current value on every check. The C# implementation evaluates the currently loaded ClassicUO map, land, static, multi and world-item tile data. Walls and impassable tiles block LOS; RunUO mode also respects `NoShoot`; POL can opt into `NoShoot` and window-through behavior with the flags above.
+
+<a id="api-uo-mfgi"></a>
+### [UO.MFGI](FR-API-UO-MFGI)
+
+[Rechercher](FR-UO-Topic-search)
+
+Affiche la liste actuelle des serial trouvés via | au format 0xXXXXXXX. Ne démarre pas une nouvelle recherche.
+
+<a id="api-uo-mobilecanberenamed"></a>
+### [UO.MobileCanBeRenamed](FR-API-UO-MobileCanBeRenamed)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Renvoie true si le mobile spécifié peut être renommé (par exemple, animal de compagnie ou suiveur), sinon false .
+
+<a id="api-uo-morph"></a>
+### [UO.Morph](FR-API-UO-Morph)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Modifie le corps de votre personnage selon le type spécifié.
+
+<a id="api-uo-msg"></a>
+### [UO.Msg](FR-API-UO-Msg)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Produit du texte sur le serveur.
+
+<a id="api-uo-opendoor"></a>
+### [UO.OpenDoor](FR-API-UO-OpenDoor)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Envoie une demande au serveur pour ouvrir la porte au personnage.
+
+<a id="api-uo-paralyzed"></a>
+### [UO.Paralyzed](FR-API-UO-Paralyzed)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie true si son propre personnage est actuellement paralysé (gelé), false sinon.
+
+<a id="api-uo-partyacceptinvite"></a>
+### [UO.PartyAcceptInvite](FR-API-UO-PartyAcceptInvite)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-partycanlootme"></a>
+### [UO.PartyCanLootMe](FR-API-UO-PartyCanLootMe)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-partydeclineinvite"></a>
+### [UO.PartyDeclineInvite](FR-API-UO-PartyDeclineInvite)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-partyleave"></a>
+### [UO.PartyLeave](FR-API-UO-PartyLeave)
+
+[Groupe](FR-UO-Topic-party)
+
+Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
+
+<a id="api-uo-picking"></a>
+### [UO.Picking](FR-API-UO-Picking)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie 1 si le curseur du client tient un élément sélectionné, 0 sinon. Il s'agit de l'état de l'opération de transfert et non de l'état de la cible.
+
+<a id="api-uo-playwav"></a>
+### [UO.PlayWav](FR-API-UO-PlayWav)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Lit le fichier WAV de manière asynchrone.
+
+<a id="api-uo-predictedx"></a>
+### [UO.PredictedX](FR-API-UO-PredictedX)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Renvoie la coordonnée X prédite d'un personnage en fonction de la trajectoire de mouvement actuelle.
+
+<a id="api-uo-predictedy"></a>
+### [UO.PredictedY](FR-API-UO-PredictedY)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Renvoie la coordonnée Y prédite d'un personnage en fonction de la trajectoire de mouvement actuelle.
+
+<a id="api-uo-predictedz"></a>
+### [UO.PredictedZ](FR-API-UO-PredictedZ)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Renvoie la coordonnée Z prévue (hauteur) d'un personnage en fonction de la trajectoire de mouvement actuelle.
+
+<a id="api-uo-press"></a>
+### [UO.Press](FR-API-UO-Press)
+
+[Souris et clavier](FR-UO-Topic-mouse-keyboard)
+
+Émule une frappe à l'aide du code de clé virtuelle Windows. Le nombre et le délai facultatifs précisent le nombre de répétitions et le délai après chaque pression : par défaut 1 et 105 ms. Press est un alias de KeyPress. L'entrée est reçue par la fenêtre active du système d'exploitation ; La commande elle-même n'active pas le client.
+
+<a id="api-uo-proxyip"></a>
+### [UO.ProxyIP](FR-API-UO-ProxyIP)
+
+[Proxy](FR-UO-Topic-proxy)
+
+Reports proxy state only. It deliberately does **not** return the game-server IP as a fake proxy address.
+
+<a id="api-uo-proxyport"></a>
+### [UO.ProxyPort](FR-API-UO-ProxyPort)
+
+[Proxy](FR-UO-Topic-proxy)
+
+Reports proxy state only and does not mirror the game-server port.
+
+<a id="api-uo-questrequest"></a>
+### [UO.QuestRequest](FR-API-UO-QuestRequest)
+
+[Quêtes et vertus](FR-UO-Topic-quests-virtues)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-random"></a>
+### [UO.Random](FR-API-UO-Random)
+
+[Fichiers / JSON / Données](FR-UO-Topic-files-json-data)
+
+Renvoie un entier aléatoire dans la plage 0..maxnumber
+
+<a id="api-uo-rename"></a>
+### [UO.Rename](FR-API-UO-Rename)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Envoie une demande pour renommer le personnage mobile en newName. Le serveur décide si le changement de nom est autorisé. La commande ne renvoie rien.
+
+<a id="api-uo-renamemobile"></a>
+### [UO.RenameMobile](FR-API-UO-RenameMobile)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Envoie une demande au serveur pour renommer le mobile spécifié.
+
+<a id="api-uo-requeststats"></a>
+### [UO.RequestStats](FR-API-UO-RequestStats)
+
+[Personnage](FR-UO-Topic-character)
+
+Envoie un paquet de demande d'état au serveur pour le mobile spécifié.
+
+<a id="api-uo-resend"></a>
+### [UO.Resend](FR-API-UO-Resend)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Met à jour au moins les coordonnées exactes du personnage, et sur de nombreux fragments également les objets environnants.
+
+<a id="api-uo-salute"></a>
+### [UO.Salute](FR-API-UO-Salute)
+
+[Discours et discussion](FR-UO-Topic-speech-chat)
+
+Effectue une animation de feu d'artifice (émotion) pour le personnage.
+
+<a id="api-uo-scanint"></a>
+### [UO.ScanInt](FR-API-UO-ScanInt)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-set"></a>
+### [UO.Set](FR-API-UO-Set)
+
+[Profils et configuration](FR-UO-Topic-profiles-configuration)
+
+Dans cette implémentation, seuls trois paramètres nommés sont modifiés : finddistance (distance de recherche), grabdelay (délai de transport en ms), equipfordress (mode d'équipement à Dress). Les noms sont comparés sans tenir compte de la casse. Les surcharges numériques et de chaînes utilisent le même chemin ; la chaîne prend en charge 0x/0X, le nombre invalide devient 0. Un nom inconnu ne modifie pas les paramètres et ne provoque pas d'erreur. Il ne s'agit pas d'un paramètre universel de toutes les valeurs d'exécution 310.
+
+<a id="api-uo-setarextparams"></a>
+### [UO.SetARExtParams](FR-API-UO-SetARExtParams)
+
+[Personnage](FR-UO-Topic-character)
+
+The values are no longer stored as inert runtime-only strings. C# passes them into the actual ClassicUO reconnect selection pipeline:
+
+<a id="api-uo-setarm"></a>
+### [UO.SetArm](FR-API-UO-SetArm)
+
+[Personnage](FR-UO-Topic-character)
+
+Mémorise l'arme équipée sur le personnage sous le nom du set Name.
+
+<a id="api-uo-setautobuydelay"></a>
+### [UO.SetAutoBuyDelay](FR-API-UO-SetAutoBuyDelay)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Définit le délai (en millisecondes) entre les achats automatiques déclenchés par AutoBuy / AutoBuyEx .
+
+<a id="api-uo-setautoselldelay"></a>
+### [UO.SetAutoSellDelay](FR-API-UO-SetAutoSellDelay)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Définit le délai (en millisecondes) entre les ventes automatiques déclenchées par AutoSell .
+
+<a id="api-uo-setbadlocation"></a>
+### [UO.SetBadLocation](FR-API-UO-SetBadLocation)
+
+[Rechercher](FR-UO-Topic-search)
+
+Marque une tuile de carte comme infranchissable pour le système de recherche de chemin.
+
+<a id="api-uo-setcatchbag"></a>
+### [UO.SetCatchBag](FR-API-UO-SetCatchBag)
+
+[Conteneurs](FR-UO-Topic-containers)
+
+Désigne un conteneur comme « sac de capture » - tous les objets reçus par le personnage (butin, échange, etc.) sont automatiquement déplacés vers ce conteneur.
+
+<a id="api-uo-setdefault"></a>
+### [UO.SetDefault](FR-API-UO-SetDefault)
+
+[Profils et configuration](FR-UO-Topic-profiles-configuration)
+
+La commande est utilisée pour définir la rune par défaut dans le runbook standard.
+
+<a id="api-uo-seteasyuo"></a>
+### [UO.SetEasyUO](FR-API-UO-SetEasyUO)
+
+[Profils et configuration](FR-UO-Topic-profiles-configuration)
+
+Écrit la valeur dans le registre général EasyUO (Windows uniquement).
+
+<a id="api-uo-setevent"></a>
+### [UO.SetEvent](FR-API-UO-SetEvent)
+
+[Scripts et exécution](FR-UO-Topic-scripts-runtime)
+
+Registers or removes a legacy C# event handler. Registration captures the current state and does **not** execute the handler immediately. Supported live events are `SeeNewPlayer`, `Death`, `ChangeHitPoints`, `ChangeMana`, and `ChangeStamina`; they are evaluated while the script yields through `UO.Wait`. `repeat=false/0` is one-shot and is automatically disabled after the first matching transition; `repeat=true/1` remains armed. For historical compatibility, a non-numeric third argument such as `'exec OnChange'` is treated as the handler name and enables repeating mode.
+
+<a id="api-uo-seteventproc"></a>
+### [UO.SetEventProc](FR-API-UO-SetEventProc)
+
+[Scripts et exécution](FR-UO-Topic-scripts-runtime)
+
+Registers a repeating handler through the same live-state event engine as `UO.SetEvent`. `Procname=''` unregisters the event. Registration does not execute the handler immediately; the handler is evaluated on subsequent `UO.Wait` yields when the documented event transition occurs.
+
+<a id="api-uo-setrec"></a>
+### [UO.SetRec](FR-API-UO-SetRec)
+
+[Enregistrement / Lecture](FR-UO-Topic-record-playback)
+
+`UO.SetRec()` is the one-shot recorder. It clears the previous recording, arms capture, then lets the next compatible legacy `UO.*` command execute normally while storing the command name together with its typed arguments. The recorder disarms immediately after that one capture; `UO.UseRec()` replays the saved action.
+
+<a id="api-uo-setseason"></a>
+### [UO.SetSeason](FR-API-UO-SetSeason)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Définit la saison selon season_num : 0 - par défaut (actuel) 1 - printemps 2 - été 3 - automne 4 - hiver 5 - désolation (sécheresse)
+
+<a id="api-uo-setshowz"></a>
+### [UO.SetShowZ](FR-API-UO-SetShowZ)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Enregistre le drapeau local showZ (0/1). Ce drapeau n'est pas lié au rendu : la commande elle-même n'inclut pas l'affichage de la hauteur. Il ne doit pas être décrit comme un interrupteur actif UI.
+
+<a id="api-uo-setsilentmode"></a>
+### [UO.SetSilentMode](FR-API-UO-SetSilentMode)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Controls automatic diagnostic output to the Info Window. When silent mode is disabled (`false`), Gump description/query helpers may both return their data and mirror the lines into the Info Window. When silent mode is enabled (`true`), those helpers return data without automatic Info Window output.
+
+<a id="api-uo-setstatlockstate"></a>
+### [UO.SetStatLockState](FR-API-UO-SetStatLockState)
+
+[Personnage](FR-UO-Topic-character)
+
+Envoie une requête au serveur pour modifier l'état de verrouillage des caractéristiques d'un personnage.
+
+<a id="api-uo-setstatstate"></a>
+### [UO.SetStatState](FR-API-UO-SetStatState)
+
+[Personnage](FR-UO-Topic-character)
+
+Alias ​​​​pour SetStatLockState .
+
+<a id="api-uo-shardname"></a>
+### [UO.ShardName](FR-API-UO-ShardName)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Renvoie le nom du fragment auquel le personnage est actuellement connecté (ou a été connecté pour la dernière fois).
+
+<a id="api-uo-shutdownwindows"></a>
+### [UO.ShutdownWindows](FR-API-UO-ShutdownWindows)
+
+[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
+
+Un nom compatible enregistré dont l'exécution est explicitement interdite dans ClassicUO : lance NativeSubrutineException. Windows ne s'arrêtera pas. Ne pas utiliser comme commande d'arrêt du système fonctionnel.
+
+<a id="api-uo-snap"></a>
+### [UO.Snap](FR-API-UO-Snap)
+
+[Client UI](FR-UO-Topic-client-ui)
+
+Enregistre un instantané du client via TakeScreenshot. Sans arguments, le nom standard, quality=100 et includeUi=1 sont sélectionnés. la qualité est limitée à 1–100 ; includeUi détermine si l'interface est activée. Renvoie le résultat d'une opération de sauvegarde client.
+
+<a id="api-uo-snoop"></a>
+### [UO.Snoop](FR-API-UO-Snoop)
+
+[Compétences](FR-UO-Topic-skills)
+
+Ouvre un conteneur vide, similaire à Object, ou affiché par le réticule si les paramètres ne sont pas spécifiés.
+
+<a id="api-uo-sound"></a>
+### [UO.Sound](FR-API-UO-Sound)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Joue le son du jeu en fonction du numéro snd.
+
+<a id="api-uo-stealthcnt"></a>
+### [UO.StealthCnt](FR-API-UO-StealthCnt)
+
+[Compétences](FR-UO-Topic-skills)
+
+Renvoie le nombre de pas effectués par le personnage en mode furtif.
+
+<a id="api-uo-stealthinfo"></a>
+### [UO.ClientInfo](FR-API-UO-ClientInfo)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Returns information about the actual product version and embedded ClassicUO / BadNewbie / C# IDE runtime as `[productName, productVersion, clientPath]`. The version is sourced from the current C# IDE product version instead of the old hard-coded compatibility value `1.0`.
+
+<a id="api-uo-Convert.ToString"></a>
+### UO.Str
+
+[Personnage](FR-UO-Topic-character)
+
+Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
+
+<a id="api-uo-ticksanim"></a>
+### [UO.TicksAnim](FR-API-UO-TicksAnim)
+
+[Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
+
+Renvoie l’étiquette Timer stockée en dixièmes de seconde. Dans cette implémentation, il est mis à jour notamment lorsque la vérification Move() réussit. Il ne s'agit pas d'un compteur d'images d'animation distinct.
+
+<a id="api-uo-ticksuse"></a>
+### [UO.TicksUse](FR-API-UO-TicksUse)
+
+[Objets](FR-UO-Topic-items)
+
+Renvoie l'étiquette stockée UO.Timer pour appliquer l'objet. L'unité est le dixième de seconde.
+
+<a id="api-uo-togglefly"></a>
+### [UO.ToggleFly](FR-API-UO-ToggleFly)
+
+[Personnage](FR-UO-Topic-character)
+
+Change le mode de vol du personnage Gargouille.
+
+<a id="api-uo-unsetarm"></a>
+### [UO.UnsetArm](FR-API-UO-UnsetArm)
+
+[Personnage](FR-UO-Topic-character)
+
+Supprime l'ensemble d'armes stocké Name de la mémoire.
+
+<a id="api-uo-unsetcatchbag"></a>
+### [UO.UnsetCatchBag](FR-API-UO-UnsetCatchBag)
+
+[Conteneurs](FR-UO-Topic-containers)
+
+Réinitialise le "sac de capture" actuel.
+
+<a id="api-uo-usefromground"></a>
+### [UO.UseFromGround](FR-API-UO-UseFromGround)
+
+[Objets](FR-UO-Topic-items)
+
+Recherche un objet du type et de la couleur spécifiés sur le sol, puis double-clique dessus.
+
+<a id="api-uo-useotherpaperdollscroll"></a>
+### [UO.UseOtherPaperdollScroll](FR-API-UO-UseOtherPaperdollScroll)
+
+[Personnage](FR-UO-Topic-character)
+
+Ouvre le parchemin d'état du personnage (Statut du personnage, depuis la fenêtre Paperdoll) pour le mobile spécifié.
+
+<a id="api-uo-useproxy"></a>
+### [UO.UseProxy](FR-API-UO-UseProxy)
+
+[Proxy](FR-UO-Topic-proxy)
+
+Compatibility query for proxy mode. The current ClassicUO/C# embedded runtime does not expose a separate proxy transport, so this returns `0` rather than pretending the normal game connection is a proxy.
+
+<a id="api-uo-userec"></a>
+### [UO.UseRec](FR-API-UO-UseRec)
+
+[Enregistrement / Lecture](FR-UO-Topic-record-playback)
+
+Replays the command and typed arguments stored by the `UO.SetRec()` recorder through the same legacy compatibility dispatcher. Replay does not consume the recording, so the same action can be executed repeatedly. If no valid recording exists, `UO.UseRec()` performs no action and reports the missing recording in a connected client.
+
+<a id="api-uo-useselfpaperdollscroll"></a>
+### [UO.UseSelfPaperdollScroll](FR-API-UO-UseSelfPaperdollScroll)
+
+[Personnage](FR-UO-Topic-character)
+
+Ouvre le curseur d'état du personnage (à partir de la fenêtre Paperdoll) pour le personnage actuel.
+
+<a id="api-uo-usevirtue"></a>
+### [UO.UseVirtue](FR-API-UO-UseVirtue)
+
+[Quêtes et vertus](FR-UO-Topic-quests-virtues)
+
+Active la vertu spécifiée.
+
+<a id="api-uo-version"></a>
+### [UO.Version](FR-API-UO-Version)
+
+[Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
+
+Prints the real C# product version from the active ClassicUO / BadNewbie / C# IDE client. The value is sourced from the live product-version bridge and is not a hard-coded compatibility placeholder.

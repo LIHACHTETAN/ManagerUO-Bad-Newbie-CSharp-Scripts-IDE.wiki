@@ -1,33 +1,37 @@
-# Age of Power — サーバーガイド
+[Українська](Age-of-Power) · [Русский](RU-Age-of-Power) · [English](EN-Age-of-Power) · [Deutsch](DE-Age-of-Power) · [Français](FR-Age-of-Power) · [Italiano](IT-Age-of-Power) · [Español](ES-Age-of-Power) · [繁體中文](ZH-TW-Age-of-Power) · [日本語](JA-Age-of-Power) · [한국어](KO-Age-of-Power)
 
-[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
-
-[セクション](#セクション) · [コマンドに関する重要事項](#コマンドに関する重要事項)
+# Age of Power
 
 
-このセクションでは、**Age of Power** ゲームサーバーを ClassicUO および C# Scripts IDE のドキュメントとは分けて説明します。
+サーバー固有のリファレンス: プレイヤーチーム、NPC、タスク、アイテム、クラフト、リソース。これは GitHub Wiki で入手できますが、API クライアント マニュアルには含まれていません。
 
 ## セクション
 
-
-
-| セクション | 内容 |
+|セクション |何を見つけますか |
 | --- | --- |
-| [プレイヤー用コンソールコマンド](JA-Age-of-Power-Console-Commands) | サーバーの発言コマンド、その正確な表記と用途。 |
-| [常設クエスト](JA-Age-of-Power-Quests) | クエスト NPC、画像と目印、座標、費用、目標、完了手順、報酬。 |
-| [クエストとイベントのアーカイブ](JA-Age-of-Power-Quest-Archive) | 過去または日付付きのイベント。常設としては扱いません。 |
-| [クラフトとリソース](JA-Age-of-Power-Crafting) | アイテム、スキル、素材の各表への案内。 |
-| [防具](JA-Age-of-Power-Crafting-Armor) | Ring Mail、Chain Mail、Plate Mail、革、特殊防具。 |
-| [武器と Bowcraft](JA-Age-of-Power-Crafting-Weapons) | 通常武器、Golden 武器、魔法武器、遠距離武器。 |
-| [Carpentry](JA-Age-of-Power-Crafting-Carpentry) | Boards、家具、容器、盾、杖、装飾。 |
-| [Tinkering](JA-Age-of-Power-Crafting-Tinkering) | 機械工作の表、道具、機械製品。 |
-| [Tailoring、Cooking、Alchemy](JA-Age-of-Power-Crafting-Consumables) | 布、革、食料、ポーション、石、関連試薬。 |
-| [リソースガイド](JA-Age-of-Power-Resources) | 素材名、利用可能なリソースの画像、それらを使うレシピへのリンク。 |
-| アイテムカタログ：資源・スキル・道具 | [アイテムカタログ：資源・スキル・道具](JA-Item-Guide-Age-of-Power) |
+| [概要](JA-Age-of-Power) | タスクを確認して簡単に選択します。 |
+| [コンソールコマンド](JA-Age-of-Power-Console-Commands) |ゲーム内で何を言うか: 正確なスペル、パラメータ、目的。 |
+| [クエスト&NPC](JA-Age-of-Power-Quests) | NPC、恒久的なタスクの座標、目標、条件、報酬。 |
+| [クラフト](JA-Age-of-Power-Crafting) |職業、レシピ、材料、スキル、道具。 |
+| [アイテム](JA-Item-Guide-Age-of-Power) |物のカタログと製造テーブルへの移行。 |
+| [リソース](JA-Age-of-Power-Resources) |材料、画像、関連レシピ。 |
+| [ガイド](JA-Age-of-Power-Guides) |一連のアクションと情報源。 |
 
-## コマンドに関する重要事項
+## タスクから始める
+
+|欲しい |どこに行くか |
+| --- | --- |
+|ステータス、座標を調べたり、銀行を開設したりする | [サーバーコマンド](JA-Age-of-Power-Console-Commands) |
+| NPC を見つけて永続タスクを選択します | [ハンターズギルドとクエスト NPC](JA-Age-of-Power-Quests) |
+|必要なレシピとスキルを見つける | [クラフト](JA-Age-of-Power-Crafting) → [アイテムカタログ](JA-Item-Guide-Age-of-Power) ​​|
+|素材が使用されている場所を調べる | [リソース](JA-Age-of-Power-Resources) |
+| 武器や防具を表示する | [武器](JA-Age-of-Power-Crafting-Weapons) · [鎧](JA-Age-of-Power-Crafting-Armor) |
+|古いイベントを確認する | [日付付きクエストアーカイブ](JA-Age-of-Power-Quest-Archive) |
+|情報源を確認する | [サーバーソース](JA-Age-of-Power-Sources) |
+
+## サーバーコマンドとクライアントコマンド
 
 
-関連項目: [日本語ガイド](Manual-JA)。
+日付はイベント アーカイブに保存されます。歴史クエストのエントリは、現在利用可能であることを確認するものではありません。正確な数値、座標、レシピが、指定されたサーバー ソースに対してチェックされます。
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)

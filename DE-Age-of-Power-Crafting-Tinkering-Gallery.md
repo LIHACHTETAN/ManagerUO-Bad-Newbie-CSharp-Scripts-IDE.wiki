@@ -1,16 +1,19 @@
-# Age of Power — Tinkering-Galerie
+[Українська](Age-of-Power-Crafting-Tinkering-Gallery) · [Русский](RU-Age-of-Power-Crafting-Tinkering-Gallery) · [English](EN-Age-of-Power-Crafting-Tinkering-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Tinkering-Gallery) · [Français](FR-Age-of-Power-Crafting-Tinkering-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Tinkering-Gallery) · [Español](ES-Age-of-Power-Crafting-Tinkering-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) · [日本語](JA-Age-of-Power-Crafting-Tinkering-Gallery) · [한국어](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 
-[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – Bastelgalerie
 
-[Teile und Mechanismen](#teile-und-mechanismen) · [Schlüssel](#schlüssel) · [Schmuck](#schmuck) · [Regenerationsringe](#regenerationsringe) · [Attributsschmuck](#attributsschmuck) · [Carpentry-Werkzeuge](#carpentry-werkzeuge) · [Werkzeuge](#werkzeuge) · [Drähte](#drähte) · [Behälter](#behälter) · [Geschirr und Kleinteile](#geschirr-und-kleinteile) · [Beleuchtung](#beleuchtung) · [Daemon Bone Armor](#daemon-bone-armor) · [Haus-Addons](#haus-addons) · [Wyrm Bone Armor](#wyrm-bone-armor)
+[Age of Power](DE-Age-of-Power) · [Quellen](DE-Age-of-Power-Sources)
+
+[Teile und Mechanismen](#teile-und-mechanismen) · [Schlüssel](#schlüssel) · [Schmuck](#schmuck) · [Regenerationsringe](#regenerationsringe) · [Stat-Schmuck](#stat-schmuck) · [Zimmereiwerkzeuge](#tischlerwerkzeuge) · [Werkzeuge](#werkzeuge) · [Drähte](#drähte) · [Behälter](#container) · [Utensilien](#utensilien) · [Beleuchtung](#beleuchtung) · [Dämonenknochen Armor](#dämonenknochen-armor) · [Haus-Addons](#haus-addons) · [Wyrmknochen Armor](#wyrmknochen-armor)
 
 
-> Galerie der in Age of Power herstellbaren Gegenstände.
+Galerie fertiger Tinkering Age of Power-Gegenstände.
 
+[← Rezepte und Parameter](DE-Age-of-Power-Crafting-Tinkering) · [Alle Handwerksabschnitte](DE-Age-of-Power-Crafting) · [Ressourcen](DE-Age-of-Power-Resources)
 
 ## Teile und Mechanismen
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Gears — Age of Power](images/aop/crafting/tinkering/gears.jpg) | **Gears** |
 | ![Hinge — Age of Power](images/aop/crafting/tinkering/hinge.jpg) | **Hinge** |
@@ -21,7 +24,7 @@
 
 ## Schlüssel
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Iron Key — Age of Power](images/aop/crafting/tinkering/iron-key.png) | **Iron Key** |
 | ![Bronze Key — Age of Power](images/aop/crafting/tinkering/bronze-key.png) | **Bronze Key** |
@@ -30,7 +33,7 @@
 
 ## Schmuck
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Beads — Age of Power](images/aop/crafting/tinkering/beads.jpg) | **Beads** |
 | ![Silver Necklace — Age of Power](images/aop/crafting/tinkering/silver-necklace.jpg) | **Silver Necklace** |
@@ -47,15 +50,15 @@
 
 ## Regenerationsringe
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Ring of mana regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg) | **Ring of mana regeneration** |
 | ![Ring of life regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-life-regeneration.jpg) | **Ring of life regeneration** |
 | ![Ring of move regeneration — Age of Power](images/aop/crafting/tinkering/ring-of-move-regeneration.jpg) | **Ring of move regeneration** |
 
-## Attributsschmuck
+## Stat-Schmuck
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Ring of Energy (+1 ring) — Age of Power](images/aop/crafting/tinkering/ring-of-energy-1-ring.jpg) | **Ring of Energy (+1 ring)** |
 | ![Ring of Virtue (+1 ring) — Age of Power](images/aop/crafting/tinkering/ring-of-energy-1-ring.jpg) | **Ring of Virtue (+1 ring)** |
@@ -82,9 +85,9 @@
 | ![Bracelet of Ability (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Ability (+2 bracelet)** |
 | ![Bracelet of Legerity (+2 bracelet) — Age of Power](images/aop/crafting/tinkering/bracelet-of-energy-2-bracelet.jpg) | **Bracelet of Legerity (+2 bracelet)** |
 
-## Carpentry-Werkzeuge
+## Tischlerwerkzeuge
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Draw Knife — Age of Power](images/aop/crafting/tinkering/draw-knife.jpg) | **Draw Knife** |
 | ![Froe — Age of Power](images/aop/crafting/tinkering/froe.jpg) | **Froe** |
@@ -95,7 +98,7 @@
 
 ## Werkzeuge
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Tinker Tools — Age of Power](images/aop/crafting/tinkering/tinker-tools.jpg) | **Tinker Tools** |
 | ![Skinning Knife — Age of Power](images/aop/crafting/tinkering/skinning-knife.jpg) | **Skinning Knife** |
@@ -116,7 +119,7 @@
 
 ## Drähte
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Iron Wire — Age of Power](images/aop/crafting/tinkering/iron-wire.jpg) | **Iron Wire** |
 | ![Copper Wire — Age of Power](images/aop/crafting/tinkering/copper-wire.jpg) | **Copper Wire** |
@@ -125,9 +128,9 @@
 | ![Valorite Wire — Age of Power](images/aop/crafting/tinkering/valorite-wire.jpg) | **Valorite Wire** |
 | ![Holy Wire — Age of Power](images/aop/crafting/tinkering/holy-wire.jpg) | **Holy Wire** |
 
-## Behälter
+## Container
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Brass Box — Age of Power](images/aop/crafting/tinkering/brass-box.jpg) | **Brass Box** |
 | ![Silver Chest — Age of Power](images/aop/crafting/tinkering/silver-chest.jpg) | **Silver Chest** |
@@ -138,9 +141,9 @@
 | ![Glass Pitcher — Age of Power](images/aop/crafting/tinkering/glass-pitcher.jpg) | **Glass Pitcher** |
 | ![Empty Flask — Age of Power](images/aop/crafting/tinkering/empty-flask.jpg) | **Empty Flask** |
 
-## Geschirr und Kleinteile
+## Utensilien
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Sceptre — Age of Power](images/aop/crafting/tinkering/sceptre.jpg) | **Sceptre** |
 | ![Goblet — Age of Power](images/aop/crafting/tinkering/goblet.jpg) | **Goblet** |
@@ -155,7 +158,7 @@
 
 ## Beleuchtung
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Small Candle — Age of Power](images/aop/crafting/tinkering/small-candle.jpg) | **Small Candle** |
 | ![Candles — Age of Power](images/aop/crafting/tinkering/candles.jpg) | **Candles** |
@@ -170,9 +173,9 @@
 | ![Round Lamppost — Age of Power](images/aop/crafting/tinkering/round-lamppost.jpg) | **Round Lamppost** |
 | ![Fancy Lamppost — Age of Power](images/aop/crafting/tinkering/fancy-lamppost.jpg) | **Fancy Lamppost** |
 
-## Daemon Bone Armor
+## Dämonenknochen Armor
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Daemon Bone Helm — Age of Power](images/aop/crafting/tinkering/daemon-bone-helm.png) | **Daemon Bone Helm** |
 | ![Daemon Bone Chest — Age of Power](images/aop/crafting/tinkering/daemon-bone-chest.png) | **Daemon Bone Chest** |
@@ -182,16 +185,16 @@
 
 ## Haus-Addons
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Anvil — Age of Power](images/aop/crafting/tinkering/anvil.png) | **Anvil** |
 | ![Small Forge — Age of Power](images/aop/crafting/tinkering/small-forge.png) | **Small Forge** |
 | ![Large Forge — Age of Power](images/aop/crafting/tinkering/large-forge.png) | **Large Forge** |
 | ![Fireplace — Age of Power](images/aop/crafting/tinkering/fireplace.jpg) | **Fireplace** |
 
-## Wyrm Bone Armor
+## Wyrmknochen Armor
 
-| Bild | Hergestellter Gegenstand |
+| Anzeigen | Ergebnis |
 |---|---|
 | ![Wyrm bone helmet — Age of Power](images/aop/crafting/tinkering/daemon-bone-helm.png) | **Wyrm bone helmet** |
 | ![Wyrm bone Chest — Age of Power](images/aop/crafting/tinkering/daemon-bone-chest.png) | **Wyrm bone Chest** |
@@ -199,4 +202,4 @@
 | ![Wyrm bone Arms — Age of Power](images/aop/crafting/tinkering/daemon-bone-arms.png) | **Wyrm bone Arms** |
 | ![Wyrm bone Leggings — Age of Power](images/aop/crafting/tinkering/daemon-bone-leggings.png) | **Wyrm bone Leggings** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

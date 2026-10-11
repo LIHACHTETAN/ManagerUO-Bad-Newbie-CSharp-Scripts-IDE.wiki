@@ -1,8 +1,10 @@
-# Игровой API C# — все команды
+[Українська](Runtime-API-All-Commands) · [Русский](RU-Runtime-API-All-Commands) · [English](EN-Runtime-API-All-Commands) · [Deutsch](DE-Runtime-API-All-Commands) · [Français](FR-Runtime-API-All-Commands) · [Italiano](IT-Runtime-API-All-Commands) · [Español](ES-Runtime-API-All-Commands) · [繁體中文](ZH-TW-Runtime-API-All-Commands) · [日本語](JA-Runtime-API-All-Commands) · [한국어](KO-Runtime-API-All-Commands)
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+# Ігровий API C# — усі команди
 
-Каталог создан из C#-оболочки: **747 имён**, **1150 перегрузок**.
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)
+
+Каталог створений з C#-оболонки: **747 імен**, **1150 перевантажень**.
 
 - [UO.ActivateHandle](API-UO-ActivateHandle) — 1
 - [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore) — 1
@@ -154,7 +156,7 @@
 - [UO.EquipDressSet](API-UO-EquipDressSet) — 1
 - [UO.EquipItems](API-UO-EquipItems) — 1
 - [UO.EquipLastWeapon](API-UO-EquipLastWeapon) — 1
-- [UO.Equipt](API-UO-Equipt) — 1
+- [UO.Equipt](API-UO-Equipt-Integer) — 1
 - [UO.EquipT](API-UO-EquipT) — 1
 - [UO.EUO2ID](API-UO-EUO2ID) — 1
 - [UO.EUO2Inj](API-UO-EUO2Inj) — 1
@@ -432,7 +434,7 @@
 - [UO.IsMovable](API-UO-IsMovable) — 1
 - [UO.IsMoving](API-UO-IsMoving) — 1
 - [UO.IsNpc](API-UO-IsNpc) — 2
-- [UO.IsNPC](API-UO-IsNPC) — 1
+- [UO.IsNPC](API-UO-IsNPC-Explicit) — 1
 - [UO.IsObjectExists](API-UO-IsObjectExists) — 1
 - [UO.IsOnline](API-UO-IsOnline) — 1
 - [UO.IsParalysed](API-UO-IsParalysed) — 2

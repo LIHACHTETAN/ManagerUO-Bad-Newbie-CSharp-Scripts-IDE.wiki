@@ -1,0 +1,113 @@
+[Українська](API-UO-TargetToXYZ) · [Русский](RU-API-UO-TargetToXYZ) · [English](EN-API-UO-TargetToXYZ) · [Deutsch](DE-API-UO-TargetToXYZ) · [Français](FR-API-UO-TargetToXYZ) · [Italiano](IT-API-UO-TargetToXYZ) · [Español](ES-API-UO-TargetToXYZ) · [繁體中文](ZH-TW-API-UO-TargetToXYZ) · [日本語](JA-API-UO-TargetToXYZ) · [한국어](KO-API-UO-TargetToXYZ)
+
+# UO.TargetToXYZ
+
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
+
+## C# 시그니처
+
+```csharp
+void UO.TargetToXYZ(object? arg0, object? arg1, object? arg2);
+```
+
+타일 ​​좌표를 사용하여 이미 활성화된 서버 대상에 즉시 응답합니다.
+
+## 매개변수
+
+- `X` — 현재 지도의 세계 X 좌표 0..65535. 이는 화면 픽셀이나 검프 좌표가 아닙니다.
+- `x` — 현재 지도의 세계 X 좌표 0..65535. 이는 화면 픽셀이나 검프 좌표가 아닙니다.
+- `Y` — 현재 지도의 세계 Y 좌표 0..65535.
+- `y` — 현재 지도의 세계 Y 좌표 0..65535.
+- `Z` - 네트워크 대상 사용을 위한 게임 포인트 높이 -128..127. 이것은 바닥이나 장비의 층이 아닙니다.
+- `z` - 네트워크 대상 사용을 위한 게임 포인트 높이 -128..127. 이것은 바닥이나 장비의 층이 아닙니다.
+
+## 반환값
+
+void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/false, serial 또는 type로 사용하지 마세요. 메타데이터 object? 호환되는 양식의 경우 실제 결과는 변경되지 않습니다 void.
+
+## 동작
+
+- 활성 서버 커서가 없으면 아무 작업도 수행하지 않으며 지연된 응답을 생성하지 않습니다. 사전 준비는 WaitTargetObject/WaitTargetTile/WaitTargetXYZ를 사용하세요.
+- 로컬 ClientRequest* 및 기타 콜백 사이트는 이 명령으로 처리되지 않습니다.
+- graphic=0인 대상에는 십자선이 필요합니다. 물체 시력은지면을 받아들이지 않습니다.
+
+## 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+### 1. 열린 시야에 답장 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 매개변수는 실제 점의 예를 제공합니다. 좌표와 graphic를 원하는 값으로 바꿉니다.
+- 향후 범위 대기열에는 아무것도 추가되지 않습니다.
+
+```csharp
+if (Truth(UO.TargetPresent()))
+{
+    UO.TargetToXYZ(1445, 1690, 0);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. 먼저 시력을 기다립니다 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 3000 — 최대 대기 시간(밀리초); 시야를 요청한 작업은 이전에 수행되어야 합니다.
+- 이 명령은 시야가 나타난 후에만 호출됩니다. 게임 작업은 서버 오류로 끝날 수 있습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.WaitForTarget(3000)))
+    {
+        UO.TargetToXYZ(1445, 1690, 0);
+    }
+    else
+    {
+        UO.Print("Target timeout");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. 지연된 응답 확인 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- CancelTarget 기존 사이트를 닫고 대기열을 지웁니다.
+- 새로운 범위가 없으면 도전은 기대를 불러일으키지 않습니다. 다른 스크립트가 변경하지 않는 한 대기열 출력은 0로 유지됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.CancelTarget();
+        UO.TargetToXYZ(1445, 1690, 0);
+        UO.Print("Queued: " + Convert.ToString(UO.IsWaitTargetActive()));
+        return null;
+    }
+}
+```

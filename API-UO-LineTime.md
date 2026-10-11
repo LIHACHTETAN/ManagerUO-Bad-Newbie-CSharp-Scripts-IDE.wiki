@@ -1,26 +1,113 @@
+[Українська](API-UO-LineTime) · [Русский](RU-API-UO-LineTime) · [English](EN-API-UO-LineTime) · [Deutsch](DE-API-UO-LineTime) · [Français](FR-API-UO-LineTime) · [Italiano](IT-API-UO-LineTime) · [Español](ES-API-UO-LineTime) · [繁體中文](ZH-TW-API-UO-LineTime) · [日本語](JA-API-UO-LineTime) · [한국어](KO-API-UO-LineTime)
+
 # UO.LineTime
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.LineTime();
 ```
 
-Возвращает календарную метку времени выбранной записи журнала.
+Повертає календарну позначку часу вибраного запису журналу.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-Decimal — OLE Automation Date, число дней от 30.12.1899, дробная часть задаёт время суток. Без выбора 0. Это не миллисекунды Now() и не целый Unix timestamp. Разность двух таких меток умножается на 86400000 для миллисекунд.
+double — OLE Automation Date, число днів від 30.12.1899, дробова частина задає час доби. Без вибору 0. Це не мілісекунди Now() і не цілий Unix timestamp. Різниця двох таких міток множиться на 86400000 для мілісекунд.
 
-## Поведение
+## Поведінка
 
-- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
-- Getter не запускает поиск и не выбирает самую новую строку. Нулевые/пустые значения могут быть действующими данными; учитывайте результат поиска.
+- Пошук та Journal/GetJournal/LastJournalMessage зберігають текст і поля одного запису в поточному скрипті. Нові повідомлення не підміняють ці поля. Якщо запис витіснено з обмеженого журналу, збережені поля залишаються, але LineIndex/GetFoundedTextIndex повертають -1. Наступний пошук чи читання вибирає інший запис; невдалий пошук, неправильний індекс та очищення через цей скрипт скидають вибір.
+- Getter не запускає пошук і не вибирає найновіший рядок. Нульові/порожні значення можуть бути діючими даними; враховуйте результат пошуку.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Читати поле після пошуку – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- notice - приклад шуканого тексту. Getter викликається без параметрів лише після успішного пошуку.
+- double — OLE Automation Date, число днів від 30.12.1899, дробова частина задає час доби. Без вибору 0. Це не мілісекунди Now() і не цілий Unix timestamp. Різниця двох таких міток множиться на 86400000 для мілісекунд.
+
+```csharp
+if (Truth(UO.InJournal("notice") > 0))
+{
+    var value = UO.LineTime();
+    UO.Print("OLE date: " + Convert.ToString(value));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Прочитати поле конкретного рядка - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Journal(0) вибирає новий запис. index та value читаються до Print.
+- Перевірка index дозволяє відрізнити відсутність запису від допустимого нульового чи порожнього поля.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.Journal(0);
+    var index = UO.LineIndex();
+    var value = UO.LineTime();
+    if (Truth(index >= 0))
+    {
+        UO.Print(Convert.ToString(value));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Зберегти поле перед наступним пошуком – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Перший пошук вибирає success, другий замінює чи скидає вибір. saved вже містить копію потрібного поля.
+- Збережена var не змінюється під час нового пошуку, очищення або надходження повідомлень.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.InJournal("success") > 0))
+        {
+            var saved = UO.LineTime();
+            var nextMatch = UO.InJournal("failed");
+            UO.Print("Saved: " + Convert.ToString(saved));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

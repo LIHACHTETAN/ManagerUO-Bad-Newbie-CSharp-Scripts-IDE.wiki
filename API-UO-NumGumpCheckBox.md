@@ -1,31 +1,107 @@
+[Українська](API-UO-NumGumpCheckBox) · [Русский](RU-API-UO-NumGumpCheckBox) · [English](EN-API-UO-NumGumpCheckBox) · [Deutsch](DE-API-UO-NumGumpCheckBox) · [Français](FR-API-UO-NumGumpCheckBox) · [Italiano](IT-API-UO-NumGumpCheckBox) · [Español](ES-API-UO-NumGumpCheckBox) · [繁體中文](ZH-TW-API-UO-NumGumpCheckBox) · [日本語](JA-API-UO-NumGumpCheckBox) · [한국어](KO-API-UO-NumGumpCheckBox)
+
 # UO.NumGumpCheckBox
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 int UO.NumGumpCheckBox(object? arg0, object? arg1, object? arg2);
 ```
 
-Устанавливает состояние флажка в серверном гампе по индексу.
+Встановлює стан прапорця у серверному гампі за індексом.
 
-## Параметры
+## Параметри
 
-- `GumpIndex` — Обязательный Integer — индекс активного серверного гампа, от 0 до GetGumpsCount()-1. Это не GumpID/serial. Отрицательное число и индекс вне списка недействительны. Открытие, закрытие и изменение порядка окон могут изменить индекс; перед действием проверяйте GetGumpID/GetGumpSerial.
-- `CBID` — Integer — точный ID элемента из описания гампа. Это не порядковый номер элемента; отсутствующий ID не заменяется индексом.
-- `Value` — Integer — 1 включить/выбрать, 0 выключить. Также распознаются числовые ненулевые значения, true и checked. Рекомендуются 0 и 1.
+- `GumpIndex` — Обов'язковий int — індекс активного серверного гампа, від 0 до GetGumpsCount()-1. Це не GumpID/serial. Негативне число та індекс поза списком недійсні. Відкриття, закриття та зміна порядку вікон можуть змінити індекс; перед дією перевіряйте GetGumpID/GetGumpSerial.
+- `CBID` - int - точний ID елемент з опису гампа. Це порядковий номер елемента; відсутній ID не замінюється індексом.
+- `Value` — int — 1 увімкнути/вибрати, 0 вимкнути. Також розпізнаються числові ненульові значення, true та checked. Рекомендуються 0 та 1.
 
-## Возвращает
+## Повернене значення
 
-Integer (Boolean) — 1, если нужный элемент найден и его итоговое значение соответствует заданному; 0 при недействительном индексе, отсутствии ID/типа элемента или если поле не приняло точное значение. Повторная установка уже заданного значения также успешна.
+int (bool) - 1, якщо потрібний елемент знайдено і його підсумкове значення відповідає заданому; 0 при недійсному індексі, відсутності ID/типу елемента або якщо поле не набуло точного значення. Повторная установка уже заданного значения также успешна.
 
-Это логический результат: 1 = TRUE, 0 = FALSE. После VAR result = команда(...) можно писать IF result = TRUE THEN или IF result = 1 THEN; для отрицательного результата — IF result = FALSE THEN или IF result = 0 THEN. TRUE/FALSE пишутся без кавычек. Вызовите команду один раз и сохраните результат: повторный вызов может повторить действие или прочитать уже изменившееся состояние.
+Результат команди — числовий прапор: 1 означає виконану умову, 0 — невиконану. Після var result = команда (...) перевіряйте if (result != 0) або if (result == 0). Збережіть результат одного виклику: повторний виклик може виконати дію знову або прочитати стан, що вже змінився.
 
-## Поведение
+## Поведінка
 
-- Работает с активными серверными гампами. Рюкзак, карта, настройки и другие локальные окна не входят в этот список. Один вызов читает данные в игровом потоке; разные вызовы могут увидеть разные состояния списка.
-- Меняет локальное состояние. Поля и отмеченные переключатели отправляются с последующим ответом кнопки.
-- Выбор радиокнопки снимает выбор соседней радиокнопки той же группы; обычные флажки независимы.
+- Працює з активними серверними гампами. Рюкзак, карта, налаштування та інші локальні вікна не входять до цього списку. Один виклик читає дані у ігровому потоці; різні дзвінки можуть побачити різні стани списку.
+- Змінює локальний стан. Поля та зазначені перемикачі відправляються з наступною відповіддю кнопки.
+- Вибір радіокнопки знімає вибір сусідньої радіокнопки тієї ж групи; Звичайні прапорці незалежні.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Встановити значення та перевірити результат – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- 0 - індекс вікна; 33 - точний CBID; 1 - нове значення. Замініть 33 ID зі свого гампа.
+
+```csharp
+var ok = UO.NumGumpCheckBox(0, 33, 1);
+if (Truth(ok == 0))
+{
+    UO.Print("Control missing or value rejected");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Очистити значення – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- 0 очищає поле або знімає позначку. Повертається успіх зміни, а чи не нове значення поля.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.NumGumpCheckBox(0, 33, 0);
+    UO.Print(Convert.ToString(ok));
+    return null;
+}
+```
+
+### 3. Заповнити перед відповіддю – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- 100 - приклад серверного ButtonID підтвердження; його потрібно замінити ID вашого вікна. 0 в SendGumpSelect(0,100) - індекс вікна.
+- Відповідь може закрити гамп та змінити індекси. sent означає локальне надсилання, не підтверджений сервером результат операції.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.NumGumpCheckBox(0, 33, 1)))
+        {
+            var sent = UO.SendGumpSelect(0, 100);
+            UO.Print(Convert.ToString(sent));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

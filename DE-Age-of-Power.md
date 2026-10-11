@@ -1,33 +1,37 @@
-# Age of Power — Serverhandbuch
+[Українська](Age-of-Power) · [Русский](RU-Age-of-Power) · [English](EN-Age-of-Power) · [Deutsch](DE-Age-of-Power) · [Français](FR-Age-of-Power) · [Italiano](IT-Age-of-Power) · [Español](ES-Age-of-Power) · [繁體中文](ZH-TW-Age-of-Power) · [日本語](JA-Age-of-Power) · [한국어](KO-Age-of-Power)
 
-[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
-
-[Bereiche](#bereiche) · [Wichtiger Hinweis zu Befehlen](#wichtiger-hinweis-zu-befehlen)
+# Age of Power
 
 
-Dieser Abschnitt behandelt den Spielserver **Age of Power** getrennt von der Dokumentation zu ClassicUO und C# Scripts IDE.
+Serverspezifische Referenz: Spielerteams, NPC, Aufgaben, Gegenstände, Handwerk und Ressourcen. Es ist im GitHub-Wiki verfügbar und nicht im API-Client-Handbuch enthalten.
 
-## Bereiche
+## Abschnitte
 
-
-
-| Bereich | Inhalt |
+| Abschnitt | Was finden Sie |
 | --- | --- |
-| [Konsolenbefehle für Spieler](DE-Age-of-Power-Console-Commands) | Server-Sprachbefehle, ihre genaue Schreibweise und ihr Zweck. |
-| [Permanente Quests](DE-Age-of-Power-Quests) | Quest-NPCs, Bilder und Orientierungspunkte, Koordinaten, Kosten, Ziele, Ablauf und Belohnungen. |
-| [Quest- und Ereignisarchiv](DE-Age-of-Power-Quest-Archive) | Vergangene oder zeitlich begrenzte Ereignisse; sie gelten nicht als dauerhaft verfügbar. |
-| [Herstellung und Ressourcen](DE-Age-of-Power-Crafting) | Navigation durch Tabellen zu Gegenständen, Fertigkeiten und Materialien. |
-| [Rüstungen](DE-Age-of-Power-Crafting-Armor) | Ring Mail, Chain Mail, Plate Mail, Leder und besondere Rüstungen. |
-| [Waffen und Bowcraft](DE-Age-of-Power-Crafting-Weapons) | Gewöhnliche, goldene und magische Waffen sowie Fernkampfwaffen. |
-| [Carpentry](DE-Age-of-Power-Crafting-Carpentry) | Bretter, Möbel, Behälter, Schilde, Stäbe und Einbauten. |
-| [Tinkering](DE-Age-of-Power-Crafting-Tinkering) | Mechanische Teile, Werkzeuge und Erzeugnisse. |
-| [Tailoring, Cooking und Alchemy](DE-Age-of-Power-Crafting-Consumables) | Stoff, Leder, Nahrung, Tränke, Steine und zugehörige Reagenzien. |
-| [Ressourcenhandbuch](DE-Age-of-Power-Resources) | Materialnamen, Bilder vorhandener Ressourcen und Verweise auf passende Rezepte. |
-| Gegenstandskatalog: Ressourcen, Fähigkeiten und Werkzeuge | [Gegenstandskatalog: Ressourcen, Fähigkeiten und Werkzeuge](DE-Item-Guide-Age-of-Power) |
+| [Übersicht](DE-Age-of-Power) | Überprüfung und schnelle Aufgabenauswahl. |
+| [Konsolenbefehle](DE-Age-of-Power-Console-Commands) | Was im Spiel zu sagen ist: genaue Schreibweise, Parameter und Zweck. |
+| [Quests & NPC](DE-Age-of-Power-Quests) | NPC, Koordinaten, Ziele, Bedingungen und Belohnungen von Daueraufgaben. |
+| [Herstellung](DE-Age-of-Power-Crafting) | Berufe, Rezepte, Materialien, Fähigkeiten und Werkzeuge. |
+| [Artikel](DE-Item-Guide-Age-of-Power) | Katalog der Dinge und Übergänge zu Fertigungstischen. |
+| [Ressourcen](DE-Age-of-Power-Resources) | Materialien, Bilder und zugehörige Rezepte. |
+| [Führungen](DE-Age-of-Power-Guides) | Handlungsabläufe und Informationsquellen. |
 
-## Wichtiger Hinweis zu Befehlen
+## Beginnen Sie mit einer Aufgabe
+
+| Ich möchte | Wohin gehen |
+| --- | --- |
+| Informieren Sie sich über den Status, die Koordinaten oder eröffnen Sie eine Bank | [Serverbefehle](DE-Age-of-Power-Console-Commands) |
+| Suchen Sie NPC und wählen Sie permanente Aufgabe | [Jägergilde und Quest NPC](DE-Age-of-Power-Quests) |
+| Finden Sie das Rezept und die Fähigkeit, die Sie brauchen | [Handwerk](DE-Age-of-Power-Crafting) → [Gegenstandskatalog](DE-Item-Guide-Age-of-Power) |
+| Finden Sie heraus, wo das Material verwendet wird | [Ressourcen](DE-Age-of-Power-Resources) |
+| Waffen oder Rüstungen ansehen | [Waffe](DE-Age-of-Power-Crafting-Weapons) · [Rüstung](DE-Age-of-Power-Crafting-Armor) |
+| Altes Ereignis prüfen | [Datiertes Questarchiv](DE-Age-of-Power-Quest-Archive) |
+| Informationsquelle prüfen | [Serverquellen](DE-Age-of-Power-Sources) |
+
+## Serverbefehl und Clientbefehl
 
 
-Siehe auch: [Deutsches Handbuch](Manual-DE).
+Termine werden im Event-Archiv gespeichert: Der Eintrag für die historische Quest bestätigt nicht, dass sie jetzt verfügbar ist. Genaue Zahlen, Koordinaten und Rezepte werden anhand der angegebenen Serverquellen überprüft.
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

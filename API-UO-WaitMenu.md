@@ -1,8 +1,10 @@
+[Українська](API-UO-WaitMenu) · [Русский](RU-API-UO-WaitMenu) · [English](EN-API-UO-WaitMenu) · [Deutsch](DE-API-UO-WaitMenu) · [Français](FR-API-UO-WaitMenu) · [Italiano](IT-API-UO-WaitMenu) · [Español](ES-API-UO-WaitMenu) · [繁體中文](ZH-TW-API-UO-WaitMenu) · [日本語](JA-API-UO-WaitMenu) · [한국어](KO-API-UO-WaitMenu)
+
 # UO.WaitMenu
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.WaitMenu(object? arg0, object? arg1);
@@ -10,29 +12,89 @@ void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3);
 void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
 ```
 
-Регистрирует до трёх одноразовых menu hooks.
+Реєструє три одноразові menu hooks.
 
-## Параметры
+## Параметри
 
-- `prompt` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
-- `MenuCaption` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
-- `prompt1` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
-- `prompt2` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
-- `prompt3` — Строка шаблона заголовка server menu. Пары передаются в порядке заголовок, элемент.
-- `choice` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
-- `ElementCaption` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
-- `choice1` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
-- `choice2` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
-- `choice3` — Строка выбора элемента для соответствующего заголовка. Не ID кнопки обычного gump.
+- `prompt` — Рядок шаблону заголовка server menu. Пари передаються як заголовок, елемент.
+- `MenuCaption` — Рядок шаблону заголовка server menu. Пари передаються як заголовок, елемент.
+- `prompt1` — Рядок шаблону заголовка server menu. Пари передаються як заголовок, елемент.
+- `prompt2` — Рядок шаблону заголовка server menu. Пари передаються як заголовок, елемент.
+- `prompt3` — Рядок шаблону заголовка server menu. Пари передаються як заголовок, елемент.
+- `choice` — Рядок вибору елемента для відповідного заголовка. Чи не ID кнопки звичайного gump.
+- `ElementCaption` — Рядок вибору елемента для відповідного заголовка. Чи не ID кнопки звичайного gump.
+- `choice1` — Рядок вибору елемента для відповідного заголовка. Чи не ID кнопки звичайного gump.
+- `choice2` — Рядок вибору елемента для відповідного заголовка. Чи не ID кнопки звичайного gump.
+- `choice3` — Рядок вибору елемента для відповідного заголовка. Чи не ID кнопки звичайного gump.
 
-## Возвращает
+## Повернене значення
 
-void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
 
-## Поведение
+## Поведінка
 
-- Каждая пара передаётся _manager.AddMenuHook(prompt, choice, false). Зарегистрированные формы — 2/4/6 аргументов. false обозначает одноразовый hook; AutoMenu/двухаргументный VendorMenu используют постоянный hook.
-- Не блокирует скрипт до появления меню. Hook расходуется менеджером при подходящем меню; результат выполнения сервером не возвращается. Для наличия меню используйте WaitingMenu, для hooks — MenuHookPresent.
-- Для форм menu/choice менеджер выбирает первое меню, заголовок которого содержит prompt без учёта регистра; SessionMenu выбирает первый пункт, имя которого содержит choice так же без учёта регистра. Пустой текст подходит любому; числовой текст — фрагмент имени, не индекс. Успешный выбор отправляет ответ и закрывает локальное меню. Одноразовый hook удаляется только после успешного выбора, постоянный остаётся.
+- Кожна пара передається _manager. AddMenuHook (prompt, choice, false). Зареєстровані форми - 2/4/6 аргументів. false означає одноразовий hook; AutoMenu/двохаргументний VendorMenu використовують постійний hook.
+- Не закриває скрипт до появи меню. Hook витрачається менеджером у відповідному меню; результат виконання сервером не повертається. Для наявності меню використовуйте WaitingMenu, для hooks - MenuHookPresent.
+- Для форм menu/choice менеджер вибирає перше меню, заголовок якого містить prompt без урахування регістру; SessionMenu вибирає перший пункт, ім'я якого містить choice так само без урахування регістру. Порожній текст підходить будь-кому; числовий текст - фрагмент імені, не індекс. Успішний вибір надсилає відповідь та закриває локальне меню. Одноразовий hook видаляється лише після успішного вибору, постійний залишається.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Реєструє три одноразові menu hooks.
+
+```csharp
+UO.WaitMenu("Craft", "Tools");
+```
+
+### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Кожна пара передається _manager. AddMenuHook (prompt, choice, false). Зареєстровані форми - 2/4/6 аргументів. false означає одноразовий hook; AutoMenu/двохаргументний VendorMenu використовують постійний hook.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WaitMenu("Craft", "Tools", "Tools", "Shovel");
+    return null;
+}
+```
+
+### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Не закриває скрипт до появи меню. Hook витрачається менеджером у відповідному меню; результат виконання сервером не повертається. Для наявності меню використовуйте WaitingMenu, для hooks - MenuHookPresent.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One");
+        UO.Print(UO.MenuHookPresent());
+        return null;
+    }
+}
+```

@@ -1,6 +1,8 @@
-# Signatures
+[Українська](Runtime-API-Signatures) · [Русский](RU-Runtime-API-Signatures) · [English](EN-Runtime-API-Signatures) · [Deutsch](DE-Runtime-API-Signatures) · [Français](FR-Runtime-API-Signatures) · [Italiano](IT-Runtime-API-Signatures) · [Español](ES-Runtime-API-Signatures) · [繁體中文](ZH-TW-Runtime-API-Signatures) · [日本語](JA-Runtime-API-Signatures) · [한국어](KO-Runtime-API-Signatures)
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+# Підписи
+
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)
 
 - [UO.ActivateHandle](API-UO-ActivateHandle)
 - [UO.AddChatUserIgnore](API-UO-AddChatUserIgnore)
@@ -152,7 +154,7 @@
 - [UO.EquipDressSet](API-UO-EquipDressSet)
 - [UO.EquipItems](API-UO-EquipItems)
 - [UO.EquipLastWeapon](API-UO-EquipLastWeapon)
-- [UO.Equipt](API-UO-Equipt)
+- [UO.Equipt](API-UO-Equipt-Integer)
 - [UO.EquipT](API-UO-EquipT)
 - [UO.EUO2ID](API-UO-EUO2ID)
 - [UO.EUO2Inj](API-UO-EUO2Inj)
@@ -430,7 +432,7 @@
 - [UO.IsMovable](API-UO-IsMovable)
 - [UO.IsMoving](API-UO-IsMoving)
 - [UO.IsNpc](API-UO-IsNpc)
-- [UO.IsNPC](API-UO-IsNPC)
+- [UO.IsNPC](API-UO-IsNPC-Explicit)
 - [UO.IsObjectExists](API-UO-IsObjectExists)
 - [UO.IsOnline](API-UO-IsOnline)
 - [UO.IsParalysed](API-UO-IsParalysed)

@@ -1,30 +1,123 @@
+[Українська](API-UO-HTTP_Get) · [Русский](RU-API-UO-HTTP_Get) · [English](EN-API-UO-HTTP_Get) · [Deutsch](DE-API-UO-HTTP_Get) · [Français](FR-API-UO-HTTP_Get) · [Italiano](IT-API-UO-HTTP_Get) · [Español](ES-API-UO-HTTP_Get) · [繁體中文](ZH-TW-API-UO-HTTP_Get) · [日本語](JA-API-UO-HTTP_Get) · [한국어](KO-API-UO-HTTP_Get)
+
 # UO.HTTP_Get
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.HTTP_Get(object? arg0);
 void UO.HTTP_Get(object? arg0, object? arg1);
 ```
 
-Загружает данные по HTTP/HTTPS. Подходит для чтения настроек со своего сервиса или получения файла; не управляет игровым подключением и не запускает загруженный код.
+Завантажує дані по HTTP/HTTPS. Підходить для читання налаштувань зі свого сервісу чи отримання файлу; не керує ігровим підключенням та не запускає завантажений код.
 
-## Параметры
+## Параметри
 
-- `URL` — Обязательная String: полный адрес http:// или https://. Замените example.com адресом своего сервиса. Игра и игровой сервер для этого запроса не нужны; используется обычное сетевое подключение процесса, а не игровой прокси профиля.
-- `LStream` — Необязательный объект MemoryStream() или File(path). Без него либо с 0/Nothing текст читается через HTTP_Body(). Поток получает исходные байты: прежнее содержимое заменяется целиком, позиция MemoryStream становится 0. File(path) перезаписывает указанный файл; родительская папка должна существовать. Другой тип аргумента вызывает ошибку до отправки запроса.
+- `URL` — Обов'язкова string: повна адреса http:// або https://. Замініть example.com на адресу свого сервісу. Гра та ігровий сервер для цього запиту не потрібні; використовується звичайне мережне підключення процесу, а не ігровий проксі профілю.
+- `LStream` – необов'язковий стандартний .NET System.IO.Stream, доступний для запису: наприклад new System.IO.MemoryStream() або System.IO.File.Create(path). Без нього або з 0/null текст читається HTTP_Body(). Потік отримує вихідні байти. Для seekable-потоку колишній вміст обнулюється, а позиція до та після запису стає 0; non-seekable-потік отримує запис у поточну позицію. Створення FileStream через File.Create обнулює файл відразу; батьківський каталог має існувати. Невідповідний аргумент чи потік лише для читання відхиляється до запиту.
 
-## Возвращает
+## Повернене значення
 
-void — возвращаемого значения нет. Вызывайте отдельной строкой; результат нельзя использовать как Boolean, ID или количество байтов. Текст после обычного запроса читается HTTP_Body(), двоичные данные — из переданного потока.
+void - значення, що повертається немає. Викликайте окремим рядком; результат не можна використовувати як bool, ID або кількість байтів. Текст після звичайного запиту читається HTTP_Body(), двійкові дані з переданого потоку.
 
-## Поведение
+## Поведінка
 
-- Последний ответ хранится только в текущем runtime скрипта. Следующий GET/POST этого runtime заменяет его; другие одновременно работающие скрипты его не меняют. Ответ не сохраняется в профиль. Если он нужен после следующего запроса, заранее скопируйте тело и заголовки в переменные.
-- GET/POST ждут ответа в потоке выполняющегося скрипта. Общий срок запроса и чтения тела — 20 секунд. Остановка скрипта отменяет ожидание; HTTP_Body/HTTP_Header ничего не ждут. Всё тело загружается в память даже при передаче File; это не потоковая загрузка больших файлов.
-- Текст декодируется по charset ответа, при отсутствии/неизвестной кодировке — UTF-8. Ответы HTTP 4xx/5xx тоже читаются. При сетевой ошибке или таймауте клиент пишет ошибку, тело и заголовки становятся пустыми; Try/Catch не заменяет проверку ожидаемого ответа. Отмена скрипта распространяется дальше. Ошибка локальной записи файла или неправильного аргумента может быть перехвачена Try/Catch.
-- GET без потока обновляет текст и заголовки. GET с потоком записывает байты, очищает HTTP_Body и сохраняет заголовки. Даже пустой ответ/сетевая ошибка заменяют содержимое потока пустыми данными: для сохранения прежнего файла сначала скачайте в MemoryStream и проверьте данные.
+- Остання відповідь зберігається тільки в поточному скрипті runtime. Наступний GET/POST це runtime замінює його; інші одночасно працюючі скрипти його не змінюють. Відповідь не зберігається у профіль. Якщо він потрібен після наступного запиту, заздалегідь скопіюйте тіло та заголовки у змінні.
+- GET/POST чекають відповіді в потоці скрипту. Загальний термін запиту та читання тіла - 20 секунд. Зупинка скрипта скасовує очікування; HTTP_Body/HTTP_Header нічого не чекають. Все тіло завантажується в пам'ять навіть під час передачі FileStream; це не потокове завантаження великих файлів.
+- Текст декодується за charset відповіді, за відсутності/невідомого кодування - UTF-8. Відповіді HTTP 4xx/5xx також читаються. При мережній помилці або таймуут клієнт пише помилку, тіло та заголовки стають порожніми; Try/Catch не замінює перевірку очікуваної відповіді. Скасування скрипта поширюється далі. Помилка локального запису файлу або неправильного аргументу може бути перехоплена Try/Catch.
+- GET без потоку оновлює текст та заголовки. GET з потоком записує байти, очищає HTTP_Body та зберігає заголовки. Навіть порожня відповідь/мережева помилка замінюють вміст потоку порожніми даними: для збереження попереднього файлу спочатку скачайте в MemoryStream і перевірте дані.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Прочитати JSON-конфігурацію з перевіркою діапазону - прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- example.com - демонстраційна адреса; замініть його своїм. System.Text.Json читає тіло відповіді і приймає тільки ціле minMana від 0 до 100. Порожній/неправильний JSON дає значення за замовчуванням 30.
+
+```csharp
+UO.HTTP_Get("https://example.com/csharp-config.json");
+try
+{
+    string body = Convert.ToString(UO.HTTP_Body()) ?? "";
+    using (var document = System.Text.Json.JsonDocument.Parse(body))
+    {
+        if (document.RootElement.TryGetProperty("minMana", out var value) &&
+            value.TryGetInt32(out int threshold) && threshold is >= 0 and <= 100)
+            return threshold;
+    }
+}
+catch (System.Text.Json.JsonException)
+{
+    UO.Print("Response is not a valid configuration; using the default.");
+}
+return 30;
+```
+
+### 2. Перевірити бінарні байти перед збереженням файлу – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Передається стандартний System.IO.MemoryStream. Він отримує оригінальні байти відповіді; HTTP_Body стає порожнім. Існуючий download.bin замінюється лише після отримання непустих даних. Перевірка довжини не доводить правильність вмісту.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    using (var data = new System.IO.MemoryStream())
+    {
+        UO.HTTP_Get("https://example.com/route-data.bin", data);
+        if (data.Length == 0)
+        {
+            UO.Print("The response is empty; no file was written.");
+            return false;
+        }
+
+        System.IO.File.WriteAllBytes("download.bin", data.ToArray());
+        return true;
+    }
+
+    return null;
+}
+```
+
+### 3. Завантажити бінарну відповідь прямо в FileStream — клас сценарію
+
+**Параметри та порядок виконання:**
+
+- System.IO.File.Create створює або відразу обнуляє файл; GET записує вихідні байти. Якщо пуста відповідь, файл залишиться порожнім. Для збереження попередньої версії спочатку використовуйте MemoryStream, як у попередньому сценарії. using закриває потік.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        using (var output = System.IO.File.Create("http-download.bin"))
+        {
+            UO.HTTP_Get("https://example.com/route-data.bin", output);
+        }
+
+        return UO.HTTP_Header();
+        return null;
+    }
+}
+```

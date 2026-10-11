@@ -1,12 +1,14 @@
-# Mysticism
+[Українська](Spells-Mysticism) · [Русский](RU-Spells-Mysticism) · [English](EN-Spells-Mysticism) · [Deutsch](DE-Spells-Mysticism) · [Français](FR-Spells-Mysticism) · [Italiano](IT-Spells-Mysticism) · [Español](ES-Spells-Mysticism) · [繁體中文](ZH-TW-Spells-Mysticism) · [日本語](JA-Spells-Mysticism) · [한국어](KO-Spells-Mysticism)
+
+# Містика
 
 [Home](Home) · [Каталоги](Reference-Catalogs)
 
-[All spells / Все заклинания](Spell-Catalog) · [UO.Cast](API-UO-Cast)
+[All spells / Всі заклинання](Spell-Catalog) · [UO.Cast](API-UO-Cast)
 
-Полные правила выбора имени, ID, target и значения колонок: [каталог заклинаний](Spell-Catalog).
+Повні правила вибору імені, ID, target та значення колонок: [каталог заклинань](Spell-Catalog).
 
-| Имя для Cast | ID | Круг | Слова | Класс | Мана / навык / десятина | Реагенты |
+| Ім'я для Cast | ID | Коло | Слова | Клас | Мана / навик / десятина | Реагенти |
 | --- | ---: | ---: | --- | --- | --- | --- |
 | `Nether Bolt` | 678 | — | In Corp Ylem | Harmful | 4 / 0 / — | BlackPearl, SulfurousAsh |
 | `Healing Stone` | 679 | — | Kal In Mani | Neutral | 4 / 0 / — | Bone, Garlic, Ginseng, SpidersSilk |
@@ -25,13 +27,13 @@
 | `Nether Cyclone` | 692 | — | Grav Hur | Harmful | 50 / 83 / — | MandrakeRoot, Nightshade, SulfurousAsh, Bloodmoss |
 | `Rising Colossus` | 693 | — | Kal Vas Xen Corp Ylem | Neutral | 50 / 83 / — | DemonBone, DragonsBlood, FertileDirt, Nightshade |
 
-## Индикатор каста
+## Індикатор каста
 
-В редакции Full индикатор предусмотрен для 16 из 16 записей этого списка. Настройки Bad Newbie позволяют задать время по школе и отдельно по заклинанию. Это оценка длительности полоски; она не меняет серверную скорость каста и не отсчитывает длительность эффекта/баффа. В Classic без Bad Newbie индикатор отключён.
+У редакції Full індикатор передбачено для 16 із 16 записів цього списку. Налаштування Bad Newbie дають змогу задати час за школою й окремо за заклинанням. Це оцінка тривалості смужки; вона не змінює серверну швидкість застосування заклинань і не відлічує тривалість ефекту/бафа. У Classic без Bad Newbie індикатор вимкнено.
 
-Свой каст распознаётся по отправляемому номеру заклинания; чужой — по полученному названию или словам. Анимация без точных слов позволяет показать только общий Casting, а не угадать заклинание. Если сервер не передал подходящий сигнал, чужой каст не распознаётся. Заданные времена требуют настройки под свой сервер.
+Свій каст розпізнається за номером заклинання, що відправляється; чужий - за отриманою назвою чи словами. Анімація без точних слів дозволяє показати лише загальний Casting, а не вгадати заклинання. Якщо сервер не передав відповідний сигнал, чужий каст не розпізнається. Вказані часи потребують налаштування під свій сервер.
 
 
-Эти записи остаются в каталоге, но фиктивную полоску и поле времени для них клиент не показывает. Например, Confidence имеет короткую фазу активации, тогда как Lightning Strike готовит удар: одна школа не означает одинаковую механику.
+Ці записи залишаються в каталозі, але фіктивну смужку та поле часу для них клієнт не показує. Наприклад, Confidence має коротку фазу активації, тоді як Lightning Strike готує удар: одна школа означає однакову механіку.
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

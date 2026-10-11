@@ -1,19 +1,21 @@
-# Age of Power — Carpentry ガイド
+[Українська](Age-of-Power-Crafting-Carpentry) · [Русский](RU-Age-of-Power-Crafting-Carpentry) · [English](EN-Age-of-Power-Crafting-Carpentry) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry) · [Français](FR-Age-of-Power-Crafting-Carpentry) · [Italiano](IT-Age-of-Power-Crafting-Carpentry) · [Español](ES-Age-of-Power-Crafting-Carpentry) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry) · [日本語](JA-Age-of-Power-Crafting-Carpentry) · [한국어](KO-Age-of-Power-Crafting-Carpentry)
 
-[Age of Power](JA-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — 大工仕事
 
-[Boards の作製](#boards-の作製) · [テーブルとカウンター](#テーブルとカウンター) · [容器と家具](#容器と家具) · [椅子とベンチ](#椅子とベンチ) · [色付き boards の家具](#色付き-boards-の家具) · [Piano の部品](#piano-の部品) · [看板](#看板) · [盾とその他のアイテム](#盾とその他のアイテム) · [杖と道具](#杖と道具) · [アドオン](#アドオン)
+[Age of Power](JA-Age-of-Power) · [出典](JA-Age-of-Power-Sources)
+
+[ボード](#ボード) · [テーブルとカウンター](#テーブルとカウンター) · [箱と家具](#箱と家具) · [椅子とベンチ](#椅子とベンチ) · [カラーボードで作られた家具](#カラーボードで作られた家具) · [ピアノのパート](#ピアノのパート) · [標識](#標識) · [盾とかいろいろ](#盾とかいろいろ) · [杖と道具](#杖と道具) · [Addons](#アドオン)
 
 
-> 名前とレシピが同じ外観違いは、バリエーション数を付けて一行にまとめています。
+> 同じ名前とレシピを持つビジュアル オプションは、オプションの数とともに 1 行にまとめられます。
 
-[利用可能な画像ギャラリー →](JA-Age-of-Power-Crafting-Carpentry-Gallery)
+[利用可能な画像のギャラリー →](JA-Age-of-Power-Crafting-Carpentry-Gallery)
 
-## Boards の作製
+## ボード
 
-各木材では、それぞれ `2 / 7 / 10 / 20 logs` から `1 / 5 / 10 / 20 boards` を作製できます。
+各ツリーでは、それぞれ `2 / 7 / 10 / 20 logs` から `1 / 5 / 10 / 20 boards` を作成できます。
 
-| 木材 | 1 / 5 / 10 / 20 boards に必要な Carpentry |
+|木 | 1 / 5 / 10 / 20 ボードの大工仕事 |
 | --- | --- |
 | Normal | 1 / 10 / 15 / 30% |
 | Pitch | 30 / 31 / 32 / 33% |
@@ -34,11 +36,11 @@
 | Fumed | 90 / 91 / 93 / 94% |
 | Holy | 95 / 96 / 98 / 99% |
 
-Fumed には `92`、Holy には `97` の値がありません。
+Fumed のギャップ `92` と Holy の `97` は埋められないままになります。
 
 ## テーブルとカウンター
 
-| アイテム | バリエーション | リソース | スキル |
+|製品 |オプション |リソース |スキル |
 | --- | ---: | --- | --- |
 | Counter block | 2 | 15 boards | Carpentry 43% |
 | Counter section | 2 | 11 boards | Carpentry 43% |
@@ -47,11 +49,11 @@ Fumed には `92`、Holy には `97` の値がありません。
 | Oak table | 4 | 50 boards | Carpentry 61% |
 | Oak section | 2 | 40 boards | Carpentry 61% |
 | Sparkling Bar | 8 | 18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 Sparkling boards | Carpentry 78% |
-| Table with cloth | 14 | 50 boards + 6 cut cloth | Carpentry 80%, Tailoring 60% |
+|ファブリック付きテーブル | 写真 ファブリック付きテーブル14 | 50 ボード + 6 カットクロス |大工 80%、仕立て 60% |
 
-## 容器と家具
+## 箱と家具
 
-| アイテム | バリエーション | リソース | スキル |
+|製品 |オプション |リソース |スキル |
 | --- | ---: | --- | --- |
 | Wooden Box | 2 | 8 Pitch boards + 10 iron ingots | Carpentry 35%, Tinkering 35% |
 | Small Crate | 2 | 9 boards | Carpentry 15% |
@@ -69,19 +71,19 @@ Fumed には `92`、Holy には `97` の値がありません。
 | Globe | 2 | 15 Redwood boards | Carpentry 90%, Cartography 60% |
 | Piano | 2 | 100 boards + Black Piano Boards + Big Piano Board + Black Piano Legs + Piano Parts | Carpentry 96%, Musicianship 85% |
 
-### Piano Scheme の入手方法
+### ピアノスキームの入手場所
 
-`Piano Parts` の作製には特別な `Piano Scheme` が必要です。**Britain** の店にいる NPC が `50,000 gp` で販売しています。NPC の名前、正確な建物、タイル座標は指定されていません。
+`Piano Parts`を作成するには、特別な`Piano Scheme`が必要です。 **英国**の店舗NPCから`50 000 gp`で販売されています。名前は NPC、正確な建物とタイルの座標は提供されていません。
 
-![Britain で Piano Scheme を販売する店の NPC](images/aop/npc/npc-piano-scheme-britain.png)
+![英国の Piano Scheme から NPC を購入](images/aop/npc/npc-piano-scheme-britain.png)
 
-画像には店、ローカルマップ上の NPC の位置、`piano scheme at 50000gp` という行が写っています。
+スクリーンショットには、店舗、ローカルマップ上のNPCの位置、およびライン`piano scheme at 50000gp`が表示されます。
 
 ## 椅子とベンチ
 
-| アイテム | バリエーション | リソース | Carpentry |
+|製品 |オプション |リソース |大工仕事 |
 | --- | ---: | --- | ---: |
-| Barstool small / big | 各 1 | 9 / 10 boards | 20% |
+|バースツール 小さい / 大きい | 1 | 9 / 10 ボード | 20% |
 | Chair | 4 | 13 boards | 21% |
 | Cushioned Chair | 8 | 15 boards + 5 cut cloth | 42% |
 | Dark Bench | 2 | 17 boards | 43% |
@@ -91,11 +93,11 @@ Fumed には `92`、Holy には `97` の値がありません。
 | Wooden Throne | 2 | 12 Pitch boards + 5 leather | 63% |
 | Stone Throne | 4 | 15 / 16 / 17 / 18 Orcish boards | 89% |
 
-## 色付き boards の家具
+## カラーボードで作られた家具
 
-各木材のセットには、10 boards を使う Chair が 4 種、Table が 6 種（`4 × 12`、`2 × 10` boards）、18 boards を使う Chest drawers が 2 種、20 boards を使う Armorie が 2 種含まれます。二番目のスキル値は drawers/armorie に適用されます。
+各ツリーには、4 椅子から 10 ボードが示されています。 6 テーブル (`4 × 12`、`2 × 10` ボード); 2 チェスト引き出し by 18; 2 武器庫から20まで。 2 番目のスキル番号は引き出し/武器庫を指します。
 
-| 木材 | Chair/Table の Carpentry | drawers/armorie の Carpentry |
+|だぁ |大工仕事用の椅子/テーブル |大工道具の引き出し/武器庫 |
 | --- | ---: | ---: |
 | Sulfuric | 84% | 85% |
 | Fragrant | 86% | 87% |
@@ -106,25 +108,25 @@ Fumed には `92`、Holy には `97` の値がありません。
 | Gnome | 96% | 97% |
 | Fumed | 98% | 99% |
 
-## Piano の部品
+## ピアノのパート
 
-| アイテム | リソース | Carpentry |
+|製品 |リソース |大工仕事 |
 | --- | --- | ---: |
 | Black Piano Boards | 150 boards + 100 Fumed boards | 80% |
 | Big Piano Board | 150 boards + 110 Fumed + 1 Black Piano Boards | 90% |
 | Black Piano Legs | 200 boards + 1 Black Piano Boards | 95% |
 
-## 看板
+## 標識
 
-| アイテム | バリエーション | リソース | Carpentry |
+|製品 |オプション |リソース |大工仕事 |
 | --- | ---: | --- | ---: |
 | Sign | 2 | 10 boards | 45% |
 | Wooden Sign | 2 | 10 boards | 47% |
 | Brass Sign | 2 | 10 boards | 55% |
 
-## 盾とその他のアイテム
+## 盾とかいろいろ
 
-| アイテム | リソース | スキル / 特性 |
+|製品 |リソース |スキル/属性 |
 | --- | --- | --- |
 | Buckler | 10 iron ingots | Blacksmithy 10%, armor 2 |
 | Metal Shield | 14 iron ingots | Blacksmithy 32%, armor 7 |
@@ -141,7 +143,7 @@ Fumed には `92`、Holy には `97` の値がありません。
 
 ## 杖と道具
 
-| アイテム | リソース | スキル |
+|製品 |リソース |スキル |
 | --- | --- | --- |
 | Fishing Pole | 2 boards | Carpentry 30% |
 | Quarter Staff | 5 Pitch boards | Carpentry 32% |
@@ -155,9 +157,9 @@ Fumed には `92`、Holy には `97` の値がありません。
 
 ## アドオン
 
-下記にない特性とステータス要件は不明です。
+以下にリストされていないプロパティおよび統計要件はリストされていません。
 
-| アイテム | バリエーション | リソース | スキル |
+|製品 |オプション |リソース |スキル |
 | --- | ---: | --- | --- |
 | Trash | 1 | 35 boards | Carpentry 90% |
 | Dart Board N/S, E/W | 2 | 5 boards | 15% |
@@ -167,18 +169,18 @@ Fumed には `92`、Holy には `97` の値がありません。
 | Large Bed N/S, E/W | 2 | 200 boards | 99% |
 | Loom N/S, E/W | 2 | 100 boards | 99% |
 | Bulletin Board | 1 | 100 boards | 99% |
-| Palisade straight / corner | 複数 | 80 / 100 boards | 80% |
-| Wooden Walls straight / corner | 複数 | 80 / 100 boards | 85% |
-| Stone + wood walls straight / corner | 複数 | 80 / 100 boards | 90% |
+|パリセードストレート/コーナー |少ない | 80 / 100 ボード | 80% |
+|木製壁ストレート/コーナー |いくつか | 80 / 100 ボード | 85% |
+|石+木の壁 ストレート/コーナー |少ない | 80 / 100 ボード | 90% |
 | Doors | 4 | 40 Pitch boards + 10 iron ingots | Carpentry 97%, Tinkering 35% |
-| Bear / Polar / Troll trophy | 各 2 | 8 Sonorous boards + 3 hides | 70% |
+|クマ / シロイルカ / トロール トロフィー | 2 | 8 音響ボード + 3 ハイド | 70% |
 | Deer trophy | 2 | 6 Sonorous boards + 3 hides | 70% |
 | Fish trophy | 2 | 10 Sonorous boards + 1 fish | 72% |
-| Wood fences | 12 | 50–75 boards。正確な値はバリエーションによる | 80–85% |
+| Wood fences | 12 | 50–75 ボード、正確な値はバリアントによって異なります | 80–85% |
 | Wood gates | 4 | 25 Pitch boards + 6 iron ingots | Carpentry 96%, Tinkering 35% |
 
-アイテム名は `Folded blanket poo` です。誤記かどうかは不明です。
+名前 `Folded blanket poo` はそのまま残されていますが、これがタイプミスであるかどうかは明らかになっていません。
 
-関連項目: [クラフト](JA-Age-of-Power-Crafting)、[武器](JA-Age-of-Power-Crafting-Weapons)、[Tinkering](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
+参照: [クラフト](JA-Age-of-Power-Crafting)、[武器](JA-Age-of-Power-Crafting-Weapons)、[いじり](JA-Age-of-Power-Crafting-Tinkering)、[リソース](JA-Age-of-Power-Resources)。
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)

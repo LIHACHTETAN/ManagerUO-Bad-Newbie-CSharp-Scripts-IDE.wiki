@@ -1,19 +1,21 @@
-# Age of Power — Tailoring, Alchemy 및 Cooking
+[Українська](Age-of-Power-Crafting-Consumables) · [Русский](RU-Age-of-Power-Crafting-Consumables) · [English](EN-Age-of-Power-Crafting-Consumables) · [Deutsch](DE-Age-of-Power-Crafting-Consumables) · [Français](FR-Age-of-Power-Crafting-Consumables) · [Italiano](IT-Age-of-Power-Crafting-Consumables) · [Español](ES-Age-of-Power-Crafting-Consumables) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables) · [日本語](JA-Age-of-Power-Crafting-Consumables) · [한국어](KO-Age-of-Power-Crafting-Consumables)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — 재봉, 연금술, 요리
 
-[Tailoring — 직물 물품](#tailoring--직물-물품) · [Alchemy — potions와 stones](#alchemy--potions와-stones) · [방어구 마법 주입](#방어구-마법-주입) · [Cooking](#cooking)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[재봉 - 옷감 아이템](#재봉---직물-제품) · [연금 - 물약과 돌](#연금술---물약과-돌) · [마법 갑옷 함침](#마법-갑옷-함침) · [요리](#요리)
 
 
 [제작 결과 갤러리 →](KO-Age-of-Power-Crafting-Consumables-Gallery)
 
-## Tailoring — 직물 물품
+## 재봉 - 직물 제품
 
-축약 행 형식: `item — Tailoring%; cut cloth`.
+압축 문자열 형식: `изделие — Tailoring%; cut cloth`.
 
-### 머리 장식
+### 모자
 
-| 물품 | Tailoring | Cut cloth |
+| 제품 | 재봉 | 천을 잘라 |
 | --- | ---: | ---: |
 | Bandana | 1% | 2 |
 | Skullcap | 1% | 3 |
@@ -24,19 +26,19 @@
 | Jester Hat / Wizard Hat | 7% | 15 |
 | Bandana Agility | Tailoring 99%, Magery 99%, Archery 99% | 2 Green Band + 50 Bloodmoss + 50 Mandrake |
 
-### 의류와 침구
+### 의류 및 침구
 
-| 분류 | 물품 — Tailoring%; cut cloth |
+| 그룹 | 제품 - 재봉%; 천을 잘라 |
 | --- | --- |
-| 몸통 | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
-| 특수 | Quality Hood — `?%; ? cut cloth`; 값을 알 수 없음 |
-| 침구 | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
-| 바지 | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
-| 의류 | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
+| Body | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
+| 특별 | 고급 후드 - `?%; ? cut cloth`; 값이 지정되지 않았습니다 |
+| Bedding | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
+| Pants | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
+| Clothes | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
 
-### 장식
+### 장식물
 
-| 물품 | 형태 | Tailoring | Cut cloth |
+| 제품 | 옵션 | 재봉 | 천을 잘라 |
 | --- | ---: | --- | ---: |
 | Small Banner | 1 | 60% | 20 |
 | Banner | 3 | 65 / 70 / 75% | 30 |
@@ -45,56 +47,56 @@
 | Tapestry | 4 | 91% | 70 |
 | Rug | 8 | 80% | 30 |
 
-추가 독립 Tailoring 배합은 없습니다.
+재봉 색인 페이지에는 독립적인 추가 레시피가 표시되지 않습니다.
 
-## Alchemy — potions와 stones
+## 연금술 - 물약과 돌
 
-표준 제작에는 mortar/pestle, reagent, vessel이 필요합니다.
+일반적인 제작에는 막자/막자, 시약, 용기가 필요합니다.
 
-| 물품 | Alchemy | Reagents | 용도 |
+| 제품 | 연금술 | 시약 | 목적지 |
 | --- | ---: | --- | --- |
 | Greater Heal / Heal / Lesser Heal | 85 / 45 / 30% | 7 / 3 / 1 Ginseng | HP |
 | Total Refresh / Refresh | 50 / 25% | 5 / 1 Black Pearl | Stamina |
-| Deadly / Greater / Poison / Lesser Poison | 95 / 70 / 35 / 25% | 8 / 4 / 2 / 1 Nightshade | 독 |
-| Greater / Cure / Lesser Cure | 85 / 40 / 25% | 6 / 3 / 1 Garlic | 해독 |
-| Greater Agility / Agility | 45 / 30% | 3 / 1 Blood Moss | 민첩 |
-| Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | 힘 |
-| Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | 폭발 |
-| Nightsight | 1% | 1 Spider Silk | 야간 시야 |
-| Shrink | 90% | Batwing + Wyrm heart; 수량을 알 수 없음 | 애완동물 축소 |
-| Lesser Shrink | 85% | Batwing; 수량을 알 수 없음 | 애완동물 축소 |
-| Stone of Justice | 90% | 100 Emeralds | Elven robe 구성품 |
-| Stone of Valor | 90% | 100 Rubies | Nightmare robe 구성품 |
-| Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit 구성품 |
+| Deadly / Greater / Poison / Lesser Poison | 95 / 70 / 35 / 25% | 8 / 4 / 2 / 1 Nightshade | Poison |
+| Greater / Cure / Lesser Cure | 85 / 40 / 25% | 6 / 3 / 1 Garlic | Cure |
+| Greater Agility / Agility | 45 / 30% | 3 / 1 Blood Moss | Dexterity |
+| Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | Strength |
+| Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | Explosion |
+| Nightsight | 1% | 1 Spider Silk | Night sight |
+| 축소 | 90% | 배트윙 + 웜 하트; 수량을 지정하지 않음 | 애완동물 축소 |
+| 덜 축소 | 85% | 배트윙; 수량 지정되지 않음 | 애완동물 축소 |
+| Stone of Justice | 90% | 100 Emeralds | Elven robe component |
+| Stone of Valor | 90% | 100 Rubies | Nightmare robe component |
+| Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit component |
 
-Alchemy book은 Moonglow의 `4685, 1408` 좌표에 있습니다.
+연금술 책은 `4685, 1408` 좌표의 Moonglow에 있습니다.
 
-## 방어구 마법 주입
+## 마법 갑옷 함침
 
-모든 형태에 `Heating Stand + Empty Vessel`이 필요합니다.
+모든 옵션에는 `Heating Stand + Empty Vessel`가 필요합니다.
 
-| 유형 / 단계 | Alchemy | Ingots | 보너스 |
+| 유형/레벨 | 연금술 | 잉곳 | 보너스 |
 | --- | ---: | --- | ---: |
-| Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | 냉기 +2 |
-| Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | 냉기 +3 |
-| Cold Huge | 98% | 36 Dull Coper + 8 Agapite + 12 Bronze + 3 Gold + 4 Mithril | 냉기 +4 |
-| Poison Lesser | 95% | 18 Old Copper + 6 Copper + 1 Gold + 2 Valorite + 4 Rose | 독 +2 |
-| Poison Medium | 96% | 27 Old Copper + 8 Copper + 2 Gold + 3 Valorite + 6 Rose | 독 +3 |
-| Poison Huge | 98% | 36 Old Copper + 12 Copper + 3 Gold + 3 Valorite + 8 Rose | 독 +4 |
-| Fire Lesser | 95% | 18 Rusty + 6 Merkit + 2 Gold + 2 Verite | 화염 +2 |
-| Fire Medium | 96% | 27 Rusty + 8 Merkit + 4 Gold + 3 Verite | 화염 +3 |
-| Fire Huge | 98% | 36 Rusty + 12 Merkit + 6 Gold + 4 Verite | 화염 +4 |
-| Energy Lesser | 95% | 18 Shadow + 6 Silver + 4 Blood Rock + 2 Black Rock + 1 Gold | 에너지 +2 |
-| Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | 에너지 +3 |
-| Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | 에너지 +4 |
+| Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | cold +2 |
+| Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | cold +3 |
+| Cold Huge | 98% | 36 Dull Coper + 8 Agapite + 12 Bronze + 3 Gold + 4 Mithril | cold +4 |
+| Poison Lesser | 95% | 18 Old Copper + 6 Copper + 1 Gold + 2 Valorite + 4 Rose | poison +2 |
+| Poison Medium | 96% | 27 Old Copper + 8 Copper + 2 Gold + 3 Valorite + 6 Rose | poison +3 |
+| Poison Huge | 98% | 36 Old Copper + 12 Copper + 3 Gold + 3 Valorite + 8 Rose | poison +4 |
+| Fire Lesser | 95% | 18 Rusty + 6 Merkit + 2 Gold + 2 Verite | fire +2 |
+| Fire Medium | 96% | 27 Rusty + 8 Merkit + 4 Gold + 3 Verite | fire +3 |
+| Fire Huge | 98% | 36 Rusty + 12 Merkit + 6 Gold + 4 Verite | fire +4 |
+| Energy Lesser | 95% | 18 Shadow + 6 Silver + 4 Blood Rock + 2 Black Rock + 1 Gold | energy +2 |
+| Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | energy +3 |
+| Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | energy +4 |
 
-## Cooking
+## 요리
 
-수량과 필요 기술은 알 수 없습니다.
+지정된 데이터에는 수량과 필요한 기술이 표시되지 않습니다.
 
-### 사전 준비
+### 공백
 
-| 첫 번째 구성품 | 동작 / 두 번째 구성품 | 결과 |
+| 첫 번째 구성 요소 | 액션/두 번째 구성요소 | 결과 |
 | --- | --- | --- |
 | Wheat | Mill | Sack of flour |
 | Water | Flour | Dough |
@@ -102,9 +104,9 @@ Alchemy book은 Moonglow의 `4685, 1408` 좌표에 있습니다.
 | Flour | Sweet dough | Cake mix |
 | Sweet dough | Honey | Cookie mix |
 
-### 조리 전 요리
+### 생 요리
 
-| 바탕 | 두 번째 구성품 | 결과 |
+| 베이스 | 두 번째 구성 요소 | 결과 |
 | --- | --- | --- |
 | Dough | Egg | Uncooked quiche |
 | Dough | Raw meat | Unbaked meat pie |
@@ -115,15 +117,16 @@ Alchemy book은 Moonglow의 `4685, 1408` 좌표에 있습니다.
 | Dough | Apple | Unbaked apple pie |
 | Dough | Pumpkin | Unbaked pumpkin pie |
 
-가열하면 Dough, Cookie mix, Cake mix, Sweet dough와 나열된 조리 전 요리가 각각 알맞은 완성 요리로 바뀝니다. Raw Bird, Chicken leg, Fish steak, Eggs, Raw lamb, Raw ribs도 가열해 조리합니다.
+열은 반죽, 쿠키 믹스, 케이크 믹스, 달콤한 반죽 및 나열된 조리되지 않은 요리를 해당 구운 항목으로 바꿉니다. Heat에서는 생새우, 닭다리, 생선 스테이크, 달걀, 생양고기, 생갈비도 준비합니다.
 
-dough로 만드는 French/loaf bread, quiche, apple·peach·Fruit Basket·ribs·pumpkin을 쓰는 pie, sausages·cheese·ribs를 쓰는 pizza, Sweet로 만드는 cake/muffins, Bowl corn, Bowl peaches, Bowl lettuce, apple·coconut·banana·wine·lemon·grape를 채운 Bird, 음료도 만들 수 있습니다.
+또한 반죽으로 만든 프렌치/덩어리 빵도 나열되어 있습니다. 키슈; 사과, 복숭아, 과일 바구니, 갈비뼈, 호박을 곁들인 파이; 소시지, 치즈, 갈비뼈가 들어간 피자; Sweet의 케이크/머핀; 그릇옥수수; 그릇 복숭아; 그릇상추; 사과, 코코넛, 바나나, 와인, 레몬 또는 포도로 채워진 새; 음료수.
 
-### Cooking 미상 항목
+### 불확실성 요리
 
-- Cookie mix에는 `Sweet dough + Honey → Cookie mix`와 `Sweet dough + Bowl flour`가 함께 나오지만 어느 쪽을 적용하는지는 적혀 있지 않습니다.
-- Ale/Pitcher ale은 `…`로 숨겨져 있고 Absent는 비밀로 표시됩니다.
+- 구조 테이블은 `Sweet dough + Honey → Cookie mix`이고 텍스트는 `Sweet dough + Bowl flour`입니다. 공식이 서로 모순됩니다.
+- Ale/Pitcher 에일은 `…`로 숨겨지고, Absent는 secret으로 명명됩니다.
+- 지정된 수량/기술이 없으면 Wiki는 값을 대체하지 않습니다.
 
-함께 보기: [제작](KO-Age-of-Power-Crafting), [leather와 방어구](KO-Age-of-Power-Crafting-Armor), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+참고: [제작](KO-Age-of-Power-Crafting), [가죽 및 방어구](KO-Age-of-Power-Crafting-Armor), [땜질](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

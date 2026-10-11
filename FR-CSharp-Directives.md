@@ -1,0 +1,27 @@
+[Українська](CSharp-Directives) · [Русский](RU-CSharp-Directives) · [English](EN-CSharp-Directives) · [Deutsch](DE-CSharp-Directives) · [Français](FR-CSharp-Directives) · [Italiano](IT-CSharp-Directives) · [Español](ES-CSharp-Directives) · [繁體中文](ZH-TW-CSharp-Directives) · [日本語](JA-CSharp-Directives) · [한국어](KO-CSharp-Directives)
+
+# Directives, version linguistique et options de compilation
+
+[Manuel C#](FR-CSharp-Language-Manual) · [Exemples UO](FR-Runtime-API-Alphabetical-Index)
+
+Les directives commencent par `#` en début de ligne : `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. Ils contrôlent la compilation ou le diagnostic. `#region` organise l'éditeur, mais ne crée pas de portée.
+
+```csharp
+#nullable enable
+string? name = null;
+UO.Print(name ?? "unknown");
+```
+
+```csharp
+#if DEBUG
+UO.Print("Debug configuration");
+#else
+UO.Print("Regular configuration");
+#endif
+```
+
+Un projet typique définit `TargetFramework`, `LangVersion`, `Nullable`, `AllowUnsafeBlocks` et d'autres propriétés dans `.csproj`. La syntaxe est déterminée par le compilateur, et le API disponible est également déterminé par la plate-forme cible et les dépendances.
+
+Parmi les fonctionnalités modernes de C#, les chaînes brutes, les expressions de collection, les constructeurs principaux, les modèles de liste, `required`, les capacités de référence avancées, les extensions et les propriétés avec `field` sont importantes. Pour connaître les termes exacts d'une version particulière, utilisez l'histoire officielle de la langue ; les capacités de prévisualisation sont activées par un paramètre de projet distinct.
+
+Documentation officielle : [Directives, version linguistique et options de compilation - Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/preprocessor-directives).

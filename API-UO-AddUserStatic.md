@@ -1,37 +1,101 @@
+[Українська](API-UO-AddUserStatic) · [Русский](RU-API-UO-AddUserStatic) · [English](EN-API-UO-AddUserStatic) · [Deutsch](DE-API-UO-AddUserStatic) · [Français](FR-API-UO-AddUserStatic) · [Italiano](IT-API-UO-AddUserStatic) · [Español](ES-API-UO-AddUserStatic) · [繁體中文](ZH-TW-API-UO-AddUserStatic) · [日本語](JA-API-UO-AddUserStatic) · [한국어](KO-API-UO-AddUserStatic)
+
 # UO.AddUserStatic
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.AddUserStatic(object? arg0, object? arg1);
 int UO.AddUserStatic(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
 ```
 
-Добавляет запись пользовательского статика в локальное состояние скриптов. Числовой graphic используется для локальной проверки препятствий pathfinder’ом; объект на сервере не создаётся. Двухаргументный вызов с ненумеруемым текстом сохраняет legacy-значения и не добавляет статик в pathfinder.
+Додає запис користувача статика в локальний стан скриптів. Числовий graphic використовується для локальної перевірки перешкод pathfinder'ом; об'єкт на сервері не створюється. Двоххаргументний виклик з ненумерованим текстом зберігає legacy-значення і не додає статик у pathfinder.
 
-## Параметры
+## Параметри
 
-- `StaticItem` — числовой graphic либо legacy-текстовое значение.
-- `WorldNum` — индекс карты для записи или локального статика.
-- `graphic` — ID статика от `0` до `65535`.
-- `z` — высота. При добавлении в pathfinder значение ограничивается диапазоном signed byte.
-- `hue` — hue; при добавлении ограничивается диапазоном от `0` до `65535`.
-- `map` — индекс карты; для обработки менеджером диапазон ограничен `0`–`255`.
-- `x` — Мировая X пользовательского статика; Integer. Менеджер принимает координаты внутри текущей загруженной карты.
-- `y` — Мировая Y пользовательского статика; Integer. Менеджер принимает координаты внутри текущей загруженной карты.
+- `StaticItem` - числовий graphic або legacy-текстове значення.
+- `WorldNum` - індекс картки для запису або локального статика.
+- `graphic` — ID статичний від `0` до `65535`.
+- `z` - висота. При додаванні pathfinder значення обмежується діапазоном signed byte.
+- `hue` - hue; при додаванні обмежується діапазоном від `0` до `65535`.
+- `map` - індекс картки; для обробки менеджером діапазон обмежений `0`–`255`.
+- `x` - Світова X користувача статика; int. Менеджер приймає координати всередині поточної завантаженої картки.
+- `y` - Світова Y користувача статика; int. Менеджер приймає координати всередині поточної завантаженої картки.
 
-## Возвращает
+## Повернене значення
 
-Положительный ID созданной записи. Для шестипараметрической формы отрицательные `graphic`, `x`, `y` или `map`, а также `graphic` выше `65535` приводят к `-1`. ID можно передать в `UO.UserStaticExists`, `UO.RemoveUserStatic` или использовать для проверки/удаления legacy-записи. Сам по себе возвращённый ID не подтверждает, что статик будет виден или применён на сервере.
+Позитивний ID створеного запису. Для шестипараметричної форми негативні "`graphic`", "`x`", "`y`" або "`map`", а також "`graphic`" вище "`65535`" приводять до "`-1`". ID можна передати в `UO.UserStaticExists`, `UO.RemoveUserStatic` або використовувати для перевірки/видалення legacy-запису. Сам по собі повернутий ID не підтверджує, що статик буде видно або застосовано на сервері.
 
-## Поведение
+## Поведінка
 
-- - `UO.AddUserStatic('tree', 0)` — поскольку `tree` не является числом, сохраняет пару исходных значений как legacy-запись в состоянии runtime; pathfinder её не использует.
-- Двухпараметрический вызов с числовым graphic добавляет статик этого graphic на текущие координаты персонажа, с `z` персонажа и hue `0`.
-- Шестипараметрический вызов добавляет статик с заданными graphic, координатами, высотой, hue и картой. Pathfinding учитывает его только на активной карте и в соответствии с флагами graphic в клиентских tiledata.
+- - `UO.AddUserStatic('tree', 0)` - оскільки `tree` не є числом, зберігає пару вихідних значень як legacy-запис у стані runtime; pathfinder її не використовує.
+- Двопараметричний виклик з числовим graphic додає статик цього graphic на поточні координати персонажа, з `z` персонажа та hue `0`.
+- Шестипараметричний виклик додає статик із заданими graphic, координатами, висотою, hue та картою. Pathfinding враховує його тільки на активній карті і відповідно до прапорів graphic в клієнтських tiledata.
 
-Эти записи локальны для клиента скриптов: они не создают игровой объект, не отправляют сетевой запрос и не изменяют данные shard’а.
+Ці записи локальні для клієнта скриптів: вони не створюють ігровий об'єкт, не надсилають запит на мережу і не змінюють дані shard'а.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Зберегти пару як legacy-дані; текстовий StaticItem не створює перешкоди pathfinder'у. - Прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Зберегти пару як legacy-дані; текстовий StaticItem не створює перешкоди pathfinder'у.
+
+```csharp
+var legacyId = UO.AddUserStatic("tree", 0);
+UO.Print(Convert.ToString(legacyId));
+```
+
+### 2. Числовий graphic додається до позиції персонажа на поточній карті. - Функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Числовий graphic додається до позиції персонажа на поточній карті.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var staticId = UO.AddUserStatic(0x0CCA, UO.GetWorldNum());
+    UO.Print(Convert.ToString(staticId));
+    return null;
+}
+```
+
+### 3. Явно додати локальний static graphic у вказану позицію та на вказану карту. - Клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Явно додати локальний static graphic у вказану позицію та на вказану карту.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var staticId = UO.AddUserStatic(0x0CCA, UO.GetX(), UO.GetY(), UO.GetZ(), 0, UO.GetWorldNum());
+        UO.Print(Convert.ToString(staticId));
+        return null;
+    }
+}
+```

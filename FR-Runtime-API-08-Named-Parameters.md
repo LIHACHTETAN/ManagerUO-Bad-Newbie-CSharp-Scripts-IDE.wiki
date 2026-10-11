@@ -1,0 +1,203 @@
+[Українська](Runtime-API-08-Named-Parameters) · [Русский](RU-Runtime-API-08-Named-Parameters) · [English](EN-Runtime-API-08-Named-Parameters) · [Deutsch](DE-Runtime-API-08-Named-Parameters) · [Français](FR-Runtime-API-08-Named-Parameters) · [Italiano](IT-Runtime-API-08-Named-Parameters) · [Español](ES-Runtime-API-08-Named-Parameters) · [繁體中文](ZH-TW-Runtime-API-08-Named-Parameters) · [日本語](JA-Runtime-API-08-Named-Parameters) · [한국어](KO-Runtime-API-08-Named-Parameters)
+
+# Runtime API — Paramètres nommés
+
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
+
+Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
+
+<a id="api-uo-backpack"></a>
+### [UO.Backpack](FR-API-UO-Backpack)
+
+[Conteneurs](FR-UO-Topic-containers)
+
+Renvoie ID du sac à dos du personnage actuel.
+
+<a id="api-uo-connected"></a>
+### [UO.Connected](FR-API-UO-Connected)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
+
+<a id="api-uo-dir"></a>
+### [UO.Dir](FR-API-UO-Dir)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-direction"></a>
+### [UO.Direction](FR-API-UO-Direction)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-finditem"></a>
+### [UO.FindItem](FR-API-UO-FindItem)
+
+[Rechercher](FR-UO-Topic-search)
+
+Renvoie ID du dernier objet trouvé via FindType , FindTypeEx ou FindTypesArrayEx .
+
+<a id="api-uo-followers"></a>
+### [UO.Followers](FR-API-UO-Followers)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-followersmax"></a>
+### [UO.FollowersMax](FR-API-UO-FollowersMax)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getfollowers"></a>
+### [UO.GetFollowers](FR-API-UO-GetFollowers)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getfollowersmax"></a>
+### [UO.GetFollowersMax](FR-API-UO-GetFollowersMax)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getgold"></a>
+### [UO.GetGold](FR-API-UO-GetGold)
+
+[Personnage](FR-UO-Topic-character)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getpetscurrent"></a>
+### [UO.GetPetsCurrent](FR-API-UO-GetPetsCurrent)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getpetsmax"></a>
+### [UO.GetPetsMax](FR-API-UO-GetPetsMax)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-getworldnum"></a>
+### [UO.GetWorldNum](FR-API-UO-GetWorldNum)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-gold"></a>
+### [UO.Gold](FR-API-UO-Gold)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie la quantité d'or actuelle du personnage (telle qu'affichée dans la fenêtre d'état).
+
+<a id="api-uo-ismoving"></a>
+### [UO.IsMoving](FR-API-UO-IsMoving)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Lit l'état de mouvement actuel du personnage : 1 - en mouvement, 0 - ne bouge pas. La lecture elle-même ne déclenche pas de mouvement.
+
+<a id="api-uo-isonline"></a>
+### [UO.IsOnline](FR-API-UO-IsOnline)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-laststatus"></a>
+### [UO.LastStatus](FR-API-UO-LastStatus)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie le numéro de série (ID) du dernier mobile ou objet pour lequel le statut a été obtenu.
+
+<a id="api-uo-lasttarget"></a>
+### [UO.LastTarget](FR-API-UO-LastTarget)
+
+[Targeting](FR-UO-Topic-targeting)
+
+Renvoie le numéro de série (ID) du dernier objet ou mobile ciblé.
+
+<a id="api-uo-moving"></a>
+### [UO.Moving](FR-API-UO-Moving)
+
+[Mouvement](FR-UO-Topic-movement)
+
+Lit l'état de mouvement actuel du personnage : 1 - en mouvement, 0 - ne bouge pas. La lecture elle-même ne déclenche pas de mouvement.
+
+<a id="api-uo-name"></a>
+### [UO.Name](FR-API-UO-Name)
+
+[Objets](FR-UO-Topic-items)
+
+Pour définir les noms des listes d'achat et de vente des équipes Buy, Sell, les listes de vêtements des équipes Dress, Arm, les types et objets individuels, les équipes AddObject, AddType, les noms proposés par l'utilisateur sont utilisés.
+
+<a id="api-uo-online"></a>
+### [UO.Online](FR-API-UO-Online)
+
+[Client et connexion](FR-UO-Topic-client-connection)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-petscurrent"></a>
+### [UO.PetsCurrent](FR-API-UO-PetsCurrent)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Renvoie le nombre actuel d'animaux de compagnie/adeptes du personnage.
+
+<a id="api-uo-petsmax"></a>
+### [UO.PetsMax](FR-API-UO-PetsMax)
+
+[Personnages et créatures](FR-UO-Topic-mobiles)
+
+Renvoie le nombre maximum d'animaux/adeptes qu'un personnage peut avoir.
+
+<a id="api-uo-self"></a>
+### [UO.Self](FR-API-UO-Self)
+
+[Personnage](FR-UO-Topic-character)
+
+Renvoie serial (ID) du personnage actuel (joueur).
+
+<a id="api-uo-worldnum"></a>
+### [UO.WorldNum](FR-API-UO-WorldNum)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Renvoie le numéro du monde actuel (facette) dans lequel se trouve le personnage.
+
+<a id="api-uo-x"></a>
+### [UO.X](FR-API-UO-X)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-y"></a>
+### [UO.Y](FR-API-UO-Y)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
+
+<a id="api-uo-z"></a>
+### [UO.Z](FR-API-UO-Z)
+
+[Monde et géométrie](FR-UO-Topic-world-geometry)
+
+Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.

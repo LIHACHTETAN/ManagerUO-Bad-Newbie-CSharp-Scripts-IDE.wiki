@@ -1,0 +1,28 @@
+[Українська](Runtime-API-05-Stored-Objects) · [Русский](RU-Runtime-API-05-Stored-Objects) · [English](EN-Runtime-API-05-Stored-Objects) · [Deutsch](DE-Runtime-API-05-Stored-Objects) · [Français](FR-Runtime-API-05-Stored-Objects) · [Italiano](IT-Runtime-API-05-Stored-Objects) · [Español](ES-Runtime-API-05-Stored-Objects) · [繁體中文](ZH-TW-Runtime-API-05-Stored-Objects) · [日本語](JA-Runtime-API-05-Stored-Objects) · [한국어](KO-Runtime-API-05-Stored-Objects)
+
+# Laufzeit API – Gespeicherte Objekte
+
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
+
+Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
+
+<a id="api-uo-addobject"></a>
+### [UO.AddObject](DE-API-UO-AddObject)
+
+[Gegenstände](DE-UO-Topic-items)
+
+Die Liste der Objekte befindet sich auf der Registerkarte „Objekte“.
+
+<a id="api-uo-easyobject"></a>
+### [UO.EasyObject](DE-API-UO-EasyObject)
+
+[Gegenstände](DE-UO-Topic-items)
+
+Gibt die Seriennummer des Objekts im EasyUO-Format aus.
+
+<a id="api-uo-userobject"></a>
+### [UO.UserObject](DE-API-UO-UserObject)
+
+[Gegenstände](DE-UO-Topic-items)
+
+Löst serial oder den gespeicherten Namen auf und wendet dann das Objekt über UseObject an (Doppelklick). UseWorldObject ist ein Alias ​​von UserObject. Dies ist nicht die Schaffung eines neuen Weltobjekts.

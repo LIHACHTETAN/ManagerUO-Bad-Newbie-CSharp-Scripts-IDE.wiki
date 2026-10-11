@@ -1,0 +1,71 @@
+[Українська](CSharp-Keyword-by) · [Русский](RU-CSharp-Keyword-by) · [English](EN-CSharp-Keyword-by) · [Deutsch](DE-CSharp-Keyword-by) · [Français](FR-CSharp-Keyword-by) · [Italiano](IT-CSharp-Keyword-by) · [Español](ES-CSharp-Keyword-by) · [繁體中文](ZH-TW-CSharp-Keyword-by) · [日本語](JA-CSharp-Keyword-by) · [한국어](KO-CSharp-Keyword-by)
+
+# C#: `by`
+
+[핸드북 C#](KO-CSharp-Complete-Reference) · [실용 가이드](KO-CSharp-Language-Manual)
+
+... 로 그룹의 키에서 요소 값을 분리합니다.
+
+## 통사론
+
+```csharp
+group value by key
+```
+
+쿼리는 일반적으로 순회 중에 지연된 방식으로 실행됩니다. ToArray/ToList는 새 컬렉션에 결과를 캡처합니다.
+
+## 예시 1: 기본 형태
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        int[] values = [1, 2, 3, 4, 5];
+        var query = from value in values
+                    let parity = value % 2
+                    group value by parity into grouped
+                    where grouped.Any()
+                    orderby grouped.Key ascending
+                    select new { Key = grouped.Key, Total = grouped.Sum() };
+        foreach (var item in query) Console.WriteLine($"{item.Key}:{item.Total}");
+    }
+}
+```
+
+## 예 2: 또 다른 실제 형식
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        string[] names = ["ore", "oak", "wood"];
+        var query = from name in names
+                    group name by name[0] into grouped
+                    orderby grouped.Key descending
+                    select new { Letter = grouped.Key, Names = string.Join(",", grouped) };
+        foreach (var item in query) Console.WriteLine($"{item.Letter}:{item.Names}");
+    }
+}
+```
+
+공식 출처: [Microsoft 학습](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/by).

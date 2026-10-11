@@ -1,25 +1,89 @@
+[Українська](API-UO-Forget) · [Русский](RU-API-UO-Forget) · [English](EN-API-UO-Forget) · [Deutsch](DE-API-UO-Forget) · [Français](FR-API-UO-Forget) · [Italiano](IT-API-UO-Forget) · [Español](ES-API-UO-Forget) · [繁體中文](ZH-TW-API-UO-Forget) · [日本語](JA-API-UO-Forget) · [한국어](KO-API-UO-Forget)
+
 # UO.Forget
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.Forget(object? arg0);
 ```
 
-Без сообщения удаляет сохранённое имя из runtime Objects.
+Без повідомлення видаляє збережене ім'я Runtime Objects.
 
-## Параметры
+## Параметри
 
-- `name` — Имя записи, преобразуемое в String.
+- `name` — Ім'я запису, що перетворюється на string.
 
-## Возвращает
+## Повернене значення
 
-void — возвращаемого значения нет.
+void - значення, що повертається немає.
 
-## Поведение
+## Поведінка
 
-- Ветка вызывает state.Objects.Remove. В отличие от DeleteObject, эта форма не печатает подтверждение и не сообщает об отсутствующем имени. Объект игрового мира не удаляется.
+- Гілка викликає state.Objects.Remove. На відміну від DeleteObject, ця форма не друкує підтвердження та не повідомляє про відсутнє ім'я. Об'єкт ігрового світу не видаляється.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Видалити тимчасове ім'я – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Видаляється лише зв'язок імені з serial.
+
+```csharp
+UO.EasyObject("temporary",UO.Self());
+UO.Forget("temporary");
+```
+
+### 2. Відсутнє ім'я – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Відсутнє ім'я не допускається.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Forget("missing-example-name");
+    return null;
+}
+```
+
+### 3. Ім'я зі змінної – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Видалення відноситься до точного рядка name.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = "temporary";
+        UO.EasyObject(name, UO.Self());
+        UO.Forget(name);
+        return null;
+    }
+}
+```

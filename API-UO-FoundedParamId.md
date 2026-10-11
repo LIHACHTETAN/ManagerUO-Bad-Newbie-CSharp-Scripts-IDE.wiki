@@ -1,27 +1,119 @@
+[Українська](API-UO-FoundedParamId) · [Русский](RU-API-UO-FoundedParamId) · [English](EN-API-UO-FoundedParamId) · [Deutsch](DE-API-UO-FoundedParamId) · [Français](FR-API-UO-FoundedParamId) · [Italiano](IT-API-UO-FoundedParamId) · [Español](ES-API-UO-FoundedParamId) · [繁體中文](ZH-TW-API-UO-FoundedParamId) · [日本語](JA-API-UO-FoundedParamId) · [한국어](KO-API-UO-FoundedParamId)
+
 # UO.FoundedParamId
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.FoundedParamId();
 ```
 
-Возвращает номер совпавшей альтернативы поискового шаблона.
+Повертає номер альтернативи пошукового шаблону.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-Integer — индекс от 0 в списке непустых альтернатив через |: success|failed даёт 0 для success и 1 для failed. При нескольких подходящих альтернативах берётся первая в шаблоне. Без совпадения или после прямого Journal также 0. Это не serial автора, не номер строки и не type сообщения.
+int — індекс від 0 у списку непустих альтернатив через |: success|failed дає 0 для success та 1 для failed. За кількох відповідних альтернатив береться перша в шаблоні. Без збігу або після прямого Journal також 0. Це не serial автора, не номер рядка і не type повідомлення.
 
-## Поведение
+## Поведінка
 
-- Поиск и Journal/GetJournal/LastJournalMessage сохраняют текст и поля одной записи в текущем скрипте. Новые сообщения не подменяют эти поля. Если запись вытеснена из ограниченного журнала, сохранённые поля остаются, но LineIndex/GetFoundedTextIndex возвращают -1. Следующий поиск или чтение выбирает другую запись; неудачный поиск, неверный индекс и очистка через этот скрипт сбрасывают выбор.
-- Сначала проверяйте результат поиска > 0. Значение 0 само по себе не подтверждает успех. Пробелы по краям и пустые альтернативы удаляются до нумерации.
-- https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  . В этой адаптации ID означает альтернативу, поля автора и типа доступны отдельно через LineID/LineMsgType.
+- Пошук та Journal/GetJournal/LastJournalMessage зберігають текст і поля одного запису в поточному скрипті. Нові повідомлення не підміняють ці поля. Якщо запис витіснено з обмеженого журналу, збережені поля залишаються, але LineIndex/GetFoundedTextIndex повертають -1. Наступний пошук чи читання вибирає інший запис; невдалий пошук, неправильний індекс та очищення через цей скрипт скидають вибір.
+- Спочатку перевіряйте результат пошуку > 0. Значення 0 саме собою не підтверджує успіх. Прогалини по краях та порожні альтернативи видаляються до нумерації.
+- https://forum.yoko.com.ua/viewtopic.php?p=27633 ;  . У цій адаптації ID означає альтернативу, поля автора та типу доступні окремо через LineID/LineMsgType.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Два результати – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- success - альтернатива 0, failed - альтернатива 1. Успіх пошуку перевіряється окремо.
+- Це аналіз тексту, а чи не підтвердження ігрової операції сервером.
+
+```csharp
+if (Truth(UO.InJournal("success|failed") > 0))
+{
+    var outcome = UO.FoundedParamId();
+    if (Truth(outcome == 0))
+    {
+        UO.Print("Success text");
+    }
+    else
+    {
+        UO.Print("Failure text");
+    }
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 2. Три результати без регістру - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- -1 відключає регістр. Результати «0», «1», «2» відповідають порядку альтернатив.
+- Якщо рядок містить кілька варіантів, повертається перший відповідний шаблон.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.InJournal("mining|ore|empty", -1) > 0))
+    {
+        var kind = UO.FoundedParamId();
+        UO.Print("Alternative: " + Convert.ToString(kind));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+### 3. Зберегти вихід перед читанням іншого рядка – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Journal(0) змінює вибір і скидає ID альтернативи, тому outcome зберігається заздалегідь.
+- Новий виклик getter після Journal не описує попередній шаблон.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.InJournal("success|failed") > 0))
+        {
+            var outcome = UO.FoundedParamId();
+            var latest = UO.Journal(0);
+            UO.Print("Saved outcome: " + Convert.ToString(outcome));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```

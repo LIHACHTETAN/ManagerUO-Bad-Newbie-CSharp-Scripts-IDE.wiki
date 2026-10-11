@@ -1,23 +1,25 @@
-# Age of Power — крафт доспехов
+[Українська](Age-of-Power-Crafting-Armor) · [Русский](RU-Age-of-Power-Crafting-Armor) · [English](EN-Age-of-Power-Crafting-Armor) · [Deutsch](DE-Age-of-Power-Crafting-Armor) · [Français](FR-Age-of-Power-Crafting-Armor) · [Italiano](IT-Age-of-Power-Crafting-Armor) · [Español](ES-Age-of-Power-Crafting-Armor) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Armor) · [日本語](JA-Age-of-Power-Crafting-Armor) · [한국어](KO-Age-of-Power-Crafting-Armor)
+
+# Age of Power - крафт обладунків
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Доспехи из простого металла](#доспехи-из-простого-металла) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Простая кожа](#простая-кожа) · [Цветная кожа](#цветная-кожа) · [Особые комплекты](#особые-комплекты)
+[Обладунки з простого металу](#обладунки-з-простого-металу) · [Ring Mail](#кільцева-пошта) · [Chain Mail](#кольчуга) · [Plate Mail](#тарілка-пошта) · [Проста шкіра](#проста-шкіра) · [Кольорова шкіра](#кольорова-шкіра) · [Спеціальні комплекти](#спеціальні-комплекти)
 
 
-> Название материала в строке означает, что каждая часть требует указанное число ingots именно этого материала.
+> Назва матеріалу в рядку означає, що кожна частина вимагає вказаної кількості вводах саме цього матеріалу.
 
-[галерея результатов крафта →](Age-of-Power-Crafting-Armor-Gallery)
+[галерея результатів крафту →](Age-of-Power-Crafting-Armor-Gallery)
 
-## Доспехи из простого металла
+## Обладунки з простого металу
 
-| Группа | Предмет | Blacksmithy | Iron ingots | STR | Физ. защита | DEX penalty |
+| Група | Предмет | Blacksmithy | Iron ingots | STR | Фіз. захист | DEX penalty |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Ring | Ringmail Tunic | 31% | 18 | 25 | 7 | −2 |
 | Ring | Ringmail Leggings | 27% | 16 | 25 | 4 | −1 |
 | Ring | Ringmail Gloves | 17% | 10 | 25 | 2 | −1 |
 | Ring | Ringmail Sleeves | 24% | 14 | 25 | 4 | −1 |
-| Chain | Chain Coif | 27% | 10 | 30 | 4 | не указан (`—`) |
+| Chain | Chain Coif | 27% | 10 | 30 | 4 | не вказано (`—`) |
 | Chain | Chain Tunic | 43% | 20 | 30 | 10 | −5 |
 | Chain | Chain Leggings | 40% | 18 | 30 | 6 | −3 |
 | Plate | Platemail Gorget | 48% | 10 | 120 | 2 | −1 |
@@ -26,20 +28,20 @@
 | Plate | Platemail Sleeves | 43% | 18 | 120 | 5 | −2 |
 | Plate | Platemail Legs | 46% | 20 | 120 | 7 | −6 |
 | Plate | Platemail Breast | 49% | 25 | 70 | 14 | −8 |
-| Plate | Platemail Heater | 40% | 18 | 120 | 11 | не указан (`—`) |
+| Plate | Platemail Heater | 40% | 18 | 120 | 11 | не вказано (`—`) |
 | Other | Female Plate | 43% | 20 | 120 | 14 | −8 |
 | Other | Close helmet | 48% | 15 | 120 | 5 | −1 |
 | Other | Helmet | 48% | 15 | 120 | 5 | −1 |
 | Other | Nose Helm | 48% | 15 | 120 | 5 | −1 |
 | Other | Bascinet | 19% | 15 | 120 | 5 | −1 |
 
-итоги: Ring set — `58 iron`, `−5 DEX`, `+17 physical`; Chain — `48 iron`, `−8 DEX`, `+20 physical`; Plate — `118 iron`, `−20 DEX`, `+47 physical`. Необычное требование `STR 70` у Platemail Breast сохранено как указано.
+підсумки: Ring set - "`58 iron`", "`−5 DEX`", "`+17 physical`"; Chain - "`48 iron`", "`−8 DEX`", "`+20 physical`"; Plate - "`118 iron`", "`−20 DEX`", "`+47 physical`". Незвичайна вимога `STR 70` у Platemail Breast збережена як зазначено.
 
-## Ring Mail
+## Кільцева пошта
 
-Каждый материал использует одну схему: `Gloves — 10`, `Sleeves — 14`, `Leggings — 16`, `Tunic — 18` ingots; полный комплект — `58` ingots.
+Кожен матеріал використовує одну схему: `Gloves — 10`, `Sleeves — 14`, `Leggings — 16`, `Tunic — 18` ingots; повний комплект - `58` ingots.
 
-| Материал | Blacksmithy | STR | Физическая защита комплекта | Стихийная защита комплекта |
+| Матеріал | Blacksmithy | STR | Фізичний захист комплекту | Стихійний захист комплекту |
 | --- | ---: | ---: | ---: | --- |
 | Rusty | 50% | 40 | 21 | poison 5 |
 | Old Cooper | 55% | 40 | 21 | energy 5 |
@@ -58,11 +60,11 @@
 | Mythril | 99% | 90 | 33 | fire 17 |
 | Black Rock | 99% | 90 | 33 | cold 17 |
 
-## Chain Mail
+## Кольчуга
 
-Схема для каждого материала: `Coif — 10`, `Leggings — 18`, `Tunic — 20` ingots; полный комплект — `48` ingots.
+Схема для кожного матеріалу: `Coif — 10`, `Leggings — 18`, `Tunic — 20` ingots; повний комплект - `48` ingots.
 
-| Материал | Blacksmithy | STR | Физическая защита комплекта | Стихийная защита комплекта |
+| Матеріал | Blacksmithy | STR | Фізичний захист комплекту | Стихійний захист комплекту |
 | --- | ---: | ---: | ---: | --- |
 | Rusty | 52% | 50; Tunic — 90 | 24 | poison 6 |
 | Old Cooper | 57% | 50 | 24 | energy 8 |
@@ -81,15 +83,15 @@
 | Mythril | 99% | 100 | 35 | fire 15 |
 | Black Rock | 99% | 100 | 35 | cold 15 |
 
-## Plate Mail
+## Тарілка пошта
 
-Схема частей: `Helm — 15`, `Gloves — 12`, `Gorget — 10`, `Sleeves — 18`, `Legs — 20`, `Platemail — 25` или `Female Plate — 20`. `Heater Shield` требует `18` ingots для Rusty–Silver и `20` для Golden–Black Rock. Основные части требуют DEX 90.
+Схема частин: "`Helm — 15`", "`Gloves — 12`", "`Gorget — 10`", "`Sleeves — 18`", "`Legs — 20`", "`Platemail — 25`" або "`Female Plate — 20`". `Heater Shield` вимагає `18` ingots для Rusty-Silver і `20` для Golden-Black Rock. Основні частини вимагають DEX 90.
 
-| Материал | Blacksmithy | STR основных частей / shield | Физическая защита комплекта | Стихийная защита комплекта |
+| Матеріал | Blacksmithy | STR основних частин / shield | Фізичний захист комплекту | Стихійний захист комплекту |
 | --- | ---: | --- | ---: | --- |
 | Rusty | 54% | 130 / 140 | 54 | poison 18 |
 | Old Cooper | 59% | 130 / 130 | 54 | energy 18 |
-| Dull Cooper | 64% | в указанных строках 140 / 130 | 56 | fire 18 |
+| Dull Cooper | 64% | у вказаних рядках 140 / 130 | 56 | fire 18 |
 | Shadow | 69% | 130 / 140 | 54 | cold 18 |
 | Merkite | 74% | 130 / 140 | 63 | poison 25 |
 | Cooper | 79% | 140 / 150 | 63 | energy 25 |
@@ -104,28 +106,28 @@
 | Mythril | 99% | 170 / 175 | 83 | fire 39 |
 | Black Rock | 99% | 170 / 175 | 83 | cold 39 |
 
-Для Golden–Black Rock итоговые строки называют `118/133 ingots`, но сумма указанных рецептов даёт `120` с Platemail+Shield или `115` с Female Plate+Shield. Это противоречие указанных значений; выше сохранены построчные количества.
+Для Golden-Black Rock підсумкові рядки називають `118/133 ingots`, але сума вказаних рецептів дає `120` з Platemail+Shield або `115` з Female Plate+Shield. Це протиріччя зазначених значень; вище збережені рядкові кількості.
 
-## Простая кожа
+## Проста шкіра
 
-| Группа | Изделие | Tailoring | Ресурс | Требование / защита |
+| Група | Виріб | Tailoring | Ресурс | Вимога/захист |
 | --- | --- | ---: | --- | --- |
 | Leather | Cap / Gloves / Gorget | 56 / 60 / 58% | 2 / 3 / 4 cut up lealters | STR 10; physical 1 |
 | Leather | Sleeves / Leggings / Tunic | 61 / 63 / 65% | 6 / 10 / 12 | STR 10; physical 2 / 3 / 5 |
 | Studded | Gloves / Gorget / Sleeves | 70 / 68 / 71% | 8 / 6 / 10 | STR 25; physical 2 / 2 / 3 |
 | Studded | Leggings / Tunic | 73 / 75% | 12 / 14 | STR 25; physical 4 / 6 |
-| Female | Skirt / Bustier / Shorts / Leather Armor | 62 / 64 / 62 / 65% | 6 / 6 / 7 / 8 | свойства не указаны |
-| Female studded | Bustier / Female | 74 / 75% | 8 / 10 | свойства не указаны |
-| Footwear | Sandals / Shoes / Boots / Thigh | 30 / 25 / 35 / 45% | 4 / 5 / 8 / 10 | свойства не указаны |
-| Other | Pillow small / medium / large | 35 / 45 / 55% | 6 / 8 / 12 | свойства не указаны |
-| Other | Blank Map | 40% | 1 | свойства не указаны |
-| Bags | Bag / Pouch / Backpack | 25 / 25 / 36% | 4 / 4 / 6 | свойства не указаны |
+| Жіноча | Skirt / Bustier / Shorts / Leather Armor | 62 / 64 / 62 / 65% | 6 / 6 / 7 / 8 | властивості не вказано |
+| Жінка studded | Bustier/Female | 74 / 75% | 8 / 10 | властивості не вказано |
+| Footwear | Sandals / Shoes / Boots / Thigh | 30 / 25 / 35 / 45% | 4 / 5 / 8 / 10 | властивості не вказано |
+| Інші | Pillow small / medium / large | 35 / 45 / 55% | 6 / 8 / 12 | властивості не вказано |
+| Інші | Blank Map | 40% | 1 | властивості не вказано |
+| Bags | Bag/Pouch/Backpack | 25 / 25 / 36% | 4 / 4 / 6 | властивості не вказано |
 
-## Цветная кожа
+## Кольорова шкіра
 
-Общая схема количества: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leggings 10`, `Tunic 12` или `Female 12`; комплект с одним нагрудником — `37` leather соответствующего типа.
+Загальна схема кількості: "`Cap 2`", "`Gloves 3`", "`Gorget 4`", "`Sleeves 6`", "`Leggings 10`", "`Tunic 12`" або "`Female 12`"; комплект з одним нагрудником - `37` leather відповідного типу.
 
-| Материал | Tailoring частей / нагрудника | Требование | Итоговые свойства комплекта |
+| Матеріал | Tailoring частин / нагрудника | Вимога | Підсумкові властивості комплекту |
 | --- | --- | --- | --- |
 | Ophidian | 96% / 97% | INT 140 | physical 25, poison 45, energy 45 |
 | Basilisk | 98% / 99% | INT 140 | physical 37, poison 30, energy 30 |
@@ -133,15 +135,15 @@
 | Draconian | 98% / 99% | INT 140 | physical 43, fire 30, cold 30 |
 | Nightmare | 99% / 99% | INT 170 | physical 57, fire 40, energy 40 |
 
-## Особые комплекты
+## Спеціальні комплекти
 
-| Комплект | Требования и ресурсы |
+| Комплект | Вимоги та ресурси |
 | --- | --- |
-| Dwarven Armor | На каждую часть: scroll из опасных dungeon, `Holy Wire` (Tinkering из 10 Holy ingots) и соответствующая часть Blood Rock, Valorite, Verite, Mythrill и Black Rock armor. Требования STR 175, DEX 90; lifetime 7 дней. |
-| Elven Armor | На каждую часть: scroll, `Green Band` и соответствующие части Valorite, Verite, Mythrill и Black Rock armor. Требования DEX 175, INT 80. Описание добычи Green Band обрывается, поэтому оно не дополнено. |
-| Necromant Armor | Указаны свойства и требование INT 175, но рецепт не указан. |
-| Wyrm leather | patch добавляет `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`; Tailor tools применяются к обычной коже, цветная должна быть в backpack. Skill, количества и свойства не указаны. |
+| Dwarven Armor | На кожну частину: scroll з небезпечних dungeon, `Holy Wire` (Tinkering з 10 Holy ingots) і відповідна частина Blood Rock, Valorite, Verite, Mythrill і Black Rock armor. Вимоги STR 175, DEX 90; lifetime 7 днів. |
+| Elven Armor | На кожну частину: scroll, `Green Band` та відповідні частини Valorite, Verite, Mythrill та Black Rock armor. Вимоги DEX 175, INT 80. Опис видобутку Green Band обривається, тому його не доповнено. |
+| Necromant Armor | Вказані властивості та вимога INT 175, але рецепт не вказано. |
+| Wyrm leather | patch додає `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots`; Tailor tools застосовуються до звичайної шкіри, кольорова мусить бути у backpack. Skill, кількості та властивості не вказані. |
 
-См. также: [крафт](Age-of-Power-Crafting), [Tinkering и bone armor](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+Див. також: [крафт](Age-of-Power-Crafting), [Tinkering і bone armor](Age-of-Power-Crafting-Tinkering), [ресурси](Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

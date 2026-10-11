@@ -1,26 +1,102 @@
+[Українська](API-UO-FindFullQuantity) · [Русский](RU-API-UO-FindFullQuantity) · [English](EN-API-UO-FindFullQuantity) · [Deutsch](DE-API-UO-FindFullQuantity) · [Français](FR-API-UO-FindFullQuantity) · [Italiano](IT-API-UO-FindFullQuantity) · [Español](ES-API-UO-FindFullQuantity) · [繁體中文](ZH-TW-API-UO-FindFullQuantity) · [日本語](JA-API-UO-FindFullQuantity) · [한국어](KO-API-UO-FindFullQuantity)
+
 # UO.FindFullQuantity
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 dynamic UO.FindFullQuantity();
 ```
 
-Читает общее количество единиц в снимке последнего поиска.
+Читає загальну кількість одиниць у знімку останнього пошуку.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-Integer — сумма max(1, Amount) найденных предметов; каждый найденный персонаж добавляет 1. 0 без совпадений. Две стопки по 50 дают 100, а FindCount даст 2. Это снимок на момент поиска, не постоянно обновляемая сумма.
+int - сума max(1, Amount) знайдених предметів; кожен знайдений персонаж додає 1. 0 без збігів. Дві стоси по 50 дають 100, а FindCount дасть ?2?. Це знімок на момент пошуку, не завжди оновлювана сума.
 
-## Поведение
+## Поведінка
 
-- Данные принадлежат последнему обычному поиску этого скрипта. FindType с 1–5 аргументами, FindTypeEx, Count/CountEx/CountGround заменяют результаты. Расширенные фильтрованные команды персонажей не обязаны менять этот снимок.
-- Новый поиск без совпадений обнуляет FindItem, FindCount и FindFullQuantity и очищает GetFoundItems. Чтение результата само по себе новый поиск не запускает.
+- Дані належать до останнього звичайного пошуку цього скрипта. FindType з 1–5 аргументами, FindTypeEx, Count/CountEx/CountGround замінюють результати. Розширені фільтровані команди персонажів не повинні змінювати цей знімок.
+- Новий пошук без збігів обнуляє FindItem, FindCount та FindFullQuantity та очищує GetFoundItems. Читання результату саме собою новий пошук не запускає.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Виміряти результат пошуку золота – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- type=0x0EED - золото; color=-1 - будь-який hue; backpack — лише прямий вміст рюкзака у цій формі FindType.
+- int - сума max(1, Amount) знайдених предметів; кожен знайдений персонаж додає 1. 0 без збігів. Дві стоси по 50 дають 100, а FindCount дасть ?2?. Це знімок на момент пошуку, не завжди оновлювана сума.
+
+```csharp
+var found = UO.FindType(0x0EED, -1, "backpack");
+var value = UO.FindFullQuantity();
+UO.Print(Convert.ToString(value));
+```
+
+### 2. Порівняти предмети та одиниці - функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Усі чотири читання відносяться до одного пошуку, доки між ними не викликано іншого пошуку.
+- Наприклад, дві стопки по 50: Items = 2, First stack = 50, All units = 100; First ID містить унікальний ID однієї стопки.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var found = UO.FindType(0x0EED, -1, "backpack");
+    UO.Print("Items: " + Convert.ToString(UO.FindCount()));
+    UO.Print("First stack: " + Convert.ToString(UO.FindQuantity()));
+    UO.Print("All units: " + Convert.ToString(UO.FindFullQuantity()));
+    UO.Print("First ID: 0x" + Hex(UO.FindItem()));
+    return null;
+}
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+### 3. Зберегти результат до наступного пошуку – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Перший type - золото, другий 0x0F7A - окремий тип реагенту. Нова команда змінює спільний знімок.
+- saved залишається числом із першого пошуку. Друге читання відноситься до реагента навіть за відсутності збігів.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var found = UO.FindType(0x0EED, -1, "backpack");
+        var saved = UO.FindFullQuantity();
+        found = UO.FindType(0x0F7A, -1, "backpack");
+        UO.Print("Saved: " + Convert.ToString(saved));
+        UO.Print("Current: " + Convert.ToString(UO.FindFullQuantity()));
+        return null;
+    }
+}
+```

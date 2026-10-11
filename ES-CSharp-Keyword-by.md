@@ -1,0 +1,71 @@
+[Українська](CSharp-Keyword-by) · [Русский](RU-CSharp-Keyword-by) · [English](EN-CSharp-Keyword-by) · [Deutsch](DE-CSharp-Keyword-by) · [Français](FR-CSharp-Keyword-by) · [Italiano](IT-CSharp-Keyword-by) · [Español](ES-CSharp-Keyword-by) · [繁體中文](ZH-TW-CSharp-Keyword-by) · [日本語](JA-CSharp-Keyword-by) · [한국어](KO-CSharp-Keyword-by)
+
+# C#: `by`
+
+[Manual C#](ES-CSharp-Complete-Reference) · [Guía Práctica](ES-CSharp-Language-Manual)
+
+Separa el valor del elemento de la clave en el grupo... por....
+
+## Sintaxis
+
+```csharp
+group value by key
+```
+
+La consulta generalmente se ejecuta con retraso durante el recorrido. ToArray/ToList captura el resultado en una nueva colección.
+
+## Ejemplo 1: forma básica
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        int[] values = [1, 2, 3, 4, 5];
+        var query = from value in values
+                    let parity = value % 2
+                    group value by parity into grouped
+                    where grouped.Any()
+                    orderby grouped.Key ascending
+                    select new { Key = grouped.Key, Total = grouped.Sum() };
+        foreach (var item in query) Console.WriteLine($"{item.Key}:{item.Total}");
+    }
+}
+```
+
+## Ejemplo 2: otra forma práctica
+
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
+using System.Threading.Tasks;
+using System.IO;
+using System.Runtime.InteropServices;
+using System.Runtime.CompilerServices;
+
+public static class Program
+{
+    public static async Task Main(string[] args)
+    {
+        string[] names = ["ore", "oak", "wood"];
+        var query = from name in names
+                    group name by name[0] into grouped
+                    orderby grouped.Key descending
+                    select new { Letter = grouped.Key, Names = string.Join(",", grouped) };
+        foreach (var item in query) Console.WriteLine($"{item.Letter}:{item.Names}");
+    }
+}
+```
+
+Fuente oficial: [Microsoft Aprender](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/by).

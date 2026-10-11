@@ -1,15 +1,17 @@
-# Age of Power — галерея столярных изделий
+[Українська](Age-of-Power-Crafting-Carpentry-Gallery) · [Русский](RU-Age-of-Power-Crafting-Carpentry-Gallery) · [English](EN-Age-of-Power-Crafting-Carpentry-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry-Gallery) · [Français](FR-Age-of-Power-Crafting-Carpentry-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Carpentry-Gallery) · [Español](ES-Age-of-Power-Crafting-Carpentry-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) · [日本語](JA-Age-of-Power-Crafting-Carpentry-Gallery) · [한국어](KO-Age-of-Power-Crafting-Carpentry-Gallery)
+
+# Age of Power – галерея столярних виробів
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Tools and staves](#tools-and-staves) · [Blacksmith shields listed in Carpentry page](#blacksmith-shields-listed-in-carpentry-page) · [Furniture](#furniture) · [Chairs and benches](#chairs-and-benches) · [Carpentry shields and other](#carpentry-shields-and-other) · [Addons](#addons)
+[Tools and staves](#інструменти-та-клепки) · [Blacksmith shields listed in Carpentry page](#ковальські-щити-перелічені-на-сторінці-столярство) · [Furniture](#меблі) · [Chairs and benches](#стільці-та-лавки) · [Carpentry shields and other](#столярні-щити-та-інше) · [Addons](#аддони)
 
 
-Галерея готовых предметов Carpentry Age of Power.
+Галерея готових предметів Carpentry Age of Power.
 
-[← Рецепты и параметры](Age-of-Power-Crafting-Carpentry) · [Все разделы крафта](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+[← Рецепти та параметри](Age-of-Power-Crafting-Carpentry) · [Всі розділи крафту](Age-of-Power-Crafting) · [Ресурси](Age-of-Power-Resources)
 
-## Tools and staves
+## Інструменти та клепки
 
 | Вид | Результат |
 |---|---|
@@ -23,7 +25,7 @@
 | ![Draconian Staff — Age of Power](images/aop/crafting/carpentry/draconian-staff.jpg) | **Draconian Staff** |
 | ![Harmful Staff — Age of Power](images/aop/crafting/carpentry/harmful-staff.jpg) | **Harmful Staff** |
 
-## Blacksmith shields listed in Carpentry page
+## Ковальські щити, перелічені на сторінці «Столярство».
 
 | Вид | Результат |
 |---|---|
@@ -32,7 +34,7 @@
 | ![Bronze Shield — Age of Power](images/aop/crafting/carpentry/bronze-shield.jpg) | **Bronze Shield** |
 | ![Kite Shield — Age of Power](images/aop/crafting/carpentry/kite-shield.jpg) | **Kite Shield** |
 
-## Furniture
+## Меблі
 
 | Вид | Результат |
 |---|---|
@@ -51,23 +53,23 @@
 | ![Globe — Redwood Boards 15 — Age of Power](images/aop/crafting/carpentry/globe-redwood-boards-15.gif) | **Globe — Redwood Boards 15** |
 | ![Globe — Redwood Boards 15 (variant 2) — Age of Power](images/aop/crafting/carpentry/globe-redwood-boards-15.gif) | **Globe — Redwood Boards 15 (variant 2)** |
 
-## Chairs and benches
+## Стільці та лавки
 
 | Вид | Результат |
 |---|---|
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5** |
 | ![Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2) — Age of Power](images/aop/crafting/carpentry/wooden-throne-pitch-boards-12-cut-up-leather-5.gif) | **Wooden Throne — Pitch Boards 12 Cut up leather 5 (variant 2)** |
 
-## Carpentry shields and other
+## Столярні щити та інше
 
 | Вид | Результат |
 |---|---|
 | ![Wooden Shield — Boards 9 — Age of Power](images/aop/crafting/carpentry/wooden-shield-boards-9.gif) | **Wooden Shield — Boards 9** |
 
-## Addons
+## Аддони
 
 | Вид | Результат |
 |---|---|
 | ![Bulletin Board — Boards 100 — Age of Power](images/aop/crafting/carpentry/bulletin-board-boards-100.gif) | **Bulletin Board — Boards 100** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

@@ -1,0 +1,5 @@
+[Українська](Constants-and-Special-Values) · [Русский](RU-Constants-and-Special-Values) · [English](EN-Constants-and-Special-Values) · [Deutsch](DE-Constants-and-Special-Values) · [Français](FR-Constants-and-Special-Values) · [Italiano](IT-Constants-and-Special-Values) · [Español](ES-Constants-and-Special-Values) · [繁體中文](ZH-TW-Constants-and-Special-Values) · [日本語](JA-Constants-and-Special-Values) · [한국어](KO-Constants-and-Special-Values)
+
+# 常數和特殊值
+
+目前手冊：[CSharp語言手冊](ZH-TW-CSharp-Language-Manual)。

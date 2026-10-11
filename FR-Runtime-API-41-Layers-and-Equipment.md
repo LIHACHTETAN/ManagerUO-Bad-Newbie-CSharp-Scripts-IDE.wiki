@@ -1,0 +1,21 @@
+[Українська](Runtime-API-41-Layers-and-Equipment) · [Русский](RU-Runtime-API-41-Layers-and-Equipment) · [English](EN-Runtime-API-41-Layers-and-Equipment) · [Deutsch](DE-Runtime-API-41-Layers-and-Equipment) · [Français](FR-Runtime-API-41-Layers-and-Equipment) · [Italiano](IT-Runtime-API-41-Layers-and-Equipment) · [Español](ES-Runtime-API-41-Layers-and-Equipment) · [繁體中文](ZH-TW-Runtime-API-41-Layers-and-Equipment) · [日本語](JA-Runtime-API-41-Layers-and-Equipment) · [한국어](KO-Runtime-API-41-Layers-and-Equipment)
+
+# Runtime API - Couches et équipements
+
+[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
+
+Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
+
+<a id="api-uo-mount"></a>
+### [UO.Mount](FR-API-UO-Mount)
+
+[Personnage](FR-UO-Topic-character)
+
+Propose de monter le cheval en précisant la "selle" réalisée par l'équipe Dismount.
+
+<a id="api-uo-sell"></a>
+### [UO.Sell](FR-API-UO-Sell)
+
+[Magasins et vendeurs](FR-UO-Topic-shops-vendors)
+
+Au nom du fournisseur, suppliername ajoute le mot-clé sales du fichier injection.xml (généralement sell) et prononce cette phrase, après quoi il vend des choses selon la liste listname dans le menu des ventes, que le vendeur affichera.

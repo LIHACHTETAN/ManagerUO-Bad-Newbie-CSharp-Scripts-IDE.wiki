@@ -1,74 +1,76 @@
-# Age of Power — archivio di quest ed eventi
+[Українська](Age-of-Power-Quest-Archive) · [Русский](RU-Age-of-Power-Quest-Archive) · [English](EN-Age-of-Power-Quest-Archive) · [Deutsch](DE-Age-of-Power-Quest-Archive) · [Français](FR-Age-of-Power-Quest-Archive) · [Italiano](IT-Age-of-Power-Quest-Archive) · [Español](ES-Age-of-Power-Quest-Archive) · [繁體中文](ZH-TW-Age-of-Power-Quest-Archive) · [日本語](JA-Age-of-Power-Quest-Archive) · [한국어](KO-Age-of-Power-Quest-Archive)
 
-[Age of Power](IT-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - archivio di missioni ed eventi
 
-[Quest ed eventi per data](#quest-ed-eventi-per-data)
+[Age of Power](IT-Age-of-Power) · [Fonti](IT-Age-of-Power-Sources)
+
+[Missioni ed eventi per data](#missioni-ed-eventi-per-date)
 
 
-## Quest ed eventi per data
+## Missioni ed eventi per date
 
-| Data | Evento | Descrizione |
+| Data | Missione/evento | Descrizione |
 | --- | --- | --- |
-| 2024-04-25 | Il Culto, una nuova minaccia per Britain | Un Culto del Sangue rimasto nascosto a lungo fu scoperto dopo il tradimento di alcuni membri, portando una nuova minaccia agli abitanti di Britain. |
-| 2023-10-28 | Halloween 2023 | Gli abitanti di Britain raccolsero oggetti `Halloween pumpkin` e li scambiarono con premi presso lo `Shrine of Chaos` durante Halloween. |
-| 2023-06-18 | Lotteria | Il Master Keykeeper arrivò a Vesper il 19.06.2023 alle 20:00. Ogni borsa conteneva 241 chiavi, ma solo una apriva la porta dello scrigno della ricompensa; dietro il venditore si trovava un portale. |
-| 2023-05-10 | Assedio di Orc Fort — 20 maggio | La battaglia si svolse il 20.05.2023. L'evento era previsto ogni terzo sabato del mese alle 20:00. La gilda vincitrice doveva catturare il totem e consegnarlo a General Lazarus, ottenendo le chiavi del forte e l'accesso a gioielli esclusivi. |
-| 2023-03-31 | Mini-quest: assedio di Britain | Lord British apprese che Lord Blackthorn stava preparando un assalto per indebolire la guardia cittadina e conquistare Britain con l'aiuto di alleati locali. |
-| 2023-03-23 | Mini-quest: Sunny Island | Una missione narrativa di intelligence con General Power, capo del servizio di controspionaggio di Lord British, e gli eventi legati a Sunny Island. |
-| 2023-03-05 | Evento Dragon Lair | Per un giorno i partecipanti dovevano uccidere 5 ancient dragons e completare un rituale. Dopo il sacrificio di tutti i draghi, nel dungeon compariva un boss. |
-| 2022-11-01 | Halloween 2022 | Gli abitanti di Britain raccolsero oggetti `Halloween pumpkin` e li scambiarono con premi di Halloween. |
-| 2022-07-07 | Quest Lend Lease | Un'attività aperta per il fine settimana a tutti gli abitanti di Britain, senza limitazioni di statistiche, classe o abilità. Il PvP era vietato. |
-| 2022-05-24 | Mistero della Dragon Cave | I cacciatori di tesori trovarono un antico luogo di sepoltura e uno scrigno misterioso nelle profondità della tana del drago. |
-| 2022-05-12 | Conigli magici | Lord Blackthorn diede ai propri servitori conigli magici circondati da un'aura malvagia. I giocatori avevano due giorni per distruggerli. |
-| 2021-10-31 | Halloween nel mondo di AoP | Zucche magiche comparvero in tutto il mondo. I giocatori raccolsero oggetti `Halloween pumpkin` e li scambiarono con premi presso lo `Shrine of Chaos`. |
-| 2020-10-31 | Buona festa di Halloween 2020 | Zucche magiche comparvero in tutta AoP. Gli abitanti di Britain le raccolsero e scambiarono gli oggetti `Halloween pumpkin` con premi presso lo `Shrine of Chaos`. |
-| 2020-10-27 | Una richiesta da terre lontane | La prima parte iniziò con una lettera misteriosa consegnata all'alba e condusse i giocatori in un'avventura narrativa proveniente da terre lontane. |
-| 2020-04-24 | Gli enigmi di Charlotte — Parte 1 | Lady Charlotte, la cacciatrice di demoni, tornò a Britain e nascose indizi in tutta la regione. Seguire la catena di enigmi conduceva al premio principale. |
-| 2018-03-07 | Mistero della tomba di Lord Lector | L'evento doveva iniziare sabato 10 marzo. Seer VooDoo e Britney lo organizzarono. |
-| 2018-01-12 | Il traditore di Lord British | La quest era prevista per domenica 14.01.2018 alle 20:00 ed era organizzata da CNS Spectre. |
-| 2017-12-18 | Serie Capture the Flag | La serie Capture the Flag iniziò sabato alle 18:00. I partecipanti si radunarono dalle 17:45 sul tetto del negozio dei maghi a Vesper. |
-| 2017-02-10 | Wrath of the Gods VI: Lord of the Horde | Hades inviò demoni e creature dei dungeon a Britain per raccogliere anime. I giocatori di tutte le razze dovettero unirsi contro l'invasione. |
-| 2017-02-01 | Capture the Flag 2 | Il secondo evento Capture the Flag era previsto per sabato 04.02 alle 22:00. |
-| 2017-01-29 | Capture the Flag | La serie Capture the Flag iniziò il 29.01 alle 19:30. |
-| 2016-12-24 | Festival della pesca | Il festival della pesca iniziò domenica 25.12.2016 alle 17:00 ed era organizzato da GM Silence. |
-| 2016-11-16 | Nove cerchi dell'Inferno | La quest si svolse domenica 20.11.2016 alle 19:00. I giocatori si radunarono sul tetto dei negozi dei maghi a Vesper City e portarono cavalcature, pozioni, bende, armi, draghi e armature da combattimento. |
-| 2016-11-08 | La tana del Bird-Eater | Una quest del fine settimana incentrata sulla tana del Bird-Eater. |
-| 2016-10-31 | Spedizione a Ilshenar II | Una spedizione di gruppo si svolse domenica 06.11.2016. Il PvP era vietato. |
-| 2016-09-12 | Assedio di Orc Fort | La battaglia per Orc Fort iniziò sabato 17.09.2016 alle 20:00. |
-| 2016-08-31 | Ascesa dell'Ancient Vampire | L'evento iniziò domenica 4 settembre alle 19:30 ed era organizzato da CNS Spectre. |
-| 2016-08-05 | Festival del Sole | Un evento estivo permanente invitava i giocatori a viaggiare per il mondo, raccogliere `Globe of fire` e scambiarli con premi. Un sacerdote del Sun Temple nel centro di Vesper si occupava anche del perdono legato agli omicidi. |
-| 2016-05-23 | Brainstorm, Parte 2: ricerca del fuggitivo | L'evento iniziò sabato 28 maggio alle 18:00 ed era organizzato da CNS Spectre. |
-| 2016-04-03 | Evento Brainstorm | L'evento iniziò sabato 9 aprile verso le 18:00 ed era organizzato da CNS Spectre. |
-| 2016-03-18 | Assedio di Orc Fort | La battaglia si svolse il 19.03.2016 alle 20:00 vicino a Cove. Il premio comprendeva il controllo di Garold, un venditore di oggetti rari. |
-| 2016-03-13 | Asta | Il 15 marzo si svolse un'asta dei colori delle gilde. |
-| 2016-01-17 | Wrath of the Gods V: Clan Dominion | Il quinto evento Wrath of the Gods era incentrato sul dominio dei clan. |
-| 2016-01-03 | Albero di Natale | La quest di Capodanno iniziò il 03.01.2016 alle 18:00. |
-| 2015-12-08 | Babbo Natale impazzito | L'evento si svolse la sera del 13.12.2015. |
-| 2015-11-21 | Assedio di Orc Fort | I lavoratori di Cove costruirono un passaggio segreto attraverso la roccia verso Orc Fort e rafforzarono le difese. |
-| 2015-10-20 | Tesoro maya perduto | La quest si svolse venerdì 23.10.2015 alle 21:00, ora di Kyiv. |
-| 2015-05-03 | Cambio di dominio del sito e del forum | Il sito e il forum del mondo di gioco furono trasferiti temporaneamente a causa di modifiche alla politica di delega dei domini. |
-| 2015-04-01 | Rapina in banca | Alcuni banditi rapinarono una filiale bancaria di Britain, uccisero guardie e banchieri e fuggirono su cavalcature veloci con una quantità ignota di beni. |
-| 2015-04-01 | Rapina in banca | Alcuni banditi rapinarono una filiale bancaria di Britain, uccisero guardie e banchieri e fuggirono su cavalcature veloci con una quantità ignota di beni. |
-| 2014-11-23 | Spedizione | Una spedizione aperta a Ilshenar fu organizzata per sabato 29.11.2014. |
-| 2014-02-11 | Wrath of the Gods IV: ritorno degli eroi | Il quarto evento Wrath of the Gods segnò il ritorno degli eroi. |
-| 2014-01-31 | Animali abbandonati | Gli animali lasciati incustoditi vicino alle banche sorvegliate per oltre 60 minuti venivano rimossi. Ai giocatori veniva chiesto di rimpicciolirli o lasciarli nei luoghi designati o nelle case. |
-| 2014-01-28 | Alla ricerca dell'avventura | La quest si svolse il 01.02.2014 alle 18:00, ora di Kyiv. |
-| 2013-06-10 | Un milione di Gold Coins dalla United Bank of Britain | Dall'11 al 16 giugno 2013, le chiavi delle game card idonee accreditavano un milione di Gold Coins sul conto del giocatore. |
-| 2013-03-10 | Mad Orc | La quest Mad Orc iniziò il 10.03.2013 alle 15:00. |
-| 2013-02-24 | Deathmatch: ne sopravvive solo uno | L'evento iniziò il 24.02.2013 alle 17:00. I giocatori combatterono prima in squadre bianche e rosse; i superstiti della squadra vincitrice si affrontarono poi finché rimase un solo giocatore. |
-| 2013-02-04 | Il più intelligente I | Il quiz si svolse il 09.02.2013 alle 14:00 vicino al municipio di St. Gelios a Vesper. Le risposte esatte e rapide determinarono partecipanti e vincitori. |
-| 2012-11-27 | Libro dei morti | La profezia annunciò battaglie tra guardiani supremi e mortali all'inizio dell'ultimo mese della Quinta Era del Sole. |
-| 2011-10-31 | Halloween 2011 | I giocatori raccolsero Halloween pumpkins e le scambiarono con premi presso lo `Shrine of Chaos`. |
-| 2011-08-02 | Labirinto | I giocatori dovevano trovare l'uscita a `x 5130 y1290` nel Labyrinth v3.0. Il primo a fuggire riceveva una ricompensa. |
-| 2011-04-29 | Spedizione | Una spedizione aperta a Ilshenar era prevista per metà maggio, in un fine settimana o di venerdì. |
-| 2011-04-28 | Miglior guerriero del mese — aprile | Il torneo si svolse venerdì 29.04.2011 alle 21:30, ora di Kyiv, con ritrovo sul tetto del negozio dei maghi a Vesper. |
-| 2011-03-31 | No-Dachi | La lama a due mani fu riportata a Ilshenar sotto scorta. |
-| 2011-01-03 | Alla ricerca dell'avventura | Una quest di Capodanno usava una sequenza di enigmi fotografici su luoghi e immagini del mondo di Britain. |
-| 2010-10-25 | Halloween | Zucche magiche comparvero in tutto il mondo. Gli abitanti di Britain raccolsero oggetti `Halloween pumpkin` e li scambiarono con premi presso lo `Shrine of Chaos`. |
-| 2010-06-11 | Il viaggio fallito del vecchio viaggiatore | Una nave mercantile fu attaccata dai pirati durante un viaggio apparentemente tranquillo, dando inizio a un'avventura narrativa. |
+| 2024-04-25 | Culto, nuova minaccia per la Gran Bretagna | Nel nostro mondo da favola si sono verificati alcuni eventi importanti che potrebbero cambiare la vita dei nostri residenti. Più recentemente, si è venuta a conoscenza dell'esistenza di un certo Culto del Sangue, rimasto nell'ombra per anni, ma dopo tanti anni e grazie al tradimento di alcuni dei suoi membri, il culto è diventato noto ad un pubblico sempre più vasto. Invito i residenti di B… |
+| 2023-10-28 | Halloween 2023 | Tutti i residenti in Gran Bretagna possono prendere parte attiva alle gare di raccolta di zucche e scambiare la “zucca di Halloween” con premi divertenti alla vigilia di Ognissanti. Invitiamo tutti al “Santuario del Caos” a scambiare le zucche raccolte con i seguenti premi: |
+| 2023-06-18 | Lotteria | Il custode delle chiavi principali ha intenzione di visitare la città commerciale di Vesper per organizzare una lotteria. Ogni borsa 241 contiene una chiave e solo una di esse apre la porta dietro la quale si trova uno scrigno con una ricompensa. Il portale per le porte è dietro il commerciante. Il mercante arriverà a Vesper 19.06.2023 alle 20:00 |
+| 2023-05-10 | Assedio del Forte degli Orchi 20 Maggio | 20.05.2023 ci sarà una battaglia per il Forte degli Orchi! Le battaglie si svolgono mensilmente, ogni terzo sabato del mese in 20:00 Il vincitore è la gilda che riesce a riconquistare e consegnare il totem al Generale Lazerus. I vincitori riceveranno le chiavi del forte e l'accesso ai gioielli esclusivi del forte. |
+| 2023-03-31 | Mini-quest "Assedio della Gran Bretagna" | Lord British ha sentito voci inquietanti. Lord Blackthorne ha pianificato da tempo di conquistare la Gran Bretagna, ma ora i suoi piani sono il più vicino possibile alla realizzazione. Secondo quanto riferito dalla Guardia Scout, nei prossimi giorni l'esercito di Blackthorne intende indebolire la guardia cittadina e mettere in atto il suo insidioso piano, in cui la gente del posto lo aiuterà... |
+| 2023-03-23 | Mini-quest “Isola del Sole” | Nell'ufficio del capo del controspionaggio, Lord British, generale Paver, si udì nell'oscurità prima dell'alba un forte singhiozzo pieno di sofferenza. Il generale sollevò a fatica la testa dal tavolo di lavoro e gemette di nuovo... un osservatore esterno che vide quello che stava succedendo fu che Paver era stanco per il duro lavoro. La mano sinistra del generale tremava nervosamente e frugava sul tavolo... |
+| 2023-03-05 | Evento: La tana del drago. | Nelle prossime 24 ore avrà luogo un evento nella tana del drago, il compito dei partecipanti è uccidere 5 gli antichi e completare così il rituale. Quando tutti i draghi saranno stati sacrificati, nel dungeon apparirà un boss. |
+| 2022-11-01 | Halloween 2022 | Nel nostro mondo fiabesco è iniziato un evento in onore di Halloween. Tutti i residenti in Gran Bretagna possono partecipare attivamente ai concorsi per collezionarli e, alla vigilia di Ognissanti, scambiare la “zucca di Halloween” con premi divertenti. |
+| 2022-07-07 | Quest "Prestito locazione" | Questo fine settimana ci sarà un evento interessante, invito tutti i residenti in Gran Bretagna a partecipare. Sarà interessante, tutti potranno venire, non ci sono restrizioni su statistiche, classi o abilità. Il PvP è proibito. |
+| 2022-05-24 | Il mistero della caverna del drago | Nelle profondità della tana dei draghi, i cacciatori di tesori hanno scoperto un'antica sepoltura con un misterioso scrigno all'estremità della grotta. |
+| 2022-05-12 | Conigli magici | Ho sentito delle voci secondo cui il vecchio Lord Blackthorne ha fatto doni speciali ai suoi servi sotto forma di conigli magici. Questi doni emettono un'aura cattiva e malvagia che rovina l'aria del nostro mondo fiabesco preferito. Pertanto, questi peggiori conigli devono essere distrutti il ​​prima possibile. L'avventura durerà due giorni. A partire dal momento della pubblicazione di questo… |
+| 2021-10-31 | Halloween in Ultima Online nella vastità del mondo dei giochi AOP! | Questo evento è stato segnato dall'apparizione di zucche magiche che crescevano in varie parti del nostro mondo. Tutti i residenti in Gran Bretagna possono partecipare attivamente ai concorsi per collezionarli e, alla vigilia di Ognissanti, scambiare la “zucca di Halloween” con premi divertenti. Invitiamo tutti al “Santuario del Caos” per scambiare le zucche raccolte con quanto segue... |
+| 2020-10-31 | Buone vacanze di Halloween 2020 | Festeggia Halloween nel vasto mondo di gioco di AOP! Questo evento è stato caratterizzato dall'apparizione di zucche magiche che crescevano in varie parti del nostro mondo. Tutti i residenti in Gran Bretagna possono partecipare attivamente ai concorsi per collezionarli e, alla vigilia di Ognissanti, scambiare la “zucca di Halloween” con premi divertenti. Invitiamo tutti a “S... |
+| 2020-10-27 | Quest *Richiesta da terre lontane* | Prima parte. Oggi all'alba in casa mia si è sentito bussare appena percettibile. Alzandomi dal letto, andai dove proveniva il rumore; Si è scoperto che era una porta, i colpi non si sono fermati per un minuto. Chi c'è? – dissi con voce assonnata. Non ci fu risposta, i colpi non cessarono. Forse un uccello? Volpe? Procione? — Ho pensato. Ho una lettera per te. - disse l'uomo con voce tranquilla... |
+| 2020-04-24 | Quest “I misteri di Charlotte” Parte 1 | La famosa cacciatrice di demoni Lady Charlotte è riapparsa in Gran Bretagna molti anni dopo. Questa volta ha deciso di mettere alla prova l'ingegno degli attuali avventurieri, quindi ha nascosto indizi in tutta la Gran Bretagna. Seguendo la catena di indizi potrai arrivare al premio principale! Ha anche accennato al fatto che il premio principale è n... |
+| 2018-03-07 | Quest "Il segreto della tomba di Lord Lector" | La data di inizio prevista per l'evento è sabato 10 marzo. Maggiori dettagli sull'organizzatore della missione Veggente VooDoo e Britney. Dettagli sul forum |
+| 2018-01-12 | Quest "Traditore di Lord British" | La domenica. 2018-1-14 in 20-00 si svolgerà la missione "Traitor to Lord British". Organizzata da CNS Specter Details sul nostro forum. |
+| 2017-12-18 | Serie Cattura la bandiera | Sabato nel 18:00 avrà luogo l'apertura della serie di giochi “Capture the Flag”. La raccolta inizia in 17:45 sul tetto del negozio del mago nella città di Vesper! Dettagli sul forum. |
+| 2017-02-10 | "L'ira degli dei VI" Signore dell'Orda! | Il sovrano degli inferi, Ade, decise di ricostituire il suo regno con anime fresche. Manderà demoni e creature della prigione nelle terre della Gran Bretagna. Le persone non saranno in grado di cacciare ed estrarre tranquillamente risorse. Dovranno solo uccidersi a vicenda finché Ade non avrà raccolto il numero richiesto di anime. Solo unendosi con tutte le razze le persone saranno in grado di sconfiggere il male... |
+| 2017-02-01 | Cattura la bandiera 2 | Sabato 04.02 in 22:00 si svolgerà la seconda serie di giochi “Capture the Flag”. Dettagli sul forum! |
+| 2017-01-29 | Cattura la bandiera | Non mancate, oggi 29.01 in 19:30 avrà luogo l'apertura della serie del gioco “Capture the Flag”. Dettagli sul forum! |
+| 2016-12-24 | Festa della Pesca | Domenica, dal 25.12.16 al 17-00 inizia la festa della pesca. Organizzato da GM Silenzio. Maggiori dettagli sul forum. |
+| 2016-11-16 | [missione] 9 cerchi dell'inferno (20.11.2016) | Domenica 20.11.2016 in 19:00 si svolgerà la missione “9 dei gironi dell'Inferno”. Ci riuniamo sul tetto dei negozi di magia a Vesper City. Regole: • Partecipa alla missione con tutto ciò che possiedi: mezzi di trasporto, pozioni, bende, armi, draghi; • È auspicabile un'armatura non inferiore a BlackRock, che susciterà l'interesse tuo e del nemico, puoi avere uno gnomo, un cavaliere, un elfo. Tutte le condizioni sono completamente combattive, c'è... |
+| 2016-11-08 | [missione] La tana della tarantola | Questo fine settimana si svolgerà la missione "La tana della tarantola". Maggiori dettagli sul forum. |
+| 2016-10-31 | Spedizione nelle terre di Ilshenar II | Domenica 06.11.2016 si svolgerà un'escursione collettiva. Il PvP è proibito. Vieni con buon umore e spirito combattivo. Dettagli sul forum nella sezione “Missioni e Tornei” |
+| 2016-09-12 | Assedio del Forte degli Orchi | Sabato, 17-09-16, la battaglia per il Forte degli Orchi inizia in 20-00. |
+| 2016-08-31 | Evento "L'ascesa dell'antico vampiro" | Domenica 4 settembre si svolgerà l'evento “L'ascesa dell'antico vampiro”. Orario di inizio 19-30. Organizzato da CNS Spectre. Dettagli sul forum |
+| 2016-08-05 | Evento: Festival del Sole | Invitiamo tutti gli abitanti del nostro mondo a prendere parte ad un nuovo evento estivo permanente: il Festival del Sole. Viaggiamo nel nostro vasto mondo, raccogliamo globi di fuoco e li scambiamo con premi. Per tutti coloro che vogliono rimuovere gli avvertimenti e ricevere il perdono per gli omicidi avvenuti nella piazza principale della città commerciale di Vesper, il sacerdote del Tempio del Sole scambierà con... |
+| 2016-05-23 | Parte "Brainstorm" 2. Alla ricerca di un fuggitivo | Sabato 28 maggio si svolgerà la parte dell'evento “brainstorming” 2. Alla ricerca di un fuggitivo. Orario di inizio 18-00. Organizzato da CNS Spectre. Dettagli sul forum |
+| 2016-04-03 | Evento 2016-04-09 | Sabato aprile 9 si terrà un evento di brainstorming. Orario di inizio approssimativo 18-00. Organizzato da CNS Spectre. Dettagli sul forum |
+| 2016-03-18 | Assedio del Forte degli Orchi | 19.03.2016 in 20-00 ci sarà una battaglia per il forte degli Orchi, vicino alla città di Cove. Non perdere l'occasione di catturare un venditore di oggetti rari di nome Harold. |
+| 2016-03-13 | asta | Un'asta di fiori di gilda avrà luogo a marzo 15. Tutti i dettagli sono sul forum, nella sezione “Camera del Guildmaster” |
+| 2016-01-17 | Dominazione del clan "L'Ira degli Dei V". | Dettagli sul forum. |
+| 2016-01-03 | Quest di Capodanno "Albero di Natale" (03.01.2016) | 03.01.2016 in 18:00 inizierà la missione "Albero di Natale". Dettagli sul forum... |
+| 2015-12-08 | [ricerca] Babbo Natale pazzo | L'evento si svolgerà 13.12.2015 in serata. Dettagli sul forum... |
+| 2015-11-21 | Assedio del Forte degli Orchi 21.11.2015 | Gli operai di Cove City costruirono un passaggio segreto attraverso la roccia verso il Forte degli Orchi e rafforzarono anche le difese. |
+| 2015-10-20 | [Missione] Tesoro Maya perduto | Venerdì 23.10.15 avrà luogo la missione "Tesoro Maya perduto". Il torneo inizia alle 21:00 ora di Kiev. Maggiori dettagli sul forum. |
+| 2015-05-03 | Modifica del nome di dominio per il sito e il forum. | A causa dei cambiamenti nella politica di delega dei nomi di dominio nella zona net.ua, il sito e il forum del mondo di gioco saranno temporaneamente disponibili rispettivamente agli indirizzi: uo.x-mx.net e forum.uo.x-mx.net. Ci scusiamo per il temporaneo disagio. |
+| 2015-04-01 | [missione] Rapina in BANCA | Residenti in Gran Bretagna, si è saputo che a tarda notte banditi sconosciuti hanno derubato una delle filiali del sistema bancario britannico, uccidendo guardie e banchieri. Non si conosce l'esatto ammontare della merce rubata, ma testimoni casuali affermano che i ladri erano ben equipaggiati e avevano anche i cavalli più veloci su cui sfrecciavano... |
+| 2015-04-01 | [missione] Rapina in BANCA | Residenti in Gran Bretagna, si è saputo che a tarda notte banditi sconosciuti hanno derubato una delle filiali del sistema bancario britannico, uccidendo guardie e banchieri. Non si conosce l'esatto ammontare della merce rubata, ma testimoni casuali affermano che i ladri erano ben equipaggiati e avevano anche i cavalli più veloci su cui sfrecciavano... |
+| 2014-11-23 | Escursione | Sabato 29.11.2014. verrà organizzata una campagna nelle terre di Ilshenar. Tutti sono i benvenuti. Dettagli sul forum... |
+| 2014-02-11 | "L'ira degli dei IV" Il ritorno degli eroi | Dettagli sul forum |
+| 2014-01-31 | <Animali Abbandonati> | Buona giornata, cari giocatori. Vorrei portare alla vostra attenzione le seguenti informazioni: Gli animali lasciati incustoditi sul territorio delle banche protette per più di 60 minuti verranno allontanati. Se non avete la possibilità di distruggerli, lasciateli in aree appositamente designate o nelle vostre case. Grazie per... |
+| 2014-01-28 | Quest "Alla ricerca dell'avventura" | 01.02.14 avrà luogo la missione "Alla ricerca dell'avventura". La missione inizia alle 18:00 ora di Kiev. Dettagli sul forum... |
+| 2013-06-10 | 1 Milioni di soldi dalla banca britannica principale! | Non perdere l'occasione: ottieni 1 milioni di monete d'oro! Dal 11 giugno 3013 al 16 giugno 2013 la banca trasferirà 1 milioni di monete d'oro sul conto di chiunque inserisca la chiave di gioco da una carta acquistata nella rete dei club Vault da 1 maggio 2013 fino alla fine della promozione. |
+| 2013-03-10 | [missione]Orco Pazzo | 10.03.13 in 15:00 inizia la missione Mad Orc. Dettagli sul forum. |
+| 2013-02-24 | EVENT: [Deathmatch] Solo uno sopravviverà. | 24.02.2013 in 17:00 ci sarà un evento Deathmatch. Regole: L'essenza dell'evento è che solo una persona deve sopravvivere. Inizialmente il numero dei partecipanti sarà diviso in due squadre (bianca/rossa). Il compito della squadra è distruggere l’avversario. Dopo che una delle squadre vince, la battaglia tra i sopravvissuti continua finché il più forte rimane in vita. In arrivo... |
+| 2013-02-04 | [missione] L'io più intelligente (9.02) (14:00) | Invito tutti a partecipare al quiz “The Smartest I”. Data: 9 Febbraio 2013, inizio alle 14:00 Ritrovo presso il municipio di Vesper intitolato a San Gelios. Regole del quiz: ● Per selezionare i partecipanti, a tutti i presenti verrà posta una serie di domande. ● Il personaggio che risponde per primo alla domanda diventa un partecipante. ● Quella corretta è... |
+| 2012-11-27 | Libro dei morti | Come afferma il Libro dei Morti, "Quando arriverà il primo giorno dell'ultimo mese della quinta era del sole, i guardiani supremi scenderanno sui mortali e combatteranno per il potere prima dell'inizio della sesta era del sole, i mortali saranno costretti a difendere le loro vite o ad andare direttamente nel regno dell'Ade. Tutto intorno sarà avvolto in battaglie. " Circa... |
+| 2011-10-31 | Halloween_2011. | Alla vigilia del giorno di Ognissanti, invitiamo tutti gli abitanti del nostro mondo a prendere parte attiva alla celebrazione annuale di Halloween. Le zucche raccolte possono essere scambiate nel "Santuario del Caos" con una serie di premi. |
+| 2011-08-02 | EVENT: [Labirinto] | Invito tutti gli avventurieri volenterosi al Labirinto. (v 3.0) L'essenza della missione è trovare il percorso verso l'uscita (x 5130 y1290) dal labirinto. Il primo a trovarlo sarà generosamente ricompensato. (Potresti anche considerare di rimuovere gli avvisi, come o in aggiunta al premio*) Qui dovrai dimostrare la tua intraprendenza... |
+| 2011-04-29 | Escursione | A metà maggio, presumibilmente in un fine settimana o venerdì. verrà organizzata una campagna nelle terre di Ilshenar. Tutti sono i benvenuti. Dettagli sul forum... |
+| 2011-04-28 | Miglior Guerriero del Mese[Aprile] | Venerdì 29.04.11 si svolgerà il torneo “Miglior Guerriero del Mese”. Ritrovo sul tetto del negozio di magia a Vesper. Il torneo inizia alle 21:30 ora di Kiev. Dettagli sul forum... |
+| 2011-03-31 | No-Dachi | La lama a due mani fu nuovamente trasferita alla guardia di Ilshenar. |
+| 2011-01-03 | Alla ricerca dell'avventura | Il mondo della Gran Bretagna è pieno di una storia unica e di una bellezza favolosa unica. Alla vigilia del nuovo anno invito tutti a prendere parte alla ricerca e ad attraversare gli spazi magici del nostro server. Il compito della ricerca è abbastanza semplice, ti verranno presentati una serie di indovinelli fotografici, il tuo compito è risolvere l'immagine mostrata nella foto o m... |
+| 2010-10-25 | Halloween. | Ritorna l'antica tradizione di festeggiare Halloween! Questo evento è stato caratterizzato dall'apparizione di zucche magiche che crescevano in varie parti del nostro mondo. Tutti i residenti in Gran Bretagna possono partecipare attivamente ai concorsi per collezionarli e, alla vigilia di Ognissanti, scambiare la "zucca di Halloween" con premi divertenti. Invitiamo tutti a “Sh... |
+| 2010-06-11 | Viaggio infruttuoso del vecchio viaggiatore | Un vento leggero gonfiava le vele della nave mercantile. Il sole si nascondeva ripetutamente dietro le nuvole, creando condizioni piacevoli per la squadra, la nave tagliava onde luminose come burro. Niente sembrava presagire guai. "Pirati!" - risuonò la voce del giovane che era in servizio in alto sull'albero maestro. La squadra si precipitò a dritta. Attraverso di esso, come emergendo dall'alto... |
 
-Totale voci: **57**.
+Totale al momento della formazione della pagina: **57** pubblicazioni.
 
-Vedi anche: [Age of Power](IT-Age-of-Power), [quest permanenti](IT-Age-of-Power-Quests), [comandi](IT-Age-of-Power-Console-Commands).
+Vedi anche: [Age of Power](IT-Age-of-Power), [missioni permanenti](IT-Age-of-Power-Quests), [comandi](IT-Age-of-Power-Console-Commands).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

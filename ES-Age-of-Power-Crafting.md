@@ -1,59 +1,61 @@
-# Age of Power — fabricación y recursos
+[Українська](Age-of-Power-Crafting) · [Русский](RU-Age-of-Power-Crafting) · [English](EN-Age-of-Power-Crafting) · [Deutsch](DE-Age-of-Power-Crafting) · [Français](FR-Age-of-Power-Crafting) · [Italiano](IT-Age-of-Power-Crafting) · [Español](ES-Age-of-Power-Crafting) · [繁體中文](ZH-TW-Age-of-Power-Crafting) · [日本語](JA-Age-of-Power-Crafting) · [한국어](KO-Age-of-Power-Crafting)
 
-[Age of Power](ES-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power: artesanía y recursos
 
-[Catálogo completo](#catálogo-completo) · [Cómo leer las recetas](#cómo-leer-las-recetas) · [Comandos del servidor para fabricación en serie](#comandos-del-servidor-para-fabricación-en-serie) · [Información no disponible](#información-no-disponible) · [Cambios importantes](#cambios-importantes)
+[Age of Power](ES-Age-of-Power) · [Fuentes](ES-Age-of-Power-Sources)
+
+[Catálogo completo](#catálogo-completo) · [Cómo leer recetas](#cómo-leer-recetas) · [Comandos de elaboración masiva del servidor](#comandos-del-servidor-para-creación-masiva) · [Recetas y restricciones especiales](#recetas-especiales-y-restricciones) · [Cambios de elaboración](#cambios-de-elaboración)
 
 
 ## Catálogo completo
 
-| Profesión / grupo | Página |
+| Profesión/Grupo | Página |
 | --- | --- |
-| Blacksmithing, Ring/Chain/Plate, cuero y armaduras especiales | [Fabricación de armaduras](ES-Age-of-Power-Crafting-Armor) · [galería](ES-Age-of-Power-Crafting-Armor-Gallery) |
-| Armas de Blacksmithing, armas Golden, Bowcraft y la cadena Arcane | [Armas y Bowcraft](ES-Age-of-Power-Crafting-Weapons) · [galería](ES-Age-of-Power-Crafting-Weapons-Gallery) |
-| Boards, mesas, contenedores, sillas, letreros, escudos, bastones y addons | [Carpentry](ES-Age-of-Power-Crafting-Carpentry) · [galería](ES-Age-of-Power-Crafting-Carpentry-Gallery) |
-| Piezas, llaves, joyería, herramientas, alambres, contenedores, armaduras de hueso y addons para casas | [Tinkering](ES-Age-of-Power-Crafting-Tinkering) · [galería](ES-Age-of-Power-Crafting-Tinkering-Gallery) |
-| Tailoring, Alchemy, elixires para armaduras y Cooking | [Tailoring, Alchemy y Cooking](ES-Age-of-Power-Crafting-Consumables) · [galería](ES-Age-of-Power-Crafting-Consumables-Gallery) |
-| Reactivos básicos y únicos, y enlaces a recetas | [Recursos](ES-Age-of-Power-Resources) |
-| Catálogo de objetos: recursos, habilidades y herramientas | [Catálogo de objetos: recursos, habilidades y herramientas](ES-Item-Guide-Age-of-Power) |
+| Herrería, Anillo/Cadena/Placa, cuero, armaduras especiales | [Elaboración de armadura](ES-Age-of-Power-Crafting-Armor) · [galería](ES-Age-of-Power-Crafting-Armor-Gallery) |
+| Armas de herrería, armas doradas, Bowcraft y cadena Arcana | [Armas y arco](ES-Age-of-Power-Crafting-Weapons) · [galería](ES-Age-of-Power-Crafting-Weapons-Gallery) |
+| Boards, tables, containers, chairs, signs, shields, staves, addons | [Carpintería](ES-Age-of-Power-Crafting-Carpentry) · [galería](ES-Age-of-Power-Crafting-Carpentry-Gallery) |
+| Parts, keys, jewelry, tools, wires, containers, bone armor, house addons | [Retoques](ES-Age-of-Power-Crafting-Tinkering) · [galería](ES-Age-of-Power-Crafting-Tinkering-Gallery) |
+| Sastrería, Alquimia, elixires de armadura y Cocina | [Sastrería, Alquimia y Cocina](ES-Age-of-Power-Crafting-Consumables) · [galería](ES-Age-of-Power-Crafting-Consumables-Gallery) |
+| Catálogo de artículos: recursos, habilidades y herramientas | [Catálogo de artículos: recursos, habilidades y herramientas](ES-Item-Guide-Age-of-Power) |
 
-## Cómo leer las recetas
+## Cómo leer recetas
 
-- `skill` es el requisito mínimo de habilidad; los valores ausentes se muestran como **desconocidos**.
-- Una cantidad corresponde a un intento de fabricación, salvo que se indique lo contrario.
-- Se mantienen las grafías históricas del servidor, como `Cooper/Copper`, `Coper` y `Mythrill/Mythril`.
-- El menú de fabricación actual del servidor prevalece cuando cambia el equilibrio.
+- `skill` — habilidad mínima especificada; si no está ahí, se escribe **“no especificado”**.
+- Las cantidades se refieren a un intento de producción a menos que se indique lo contrario.
+- Los nombres de los recursos se conservan como en la página del servidor, incluida la ortografía histórica `Cooper/Copper`, `Coper`, `Mythrill/Mythril`.
+- Si no se especifica un valor, se designa como **“no especificado”**.
+- El menú de artesanía actual del servidor tiene prioridad al cambiar el equilibrio.
 
-## Comandos del servidor para fabricación en serie
+## Comandos del servidor para creación masiva
 
-Después de iniciar manualmente una receta válida, la lista de comandos ofrece:
+Después de ejecutar manualmente una receta correcta, la lista de comandos ofrece:
 
 ```text
 'craftcreate 1
 'pc craft 100
 ```
 
-`'craftcreate 1` activa la fabricación automática y `'craftcreate 0` la desactiva. `'pc craft <number>` fija el número de repeticiones del objeto actual y `'pc craft pack` utiliza los recursos de la mochila. Son comandos hablados del servidor; la lista completa está en la página [Comandos de consola](ES-Age-of-Power-Console-Commands).
+`'craftcreate 1` activa la producción automática, `'craftcreate 0` la desactiva. `'pc craft <число>` establece el número de repeticiones del producto actual, `'pc craft pack` utiliza recursos de backpack. Estos son comandos de voz del lado del servidor; la lista completa se encuentra en la página [“Comandos de consola”](ES-Age-of-Power-Console-Commands).
 
-## Información no disponible
+## Recetas especiales y restricciones.
 
-- Se desconocen los requisitos de habilidad de la joyería Golden, Large Forge y Fireplace.
-- `Quality Hood` utiliza los valores `? % Tailoring` y `? cut cloth`.
-- Se desconocen los requisitos de habilidad, las cantidades y las propiedades exactas del Wyrm leather.
-- Se desconocen los ingredientes del Blood Crossbow básico.
-- Se desconocen las cantidades y los requisitos de habilidad de Cooking; Ale está oculto tras puntos suspensivos y Absent se describe como un secreto.
-- Los recursos finales y la habilidad de un arma Arcane se muestran en el juego, pero no figuran en la lista.
-- Se desconoce la receta de Necromancer Armor; la descripción para conseguir Green Band en Elven Armor está incompleta.
-- Los valores contradictorios se presentan como tales.
+- Las joyas de oro, la gran forja y la chimenea no tienen la habilidad especificada.
+- `Quality Hood` se especifica con los valores `? % Tailoring` y `? cut cloth`.
+- Para el cuero Wyrm, no se indican las habilidades, cantidades y propiedades exactas.
+- No hay ingredientes enumerados para la ballesta de sangre básica.
+- Cocinar no especifica cantidades/habilidades numéricas; Ale está oculta por una elipsis, Ausente se llama secreto.
+- Los recursos y habilidades finales para el arma Arcana se muestran en el juego, pero no se enumeran públicamente.
+- La receta del Nigromante Armor no figura en la lista; La descripción de la Banda Verde para Elven Armor finaliza.
+- Para recetas con diferentes valores especificados, se muestran ambas opciones.
 
-## Cambios importantes
+## Cambios de elaboración
 
-- Cadena de armas Arcane, 06.05.2025
-- Achievements y recursos Wyrm, 02.06.2025
+- Arcane weapon chain, 06.05.2025
+- Logros y recursos Wyrm, 02.06.2025
 - Wyrm bone / Wyrm leather, 21.10.2024
-- Recursos Wyrm / joyería, 18.10.2024
-- Improved Heavy Yew e Improved Bracelet, 03.05.2023
+- Wyrm resources / jewelry, 18.10.2024
+- Tejo pesado mejorado y pulsera mejorada, 03.05.2023
 
-Véase también: [Age of Power](ES-Age-of-Power), [misiones](ES-Age-of-Power-Quests), [recursos](ES-Age-of-Power-Resources).
+Ver también: [Age of Power](ES-Age-of-Power), [misiones](ES-Age-of-Power-Quests), [recursos](ES-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

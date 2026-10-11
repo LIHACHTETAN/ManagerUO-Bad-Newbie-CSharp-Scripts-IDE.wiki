@@ -1,0 +1,59 @@
+[Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
+
+# Bad Newbie: Funktionsübersicht
+
+
+
+
+Der Abschnitt **Optionen → Bad Newbie** vereint erweiterte Einstellungen für die Benutzeroberfläche, die Weltanzeige, Bewegung und Automatisierung. Änderungen werden über **Übernehmen** übernommen und im Profil gespeichert.
+
+## Bewegung und Sichtbarkeit
+
+- Ignorieren der Ausdauerprüfung;
+- Sichtbarkeitsbereich in Kacheln;
+- Territoriallinie mit variablem Radius, Dicke und Farbe;
+- automatische Hindernisvermeidung;
+- ein Vorrat an zusätzlichen Zellen zur Berechnung der Durchquerung `1–5`.
+
+## Gussindikatoren
+
+- separate Einstellungen für deinen Charakter;
+- separate Einstellungen für andere Spieler;
+- separate Einstellungen für NPC und Monster;
+- Position links, rechts, oben oder unten;
+- `0–200` Pixellänge und einstellbare Dicke;
+- separate Farbe, Schriftart und Signaturgröße;
+- Termine für Magery-Kreise und weitere Schulen.
+
+## Typografie
+
+Sie können Schriftart, Größe und Farbe für die Schnittstellentextgruppen, Tagebuch, Chat, Welt, Namen, Schaden, Tooltips und Kasten unabhängig konfigurieren. Benutzerdefinierte `.ttf`/`.otf` werden von `Fonts` geladen.
+
+## Welt schweben
+
+Die Hover-Karte kann den Servernamen, die lokale Beschriftung, serial, graphic/body, hue, Menge, Koordinaten, Container, Ebene und verfügbare Objekteigenschaften anzeigen. Einstellbare Verzögerung, Layout, Hintergrund, Transparenz und Text.
+
+## Info Balken
+
+25 Charakterspielparameter werden unterstützt. Zellen werden nach Inhalt gemessen, durch Trennzeichen getrennt und mit abnehmender Breite umbrochen. Bei Waffen wird die verfügbare Schadensreichweite angezeigt; Wenn keine Daten verfügbar sind, wird `N/A` anstelle eines fiktiven Werts verwendet.
+
+## Automatisierung von Artikeln
+
+- AutoLoot;
+- AutoBuy;
+- AutoSell;
+- Regeln für graphic, hue, Menge, Preis und Name;
+- Auswahl eines Objekts durch das Spielziel.
+
+## Experimentelle Einstellungen
+
+Das Speichern von Flags erfolgt über **Übernehmen**. Diese Gruppe umfasst auch die Verwaltung von Standard-Hotkeys, Auto-Open-Doors, Click-Automove und anderen zusätzlichen Client-Funktionen.
+
+Weitere Details:
+
+- [Schriftarten und Farben](DE-Typography-and-Fonts)
+- [Hoverkarten und Info-Leiste](DE-Hover-Cards-and-Info-Bar)
+- [Cast-Indikatoren und Bewegung](DE-Cast-Indicators-and-Movement)
+- [Einstellungen und Profile](DE-Settings-and-Profiles)
+
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

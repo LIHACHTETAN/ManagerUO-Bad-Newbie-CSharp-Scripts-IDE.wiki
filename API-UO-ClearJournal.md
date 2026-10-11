@@ -1,26 +1,98 @@
+[Українська](API-UO-ClearJournal) · [Русский](RU-API-UO-ClearJournal) · [English](EN-API-UO-ClearJournal) · [Deutsch](DE-API-UO-ClearJournal) · [Français](FR-API-UO-ClearJournal) · [Italiano](IT-API-UO-ClearJournal) · [Español](ES-API-UO-ClearJournal) · [繁體中文](ZH-TW-API-UO-ClearJournal) · [日本語](JA-API-UO-ClearJournal) · [한국어](KO-API-UO-ClearJournal)
+
 # UO.ClearJournal
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
 
-## C#-сигнатуры
+## C#-сигнатури
 
 ```csharp
 void UO.ClearJournal();
 ```
 
-Удаляет строки из общего локального журнала.
+Видаляє рядки із загального локального журналу.
 
-## Параметры
+## Параметри
 
-Параметров нет.
+Параметрів немає.
 
-## Возвращает
+## Повернене значення
 
-void — нет возвращаемого значения. Не возвращает число удалённых строк. Счётчик совпадений и выбор текущего скрипта сбрасываются.
+void - немає значення, що повертається. Чи не повертає кількість віддалених рядків. Лічильник збігів та вибір поточного скрипту скидаються.
 
-## Поведение
+## Поведінка
 
-- Общий буфер доступен всем скриптам: удалённые строки перестают находиться. Снимки, ранее сохранённые другими скриптами, могут остаться, но их индекс станет -1.
-- Без текстового фильтра очищается весь буфер Classic UO, включая System. Локальный файл журнала и сообщения сервера не удаляются.
+- Загальний буфер доступний усім скриптам: віддалені рядки перестають перебувати. Знімки, раніше збережені іншими скриптами, можуть залишитися, але їх індекс стане -1.
+- Без текстового фільтра очищається весь буфер Classic UO, включаючи System. Локальний файл журналу та повідомлення сервера не видаляються.
 
-[Примеры C#](Examples-and-Recipes). Допустимые игровые значения проверяются командой; сигнатура с `object` не определяет её числовые границы.
+## Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+### 1. Очистити вибрану область журналу – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Аргументів немає. Видаляються всі рядки загального буфера.
+- Лічильник останнього пошуку стає 0; Print після очищення може додати новий рядок.
+
+```csharp
+UO.ClearJournal();
+var count = UO.LineCount();
+UO.Print("Search matches after clear: " + Convert.ToString(count));
+```
+
+### 2. Очистити перед очікуванням – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Очищення виконується до збереження тимчасової мітки. 1000 - обмежене очікування в мілісекундах.
+- Для виключення старих повідомлень зазвичай достатньо мітки часу; очищення стосується і інших скриптів.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ClearJournal();
+    var started = Now();
+    var found = UO.WaitJournalLine(started, "notice", 1000);
+    UO.Print(Convert.ToString(found));
+    return null;
+}
+```
+
+### 3. Перевірити скидання вибраного запису – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Після очищення через поточний скрипт index=-1, навіть якщо видалялася лише частина буфера.
+- Змінна текст зберігає раніше прочитану копію, а GetFoundedText вже очищено.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var text = UO.Journal(0);
+        UO.ClearJournal();
+        var index = UO.LineIndex();
+        UO.Print(Convert.ToString(index));
+        return null;
+    }
+}
+```

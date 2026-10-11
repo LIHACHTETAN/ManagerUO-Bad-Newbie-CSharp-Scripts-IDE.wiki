@@ -1,23 +1,25 @@
-# Age of Power — Rüstungsherstellung
+[Українська](Age-of-Power-Crafting-Armor) · [Русский](RU-Age-of-Power-Crafting-Armor) · [English](EN-Age-of-Power-Crafting-Armor) · [Deutsch](DE-Age-of-Power-Crafting-Armor) · [Français](FR-Age-of-Power-Crafting-Armor) · [Italiano](IT-Age-of-Power-Crafting-Armor) · [Español](ES-Age-of-Power-Crafting-Armor) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Armor) · [日本語](JA-Age-of-Power-Crafting-Armor) · [한국어](KO-Age-of-Power-Crafting-Armor)
 
-[Age of Power](DE-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power – Rüstungsherstellung
 
-[Rüstung aus gewöhnlichem Metall](#rüstung-aus-gewöhnlichem-metall) · [Ring Mail](#ring-mail) · [Chain Mail](#chain-mail) · [Plate Mail](#plate-mail) · [Gewöhnliches Leder](#gewöhnliches-leder) · [Farbiges Leder](#farbiges-leder) · [Besondere Sets](#besondere-sets)
+[Age of Power](DE-Age-of-Power) · [Quellen](DE-Age-of-Power-Sources)
+
+[Einfache Metallrüstung](#basismetallrüstung) · [Ringpanzer](#ringmail) · [Kettenhemd](#kettenhemd) · [Plattenpanzer](#plattenpanzer) · [Einfaches Leder](#glattes-leder) · [Farbiges Leder](#farbige-haut) · [Spezialsets](#spezielle-bausätze)
 
 
-> Das in einer Zeile genannte Material bedeutet, dass jedes Teil die angegebene Anzahl an Ingots dieses Materials benötigt.
+> Der Name des Materials in der Zeile bedeutet, dass für jedes Teil die angegebene Anzahl an Barren dieses bestimmten Materials erforderlich ist.
 
-[Galerie der hergestellten Gegenstände →](DE-Age-of-Power-Crafting-Armor-Gallery)
+[Galerie der Bastelergebnisse →](DE-Age-of-Power-Crafting-Armor-Gallery)
 
-## Rüstung aus gewöhnlichem Metall
+## Basismetallrüstung
 
-| Gruppe | Gegenstand | Blacksmithy | Iron ingots | STR | Physische Verteidigung | DEX-Abzug |
+| Gruppe | Betreff | Schmiedekunst | Eisenbarren | STR | Physik. Schutz | DEX Strafe |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | Ring | Ringmail Tunic | 31% | 18 | 25 | 7 | −2 |
 | Ring | Ringmail Leggings | 27% | 16 | 25 | 4 | −1 |
 | Ring | Ringmail Gloves | 17% | 10 | 25 | 2 | −1 |
 | Ring | Ringmail Sleeves | 24% | 14 | 25 | 4 | −1 |
-| Chain | Chain Coif | 27% | 10 | 30 | 4 | unbekannt (`—`) |
+| Kette | Kettenhaube | 27% | 10 | 30 | 4 | nicht angegeben (`—`) |
 | Chain | Chain Tunic | 43% | 20 | 30 | 10 | −5 |
 | Chain | Chain Leggings | 40% | 18 | 30 | 6 | −3 |
 | Plate | Platemail Gorget | 48% | 10 | 120 | 2 | −1 |
@@ -26,20 +28,20 @@
 | Plate | Platemail Sleeves | 43% | 18 | 120 | 5 | −2 |
 | Plate | Platemail Legs | 46% | 20 | 120 | 7 | −6 |
 | Plate | Platemail Breast | 49% | 25 | 70 | 14 | −8 |
-| Plate | Platemail Heater | 40% | 18 | 120 | 11 | unbekannt (`—`) |
+| Platte | Plattenpanzer-Heizung | 40% | 18 | 120 | 11 | nicht angegeben (`—`) |
 | Other | Female Plate | 43% | 20 | 120 | 14 | −8 |
 | Other | Close helmet | 48% | 15 | 120 | 5 | −1 |
 | Other | Helmet | 48% | 15 | 120 | 5 | −1 |
 | Other | Nose Helm | 48% | 15 | 120 | 5 | −1 |
 | Other | Bascinet | 19% | 15 | 120 | 5 | −1 |
 
-Gesamtwerte: Ring-Set — `58 iron`, `−5 DEX`, `+17 physical`; Chain — `48 iron`, `−8 DEX`, `+20 physical`; Plate — `118 iron`, `−20 DEX`, `+47 physical`. Platemail Breast hat die ungewöhnliche Anforderung `STR 70`.
+Ergebnisse: Ringsatz - `58 iron`, `−5 DEX`, `+17 physical`; Kette - `48 iron`, `−8 DEX`, `+20 physical`; Platte - `118 iron`, `−20 DEX`, `+47 physical`. Die ungewöhnliche Anforderung `STR 70` der Plattenpanzerbrust wird wie angegeben eingehalten.
 
-## Ring Mail
+## Ringmail
 
-Jedes Material verwendet dasselbe Schema: `Gloves — 10`, `Sleeves — 14`, `Leggings — 16`, `Tunic — 18` Ingots; ein vollständiges Set benötigt `58` Ingots.
+Jedes Material verwendet ein Muster: `Gloves — 10`, `Sleeves — 14`, `Leggings — 16`, `Tunic — 18` Barren; Komplettset - `58` Barren.
 
-| Material | Blacksmithy | STR | Physische Set-Verteidigung | Elementare Set-Verteidigung |
+| Material | Schmiedekunst | STR | Physischer Schutz des Kits | Elementarverteidigungsset |
 | --- | ---: | ---: | ---: | --- |
 | Rusty | 50% | 40 | 21 | poison 5 |
 | Old Cooper | 55% | 40 | 21 | energy 5 |
@@ -58,11 +60,11 @@ Jedes Material verwendet dasselbe Schema: `Gloves — 10`, `Sleeves — 14`, `Le
 | Mythril | 99% | 90 | 33 | fire 17 |
 | Black Rock | 99% | 90 | 33 | cold 17 |
 
-## Chain Mail
+## Kettenhemd
 
-Schema für jedes Material: `Coif — 10`, `Leggings — 18`, `Tunic — 20` Ingots; ein vollständiges Set benötigt `48` Ingots.
+Schema für jedes Material: `Coif — 10`, `Leggings — 18`, `Tunic — 20` Barren; Komplettset - `48` Barren.
 
-| Material | Blacksmithy | STR | Physische Set-Verteidigung | Elementare Set-Verteidigung |
+| Material | Schmiedekunst | STR | Physischer Schutz des Kits | Elementarverteidigungsset |
 | --- | ---: | ---: | ---: | --- |
 | Rusty | 52% | 50; Tunic — 90 | 24 | poison 6 |
 | Old Cooper | 57% | 50 | 24 | energy 8 |
@@ -81,15 +83,15 @@ Schema für jedes Material: `Coif — 10`, `Leggings — 18`, `Tunic — 20` Ing
 | Mythril | 99% | 100 | 35 | fire 15 |
 | Black Rock | 99% | 100 | 35 | cold 15 |
 
-## Plate Mail
+## Plattenpanzer
 
-Teileschema: `Helm — 15`, `Gloves — 12`, `Gorget — 10`, `Sleeves — 18`, `Legs — 20`, `Platemail — 25` oder `Female Plate — 20`. `Heater Shield` benötigt `18` Ingots für Rusty–Silver und `20` für Golden–Black Rock. Die Hauptteile erfordern DEX 90.
+Teilediagramm: `Helm — 15`, `Gloves — 12`, `Gorget — 10`, `Sleeves — 18`, `Legs — 20`, `Platemail — 25` oder `Female Plate — 20`. `Heater Shield` erfordert `18`-Barren für Rusty–Silver und `20` für Golden–Black Rock. Kernteile erfordern DEX 90.
 
-| Material | Blacksmithy | STR für Hauptteile / Schild | Physische Set-Verteidigung | Elementare Set-Verteidigung |
+| Material | Schmiedekunst | STR Hauptteile/Schild | Physischer Schutz des Kits | Elementarverteidigungsset |
 | --- | ---: | --- | ---: | --- |
 | Rusty | 54% | 130 / 140 | 54 | poison 18 |
 | Old Cooper | 59% | 130 / 130 | 54 | energy 18 |
-| Dull Cooper | 64% | 140 / 130 | 56 | fire 18 |
+| Dull Cooper | 64% | in den angegebenen Zeilen 140 / 130 | 56 | Feuer 18 |
 | Shadow | 69% | 130 / 140 | 54 | cold 18 |
 | Merkite | 74% | 130 / 140 | 63 | poison 25 |
 | Cooper | 79% | 140 / 150 | 63 | energy 25 |
@@ -104,28 +106,28 @@ Teileschema: `Helm — 15`, `Gloves — 12`, `Gorget — 10`, `Sleeves — 18`, 
 | Mythril | 99% | 170 / 175 | 83 | fire 39 |
 | Black Rock | 99% | 170 / 175 | 83 | cold 39 |
 
-Die Zusammenfassungszeilen für Golden–Black Rock nennen `118/133 Ingots`, während die Rezeptzeilen `120` mit Platemail+Shield oder `115` mit Female Plate+Shield ergeben. Diese Werte widersprechen sich; oben stehen die Mengen der einzelnen Zeilen.
+Für Golden–Black Rock heißen die resultierenden Linien `118/133 ingots`, aber die Summe der angegebenen Rezepte ergibt `120` mit Platemail+Shield oder `115` mit Female Plate+Shield. Dies ist ein Widerspruch zu den angegebenen Bedeutungen; Oben sind zeilenweise Mengen gespeichert.
 
-## Gewöhnliches Leder
+## Glattes Leder
 
-| Gruppe | Gegenstand | Tailoring | Ressource | Anforderung / Verteidigung |
+| Gruppe | Produkt | Schneiderei | Ressource | Anspruch/Verteidigung |
 | --- | --- | ---: | --- | --- |
 | Leather | Cap / Gloves / Gorget | 56 / 60 / 58% | 2 / 3 / 4 cut up lealters | STR 10; physical 1 |
 | Leather | Sleeves / Leggings / Tunic | 61 / 63 / 65% | 6 / 10 / 12 | STR 10; physical 2 / 3 / 5 |
 | Studded | Gloves / Gorget / Sleeves | 70 / 68 / 71% | 8 / 6 / 10 | STR 25; physical 2 / 2 / 3 |
 | Studded | Leggings / Tunic | 73 / 75% | 12 / 14 | STR 25; physical 4 / 6 |
-| Female | Skirt / Bustier / Shorts / Leather Armor | 62 / 64 / 62 / 65% | 6 / 6 / 7 / 8 | Eigenschaften unbekannt |
-| Female studded | Bustier / Female | 74 / 75% | 8 / 10 | Eigenschaften unbekannt |
-| Footwear | Sandals / Shoes / Boots / Thigh | 30 / 25 / 35 / 45% | 4 / 5 / 8 / 10 | Eigenschaften unbekannt |
-| Other | Pillow small / medium / large | 35 / 45 / 55% | 6 / 8 / 12 | Eigenschaften unbekannt |
-| Other | Blank Map | 40% | 1 | Eigenschaften unbekannt |
-| Bags | Bag / Pouch / Backpack | 25 / 25 / 36% | 4 / 4 / 6 | Eigenschaften unbekannt |
+| Weiblich | Rock/Bustier/Shorts/Leder Armor | 62 / 64 / 62 / 65% | 6 / 6 / 7 / 8 | Eigenschaften nicht angegeben |
+| Weibchen besetzt | Bustier/Damen | 74 / 75% | 8 / 10 | Eigenschaften nicht angegeben |
+| Schuhe | Sandalen/Schuhe/Stiefel/Oberschenkel | 30 / 25 / 35 / 45% | 4 / 5 / 8 / 10 | Eigenschaften nicht angegeben |
+| Andere | Kissen klein / mittel / groß | 35 / 45 / 55% | 6 / 8 / 12 | Eigenschaften nicht angegeben |
+| Andere | Leere Karte | 40% | 1 | Eigenschaften nicht angegeben |
+| Taschen | Tasche / Beutel / Backpack | 25 / 25 / 36% | 4 / 4 / 6 | Eigenschaften nicht angegeben |
 
-## Farbiges Leder
+## farbige Haut
 
-Gemeinsames Mengenschema: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leggings 10`, `Tunic 12` oder `Female 12`; ein Set mit einem Brustteil benötigt `37` Leder der entsprechenden Art.
+Allgemeines Mengenschema: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Leggings 10`, `Tunic 12` oder `Female 12`; Set mit einem Latz - `37` Leder der entsprechenden Art.
 
-| Material | Tailoring für Teile / Brustteil | Anforderung | Gesamte Set-Eigenschaften |
+| Material | Schneiderteile/Lätzchen | Anforderung | Endgültige Eigenschaften des Bausatzes |
 | --- | --- | --- | --- |
 | Ophidian | 96% / 97% | INT 140 | physical 25, poison 45, energy 45 |
 | Basilisk | 98% / 99% | INT 140 | physical 37, poison 30, energy 30 |
@@ -133,15 +135,15 @@ Gemeinsames Mengenschema: `Cap 2`, `Gloves 3`, `Gorget 4`, `Sleeves 6`, `Legging
 | Draconian | 98% / 99% | INT 140 | physical 43, fire 30, cold 30 |
 | Nightmare | 99% / 99% | INT 170 | physical 57, fire 40, energy 40 |
 
-## Besondere Sets
+## Spezielle Bausätze
 
-| Set | Anforderungen und Ressourcen |
+| Bausatz | Anforderungen und Ressourcen |
 | --- | --- |
-| Dwarven Armor | Jedes Teil benötigt einen Scroll aus gefährlichen Dungeons, `Holy Wire` (mit Tinkering aus 10 Holy ingots hergestellt) sowie die entsprechenden Rüstungsteile aus Blood Rock, Valorite, Verite, Mythrill und Black Rock. Anforderungen: STR 175, DEX 90; Lebensdauer: 7 Tage. |
-| Elven Armor | Jedes Teil benötigt einen Scroll, ein `Green Band` und die entsprechenden Rüstungsteile aus Valorite, Verite, Mythrill und Black Rock. Anforderungen: DEX 175, INT 80. Die Angaben zum Erhalt von Green Band sind unvollständig. |
-| Necromant Armor | INT 175 ist erforderlich; Rezept und weitere Eigenschaften sind unbekannt. |
-| Wyrm leather | Der Patch ergänzt `Wyrm leather kilt`, `Wyrm leather female studded` und `Wyrm leather boots`; Tailor tools werden auf gewöhnliches Leder angewendet, farbiges Leder muss sich im Backpack befinden. Fertigkeitsanforderungen, Mengen und Eigenschaften sind unbekannt. |
+| Zwerg Armor | Für jeden Teil: Scrollen Sie aus dem gefährlichen Dungeon, `Holy Wire` (Basteln aus 10 Heiligen Barren) und dem entsprechenden Teil der Blood Rock-, Valorite-, Verite-, Mythrill- und Black Rock-Rüstung. Anforderungen STR 175, DEX 90; Lebensdauer 7 Tage. |
+| Elfen Armor | Für jeden Teil: Schriftrolle, `Green Band` und die entsprechenden Teile der Valorite-, Verite-, Mythrill- und Black Rock-Rüstung. Anforderungen DEX 175, INT 80. Die Beschreibung der Green-Band-Beute ist abgeschnitten und daher nicht vollständig. |
+| Nekromant Armor | Die Eigenschaften und Anforderungen INT 175 werden aufgeführt, das Rezept jedoch nicht. |
+| Wyrmleder | Patch fügt `Wyrm leather kilt`, `Wyrm leather female studded`, `Wyrm leather boots` hinzu; Schneiderwerkzeuge werden auf normales Leder aufgetragen, farbiges Leder sollte backpack sein. Fähigkeiten, Mengen und Eigenschaften werden nicht angegeben. |
 
-Siehe auch: [Herstellung](DE-Age-of-Power-Crafting), [Tinkering und Knochenrüstung](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
+Siehe auch: [Handwerk](DE-Age-of-Power-Crafting), [Basteln und Knochenrüstung](DE-Age-of-Power-Crafting-Tinkering), [Ressourcen](DE-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

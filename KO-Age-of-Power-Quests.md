@@ -1,287 +1,301 @@
-# Age of Power — 퀘스트
+[Українська](Age-of-Power-Quests) · [Русский](RU-Age-of-Power-Quests) · [English](EN-Age-of-Power-Quests) · [Deutsch](DE-Age-of-Power-Quests) · [Français](FR-Age-of-Power-Quests) · [Italiano](IT-Age-of-Power-Quests) · [Español](ES-Age-of-Power-Quests) · [繁體中文](ZH-TW-Age-of-Power-Quests) · [日本語](JA-Age-of-Power-Quests) · [한국어](KO-Age-of-Power-Quests)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power - 퀘스트
 
-[Hunter Guild 기본 사항](#hunter-guild-기본-사항) · [퀘스트 NPC 위치](#퀘스트-npc-위치) · [상시 의뢰](#상시-의뢰) · [Britain — Benedict 물약 교환](#britain--benedict-물약-교환) · [상시 Cult 시스템 — Mortram, Van 및 Mika](#상시-cult-시스템--mortram-van-및-mika) · [Shards of the Cult — Mortram — 19.08.2025](#shards-of-the-cult--mortram--19082025)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[사냥꾼 길드 작동 방식](#헌터-길드는-어떻게-운영되나요) · [퀘스트는 어디에 NPC](#퀘스트는-어디에-있나요-npc) · [영구 퀘스트](#영구-작업) · [영국 - 베네딕트: 퀘스트 물약 교환](#영국---베네딕트-퀘스트-포션-교환) · [영구 컬트 시스템 - Mortram, Van and 미카](#영구-컬트-시스템---mortram-van-및-mika) · ["Cult Shards" - Mortram (추가 19.08.2025)](#cult-shards---mortram추가됨-19082025)
 
 
-## Hunter Guild 기본 사항
+## 헌터 길드는 어떻게 운영되나요?
 
-1. 필요한 Hunter Guild NPC를 찾습니다. Xenos, Barton, Nolan, Tyrone은 의뢰를 판매하고 Mark는 의뢰를 제공하며 Mortram은 별도의 Cult 의뢰를 담당합니다.
-2. 이용 가능한 퀘스트 NPC는 이름 앞에 `!`를 표시합니다. 의뢰를 받으면 `?`로 바뀌고 완료하면 `v`로 바뀝니다.
-3. 의뢰에 필요한 Mutant는 붉은 해골과 교차된 뼈로 표시됩니다.
-4. quest deed를 배낭에 보관하십시오. 꺼내면 진행 상황이 취소되며 캐릭터가 죽은 뒤에도 deed는 캐릭터에게 남습니다.
-5. 목표를 완료한 뒤 `v`를 표시하는 NPC에게 돌아갑니다.
+1. 적합한 NPC 사냥꾼 길드를 찾으세요. Xenos, Barton, Nolan 및 Tyrone **판매** 퀘스트; 작업은 Mark에게서 얻을 수 있으며 Mortram은 개별 컬트 작업을 할당합니다. 별도의 수락을 위한 음성 명령은 지정되지 않습니다.
+2. 진행 가능한 퀘스트 NPC의 이름은 `!`로 표시됩니다. 작업을 받은 후 기호는 `?`로 변경되고, 완료 후에는 `v`로 변경됩니다.
+3. 작업에 필요한 돌연변이는 빨간색 두개골과 이미지로 표시되어 있습니다.
+4. backpack의 퀘스트 증서를 게시하지 마세요. 진행이 중단된다는 경고가 표시됩니다. 사망 시 증서는 캐릭터에게 남습니다.
+5. 각 돌연변이의 정확한 출현 위치와 개별 항복 명령은 명시되어 있지 않습니다. 완료 후에는 작업 NPC을 발행한 사람의 `v` 표시를 따르세요.
 
-퀘스트 아이콘에는 `AOP-fonts.zip`이 필요합니다. 의뢰 사이에는 대기 시간이 있으며 02.06.2025에 단축되었습니다.
+작업 아이콘은 아카이브 `AOP-fonts.zip`가 설치된 경우에만 표시됩니다. 2018에 나열된 작업은 영구적으로 사용 가능하다고 합니다. 작업 사이에 시간 초과가 있습니다. 업데이트 02.06.2025는 시간이 단축되었다고 말하지만 정확한 기간은 지정하지 않습니다.
 
-## 퀘스트 NPC 위치
+## 퀘스트는 어디에 있나요 NPC
 
-| NPC | 위치 | 좌표 | 역할 |
+| NPC | 장소 | 좌표 | 무엇을 하는가 |
 | --- | --- | --- | --- |
-| Benedict | Britain | — | quest potions를 받습니다. |
-| Xenos | Yew | `475, 846` | Hunter Guild 의뢰 세 개를 판매합니다. |
-| Barton | Skara Brae | `891, 2390` | Hunter Guild 의뢰 세 개를 판매합니다. |
-| Nolan | Trinsic, Paladin Island | `1983, 2735` | Hunter Guild 의뢰 세 개를 판매합니다. |
-| Tyrone | Britain | — | Hunter Guild 의뢰 네 개를 판매합니다. |
-| Mark | Orc Fort | — | 요새를 지배하는 길드 구성원에게 의뢰 세 개를 제공합니다. |
-| Mortram | Vesper, 중앙 광장 서쪽 | `2857, 808` | Cultist 의뢰, Blood Crossbow 설계도 및 Shards of the Cult. |
-| Van | Vesper, 중앙 광장 서쪽 | `2857, 808` | Blood Crossbow의 poison 및 fire 업그레이드 조리법을 판매합니다. |
-| Mika | Vesper, 중앙 광장 서쪽 | `2857, 808` | Cultist 비밀 문서를 받고 근처 제단을 진행시킵니다. |
+| 베네딕트 | 영국 | — | 퀘스트 물약을 받아들입니다. |
+| 제노스 | 유 | `475, 846` | 헌터 길드 퀘스트 3개를 판매합니다. |
+| 바튼 | 스카라 브레이 | `891, 2390` | 헌터 길드 퀘스트 3개를 판매합니다. |
+| 놀란 | 성기사의 섬 트린식 | `1983, 2735` | 헌터 길드 퀘스트 3개를 판매합니다. |
+| 타이론 | 영국 | — | 헌터 길드 퀘스트 4개를 판매합니다. |
+| 마크 | 오크 요새 | — | 그에게서 세 가지 임무를 받을 수 있으며, 이는 요새를 소유한 길드의 플레이어에게만 제공됩니다. 가격이 지정되지 않았습니다. |
+| 모르트람 | 중앙 광장 서쪽의 베스퍼 | `2857, 808` | 2025에 이교도 퀘스트, 혈석궁 설계도 및 "교단의 파편" 퀘스트가 추가되었습니다. |
+| 밴 | 중앙 광장 서쪽의 베스퍼 | `2857, 808` | Blood Crossbow의 독/불 업그레이드 레시피를 판매합니다. |
+| 미카 | 중앙 광장 서쪽의 베스퍼 | `2857, 808` | 이교도의 비밀 원고를 받아들입니다. 전반적인 진행 상황은 그녀 옆에 있는 제단의 활성화와 관련이 있습니다. |
 
-### NPC 및 지형지물 갤러리
+### NPC 및 랜드마크 갤러리
 
-| 이미지 | NPC | 위치와 좌표 |
+Benedict, Xenos, Barton, Nolan 및 Tyrone의 경우 다이어그램 또는 랜드마크 위치가 표시됩니다. Mark, Mortram, Van 및 Mika용 - 게임 스크린샷 NPC. 좌표는 알려진 위치에만 표시됩니다.
+
+| 이미지 | NPC | 위치 및 좌표 |
 | --- | --- | --- |
-| ![Benedict — Britain](images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain |
+| ![베네딕트 - 영국](images/aop/npc/npc-benedict-britain.jpeg) | 베네딕트 | 영국; 좌표가 지정되지 않았습니다 |
 | ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
 | ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan — Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, Paladin Island; `1983, 2735` |
-| ![Tyrone — Britain](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain |
-| ![Mark — Orc Fort](images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort |
-| ![Mortram — Vesper](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, 중앙 광장 서쪽; `2857, 808` |
-| ![Van — Vesper](images/aop/npc/npc-van-vesper.png) | Van | Vesper, 중앙 광장 서쪽; `2857, 808` |
-| ![Mika — Vesper](images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, 중앙 광장 서쪽; `2857, 808` |
+| ![놀란 - 트린식](images/aop/npc/npc-nolan-trinsic.jpeg) | 놀란 | 성기사의 섬인 트린식(Trinsic); `1983, 2735` |
+| ![타이론 - 영국](images/aop/npc/npc-tyrone-britain.jpeg) | 타이론 | 영국; 좌표가 지정되지 않았습니다 |
+| ![마크 - 오크 요새](images/aop/npc/npc-mark-orc-fort.png) | 마크 | 오크 요새; 좌표가 지정되지 않았습니다 |
+| ![모트람 - 베스퍼](images/aop/npc/npc-mortram-vesper.png) | 모르트람 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
+| ![밴 - 베스페르](images/aop/npc/npc-van-vesper.png) | 밴 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
+| ![미카 - 베스페르](images/aop/npc/npc-mika-vesper.png) | 미카 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
 
-## 상시 의뢰
+## 영구 작업
 
-### Mutant Lord of Abyss
+### 심연의 돌연변이 군주
 
 - **NPC:** `Xenos`
-- **위치:** Yew
+- **장소:** 유
 - **좌표:** `475, 846`
-- **획득:** Xenos에게서 의뢰를 구매하고 quest deed를 배낭에 보관합니다.
-- **목표:** `10 Mutant Lord of Abyss`를 처치합니다. 유효한 대상에는 붉은 해골과 교차된 뼈가 표시됩니다.
-- **완료:** `v` 표시가 나타나면 Xenos에게 돌아갑니다.
-- **보상:** `60 000` gold, `2 000` fame 및 6일 동안 사용할 수 있는 직업별 이름 있는 무기: warrior — `No-Dachi`; mage — `Amethyst Staff`; archer — `Composite bow`.
+- **영수증:** Xenos에서 작업을 구매하세요. 퀘스트 증서는 backpack에 보관되어야 합니다.
+- **목표:** `10 Mutant Lord of Abyss`를 파괴합니다. 원하는 목표는 빨간색 해골과 이미지로 표시됩니다.
+- **항복:** 완료되면 Xenos에 `v` 기호가 나타납니다.
+- **보상:** `60 000` 골드, `2 000` 명성 및 6일 동안 맞춤 클래스 무기: 전사 - `No-Dachi`, 마법사 - `Amethyst Staff`, 궁수 - `Composite bow`.
 
-#### 보상 아이템 유형
+#### 두 개의 수상 삽화
+
+기본 유형 `No-Dachi` 및 `Composite Bow`은 다음과 같습니다. 임시 6일 보상의 색상과 추가 속성은 다를 수 있습니다.
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi 삽화](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow 삽화](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![일러스트 노다치](images/aop/quest/reward-no-dachi-illustration.jpg) | ![일러스트 합성 Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+
+#### 기본 보상 유형 아이콘
+
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi 아이콘](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow 아이콘](images/aop/quest/reward-composite-bow.gif) |
+| ![노다치 아이콘](images/aop/quest/reward-no-dachi.gif) | ![복합 아이콘 Bow](images/aop/quest/reward-composite-bow.gif) |
 
-이 이미지는 기본 아이템 유형을 보여 줍니다. 임시 퀘스트 보상은 색상, 이름 또는 추가 속성이 다를 수 있습니다.
+아이콘은 특정 캐릭터 보상의 색상, 이름, 추가 속성 없이 기본 아이템 유형을 표시합니다.
 
-### Mutant elder gazer
-
-- **NPC:** `Xenos`
-- **위치:** Yew
-- **좌표:** `475, 846`
-- **획득:** Xenos에게 `3 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `15 Mutant elder gazer`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Xenos에게 돌아갑니다.
-- **보상:** `38 000` gold 및 `850` fame.
-
-### Mutant ogre lord
+### 돌연변이 엘더 게이저
 
 - **NPC:** `Xenos`
-- **위치:** Yew
+- **장소:** 유
 - **좌표:** `475, 846`
-- **획득:** Xenos에게 `3 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `15 Mutant ogre lord`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Xenos에게 돌아갑니다.
-- **보상:** `31 500` gold 및 `700` fame.
+- **획득:** `3 000` 골드에 Xenos로부터 작업을 구매하세요. backpack에 저장된 증서.
+- **목표:** `15 Mutant elder gazer`를 파괴합니다.
+- **항복:** 완료되면 Xenos에 `v` 기호가 나타납니다.
+- **상품:** `38 000` 골드 및 `850` 명성.
 
-### Mutant Collector of souls
+### 돌연변이 오우거 군주
 
-- **NPC:** `Barton`
-- **위치:** Skara Brae
-- **좌표:** `891, 2390`
-- **획득:** Barton에게 `5 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `10 Mutant Collector of souls`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Barton에게 돌아갑니다.
-- **보상:** `60 000` gold, `2 000` fame 및 `Lesser potion of weapon master`. 다른 보상 종류에는 `No-Dachi`, `Amber staff`, `Composite bow`가 나열되지만 직업 연결이나 아이템 수량은 없습니다.
+- **NPC:** `Xenos`
+- **장소:** 유
+- **좌표:** `475, 846`
+- **획득:** `3 000` 골드에 Xenos로부터 작업을 구매하세요. backpack에 저장된 증서.
+- **목표:** `15 Mutant ogre lord`를 파괴합니다.
+- **항복:** 완료되면 Xenos에 `v` 기호가 나타납니다.
+- **상품:** `31 500` 골드 및 `700` 명성.
 
-### Mutant basilisk
-
-- **NPC:** `Barton`
-- **위치:** Skara Brae
-- **좌표:** `891, 2390`
-- **획득:** Barton에게 `3 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `15 Mutant basilisk`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Barton에게 돌아갑니다.
-- **보상:** `36 000` gold 및 `800` fame.
-
-### Mutant Fire gargoyle
+### 돌연변이 영혼 수집가
 
 - **NPC:** `Barton`
-- **위치:** Skara Brae
+- **장소:** 브레이 그릴
 - **좌표:** `891, 2390`
-- **획득:** Barton에게 `1 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `20 Mutant Fire gargoyle`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Barton에게 돌아갑니다.
-- **보상:** `21 000` gold 및 `360` fame.
+- **획득:** `5 000` 골드에 Barton에게서 작업을 구매하세요. backpack에 저장된 증서.
+- **목표:** `10 Mutant Collector of souls`를 파괴합니다.
+- **항복:** 완료 후 Barton에 `v` 기호가 나타납니다.
+- **보상:** 보상에는 `60 000` 골드, `2 000` 명성, `Lesser potion of weapon master`라는 두 가지 버전이 있습니다. 두 번째는 클래스 대응 및 항목 수를 설명하지 않고 `No-Dachi`, `Amber staff`, `Composite bow`를 추가로 나열합니다.
 
-### Mutant stone harpy
+### 돌연변이 바실리스크
+
+- **NPC:** `Barton`
+- **장소:** 브레이 그릴
+- **좌표:** `891, 2390`
+- **획득:** `3 000` 골드에 Barton에게서 작업을 구매하세요. backpack에 저장된 증서.
+- **목표:** `15 Mutant basilisk`를 파괴합니다.
+- **항복:** 완료 후 Barton에 `v` 기호가 나타납니다.
+- **상품:** `36 000` 골드 및 `800` 명성.
+
+### 돌연변이 불 가고일
+
+- **NPC:** `Barton`
+- **장소:** 브레이 그릴
+- **좌표:** `891, 2390`
+- **획득:** `1 000` 골드에 Barton에게서 작업을 구매하세요. backpack에 저장된 증서.
+- **목표:** `20 Mutant Fire gargoyle`를 파괴합니다.
+- **항복:** 완료 후 Barton에 `v` 기호가 나타납니다.
+- **상품:** `21 000` 골드 및 `360` 명성.
+
+### 돌연변이 돌 하피
 
 - **NPC:** `Nolan`
-- **위치:** Trinsic, Paladin Island
+- **위치:** 트린식(Trinsic), 성기사 섬
 - **좌표:** `1983, 2735`
-- **획득:** Nolan에게 `1 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `20 Mutant stone harpy`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Nolan에게 돌아갑니다.
-- **보상:** `18 000` gold 및 `300` fame.
+- **영수증:** Nolan으로부터 작업을 `1 000` 골드에 구매하세요. backpack에 저장된 증서.
+- **목표:** `20 Mutant stone harpy`를 파괴합니다.
+- **항복:** 완료 후 Nolan의 `v` 기호가 나타납니다.
+- **상품:** `18 000` 골드 및 `300` 명성.
 
-### Mutant ancient brown wyrm
+### 돌연변이 고대 갈색 벌레
 
 - **NPC:** `Nolan`
-- **위치:** Trinsic, Paladin Island
+- **위치:** 트린식(Trinsic), 성기사 섬
 - **좌표:** `1983, 2735`
-- **획득:** Nolan에게 `5 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `10 Mutant ancient brown wyrm`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Nolan에게 돌아갑니다.
-- **보상:** `120 000` gold, `4 000` fame 및 6일 동안 사용할 수 있는 직업별 이름 있는 무기: warrior — `No-Dachi`; mage — `Amber staff`; archer — `Composite bow`.
+- **영수증:** Nolan으로부터 작업을 `5 000` 골드에 구매하세요. backpack에 저장된 증서.
+- **목표:** `10 Mutant ancient brown wyrm`를 파괴합니다.
+- **항복:** 완료 후 Nolan의 `v` 기호가 나타납니다.
+- **보상:** `120 000` 골드, `4 000` 명성 및 6일 동안 맞춤 클래스 무기: 전사 - `No-Dachi`, 마법사 - `Amber staff`, 궁수 - `Composite bow`.
 
-### Mutant elder lich
+### 돌연변이 엘더 리치
 
 - **NPC:** `Nolan`
-- **위치:** Trinsic, Paladin Island
+- **위치:** 트린식(Trinsic), 성기사 섬
 - **좌표:** `1983, 2735`
-- **획득:** Nolan에게 `3 000` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `15 Mutant elder lich`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Nolan에게 돌아갑니다.
-- **보상:** `45 000` gold 및 `1 000` fame.
+- **영수증:** Nolan으로부터 작업을 `3 000` 골드에 구매하세요. backpack에 저장된 증서.
+- **목표:** `15 Mutant elder lich`를 파괴합니다.
+- **항복:** 완료 후 Nolan의 `v` 기호가 나타납니다.
+- **상품:** `45 000` 골드 및 `1 000` 명성.
 
-### Giant rat
-
-- **NPC:** `Tyrone`
-- **위치:** Britain
-- **좌표:** —
-- **획득:** Tyrone에게서 의뢰를 받고 deed를 배낭에 보관합니다.
-- **목표:** `10 Giant rat`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Tyrone에게 돌아갑니다.
-- **보상:** —
-
-### Mutant bone Magi
+### 거대 쥐
 
 - **NPC:** `Tyrone`
-- **위치:** Britain
-- **좌표:** —
-- **획득:** Tyrone에게 `500` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `10 Mutant bone Magi`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Tyrone에게 돌아갑니다.
-- **보상:** `3 600` gold 및 `70` fame.
+- **장소:** 영국
+- **획득:** Tyrone에게서 획득합니다. 가격과 정확한 상호 작용 방법은 표시되지 않습니다. backpack에 저장된 증서.
+- **목표:** `10 Giant rat`를 파괴합니다.
+- **항복:** 완료 후 Tyrone에 `v` 표시가 나타납니다.
 
-### Mutant skeletal knight
+### 돌연변이 뼈 마법사
 
 - **NPC:** `Tyrone`
-- **위치:** Britain
-- **좌표:** —
-- **획득:** Tyrone에게 `500` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `15 Mutant skeletal knight`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Tyrone에게 돌아갑니다.
-- **보상:** `15 700` gold 및 `350` fame.
+- **장소:** 영국
+- **영수증:** `500` 골드에 Tyrone으로부터 임무를 구매하세요. backpack에 저장된 증서.
+- **목표:** `10 Mutant bone Magi`를 파괴합니다.
+- **항복:** 완료 후 Tyrone에 `v` 표시가 나타납니다.
+- **상품:** `3 600` 골드 및 `70` 명성.
 
-### Mutant mummy
+### 돌연변이 해골 기사
 
 - **NPC:** `Tyrone`
-- **위치:** Britain
-- **좌표:** —
-- **획득:** Tyrone에게 `500` gold를 지불하고 의뢰를 구매한 뒤 deed를 배낭에 보관합니다.
-- **목표:** `15 Mutant mummy`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Tyrone에게 돌아갑니다.
-- **보상:** `11 200` gold 및 `245` fame.
+- **장소:** 영국
+- **영수증:** `500` 골드에 Tyrone으로부터 임무를 구매하세요. backpack에 저장된 증서.
+- **목표:** `15 Mutant skeletal knight`를 파괴합니다.
+- **항복:** 완료 후 Tyrone에 `v` 표시가 나타납니다.
+- **상품:** `15 700` 골드 및 `350` 명성.
 
-### Fire lord
+### 돌연변이 미라
+
+- **NPC:** `Tyrone`
+- **장소:** 영국
+- **영수증:** `500` 골드에 Tyrone으로부터 임무를 구매하세요. backpack에 저장된 증서.
+- **목표:** `15 Mutant mummy`를 파괴합니다.
+- **항복:** 완료 후 Tyrone에 `v` 표시가 나타납니다.
+- **상품:** `11 200` 골드 및 `245` 명성.
+
+### 불의 군주
 
 - **NPC:** `Mark`
-- **위치:** Orc Fort
-- **좌표:** —
-- **획득:** Orc Fort를 지배하는 길드의 구성원이 되어 Mark에게서 의뢰를 받고 deed를 배낭에 보관합니다.
-- **목표:** `20 Fire lord`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Mark에게 돌아갑니다.
-- **보상:** —
+- **위치:** 오크 요새
+- **접근 조건:** 오크 요새를 소유한 길드의 플레이어에게만 해당됩니다.
+- **얻기:** Mark에게서 얻습니다. 비용과 정확한 상호 작용 방법은 표시되지 않습니다. backpack에 저장된 증서.
+- **목표:** `20 Fire lord`를 파괴합니다.
+- **항복:** 완료 후 마크에 `v` 기호가 나타납니다.
+- **보상:** Gold, 명성 및 특별 아이템은 이 퀘스트에 나열되지 않습니다.
 
-### White wyrm
-
-- **NPC:** `Mark`
-- **위치:** Orc Fort
-- **좌표:** —
-- **획득:** Orc Fort를 지배하는 길드의 구성원이 되어 Mark에게서 의뢰를 받고 deed를 배낭에 보관합니다.
-- **목표:** `15 White wyrm`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Mark에게 돌아갑니다.
-- **보상:** —
-
-### Flame bird
+### 흰벌레
 
 - **NPC:** `Mark`
-- **위치:** Orc Fort
-- **좌표:** —
-- **획득:** Orc Fort를 지배하는 길드의 구성원이 되어 Mark에게서 의뢰를 받고 deed를 배낭에 보관합니다.
-- **목표:** `15 Flame bird`를 처치합니다.
-- **완료:** `v` 표시가 나타나면 Mark에게 돌아갑니다.
-- **보상:** Gold, fame, `Orc's warrior mask`, `Orc's archer mask`, `Orc's mage mask`; 수량과 선택 규칙은 명시되어 있지 않습니다.
+- **위치:** 오크 요새
+- **접근 조건:** 오크 요새를 소유한 길드의 플레이어에게만 해당됩니다.
+- **얻기:** Mark에게서 얻습니다. 비용과 정확한 상호 작용 방법은 표시되지 않습니다. backpack에 저장된 증서.
+- **목표:** `15 White wyrm`를 파괴합니다.
+- **항복:** 완료 후 마크에 `v` 기호가 나타납니다.
+- **보상:** Gold, 명성 및 특별 아이템은 이 퀘스트에 나열되지 않습니다.
 
-## Britain — Benedict 물약 교환
+### 불꽃새
+
+- **NPC:** `Mark`
+- **위치:** 오크 요새
+- **접근 조건:** 오크 요새를 소유한 길드의 플레이어에게만 해당됩니다.
+- **얻기:** Mark에게서 얻습니다. 비용과 정확한 상호 작용 방법은 표시되지 않습니다. backpack에 저장된 증서.
+- **목표:** `15 Flame bird`를 파괴합니다.
+- **항복:** 완료 후 마크에 `v` 기호가 나타납니다.
+- **보상:** 골드, 명성, `Orc's warrior mask`, `Orc's archer mask`, `Orc's mage mask`를 나열하지만 금액, 가면 수 또는 선택 규칙은 지정하지 않습니다.
+
+## 영국 - 베네딕트: 퀘스트 포션 교환
 
 - **NPC:** `Benedict`
-- **위치:** Britain
-- **좌표:** —
-- **획득:** Benedict에게 quest potions를 가져갑니다.
-- **목표:** Benedict에게 quest potions를 줍니다.
-- **완료:** Benedict와 교환합니다.
-- **보상:** `essence of fireproof` 및 `10 000` gold.
+- **위치:** 영국; 좌표가 지정되지 않았습니다.
+- **영수증:** 베네딕트와 퀘스트 포션을 교환하는 내용입니다. 이 섹션에서는 물약 자체를 얻는 방법을 설명하지 않습니다.
+- **가져갈 것:** 퀘스트 물약; 정확한 이름과 수량은 지정되지 않았습니다.
+- **실행 위치:** 특정 실행 영역이나 살해 대상이 지정되지 않습니다.
+- **보상:** 라인에는 `essence of fireproof` 및 `10 000` 골드가 나열되어 있습니다. 에센스의 양이 명시되지 않음
+게임 내 스크린샷에는 개별 퀘스트 포션 아이콘이 아닌 NPC 베네딕트가 표시됩니다.
 
 ![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
-## 상시 Cult 시스템 — Mortram, Van 및 Mika
+## 영구 컬트 시스템 - Mortram, Van 및 Mika
 
-NPC 세 명 모두 Vesper 중앙 광장 서쪽 `2857, 808`에 있습니다.
+이 기사는 개별 작업 완료 기한을 제외하고 시스템을 영구적이며 시간 제한 없이 직접 호출합니다. 세 곳 모두 중앙 광장 서쪽의 베스퍼(좌표 `2857, 808`)에 위치해 있습니다.
 
-### Cultists
+### 이교도의 모습
 
-![Cultist 종류](images/aop/quest/cultist-reference.png)
+이미지는 상징적인 NPC의 세 가지 변형을 보여줍니다. 이름의 철자는 수정 없이 그대로 유지되었습니다.
 
-### Mortram
+![광신도 옵션](images/aop/quest/cultist-reference.png)
+
+### 모르트람
 
 - **NPC:** `Mortram`
-- **위치:** Vesper, 중앙 광장 서쪽
+- **위치:** 베스페르(Vesper), 중앙 광장 서쪽
 - **좌표:** `2857, 808`
-- **획득:** Mortram과 대화합니다.
-- **목표:** Britain의 주요 던전에 있는 특히 위험한 Cult 구성원을 사냥합니다.
-- **완료:** 의뢰를 마친 뒤 Mortram에게 돌아갑니다.
-- **보상:** Gold 및 Blood Crossbow 제작 설계도.
+- **제공 내용:** 특히 위험한 컬트 구성원을 죽이는 사냥꾼 길드의 퀘스트
+- **개별 과제 목록:** 이름, 과제 수, 정확한 목표는 표시되지 않습니다.
+- **영수증:** Mortram을 통해; 별도의 명령, 가격 및 정확한 조치가 지정되지 않습니다.
+- **목표를 찾을 수 있는 곳:** 새로운 상징인 NPC는 거의 모든 영국 주요 던전에서 발견됩니다. 정확한 좌표는 표시되지 않습니다
+- **수락/항복 명령:** 지정되지 않음; 특정 문구나 일반적인 사냥꾼 행위가 사용되고 있다고 주장할 수는 없습니다.
+- **보상:** Gold, 정확한 수량은 미지정, 블러드 크로스보우 제작 설계도
 
-### Van
+### 봉고차
 
 - **NPC:** `Van`
-- **위치:** Vesper, 중앙 광장 서쪽
-- **좌표:** `2857, 808`
-- **획득:** Blood Crossbow용 poison 업그레이드 조리법 또는 hot-blood/fire 업그레이드 조리법을 구매합니다. [무기 조리법](KO-Age-of-Power-Crafting-Weapons)도 참고하십시오.
-- **목표:** 길들일 수 있는 위험한 독성 생물에게서 poison 재료를 얻거나 강력한 fire 생물에게서 hot blood를 얻습니다.
-- **완료:** 선택한 Blood Crossbow 업그레이드를 제작합니다.
-- **보상:** 피해, 속도 및 추가 속성이 높지만 수명이 크게 짧아진 Blood Crossbow.
+- **위치:** 중앙 광장 서쪽의 베스퍼(Vesper); `2857, 808`
+- **판매 품목:** 혈석궁의 독 업그레이드 레시피 및 열혈/불 업그레이드 레시피
+- **독 성분을 얻을 수 있는 곳:** 가장 위험한 길들인 독성 생물로부터; 정확한 NPC/드롭율이 지정되지 않음
+- **뜨거운 피를 얻을 수 있는 곳:** 가장 강한 불 생물로부터; 정확한 NPC/드롭율이 지정되지 않음
+- **효과:** 피해량과 속도가 증가하고 속성이 추가됩니다. 무기 수명이 눈에 띄게 감소합니다.
+- **가격 및 정확한 수량:** —; 다양한 제작 방식은 [무기](KO-Age-of-Power-Crafting-Weapons) 페이지에 표시됩니다.
 
-### Mika와 제단
+### 미카와 제단
 
 - **NPC:** `Mika`
-- **위치:** Vesper, 중앙 광장 서쪽
-- **좌표:** `2857, 808`
-- **획득:** Britain의 주요 던전에 있는 Cult NPC가 떨어뜨리는 비밀 문서를 모읍니다.
-- **목표:** 문서를 Mika에게 건네 공동 제단 활성화를 진행합니다.
-- **완료:** 제단의 불꽃 4개가 모두 타오르고 오망성이 피로 덮이면 오망성 중앙에 우두머리 위치 힌트가 나타납니다.
-- **보상:** Mika가 각 문서에 대한 대금을 지급합니다.
+- **위치:** 중앙 광장 서쪽의 베스퍼(Vesper); `2857, 808`
+- **가져갈 것:** 이교도를 처치할 때 떨어질 수 있는 비밀 원고
+- **얻을 수 있는 곳/완성할 수 있는 곳:** 원고는 영국의 거의 모든 주요 던전에서 찾을 수 있는 새로운 상징적인 NPC에서 드롭될 수 있습니다. 정확한 좌표와 드랍률은 표시되지 않습니다.
+- **시작하는 방법:** 별도의 공식 업무 수락, 비용 및 구두 명령은 설명되지 않습니다.
+- **행동/전달 명령:** 원고를 미카에게 건네줍니다. 개별 음성 명령과 정확한 인터페이스는 지정되지 않습니다.
+- **지불:** Mika는 각 사본에 대해 비용을 지불합니다. 금액이 지정되지 않음
+- **일반 목적:** 원고의 이전은 제단을 연구하고 활성화하는 전반적인 과정을 발전시킵니다. 정확한 회계 공식은 명시되어 있지 않습니다.
+- **보스 등장 시:** 제단의 4 불이 모두 타오르고 오각형이 피로 뒤덮일 때; 원고의 정확한 수치 기준은 지정되지 않았습니다.
+- **나타나는 곳:** 미카 옆에 있는 오각형 중앙에 단서가 나타납니다. 보스의 좌표가 미리 지정되지 않음
 
 #### 제단 상태
 
+제단은 활성화 전과 전체 진행 완료 후 표시됩니다. 이러한 이미지는 원고의 정확한 수치 임계값보다는 시스템 상태를 전달합니다.
+
 | 비활성 제단 | 활성화된 제단 |
 | --- | --- |
-| ![비활성 Cult 제단](images/aop/quest/cult-altar-inactive.png) | ![활성화된 Cult 제단](images/aop/quest/cult-altar-active.png) |
+| ![비활성 제단](images/aop/quest/cult-altar-inactive.png) | ![활성화된 제단](images/aop/quest/cult-altar-active.png) |
 
-## Shards of the Cult — Mortram — 19.08.2025
+## "Cult Shards" - Mortram(추가됨 19.08.2025)
 
 - **NPC:** `Mortram`
-- **위치:** Vesper, 중앙 광장 서쪽
+- **위치:** 베스페르(Vesper), 중앙 광장 서쪽
 - **좌표:** `2857, 808`
-- **획득:** Mortram에게서 Hunter Guild 의뢰를 받습니다.
-- **목표:** 여러 던전에 있는 Cult 영혼의 유령 잔해인 `Void Remnant`를 파괴합니다.
-- **완료:** Mortram에게 돌아갑니다.
-- **보상:** Gold; archer — 균형 잡힌 활; warrior — 방패; mage — 마법사 모자.
+- **획득:** Mortram과 관련된 새로운 Hunter's Guild 퀘스트로 명명되었습니다. 정확한 상호 작용, 음성 명령 및 가격이 지정되지 않았습니다.
+- **목표:** 파괴 `Void Remnant` - 다양한 던전에 나타나는 이교도 영혼의 유령 잔재
+- **위치:** 다양한 던전; 정확한 목록과 좌표는 표시되지 않습니다
+- **수상 대상:** Mortram; 항복의 정확한 조치는 명시되어 있지 않습니다.
+- **보상:** Gold, 정확한 금액은 지정되지 않았습니다. 궁수 - 균형 잡힌 활, 전사 - 방패, 마법사 - 마법사의 모자; 정확한 명칭이나 특성은 기재되어 있지 않습니다.
 
-과거의 날짜 지정 이벤트는 [퀘스트 보관함](KO-Age-of-Power-Quest-Archive)에 있습니다. 함께 보기: [Age of Power](KO-Age-of-Power), [콘솔 명령어](KO-Age-of-Power-Console-Commands), [제작](KO-Age-of-Power-Crafting).
+지난 이벤트는 [퀘스트 보관함](KO-Age-of-Power-Quest-Archive)에 있습니다. 참고: [Age of Power](KO-Age-of-Power), [콘솔 명령](KO-Age-of-Power-Console-Commands), [제작](KO-Age-of-Power-Crafting).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

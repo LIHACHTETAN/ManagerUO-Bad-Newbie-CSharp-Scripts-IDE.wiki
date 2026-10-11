@@ -1,15 +1,17 @@
-# Age of Power — галерея расходников и Tailoring
+[Українська](Age-of-Power-Crafting-Consumables-Gallery) · [Русский](RU-Age-of-Power-Crafting-Consumables-Gallery) · [English](EN-Age-of-Power-Crafting-Consumables-Gallery) · [Deutsch](DE-Age-of-Power-Crafting-Consumables-Gallery) · [Français](FR-Age-of-Power-Crafting-Consumables-Gallery) · [Italiano](IT-Age-of-Power-Crafting-Consumables-Gallery) · [Español](ES-Age-of-Power-Crafting-Consumables-Gallery) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) · [日本語](JA-Age-of-Power-Crafting-Consumables-Gallery) · [한국어](KO-Age-of-Power-Crafting-Consumables-Gallery)
+
+# Age of Power — галерея розхідників та Tailoring
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Tailoring cloth](#tailoring-cloth) · [Alchemy](#alchemy) · [Magic-resist elixirs](#magic-resist-elixirs) · [Cooking](#cooking)
+[Тканина для пошиття одягу](#пошив-полотна) · [Алхімія](#алхімія) · [Еліксири проти магії](#еліксири-проти-магії) · [Кулінарія](#кулінарія)
 
 
-Галерея готовых предметов Tailoring, Alchemy и Cooking Age of Power.
+Галерея готових предметів Tailoring, Alchemy та Cooking Age of Power.
 
-[← Рецепты и параметры](Age-of-Power-Crafting-Consumables) · [Все разделы крафта](Age-of-Power-Crafting) · [Ресурсы](Age-of-Power-Resources)
+[← Рецепти та параметри](Age-of-Power-Crafting-Consumables) · [Всі розділи крафту](Age-of-Power-Crafting) · [Ресурси](Age-of-Power-Resources)
 
-## Tailoring cloth
+## Пошив полотна
 
 | Вид | Результат |
 |---|---|
@@ -71,7 +73,7 @@
 | ![Fancy Pink Rugs — Age of Power](images/aop/crafting/consumables/fancy-pink-rugs.jpg) | **Fancy Pink Rugs** |
 | ![Fancy Pink/Blue Rugs — Age of Power](images/aop/crafting/consumables/fancy-pink-blue-rugs.jpg) | **Fancy Pink/Blue Rugs** |
 
-## Alchemy
+## Алхімія
 
 | Вид | Результат |
 |---|---|
@@ -101,7 +103,7 @@
 | ![Stone of Valor — Age of Power](images/aop/crafting/consumables/stone-of-valor.png) | **Stone of Valor** |
 | ![Sapphire Stone — Age of Power](images/aop/crafting/consumables/sapphire-stone.png) | **Sapphire Stone** |
 
-## Magic-resist elixirs
+## Еліксири проти магії
 
 | Вид | Результат |
 |---|---|
@@ -118,7 +120,7 @@
 | ![Medium Energy Elixir — Age of Power](images/aop/crafting/consumables/medium-cold-elixir.png) | **Medium Energy Elixir** |
 | ![Huge Energy Elixir — Age of Power](images/aop/crafting/consumables/huge-cold-elixir.png) | **Huge Energy Elixir** |
 
-## Cooking
+## Кулінарія
 
 | Вид | Результат |
 |---|---|
@@ -154,4 +156,4 @@
 | ![Leg of Lamb — Age of Power](images/aop/crafting/consumables/leg-of-lamb.gif) | **Leg of Lamb** |
 | ![Cut of ribs — Age of Power](images/aop/crafting/consumables/cut-of-ribs.gif) | **Cut of ribs** |
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

@@ -1,19 +1,21 @@
-# Age of Power — Tailoring, Alchemy и Cooking
+[Українська](Age-of-Power-Crafting-Consumables) · [Русский](RU-Age-of-Power-Crafting-Consumables) · [English](EN-Age-of-Power-Crafting-Consumables) · [Deutsch](DE-Age-of-Power-Crafting-Consumables) · [Français](FR-Age-of-Power-Crafting-Consumables) · [Italiano](IT-Age-of-Power-Crafting-Consumables) · [Español](ES-Age-of-Power-Crafting-Consumables) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Consumables) · [日本語](JA-Age-of-Power-Crafting-Consumables) · [한국어](KO-Age-of-Power-Crafting-Consumables)
+
+# Age of Power - Tailoring, Alchemy та Cooking
 
 [Age of Power](Age-of-Power) · [Sources](Age-of-Power-Sources)
 
-[Tailoring — изделия из ткани](#tailoring--изделия-из-ткани) · [Alchemy — зелья и камни](#alchemy--зелья-и-камни) · [Пропитка магических доспехов](#пропитка-магических-доспехов) · [Cooking](#cooking)
+[Tailoring — вироби з тканини](#tailoring---вироби-з-тканини) · [Alchemy — зілля та каміння](#alchemy---зілля-та-каміння) · [Просочення магічних обладунків](#просочення-магічних-обладунків) · [Cooking](#кулінарія)
 
 
-[галерея результатов крафта →](Age-of-Power-Crafting-Consumables-Gallery)
+[галерея результатів крафту →](Age-of-Power-Crafting-Consumables-Gallery)
 
-## Tailoring — изделия из ткани
+## Tailoring - вироби з тканини
 
-Формат в компактных строках: `изделие — Tailoring%; cut cloth`.
+Формат у компактних рядках: `изделие — Tailoring%; cut cloth`.
 
-### Головные уборы
+### Головні убори
 
-| Изделие | Tailoring | Cut cloth |
+| Виріб | Tailoring | Cut cloth |
 | --- | ---: | ---: |
 | Bandana | 1% | 2 |
 | Skullcap | 1% | 3 |
@@ -24,19 +26,19 @@
 | Jester Hat / Wizard Hat | 7% | 15 |
 | Bandana Agility | Tailoring 99%, Magery 99%, Archery 99% | 2 Green Band + 50 Bloodmoss + 50 Mandrake |
 
-### Одежда и постельные принадлежности
+### Одяг та постільні речі
 
-| Группа | Изделия — Tailoring%; cut cloth |
+| Група | Вироби - Tailoring%; cut cloth |
 | --- | --- |
 | Body | Body Sash — 4;4 · Half Apron — 22;6 · Full Apron — 31;10 · Capuche — 80;50 · Short Capuche — 80;50 |
-| Special | Quality Hood — `?%; ? cut cloth`; значения не указаны |
+| Special | Quality Hood - `?%; ? cut cloth`; значення не вказано |
 | Bedding | Pillow — 25;4 · Folded Blanket — 30;6 · Bedroll — 30;7 · Folded Sheet — 34;5 |
 | Pants | Short Pants — 19;6 · Kilt — 22;8 · Long Pants — 27;8 · Skirt — 31;10 |
 | Clothes | Doubtet — 16;6 · Plain Shirt — 22;8 · Fancy Shirt — 27;28 · Plain Dress — 36;10 · Tunic — 10;12 · Fancy Dress — 13;12 · Surcoat — 9;14 · Cloak — 45;14 · Robe — 59;16 · Jester suit — 49;24 |
 
-### Декорации
+### Декорації
 
-| Изделие | Варианты | Tailoring | Cut cloth |
+| Виріб | Варіанти | Tailoring | Cut cloth |
 | --- | ---: | --- | ---: |
 | Small Banner | 1 | 60% | 20 |
 | Banner | 3 | 65 / 70 / 75% | 30 |
@@ -45,13 +47,13 @@
 | Tapestry | 4 | 91% | 70 |
 | Rug | 8 | 80% | 30 |
 
-Страница Tailoring index самостоятельных дополнительных рецептов не указывает.
+Сторінка Tailoring index самостійних додаткових рецептів не вказує.
 
-## Alchemy — зелья и камни
+## Alchemy - зілля та каміння
 
-Для обычного изготовления нужны mortar/pestle, reagent и сосуд.
+Для звичайного виготовлення потрібні mortar/pestle, reagent та посудина.
 
-| Изделие | Alchemy | Реагенты | Назначение |
+| Виріб | Alchemy | Реагенти | Призначення |
 | --- | ---: | --- | --- |
 | Greater Heal / Heal / Lesser Heal | 85 / 45 / 30% | 7 / 3 / 1 Ginseng | HP |
 | Total Refresh / Refresh | 50 / 25% | 5 / 1 Black Pearl | Stamina |
@@ -61,19 +63,19 @@
 | Greater Strength / Strength | 70 / 40% | 5 / 2 Mandrake | Strength |
 | Greater / Explosion / Lesser Explosion | 85 / 40 / 25% | 10 / 5 / 3 Sulfurous Ash | Explosion |
 | Nightsight | 1% | 1 Spider Silk | Night sight |
-| Shrink | 90% | Batwing + Wyrm heart; количества не указаны | Pet shrink |
-| Lesser Shrink | 85% | Batwing; количество не указано | Pet shrink |
+| Шрінк | 90% | Batwing + Wyrm heart; кількості не вказано | Pet shrink |
+| Lesser Shrink | 85% | Batwing; кількість не вказано | Pet shrink |
 | Stone of Justice | 90% | 100 Emeralds | Elven robe component |
 | Stone of Valor | 90% | 100 Rubies | Nightmare robe component |
 | Sapphire Stone | 90% | 100 Star Sapphires | Katana of Spirit component |
 
-Книга Alchemy находится в Moonglow, координаты `4685, 1408`.
+Книга Alchemy знаходиться в Moonglow, координати `4685, 1408`.
 
-## Пропитка магических доспехов
+## Просочення магічних обладунків
 
-Все варианты требуют `Heating Stand + Empty Vessel`.
+Усі варіанти вимагають `Heating Stand + Empty Vessel`.
 
-| Тип / уровень | Alchemy | Ingots | Бонус |
+| Тип / рівень | Alchemy | Ingots | Бонус |
 | --- | ---: | --- | ---: |
 | Cold Lesser | 95% | 18 Dull Coper + 4 Agapite + 6 Bronze + 1 Gold + 1 Mithril | cold +2 |
 | Cold Medium | 96% | 27 Dull Coper + 6 Agapite + 8 Bronze + 2 Gold + 3 Mithril | cold +3 |
@@ -88,13 +90,13 @@
 | Energy Medium | 96% | 27 Shadow + 9 Silver + 6 Blood Rock + 3 Black Rock + 2 Gold | energy +3 |
 | Energy Huge | 98% | 36 Shadow + 12 Silver + 8 Blood Rock + 4 Black Rock + 3 Gold | energy +4 |
 
-## Cooking
+## Кулінарія
 
-Числовые количества и required skill в указанных данных не указаны.
+Числові кількості та необхідний skill у зазначених даних не вказані.
 
-### Заготовки
+### Заготівлі
 
-| Первый компонент | Действие / второй компонент | Результат |
+| Перший компонент | Дія/другий компонент | Результат |
 | --- | --- | --- |
 | Wheat | Mill | Sack of flour |
 | Water | Flour | Dough |
@@ -102,9 +104,9 @@
 | Flour | Sweet dough | Cake mix |
 | Sweet dough | Honey | Cookie mix |
 
-### Uncooked dishes
+### Необроблені страви
 
-| Основа | Второй компонент | Результат |
+| фундамент | Другий компонент | Результат |
 | --- | --- | --- |
 | Dough | Egg | Uncooked quiche |
 | Dough | Raw meat | Unbaked meat pie |
@@ -115,16 +117,16 @@
 | Dough | Apple | Unbaked apple pie |
 | Dough | Pumpkin | Unbaked pumpkin pie |
 
-Heat превращает Dough, Cookie mix, Cake mix, Sweet dough и перечисленные uncooked dishes в соответствующие baked items. Также Heat готовит Raw Bird, Chicken leg, Fish steak, Eggs, Raw lamb и Raw ribs.
+Heat перетворює Dough, Cookie mix, Cake mix, Sweet dough та перераховані uncooked dishes у відповідні baked items. Також Heat готує Raw Bird, Chicken leg, Fish steak, Eggs, Raw lamb і Raw ribs.
 
-Дополнительно перечислены French/loaf bread из dough; quiche; pies с apple, peach, Fruit Basket, ribs и pumpkin; pizzas с sausages, cheese и ribs; cake/muffins из Sweet; Bowl corn; Bowl peaches; Bowl lettuce; stuffed Bird с apple, coconut, banana, wine, lemon или grape; напитки.
+Додатково перераховані French/loaf bread з dough; quiche; pies з apple, peach, Fruit Basket, ribs і pumpkin; pizzas з sausages, cheese та ribs; cake/muffins з Sweet; Bowl corn; Bowl peaches; Bowl lettuce; stuffed Bird з apple, coconut, banana, wine, lemon або grape; напої.
 
-### Неопределённости Cooking
+### Невизначеності Cooking
 
-- Структурная таблица говорит `Sweet dough + Honey → Cookie mix`, а текст — `Sweet dough + Bowl flour`; формулировки противоречат друг другу.
-- Ale/Pitcher ale скрыты как `…`, Absent назван секретом.
-- Без указанных quantities/skill Wiki не подставляет значения.
+- Структурна таблиця говорить `Sweet dough + Honey → Cookie mix`, а текст - `Sweet dough + Bowl flour`; формулювання суперечать одне одному.
+- Ale/Pitcher ale приховані як `…`, Absent названий секретом.
+- Без зазначених quantities/skill Wiki не має значення.
 
-См. также: [крафт](Age-of-Power-Crafting), [кожа и доспехи](Age-of-Power-Crafting-Armor), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурсы](Age-of-Power-Resources).
+Також дивіться: [крафт](Age-of-Power-Crafting), [шкіра та обладунки](Age-of-Power-Crafting-Armor), [Tinkering](Age-of-Power-Crafting-Tinkering), [ресурси](Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

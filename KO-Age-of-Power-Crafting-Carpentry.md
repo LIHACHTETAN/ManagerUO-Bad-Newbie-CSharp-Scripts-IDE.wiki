@@ -1,19 +1,21 @@
-# Age of Power — Carpentry 제작
+[Українська](Age-of-Power-Crafting-Carpentry) · [Русский](RU-Age-of-Power-Crafting-Carpentry) · [English](EN-Age-of-Power-Crafting-Carpentry) · [Deutsch](DE-Age-of-Power-Crafting-Carpentry) · [Français](FR-Age-of-Power-Crafting-Carpentry) · [Italiano](IT-Age-of-Power-Crafting-Carpentry) · [Español](ES-Age-of-Power-Crafting-Carpentry) · [繁體中文](ZH-TW-Age-of-Power-Crafting-Carpentry) · [日本語](JA-Age-of-Power-Crafting-Carpentry) · [한국어](KO-Age-of-Power-Crafting-Carpentry)
 
-[Age of Power](KO-Age-of-Power) · [Sources](Age-of-Power-Sources)
+# Age of Power — 목공
 
-[목재 판자](#목재-판자) · [탁자와 카운터](#탁자와-카운터) · [용기와 가구](#용기와-가구) · [의자와 벤치](#의자와-벤치) · [유색 판자 가구](#유색-판자-가구) · [Piano 부품](#piano-부품) · [간판](#간판) · [방패와 기타 물품](#방패와-기타-물품) · [지팡이와 도구](#지팡이와-도구) · [추가 설치물](#추가-설치물)
+[Age of Power](KO-Age-of-Power) · [출처](KO-Age-of-Power-Sources)
+
+[보드](#무대) · [테이블 및 카운터](#테이블과-카운터) · [상자 및 가구](#상자-및-가구) · [의자 및 벤치](#의자와-벤치) · [색칠판 가구](#컬러-보드로-만든-가구) · [피아노 부품](#피아노-부품) · [표지판](#손짓) · [방패 및 물건](#방패와-물건) · [지팡이 및 도구](#지팡이와-도구) · [애드온](#애드온)
 
 
-> 이름과 배합이 같은 외형은 한 행으로 합치고 형태 수를 표시합니다.
+> 이름과 레시피가 동일한 시각적 옵션은 옵션 수와 함께 한 줄에 요약됩니다.
 
-[이미지 갤러리 →](KO-Age-of-Power-Crafting-Carpentry-Gallery)
+[사용 가능한 이미지 갤러리 →](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 
-## 목재 판자
+## 무대
 
-모든 목재 유형에서 각각 `2 / 7 / 10 / 20 logs`로 `1 / 5 / 10 / 20 boards`를 제작할 수 있습니다.
+각 트리에 대해 `1 / 5 / 10 / 20 boards`는 각각 `2 / 7 / 10 / 20 logs`에서 만들어질 수 있습니다.
 
-| 목재 | 1 / 5 / 10 / 20 boards의 Carpentry |
+| 나무 | 1 / 5 / 10 / 20 보드 목공 |
 | --- | --- |
 | Normal | 1 / 10 / 15 / 30% |
 | Pitch | 30 / 31 / 32 / 33% |
@@ -34,11 +36,11 @@
 | Fumed | 90 / 91 / 93 / 94% |
 | Holy | 95 / 96 / 98 / 99% |
 
-Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
+Fumed의 경우 `92` 간격과 Holy의 경우 `97` 간격은 채워지지 않은 상태로 남아 있습니다.
 
-## 탁자와 카운터
+## 테이블과 카운터
 
-| 물품 | 형태 | 자원 | 기술 |
+| 제품 | 옵션 | 자원 | 스킬 |
 | --- | ---: | --- | --- |
 | Counter block | 2 | 15 boards | Carpentry 43% |
 | Counter section | 2 | 11 boards | Carpentry 43% |
@@ -47,11 +49,11 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 | Oak table | 4 | 50 boards | Carpentry 61% |
 | Oak section | 2 | 40 boards | Carpentry 61% |
 | Sparkling Bar | 8 | 18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 Sparkling boards | Carpentry 78% |
-| Table with cloth | 14 | 50 boards + 6 cut cloth | Carpentry 80%, Tailoring 60% |
+| 패브릭 테이블 | 14 | 50 보드 + 6 컷 천 | 목공 80%, 재봉 60% |
 
-## 용기와 가구
+## 상자 및 가구
 
-| 물품 | 형태 | 자원 | 기술 |
+| 제품 | 옵션 | 자원 | 스킬 |
 | --- | ---: | --- | --- |
 | Wooden Box | 2 | 8 Pitch boards + 10 iron ingots | Carpentry 35%, Tinkering 35% |
 | Small Crate | 2 | 9 boards | Carpentry 15% |
@@ -69,19 +71,19 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 | Globe | 2 | 15 Redwood boards | Carpentry 90%, Cartography 60% |
 | Piano | 2 | 100 boards + Black Piano Boards + Big Piano Board + Black Piano Legs + Piano Parts | Carpentry 96%, Musicianship 85% |
 
-### Piano Scheme 획득 위치
+### 피아노 구성표를 구할 수 있는 곳
 
-`Piano Parts` 제작에는 특수 `Piano Scheme`이 필요합니다. **Britain**의 shop NPC가 `50,000 gp`에 판매합니다. NPC의 정확한 이름, 건물, 타일 좌표는 제공되지 않습니다.
+`Piano Parts`를 특별하게 만들려면 `Piano Scheme`이 필요합니다. **영국** 매장 NPC에서 `50 000 gp`에 판매됩니다. 이름 NPC, 정확한 건물 및 타일 좌표는 제공되지 않습니다.
 
-![Britain에서 Piano Scheme을 판매하는 shop NPC](images/aop/npc/npc-piano-scheme-britain.png)
+![영국 Piano Scheme의 NPC 매장](images/aop/npc/npc-piano-scheme-britain.png)
 
-스크린샷에는 상점, 지역 지도상의 NPC 위치, `piano scheme at 50000gp` 문구가 보입니다.
+스크린샷에는 매장, 지역 지도의 NPC 위치, `piano scheme at 50000gp` 선이 표시되어 있습니다.
 
 ## 의자와 벤치
 
-| 물품 | 형태 | 자원 | Carpentry |
+| 제품 | 옵션 | 자원 | 목공 |
 | --- | ---: | --- | ---: |
-| Barstool small / big | 각 1 | 9 / 10 boards | 20% |
+| Barstool small / big | 작성자: 1 | 9 / 10 boards | 20% |
 | Chair | 4 | 13 boards | 21% |
 | Cushioned Chair | 8 | 15 boards + 5 cut cloth | 42% |
 | Dark Bench | 2 | 17 boards | 43% |
@@ -91,11 +93,11 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 | Wooden Throne | 2 | 12 Pitch boards + 5 leather | 63% |
 | Stone Throne | 4 | 15 / 16 / 17 / 18 Orcish boards | 89% |
 
-## 유색 판자 가구
+## 컬러 보드로 만든 가구
 
-모든 목재 유형에서 세트는 각각 10 boards를 쓰는 Chair 4개, Table 6개(`4 × 12`, `2 × 10` boards), 각각 18을 쓰는 Chest drawers 2개, 각각 20을 쓰는 Armorie 2개로 구성됩니다. 두 번째 기술 값은 drawers/armorie에 적용됩니다.
+각 나무마다 4 의자부터 10 보드까지 표시됩니다. 6 테이블(`4 × 12`, `2 × 10` 보드); 2 서랍장: 18; 2 아모리에서 20로. 두 번째 스킬 번호는 서랍/무기고를 나타냅니다.
 
-| 목재 | Chair/Table의 Carpentry | drawers/armorie의 Carpentry |
+| 데레보 | 목공 의자/테이블 | 목공 서랍/무기고 |
 | --- | ---: | ---: |
 | Sulfuric | 84% | 85% |
 | Fragrant | 86% | 87% |
@@ -106,30 +108,30 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 | Gnome | 96% | 97% |
 | Fumed | 98% | 99% |
 
-## Piano 부품
+## 피아노 부품
 
-| 물품 | 자원 | Carpentry |
+| 제품 | 자원 | 목공 |
 | --- | --- | ---: |
 | Black Piano Boards | 150 boards + 100 Fumed boards | 80% |
 | Big Piano Board | 150 boards + 110 Fumed + 1 Black Piano Boards | 90% |
 | Black Piano Legs | 200 boards + 1 Black Piano Boards | 95% |
 
-## 간판
+## 손짓
 
-| 물품 | 형태 | 자원 | Carpentry |
+| 제품 | 옵션 | 자원 | 목공 |
 | --- | ---: | --- | ---: |
 | Sign | 2 | 10 boards | 45% |
 | Wooden Sign | 2 | 10 boards | 47% |
 | Brass Sign | 2 | 10 boards | 55% |
 
-## 방패와 기타 물품
+## 방패와 물건
 
-| 물품 | 자원 | 기술 / 속성 |
+| 제품 | 자원 | 스킬/속성 |
 | --- | --- | --- |
-| Buckler | 10 iron ingots | Blacksmithy 10%, 방어 2 |
-| Metal Shield | 14 iron ingots | Blacksmithy 32%, 방어 7 |
-| Bronze Shield | 12 iron ingots | Blacksmithy 47%, 방어 5 |
-| Kite Shield | 16 iron ingots | Blacksmithy 35%, 방어 10 |
+| Buckler | 10 iron ingots | Blacksmithy 10%, armor 2 |
+| Metal Shield | 14 iron ingots | Blacksmithy 32%, armor 7 |
+| Bronze Shield | 12 iron ingots | Blacksmithy 47%, armor 5 |
+| Kite Shield | 16 iron ingots | Blacksmithy 35%, armor 10 |
 | Recall Rune | 5 Redwood boards | Carpentry 62% |
 | Wooden Shield | 9 boards | Carpentry 35% |
 | Wooden Kite | 15 boards | Carpentry 45% |
@@ -141,7 +143,7 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 
 ## 지팡이와 도구
 
-| 물품 | 자원 | 기술 |
+| 제품 | 자원 | 스킬 |
 | --- | --- | --- |
 | Fishing Pole | 2 boards | Carpentry 30% |
 | Quarter Staff | 5 Pitch boards | Carpentry 32% |
@@ -153,11 +155,11 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 | Draconian Staff | 15 Dracaena + 3 Holy boards + 1 Bloodspawn | Carpentry 97%, Magery 89% |
 | Harmful Staff | 15 Gnome + 3 Holy boards + 1 Volcanic Ash | Carpentry 98%, Magery 90% |
 
-## 추가 설치물
+## 애드온
 
-표시되지 않은 속성과 능력치 요구 조건은 제공되지 않습니다.
+아래에 나열되지 않은 속성 및 능력치 요구 사항은 나열되지 않습니다.
 
-| 물품 | 형태 | 자원 | 기술 |
+| 제품 | 옵션 | 자원 | 스킬 |
 | --- | ---: | --- | --- |
 | Trash | 1 | 35 boards | Carpentry 90% |
 | Dart Board N/S, E/W | 2 | 5 boards | 15% |
@@ -167,18 +169,18 @@ Fumed에는 `92` 값이 없고 Holy에는 `97` 값이 없습니다.
 | Large Bed N/S, E/W | 2 | 200 boards | 99% |
 | Loom N/S, E/W | 2 | 100 boards | 99% |
 | Bulletin Board | 1 | 100 boards | 99% |
-| Palisade straight / corner | 여러 형태 | 80 / 100 boards | 80% |
-| Wooden Walls straight / corner | 여러 형태 | 80 / 100 boards | 85% |
-| Stone + wood walls straight / corner | 여러 형태 | 80 / 100 boards | 90% |
+| 팰리세이드 직선/코너 | 소수 | 80 / 100 보드 | 80% |
+| 나무 벽 직선 / 코너 | 여러 | 80 / 100 보드 | 85% |
+| 돌 + 나무 벽 직선 / 코너 | 소수 | 80 / 100 보드 | 90% |
 | Doors | 4 | 40 Pitch boards + 10 iron ingots | Carpentry 97%, Tinkering 35% |
-| Bear / Polar / Troll trophy | 각 2 | 8 Sonorous boards + 3 hides | 70% |
+| Bear / Polar / Troll trophy | 작성자: 2 | 8 Sonorous boards + 3 hides | 70% |
 | Deer trophy | 2 | 6 Sonorous boards + 3 hides | 70% |
 | Fish trophy | 2 | 10 Sonorous boards + 1 fish | 72% |
-| Wood fences | 12 | 50–75 boards. 정확한 값은 형태에 따라 다름 | 80–85% |
+| 나무 울타리 | 12 | 50–75 보드, 정확한 값은 변형에 따라 다름 | 80–85% |
 | Wood gates | 4 | 25 Pitch boards + 6 iron ingots | Carpentry 96%, Tinkering 35% |
 
-물품 이름은 `Folded blanket poo`입니다.
+`Folded blanket poo`라는 이름은 그대로 유지됩니다. 오타인지는 확실하지 않습니다.
 
-함께 보기: [제작](KO-Age-of-Power-Crafting), [무기](KO-Age-of-Power-Crafting-Weapons), [Tinkering](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
+참고: [제작](KO-Age-of-Power-Crafting), [무기](KO-Age-of-Power-Crafting-Weapons), [땜질](KO-Age-of-Power-Crafting-Tinkering), [자원](KO-Age-of-Power-Resources).
 
-[Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Примеры](Examples-and-Recipes)
+[홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)
