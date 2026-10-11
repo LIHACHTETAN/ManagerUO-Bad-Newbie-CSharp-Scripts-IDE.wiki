@@ -5,5 +5,3 @@
 [C# Scripts IDE](CSharp-IDE) · [C# overview](CSharp-Overview-en) · [API UO](Runtime-API-Alphabetical-Index)
 
 [Age of Power](EU-Age-of-Power)
-
-[Current verification status](Testing-and-Verification)

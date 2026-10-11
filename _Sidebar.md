@@ -12,5 +12,4 @@
 - [Bad Newbie](Bad-Newbie-Features)
 - [Age of Power](Age-of-Power)
 - [Сборка](Build-from-Source)
-- [Проверки](Testing-and-Verification)
 - [Языки](Languages)

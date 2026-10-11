@@ -1,3 +1,5 @@
-# Release v55.0.28
+# Версия 60.0.1
 
-Актуальное руководство 60.0.1: [Testing and Verification](Testing-and-Verification).
+ClassicUO — Bad Newbie & C# Scripts IDE.
+
+[Установка](Installation) · [C#-скрипты](CSharp-Quick-Start) · [IDE](CSharp-IDE).

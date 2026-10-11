@@ -14,5 +14,3 @@
 Обычный .NET включается в переносимую поставку клиентов. Для веб-интерфейсов менеджера и IDE требуется Microsoft Edge WebView2 Runtime.
 
 Запуск менеджера: `Manager/ClassicUO.Manager.exe`. Автономный запуск: `Full_Client/ClassicUO.exe` или `Client/ClassicUO.exe`.
-
-Готовый финальный комплект 60.0.1 пока не опубликован. Состояние сборки и проверки смотрите на [странице проверок](Testing-and-Verification).
