@@ -4,7 +4,7 @@
 
 [Accueil](FR-Home) · [Catalogues](FR-Reference-Catalogs)
 
-[Tous les sorts / Tous les sorts](FR-Spell-Catalog) · [UO.Cast](FR-API-UO-Cast)
+[Tous les sorts / Tous les sorts](FR-Spell-Catalog) · [UO.Cast](FR-UO-Topic-magic#uo-cast)
 
 Règles complètes pour choisir le nom, ID, la cible et la signification des colonnes : [catalogue de sorts](FR-Spell-Catalog).
 

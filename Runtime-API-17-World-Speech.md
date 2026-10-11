@@ -7,21 +7,21 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](API-UO-PartySay)
+### [UO.PartySay](UO-Topic-party#uo-partysay)
 
 [Група](UO-Topic-party)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-say"></a>
-### [UO.Say](API-UO-Say)
+### [UO.Say](UO-Topic-speech-chat#uo-say)
 
 [Мова та чат](UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](API-UO-UOSay)
+### [UO.UOSay](UO-Topic-speech-chat#uo-uosay)
 
 [Мова та чат](UO-Topic-speech-chat)
 

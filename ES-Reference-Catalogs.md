@@ -17,11 +17,11 @@ Elige lo que quieres hacer. El catálogo contiene nombres y significados reales;
 
 ## Situaciones a menudo incomprensibles
 
-- **Quiero esconderme:** [UseSkill("Ocultar")](ES-API-UO-UseSkill). Para ello no agregues self, distancia o notoriedad.
-- **Quiero dirigir la habilidad a un personaje:** [UseSkill](ES-API-UO-UseSkill) toma un nombre; el objetivo prepara WaitTargetObject por separado.
-- **Quiero usar un hechizo de movimiento:** [Cast](ES-API-UO-Cast) toma el nombre de [catálogo de hechizos](ES-Spell-Catalog); Para la runa, configure [objetivo](ES-API-UO-WaitTargetObject) por separado.
-- **Quiero verificar el vuelo:** [Flying](ES-API-UO-Flying) lee el estado; [ToggleFly](ES-API-UO-ToggleFly) solicita el cambio.
-- **Quiero varias notoriedad al mismo tiempo:** [FindNotoriety](ES-API-UO-FindNotoriety) explica la máscara 5|6; Cast no acepta este tipo de filtros.
+- **Quiero esconderme:** [UseSkill("Ocultar")](ES-UO-Topic-skills#uo-useskill). Para ello no agregues self, distancia o notoriedad.
+- **Quiero dirigir la habilidad a un personaje:** [UseSkill](ES-UO-Topic-skills#uo-useskill) toma un nombre; el objetivo prepara WaitTargetObject por separado.
+- **Quiero usar un hechizo de movimiento:** [Cast](ES-UO-Topic-magic#uo-cast) toma el nombre de [catálogo de hechizos](ES-Spell-Catalog); Para la runa, configure [objetivo](ES-UO-Topic-targeting#uo-waittargetobject) por separado.
+- **Quiero verificar el vuelo:** [Flying](ES-UO-Topic-character#uo-flying) lee el estado; [ToggleFly](ES-UO-Topic-character-Part-4#uo-togglefly) solicita el cambio.
+- **Quiero varias notoriedad al mismo tiempo:** [FindNotoriety](ES-UO-Topic-search#uo-findnotoriety) explica la máscara 5|6; Cast no acepta este tipo de filtros.
 
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

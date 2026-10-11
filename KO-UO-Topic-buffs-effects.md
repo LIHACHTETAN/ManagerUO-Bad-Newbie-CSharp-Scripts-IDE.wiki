@@ -10,19 +10,19 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Buff Bar | [UO.GetBuffBarInfo](KO-API-UO-GetBuffBarInfo) |
-| Poison | [UO.Poisoned](KO-API-UO-Poisoned) |
-| Paralyze | [UO.Paralyzed](KO-API-UO-Paralyzed) |
-| Frozen | [UO.Frozen](KO-API-UO-Frozen) |
-| Flying | [UO.Flying](KO-API-UO-Flying) |
-| 저항 | [UO.GetResist](KO-API-UO-GetResist) · [UO.GetPhysicalResist](KO-API-UO-GetPhysicalResist) · [UO.GetFireResist](KO-API-UO-GetFireResist) · [UO.GetColdResist](KO-API-UO-GetColdResist) · [UO.GetPoisonResist](KO-API-UO-GetPoisonResist) · [UO.GetEnergyResist](KO-API-UO-GetEnergyResist) |
+| Buff Bar | [UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
+| Poison | [UO.Poisoned](KO-UO-Topic-character-Part-3#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](KO-UO-Topic-character-Part-3#uo-paralyzed) |
+| Frozen | [UO.Frozen](KO-UO-Topic-character#uo-frozen) |
+| Flying | [UO.Flying](KO-UO-Topic-character#uo-flying) |
+| 저항 | [UO.GetResist](KO-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](KO-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](KO-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](KO-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 버프 바
 
-[UO.GetBuffBarInfo](KO-API-UO-GetBuffBarInfo)
+[UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ## 주제에 대한 예
 
@@ -30,7 +30,7 @@
 
 ### UO.GetBuffBarInfo
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-GetBuffBarInfo)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-Paralyzed)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-character-Part-3#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -58,4 +58,117 @@ else
 }
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-getbuffbarinfo"></a>
+## UO.GetBuffBarInfo
+
+[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+
+<a name="uo-getbuffbarinfo-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetBuffBarInfo();
+```
+
+현재 캐릭터의 버프 아이콘 스냅샷을 반환합니다.
+
+<a name="uo-getbuffbarinfo-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-getbuffbarinfo-반환값"></a>
+### 반환값
+
+type|graphic|remainingMilliseconds|text 형식의 줄 배열입니다. remainingMilliseconds=-1(Timer=uint.MaxValue의 경우); 그렇지 않으면 최대(0,Timer-Time.Ticks). 문자/아이콘 없음 - 빈 배열입니다.
+
+<a name="uo-getbuffbarinfo-동작"></a>
+### 동작
+
+- 데이터는 서버에 대한 요청 없이 Player.BuffIcons.Values에서 가져옵니다. remainingMilliseconds 값은 클라이언트 타이머를 나타내며 최신이 아닐 수 있습니다. -1는 오류가 아닌 무기한 타이머를 나타냅니다. 텍스트에는 | 문자이므로 정확히 네 개의 간단한 단어가 있을 것으로 예상되지는 않습니다.
+
+<a name="uo-getbuffbarinfo-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getbuffbarinfo-1-버프바-스냅샷-표시---직접-스크립트"></a>
+#### 1. 버프바 스냅샷 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 각 줄에는 type, graphic, 타이머 나머지 및 텍스트가 포함됩니다.
+
+```csharp
+var buffs = UO.GetBuffBarInfo();
+for (int i = (int)(0); i <= ArrayLength(buffs)-1; i += (int)(1))
+{
+    UO.Print(buffs[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-2-알려진-버프-수---스크립트-기능"></a>
+#### 2. 알려진 버프 수 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 크기는 현재 클라이언트 아이콘을 반영합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var buffs = UO.GetBuffBarInfo();
+    UO.Print(Convert.ToString(ArrayLength(buffs)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-3-휴식-후-신선한-샷---대본-수업"></a>
+#### 3. 휴식 후 신선한 샷 - 대본 수업
+
+**매개변수와 실행 흐름:**
+
+- 새로운 호출은 현재 세트를 다시 읽습니다. 이전 어레이는 스냅샷으로 남아 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetBuffBarInfo();
+        await Delay(1000);
+        var after = UO.GetBuffBarInfo();
+        UO.Print(Convert.ToString(ArrayLength(before)) + " " + Convert.ToString(ArrayLength(after)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
 ```

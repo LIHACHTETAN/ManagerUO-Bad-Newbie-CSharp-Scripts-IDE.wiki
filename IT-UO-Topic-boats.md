@@ -10,15 +10,15 @@ Controllare il movimento e l'arresto della barca; La disponibilità della squadr
 
 | Argomento | Comandi e spiegazioni |
 | --- | --- |
-| MoveBoat | [UO.MoveBoat](IT-API-UO-MoveBoat) |
-| StopBoat | [UO.StopBoat](IT-API-UO-StopBoat) |
+| MoveBoat | [UO.MoveBoat](IT-UO-Topic-boats#uo-moveboat) |
+| StopBoat | [UO.StopBoat](IT-UO-Topic-boats#uo-stopboat) |
 
 <a id="все-команды-темы"></a>
 ## Tutti i comandi del tema
 
 ### Controllo della barca
 
-[UO.MoveBoat](IT-API-UO-MoveBoat) · [UO.StopBoat](IT-API-UO-StopBoat)
+[UO.MoveBoat](IT-UO-Topic-boats#uo-moveboat) · [UO.StopBoat](IT-UO-Topic-boats#uo-stopboat)
 
 ## Esempi sull'argomento
 
@@ -26,7 +26,7 @@ Ogni carta comando ha diversi scenari indipendenti: codice diretto, funzioni e c
 
 ### UO.MoveBoat
 
-[Parametri, risultato e tutti gli scenari](IT-API-UO-MoveBoat)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-boats#uo-moveboat)
 
 ```csharp
 UO.MoveBoat(0, 1);
@@ -34,8 +34,215 @@ UO.MoveBoat(0, 1);
 
 ### UO.StopBoat
 
-[Parametri, risultato e tutti gli scenari](IT-API-UO-StopBoat)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-boats#uo-stopboat)
 
 ```csharp
 UO.StopBoat();
+```
+
+## Riferimento completo dei comandi
+
+---
+
+<a name="uo-moveboat"></a>
+## UO.MoveBoat
+
+[Українська](UO-Topic-boats#uo-moveboat) · [Русский](RU-UO-Topic-boats#uo-moveboat) · [English](EN-UO-Topic-boats#uo-moveboat) · [Deutsch](DE-UO-Topic-boats#uo-moveboat) · [Français](FR-UO-Topic-boats#uo-moveboat) · [Italiano](IT-UO-Topic-boats#uo-moveboat) · [Español](ES-UO-Topic-boats#uo-moveboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-moveboat) · [日本語](JA-UO-Topic-boats#uo-moveboat) · [한국어](KO-UO-Topic-boats#uo-moveboat)
+
+<a name="uo-moveboat-firme-c"></a>
+### Firme C#
+
+```csharp
+void UO.MoveBoat(object? arg0, object? arg1);
+```
+
+Richiede la direzione e la velocità della barca.
+
+<a name="uo-moveboat-parametri"></a>
+### Parametri
+
+- `Direction` - int, bit bassi 3 specificano la direzione 0..7: N,NE,E,SE,S,SW,W,NW.
+- `Speed` - int, limitato a 0..255 e ridotto a byte; 0—richiesta di arresto. Codice del protocollo, non velocità in celle/secondo.
+
+<a name="uo-moveboat-valore-restituito"></a>
+### Valore restituito
+
+void - nessun valore. Chiama su una linea separata; il completamento non conferma l'azione del server.
+
+<a name="uo-moveboat-comportamento"></a>
+### Comportamento
+
+- Bridge.MoveBoat chiama BoatMovingManager.MoveRequest((Direction)(direzione&7), clamp(velocità,0,255)). La barca attuale e i diritti di controllo sono determinati dal client/server.
+- Non sposta il personaggio attraverso Pathfinder, non attende un passo e non restituisce le coordinate della barca. Il server può rifiutare la richiesta.
+
+<a name="uo-moveboat-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-moveboat-1-chiamata-diretta---sceneggiatura-diretta"></a>
+#### 1. Chiamata diretta - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Richiede la direzione e la velocità della barca.
+
+```csharp
+UO.MoveBoat(0, 1);
+```
+
+<a name="uo-moveboat-2-opzione-esplicita-funzione-dello-script"></a>
+#### 2. Opzione esplicita: funzione dello script
+
+**Parametri e flusso di esecuzione:**
+
+- Bridge.MoveBoat chiama BoatMovingManager.MoveRequest((Direction)(direzione&7), clamp(velocità,0,255)). La barca attuale e i diritti di controllo sono determinati dal client/server.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MoveBoat(2, 1);
+    UO.Wait(500);
+    UO.StopBoat();
+    return null;
+}
+```
+
+<a name="uo-moveboat-3-funzione-di-supporto-completa-classe-di-script"></a>
+#### 3. Funzione di supporto completa: classe di script
+
+**Parametri e flusso di esecuzione:**
+
+- Non sposta il personaggio attraverso Pathfinder, non attende un passo e non restituisce le coordinate della barca. Il server può rifiutare la richiesta.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.MoveBoat(0, 0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-stopboat"></a>
+## UO.StopBoat
+
+[Українська](UO-Topic-boats#uo-stopboat) · [Русский](RU-UO-Topic-boats#uo-stopboat) · [English](EN-UO-Topic-boats#uo-stopboat) · [Deutsch](DE-UO-Topic-boats#uo-stopboat) · [Français](FR-UO-Topic-boats#uo-stopboat) · [Italiano](IT-UO-Topic-boats#uo-stopboat) · [Español](ES-UO-Topic-boats#uo-stopboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-stopboat) · [日本語](JA-UO-Topic-boats#uo-stopboat) · [한국어](KO-UO-Topic-boats#uo-stopboat)
+
+<a name="uo-stopboat-firme-c"></a>
+### Firme C#
+
+```csharp
+void UO.StopBoat();
+```
+
+Richiede alla barca di fermarsi.
+
+<a name="uo-stopboat-parametri"></a>
+### Parametri
+
+Non ci sono parametri.
+
+<a name="uo-stopboat-valore-restituito"></a>
+### Valore restituito
+
+void - nessun valore. Chiama su una linea separata; il completamento non conferma l'azione del server.
+
+<a name="uo-stopboat-comportamento"></a>
+### Comportamento
+
+- StopBoat chiama BoatMovingManager.MoveRequest con Player.Direction (o Nord senza Player) e speed=0. La richiesta non restituisce la posizione del server della barca.
+- Negli esempi, UO.Wait specifica solo una pausa nello script; la fine della pausa non dimostra che il server abbia completato la richiesta.
+
+<a name="uo-stopboat-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-stopboat-1-chiamata-diretta---sceneggiatura-diretta"></a>
+#### 1. Chiamata diretta - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Richiede alla barca di fermarsi.
+
+```csharp
+UO.StopBoat();
+```
+
+<a name="uo-stopboat-2-opzione-esplicita-funzione-dello-script"></a>
+#### 2. Opzione esplicita: funzione dello script
+
+**Parametri e flusso di esecuzione:**
+
+- StopBoat chiama BoatMovingManager.MoveRequest con Player.Direction (o Nord senza Player) e speed=0. La richiesta non restituisce la posizione del server della barca.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsOnline()))
+    {
+        UO.StopBoat();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-stopboat-3-funzione-di-supporto-completa-classe-di-script"></a>
+#### 3. Funzione di supporto completa: classe di script
+
+**Parametri e flusso di esecuzione:**
+
+- Negli esempi, UO.Wait specifica solo una pausa nello script; la fine della pausa non dimostra che il server abbia completato la richiesta.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.StopBoat();
+        UO.Wait(250);
+        UO.Print(UO.GetX());
+        return null;
+    }
+}
 ```

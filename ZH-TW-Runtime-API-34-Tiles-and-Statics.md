@@ -7,161 +7,161 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](ZH-TW-API-UO-AddUserStatic)
+### [UO.AddUserStatic](ZH-TW-UO-Topic-world-geometry#uo-adduserstatic)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](ZH-TW-API-UO-ClearUserStatics)
+### [UO.ClearUserStatics](ZH-TW-UO-Topic-world-geometry#uo-clearuserstatics)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](ZH-TW-API-UO-GetLandscapeTile)
+### [UO.GetLandscapeTile](ZH-TW-UO-Topic-world-geometry#uo-getlandscapetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](ZH-TW-API-UO-GetLandTileAt)
+### [UO.GetLandTileAt](ZH-TW-UO-Topic-world-geometry#uo-getlandtileat)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](ZH-TW-API-UO-GetLandTileData)
+### [UO.GetLandTileData](ZH-TW-UO-Topic-world-geometry#uo-getlandtiledata)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](ZH-TW-API-UO-GetStaticArt)
+### [UO.GetStaticArt](ZH-TW-UO-Topic-world-geometry#uo-getstaticart)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](ZH-TW-API-UO-GetStaticTileAt)
+### [UO.GetStaticTileAt](ZH-TW-UO-Topic-world-geometry#uo-getstatictileat)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](ZH-TW-API-UO-GetStaticTileData)
+### [UO.GetStaticTileData](ZH-TW-UO-Topic-world-geometry#uo-getstatictiledata)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](ZH-TW-API-UO-GetStaticTiles)
+### [UO.GetStaticTiles](ZH-TW-UO-Topic-world-geometry#uo-getstatictiles)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](ZH-TW-API-UO-GetTileFlags)
+### [UO.GetTileFlags](ZH-TW-UO-Topic-world-geometry#uo-gettileflags)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](ZH-TW-API-UO-GetTileHeight)
+### [UO.GetTileHeight](ZH-TW-UO-Topic-world-geometry#uo-gettileheight)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](ZH-TW-API-UO-GetTileName)
+### [UO.GetTileName](ZH-TW-UO-Topic-world-geometry#uo-gettilename)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](ZH-TW-API-UO-GetTileXYM)
+### [UO.GetTileXYM](ZH-TW-UO-Topic-world-geometry#uo-gettilexym)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](ZH-TW-API-UO-GetUserStatic)
+### [UO.GetUserStatic](ZH-TW-UO-Topic-world-geometry#uo-getuserstatic)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](ZH-TW-API-UO-GetUserStatics)
+### [UO.GetUserStatics](ZH-TW-UO-Topic-world-geometry#uo-getuserstatics)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](ZH-TW-API-UO-InfoTile)
+### [UO.InfoTile](ZH-TW-UO-Topic-diagnostics-introspection#uo-infotile)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 如果沒有參數，則可以選擇土地或靜態圖塊並顯示有關所選圖塊的資訊。物品或角色不被視為此類圖塊。帶有座標的表單在日誌中顯示目前地圖的儲存格資訊；如果沒有互動式選擇，則使用角色的座標。
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](ZH-TW-API-UO-IsMineTile)
+### [UO.IsMineTile](ZH-TW-UO-Topic-world-geometry#uo-isminetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](ZH-TW-API-UO-IsTreeTile)
+### [UO.IsTreeTile](ZH-TW-UO-Topic-world-geometry#uo-istreetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](ZH-TW-API-UO-IsWaterTile)
+### [UO.IsWaterTile](ZH-TW-UO-Topic-world-geometry#uo-iswatertile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](ZH-TW-API-UO-LastTile)
+### [UO.LastTile](ZH-TW-UO-Topic-targeting#uo-lasttile)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](ZH-TW-API-UO-PrivateGetTile)
+### [UO.PrivateGetTile](ZH-TW-UO-Topic-world-geometry#uo-privategettile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](ZH-TW-API-UO-ReadStaticsXY)
+### [UO.ReadStaticsXY](ZH-TW-UO-Topic-world-geometry#uo-readstaticsxy)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](ZH-TW-API-UO-UserStaticExists)
+### [UO.UserStaticExists](ZH-TW-UO-Topic-world-geometry#uo-userstaticexists)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

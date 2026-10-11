@@ -7,21 +7,21 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](RU-API-UO-CalcDir)
+### [UO.CalcDir](RU-UO-Topic-movement#uo-calcdir)
 
 [Движение](RU-UO-Topic-movement)
 
 Вычисляет направление для шага из точки ( Xfrom , Yfrom ) в точку ( Xto , Yto ).
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](RU-API-UO-FindDistance)
+### [UO.FindDistance](RU-UO-Topic-search#uo-finddistance)
 
 [Поиск](RU-UO-Topic-search)
 
 Задаёт горизонтальный радиус поиска (в тайлах) для поиска на земле методами FindType , FindTypeEx , FindTypesArrayEx и связанными.
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](RU-API-UO-GetDistance)
+### [UO.GetDistance](RU-UO-Topic-world-geometry#uo-getdistance)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

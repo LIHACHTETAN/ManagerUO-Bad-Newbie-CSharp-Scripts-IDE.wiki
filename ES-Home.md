@@ -17,10 +17,13 @@
 
 - [Bad Newbie](ES-Bad-Newbie-Features)
 - [Perfiles y configuraciones](ES-Settings-and-Profiles)
-- [Age of Power](ES-Age-of-Power)
 - [Catálogos y directorios](ES-Reference-Catalogs)
 - [Guías de juegos multilingües](ES-Languages)
 
 ## Libro de referencia completo de diseños.
 
 [Referencia completa de construcciones C#](ES-CSharp-Complete-Reference): palabras clave, operadores y directivas con ejemplos completos separados.
+
+## Age of Power
+
+- [Guía del servidor](ES-Age-of-Power)

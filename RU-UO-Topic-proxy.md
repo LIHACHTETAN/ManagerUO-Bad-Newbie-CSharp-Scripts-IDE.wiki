@@ -10,17 +10,17 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
-| UseProxy | [UO.UseProxy](RU-API-UO-UseProxy) |
-| ProxyIP | [UO.ProxyIP](RU-API-UO-ProxyIP) |
-| ProxyPort | [UO.ProxyPort](RU-API-UO-ProxyPort) |
-| Authentication | [UO.UseProxy](RU-API-UO-UseProxy) |
+| UseProxy | [UO.UseProxy](RU-UO-Topic-proxy#uo-useproxy) |
+| ProxyIP | [UO.ProxyIP](RU-UO-Topic-proxy#uo-proxyip) |
+| ProxyPort | [UO.ProxyPort](RU-UO-Topic-proxy#uo-proxyport) |
+| Authentication | [UO.UseProxy](RU-UO-Topic-proxy#uo-useproxy) |
 
 <a id="все-команды-темы"></a>
 ## Все команды темы
 
 ### Конфигурация прокси
 
-[UO.UseProxy](RU-API-UO-UseProxy) · [UO.ProxyIP](RU-API-UO-ProxyIP) · [UO.ProxyPort](RU-API-UO-ProxyPort)
+[UO.UseProxy](RU-UO-Topic-proxy#uo-useproxy) · [UO.ProxyIP](RU-UO-Topic-proxy#uo-proxyip) · [UO.ProxyPort](RU-UO-Topic-proxy#uo-proxyport)
 
 ## Примеры по теме
 
@@ -28,7 +28,7 @@
 
 ### UO.ProxyIP
 
-[Параметры, результат и все сценарии](RU-API-UO-ProxyIP)
+[Параметры, результат и все сценарии](RU-UO-Topic-proxy#uo-proxyip)
 
 ```csharp
 return UO.ProxyIP();
@@ -36,8 +36,396 @@ return UO.ProxyIP();
 
 ### UO.ProxyPort
 
-[Параметры, результат и все сценарии](RU-API-UO-ProxyPort)
+[Параметры, результат и все сценарии](RU-UO-Topic-proxy#uo-proxyport)
 
 ```csharp
 return UO.ProxyPort();
+```
+
+## Полное описание команд
+
+---
+
+<a name="uo-proxyip"></a>
+## UO.ProxyIP
+
+[Українська](UO-Topic-proxy#uo-proxyip) · [Русский](RU-UO-Topic-proxy#uo-proxyip) · [English](EN-UO-Topic-proxy#uo-proxyip) · [Deutsch](DE-UO-Topic-proxy#uo-proxyip) · [Français](FR-UO-Topic-proxy#uo-proxyip) · [Italiano](IT-UO-Topic-proxy#uo-proxyip) · [Español](ES-UO-Topic-proxy#uo-proxyip) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyip) · [日本語](JA-UO-Topic-proxy#uo-proxyip) · [한국어](KO-UO-Topic-proxy#uo-proxyip)
+
+<a name="uo-proxyip-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+dynamic UO.ProxyIP();
+```
+
+Читает адрес прокси текущего профиля, чтобы проверить выбранный маршрут перед подключением.
+
+<a name="uo-proxyip-параметры"></a>
+### Параметры
+
+Параметров нет.
+
+<a name="uo-proxyip-возвращает"></a>
+### Возвращает
+
+string: указанный IP или DNS-имя прокси. Пустая строка при прямом соединении. DNS-имя здесь не преобразуется в IP; это не адрес игрового сервера.
+
+<a name="uo-proxyip-поведение"></a>
+### Поведение
+
+- Параметров нет. Читает настройки владельца этого сеанса, в том числе без соединения. Не включает и не отключает прокси, не обращается к нему, не переподключает и не раскрывает пароль. Обычный Full без управляемого прокси возвращает значения прямого соединения. Чтобы применить изменения подключения, измените профиль и перезапустите его сеанс. Профиль используется и для входа, и для игрового соединения.
+
+<a name="uo-proxyip-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-proxyip-1-uoproxyip--1--прямой-скрипт"></a>
+#### 1. UO.ProxyIP — 1 — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Main возвращает текущую настройку. Для proxy.example.invalid:1080 адрес равен "proxy.example.invalid", порт 1080, UseProxy == 1. Для прямого соединения соответственно "", 0, 0. Домен примера — заглушка, а не работающий прокси.
+
+```csharp
+return UO.ProxyIP();
+```
+
+<a name="uo-proxyip-2-uoproxyip--2--функция-сценария"></a>
+#### 2. UO.ProxyIP — 2 — функция сценария
+
+**Параметры и ход выполнения:**
+
+- В массиве два разрешённых адреса с точным совпадением. Цикл сравнивает настроенное имя только при UseProxy == 1 и возвращает 1 при совпадении, иначе 0. Замените имена своими. Это проверка настройки, а не подлинности удалённого прокси.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    dynamic[] allowed = new dynamic[checked((int)(1) + 1)];
+    allowed[0] = "proxy.example.invalid";
+    allowed[1] = "127.0.0.1";
+    if (Truth(UO.UseProxy()))
+    {
+        var index = 0;
+        while (Truth(index < ArrayLength(allowed)))
+        {
+            if (Truth(UO.ProxyIP() == allowed[index]))
+            {
+                return 1;
+            }
+
+            index = index + 1;
+        }
+    }
+
+    return 0;
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-proxyip-3-uoproxyip--3--класс-сценария"></a>
+#### 3. UO.ProxyIP — 3 — класс сценария
+
+**Параметры и ход выполнения:**
+
+- RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-proxyport"></a>
+## UO.ProxyPort
+
+[Українська](UO-Topic-proxy#uo-proxyport) · [Русский](RU-UO-Topic-proxy#uo-proxyport) · [English](EN-UO-Topic-proxy#uo-proxyport) · [Deutsch](DE-UO-Topic-proxy#uo-proxyport) · [Français](FR-UO-Topic-proxy#uo-proxyport) · [Italiano](IT-UO-Topic-proxy#uo-proxyport) · [Español](ES-UO-Topic-proxy#uo-proxyport) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyport) · [日本語](JA-UO-Topic-proxy#uo-proxyport) · [한국어](KO-UO-Topic-proxy#uo-proxyport)
+
+<a name="uo-proxyport-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+dynamic UO.ProxyPort();
+```
+
+Читает порт прокси текущего профиля для проверки пары адрес/порт.
+
+<a name="uo-proxyport-параметры"></a>
+### Параметры
+
+Параметров нет.
+
+<a name="uo-proxyport-возвращает"></a>
+### Возвращает
+
+int: настроенный порт прокси в 1..65535; 0 при прямом соединении. Это не порт игрового сервера.
+
+<a name="uo-proxyport-поведение"></a>
+### Поведение
+
+- Параметров нет. Читает настройки владельца этого сеанса, в том числе без соединения. Не включает и не отключает прокси, не обращается к нему, не переподключает и не раскрывает пароль. Обычный Full без управляемого прокси возвращает значения прямого соединения. Чтобы применить изменения подключения, измените профиль и перезапустите его сеанс. Профиль используется и для входа, и для игрового соединения.
+
+<a name="uo-proxyport-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-proxyport-1-uoproxyport--1--прямой-скрипт"></a>
+#### 1. UO.ProxyPort — 1 — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Main возвращает текущую настройку. Для proxy.example.invalid:1080 адрес равен "proxy.example.invalid", порт 1080, UseProxy == 1. Для прямого соединения соответственно "", 0, 0. Домен примера — заглушка, а не работающий прокси.
+
+```csharp
+return UO.ProxyPort();
+```
+
+<a name="uo-proxyport-2-uoproxyport--2--функция-сценария"></a>
+#### 2. UO.ProxyPort — 2 — функция сценария
+
+**Параметры и ход выполнения:**
+
+- RouteLabel строит подпись настроенного маршрута: адрес:порт либо "direct" для прямого соединения. Логин и пароль не читаются.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    return RouteLabel();
+    return null;
+}
+
+dynamic RouteLabel()
+{
+    if (Truth(UO.UseProxy()))
+    {
+        return UO.ProxyIP() + ":" + Convert.ToString(UO.ProxyPort());
+    }
+
+    return "direct";
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-proxyport-3-uoproxyport--3--класс-сценария"></a>
+#### 3. UO.ProxyPort — 3 — класс сценария
+
+**Параметры и ход выполнения:**
+
+- RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useproxy"></a>
+## UO.UseProxy
+
+[Українська](UO-Topic-proxy#uo-useproxy) · [Русский](RU-UO-Topic-proxy#uo-useproxy) · [English](EN-UO-Topic-proxy#uo-useproxy) · [Deutsch](DE-UO-Topic-proxy#uo-useproxy) · [Français](FR-UO-Topic-proxy#uo-useproxy) · [Italiano](IT-UO-Topic-proxy#uo-useproxy) · [Español](ES-UO-Topic-proxy#uo-useproxy) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-useproxy) · [日本語](JA-UO-Topic-proxy#uo-useproxy) · [한국어](KO-UO-Topic-proxy#uo-useproxy)
+
+<a name="uo-useproxy-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+dynamic UO.UseProxy();
+```
+
+Проверяет, настроено ли подключение этого сеанса через прокси.
+
+<a name="uo-useproxy-параметры"></a>
+### Параметры
+
+Параметров нет.
+
+<a name="uo-useproxy-возвращает"></a>
+### Возвращает
+
+int 1 (true), если прокси настроен, иначе 0 (false). В C# проверяйте if (result != 0) либо if (result == 1); result имеет тип int, поэтому if (result) и сравнение с true недопустимы. Единица не подтверждает доступность прокси или успешную авторизацию.
+
+<a name="uo-useproxy-поведение"></a>
+### Поведение
+
+- Параметров нет. Читает настройки владельца этого сеанса, в том числе без соединения. Не включает и не отключает прокси, не обращается к нему, не переподключает и не раскрывает пароль. Обычный Full без управляемого прокси возвращает значения прямого соединения. Чтобы применить изменения подключения, измените профиль и перезапустите его сеанс. Профиль используется и для входа, и для игрового соединения.
+
+<a name="uo-useproxy-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-useproxy-1-uouseproxy--1--прямой-скрипт"></a>
+#### 1. UO.UseProxy — 1 — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Main возвращает текущую настройку. Для proxy.example.invalid:1080 адрес равен "proxy.example.invalid", порт 1080, UseProxy == 1. Для прямого соединения соответственно "", 0, 0. Домен примера — заглушка, а не работающий прокси.
+
+```csharp
+return UO.UseProxy();
+```
+
+<a name="uo-useproxy-2-uouseproxy--2--функция-сценария"></a>
+#### 2. UO.UseProxy — 2 — функция сценария
+
+**Параметры и ход выполнения:**
+
+- RouteLabel строит подпись настроенного маршрута: адрес:порт либо "direct" для прямого соединения. Логин и пароль не читаются.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    return RouteLabel();
+    return null;
+}
+
+dynamic RouteLabel()
+{
+    if (Truth(UO.UseProxy()))
+    {
+        return UO.ProxyIP() + ":" + Convert.ToString(UO.ProxyPort());
+    }
+
+    return "direct";
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useproxy-3-uouseproxy--3--класс-сценария"></a>
+#### 3. UO.UseProxy — 3 — класс сценария
+
+**Параметры и ход выполнения:**
+
+- RequireRoute получает address="proxy.example.invalid", port=1080. Проверяет все три настройки до UO.Connect. Несовпадение даёт 0 без подключения. Совпадение запрашивает подключение и даёт 1; это запрос, а не подтверждение входа в игру. Замените обе заглушки; UO.Connected проверяйте отдельно.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

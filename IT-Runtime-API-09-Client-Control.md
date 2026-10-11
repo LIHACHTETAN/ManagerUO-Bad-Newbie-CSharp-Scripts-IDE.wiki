@@ -7,56 +7,56 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-click"></a>
-### [UO.Click](IT-API-UO-Click)
+### [UO.Click](IT-UO-Topic-mouse-keyboard#uo-click)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
 Fa un singolo clic (da non confondere con l'uso di un mirino) su un oggetto, che di solito fa apparire il nome dell'oggetto.
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](IT-API-UO-ClickOnObject)
+### [UO.ClickOnObject](IT-UO-Topic-items#uo-clickonobject)
 
 [Oggetti](IT-UO-Topic-items)
 
 Invia un singolo clic su un oggetto con l'ObjID specificato.
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](IT-API-UO-ClientHide)
+### [UO.ClientHide](IT-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Fa sì che il serial specificato venga nascosto localmente tramite il bridge client. Restituisce 1 dopo la chiamata, quindi questo risultato non prova che l'oggetto esistesse o fosse nascosto. Per la selezione interattiva, utilizzare Hide().
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](IT-API-UO-Hide)
+### [UO.Hide](IT-UO-Topic-client-ui#uo-hide)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Senza argomento, consente a un mirino di nascondere localmente un oggetto o un personaggio. Hide(serial) nasconde l'oggetto caricato specificato sul lato client. Non puoi nasconderti. L'oggetto server non viene eliminato, la capacità Nascondiglio non viene applicata; gli aggiornamenti del server potrebbero rendere nuovamente visibile l'oggetto.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](IT-API-UO-LClick)
+### [UO.LClick](IT-UO-Topic-mouse-keyboard#uo-lclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
 Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](IT-API-UO-LDblClick)
+### [UO.LDblClick](IT-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
 Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](IT-API-UO-RClick)
+### [UO.RClick](IT-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
 Sposta il puntatore su x,y ed emula un clic singolo/doppio sinistro/destro in base al nome del comando. Le coordinate si riferiscono alla finestra del client, non alle celle del mondo di gioco.
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](IT-API-UO-RDblClick)
+### [UO.RDblClick](IT-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 

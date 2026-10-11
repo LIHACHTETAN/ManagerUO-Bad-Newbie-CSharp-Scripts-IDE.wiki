@@ -7,98 +7,98 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](API-UO-Alive)
+### [UO.Alive](UO-Topic-character#uo-alive)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](API-UO-Dead)
+### [UO.Dead](UO-Topic-character#uo-dead)
 
 [Персонаж](UO-Topic-character)
 
 Повертає true , якщо персонаж мертвий, false в іншому випадку.
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](API-UO-GetAlive)
+### [UO.GetAlive](UO-Topic-character#uo-getalive)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](API-UO-GetDead)
+### [UO.GetDead](UO-Topic-character#uo-getdead)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](API-UO-GetHidden)
+### [UO.GetHidden](UO-Topic-character#uo-gethidden)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](API-UO-GetPoisoned)
+### [UO.GetPoisoned](UO-Topic-character-Part-2#uo-getpoisoned)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](API-UO-Hidden)
+### [UO.Hidden](UO-Topic-character-Part-2#uo-hidden)
 
 [Персонаж](UO-Topic-character)
 
 мобільний прихований, використовуйте IsHidden.
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](API-UO-IsAlive)
+### [UO.IsAlive](UO-Topic-character-Part-2#uo-isalive)
 
 [Персонаж](UO-Topic-character)
 
 Читає зареєстроване значення поточного стану персонажа/клієнта чи runtime. Тип вказаний у сигнатурі; для запису використовуйте відповідний Set-метод, якщо він зареєстрований.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](API-UO-IsDead)
+### [UO.IsDead](UO-Topic-character-Part-2#uo-isdead)
 
 [Персонаж](UO-Topic-character)
 
 мобільний не працює, інакше false.
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](API-UO-IsHidden)
+### [UO.IsHidden](UO-Topic-character-Part-3#uo-ishidden)
 
 [Персонаж](UO-Topic-character)
 
 мобільний прихований (невидимий), false інакше.
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](API-UO-IsPoisoned)
+### [UO.IsPoisoned](UO-Topic-character-Part-3#uo-ispoisoned)
 
 [Персонаж](UO-Topic-character)
 
 мобільний отруєний, інакше false.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](API-UO-Poison)
+### [UO.Poison](UO-Topic-character-Part-3#uo-poison)
 
 [Персонаж](UO-Topic-character)
 
 Застосовує вміння Отруєння до пляшки з отрутою та предмета.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](API-UO-Poisoned)
+### [UO.Poisoned](UO-Topic-character-Part-3#uo-poisoned)
 
 [Персонаж](UO-Topic-character)
 
 Повертає true , якщо власний персонаж у цей момент отруєний, інакше false .
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](API-UO-TicksDead)
+### [UO.TicksDead](UO-Topic-character-Part-4#uo-ticksdead)
 
 [Персонаж](UO-Topic-character)
 

@@ -4,7 +4,7 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)
 
-- [UO.GetX](KO-API-UO-GetX)
-- [UO.GetY](KO-API-UO-GetY)
-- [UO.NewMoveXY](KO-API-UO-NewMoveXY)
-- [UO.Print](KO-API-UO-Print)
+- [UO.GetX](KO-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](KO-UO-Topic-world-geometry#uo-gety)
+- [UO.NewMoveXY](KO-UO-Topic-movement#uo-newmovexy)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print)

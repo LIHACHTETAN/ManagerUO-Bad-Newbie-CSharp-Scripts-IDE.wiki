@@ -39,7 +39,7 @@
 | [Profiles & Configuration](RU-UO-Topic-profiles-configuration) | Профили, сохранение настроек, глобальные значения и горячие клавиши. Глобальное значение runtime и локальная переменная процедуры имеют разное время жизни. |
 | [Scripts & Runtime](RU-UO-Topic-scripts-runtime) | Запуск, пауза, остановка скриптов и процедур, сведения об экземплярах, события и ожидание. Terminate и StopScript работают на разных уровнях выполнения. |
 | [Record / Playback](RU-UO-Topic-record-playback) | Запись и повтор поддерживаемых действий. Состав записи и ограничения воспроизведения определяются реализацией команд. |
-| [HTTP](RU-UO-Topic-http) | HTTP-запросы и чтение ответа. Код состояния, заголовок и тело ответа — отдельные данные. [UO.Messenger](RU-API-UO-Messenger) — текстовые сообщения Telegram, Discord и Viber. |
+| [HTTP](RU-UO-Topic-http) | HTTP-запросы и чтение ответа. Код состояния, заголовок и тело ответа — отдельные данные. [UO.Messenger](RU-UO-Topic-http#uo-messenger) — текстовые сообщения Telegram, Discord и Viber. |
 | [Files / JSON / Data](RU-UO-Topic-files-json-data) | Файлы, JSON, массивы и коллекции C#, а также совместимые помощники UO. Встроенные функции C# записываются без UO. |
 | [Conversion & Compatibility](RU-UO-Topic-conversion-compatibility) | Преобразования чисел, serial и старых форматов скриптов. Совместимое имя может иметь ограничения или явно запрещённую операцию — это указано в карточке. |
 | [Localization](RU-UO-Topic-localization) | Получение локализованного текста cliloc и сведений о кодировке. Имена команд API при смене языка не переводятся. |

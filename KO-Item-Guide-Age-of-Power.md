@@ -23,74 +23,74 @@
 
 | 이미지 | 주제 | 수신 | 레시피/소스 | 스킬 | 도구 |
 | --- | --- | --- | --- | --- | --- |
-| [<img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Ringmail Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-tunic"></a>[링메일 튜닉](#item-detail-item-ringmail-tunic) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 31% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Ringmail Leggings" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-leggings"></a>[링메일 레깅스](#item-detail-item-ringmail-leggings) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 27% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Ringmail Gloves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-gloves"></a>[링메일 장갑](#item-detail-item-ringmail-gloves) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 17% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Ringmail Sleeves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-sleeves"></a>[링메일 슬리브](#item-detail-item-ringmail-sleeves) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 24% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-coif.jpg" alt="Chain Coif" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-coif"></a>[체인 코이프](#item-detail-item-chain-coif) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 27% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-tunic.jpg" alt="Chain Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-tunic"></a>[체인 튜닉](#item-detail-item-chain-tunic) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 43% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-leggings.jpg" alt="Chain Leggings" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-leggings"></a>[체인 레깅스](#item-detail-item-chain-leggings) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 40% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Platemail Gorget" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gorget"></a>[플레이트메일 고겟](#item-detail-item-platemail-gorget) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gloves.jpg" alt="Platemail Gloves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gloves"></a>[판금갑옷](#item-detail-item-platemail-gloves) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 47% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-helm.jpg" alt="Platemail Helm" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-helm"></a>[판금 투구](#item-detail-item-platemail-helm) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-sleeves.jpg" alt="Platemail Sleeves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-sleeves"></a>[판금 소매](#item-detail-item-platemail-sleeves) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 43% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-legs.jpg" alt="Platemail Legs" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-legs"></a>[판금 다리](#item-detail-item-platemail-legs) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 46% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-breast.jpg" alt="Platemail Breast" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-breast"></a>[판금 가슴살](#item-detail-item-platemail-breast) | 공예 | [25 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 49% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-heater.jpg" alt="Platemail Heater" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-heater"></a>[플레이트메일 히터](#item-detail-item-platemail-heater) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 40% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/female-plate.jpg" alt="Female Plate" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-female-plate"></a>[암컷 플레이트](#item-detail-item-female-plate) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 43% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/close-helmet.jpg" alt="Close helmet" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-close-helmet"></a>[헬멧 닫기](#item-detail-item-close-helmet) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/helmet.jpg" alt="Helmet" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-helmet"></a>[헬멧](#item-detail-item-helmet) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/nose-helm.jpg" alt="Nose Helm" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-nose-helm"></a>[코 투구](#item-detail-item-nose-helm) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bascinet.jpg" alt="Bascinet" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bascinet"></a>[Bascinet](#item-detail-item-bascinet) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 19% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/consumables/cap.jpg" alt="Cap / Gloves / Gorget" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-cap-gloves-gorget"></a>[Cap / Gloves / Gorget](#item-detail-item-cap-gloves-gorget) | 선박 | [2 / 3 / 4 거짓말쟁이 잘라내기](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 56 / 60 / 58% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Sleeves / Leggings / Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sleeves-leggings-tunic"></a>[Sleeves / Leggings / Tunic](#item-detail-item-sleeves-leggings-tunic) | 선박 | [6 / 10 / 12](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 61 / 63 / 65% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Gloves / Gorget / Sleeves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-gloves-gorget-sleeves"></a>[Gloves / Gorget / Sleeves](#item-detail-item-gloves-gorget-sleeves) | 선박 | [8 / 6 / 10](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 70 / 68 / 71% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Leggings / Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-leggings-tunic"></a>[Leggings / Tunic](#item-detail-item-leggings-tunic) | 선박 | [12 / 14](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 73 / 75% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/leather-armor.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/shorts.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/skirt.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-skirt-bustier-shorts-leather-armor"></a>[Skirt / Bustier / Shorts / Leather Armor](#item-detail-item-skirt-bustier-shorts-leather-armor) | 선박 | [6 / 6 / 7 / 8](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 62 / 64 / 62 / 65% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Bustier / Female" width="96"><br><img src="images/aop/crafting/armor/female-plate.jpg" alt="Bustier / Female" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bustier-female"></a>[Bustier / Female](#item-detail-item-bustier-female) | 선박 | [8 / 10](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 74 / 75% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/sandals.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/shoes.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/thigh-boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sandals-shoes-boots-thigh"></a>[Sandals / Shoes / Boots / Thigh](#item-detail-item-sandals-shoes-boots-thigh) | 선박 | [4 / 5 / 8 / 10](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 30 / 25 / 35 / 45% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/large-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/medium-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/small-leather-pillows.jpg" alt="Pillow small / medium / large" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-pillow-small-medium-large"></a>[Pillow small / medium / large](#item-detail-item-pillow-small-medium-large) | 선박 | [6 / 8 / 12](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 35 / 45 / 55% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/blank-map.jpg" alt="Blank Map" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-blank-map"></a>[빈 지도](#item-detail-item-blank-map) | 공예 | [1 리소스](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor) | 40% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/backpack.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/bag.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/pouch.jpg" alt="Bag / Pouch / Backpack" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bag-pouch-backpack"></a>[Bag / Pouch / Backpack](#item-detail-item-bag-pouch-backpack) | 선박 | [4 / 4 / 6](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 25 / 25 / 36% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/dagger.jpg" alt="Dagger" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dagger"></a>[단검](#item-detail-item-dagger) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 11% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/skining-knife.jpg" alt="Skining Knife" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-skining-knife"></a>[스키닝 나이프](#item-detail-item-skining-knife) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 26% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/cutlass.jpg" alt="Cutlass" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cutlass"></a>[커틀라스](#item-detail-item-cutlass) | 공예 | [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 22% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/kryss.jpg" alt="Kryss" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-kryss"></a>[크리스](#item-detail-item-kryss) | 공예 | [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 31% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/katana.jpg" alt="Katana" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana"></a>[카타나](#item-detail-item-katana) | 공예 | [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 43% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/scimitar.jpg" alt="Scimitar" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-scimitar"></a>[시미터](#item-detail-item-scimitar) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 37% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/broad-sword.jpg" alt="Broad Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-broad-sword"></a>[브로드 소드](#item-detail-item-broad-sword) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 22% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/long-sword.jpg" alt="Long Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-long-sword"></a>[롱소드](#item-detail-item-long-sword) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 35% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/viking-sword.jpg" alt="Viking Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-viking-sword"></a>[바이킹 검](#item-detail-item-viking-sword) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 43% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/mace.jpg" alt="Mace" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-mace"></a>[메이스](#item-detail-item-mace) | 공예 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 19% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/maul.jpg" alt="Maul" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-maul"></a>[Maul](#item-detail-item-maul) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 34% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-mace.jpg" alt="War Mace" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-mace"></a>[워 메이스](#item-detail-item-war-mace) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 40% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-hammer.jpg" alt="War Hammer" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-hammer"></a>[워해머](#item-detail-item-war-hammer) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 16% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/hammer-pick.jpg" alt="Hammer Pick" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hammer-pick"></a>[해머픽](#item-detail-item-hammer-pick) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/short-spear.jpg" alt="Short Spear" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-short-spear"></a>[짧은 창](#item-detail-item-short-spear) | 공예 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 42% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-fork.jpg" alt="War Fork" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-fork"></a>[워 포크](#item-detail-item-war-fork) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 31% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/spear.jpg" alt="Spear" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-spear"></a>[창](#item-detail-item-spear) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 24% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/pitchfork.jpg" alt="Pitchfork" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-pitchfork"></a>[피치포크](#item-detail-item-pitchfork) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 24% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/double-axe.jpg" alt="Double Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-double-axe"></a>[Double 도끼](#item-detail-item-double-axe) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 30% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/battle-axe.jpg" alt="Battle Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-battle-axe"></a>[배틀액스](#item-detail-item-battle-axe) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/large-ballte-axe.jpg" alt="Large Ballte Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-large-ballte-axe"></a>[대형 볼테 도끼](#item-detail-item-large-ballte-axe) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 35% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/axe.jpg" alt="Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-axe"></a>[도끼](#item-detail-item-axe) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/two-handed-axe.jpg" alt="Two-Handed Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-two-handed-axe"></a>[양손 도끼](#item-detail-item-two-handed-axe) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/executioners-axe.jpg" alt="Executioner’s Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-executioner-s-axe"></a>[집행자의 도끼](#item-detail-item-executioner-s-axe) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-axe.jpg" alt="War Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-axe"></a>[전쟁 도끼](#item-detail-item-war-axe) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 38% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/bardiche.jpg" alt="Bardiche" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-bardiche"></a>[바르디체](#item-detail-item-bardiche) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/haleberd.jpg" alt="Haleberd" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-haleberd"></a>[Haleberd](#item-detail-item-haleberd) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 39% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/cannon-ball.jpg" alt="Cannon Ball" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cannon-ball"></a>[캐논볼](#item-detail-item-cannon-ball) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 40% | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/exhanced-long-sword.jpg" alt="Enhanced long sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-long-sword"></a>[Enhanced long sword](#item-detail-item-enhanced-long-sword) | 선박 | [12 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 녹슨](KO-Age-of-Power-Resources) + [200 오래된 컵퍼](KO-Age-of-Power-Resources) + [20 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [20 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [10 검은 암석 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크라프트](KO-Age-of-Power-Crafting-Weapons) | 96% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/exhanced-large-battle-axe.jpg" alt="Enhanced large battle axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-large-battle-axe"></a>[Enhanced large battle axe](#item-detail-item-enhanced-large-battle-axe) | 선박 | [14 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 녹슨](KO-Age-of-Power-Resources) + [200 오래된 컵퍼](KO-Age-of-Power-Resources) + [20 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [20 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [10 검은 암석 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크라프트](KO-Age-of-Power-Crafting-Weapons) | 96% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/katana-of-spirit.jpg" alt="Katana of Spirit" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana-of-spirit"></a>[Katana of Spirit](#item-detail-item-katana-of-spirit) | 선박 | [1 사파이어석](KO-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 둔한 구리](KO-Age-of-Power-Resources) + [200 그림자](KO-Age-of-Power-Resources#metals-and-ingots) + [10 은](KO-Age-of-Power-Resources#metals-and-ingots) + [10 미스릴 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크라프트](KO-Age-of-Power-Crafting-Weapons) | 97% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-kryss.jpg" alt="Golden Kryss" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-kryss"></a>[골든 크리스](#item-detail-item-golden-kryss) | 공예 | [8 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-viking-sword.jpg" alt="Golden Viking Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-viking-sword"></a>[황금 바이킹 검](#item-detail-item-golden-viking-sword) | 공예 | [14 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-war-mace.jpg" alt="Golden War Mace" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-war-mace"></a>[황금 전쟁 철퇴](#item-detail-item-golden-war-mace) | 공예 | [14 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-double-axe.jpg" alt="Golden Double Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-double-axe"></a>[황금 Double 도끼](#item-detail-item-golden-double-axe) | 공예 | [12 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="10 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-10-gold-coins"></a>[10 Gold 코인](#item-detail-item-10-gold-coins) | 공예 | [10 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 92% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="20 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-20-gold-coins"></a>[20 Gold 코인](#item-detail-item-20-gold-coins) | 공예 | [20 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 92% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="40 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-40-gold-coins"></a>[40 Gold 코인](#item-detail-item-40-gold-coins) | 공예 | [40 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 93% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="80 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-80-gold-coins"></a>[80 Gold 코인](#item-detail-item-80-gold-coins) | 공예 | [80 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 93% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Ringmail Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-tunic"></a>[링메일 튜닉](#item-detail-item-ringmail-tunic) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 31% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Ringmail Leggings" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-leggings"></a>[링메일 레깅스](#item-detail-item-ringmail-leggings) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 27% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Ringmail Gloves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-gloves"></a>[링메일 장갑](#item-detail-item-ringmail-gloves) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 17% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Ringmail Sleeves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-sleeves"></a>[링메일 슬리브](#item-detail-item-ringmail-sleeves) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 24% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-coif.jpg" alt="Chain Coif" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-coif"></a>[체인 코이프](#item-detail-item-chain-coif) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 27% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-tunic.jpg" alt="Chain Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-tunic"></a>[체인 튜닉](#item-detail-item-chain-tunic) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 43% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-leggings.jpg" alt="Chain Leggings" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-leggings"></a>[체인 레깅스](#item-detail-item-chain-leggings) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 40% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Platemail Gorget" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gorget"></a>[플레이트메일 고겟](#item-detail-item-platemail-gorget) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gloves.jpg" alt="Platemail Gloves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gloves"></a>[판금갑옷](#item-detail-item-platemail-gloves) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 47% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-helm.jpg" alt="Platemail Helm" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-helm"></a>[판금 투구](#item-detail-item-platemail-helm) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-sleeves.jpg" alt="Platemail Sleeves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-sleeves"></a>[판금 소매](#item-detail-item-platemail-sleeves) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 43% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-legs.jpg" alt="Platemail Legs" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-legs"></a>[판금 다리](#item-detail-item-platemail-legs) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 46% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-breast.jpg" alt="Platemail Breast" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-breast"></a>[판금 가슴살](#item-detail-item-platemail-breast) | 공예 | [25 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 49% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-heater.jpg" alt="Platemail Heater" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-heater"></a>[플레이트메일 히터](#item-detail-item-platemail-heater) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 40% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/female-plate.jpg" alt="Female Plate" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-female-plate"></a>[암컷 플레이트](#item-detail-item-female-plate) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Armor) | 43% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/close-helmet.jpg" alt="Close helmet" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-close-helmet"></a>[헬멧 닫기](#item-detail-item-close-helmet) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/helmet.jpg" alt="Helmet" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-helmet"></a>[헬멧](#item-detail-item-helmet) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/nose-helm.jpg" alt="Nose Helm" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-nose-helm"></a>[코 투구](#item-detail-item-nose-helm) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 48% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bascinet.jpg" alt="Bascinet" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bascinet"></a>[Bascinet](#item-detail-item-bascinet) | 공예 | [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor) | 19% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/consumables/cap.jpg" alt="Cap / Gloves / Gorget" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-cap-gloves-gorget"></a>[Cap / Gloves / Gorget](#item-detail-item-cap-gloves-gorget) | 선박 | [2 / 3 / 4 거짓말쟁이 잘라내기](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 56 / 60 / 58% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Sleeves / Leggings / Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sleeves-leggings-tunic"></a>[Sleeves / Leggings / Tunic](#item-detail-item-sleeves-leggings-tunic) | 선박 | [6 / 10 / 12](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 61 / 63 / 65% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Gloves / Gorget / Sleeves" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-gloves-gorget-sleeves"></a>[Gloves / Gorget / Sleeves](#item-detail-item-gloves-gorget-sleeves) | 선박 | [8 / 6 / 10](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 70 / 68 / 71% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Leggings / Tunic" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-leggings-tunic"></a>[Leggings / Tunic](#item-detail-item-leggings-tunic) | 선박 | [12 / 14](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 73 / 75% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/leather-armor.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/shorts.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/skirt.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-skirt-bustier-shorts-leather-armor"></a>[Skirt / Bustier / Shorts / Leather Armor](#item-detail-item-skirt-bustier-shorts-leather-armor) | 선박 | [6 / 6 / 7 / 8](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 62 / 64 / 62 / 65% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Bustier / Female" width="96"><br><img src="images/aop/crafting/armor/female-plate.jpg" alt="Bustier / Female" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bustier-female"></a>[Bustier / Female](#item-detail-item-bustier-female) | 선박 | [8 / 10](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 74 / 75% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/sandals.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/shoes.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/thigh-boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sandals-shoes-boots-thigh"></a>[Sandals / Shoes / Boots / Thigh](#item-detail-item-sandals-shoes-boots-thigh) | 선박 | [4 / 5 / 8 / 10](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 30 / 25 / 35 / 45% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/large-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/medium-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/small-leather-pillows.jpg" alt="Pillow small / medium / large" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-pillow-small-medium-large"></a>[Pillow small / medium / large](#item-detail-item-pillow-small-medium-large) | 선박 | [6 / 8 / 12](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 35 / 45 / 55% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/blank-map.jpg" alt="Blank Map" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-blank-map"></a>[빈 지도](#item-detail-item-blank-map) | 공예 | [1 리소스](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor) | 40% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/backpack.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/bag.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/pouch.jpg" alt="Bag / Pouch / Backpack" width="96">](KO-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bag-pouch-backpack"></a>[Bag / Pouch / Backpack](#item-detail-item-bag-pouch-backpack) | 선박 | [4 / 4 / 6](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Armor) | 25 / 25 / 36% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/dagger.jpg" alt="Dagger" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dagger"></a>[단검](#item-detail-item-dagger) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 11% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/skining-knife.jpg" alt="Skining Knife" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-skining-knife"></a>[스키닝 나이프](#item-detail-item-skining-knife) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 26% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/cutlass.jpg" alt="Cutlass" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cutlass"></a>[커틀라스](#item-detail-item-cutlass) | 공예 | [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 22% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/kryss.jpg" alt="Kryss" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-kryss"></a>[크리스](#item-detail-item-kryss) | 공예 | [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 31% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/katana.jpg" alt="Katana" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana"></a>[카타나](#item-detail-item-katana) | 공예 | [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 43% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/scimitar.jpg" alt="Scimitar" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-scimitar"></a>[시미터](#item-detail-item-scimitar) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 37% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/broad-sword.jpg" alt="Broad Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-broad-sword"></a>[브로드 소드](#item-detail-item-broad-sword) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 22% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/long-sword.jpg" alt="Long Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-long-sword"></a>[롱소드](#item-detail-item-long-sword) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 35% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/viking-sword.jpg" alt="Viking Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-viking-sword"></a>[바이킹 검](#item-detail-item-viking-sword) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 43% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/mace.jpg" alt="Mace" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-mace"></a>[메이스](#item-detail-item-mace) | 공예 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 19% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/maul.jpg" alt="Maul" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-maul"></a>[Maul](#item-detail-item-maul) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 34% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-mace.jpg" alt="War Mace" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-mace"></a>[워 메이스](#item-detail-item-war-mace) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 40% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-hammer.jpg" alt="War Hammer" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-hammer"></a>[워해머](#item-detail-item-war-hammer) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 16% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/hammer-pick.jpg" alt="Hammer Pick" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hammer-pick"></a>[해머픽](#item-detail-item-hammer-pick) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/short-spear.jpg" alt="Short Spear" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-short-spear"></a>[짧은 창](#item-detail-item-short-spear) | 공예 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 42% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-fork.jpg" alt="War Fork" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-fork"></a>[워 포크](#item-detail-item-war-fork) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 31% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/spear.jpg" alt="Spear" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-spear"></a>[창](#item-detail-item-spear) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 24% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/pitchfork.jpg" alt="Pitchfork" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-pitchfork"></a>[피치포크](#item-detail-item-pitchfork) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 24% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/double-axe.jpg" alt="Double Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-double-axe"></a>[Double 도끼](#item-detail-item-double-axe) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 30% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/battle-axe.jpg" alt="Battle Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-battle-axe"></a>[배틀액스](#item-detail-item-battle-axe) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/large-ballte-axe.jpg" alt="Large Ballte Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-large-ballte-axe"></a>[대형 볼테 도끼](#item-detail-item-large-ballte-axe) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 35% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/axe.jpg" alt="Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-axe"></a>[도끼](#item-detail-item-axe) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/two-handed-axe.jpg" alt="Two-Handed Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-two-handed-axe"></a>[양손 도끼](#item-detail-item-two-handed-axe) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/executioners-axe.jpg" alt="Executioner’s Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-executioner-s-axe"></a>[집행자의 도끼](#item-detail-item-executioner-s-axe) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-axe.jpg" alt="War Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-axe"></a>[전쟁 도끼](#item-detail-item-war-axe) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 38% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/bardiche.jpg" alt="Bardiche" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-bardiche"></a>[바르디체](#item-detail-item-bardiche) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 45% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/haleberd.jpg" alt="Haleberd" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-haleberd"></a>[Haleberd](#item-detail-item-haleberd) | 공예 | [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 39% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/cannon-ball.jpg" alt="Cannon Ball" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cannon-ball"></a>[캐논볼](#item-detail-item-cannon-ball) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 40% | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/exhanced-long-sword.jpg" alt="Enhanced long sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-long-sword"></a>[Enhanced long sword](#item-detail-item-enhanced-long-sword) | 선박 | [12 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 녹슨](KO-Age-of-Power-Resources) + [200 오래된 컵퍼](KO-Age-of-Power-Resources) + [20 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [20 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [10 검은 암석 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크라프트](KO-Age-of-Power-Crafting-Weapons) | 96% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/exhanced-large-battle-axe.jpg" alt="Enhanced large battle axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-large-battle-axe"></a>[Enhanced large battle axe](#item-detail-item-enhanced-large-battle-axe) | 선박 | [14 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 녹슨](KO-Age-of-Power-Resources) + [200 오래된 컵퍼](KO-Age-of-Power-Resources) + [20 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [20 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [10 검은 암석 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크라프트](KO-Age-of-Power-Crafting-Weapons) | 96% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/katana-of-spirit.jpg" alt="Katana of Spirit" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana-of-spirit"></a>[Katana of Spirit](#item-detail-item-katana-of-spirit) | 선박 | [1 사파이어석](KO-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 둔한 구리](KO-Age-of-Power-Resources) + [200 그림자](KO-Age-of-Power-Resources#metals-and-ingots) + [10 은](KO-Age-of-Power-Resources#metals-and-ingots) + [10 미스릴 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크라프트](KO-Age-of-Power-Crafting-Weapons) | 97% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-kryss.jpg" alt="Golden Kryss" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-kryss"></a>[골든 크리스](#item-detail-item-golden-kryss) | 공예 | [8 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-viking-sword.jpg" alt="Golden Viking Sword" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-viking-sword"></a>[황금 바이킹 검](#item-detail-item-golden-viking-sword) | 공예 | [14 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-war-mace.jpg" alt="Golden War Mace" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-war-mace"></a>[황금 전쟁 철퇴](#item-detail-item-golden-war-mace) | 공예 | [14 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-double-axe.jpg" alt="Golden Double Axe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-double-axe"></a>[황금 Double 도끼](#item-detail-item-golden-double-axe) | 공예 | [12 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 89% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="10 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-10-gold-coins"></a>[10 Gold 코인](#item-detail-item-10-gold-coins) | 공예 | [10 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 92% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="20 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-20-gold-coins"></a>[20 Gold 코인](#item-detail-item-20-gold-coins) | 공예 | [20 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 92% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="40 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-40-gold-coins"></a>[40 Gold 코인](#item-detail-item-40-gold-coins) | 공예 | [40 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 93% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="80 Gold Coins" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-80-gold-coins"></a>[80 Gold 코인](#item-detail-item-80-gold-coins) | 공예 | [80 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Weapons) | 93% | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/newbybow.jpg" alt="Newbybow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-newbybow"></a>[Newbybow](#item-detail-item-newbybow) | 공예 | [6 일반 로그](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Weapons) | 보우크래프트 30% | [플레처 도구(표준 활공예 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/hunterbow.jpg" alt="Hunterbow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hunterbow"></a>[헌터보우](#item-detail-item-hunterbow) | 공예 | [8 일반](KO-Age-of-Power-Resources#wood-and-boards) + [1 피치 로그](KO-Age-of-Power-Resources#wood-and-boards); [공예](KO-Age-of-Power-Crafting-Weapons) | 보우크래프트 55% | [플레처 도구(표준 활공예 도구)](KO-Age-of-Power-Crafting-Tinkering); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/rangerbow.jpg" alt="Rangerbow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-rangerbow"></a>[레인저보우](#item-detail-item-rangerbow) | 공예 | [6 일반](KO-Age-of-Power-Resources#wood-and-boards) + [4 가변 로그](KO-Age-of-Power-Resources#wood-and-boards) + [1 보우스트링](KO-Age-of-Power-Resources#mechanical-components); [공예](KO-Age-of-Power-Crafting-Weapons) | 보우크래프트 60% | [플레처 도구(표준 활공예 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
@@ -110,11 +110,11 @@
 | [<img src="images/aop/crafting/weapons/heavy-siege-crossbow.jpg" alt="Heavy Siege Crossbow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-heavy-siege-crossbow"></a>[중공성 석궁](#item-detail-item-heavy-siege-crossbow) | 공예 | [1 철선](KO-Age-of-Power-Resources#metals-and-ingots) + [2 금선](KO-Age-of-Power-Resources#metals-and-ingots) + [2 아가파이트 기어](KO-Age-of-Power-Resources#metals-and-ingots) + [18 일반](KO-Age-of-Power-Resources#wood-and-boards) + [10 빙하 로그](KO-Age-of-Power-Resources#wood-and-boards); [공예](KO-Age-of-Power-Crafting-Weapons) | 활공예 97.5%, 팅커링 85% | [Fletcher's Tools + Tinker Tools(표준 도구)](KO-Age-of-Power-Crafting-Tinkering); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/heavy-yew-crossbow.jpg" alt="Heavy Yew Crossbow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-heavy-yew-crossbow"></a>[헤비 유 석궁](#item-detail-item-heavy-yew-crossbow) | 공예 | [1 철선](KO-Age-of-Power-Resources#metals-and-ingots) + [1 성선](KO-Age-of-Power-Resources#metals-and-ingots) + [2 미스릴기어](KO-Age-of-Power-Resources#metals-and-ingots) + [18 일반](KO-Age-of-Power-Resources#wood-and-boards) + [12 훈증 로그](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Weapons) | 활공예 99.9%, 팅커링 90% | [Fletcher's Tools + Tinker Tools(표준 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/improved-heavy-yew-crossbow.png" alt="Improved Heavy Yew" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-improved-heavy-yew"></a>[Improved Heavy Yew](#item-detail-item-improved-heavy-yew) | 선박 | [5 헤비 유](KO-Age-of-Power-Resources) + [5 군대](KO-Age-of-Power-Resources) + [5 사냥용 석궁](KO-Age-of-Power-Resources) + [20 투구 기록](KO-Age-of-Power-Resources#wood-and-boards); [크라프트](KO-Age-of-Power-Crafting-Weapons) | Bowcraft 99.9%, Tinkering 97.5% | [Fletcher's Tools + Tinker Tools(표준 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-might"></a>[힘](#item-detail-item-might) | 공예 | [2 동일한 루인 무기](KO-Age-of-Power-Resources) + [1 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-force"></a>[포스](#item-detail-item-force) | 공예 | [2 동일한 마이트 무기](KO-Age-of-Power-Resources) + [2 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-power"></a>[파워](#item-detail-item-power) | 공예 | [2 동일한 포스 무기](KO-Age-of-Power-Resources) + [3 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-vanquishing"></a>[정복](#item-detail-item-vanquishing) | 공예 | [2 동일한 파워무기](KO-Age-of-Power-Resources) + [4 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-arcane"></a>[아케인](#item-detail-item-arcane) | 공예 | [무기 격파](KO-Age-of-Power-Resources) + [double로 표시되는 자원-클릭; 정확한 공개 목록이 지정되지 않음](KO-Age-of-Power-Resources); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-might"></a>[힘](#item-detail-item-might) | 공예 | [2 동일한 루인 무기](KO-Age-of-Power-Resources) + [1 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-force"></a>[포스](#item-detail-item-force) | 공예 | [2 동일한 마이트 무기](KO-Age-of-Power-Resources) + [2 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-power"></a>[파워](#item-detail-item-power) | 공예 | [2 동일한 포스 무기](KO-Age-of-Power-Resources) + [3 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-vanquishing"></a>[정복](#item-detail-item-vanquishing) | 공예 | [2 동일한 파워무기](KO-Age-of-Power-Resources) + [4 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-arcane"></a>[아케인](#item-detail-item-arcane) | 공예 | [무기 격파](KO-Age-of-Power-Resources) + [double로 표시되는 자원-클릭; 정확한 공개 목록이 지정되지 않음](KO-Age-of-Power-Resources); [공예](KO-Age-of-Power-Crafting-Weapons) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-counter-block"></a>[카운터 블록](#item-detail-item-counter-block) | 공예 | [15 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 43% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-counter-section"></a>[카운터 섹션](#item-detail-item-counter-section) | 공예 | [11 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 43% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-large-table"></a>[대형 테이블](#item-detail-item-large-table) | 공예 | [23 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 45% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
@@ -122,7 +122,7 @@
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-oak-table"></a>[오크 테이블](#item-detail-item-oak-table) | 공예 | [50 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 61% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-oak-section"></a>[오크 섹션](#item-detail-item-oak-section) | 공예 | [40 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 61% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-sparkling-bar"></a>[스파클링 바](#item-detail-item-sparkling-bar) | 공예 | [18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 스파클링 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 78% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-stol-s-tkanyu"></a>[천이 있는 테이블](#item-detail-item-stol-s-tkanyu) | 공예 | [50 보드](KO-Age-of-Power-Resources#wood-and-boards) + [6 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [공예](KO-Age-of-Power-Crafting-Carpentry) | 목공 80%, 재봉 60% | [바느질 키트(표준 재봉 도구)](#item-sewing-kit); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-stol-s-tkanyu"></a>[천이 있는 테이블](#item-detail-item-stol-s-tkanyu) | 공예 | [50 보드](KO-Age-of-Power-Resources#wood-and-boards) + [6 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [공예](KO-Age-of-Power-Crafting-Carpentry) | 목공 80%, 재봉 60% | [바느질 키트(표준 재봉 도구)](KO-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif" alt="Wooden Box" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-box"></a>[나무 상자](#item-detail-item-wooden-box) | 공예 | [8 피치 보드](KO-Age-of-Power-Resources#wood-and-boards) + [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 목공 35%, 땜질 35% | [목공 도구 + Tinker Tools(표준 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/small-crate-boards-9.gif" alt="Small Crate" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-small-crate"></a>[소형 상자](#item-detail-item-small-crate) | 공예 | [9 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 15% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/medium-crate-boards-11.gif" alt="Medium Crate" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-medium-crate"></a>[중형 상자](#item-detail-item-medium-crate) | 공예 | [11 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 31% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
@@ -135,7 +135,7 @@
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-armorie"></a>[무기고](#item-detail-item-armorie) | 공예 | [20 소노러스 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 78% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-armorie-2"></a>[Armorie](#item-detail-item-armorie-2) | 공예 | [20 향기로운 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 80% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dresser"></a>[옷장](#item-detail-item-dresser) | 공예 | [25 레드우드 보드](KO-Age-of-Power-Resources#wood-and-boards) + [8 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 목공 90%, 땜질 60% | [목공 도구 + Tinker Tools(표준 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dress-form"></a>[Dress 양식](#item-detail-item-dress-form) | 공예 | [15 음울한 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 88%, 재봉 60% | [바느질 키트(표준 재봉 도구)](#item-sewing-kit); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dress-form"></a>[Dress 양식](#item-detail-item-dress-form) | 공예 | [15 음울한 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 88%, 재봉 60% | [바느질 키트(표준 재봉 도구)](KO-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/globe-redwood-boards-15.gif" alt="Globe" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-globe"></a>[글로브](#item-detail-item-globe) | 공예 | [15 레드우드 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 90%, 지도 제작 60% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-piano"></a>[피아노](#item-detail-item-piano) | 공예 | [100 보드](KO-Age-of-Power-Resources#wood-and-boards) + [검은색 피아노판](#item-black-piano-boards) + [큰 피아노판](#item-big-piano-board) + [검은색 피아노 다리](#item-black-piano-legs) + [피아노 파트](KO-Age-of-Power-Resources#mechanical-components); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 96%, 음악가 85% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-barstool-small-big"></a>[바스툴 소형/대형](#item-detail-item-barstool-small-big) | 공예 | [9 / 10 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 20% | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
@@ -153,10 +153,10 @@
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-sign"></a>[서명](#item-detail-item-sign) | 공예 | [10 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 45% | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-sign"></a>[나무간판](#item-detail-item-wooden-sign) | 공예 | [10 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 47% | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-brass-sign"></a>[금관 간판](#item-detail-item-brass-sign) | 공예 | [10 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 55% | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/buckler.jpg" alt="Buckler" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-buckler"></a>[버클러](#item-detail-item-buckler) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Carpentry) | 대장간 10%, 방어구 2 | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/metal-shield.jpg" alt="Metal Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-metal-shield"></a>[메탈 쉴드](#item-detail-item-metal-shield) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 대장간 32%, 방어구 7 | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/bronze-shield.jpg" alt="Bronze Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-bronze-shield"></a>[청동방패](#item-detail-item-bronze-shield) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 대장간 47%, 방어구 5 | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/kite-shield.jpg" alt="Kite Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-kite-shield"></a>[카이트 쉴드](#item-detail-item-kite-shield) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 대장간 35%, 방어구 10 | [대장간 망치(표준 대장간 도구)](#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/buckler.jpg" alt="Buckler" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-buckler"></a>[버클러](#item-detail-item-buckler) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Carpentry) | 대장간 10%, 방어구 2 | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/metal-shield.jpg" alt="Metal Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-metal-shield"></a>[메탈 쉴드](#item-detail-item-metal-shield) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 대장간 32%, 방어구 7 | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/bronze-shield.jpg" alt="Bronze Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-bronze-shield"></a>[청동방패](#item-detail-item-bronze-shield) | 공예 | [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 대장간 47%, 방어구 5 | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/kite-shield.jpg" alt="Kite Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-kite-shield"></a>[카이트 쉴드](#item-detail-item-kite-shield) | 공예 | [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 대장간 35%, 방어구 10 | [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-recall-rune"></a>[리콜 룬](#item-detail-item-recall-rune) | 공예 | [5 레드우드 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 62% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/wooden-shield-boards-9.gif" alt="Wooden Shield" width="96">](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-shield"></a>[나무방패](#item-detail-item-wooden-shield) | 공예 | [9 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 35% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-kite"></a>[나무 연](#item-detail-item-wooden-kite) | 공예 | [15 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 목공 45% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
@@ -191,81 +191,81 @@
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-fish-trophy"></a>[물고기 트로피](#item-detail-item-fish-trophy) | 공예 | [10 소리나는 보드](KO-Age-of-Power-Resources#wood-and-boards) + [1 물고기](KO-Age-of-Power-Resources); [공예](KO-Age-of-Power-Crafting-Carpentry) | 72% | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wood-fences"></a>[나무 울타리](#item-detail-item-wood-fences) | 공예 | [50–75 보드, 정확한 의미는 변형에 따라 다름](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry) | 80–85% | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wood-gates"></a>[목재 대문](#item-detail-item-wood-gates) | 공예 | [25 피치 보드](KO-Age-of-Power-Resources#wood-and-boards) + [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Carpentry) | 목공 96%, 땜질 35% | [목공 도구 + Tinker Tools(표준 도구)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/gears.jpg" alt="Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-gears"></a>[기어](#item-detail-item-gears) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 1% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hinge.jpg" alt="Hinge" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hinge"></a>[힌지](#item-detail-item-hinge) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/springs.jpg" alt="Springs" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-springs"></a>[스프링스](#item-detail-item-springs) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/iron-crossbow-gears.jpg" alt="Iron Crossbow Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-crossbow-gears"></a>[철 석궁 기어](#item-detail-item-iron-crossbow-gears) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 50% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/agapite-crossbow-gears.jpg" alt="Agapite Crossbow Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-agapite-crossbow-gears"></a>[석궁 기어용](#item-detail-item-agapite-crossbow-gears) | 크라프트 | [5 아가파이트 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [페이지](KO-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [2013년 팅커링 페이지](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/mythril-crossbow-gears.jpg" alt="Mythril Crossbow Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mythril-crossbow-gears"></a>[Mythril Crossbow Gears](#item-detail-item-mythril-crossbow-gears) | 선박 | [5 머스릴 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/iron-key.png" alt="Iron Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-key"></a>[철열쇠](#item-detail-item-iron-key) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 35% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bronze-key.png" alt="Bronze Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bronze-key"></a>[청동열쇠](#item-detail-item-bronze-key) | 공예 | [15 청동 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-key.png" alt="Golden Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-key"></a>[황금열쇠](#item-detail-item-golden-key) | 공예 | [18 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/magik-key.png" alt="Magic Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-magic-key"></a>[마법의 열쇠](#item-detail-item-magic-key) | 공예 | [3 신성](KO-Age-of-Power-Resources#metals-and-ingots) + [15 황금 주괴; 새내기집열쇠](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/beads.jpg" alt="Beads" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-beads"></a>[구슬](#item-detail-item-beads) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 68% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-necklace.jpg" alt="Silver Necklace" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-necklace"></a>[실버 목걸이](#item-detail-item-silver-necklace) | 공예 | [4 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 71% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-earrings.jpg" alt="Silver Earrings" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-earrings"></a>[실버 귀걸이](#item-detail-item-silver-earrings) | 공예 | [6 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 73% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-ring.jpg" alt="Silver Ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-ring"></a>[실버반지](#item-detail-item-silver-ring) | 공예 | [3 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 74% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-bracelet.jpg" alt="Silver Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-bracelet"></a>[실버팔찌](#item-detail-item-silver-bracelet) | 공예 | [6 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-necklace-variant-1.jpg" alt="Golden Necklace, 2 가지" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-necklace-2-vida"></a>[황금 목걸이, 2 보기](#item-detail-item-golden-necklace-2-vida) | 공예 | [4 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-earrings.jpg" alt="Golden Earrings" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-earrings"></a>[황금 귀걸이](#item-detail-item-golden-earrings) | 공예 | [6 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-ring.jpg" alt="Golden Ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-ring"></a>[황금반지](#item-detail-item-golden-ring) | 공예 | [3 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-bracelet.jpg" alt="Golden Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-bracelet"></a>[황금팔찌](#item-detail-item-golden-bracelet) | 공예 | [6 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Reflection Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-reflection-bracelet"></a>[반사팔찌](#item-detail-item-reflection-bracelet) | 공예 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [15 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [15 베리테 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [화산재](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Improved Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-improved-bracelet"></a>[개량 팔찌](#item-detail-item-improved-bracelet) | 공예 | [5 팔찌](KO-Age-of-Power-Resources) + [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [15 성스러운 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 99% / 99.8% - 두 값이 모두 지정됨 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg" alt="Mana regeneration ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mana-regeneration-ring"></a>[Mana 재생 링](#item-detail-item-mana-regeneration-ring) | 공예 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [블랙무어](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-life-regeneration.jpg" alt="Life regeneration ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-life-regeneration-ring"></a>[Life 재생 링](#item-detail-item-life-regeneration-ring) | 공예 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미](KO-Age-of-Power-Resources) + [12 혈석괴](KO-Age-of-Power-Resources#metals-and-ingots) + [Dead 나무](KO-Age-of-Power-Resources#wood-and-boards); [공예](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-move-regeneration.jpg" alt="Move regeneration ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-move-regeneration-ring"></a>[Move regeneration ring](#item-detail-item-move-regeneration-ring) | 선박 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [비옥한 흙](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/gears.jpg" alt="Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-gears"></a>[기어](#item-detail-item-gears) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 1% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hinge.jpg" alt="Hinge" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hinge"></a>[힌지](#item-detail-item-hinge) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/springs.jpg" alt="Springs" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-springs"></a>[스프링스](#item-detail-item-springs) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/iron-crossbow-gears.jpg" alt="Iron Crossbow Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-crossbow-gears"></a>[철 석궁 기어](#item-detail-item-iron-crossbow-gears) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 50% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/agapite-crossbow-gears.jpg" alt="Agapite Crossbow Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-agapite-crossbow-gears"></a>[석궁 기어용](#item-detail-item-agapite-crossbow-gears) | 크라프트 | [5 아가파이트 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [페이지](KO-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [2013년 팅커링 페이지](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/mythril-crossbow-gears.jpg" alt="Mythril Crossbow Gears" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mythril-crossbow-gears"></a>[Mythril Crossbow Gears](#item-detail-item-mythril-crossbow-gears) | 선박 | [5 머스릴 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/iron-key.png" alt="Iron Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-key"></a>[철열쇠](#item-detail-item-iron-key) | 공예 | [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 35% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bronze-key.png" alt="Bronze Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bronze-key"></a>[청동열쇠](#item-detail-item-bronze-key) | 공예 | [15 청동 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-key.png" alt="Golden Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-key"></a>[황금열쇠](#item-detail-item-golden-key) | 공예 | [18 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/magik-key.png" alt="Magic Key" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-magic-key"></a>[마법의 열쇠](#item-detail-item-magic-key) | 공예 | [3 신성](KO-Age-of-Power-Resources#metals-and-ingots) + [15 황금 주괴; 새내기집열쇠](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/beads.jpg" alt="Beads" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-beads"></a>[구슬](#item-detail-item-beads) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 68% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-necklace.jpg" alt="Silver Necklace" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-necklace"></a>[실버 목걸이](#item-detail-item-silver-necklace) | 공예 | [4 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 71% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-earrings.jpg" alt="Silver Earrings" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-earrings"></a>[실버 귀걸이](#item-detail-item-silver-earrings) | 공예 | [6 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 73% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-ring.jpg" alt="Silver Ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-ring"></a>[실버반지](#item-detail-item-silver-ring) | 공예 | [3 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 74% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-bracelet.jpg" alt="Silver Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-bracelet"></a>[실버팔찌](#item-detail-item-silver-bracelet) | 공예 | [6 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-necklace-variant-1.jpg" alt="Golden Necklace, 2 가지" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-necklace-2-vida"></a>[황금 목걸이, 2 보기](#item-detail-item-golden-necklace-2-vida) | 공예 | [4 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-earrings.jpg" alt="Golden Earrings" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-earrings"></a>[황금 귀걸이](#item-detail-item-golden-earrings) | 공예 | [6 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-ring.jpg" alt="Golden Ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-ring"></a>[황금반지](#item-detail-item-golden-ring) | 공예 | [3 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-bracelet.jpg" alt="Golden Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-bracelet"></a>[황금팔찌](#item-detail-item-golden-bracelet) | 공예 | [6 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Reflection Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-reflection-bracelet"></a>[반사팔찌](#item-detail-item-reflection-bracelet) | 공예 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [15 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [15 베리테 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [화산재](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Improved Bracelet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-improved-bracelet"></a>[개량 팔찌](#item-detail-item-improved-bracelet) | 공예 | [5 팔찌](KO-Age-of-Power-Resources) + [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [15 성스러운 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 99% / 99.8% - 두 값이 모두 지정됨 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg" alt="Mana regeneration ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mana-regeneration-ring"></a>[Mana 재생 링](#item-detail-item-mana-regeneration-ring) | 공예 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [블랙무어](KO-Age-of-Power-Resources#unique-reagents); [공예](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-life-regeneration.jpg" alt="Life regeneration ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-life-regeneration-ring"></a>[Life 재생 링](#item-detail-item-life-regeneration-ring) | 공예 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미](KO-Age-of-Power-Resources) + [12 혈석괴](KO-Age-of-Power-Resources#metals-and-ingots) + [Dead 나무](KO-Age-of-Power-Resources#wood-and-boards); [공예](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-move-regeneration.jpg" alt="Move regeneration ring" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-move-regeneration-ring"></a>[Move regeneration ring](#item-detail-item-move-regeneration-ring) | 선박 | [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [비옥한 흙](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/draw-knife.jpg" alt="Draw Knife" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-draw-knife"></a>[칼 뽑기](#item-detail-item-draw-knife) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/froe.jpg" alt="Froe" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-froe"></a>[프로](#item-detail-item-froe) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/inchave.jpg" alt="Inchave" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-inchave"></a>[Inchave](#item-detail-item-inchave) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/scorp.jpg" alt="Scorp" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scorp"></a>[전갈](#item-detail-item-scorp) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/dovetail-saw.jpg" alt="Dovetail Saw" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dovetail-saw"></a>[더브테일 톱](#item-detail-item-dovetail-saw) | 공예 | [4 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 20% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/dowetail-saw.jpg" alt="Dowetail Saw" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dowetail-saw"></a>[도웨테일 톱](#item-detail-item-dowetail-saw) | 공예 | [4 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 24% | [목공 도구(표준 도구, 정확한 변형이 지정되지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tinker-tools.jpg" alt="Tinker Tools" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tinker-tools"></a>[Tinker 도구](#item-detail-item-tinker-tools) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/skinning-knife.jpg" alt="Skinning Knife / Butcher" width="96"><br><img src="images/aop/crafting/tinkering/butcher-knife.jpg" alt="Skinning Knife / Butcher" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skinning-knife-butcher"></a>[Skinning Knife / Butcher](#item-detail-item-skinning-knife-butcher) | 선박 | [3 철](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/cleaver.jpg" alt="Cleaver" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-cleaver"></a>[클리버](#item-detail-item-cleaver) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/lockpick.jpg" alt="Lockpick" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lockpick"></a>[자물쇠 따기](#item-detail-item-lockpick) | 공예 | [3 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/mortar-and-pestal.jpg" alt="Mortar" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mortar"></a>[박격포](#item-detail-item-mortar) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/heating-stand.jpg" alt="Heating Stand" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-heating-stand"></a>[가열스탠드](#item-detail-item-heating-stand) | 공예 | [2 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/scissors.jpg" alt="Scissors" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scissors"></a>[가위](#item-detail-item-scissors) | 공예 | [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sewing-kit.jpg" alt="Sewing Kit" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sewing-kit"></a>[바느질 키트](#item-detail-item-sewing-kit) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hatchet.jpg" alt="Hatchet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hatchet"></a>[손도끼](#item-detail-item-hatchet) | 공예 | [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tongs.jpg" alt="Tongs" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tongs"></a>[집게](#item-detail-item-tongs) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/smithy-hammer.jpg" alt="Smithy Hammer" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-smithy-hammer"></a>[스미시 해머](#item-detail-item-smithy-hammer) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hammer.jpg" alt="Hammer" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hammer"></a>[해머](#item-detail-item-hammer) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sliege-hammer.jpg" alt="Sliege Hammer" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sliege-hammer"></a>[슬리지 해머](#item-detail-item-sliege-hammer) | 공예 | [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 30% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pickaxe.jpg" alt="Pickaxe" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pickaxe"></a>[곡괭이](#item-detail-item-pickaxe) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 28% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/showel.jpg" alt="Showel" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-showel"></a>[Showel](#item-detail-item-showel) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/brass-box.jpg" alt="Brass Box" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-brass-box"></a>[황동 상자](#item-detail-item-brass-box) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-metal-chest"></a>[금속 상자](#item-detail-item-metal-chest) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-chest.jpg" alt="Silver Chest" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-chest"></a>[실버 상자](#item-detail-item-silver-chest) | 공예 | [18 철괴 - 명시된 그대로](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-bottle.jpg" alt="Empty Bottle" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-bottle"></a>[빈병](#item-detail-item-empty-bottle) | 공예 | [4 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-vessel.jpg" alt="Empty Vessel" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vessel"></a>[빈 그릇](#item-detail-item-empty-vessel) | 공예 | [2 메르카이트](KO-Age-of-Power-Resources#metals-and-ingots) + [1 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-vial.jpg" alt="Empty Vial" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vial"></a>[빈 약병](#item-detail-item-empty-vial) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 58% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bottle.jpg" alt="Bottle" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bottle"></a>[병](#item-detail-item-bottle) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/glass-pitcher.jpg" alt="Glass Pitcher" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-glass-pitcher"></a>[유리 주전자](#item-detail-item-glass-pitcher) | 공예 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-flask.jpg" alt="Empty Flask" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-flask"></a>[빈 플라스크](#item-detail-item-empty-flask) | 공예 | [1 은](KO-Age-of-Power-Resources#metals-and-ingots) + [2 그림자 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sceptre.jpg" alt="Sceptre" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sceptre"></a>[셉터](#item-detail-item-sceptre) | 공예 | [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/goblet.jpg" alt="Goblet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-goblet"></a>[잔](#item-detail-item-goblet) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pewter-mug.jpg" alt="Pewter Mug" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pewter-mug"></a>[퓨터 머그](#item-detail-item-pewter-mug) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pitcher.jpg" alt="Pitcher" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pitcher"></a>[투수](#item-detail-item-pitcher) | 공예 | [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/small-vase-variant-1.jpg" alt="Small Vase, 2 가지" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-vase-2-vida"></a>[작은 꽃병, 2 vida](#item-detail-item-small-vase-2-vida) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/vase-variant-1.jpg" alt="Vase, 2 가지" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vase-2-vida"></a>[꽃병, 2 vida](#item-detail-item-vase-2-vida) | 공예 | [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/jars.jpg" alt="Jars" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-jars"></a>[병](#item-detail-item-jars) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/vials.jpg" alt="Vials" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vials"></a>[약병](#item-detail-item-vials) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/candles.jpg" alt="Small Candle / Candles" width="96"><br><img src="images/aop/crafting/tinkering/small-candle.jpg" alt="Small Candle / Candles" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-candle-candles"></a>[Small Candle / Candles](#item-detail-item-small-candle-candles) | 선박 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/dipping-stick.jpg" alt="Dipping Stick" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dipping-stick"></a>[디핑스틱](#item-detail-item-dipping-stick) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/lantern.jpg" alt="Lantern" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lantern"></a>[랜턴](#item-detail-item-lantern) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/candelabra.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/skull-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/tall-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skull-candle-tall-candle-candelabra"></a>[Skull Candle / Tall Candle / Candelabra](#item-detail-item-skull-candle-tall-candle-candelabra) | 선박 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tall-candelabra.jpg" alt="Tall Candelabra" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tall-candelabra"></a>[큰 촛대](#item-detail-item-tall-candelabra) | 공예 | [9 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 40% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/torch-holder.jpg" alt="Wall Scone / Torch Holder" width="96"><br><img src="images/aop/crafting/tinkering/wall-scone.jpg" alt="Wall Scone / Torch Holder" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-wall-scone-torch-holder"></a>[Wall Scone / Torch Holder](#item-detail-item-wall-scone-torch-holder) | 선박 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/round-lamppost.jpg" alt="Round Lamppost" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-round-lamppost"></a>[둥근 가로등 기둥](#item-detail-item-round-lamppost) | 공예 | [100 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 85% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/fancy-lamppost.jpg" alt="Fancy Lamppost" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fancy-lamppost"></a>[멋진 가로등 기둥](#item-detail-item-fancy-lamppost) | 공예 | [120 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 90% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/anvil.png" alt="Anvil" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-anvil"></a>[모루](#item-detail-item-anvil) | 공예 | [150 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/small-forge.png" alt="Small Forge" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-forge"></a>[Small Forge](#item-detail-item-small-forge) | 선박 | [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 70% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/large-forge.png" alt="Large Forge" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-large-forge"></a>[대형 대장간](#item-detail-item-large-forge) | 공예 | [250 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/fireplace.jpg" alt="Fireplace" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fireplace"></a>[벽난로](#item-detail-item-fireplace) | 공예 | [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-oven"></a>[오븐](#item-detail-item-oven) | 공예 | [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 80% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tinker-tools.jpg" alt="Tinker Tools" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tinker-tools"></a>[Tinker 도구](#item-detail-item-tinker-tools) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/skinning-knife.jpg" alt="Skinning Knife / Butcher" width="96"><br><img src="images/aop/crafting/tinkering/butcher-knife.jpg" alt="Skinning Knife / Butcher" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skinning-knife-butcher"></a>[Skinning Knife / Butcher](#item-detail-item-skinning-knife-butcher) | 선박 | [3 철](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/cleaver.jpg" alt="Cleaver" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-cleaver"></a>[클리버](#item-detail-item-cleaver) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/lockpick.jpg" alt="Lockpick" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lockpick"></a>[자물쇠 따기](#item-detail-item-lockpick) | 공예 | [3 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/mortar-and-pestal.jpg" alt="Mortar" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mortar"></a>[박격포](#item-detail-item-mortar) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/heating-stand.jpg" alt="Heating Stand" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-heating-stand"></a>[가열스탠드](#item-detail-item-heating-stand) | 공예 | [2 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/scissors.jpg" alt="Scissors" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scissors"></a>[가위](#item-detail-item-scissors) | 공예 | [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sewing-kit.jpg" alt="Sewing Kit" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sewing-kit"></a>[바느질 키트](#item-detail-item-sewing-kit) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hatchet.jpg" alt="Hatchet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hatchet"></a>[손도끼](#item-detail-item-hatchet) | 공예 | [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tongs.jpg" alt="Tongs" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tongs"></a>[집게](#item-detail-item-tongs) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/smithy-hammer.jpg" alt="Smithy Hammer" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-smithy-hammer"></a>[스미시 해머](#item-detail-item-smithy-hammer) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hammer.jpg" alt="Hammer" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hammer"></a>[해머](#item-detail-item-hammer) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sliege-hammer.jpg" alt="Sliege Hammer" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sliege-hammer"></a>[슬리지 해머](#item-detail-item-sliege-hammer) | 공예 | [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 30% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pickaxe.jpg" alt="Pickaxe" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pickaxe"></a>[곡괭이](#item-detail-item-pickaxe) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 28% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/showel.jpg" alt="Showel" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-showel"></a>[Showel](#item-detail-item-showel) | 공예 | [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/brass-box.jpg" alt="Brass Box" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-brass-box"></a>[황동 상자](#item-detail-item-brass-box) | 공예 | [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-metal-chest"></a>[금속 상자](#item-detail-item-metal-chest) | 공예 | [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-chest.jpg" alt="Silver Chest" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-chest"></a>[실버 상자](#item-detail-item-silver-chest) | 공예 | [18 철괴 - 명시된 그대로](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-bottle.jpg" alt="Empty Bottle" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-bottle"></a>[빈병](#item-detail-item-empty-bottle) | 공예 | [4 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-vessel.jpg" alt="Empty Vessel" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vessel"></a>[빈 그릇](#item-detail-item-empty-vessel) | 공예 | [2 메르카이트](KO-Age-of-Power-Resources#metals-and-ingots) + [1 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-vial.jpg" alt="Empty Vial" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vial"></a>[빈 약병](#item-detail-item-empty-vial) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 58% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bottle.jpg" alt="Bottle" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bottle"></a>[병](#item-detail-item-bottle) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/glass-pitcher.jpg" alt="Glass Pitcher" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-glass-pitcher"></a>[유리 주전자](#item-detail-item-glass-pitcher) | 공예 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-flask.jpg" alt="Empty Flask" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-flask"></a>[빈 플라스크](#item-detail-item-empty-flask) | 공예 | [1 은](KO-Age-of-Power-Resources#metals-and-ingots) + [2 그림자 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sceptre.jpg" alt="Sceptre" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sceptre"></a>[셉터](#item-detail-item-sceptre) | 공예 | [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/goblet.jpg" alt="Goblet" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-goblet"></a>[잔](#item-detail-item-goblet) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pewter-mug.jpg" alt="Pewter Mug" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pewter-mug"></a>[퓨터 머그](#item-detail-item-pewter-mug) | 공예 | [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pitcher.jpg" alt="Pitcher" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pitcher"></a>[투수](#item-detail-item-pitcher) | 공예 | [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/small-vase-variant-1.jpg" alt="Small Vase, 2 가지" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-vase-2-vida"></a>[작은 꽃병, 2 vida](#item-detail-item-small-vase-2-vida) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/vase-variant-1.jpg" alt="Vase, 2 가지" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vase-2-vida"></a>[꽃병, 2 vida](#item-detail-item-vase-2-vida) | 공예 | [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/jars.jpg" alt="Jars" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-jars"></a>[병](#item-detail-item-jars) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/vials.jpg" alt="Vials" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vials"></a>[약병](#item-detail-item-vials) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [공예](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/candles.jpg" alt="Small Candle / Candles" width="96"><br><img src="images/aop/crafting/tinkering/small-candle.jpg" alt="Small Candle / Candles" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-candle-candles"></a>[Small Candle / Candles](#item-detail-item-small-candle-candles) | 선박 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/dipping-stick.jpg" alt="Dipping Stick" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dipping-stick"></a>[디핑스틱](#item-detail-item-dipping-stick) | 공예 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/lantern.jpg" alt="Lantern" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lantern"></a>[랜턴](#item-detail-item-lantern) | 공예 | [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/candelabra.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/skull-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/tall-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skull-candle-tall-candle-candelabra"></a>[Skull Candle / Tall Candle / Candelabra](#item-detail-item-skull-candle-tall-candle-candelabra) | 선박 | [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tall-candelabra.jpg" alt="Tall Candelabra" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tall-candelabra"></a>[큰 촛대](#item-detail-item-tall-candelabra) | 공예 | [9 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 40% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/torch-holder.jpg" alt="Wall Scone / Torch Holder" width="96"><br><img src="images/aop/crafting/tinkering/wall-scone.jpg" alt="Wall Scone / Torch Holder" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-wall-scone-torch-holder"></a>[Wall Scone / Torch Holder](#item-detail-item-wall-scone-torch-holder) | 선박 | [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/round-lamppost.jpg" alt="Round Lamppost" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-round-lamppost"></a>[둥근 가로등 기둥](#item-detail-item-round-lamppost) | 공예 | [100 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 85% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/fancy-lamppost.jpg" alt="Fancy Lamppost" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fancy-lamppost"></a>[멋진 가로등 기둥](#item-detail-item-fancy-lamppost) | 공예 | [120 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 90% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/anvil.png" alt="Anvil" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-anvil"></a>[모루](#item-detail-item-anvil) | 공예 | [150 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/small-forge.png" alt="Small Forge" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-forge"></a>[Small Forge](#item-detail-item-small-forge) | 선박 | [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering) | 70% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/large-forge.png" alt="Large Forge" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-large-forge"></a>[대형 대장간](#item-detail-item-large-forge) | 공예 | [250 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/fireplace.jpg" alt="Fireplace" width="96">](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fireplace"></a>[벽난로](#item-detail-item-fireplace) | 공예 | [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 항목에 나열되지 않음 | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-oven"></a>[오븐](#item-detail-item-oven) | 공예 | [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering) | 80% | [Tinker Tools(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/bandana.jpg" alt="Bandana" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana"></a>[반다나](#item-detail-item-bandana) | 공예 | [2 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [제작](KO-Age-of-Power-Crafting-Consumables) | 1% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/skullcap.jpg" alt="Skullcap" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-skullcap"></a>[해골캡](#item-detail-item-skullcap) | 공예 | [3 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [제작](KO-Age-of-Power-Crafting-Consumables) | 1% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/straw-hat.jpg" alt="Straw Hat" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-straw-hat"></a>[밀짚모자](#item-detail-item-straw-hat) | 공예 | [10 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [제작](KO-Age-of-Power-Crafting-Consumables) | 6% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
@@ -273,7 +273,7 @@
 | [<img src="images/aop/crafting/consumables/tricorne-hat.jpg" alt="Wide-brim Hat / Tricorne Hat" width="96"><br><img src="images/aop/crafting/consumables/wide-brim-hat.jpg" alt="Wide-brim Hat / Tricorne Hat" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-wide-brim-hat-tricorne-hat"></a>[Wide-brim Hat / Tricorne Hat](#item-detail-item-wide-brim-hat-tricorne-hat) | 선박 | [12 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [크래프트](KO-Age-of-Power-Crafting-Consumables) | 6% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/tall-straw-hat.jpg" alt="Tall Straw Hat" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-tall-straw-hat"></a>[키가 큰 밀짚모자](#item-detail-item-tall-straw-hat) | 공예 | [12 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [제작](KO-Age-of-Power-Crafting-Consumables) | 7% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/jester-hat.jpg" alt="Jester Hat / Wizard Hat" width="96"><br><img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Jester Hat / Wizard Hat" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-jester-hat-wizard-hat"></a>[Jester Hat / Wizard Hat](#item-detail-item-jester-hat-wizard-hat) | 선박 | [15 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [크래프트](KO-Age-of-Power-Crafting-Consumables) | 7% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/bandana-of-agility.jpg" alt="Bandana Agility" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana-agility"></a>[Bandana Agility](#item-detail-item-bandana-agility) | 선박 | [2 녹색 띠](KO-Age-of-Power-Resources#unique-reagents) + [50 핏빛이끼](KO-Age-of-Power-Resources) + [50 맨드레이크](KO-Age-of-Power-Resources#ordinary-alchemical-reagents); [크라프트](KO-Age-of-Power-Crafting-Consumables) | Tailoring 99%, Magery 99%, Archery 99% | [바느질 키트(표준 재봉 도구)](#item-sewing-kit); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/bandana-of-agility.jpg" alt="Bandana Agility" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana-agility"></a>[Bandana Agility](#item-detail-item-bandana-agility) | 선박 | [2 녹색 띠](KO-Age-of-Power-Resources#unique-reagents) + [50 핏빛이끼](KO-Age-of-Power-Resources) + [50 맨드레이크](KO-Age-of-Power-Resources#ordinary-alchemical-reagents); [크라프트](KO-Age-of-Power-Crafting-Consumables) | Tailoring 99%, Magery 99%, Archery 99% | [바느질 키트(표준 재봉 도구)](KO-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [도구는 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/small-banner.jpg" alt="Small Banner" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-small-banner"></a>[소형 배너](#item-detail-item-small-banner) | 공예 | [20 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [제작](KO-Age-of-Power-Crafting-Consumables) | 60% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/banner-variant-1.jpg" alt="Banner" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-banner"></a>[배너](#item-detail-item-banner) | 공예 | [30 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [제작](KO-Age-of-Power-Crafting-Consumables) | 65 / 70 / 75% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/fine-curtain.jpg" alt="Fine Curtain" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-fine-curtain"></a>[고운 커튼](#item-detail-item-fine-curtain) | 공예 | [40 자른 천](KO-Age-of-Power-Resources#leather-cloth-and-remains); [공예](KO-Age-of-Power-Crafting-Consumables) | 80% | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [악기의 경우 Tinkering 섹션 열기](KO-Age-of-Power-Crafting-Tinkering) |
@@ -306,14 +306,14 @@
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked peach cobbler" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-peach-cobbler"></a>[Unbaked peach cobbler](#item-detail-item-unbaked-peach-cobbler) | 선박 | [복숭아](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Consumables) | 항목에 나열되지 않음 | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked apple pie" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-apple-pie"></a>[구워지지 않은 사과파이](#item-detail-item-unbaked-apple-pie) | 공예 | [애플](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Consumables) | 항목에 나열되지 않음 | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked pumpkin pie" width="96">](KO-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-pumpkin-pie"></a>[굽지 않은 호박파이](#item-detail-item-unbaked-pumpkin-pie) | 공예 | [호박](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Consumables) | 항목에 나열되지 않음 | [공예별 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cold-bow"></a>[추위 Bow](#item-detail-item-cold-bow) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-venomstrike"></a>[Venomstrike](#item-detail-item-venomstrike) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-orc-s-blade"></a>[오크의 블레이드](#item-detail-item-orc-s-blade) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Secret Wizard’s Hat" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-secret-wizard-s-hat"></a>[비밀마법사의 모자](#item-detail-item-secret-wizard-s-hat) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/elven-glefa.jpg" alt="Elven Glefa" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-elven-glefa"></a>[엘프 글리파](#item-detail-item-elven-glefa) | 전리품/보상 | 지침 스크롤이 필요합니다. 두루마리의 전체 제조법과 출처는 제공되지 않습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/dragon-bone-bow.jpg" alt="Dragon bone bow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dragon-bone-bow"></a>[드래곤본보우](#item-detail-item-dragon-bone-bow) | 전리품/보상 | 지침 스크롤이 필요합니다. 두루마리의 전체 제조법과 출처는 제공되지 않습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/blood-crossbow.png" alt="Blood Crossbow blueprint" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-blood-crossbow-blueprint"></a>[혈액 석궁 설계도](#item-detail-item-blood-crossbow-blueprint) | 전리품/보상 | Vesper의 Mortram 임무에 대한 보상; NPC 좌표: 2857, 808. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/deadly-poison.png" alt="Poison/Fire Blood Crossbow recipe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-poison-fire-blood-crossbow-recipe"></a>[Poison/불혈석궁 레시피](#item-detail-item-poison-fire-blood-crossbow-recipe) | 전리품/보상 | Vesper의 Van에서 판매합니다. NPC 좌표: 2857, 808. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cold-bow"></a>[추위 Bow](#item-detail-item-cold-bow) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-venomstrike"></a>[Venomstrike](#item-detail-item-venomstrike) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-orc-s-blade"></a>[오크의 블레이드](#item-detail-item-orc-s-blade) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Secret Wizard’s Hat" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-secret-wizard-s-hat"></a>[비밀마법사의 모자](#item-detail-item-secret-wizard-s-hat) | 전리품/보상 | 전리품은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/elven-glefa.jpg" alt="Elven Glefa" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-elven-glefa"></a>[엘프 글리파](#item-detail-item-elven-glefa) | 전리품/보상 | 지침 스크롤이 필요합니다. 두루마리의 전체 제조법과 출처는 제공되지 않습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/dragon-bone-bow.jpg" alt="Dragon bone bow" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dragon-bone-bow"></a>[드래곤본보우](#item-detail-item-dragon-bone-bow) | 전리품/보상 | 지침 스크롤이 필요합니다. 두루마리의 전체 제조법과 출처는 제공되지 않습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/blood-crossbow.png" alt="Blood Crossbow blueprint" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-blood-crossbow-blueprint"></a>[혈액 석궁 설계도](#item-detail-item-blood-crossbow-blueprint) | 전리품/보상 | Vesper의 Mortram 임무에 대한 보상; NPC 좌표: 2857, 808. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/deadly-poison.png" alt="Poison/Fire Blood Crossbow recipe" width="96">](KO-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-poison-fire-blood-crossbow-recipe"></a>[Poison/불혈석궁 레시피](#item-detail-item-poison-fire-blood-crossbow-recipe) | 전리품/보상 | Vesper의 Van에서 판매합니다. NPC 좌표: 2857, 808. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [스미시 해머(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 | [항목에 지정되지 않음](KO-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-piano-scheme"></a>[피아노 구성표](#item-detail-item-piano-scheme) | 전리품/보상 | 영국 매장에서 구매한 NPC를 50 000 gp에 판매합니다. 이름과 좌표가 제공되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests)) | 항목에 나열되지 않음 | [목공 도구(표준 도구, 레시피 행은 변형을 지정하지 않음)](KO-Age-of-Power-Crafting-Tinkering); [도구의 경우 Tinkering 섹션을 엽니다](KO-Age-of-Power-Crafting-Tinkering) |
 
 ## 자세한 카드
@@ -324,7 +324,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 31%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -334,7 +334,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 27%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -344,7 +344,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 17%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -354,7 +354,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 24%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -364,7 +364,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 27%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -374,7 +374,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 43%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -384,7 +384,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 40%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -394,7 +394,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 48%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -404,7 +404,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 47%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -414,7 +414,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 48%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -424,7 +424,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 43%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -434,7 +434,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 46%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -444,7 +444,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [25 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 49%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -454,7 +454,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 40%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -464,7 +464,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 43%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -474,7 +474,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 48%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -484,7 +484,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 48%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -494,7 +494,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 48%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -504,7 +504,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 19%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -514,7 +514,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 / 3 / 4 컷업 가죽](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 56 / 60 / 58%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -524,7 +524,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 / 10 / 12](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 61 / 63 / 65%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -534,7 +534,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [8 / 6 / 10](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 70 / 68 / 71%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -544,7 +544,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 / 14](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 73 / 75%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -554,7 +554,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 / 6 / 7 / 8](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 62 / 64 / 62 / 65%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -564,7 +564,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [8 / 10](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 74 / 75%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -574,7 +574,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 / 5 / 8 / 10](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 30 / 25 / 35 / 45%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -584,7 +584,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 / 8 / 12](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 35 / 45 / 55%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -594,7 +594,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [1 리소스](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 40%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -604,7 +604,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 / 4 / 6](KO-Age-of-Power-Resources); [제작](KO-Age-of-Power-Crafting-Armor)
 - **스킬:** 25 / 25 / 36%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Armor-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Armor)
 
@@ -614,7 +614,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 11%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -624,7 +624,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 26%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -634,7 +634,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 22%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -644,7 +644,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 31%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -654,7 +654,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [8 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 43%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -664,7 +664,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 37%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -674,7 +674,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 22%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -684,7 +684,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 35%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -694,7 +694,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 43%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -704,7 +704,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 19%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -714,7 +714,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 34%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -724,7 +724,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 40%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -734,7 +734,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 16%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -744,7 +744,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 45%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -754,7 +754,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 42%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -764,7 +764,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 31%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -774,7 +774,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 24%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -784,7 +784,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 24%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -794,7 +794,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 30%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -804,7 +804,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 45%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -814,7 +814,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 35%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -824,7 +824,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 45%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -834,7 +834,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 45%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -844,7 +844,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 45%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -854,7 +854,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 38%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -864,7 +864,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 45%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -874,7 +874,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [20 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 39%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -884,7 +884,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 40%
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -894,7 +894,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 러스티](KO-Age-of-Power-Resources) + [200 올드커퍼](KO-Age-of-Power-Resources) + [20 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [20 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [10 검은 암석 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 96%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -904,7 +904,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 러스티](KO-Age-of-Power-Resources) + [200 올드커퍼](KO-Age-of-Power-Resources) + [20 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [20 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [10 검은 암석 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 96%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -914,7 +914,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [1 사파이어석](KO-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 철](KO-Age-of-Power-Resources#metals-and-ingots) + [200 둔한 구리](KO-Age-of-Power-Resources) + [200 그림자](KO-Age-of-Power-Resources#metals-and-ingots) + [10 은](KO-Age-of-Power-Resources#metals-and-ingots) + [10 미스릴 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 97%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -924,7 +924,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [8 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 89%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -934,7 +934,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 89%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -944,7 +944,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 89%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -954,7 +954,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 89%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -964,7 +964,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 92%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -974,7 +974,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [20 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 92%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -984,7 +984,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [40 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 93%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -994,7 +994,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [80 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 93%
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -1194,7 +1194,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 동일한 루인 무기](KO-Age-of-Power-Resources) + [1 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -1204,7 +1204,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 동일한 마이트 무기](KO-Age-of-Power-Resources) + [2 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -1214,7 +1214,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 동일한 포스 무기](KO-Age-of-Power-Resources) + [3 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -1224,7 +1224,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 동일한 파워 무기](KO-Age-of-Power-Resources) + [4 방화의 정수](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -1234,7 +1234,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [Vanquishing Weapon](KO-Age-of-Power-Resources) + [double로 표시되는 자원-클릭; 정확한 공개 목록이 지정되지 않음](KO-Age-of-Power-Resources); [크래프트](KO-Age-of-Power-Crafting-Weapons)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -1314,7 +1314,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [50 보드](KO-Age-of-Power-Resources#wood-and-boards) + [6 천 자르기](KO-Age-of-Power-Resources#leather-cloth-and-remains); [크래프트](KO-Age-of-Power-Crafting-Carpentry)
 - **스킬:** 목공 80%, 재봉 60%
-- **도구:** [바느질 키트(표준 재봉 도구)](#item-sewing-kit)
+- **도구:** [바느질 키트(표준 재봉 도구)](KO-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Carpentry)
 
@@ -1444,7 +1444,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 Sonorous 보드](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Carpentry)
 - **스킬:** 목공 88%, 재봉 60%
-- **도구:** [바느질 키트(표준 재봉 도구)](#item-sewing-kit)
+- **도구:** [바느질 키트(표준 재봉 도구)](KO-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Carpentry)
 
@@ -1624,7 +1624,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Carpentry)
 - **스킬:** 대장간 10%, 방어구 2
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Carpentry)
 
@@ -1634,7 +1634,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Carpentry)
 - **스킬:** 대장간 32%, 방어구 7
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Carpentry)
 
@@ -1644,7 +1644,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [12 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Carpentry)
 - **스킬:** 대장간 47%, 방어구 5
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Carpentry)
 
@@ -1654,7 +1654,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [16 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Carpentry)
 - **스킬:** 대장간 35%, 방어구 10
-- **악기:** [대장간 망치(표준 대장간 도구)](#item-smithy-hammer)
+- **악기:** [대장간 망치(표준 대장간 도구)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Carpentry-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Carpentry)
 
@@ -2004,7 +2004,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 1%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2014,7 +2014,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 15%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2024,7 +2024,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 20%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2034,7 +2034,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 50%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2044,7 +2044,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 아가파이트 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 55%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2054,7 +2054,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 뮤스릴 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 65%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2064,7 +2064,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [10 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 35%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2074,7 +2074,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 청동 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 45%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2084,7 +2084,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 60%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2094,7 +2094,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 신성](KO-Age-of-Power-Resources#metals-and-ingots) + [15 황금 주괴; 새내기 집 열쇠](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 99%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2104,7 +2104,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 68%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2114,7 +2114,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 71%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2124,7 +2124,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 73%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2134,7 +2134,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 74%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2144,7 +2144,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 75%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2154,7 +2154,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2164,7 +2164,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2174,7 +2174,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2184,7 +2184,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 황금 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2194,7 +2194,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [15 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [15 베리테 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [화산재](KO-Age-of-Power-Resources#unique-reagents); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 99%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2204,7 +2204,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 팔찌](KO-Age-of-Power-Resources) + [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [15 성스러운 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 99% / 99.8% - 두 값 모두 제공됩니다.
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2214,7 +2214,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 종석](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [블랙무어](KO-Age-of-Power-Resources#unique-reagents); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2224,7 +2224,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미](KO-Age-of-Power-Resources) + [12 혈석 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [Dead 나무](KO-Age-of-Power-Resources#wood-and-boards); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2234,7 +2234,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [15 골든](KO-Age-of-Power-Resources#metals-and-ingots) + [12 베리테](KO-Age-of-Power-Resources#metals-and-ingots) + [12 장미 주괴](KO-Age-of-Power-Resources#metals-and-ingots) + [비옥한 흙](KO-Age-of-Power-Resources#unique-reagents); [크래프트](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2304,7 +2304,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 10%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2314,7 +2314,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 15%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2324,7 +2324,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 17%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2334,7 +2334,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 20%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2344,7 +2344,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 25%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2354,7 +2354,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 황금](KO-Age-of-Power-Resources#metals-and-ingots) + [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 45%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2364,7 +2364,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 25%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2374,7 +2374,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 26%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2384,7 +2384,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 25%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2394,7 +2394,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 20%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2404,7 +2404,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 24%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2414,7 +2414,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 26%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2424,7 +2424,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 30%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2434,7 +2434,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 28%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2444,7 +2444,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 24%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2454,7 +2454,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [14 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 55%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2464,7 +2464,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 65%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2474,7 +2474,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [18 철괴 - 명시된 그대로](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 75%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2484,7 +2484,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [4 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 55%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2494,7 +2494,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 Merkite](KO-Age-of-Power-Resources#metals-and-ingots) + [1 은괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 65%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2504,7 +2504,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 58%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2514,7 +2514,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 65%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2524,7 +2524,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 60%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2534,7 +2534,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [1 은](KO-Age-of-Power-Resources#metals-and-ingots) + [2 그림자 주괴](KO-Age-of-Power-Resources#metals-and-ingots); [크래프트](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 65%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2544,7 +2544,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 60%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2554,7 +2554,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 10%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2564,7 +2564,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [3 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 10%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2574,7 +2574,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 65%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2584,7 +2584,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 15%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2594,7 +2594,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [7 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 17%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2604,7 +2604,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 15%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2614,7 +2614,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 15%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2624,7 +2624,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 10%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2634,7 +2634,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 15%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2644,7 +2644,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 10%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2654,7 +2654,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [5 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 25%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2664,7 +2664,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [9 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 40%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2674,7 +2674,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [6 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 25%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2684,7 +2684,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [100 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 85%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2694,7 +2694,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [120 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 90%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2704,7 +2704,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [150 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 60%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2714,7 +2714,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 70%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2724,7 +2724,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [250 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2734,7 +2734,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2744,7 +2744,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [200 철괴](KO-Age-of-Power-Resources#metals-and-ingots); [제작](KO-Age-of-Power-Crafting-Tinkering)
 - **스킬:** 80%
-- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **도구:** [Tinker Tools (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Tinkering-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Tinkering)
 
@@ -2824,7 +2824,7 @@
 - **얻기:** 제작
 - **레시피/출처:** [2 녹색 밴드](KO-Age-of-Power-Resources#unique-reagents) + [50 블러드모스](KO-Age-of-Power-Resources) + [50 맨드레이크](KO-Age-of-Power-Resources#ordinary-alchemical-reagents); [크래프트](KO-Age-of-Power-Crafting-Consumables)
 - **기능:** Tailoring 99%, Magery 99%, Archery 99%
-- **도구:** [바느질 키트(표준 재봉 도구)](#item-sewing-kit)
+- **도구:** [바느질 키트(표준 재봉 도구)](KO-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Consumables-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Consumables)
 
@@ -3154,7 +3154,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** 드롭은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3164,7 +3164,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** 드롭은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3174,7 +3174,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** 드롭은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3184,7 +3184,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** 드롭은 제작이 아닌 고유 아이템 섹션에 나열되어 있습니다. 정확한 NPC/quest가 지정되지 않았습니다. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3194,7 +3194,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** 지침 스크롤이 필요합니다. 두루마리의 전체 제조법과 출처는 제공되지 않습니다. ([얻는 곳 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3204,7 +3204,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** 지침 스크롤이 필요합니다. 두루마리의 전체 제조법과 출처는 제공되지 않습니다. ([얻는 곳 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3214,7 +3214,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** Vesper의 Mortram 퀘스트에 대한 보상; NPC 좌표: 2857, 808. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 
@@ -3224,7 +3224,7 @@
 - **영수증:** 전리품/보상
 - **레시피/출처:** Vesper의 Van에서 판매함; NPC 좌표: 2857, 808. ([획득 및 퀘스트 NPC](KO-Age-of-Power-Quests))
 - **스킬:** 항목에 나열되지 않음
-- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **도구:** [Smithy Hammer (standard tool; recipe row does not specify a variant)](KO-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **아이템 갤러리:** [아이템 갤러리](KO-Age-of-Power-Crafting-Weapons-Gallery)
 - **직업별 레시피:** [직업별 레시피](KO-Age-of-Power-Crafting-Weapons)
 

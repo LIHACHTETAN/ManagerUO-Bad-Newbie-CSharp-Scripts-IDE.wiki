@@ -7,63 +7,63 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](KO-API-UO-GetSkillCap)
+### [UO.GetSkillCap](KO-UO-Topic-skills#uo-getskillcap)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](KO-API-UO-GetSkillCurrentValue)
+### [UO.GetSkillCurrentValue](KO-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](KO-API-UO-GetSkillLockState)
+### [UO.GetSkillLockState](KO-UO-Topic-skills#uo-getskilllockstate)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](KO-API-UO-GetSkillValue)
+### [UO.GetSkillValue](KO-UO-Topic-skills#uo-getskillvalue)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](KO-API-UO-SetSkillLockState)
+### [UO.SetSkillLockState](KO-UO-Topic-skills#uo-setskilllockstate)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](KO-API-UO-SkillLockState)
+### [UO.SkillLockState](KO-UO-Topic-skills#uo-skilllockstate)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](KO-API-UO-SkillVal)
+### [UO.SkillVal](KO-UO-Topic-skills#uo-skillval)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](KO-API-UO-TicksSkill)
+### [UO.TicksSkill](KO-UO-Topic-skills#uo-ticksskill)
 
 [스킬](KO-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](KO-API-UO-UseSkill)
+### [UO.UseSkill](KO-UO-Topic-skills#uo-useskill)
 
 [스킬](KO-UO-Topic-skills)
 

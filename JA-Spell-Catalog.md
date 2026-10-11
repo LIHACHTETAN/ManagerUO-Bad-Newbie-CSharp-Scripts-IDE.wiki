@@ -6,7 +6,7 @@
 
 完全な組み込みリスト: **182 レコード、8 学校**。これは、新しいコマンドではなく、スペル パラメータ値への参照です。
 
-[UO.Cast](JA-API-UO-Cast) · [UO.WaitForTarget](JA-API-UO-WaitForTarget) · [UO.CancelWaitTarget](JA-API-UO-CancelWaitTarget)
+[UO.Cast](JA-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](JA-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](JA-UO-Topic-targeting#uo-cancelwaittarget)
 
 ## 選び方と呼び出し方
 
@@ -14,7 +14,7 @@
 
 クライアントはまた、表から呪文の単語を認識します。書籍を検索する場合、大文字と小文字、スペース、句読点は考慮されません。単語が一致する場合、テーブルの順序の最初の学校が採用されます。明確にするために正確な名前を使用します。追加の名前を以下に示します。
 
-Cast には 2 番目の引数がありません。ターゲットを個別に選択します: マウスを使用するか、[UO.WaitTargetObject](JA-API-UO-WaitTargetObject) を介して事前に選択します。土地は[UO.WaitTargetTile](JA-API-UO-WaitTargetTile)を用意し、次に名前1つでCastを用意します。照準器のない呪文の場合、ターゲットは必要ありません。
+Cast には 2 番目の引数がありません。ターゲットを個別に選択します: マウスを使用するか、[UO.WaitTargetObject](JA-UO-Topic-targeting#uo-waittargetobject) を介して事前に選択します。土地は[UO.WaitTargetTile](JA-UO-Topic-targeting#uo-waittargettile)を用意し、次に名前1つでCastを用意します。照準器のない呪文の場合、ターゲットは必要ありません。
 
 1/TRUE は、成功した結果ではなく、リクエストの受け入れを示します。サーバーは、可用性、リソース、および制限を決定します。マスタリーには受動的な能力も含まれます。名前の存在によってそのような能力が個別に発動可能になるわけではありません。 Cast はサイトやバーストバーストを待ちません。
 
@@ -287,6 +287,6 @@ Cast には 2 番目の引数がありません。ターゲットを個別に選
 
 
 
-ここでは表の「武士道」という名前が使われています。この機能にはサーバーのサポートと適切な条件が必要です。 1 得られる効果を確認するものではありません。移動呪文は、次のように名前で呼ばれることもあります。 [UO.Cast](JA-API-UO-Cast);目標は個別に設定されます [UO.WaitTargetObject](JA-API-UO-WaitTargetObject).
+ここでは表の「武士道」という名前が使われています。この機能にはサーバーのサポートと適切な条件が必要です。 1 得られる効果を確認するものではありません。移動呪文は、次のように名前で呼ばれることもあります。 [UO.Cast](JA-UO-Topic-magic#uo-cast);目標は個別に設定されます [UO.WaitTargetObject](JA-UO-Topic-targeting#uo-waittargetobject).
 
 [ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)

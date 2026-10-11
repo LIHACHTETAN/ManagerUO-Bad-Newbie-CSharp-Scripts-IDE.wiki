@@ -7,154 +7,154 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](IT-API-UO-Dress)
+### [UO.Dress](IT-UO-Topic-character#uo-dress)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](IT-API-UO-DressSavedSet)
+### [UO.DressSavedSet](IT-UO-Topic-character#uo-dresssavedset)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](IT-API-UO-DressSpeed)
+### [UO.DressSpeed](IT-UO-Topic-character#uo-dressspeed)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](IT-API-UO-Equip)
+### [UO.Equip](IT-UO-Topic-character#uo-equip)
 
 [Carattere](IT-UO-Topic-character)
 
 Il livello viene controllato prima di spostare l'oggetto e deve corrispondere al livello effettivo dell'attrezzatura dell'articolo. Un oggetto non idoneo non verrà ritirato.
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](IT-API-UO-EquipDressSet)
+### [UO.EquipDressSet](IT-UO-Topic-character#uo-equipdressset)
 
 [Carattere](IT-UO-Topic-character)
 
 Applies the saved compatibility dress set using the current C# equip route and configured dress speed. The command no longer returns unconditional `true` when no dress set exists.
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](IT-API-UO-EquipItems)
+### [UO.EquipItems](IT-UO-Topic-character#uo-equipitems)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](IT-API-UO-EquipLastWeapon)
+### [UO.EquipLastWeapon](IT-UO-Topic-character#uo-equiplastweapon)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](IT-API-UO-EquipT)
+### [UO.EquipT](IT-UO-Topic-character#uo-equipt)
 
 [Carattere](IT-UO-Topic-character)
 
 Finds the first matching item type in the backpack and equips it. With a named/string layer the general C# overload performs the action and returns Unit. With two exact int arguments the legacy Equipt compatibility overload returns 1 on successful equip and 0 when no item is found or equip fails.
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](IT-API-UO-GetEquipment)
+### [UO.GetEquipment](IT-UO-Topic-character#uo-getequipment)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](IT-API-UO-GetLayer)
+### [UO.GetLayer](IT-UO-Topic-items#uo-getlayer)
 
 [Oggetti](IT-UO-Topic-items)
 
 Restituisce il livello dell'apparecchiatura su cui si trova l'oggetto con ObjID.
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](IT-API-UO-GetLayerCount)
+### [UO.GetLayerCount](IT-UO-Topic-world-geometry#uo-getlayercount)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
 Restituisce il numero di livelli statici nella posizione della mappa specificata ( X , Y ) nel mondo WorldNum .
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](IT-API-UO-GetPlayerStatusText)
+### [UO.GetPlayerStatusText](IT-UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 [Carattere](IT-UO-Topic-character)
 
 Restituisce la stringa di stato del dispositivo mobile con ObjID.
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](IT-API-UO-GetTileLayer)
+### [UO.GetTileLayer](IT-UO-Topic-world-geometry#uo-gettilelayer)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](IT-API-UO-ObjAtLayer)
+### [UO.ObjAtLayer](IT-UO-Topic-character-Part-3#uo-objatlayer)
 
 [Carattere](IT-UO-Topic-character)
 
 Looks up the item occupying the requested equipment layer. The direct C# compatibility return is deliberately dynamic: 0 when empty, otherwise a hex serial string.
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](IT-API-UO-ObjAtLayerEx)
+### [UO.ObjAtLayerEx](IT-UO-Topic-character-Part-3#uo-objatlayerex)
 
 Legge un elemento/contenitore nel livello specificato per il carattere caricato specificato.
 
 Restituisce il numero di serie (ID) dell'articolo equipaggiato nel livello specificato del cellulare specificato.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](IT-API-UO-SetDress)
+### [UO.SetDress](IT-UO-Topic-character-Part-3#uo-setdress)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](IT-API-UO-SetDressSpeed)
+### [UO.SetDressSpeed](IT-UO-Topic-character-Part-3#uo-setdressspeed)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](IT-API-UO-Undress)
+### [UO.Undress](IT-UO-Topic-character-Part-4#uo-undress)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](IT-API-UO-Unequip)
+### [UO.Unequip](IT-UO-Topic-character-Part-4#uo-unequip)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](IT-API-UO-UnequipItems)
+### [UO.UnequipItems](IT-UO-Topic-character-Part-4#uo-unequipitems)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](IT-API-UO-UnsetDress)
+### [UO.UnsetDress](IT-UO-Topic-character-Part-4#uo-unsetdress)
 
 [Carattere](IT-UO-Topic-character)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](IT-API-UO-WearItem)
+### [UO.WearItem](IT-UO-Topic-character-Part-4#uo-wearitem)
 
 [Carattere](IT-UO-Topic-character)
 

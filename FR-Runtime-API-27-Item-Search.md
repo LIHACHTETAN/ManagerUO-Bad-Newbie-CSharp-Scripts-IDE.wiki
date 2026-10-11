@@ -7,112 +7,112 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](FR-API-UO-AddFindList)
+### [UO.AddFindList](FR-UO-Topic-search#uo-addfindlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Ajoute les propriétés de l'élément à rechercher à la liste spécifiée.
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](FR-API-UO-ClearFindList)
+### [UO.ClearFindList](FR-UO-Topic-search#uo-clearfindlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Efface l'ensemble de recherche spécifié.
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](FR-API-UO-DeleteFindList)
+### [UO.DeleteFindList](FR-UO-Topic-search#uo-deletefindlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Supprime les propriétés spécifiées du jeu de recherche spécifié.
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](FR-API-UO-FindAnyType)
+### [UO.FindAnyType](FR-UO-Topic-search#uo-findanytype)
 
 [Rechercher](FR-UO-Topic-search)
 
 Recherche le CARACTÈRE chargé le plus proche (mobile) par un ou plusieurs body/graphic. Cette implémentation ne trie pas les objets, l'or et le contenu des conteneurs. Renvoie serial, ou 0 s'il n'y a aucun résultat. Accepte les arguments 2 à 32 : distance et jusqu'à 31 valeurs type ; un masque combiné dans une chaîne/un tableau est pris en charge. La distance et Ignore sont pris en compte, les résultats sont triés par distance et serial ; votre personnage n'est pas automatiquement exclu. Il ne s’agit pas d’un tableau de résultats.
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](FR-API-UO-FindAtCoord)
+### [UO.FindAtCoord](FR-UO-Topic-search#uo-findatcoord)
 
 [Rechercher](FR-UO-Topic-search)
 
 Recherche tous les objets aux coordonnées mondiales spécifiées ( X , Y ) et renvoie ID du dernier objet trouvé.
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](FR-API-UO-FindCount)
+### [UO.FindCount](FR-UO-Topic-search#uo-findcount)
 
 [Rechercher](FR-UO-Topic-search)
 
 Renvoie le nombre d'éléments trouvés depuis le dernier appel à FindType , FindTypeEx ou FindTypesArrayEx .
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](FR-API-UO-FindFullQuantity)
+### [UO.FindFullQuantity](FR-UO-Topic-search#uo-findfullquantity)
 
 [Rechercher](FR-UO-Topic-search)
 
 Renvoie le nombre total d'éléments trouvés depuis la dernière recherche, y compris le contenu des piles.
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](FR-API-UO-FindList)
+### [UO.FindList](FR-UO-Topic-search#uo-findlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Résout la liste nommée créée dans l'état d'exécution, puis exécute le même Search Core utilisé par FindType/FindNotoriety. Le nom de la liste n'est pas traité comme un type string numérique.
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](FR-API-UO-FindMan)
+### [UO.FindMan](FR-UO-Topic-search#uo-findman)
 
 [Rechercher](FR-UO-Topic-search)
 
 Scans loaded mobiles only and applies notoriety, distance, nearest, Z/body/color/self and Ignore filters supported by the selected overload.
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](FR-API-UO-FindNotoriety)
+### [UO.FindNotoriety](FR-UO-Topic-search#uo-findnotoriety)
 
 [Rechercher](FR-UO-Topic-search)
 
 Scans loaded World.Mobiles using the real Mobile.Notoriety field, body/type, distance/Z and Ignore rules. The registered result uses first-match semantics unless nearest ordering is requested.
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](FR-API-UO-FindQuantity)
+### [UO.FindQuantity](FR-UO-Topic-search#uo-findquantity)
 
 [Rechercher](FR-UO-Topic-search)
 
 Renvoie la taille de la pile (nombre) du dernier élément trouvé.
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](FR-API-UO-FindType)
+### [UO.FindType](FR-UO-Topic-search#uo-findtype)
 
 [Rechercher](FR-UO-Topic-search)
 
 Exécute le noyau de recherche partagé par rapport aux filtres type/couleur/conteneur demandés et aux filtres facultatifs de distance/notoriété/le plus proche. Ignore, FindDistance et FindVertical sont respectés lorsque la surcharge ne les remplace pas explicitement.
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](FR-API-UO-FindTypeEx)
+### [UO.FindTypeEx](FR-UO-Topic-search#uo-findtypeex)
 
 [Rechercher](FR-UO-Topic-search)
 
 Recherche des objets avec le type ObjType et la couleur Color spécifiés dans le Container donné.
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](FR-API-UO-FindVertical)
+### [UO.FindVertical](FR-UO-Topic-search#uo-findvertical)
 
 [Rechercher](FR-UO-Topic-search)
 
 Obtient ou définit la tolérance verticale partagée utilisée par les opérations Search Core basées sur ground telles que `FindType`, `FindTypeEx` et `FindTypesArrayEx` lorsqu'une surcharge ne fournit pas sa propre limite Z explicite. La valeur de profil/d'exécution par défaut est **2**.
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](FR-API-UO-GetFindedList)
+### [UO.GetFindedList](FR-UO-Topic-search#uo-getfindedlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Returns the found-list data directly as a C# Array. This adapts the historical Pascal var/out parameter instead of pretending to mutate an input argument.
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](FR-API-UO-InfoFindList)
+### [UO.InfoFindList](FR-UO-Topic-search-Part-2#uo-infofindlist)
 
 [Rechercher](FR-UO-Topic-search)
 

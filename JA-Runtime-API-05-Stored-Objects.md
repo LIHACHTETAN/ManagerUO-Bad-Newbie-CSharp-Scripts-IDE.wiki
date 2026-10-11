@@ -7,21 +7,21 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](JA-API-UO-AddObject)
+### [UO.AddObject](JA-UO-Topic-items#uo-addobject)
 
 [アイテム](JA-UO-Topic-items)
 
 オブジェクトのリストは「オブジェクト」タブにあります。
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](JA-API-UO-EasyObject)
+### [UO.EasyObject](JA-UO-Topic-items#uo-easyobject)
 
 [アイテム](JA-UO-Topic-items)
 
 オブジェクトのシリアルをEasyUO形式で出力します。
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](JA-API-UO-UserObject)
+### [UO.UserObject](JA-UO-Topic-items-Part-2#uo-userobject)
 
 [アイテム](JA-UO-Topic-items)
 

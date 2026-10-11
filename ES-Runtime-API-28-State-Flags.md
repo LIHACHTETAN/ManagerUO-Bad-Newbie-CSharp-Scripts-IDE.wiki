@@ -7,98 +7,98 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](ES-API-UO-Alive)
+### [UO.Alive](ES-UO-Topic-character#uo-alive)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](ES-API-UO-Dead)
+### [UO.Dead](ES-UO-Topic-character#uo-dead)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve true si el personaje está muerto, false en caso contrario.
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](ES-API-UO-GetAlive)
+### [UO.GetAlive](ES-UO-Topic-character#uo-getalive)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](ES-API-UO-GetDead)
+### [UO.GetDead](ES-UO-Topic-character#uo-getdead)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](ES-API-UO-GetHidden)
+### [UO.GetHidden](ES-UO-Topic-character#uo-gethidden)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](ES-API-UO-GetPoisoned)
+### [UO.GetPoisoned](ES-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](ES-API-UO-Hidden)
+### [UO.Hidden](ES-UO-Topic-character-Part-2#uo-hidden)
 
 [Personaje](ES-UO-Topic-character)
 
 El móvil está oculto, utiliza IsHidden.
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](ES-API-UO-IsAlive)
+### [UO.IsAlive](ES-UO-Topic-character-Part-2#uo-isalive)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](ES-API-UO-IsDead)
+### [UO.IsDead](ES-UO-Topic-character-Part-2#uo-isdead)
 
 [Personaje](ES-UO-Topic-character)
 
 el móvil está muerto, false en caso contrario.
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](ES-API-UO-IsHidden)
+### [UO.IsHidden](ES-UO-Topic-character-Part-3#uo-ishidden)
 
 [Personaje](ES-UO-Topic-character)
 
 el móvil está oculto (invisible), false en caso contrario.
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](ES-API-UO-IsPoisoned)
+### [UO.IsPoisoned](ES-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [Personaje](ES-UO-Topic-character)
 
 el móvil está envenenado, false en caso contrario.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](ES-API-UO-Poison)
+### [UO.Poison](ES-UO-Topic-character-Part-3#uo-poison)
 
 [Personaje](ES-UO-Topic-character)
 
 Aplica envenenamiento de habilidad a la botella de veneno y al objeto.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](ES-API-UO-Poisoned)
+### [UO.Poisoned](ES-UO-Topic-character-Part-3#uo-poisoned)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve true si el propio personaje está actualmente envenenado; en caso contrario, false.
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](ES-API-UO-TicksDead)
+### [UO.TicksDead](ES-UO-Topic-character-Part-4#uo-ticksdead)
 
 [Personaje](ES-UO-Topic-character)
 

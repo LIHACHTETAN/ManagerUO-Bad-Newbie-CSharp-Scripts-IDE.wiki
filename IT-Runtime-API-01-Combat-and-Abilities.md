@@ -7,49 +7,49 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](IT-API-UO-Attack)
+### [UO.Attack](IT-UO-Topic-combat#uo-attack)
 
 [Combattimento](IT-UO-Topic-combat)
 
 Attacca un telefono cellulare con l'ObjID specificato.
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](IT-API-UO-AttackNearest)
+### [UO.AttackNearest](IT-UO-Topic-combat#uo-attacknearest)
 
 [Combattimento](IT-UO-Topic-combat)
 
 Seleziona un personaggio in base alla notorietà e ai filtri aggiuntivi: distanza, body, maxZ, più vicino, colore, classMask, aliveOnly, visibleOnly, quindi invia una richiesta di attacco. classMask seleziona le regole personalizzate per le attrezzature equipaggiate e la loro priorità; le regole vengono create tramite UO.SetClassMask. Valore restituito diverso da zero - selezionato serial; 0 - nessun bersaglio adatto. Supporta argomenti 1–9.
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](IT-API-UO-IsWarMode)
+### [UO.IsWarMode](IT-UO-Topic-combat#uo-iswarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
 true, se il personaggio o la creatura selezionata è in modalità combattimento; altrimenti false.
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](IT-API-UO-LastAttack)
+### [UO.LastAttack](IT-UO-Topic-combat#uo-lastattack)
 
 [Combattimento](IT-UO-Topic-combat)
 
 Restituisce il numero di serie (ID) dell'ultimo cellulare che il personaggio ha attaccato.
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](IT-API-UO-SetWarMode)
+### [UO.SetWarMode](IT-UO-Topic-combat#uo-setwarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
 Abilita o disabilita la modalità guerra del personaggio (posizione di combattimento).
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](IT-API-UO-WarMode)
+### [UO.WarMode](IT-UO-Topic-combat#uo-warmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
 Attiva 1, disattiva 0 o attiva/disattiva la modalità di combattimento ribaltato.
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](IT-API-UO-WarTargetID)
+### [UO.WarTargetID](IT-UO-Topic-combat#uo-wartargetid)
 
 [Combattimento](IT-UO-Topic-combat)
 

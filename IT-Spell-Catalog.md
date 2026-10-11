@@ -6,7 +6,7 @@
 
 Elenco completo integrato: **182 record, 8 scuole**. Questo è un riferimento ai valori dei parametri ortografici, non a nuovi comandi.
 
-[UO.Cast](IT-API-UO-Cast) · [UO.WaitForTarget](IT-API-UO-WaitForTarget) · [UO.CancelWaitTarget](IT-API-UO-CancelWaitTarget)
+[UO.Cast](IT-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](IT-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](IT-UO-Topic-targeting#uo-cancelwaittarget)
 
 ## Come selezionare e chiamare
 
@@ -14,7 +14,7 @@ Il nome nella prima colonna è l'unico argomento: `UO.Cast("Greater Heal")`. ID 
 
 Il cliente riconosce anche le parole dell'incantesimo dalla tabella; caso, gli spazi e la punteggiatura non vengono presi in considerazione durante la ricerca nei libri. Se le parole corrispondono, viene presa la prima scuola in ordine di tabella: utilizzare il nome esatto per chiarezza. I nomi aggiuntivi sono elencati di seguito.
 
-Cast non ha un secondo argomento. Seleziona il bersaglio separatamente: con il mouse o in anticipo tramite [UO.WaitTargetObject](IT-API-UO-WaitTargetObject). Per la terra, prepara [UO.WaitTargetTile](IT-API-UO-WaitTargetTile), poi Cast con un nome. Per un incantesimo senza vista, non è necessario un bersaglio.
+Cast non ha un secondo argomento. Seleziona il bersaglio separatamente: con il mouse o in anticipo tramite [UO.WaitTargetObject](IT-UO-Topic-targeting#uo-waittargetobject). Per la terra, prepara [UO.WaitTargetTile](IT-UO-Topic-targeting#uo-waittargettile), poi Cast con un nome. Per un incantesimo senza vista, non è necessario un bersaglio.
 
 1/TRUE indica l'accettazione della richiesta, non un effetto positivo. Il server determina disponibilità, risorse e limitazioni. La maestria contiene anche abilità passive: la presenza di un nome non rende tale abilità lanciabile separatamente. Cast non aspetta la vista né l'esplosione.
 
@@ -287,6 +287,6 @@ Non è stato impostato alcun obiettivo automatico qui. Quando il server apre la 
 
 
 
-Qui viene utilizzato il nome Bushido dalla tabella. L'abilità richiede il supporto del server e condizioni adeguate; 1 non conferma l'effetto ottenuto. Gli incantesimi di movimento vengono anche chiamati per nome tramite [UO.Cast](IT-API-UO-Cast); il target viene specificato separatamente tramite [UO.WaitTargetObject](IT-API-UO-WaitTargetObject).
+Qui viene utilizzato il nome Bushido dalla tabella. L'abilità richiede il supporto del server e condizioni adeguate; 1 non conferma l'effetto ottenuto. Gli incantesimi di movimento vengono anche chiamati per nome tramite [UO.Cast](IT-UO-Topic-magic#uo-cast); il target viene specificato separatamente tramite [UO.WaitTargetObject](IT-UO-Topic-targeting#uo-waittargetobject).
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)

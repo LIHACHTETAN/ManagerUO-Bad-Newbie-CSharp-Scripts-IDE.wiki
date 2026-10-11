@@ -10,31 +10,31 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| GetProfile | [UO.GetProfile](JA-API-UO-GetProfile) |
-| ProfileName | [UO.ProfileName](JA-API-UO-ProfileName) |
-| ProfileShardName | [UO.ProfileShardName](JA-API-UO-ProfileShardName) |
-| ChangeProfile | [UO.ChangeProfile](JA-API-UO-ChangeProfile) |
-| ExtChangeProfile | [UO.ExtChangeProfile](JA-API-UO-ExtChangeProfile) |
-| ResetProfile | [UO.ResetProfile](JA-API-UO-ResetProfile) |
-| SaveConfig | [UO.SaveConfig](JA-API-UO-SaveConfig) |
-| Global Variables | [UO.GetGlobal](JA-API-UO-GetGlobal) · [UO.SetGlobal](JA-API-UO-SetGlobal) · [UO.GListGet](JA-API-UO-GListGet) · [UO.GListSet](JA-API-UO-GListSet) · [UO.GListSize](JA-API-UO-GListSize) |
-| EasyUO Variables | [UO.GetEasyUO](JA-API-UO-GetEasyUO) · [UO.SetEasyUO](JA-API-UO-SetEasyUO) |
-| MUL Path | [UO.SetMulPath](JA-API-UO-SetMulPath) |
+| GetProfile | [UO.GetProfile](JA-UO-Topic-profiles-configuration#uo-getprofile) |
+| ProfileName | [UO.ProfileName](JA-UO-Topic-profiles-configuration#uo-profilename) |
+| ProfileShardName | [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uo-profileshardname) |
+| ChangeProfile | [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uo-changeprofile) |
+| ExtChangeProfile | [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) |
+| ResetProfile | [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uo-resetprofile) |
+| SaveConfig | [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uo-saveconfig) |
+| Global Variables | [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget) · [UO.GListSet](JA-UO-Topic-profiles-configuration#uo-glistset) · [UO.GListSize](JA-UO-Topic-profiles-configuration#uo-glistsize) |
+| EasyUO Variables | [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uo-seteasyuo) |
+| MUL Path | [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uo-setmulpath) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### プロフィール
 
-[UO.GetProfile](JA-API-UO-GetProfile) · [UO.ProfileName](JA-API-UO-ProfileName) · [UO.ProfileShardName](JA-API-UO-ProfileShardName) · [UO.ChangeProfile](JA-API-UO-ChangeProfile) · [UO.ExtChangeProfile](JA-API-UO-ExtChangeProfile) · [UO.ResetProfile](JA-API-UO-ResetProfile) · [UO.SaveConfig](JA-API-UO-SaveConfig) · [UO.ReqProfile](JA-API-UO-ReqProfile) · [UO.ClientProfilePath](JA-API-UO-ClientProfilePath) · [UO.ClientPath](JA-API-UO-ClientPath) · [UO.SetMulPath](JA-API-UO-SetMulPath)
+[UO.GetProfile](JA-UO-Topic-profiles-configuration#uo-getprofile) · [UO.ProfileName](JA-UO-Topic-profiles-configuration#uo-profilename) · [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uo-profileshardname) · [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uo-changeprofile) · [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) · [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uo-resetprofile) · [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uo-saveconfig) · [UO.ReqProfile](JA-UO-Topic-profiles-configuration#uo-reqprofile) · [UO.ClientProfilePath](JA-UO-Topic-profiles-configuration#uo-clientprofilepath) · [UO.ClientPath](JA-UO-Topic-profiles-configuration#uo-clientpath) · [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uo-setmulpath)
 
 ### グローバル変数
 
-[UO.GetGlobal](JA-API-UO-GetGlobal) · [UO.SetGlobal](JA-API-UO-SetGlobal) · [UO.GetEasyUO](JA-API-UO-GetEasyUO) · [UO.SetEasyUO](JA-API-UO-SetEasyUO) · [UO.GListClear](JA-API-UO-GListClear) · [UO.GListGet](JA-API-UO-GListGet) · [UO.GListPosName](JA-API-UO-GListPosName) · [UO.GListPosValue](JA-API-UO-GListPosValue) · [UO.GListSet](JA-API-UO-GListSet) · [UO.GListSize](JA-API-UO-GListSize)
+[UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uo-seteasyuo) · [UO.GListClear](JA-UO-Topic-profiles-configuration#uo-glistclear) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget) · [UO.GListPosName](JA-UO-Topic-profiles-configuration#uo-glistposname) · [UO.GListPosValue](JA-UO-Topic-profiles-configuration#uo-glistposvalue) · [UO.GListSet](JA-UO-Topic-profiles-configuration#uo-glistset) · [UO.GListSize](JA-UO-Topic-profiles-configuration#uo-glistsize)
 
 ### ホットキー/設定
 
-[UO.LoadHotkeys](JA-API-UO-LoadHotkeys) · [UO.SaveHotkeys](JA-API-UO-SaveHotkeys) · [UO.Set](JA-API-UO-Set) · [UO.SetDefault](JA-API-UO-SetDefault)
+[UO.LoadHotkeys](JA-UO-Topic-profiles-configuration#uo-loadhotkeys) · [UO.SaveHotkeys](JA-UO-Topic-profiles-configuration#uo-savehotkeys) · [UO.Set](JA-UO-Topic-profiles-configuration#uo-set) · [UO.SetDefault](JA-UO-Topic-profiles-configuration#uo-setdefault)
 
 ## このトピックに関する例
 
@@ -42,7 +42,7 @@
 
 ### UO.GetGlobal
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-GetGlobal)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-profiles-configuration#uo-getglobal)
 
 ```csharp
 var text = UO.GetGlobal("manual.delay");
@@ -65,7 +65,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 
 ### UO.SetGlobal
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-SetGlobal)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-profiles-configuration#uo-setglobal)
 
 ```csharp
 UO.SetGlobal("manual.delay", 350);
@@ -80,4 +80,3032 @@ Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(mill
 bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+```
+
+## コマンドの完全なリファレンス
+
+---
+
+<a name="uo-changeprofile"></a>
+## UO.ChangeProfile
+
+[Українська](UO-Topic-profiles-configuration#uo-changeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-changeprofile) · [English](EN-UO-Topic-profiles-configuration#uo-changeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-changeprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-changeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-changeprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-changeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-changeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-changeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-changeprofile)
+
+<a name="uo-changeprofile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ChangeProfile(object? arg0);
+```
+
+セッションが切断されたときに、次のセルフクライアント接続用に選択したプロファイルを変更します。
+
+<a name="uo-changeprofile-引数"></a>
+### 引数
+
+- `ProfileName` — 選択したシャードのTryResolveProfileCharacter によって解決された、保存されたプロファイル/キャラクター名。空の/不明な名前は -4 を与えます。
+- `Name` — 選択したシャードのTryResolveProfileCharacter によって解決された、保存されたプロファイル/キャラクター名。空の/不明な名前は -4 を与えます。
+
+<a name="uo-changeprofile-戻り値"></a>
+### 戻り値
+
+int: 0 — 選択範囲が準備されています。 -2 — マネージャー セッションまたは接続/ゲーム ワールドがアクティブです。 -3 — 複数のスクリプトが実行されます。 -4 - プロファイル名/シャードは許可されません。
+
+<a name="uo-changeprofile-動作"></a>
+### 動作
+
+- ChangeProfile は空のシャード/キャラクターを渡します。 ExtChangeProfile では、明示的なシャードとキャラクターが許可されます。マネージャー セッションでは、ClassicUO マネージャーで別のセッションを選択する必要があります。実行中のセッションはそのプロファイルを保存します。
+- 成功すると、現在のプロファイルを保存してアンロードし、LastServerName を変更し、設定を保存して次の文字を割り当てます。接続自体は開始されません。 Connect は別途呼び出されます。
+
+<a name="uo-changeprofile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-changeprofile-1失敗コードのチェック---直接スクリプト"></a>
+#### 1。失敗コードのチェック - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 実際に保存されているプロファイル名を使用します。負のコードは失敗を表します。
+
+```csharp
+var status = UO.ChangeProfile("ExampleProfile");
+UO.Print(Convert.ToString(status));
+```
+
+<a name="uo-changeprofile-2空の名前---スクリプト関数"></a>
+#### 2。空の名前 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 他に違反がなく無効化されたスタンドアロン クライアントは、空の名前に対して -4 を返します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var status = UO.ChangeProfile("");
+    UO.Print(Convert.ToString(status));
+    return null;
+}
+```
+
+<a name="uo-changeprofile-3選択が成功した後の接続---スクリプト-クラス"></a>
+#### 3。選択が成功した後の接続 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- Connect はコード 0 の後にのみ呼び出されます。サーバーの応答はまだ確認されていません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var status = UO.ChangeProfile("ExampleProfile");
+        if (Truth(status == 0))
+        {
+            UO.Connect();
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-clientpath"></a>
+## UO.ClientPath
+
+[Українська](UO-Topic-profiles-configuration#uo-clientpath) · [Русский](RU-UO-Topic-profiles-configuration#uo-clientpath) · [English](EN-UO-Topic-profiles-configuration#uo-clientpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-clientpath) · [Français](FR-UO-Topic-profiles-configuration#uo-clientpath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-clientpath) · [Español](ES-UO-Topic-profiles-configuration#uo-clientpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-clientpath) · [日本語](JA-UO-Topic-profiles-configuration#uo-clientpath) · [한국어](KO-UO-Topic-profiles-configuration#uo-clientpath)
+
+<a name="uo-clientpath-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.ClientPath();
+```
+
+クライアントのインストール/実行可能ディレクトリを返します。
+
+<a name="uo-clientpath-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-clientpath-戻り値"></a>
+### 戻り値
+
+string — ディレクトリへのパス。 bool、配列、そしてID​​ ではありません。空のパスは、値が使用できないことを意味します。これをデフォルトの現在の作業フォルダーとして使用しないでください。
+
+<a name="uo-clientpath-動作"></a>
+### 動作
+
+- CUOEnviroment.ExecutablePath を読み取ります。これは、運転ルート、ウェイポイントのリスト、スクリプト フォルダー、またはゲーム データへのパスではありません。
+- このコマンドはパスを読み取るだけで、何も開いたり、作成したり、保存したりしません。末尾の区切り文字は想定されるべきではありません。ヘルパーの例では、必要に応じてそれを追加します。
+- 名前はゲーム/クライアント名 API で、UO と綴られます。 ClientPath はクライアント ディレクトリを返し、ClientProfilePath はアクティブなプロファイル ディレクトリを返します。
+
+<a name="uo-clientpath-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clientpath-1読み取りパス---直接スクリプト"></a>
+#### 1。読み取りパス - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数はありません。フォルダー - 文字列;空の値は個別に処理されます。
+
+```csharp
+var folder = UO.ClientPath();
+if (Truth(folder == ""))
+{
+    UO.Print("Folder is not available");
+    return null;
+}
+UO.Print(folder);
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clientpath-2クライアントフォルダーとプロファイルフォルダーの比較---スクリプト関数"></a>
+#### 2。クライアントフォルダーとプロファイルフォルダーの比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- これらのフォルダーにはさまざまな目的があります。スクリプトは、構成やプロファイルを変更せずに両方の行を出力します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var client = UO.ClientPath();
+    var profile = UO.ClientProfilePath();
+    UO.Print("Client: " + client);
+    if (Truth(profile == ""))
+    {
+        UO.Print("No current profile");
+    }
+    else
+    {
+        UO.Print("Profile: " + profile);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clientpath-3ファイルへのパスを構築するための完全な関数---スクリプト-クラス"></a>
+#### 3。ファイルへのパスを構築するための完全な関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- ChildPath は全体が表示されます。フォルダーは結果のディレクトリ、リーフはファイル名です。これは指定された名前の文字列連結であり、ユニバーサル パス ノーマライザーではありません。
+- ファイルは作成も読み取りもされません。まず、結果の文字列を確認できます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var folder = UO.ClientPath();
+        var filePath = ChildPath(folder, "sample.json");
+        if (Truth(filePath != ""))
+        {
+            UO.Print("Example path: " + filePath);
+        }
+
+        return null;
+    }
+
+    dynamic ChildPath(dynamic folder, dynamic leaf)
+    {
+        if (Truth(folder == ""))
+        {
+            return "";
+        }
+
+        var last = Right(folder, 1);
+        if (Truth(last == "/") || Truth(last == "\\"))
+        {
+            return folder + leaf;
+        }
+
+        return folder + "/" + leaf;
+    }
+
+    string Right(object? value, int count)
+    {
+        string text = Convert.ToString(value) ?? "";
+        return text[Math.Max(0, text.Length - count)..];
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-clientprofilepath"></a>
+## UO.ClientProfilePath
+
+[Українська](UO-Topic-profiles-configuration#uo-clientprofilepath) · [Русский](RU-UO-Topic-profiles-configuration#uo-clientprofilepath) · [English](EN-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Français](FR-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Español](ES-UO-Topic-profiles-configuration#uo-clientprofilepath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-clientprofilepath) · [日本語](JA-UO-Topic-profiles-configuration#uo-clientprofilepath) · [한국어](KO-UO-Topic-profiles-configuration#uo-clientprofilepath)
+
+<a name="uo-clientprofilepath-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.ClientProfilePath();
+```
+
+現在のクライアント プロファイル ディレクトリを返します。
+
+<a name="uo-clientprofilepath-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-clientprofilepath-戻り値"></a>
+### 戻り値
+
+string — ディレクトリへのパス。 bool、配列、そしてID​​ ではありません。空のパスは、値が使用できないことを意味します。これをデフォルトの現在の作業フォルダーとして使用しないでください。
+
+<a name="uo-clientprofilepath-動作"></a>
+### 動作
+
+- ProfileManager.ProfilePath を読み取ります。プロファイルがまだ選択されていない場合は、空の文字列が返されます。通話自体はプロファイルを作成せず、設定も転送しません。
+- このコマンドはパスを読み取るだけで、何も開いたり、作成したり、保存したりしません。末尾の区切り文字は想定されるべきではありません。ヘルパーの例では、必要に応じてそれを追加します。
+- 名前はゲーム/クライアント名 API で、UO と綴られます。 ClientPath はクライアント ディレクトリを返し、ClientProfilePath はアクティブなプロファイル ディレクトリを返します。
+
+<a name="uo-clientprofilepath-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clientprofilepath-1読み取りパス---直接スクリプト"></a>
+#### 1。読み取りパス - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数はありません。フォルダー - 文字列;空の値は個別に処理されます。
+
+```csharp
+var folder = UO.ClientProfilePath();
+if (Truth(folder == ""))
+{
+    UO.Print("Folder is not available");
+    return null;
+}
+UO.Print(folder);
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clientprofilepath-2クライアントフォルダーとプロファイルフォルダーの比較---スクリプト関数"></a>
+#### 2。クライアントフォルダーとプロファイルフォルダーの比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- これらのフォルダーにはさまざまな目的があります。スクリプトは、構成やプロファイルを変更せずに両方の行を出力します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var client = UO.ClientPath();
+    var profile = UO.ClientProfilePath();
+    UO.Print("Client: " + client);
+    if (Truth(profile == ""))
+    {
+        UO.Print("No current profile");
+    }
+    else
+    {
+        UO.Print("Profile: " + profile);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clientprofilepath-3ファイルへのパスを構築するための完全な関数---スクリプト-クラス"></a>
+#### 3。ファイルへのパスを構築するための完全な関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- ChildPath は全体が表示されます。フォルダーは結果のディレクトリ、リーフはファイル名です。これは指定された名前の文字列連結であり、ユニバーサル パス ノーマライザーではありません。
+- ファイルは作成も読み取りもされません。まず、結果の文字列を確認できます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var folder = UO.ClientProfilePath();
+        var filePath = ChildPath(folder, "sample.json");
+        if (Truth(filePath != ""))
+        {
+            UO.Print("Example path: " + filePath);
+        }
+
+        return null;
+    }
+
+    dynamic ChildPath(dynamic folder, dynamic leaf)
+    {
+        if (Truth(folder == ""))
+        {
+            return "";
+        }
+
+        var last = Right(folder, 1);
+        if (Truth(last == "/") || Truth(last == "\\"))
+        {
+            return folder + leaf;
+        }
+
+        return folder + "/" + leaf;
+    }
+
+    string Right(object? value, int count)
+    {
+        string text = Convert.ToString(value) ?? "";
+        return text[Math.Max(0, text.Length - count)..];
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-extchangeprofile"></a>
+## UO.ExtChangeProfile
+
+[Українська](UO-Topic-profiles-configuration#uo-extchangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-extchangeprofile) · [English](EN-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-extchangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-extchangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-extchangeprofile)
+
+<a name="uo-extchangeprofile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ExtChangeProfile(object? arg0);
+dynamic UO.ExtChangeProfile(object? arg0, object? arg1);
+dynamic UO.ExtChangeProfile(object? arg0, object? arg1, object? arg2);
+```
+
+セッションが切断されたときに、次のセルフクライアント接続用に選択したプロファイルを変更します。
+
+<a name="uo-extchangeprofile-引数"></a>
+### 引数
+
+- `ProfileName` — 選択したシャードのTryResolveProfileCharacter によって解決された、保存されたプロファイル/キャラクター名。空の/不明な名前は -4 を与えます。
+- `ShardName` — オプションのシャード名。空の値には、CurrentProfile.ServerName、World.ServerName、または LastServerName が使用されます。
+- `CharName` - オプションのキャラクター名。値が空の場合は、保存されたプロファイル名が使用されます。
+
+<a name="uo-extchangeprofile-戻り値"></a>
+### 戻り値
+
+int: 0 — 選択範囲が準備されています。 -2 — マネージャー セッションまたは接続/ゲーム ワールドがアクティブです。 -3 — 複数のスクリプトが実行されます。 -4 - プロファイル名/シャードは許可されません。
+
+<a name="uo-extchangeprofile-動作"></a>
+### 動作
+
+- ChangeProfile は空のシャード/キャラクターを渡します。 ExtChangeProfile では、明示的なシャードとキャラクターが許可されます。マネージャー セッションでは、ClassicUO マネージャーで別のセッションを選択する必要があります。実行中のセッションはそのプロファイルを保存します。
+- 成功すると、現在のプロファイルを保存してアンロードし、LastServerName を変更し、設定を保存して次の文字を割り当てます。接続自体は開始されません。 Connect は別途呼び出されます。
+
+<a name="uo-extchangeprofile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-extchangeprofile-1失敗コードのチェック---直接スクリプト"></a>
+#### 1。失敗コードのチェック - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 実際に保存されているプロファイル名を使用します。負のコードは失敗を表します。
+
+```csharp
+var status = UO.ExtChangeProfile("ExampleProfile");
+UO.Print(Convert.ToString(status));
+```
+
+<a name="uo-extchangeprofile-2空の名前---スクリプト関数"></a>
+#### 2。空の名前 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 他に違反がなく無効化されたスタンドアロン クライアントは、空の名前に対して -4 を返します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var status = UO.ExtChangeProfile("");
+    UO.Print(Convert.ToString(status));
+    return null;
+}
+```
+
+<a name="uo-extchangeprofile-3選択が成功した後の接続---スクリプト-クラス"></a>
+#### 3。選択が成功した後の接続 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- Connect はコード 0 の後にのみ呼び出されます。サーバーの応答はまだ確認されていません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var status = UO.ExtChangeProfile("ExampleProfile");
+        if (Truth(status == 0))
+        {
+            UO.Connect();
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-glistclear"></a>
+## UO.GListClear
+
+[Українська](UO-Topic-profiles-configuration#uo-glistclear) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistclear) · [English](EN-UO-Topic-profiles-configuration#uo-glistclear) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistclear) · [Français](FR-UO-Topic-profiles-configuration#uo-glistclear) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistclear) · [Español](ES-UO-Topic-profiles-configuration#uo-glistclear) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistclear) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistclear) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistclear)
+
+<a name="uo-glistclear-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.GListClear();
+```
+
+新しい一連のアクションの前に、一時リスト全体をクリアします。
+
+<a name="uo-glistclear-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-glistclear-戻り値"></a>
+### 戻り値
+
+void - 結果はありません。クリア後​​、GListSize()は0を返します。
+
+<a name="uo-glistclear-動作"></a>
+### 動作
+
+- リストはランタイム インスタンスに属します。他のスクリプト実行には独自のリストがあります。 GList は、クロスプロファイル共有ストレージではありません。これらのコマンドはファイルを書き込まず、保存されたプロファイル状態に入りません。新しいランタイムは空のリストを取得します。また、var/変数宣言でも、UO.SetGlobal でもありません。
+- 新しい名前が末尾に追加されます。大文字と小文字を区別しない名前を繰り返すと、名前の意味とスペルが元の場所に置き換えられます。読んでも何も削除されません。安定したインデックスが必要な場合は、検索の途中でレコードをクリアしたり追加したりすることはできません。
+- 操作はローカルです。パケット、オブジェクト検索、遅延はありません。 Set/Get は名前を順番に検索します。大きなセットの場合は辞書を使用します。このファミリーの 1 つのキーを削除するための個別のコマンドはありません。 Clear はすべてのエントリをクリアします。
+
+<a name="uo-glistclear-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-glistclear-1-glistclear---1---直接スクリプト"></a>
+#### 1。 GListClear - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Clear は両方のルールを削除し、Size は空を確認します。キャラクターのアイテムはそのまま残ります。
+
+```csharp
+UO.GListClear();
+UO.GListSet("bandage", 0x0E21);
+UO.GListSet("gold", 0x0EED);
+UO.GListClear();
+if (Truth(UO.GListSize() == 0))
+{
+    UO.Print("Batch rules cleared");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistclear-2-glistclear--2--スクリプト関数"></a>
+#### 2。 GListClear — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- 古いルールは鉱石が追加される前に削除されます。検索では、graphic 0x19B9 を含む新しいルールのみが表示されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.GListClear();
+    UO.GListSet("bandage", 0x0E21);
+    UO.GListSet("gold", 0x0EED);
+    UO.GListClear();
+    UO.GListSet("ore", 0x19B9);
+    var i = 0;
+    while (Truth(i < UO.GListSize()))
+    {
+        var name = UO.GListPosName(i);
+        var graphic = UO.GListPosValue(i);
+        UO.Print(name + " | graphic: " + Convert.ToString(graphic));
+        i = i + 1;
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistclear-3-glistclear---3---シナリオクラス"></a>
+#### 3。 GListClear - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 以前に読み込まれて保持された番号は、リストがクリアされた後も使用可能になります。リストにはすでに 0 エントリが含まれています。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GListClear();
+        UO.GListSet("bandage", 0x0E21);
+        UO.GListSet("gold", 0x0EED);
+        var retained = UO.GListGet("bandage");
+        UO.GListClear();
+        UO.Print("Retained graphic: " + Convert.ToString(retained));
+        UO.Print("Remaining entries: " + Convert.ToString(UO.GListSize()));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-glistget"></a>
+## UO.GListGet
+
+[Українська](UO-Topic-profiles-configuration#uo-glistget) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistget) · [English](EN-UO-Topic-profiles-configuration#uo-glistget) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistget) · [Français](FR-UO-Topic-profiles-configuration#uo-glistget) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistget) · [Español](ES-UO-Topic-profiles-configuration#uo-glistget) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistget) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistget) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistget)
+
+<a name="uo-glistget-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GListGet(object? arg0);
+```
+
+ルールまたはカウンター名によって一時リストから値を読み取ります。
+
+<a name="uo-glistget-引数"></a>
+### 引数
+
+- `nameValue` — object?文字列に変換されます。名前は大文字と小文字を区別せずに比較されます。「bandage」と「BANDAGE」は 1 つのキーです。空ではない文字列名を使用することをお勧めします。空の名前も受け入れられます。
+
+<a name="uo-glistget-戻り値"></a>
+### 戻り値
+
+object? — 同じタイプの保存された値。キーがない場合は、int 0。保存された 0 は、存在しない GListGet と区別できません。名前を確認してください。
+
+<a name="uo-glistget-動作"></a>
+### 動作
+
+- リストはランタイム インスタンスに属します。他のスクリプト実行には独自のリストがあります。 GList は、クロスプロファイル共有ストレージではありません。これらのコマンドはファイルを書き込まず、保存されたプロファイル状態に入りません。新しいランタイムは空のリストを取得します。また、var/変数宣言でも、UO.SetGlobal でもありません。
+- 新しい名前が末尾に追加されます。大文字と小文字を区別しない名前を繰り返すと、名前の意味とスペルが元の場所に置き換えられます。読んでも何も削除されません。安定したインデックスが必要な場合は、検索の途中でレコードをクリアしたり追加したりすることはできません。
+- 操作はローカルです。パケット、オブジェクト検索、遅延はありません。 Set/Get は名前を順番に検索します。大きなセットの場合は辞書を使用します。このファミリーの 1 つのキーを削除するための個別のコマンドはありません。 Clear はすべてのエントリをクリアします。
+
+<a name="uo-glistget-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-glistget-1-glistget---1---直接スクリプト"></a>
+#### 1。 GListGet - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- BANDAGEは包帯の鍵を見つけます。 0x0E21 - graphic の包帯であり、彼の固有の serial ではありません。
+
+```csharp
+UO.GListClear();
+UO.GListSet("bandage", 0x0E21);
+UO.GListSet("gold", 0x0EED);
+var graphic = UO.GListGet("BANDAGE");
+if (Truth(graphic == 0x0E21))
+{
+    UO.Print("Bandage rule selected");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistget-2-glistget--2--スクリプト関数"></a>
+#### 2。 GListGet — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- 完全な関数 HasEntry は名前を反復処理します。したがって、0 が処理済みであることは、欠落していることとは異なります。独自のキーの場合、ここでは ASCII-name が使用されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.GListClear();
+    UO.GListSet("processed", 0);
+    if (Truth(HasEntry("processed")))
+    {
+        var count = UO.GListGet("processed");
+        UO.Print("Recorded count: " + Convert.ToString(count));
+    }
+
+    if (!(Truth(HasEntry("missing"))))
+    {
+        UO.Print("No entry named missing");
+    }
+
+    return null;
+}
+
+dynamic HasEntry(dynamic name)
+{
+    var i = 0;
+    while (Truth(i < UO.GListSize()))
+    {
+        if (Truth(Convert.ToString(UO.GListPosName(i)) == Convert.ToString(name)))
+        {
+            return true;
+        }
+
+        i = i + 1;
+    }
+
+    return false;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistget-3-glistget---3---シナリオクラス"></a>
+#### 3。 GListGet - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 遅延 — ミリ秒数。 UO.Wait は、50–5000 の範囲の値に対してのみ呼び出されます。この例では、350 ミリ秒間待機します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GListClear();
+        UO.GListSet("delay", 350);
+        var delayMs = UO.GListGet("delay");
+        if (Truth(delayMs >= 50) && Truth(delayMs <= 5000))
+        {
+            await Delay(delayMs);
+        }
+        else
+        {
+            UO.Print("Delay outside the accepted range");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-glistposname"></a>
+## UO.GListPosName
+
+[Українська](UO-Topic-profiles-configuration#uo-glistposname) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistposname) · [English](EN-UO-Topic-profiles-configuration#uo-glistposname) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistposname) · [Français](FR-UO-Topic-profiles-configuration#uo-glistposname) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistposname) · [Español](ES-UO-Topic-profiles-configuration#uo-glistposname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistposname) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistposname) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistposname)
+
+<a name="uo-glistposname-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.GListPosName(object? arg0);
+```
+
+レコード名をその位置で読み取り、ルールを列挙します。
+
+<a name="uo-glistposname-引数"></a>
+### 引数
+
+- `index` - int: 0 から GListSize()-1 までのインデックス。 serial、graphic、またはスタック内のユニットの数ではありません。
+
+<a name="uo-glistposname-戻り値"></a>
+### 戻り値
+
+string は、レジスタの最後に記録された形式の名前です。無効なインデックスは "" を返します。空のキーも「」を返します。
+
+<a name="uo-glistposname-動作"></a>
+### 動作
+
+- リストはランタイム インスタンスに属します。他のスクリプト実行には独自のリストがあります。 GList は、クロスプロファイル共有ストレージではありません。これらのコマンドはファイルを書き込まず、保存されたプロファイル状態に入りません。新しいランタイムは空のリストを取得します。また、var/変数宣言でも、UO.SetGlobal でもありません。
+- 新しい名前が末尾に追加されます。大文字と小文字を区別しない名前を繰り返すと、名前の意味とスペルが元の場所に置き換えられます。読んでも何も削除されません。安定したインデックスが必要な場合は、検索の途中でレコードをクリアしたり追加したりすることはできません。
+- 操作はローカルです。パケット、オブジェクト検索、遅延はありません。 Set/Get は名前を順番に検索します。大きなセットの場合は辞書を使用します。このファミリーの 1 つのキーを削除するための個別のコマンドはありません。 Clear はすべてのエントリをクリアします。
+
+<a name="uo-glistposname-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-glistposname-1-glistposname---1---直接スクリプト"></a>
+#### 1。 GListPosName - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- インデックス 0 は最初のルールを意味します。読み取る前に、リストが空でないことがチェックされます。
+
+```csharp
+UO.GListClear();
+UO.GListSet("bandage", 0x0E21);
+UO.GListSet("gold", 0x0EED);
+if (Truth(UO.GListSize() > 0))
+{
+    var first = UO.GListPosName(0);
+    UO.Print("First rule: " + first);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistposname-2-glistposname--2--スクリプト関数"></a>
+#### 2。 GListPosName — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- HasEntry は、ヌルカウンターが書き込まれている場合は true を返し、名前が欠落している場合は false を返します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.GListClear();
+    UO.GListSet("processed", 0);
+    if (Truth(HasEntry("processed")))
+    {
+        var count = UO.GListGet("processed");
+        UO.Print("Recorded count: " + Convert.ToString(count));
+    }
+
+    if (!(Truth(HasEntry("missing"))))
+    {
+        UO.Print("No entry named missing");
+    }
+
+    return null;
+}
+
+dynamic HasEntry(dynamic name)
+{
+    var i = 0;
+    while (Truth(i < UO.GListSize()))
+    {
+        if (Truth(Convert.ToString(UO.GListPosName(i)) == Convert.ToString(name)))
+        {
+            return true;
+        }
+
+        i = i + 1;
+    }
+
+    return false;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistposname-3-glistposname---3---シナリオクラス"></a>
+#### 3。 GListPosName - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- BANDAGE を繰り返すと、最初の位置の名前のスペルが変更されます。金は引き続き2位です。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GListClear();
+        UO.GListSet("bandage", 0x0E21);
+        UO.GListSet("gold", 0x0EED);
+        UO.GListSet("BANDAGE", 0x0E21);
+        var i = 0;
+        while (Truth(i < UO.GListSize()))
+        {
+            var name = UO.GListPosName(i);
+            var graphic = UO.GListPosValue(i);
+            UO.Print(name + " | graphic: " + Convert.ToString(graphic));
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-glistposvalue"></a>
+## UO.GListPosValue
+
+[Українська](UO-Topic-profiles-configuration#uo-glistposvalue) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistposvalue) · [English](EN-UO-Topic-profiles-configuration#uo-glistposvalue) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistposvalue) · [Français](FR-UO-Topic-profiles-configuration#uo-glistposvalue) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistposvalue) · [Español](ES-UO-Topic-profiles-configuration#uo-glistposvalue) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistposvalue) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistposvalue) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistposvalue)
+
+<a name="uo-glistposvalue-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GListPosValue(object? arg0);
+```
+
+事前に設定されたリストから、graphic などの位置に基づいてエントリの値を読み取ります。
+
+<a name="uo-glistposvalue-引数"></a>
+### 引数
+
+- `index` - int: 0 から GListSize()-1 までのインデックス。 serial、graphic、またはスタック内のユニットの数ではありません。
+
+<a name="uo-glistposvalue-戻り値"></a>
+### 戻り値
+
+object? — 保存された型を持つ値。無効なインデックスは int 0 を返します。 true 0 は許容されるため、境界を確認してください。
+
+<a name="uo-glistposvalue-動作"></a>
+### 動作
+
+- リストはランタイム インスタンスに属します。他のスクリプト実行には独自のリストがあります。 GList は、クロスプロファイル共有ストレージではありません。これらのコマンドはファイルを書き込まず、保存されたプロファイル状態に入りません。新しいランタイムは空のリストを取得します。また、var/変数宣言でも、UO.SetGlobal でもありません。
+- 新しい名前が末尾に追加されます。大文字と小文字を区別しない名前を繰り返すと、名前の意味とスペルが元の場所に置き換えられます。読んでも何も削除されません。安定したインデックスが必要な場合は、検索の途中でレコードをクリアしたり追加したりすることはできません。
+- 操作はローカルです。パケット、オブジェクト検索、遅延はありません。 Set/Get は名前を順番に検索します。大きなセットの場合は辞書を使用します。このファミリーの 1 つのキーを削除するための個別のコマンドはありません。 Clear はすべてのエントリをクリアします。
+
+<a name="uo-glistposvalue-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-glistposvalue-1-glistposvalue---1---直接スクリプト"></a>
+#### 1。 GListPosValue - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- インデックス 1 は 2 番目のゴールド ルールを選択します。境界チェックは値を読み取る前に行われます。
+
+```csharp
+UO.GListClear();
+UO.GListSet("bandage", 0x0E21);
+UO.GListSet("gold", 0x0EED);
+var index = 1;
+if (Truth(index >= 0) && Truth(index < UO.GListSize()))
+{
+    var graphic = UO.GListPosValue(index);
+    UO.Print("Second rule graphic: " + Convert.ToString(graphic));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistposvalue-2-glistposvalue--2--スクリプト関数"></a>
+#### 2。 GListPosValue — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- ブルート フォースは、ワールド内のアイテムではなく、ルール内の graphic 包帯を検索します。ゲームリクエストは送信されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.GListClear();
+    UO.GListSet("bandage", 0x0E21);
+    UO.GListSet("gold", 0x0EED);
+    var total = UO.GListSize();
+    var i = 0;
+    while (Truth(i < total))
+    {
+        var graphic = UO.GListPosValue(i);
+        if (Truth(graphic == 0x0E21))
+        {
+            UO.Print("Bandage rule at index " + Convert.ToString(i));
+        }
+
+        i = i + 1;
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistposvalue-3-glistposvalue---3---シナリオクラス"></a>
+#### 3。 GListPosValue - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- インデックス 0 が存在するため、値 0 は有効なカウンターです。ここで値が null でないことを確認するとエラーになります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GListClear();
+        UO.GListSet("processed", 0);
+        var index = 0;
+        if (Truth(index < UO.GListSize()))
+        {
+            var count = UO.GListPosValue(index);
+            UO.Print("Valid zero count: " + Convert.ToString(count));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-glistset"></a>
+## UO.GListSet
+
+[Українська](UO-Topic-profiles-configuration#uo-glistset) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistset) · [English](EN-UO-Topic-profiles-configuration#uo-glistset) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistset) · [Français](FR-UO-Topic-profiles-configuration#uo-glistset) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistset) · [Español](ES-UO-Topic-profiles-configuration#uo-glistset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistset) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistset) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistset)
+
+<a name="uo-glistset-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.GListSet(object? arg0, object? arg1);
+```
+
+名前付きの値を一時リストに書き込みます: 例: graphic 戦利品ルールやアイテム処理カウンター。
+
+<a name="uo-glistset-引数"></a>
+### 引数
+
+- `nameValue` — object?文字列に変換されます。名前は大文字と小文字を区別せずに比較されます。「bandage」と「BANDAGE」は 1 つのキーです。空ではない文字列名を使用することをお勧めします。空の名前も受け入れられます。
+
+<a name="uo-glistset-戻り値"></a>
+### 戻り値
+
+void - 結果なし。割り当てのない別のコマンド。
+
+<a name="uo-glistset-動作"></a>
+### 動作
+
+- リストはランタイム インスタンスに属します。他のスクリプト実行には独自のリストがあります。 GList は、クロスプロファイル共有ストレージではありません。これらのコマンドはファイルを書き込まず、保存されたプロファイル状態に入りません。新しいランタイムは空のリストを取得します。また、var/変数宣言でも、UO.SetGlobal でもありません。
+- 新しい名前が末尾に追加されます。大文字と小文字を区別しない名前を繰り返すと、名前の意味とスペルが元の場所に置き換えられます。読んでも何も削除されません。安定したインデックスが必要な場合は、検索の途中でレコードをクリアしたり追加したりすることはできません。
+- 操作はローカルです。パケット、オブジェクト検索、遅延はありません。 Set/Get は名前を順番に検索します。大きなセットの場合は辞書を使用します。このファミリーの 1 つのキーを削除するための個別のコマンドはありません。 Clear はすべてのエントリをクリアします。
+
+<a name="uo-glistset-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-glistset-1-glistset---1---直接スクリプト"></a>
+#### 1。 GListSet - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 包帯と金はルールの名前で、番号はgraphicです。 BANDAGE は最初のエントリを置き換えますが、3 番目のエントリは作成しません。出力には順序が表示されます。
+
+```csharp
+UO.GListClear();
+UO.GListSet("bandage", 0x0E21);
+UO.GListSet("gold", 0x0EED);
+UO.GListSet("BANDAGE", 0x0E21);
+var i = 0;
+while (Truth(i < UO.GListSize()))
+{
+    var name = UO.GListPosName(i);
+    var graphic = UO.GListPosValue(i);
+    UO.Print(name + " | graphic: " + Convert.ToString(graphic));
+    i = i + 1;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistset-2-glistset--2--スクリプト関数"></a>
+#### 2。 GListSet — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- 処理されるのは 0 で始まります。 3 つのステップで、保存されているカウンターが 3 まで増加します。ゲームアイテムはここでは移動しません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.GListClear();
+    UO.GListSet("processed", 0);
+    for (int i = (int)(1); i <= 3; i += (int)(1))
+    {
+        UO.GListSet("processed", UO.GListGet("processed") + 1);
+    }
+
+    UO.Print("Recorded count: " + Convert.ToString(UO.GListGet("processed")));
+    return null;
+}
+```
+
+<a name="uo-glistset-3-glistset---3---シナリオクラス"></a>
+#### 3。 GListSet - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- モード — 文字列、制限 — 数値 2。モードは分岐を選択し、番号は処理を 2 つのステップに制限します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GListClear();
+        UO.GListSet("mode", "inspect");
+        UO.GListSet("limit", 2);
+        if (Truth(UO.GListGet("mode") == "inspect"))
+        {
+            for (int i = (int)(1); i <= UO.GListGet("limit"); i += (int)(1))
+            {
+                UO.Print("Inspect batch: " + Convert.ToString(i));
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-glistsize"></a>
+## UO.GListSize
+
+[Українська](UO-Topic-profiles-configuration#uo-glistsize) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistsize) · [English](EN-UO-Topic-profiles-configuration#uo-glistsize) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistsize) · [Français](FR-UO-Topic-profiles-configuration#uo-glistsize) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistsize) · [Español](ES-UO-Topic-profiles-configuration#uo-glistsize) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistsize) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistsize) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistsize)
+
+<a name="uo-glistsize-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GListSize();
+```
+
+一時リスト内の名前付きエントリをカウントして、空かどうかを確認したり、ブルート フォースを制限したりします。
+
+<a name="uo-glistsize-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-glistsize-戻り値"></a>
+### 戻り値
+
+int >= 0 — スタック内のアイテムやユニットの数ではなく、一意の名前の数。
+
+<a name="uo-glistsize-動作"></a>
+### 動作
+
+- リストはランタイム インスタンスに属します。他のスクリプト実行には独自のリストがあります。 GList は、クロスプロファイル共有ストレージではありません。これらのコマンドはファイルを書き込まず、保存されたプロファイル状態に入りません。新しいランタイムは空のリストを取得します。また、var/変数宣言でも、UO.SetGlobal でもありません。
+- 新しい名前が末尾に追加されます。大文字と小文字を区別しない名前を繰り返すと、名前の意味とスペルが元の場所に置き換えられます。読んでも何も削除されません。安定したインデックスが必要な場合は、検索の途中でレコードをクリアしたり追加したりすることはできません。
+- 操作はローカルです。パケット、オブジェクト検索、遅延はありません。 Set/Get は名前を順番に検索します。大きなセットの場合は辞書を使用します。このファミリーの 1 つのキーを削除するための個別のコマンドはありません。 Clear はすべてのエントリをクリアします。
+
+<a name="uo-glistsize-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-glistsize-1-glistsize---1---直接スクリプト"></a>
+#### 1。 GListSize - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 空のセットは、ルールが処理される前にプロシージャを停止します。
+
+```csharp
+UO.GListClear();
+if (Truth(UO.GListSize() == 0))
+{
+    UO.Print("No batch rules; stop here");
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistsize-2-glistsize--2--スクリプト関数"></a>
+#### 2。 GListSize — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- 2 つのルールは、インデックス 0 と 1 に対して反復されます。 i < サイズの条件では、インデックス 2 へのアクセスが許可されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.GListClear();
+    UO.GListSet("bandage", 0x0E21);
+    UO.GListSet("gold", 0x0EED);
+    var i = 0;
+    while (Truth(i < UO.GListSize()))
+    {
+        var name = UO.GListPosName(i);
+        var graphic = UO.GListPosValue(i);
+        UO.Print(name + " | graphic: " + Convert.ToString(graphic));
+        i = i + 1;
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-glistsize-3-glistsize---3---シナリオクラス"></a>
+#### 3。 GListSize - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- BANDAGE を置換しても名前の数は増えません。前後サイズは2です。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GListClear();
+        UO.GListSet("bandage", 0x0E21);
+        UO.GListSet("gold", 0x0EED);
+        var before = UO.GListSize();
+        UO.GListSet("BANDAGE", 0x0E21);
+        if (Truth(UO.GListSize() == before))
+        {
+            UO.Print("Existing rule updated without an extra entry");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-geteasyuo"></a>
+## UO.GetEasyUO
+
+[Українська](UO-Topic-profiles-configuration#uo-geteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uo-geteasyuo) · [English](EN-UO-Topic-profiles-configuration#uo-geteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-geteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uo-geteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uo-geteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uo-geteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-geteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uo-geteasyuo)
+
+<a name="uo-geteasyuo-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.GetEasyUO(object? arg0);
+```
+
+ユーザーの Windows レジストリ EasyUO から文字列を読み取ります。
+
+<a name="uo-geteasyuo-引数"></a>
+### 引数
+
+- `number` は、NumberConversions.ToInt によって変換される int/value です。 10 進数の名前レジストリ値を形成します。
+
+<a name="uo-geteasyuo-戻り値"></a>
+### 戻り値
+
+string — 値 HKCU\Software\EasyUO\<数値>;存在しない場合は、名前 *<number> がチェックされます。キー/値が見つからない場合、または Windows の外部にある場合は、空の文字列が返されます。
+
+<a name="uo-geteasyuo-動作"></a>
+### 動作
+
+- 読んでもキーが作成されたり、ゲーム世界にアクセスされたりすることはありません。従来のレジストリ インターフェイスは GetGlobal とは異なります。システム レジストリ アクセス エラーが広がる可能性があります。ブリッジには別個のキャッチはありません。
+
+<a name="uo-geteasyuo-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-geteasyuo-1エントリ-1-の読み取り---直接スクリプト"></a>
+#### 1。エントリ 1 の読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 名前は最初に 1、次に *1 と読み取られます。
+
+```csharp
+var value = UO.GetEasyUO(1);
+UO.Print(value);
+```
+
+<a name="uo-geteasyuo-2空の結果をチェックする---スクリプト関数"></a>
+#### 2。空の結果をチェックする - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 空の文字列には値がないことも、空のテキストを格納することもできます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.GetEasyUO(999);
+    if (Truth(Len(value) == 0))
+    {
+        UO.Print("empty");
+    }
+
+    return null;
+}
+
+int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-geteasyuo-3保存された番号---スクリプト-クラス"></a>
+#### 3。保存された番号 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- この番号は、オブジェクトの serial ではなく、レジストリ値を定義します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var number = 2;
+        var value = UO.GetEasyUO(number);
+        UO.Print(value);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getglobal"></a>
+## UO.GetGlobal
+
+[Українська](UO-Topic-profiles-configuration#uo-getglobal) · [Русский](RU-UO-Topic-profiles-configuration#uo-getglobal) · [English](EN-UO-Topic-profiles-configuration#uo-getglobal) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-getglobal) · [Français](FR-UO-Topic-profiles-configuration#uo-getglobal) · [Italiano](IT-UO-Topic-profiles-configuration#uo-getglobal) · [Español](ES-UO-Topic-profiles-configuration#uo-getglobal) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-getglobal) · [日本語](JA-UO-Topic-profiles-configuration#uo-getglobal) · [한국어](KO-UO-Topic-profiles-configuration#uo-getglobal)
+
+<a name="uo-getglobal-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.GetGlobal(object? arg0);
+dynamic UO.GetGlobal(object? arg0, object? arg1);
+```
+
+<a name="uo-getglobal-引数"></a>
+### 引数
+
+- `name` — 短い形式の名前。大文字と小文字は重要です。「Loot」と「loot」は異なるキーです。これはファイルパスではありません。
+- `GlobalRegion` - GlobalRegion - カスタム領域ラベル、VarName - その中の名前。どちらも文字列に変換されます。この形式では、両方の部分の大文字と小文字は重要ではありません。ラベル 0 および 1 は有効ですが、クロスプロファイル共有は有効にならず、サーバー ストレージも選択されません。これらの名前には U+001F 制御区切り文字を使用しないでください。
+- `VarName` - GlobalRegion - カスタム領域ラベル、VarName - その中の名前。どちらも文字列に変換されます。この形式では、両方の部分の大文字と小文字は重要ではありません。ラベル 0 および 1 は有効ですが、クロスプロファイル共有は有効にならず、サーバー ストレージも選択されません。これらの名前には U+001F 制御区切り文字を使用しないでください。
+
+<a name="uo-getglobal-戻り値"></a>
+### 戻り値
+
+常に string: GetGlobal(name) は、保存されている文字列を返すか、キーが見つからない場合は「N/A」を返します。 GetGlobal(GlobalRegion, VarName) は、object? として登録されていますが、実際には文字列、または存在しない場合は "" を返します。これはbool または自動的に回復される番号ではありません。
+
+<a name="uo-getglobal-動作"></a>
+### 動作
+
+- ショートフォームとリージョンフォームは、現在の実行時状態では 2 つの独立したストアです。 SetGlobal("x", value) は、GetGlobal(0, "x") に書き込みません。スナップショットには両方のストアが含まれていますが、呼び出し自体はファイルを保存しません。ディスクへの書き込みはプロファイル保存メカニズムによって行われます。他のプロファイルはこれらの値を自動的に受け取りません。グローバル var/変数宣言と GList は別のメカニズムです。
+- 保持されている「N/A」（短縮形）と「」（地域別形式）は、GetGlobal が 1 つ存在しないことと区別できません。設定については、不在マーカー以外の有効な値を選択するか、別の不在キーを作成します。まず文字列を確認してから、数値を変換します。
+- [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget)
+
+<a name="uo-getglobal-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getglobal-1-getglobal---1---直接スクリプト"></a>
+#### 1。 GetGlobal - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 遅延:マニュアル.遅延 - 名前; 350/600 - ミリ秒。 GetGlobal は行を読み取り、IsNumeric は Val の前にそれをチェックします。 UO.Wait はこのスクリプトのみを一時停止します。この例では、ネットワーク速度は変更されません。
+
+```csharp
+var text = UO.GetGlobal("manual.delay");
+var delayMs = 350;
+if (Truth(text != "N/A") && Truth(IsNumeric(text)))
+{
+    var parsed = Val(text);
+    if (Truth(parsed >= 50) && Truth(parsed <= 5000))
+    {
+        delayMs = checked((int)parsed);
+    }
+}
+await Delay(delayMs);
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+```
+
+<a name="uo-getglobal-2-getglobal--2--スクリプト関数"></a>
+#### 2。 GetGlobal — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- モード: 手動および収集 - 異なるエリアラベル。モード - キー。 MANUAL/MODE を読み取ると、マニュアル/モードが見つかります。非表示モードのみが非表示スキルをトリガーします。 SetGlobal自体はゲーム内で何も行いません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetGlobal("manual", "mode", "hide");
+    UO.SetGlobal("gather", "mode", "idle");
+    var mode = UO.GetGlobal("MANUAL", "MODE");
+    if (Truth(mode == "hide"))
+    {
+        UO.UseSkill("Hiding");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getglobal-3-getglobal---3---シナリオクラス"></a>
+#### 3。 GetGlobal - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- ReadDelay(名前、フォールバック) は完全に表示されます: 欠落、数値以外、または範囲 50–5000 設定外の場合は、予備の 350 ミリ秒を返します。このサイクルは、無限ではなく、3 回の待機試行に制限されています。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        for (int attempt = (int)(1); attempt <= 3; attempt += (int)(1))
+        {
+            await Delay(ReadDelay("manual.delay", 350));
+        }
+
+        return null;
+    }
+
+    dynamic ReadDelay(dynamic name, dynamic fallback)
+    {
+        var text = UO.GetGlobal(name);
+        if (Truth(text == "N/A"))
+        {
+            return fallback;
+        }
+
+        if (!(Truth(IsNumeric(text))))
+        {
+            return fallback;
+        }
+
+        var value = Val(text);
+        if (Truth(value < 50) || Truth(value > 5000))
+        {
+            return fallback;
+        }
+
+        return value;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+}
+```
+
+---
+
+<a name="uo-getprofile"></a>
+## UO.GetProfile
+
+[Українська](UO-Topic-profiles-configuration#uo-getprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-getprofile) · [English](EN-UO-Topic-profiles-configuration#uo-getprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-getprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-getprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-getprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-getprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-getprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-getprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-getprofile)
+
+<a name="uo-getprofile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.GetProfile(object? arg0);
+```
+
+サーバーがプロファイル ウィンドウに送信する公開文字の説明を読み取ります。メモを読んだり、選択したキャラクターの説明文を検索したりするのに便利です。これらはマネージャーのプロファイル設定ではありません。
+
+<a name="uo-getprofile-引数"></a>
+### 引数
+
+- `serial` — 文字シリアル: 数値、ID 0x... の文字列、または「self」や「lasttarget」などのオブジェクト セレクター。これは、本文の種類、ファイル名、または管理者のプロフィールではありません。
+
+<a name="uo-getprofile-戻り値"></a>
+### 戻り値
+
+string — タイトルと署名のない主な説明のテキスト。空の説明は合法です。 3 秒以内に応答がない場合、結果が空白になる可能性もあります。これはtrue/falseではありません。リクエストは呼び出しごとに送信されます。説明がすでにセッションに保存されている場合は、開いているウィンドウの下書きを含む説明がすぐに返されます。これは、新しいサーバー応答が保証されるものではありません。
+
+<a name="uo-getprofile-動作"></a>
+### 動作
+
+- 説明とその草稿はセッションに属します。ゲーム ウィンドウを閉じると公開せずに保存され、開くとプロフィール ウィンドウが復元されます。自分のプロファイルを明示的に閉じると、変更されたテキストが 1 回送信されます。他の人のテキストは送信されません。新しいサーバーの応答によって古いデータが置き換えられ、接続を切断すると古いデータが消去されます。 GetProfile 自体は何も編集しません。
+
+<a name="uo-getprofile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getprofile-1直接適用---直接スクリプト"></a>
+#### 1。直接適用 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 「self」 - キャラクターの説明。アカウント設定ではありません。サーバーから受信したテキスト、またはセッションにすでに保存されているテキストが表示されます。
+
+```csharp
+var note = UO.GetProfile("self");
+if (Truth(note != ""))
+{
+    UO.Print(note);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getprofile-2ゲームコンディション---シナリオ機能"></a>
+#### 2。ゲームコンディション - シナリオ機能
+
+**引数と実行の流れ：**
+
+- 既存の lasttarget が必要です。 FindText は、フリーテキストで大文字と小文字を区別して「Healer」という単語を検索します。一致するものがあれば、AddObject は選択した serial を healerNote という名前で保存します。これはユーザーのメモであり、職業の証明 NPC ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (!(Truth(UO.Exists("lasttarget"))))
+    {
+        return null;
+    }
+
+    var note = UO.GetProfile("lasttarget");
+    if (Truth(FindText(note, "Healer") > 0))
+    {
+        UO.AddObject("healerNote", "lasttarget");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+int FindText(object? text, object? value) => (Convert.ToString(text) ?? "").IndexOf(Convert.ToString(value) ?? "", StringComparison.Ordinal) + 1;
+int FindText(int start, object? text, object? value)
+{
+    string input = Convert.ToString(text) ?? "";
+    return input.IndexOf(Convert.ToString(value) ?? "", Math.Clamp(start - 1, 0, input.Length), StringComparison.Ordinal) + 1;
+}
+```
+
+<a name="uo-getprofile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 関数 HasPublicNote の全体を以下に示します。オブジェクトと部分文字列の存在を確認し、true/false を返します。 「ギルド」 - デモテキスト。空の応答は、サーバー上にそのようなレコードが存在しないことを確認するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(HasPublicNote("lasttarget", "Guild")))
+        {
+            UO.AddObject("guildNote", "lasttarget");
+        }
+
+        return null;
+    }
+
+    dynamic HasPublicNote(dynamic serial, dynamic phrase)
+    {
+        if (!(Truth(UO.Exists(serial))))
+        {
+            return false;
+        }
+
+        return FindText(UO.GetProfile(serial), phrase) > 0;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    int FindText(object? text, object? value) => (Convert.ToString(text) ?? "").IndexOf(Convert.ToString(value) ?? "", StringComparison.Ordinal) + 1;
+    int FindText(int start, object? text, object? value)
+    {
+        string input = Convert.ToString(text) ?? "";
+        return input.IndexOf(Convert.ToString(value) ?? "", Math.Clamp(start - 1, 0, input.Length), StringComparison.Ordinal) + 1;
+    }
+}
+```
+
+---
+
+<a name="uo-loadhotkeys"></a>
+## UO.LoadHotkeys
+
+[Українська](UO-Topic-profiles-configuration#uo-loadhotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uo-loadhotkeys) · [English](EN-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Français](FR-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Español](ES-UO-Topic-profiles-configuration#uo-loadhotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-loadhotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uo-loadhotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uo-loadhotkeys)
+
+<a name="uo-loadhotkeys-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.LoadHotkeys();
+```
+
+保存されたマクロとホットキーをロードします。
+
+<a name="uo-loadhotkeys-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-loadhotkeys-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-loadhotkeys-動作"></a>
+### 動作
+
+- LoadHotkeys は Invoke 経由で _world.Macros.Load を呼び出します。現在のマクロ テーブルはローカル プロファイル データに置き換えられます。
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+<a name="uo-loadhotkeys-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-loadhotkeys-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 保存されたマクロとホットキーをロードします。
+
+```csharp
+UO.LoadHotkeys();
+```
+
+<a name="uo-loadhotkeys-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- LoadHotkeys は Invoke 経由で _world.Macros.Load を呼び出します。現在のマクロ テーブルはローカル プロファイル データに置き換えられます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.ProfileName());
+    UO.LoadHotkeys();
+    return null;
+}
+```
+
+<a name="uo-loadhotkeys-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.LoadHotkeys();
+        UO.Print("Macros loaded");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-profilename"></a>
+## UO.ProfileName
+
+[Українська](UO-Topic-profiles-configuration#uo-profilename) · [Русский](RU-UO-Topic-profiles-configuration#uo-profilename) · [English](EN-UO-Topic-profiles-configuration#uo-profilename) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-profilename) · [Français](FR-UO-Topic-profiles-configuration#uo-profilename) · [Italiano](IT-UO-Topic-profiles-configuration#uo-profilename) · [Español](ES-UO-Topic-profiles-configuration#uo-profilename) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-profilename) · [日本語](JA-UO-Topic-profiles-configuration#uo-profilename) · [한국어](KO-UO-Topic-profiles-configuration#uo-profilename)
+
+<a name="uo-profilename-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ProfileName();
+```
+
+現在のプロファイルの名前を読み取ります。
+
+<a name="uo-profilename-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-profilename-戻り値"></a>
+### 戻り値
+
+string — ブリッジフィールドのテキスト。ProfileName;利用可能なデータがない場合は、空の文字列が可能です。これは接続記号ではなく、数字の ID でもありません。
+
+<a name="uo-profilename-動作"></a>
+### 動作
+
+- ExecuteClientApiCompatibility は、プロファイルやサーバーの選択を変更せずに、bridge.ProfileName を返します。
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+<a name="uo-profilename-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-profilename-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 現在のプロファイルの名前を読み取ります。
+
+```csharp
+var value = UO.ProfileName();
+UO.Print(value);
+```
+
+<a name="uo-profilename-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteClientApiCompatibility は、プロファイルやサーバーの選択を変更せずに、bridge.ProfileName を返します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.ProfileName();
+    if (Truth(Len(value) > 0))
+    {
+        UO.TextPrint(value);
+    }
+
+    return null;
+}
+
+int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-profilename-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.ProfileName();
+        UO.Wait(500);
+        var after = UO.ProfileName();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-profileshardname"></a>
+## UO.ProfileShardName
+
+[Українська](UO-Topic-profiles-configuration#uo-profileshardname) · [Русский](RU-UO-Topic-profiles-configuration#uo-profileshardname) · [English](EN-UO-Topic-profiles-configuration#uo-profileshardname) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-profileshardname) · [Français](FR-UO-Topic-profiles-configuration#uo-profileshardname) · [Italiano](IT-UO-Topic-profiles-configuration#uo-profileshardname) · [Español](ES-UO-Topic-profiles-configuration#uo-profileshardname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-profileshardname) · [日本語](JA-UO-Topic-profiles-configuration#uo-profileshardname) · [한국어](KO-UO-Topic-profiles-configuration#uo-profileshardname)
+
+<a name="uo-profileshardname-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ProfileShardName();
+```
+
+シャード名を読み取ります。
+
+<a name="uo-profileshardname-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-profileshardname-戻り値"></a>
+### 戻り値
+
+string — ブリッジフィールドのテキスト。ShardName;利用可能なデータがない場合は、空の文字列が可能です。これは接続記号ではなく、数字の ID でもありません。
+
+<a name="uo-profileshardname-動作"></a>
+### 動作
+
+- ExecuteClientApiCompatibility は、プロファイルやサーバーの選択を変更せずに、bridge.ShardName を返します。
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+<a name="uo-profileshardname-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-profileshardname-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- シャード名を読み取ります。
+
+```csharp
+var value = UO.ProfileShardName();
+UO.Print(value);
+```
+
+<a name="uo-profileshardname-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteClientApiCompatibility は、プロファイルやサーバーの選択を変更せずに、bridge.ShardName を返します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.ProfileShardName();
+    if (Truth(Len(value) > 0))
+    {
+        UO.TextPrint(value);
+    }
+
+    return null;
+}
+
+int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-profileshardname-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.ProfileShardName();
+        UO.Wait(500);
+        var after = UO.ProfileShardName();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-reqprofile"></a>
+## UO.ReqProfile
+
+[Українська](UO-Topic-profiles-configuration#uo-reqprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-reqprofile) · [English](EN-UO-Topic-profiles-configuration#uo-reqprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-reqprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-reqprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-reqprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-reqprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-reqprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-reqprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-reqprofile)
+
+<a name="uo-reqprofile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.ReqProfile();
+void UO.ReqProfile(object? arg0);
+```
+
+キャラクターの既知のプロフィールテキストを印刷します。
+
+<a name="uo-reqprofile-引数"></a>
+### 引数
+
+- `mobile` - オプションの serial/エイリアス。引数なし - 「lasttarget」。これはローカル設定プロファイル ClassicUO ではありません。
+
+<a name="uo-reqprofile-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-reqprofile-動作"></a>
+### 動作
+
+- ExecuteLegacyManualAlias は GetProfile を呼び出し、次に SystemMessage を呼び出します。 Bridge.GetProfile は RequestProfile を送信し、25 ミリ秒の一時停止を伴い、最大 3 秒間で CharacterPanels.Profile.CurrentText をチェックします。既存のテキストはすぐに返すことができます。タイムアウトがあると、メッセージが表示され、空の行が表示されます。このコマンドはテキストを出力しますが、テキストを返しません。
+- string の値には、UO.GetProfile を使用します。テキストの存在は、名前変更が成功したことやキャラクターのステータスを証明するものではありません。
+
+<a name="uo-reqprofile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-reqprofile-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- キャラクターの既知のプロフィールテキストを印刷します。
+
+```csharp
+UO.ReqProfile();
+```
+
+<a name="uo-reqprofile-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteLegacyManualAlias は GetProfile を呼び出し、次に SystemMessage を呼び出します。 Bridge.GetProfile は RequestProfile を送信し、25 ミリ秒の一時停止を伴い、最大 3 秒間で CharacterPanels.Profile.CurrentText をチェックします。既存のテキストはすぐに返すことができます。タイムアウトがあると、メッセージが表示され、空の行が表示されます。このコマンドはテキストを出力しますが、テキストを返しません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ReqProfile("self");
+    return null;
+}
+```
+
+<a name="uo-reqprofile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- string の値には、UO.GetProfile を使用します。テキストの存在は、名前変更が成功したことやキャラクターのステータスを証明するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.ReqProfile(id);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-resetprofile"></a>
+## UO.ResetProfile
+
+[Українська](UO-Topic-profiles-configuration#uo-resetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-resetprofile) · [English](EN-UO-Topic-profiles-configuration#uo-resetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-resetprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-resetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-resetprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-resetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-resetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-resetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-resetprofile)
+
+<a name="uo-resetprofile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.ResetProfile();
+```
+
+アクティブなプロファイルをデフォルト値にリセットします。
+
+<a name="uo-resetprofile-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-resetprofile-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-resetprofile-動作"></a>
+### 動作
+
+- ResetProfile は ProfileManager.ResetCurrentProfileToDefault を呼び出します。アクティブなプロファイルがない場合は、エラーが表示されます。ローカル設定を変更するため、保存されたユーザー値が失われる可能性があります。
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+<a name="uo-resetprofile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-resetprofile-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- アクティブなプロファイルをデフォルト値にリセットします。
+
+```csharp
+UO.ResetProfile();
+```
+
+<a name="uo-resetprofile-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ResetProfile は ProfileManager.ResetCurrentProfileToDefault を呼び出します。アクティブなプロファイルがない場合は、エラーが表示されます。ローカル設定を変更するため、保存されたユーザー値が失われる可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.ProfileName());
+    UO.ResetProfile();
+    return null;
+}
+```
+
+<a name="uo-resetprofile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ResetProfile();
+        UO.SaveConfig();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-saveconfig"></a>
+## UO.SaveConfig
+
+[Українська](UO-Topic-profiles-configuration#uo-saveconfig) · [Русский](RU-UO-Topic-profiles-configuration#uo-saveconfig) · [English](EN-UO-Topic-profiles-configuration#uo-saveconfig) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-saveconfig) · [Français](FR-UO-Topic-profiles-configuration#uo-saveconfig) · [Italiano](IT-UO-Topic-profiles-configuration#uo-saveconfig) · [Español](ES-UO-Topic-profiles-configuration#uo-saveconfig) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-saveconfig) · [日本語](JA-UO-Topic-profiles-configuration#uo-saveconfig) · [한국어](KO-UO-Topic-profiles-configuration#uo-saveconfig)
+
+<a name="uo-saveconfig-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SaveConfig();
+```
+
+現在の ClassicUO プロファイルを保存します。
+
+<a name="uo-saveconfig-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-saveconfig-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-saveconfig-動作"></a>
+### 動作
+
+- SaveConfig は Invoke 経由で ProfileManager.SaveCurrentProfile を呼び出します。このコマンドはローカル プロファイル設定を書き込みます。パスはProfileManagerから取得されます。
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+<a name="uo-saveconfig-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-saveconfig-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 現在の ClassicUO プロファイルを保存します。
+
+```csharp
+UO.SaveConfig();
+```
+
+<a name="uo-saveconfig-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- SaveConfig は Invoke 経由で ProfileManager.SaveCurrentProfile を呼び出します。このコマンドはローカル プロファイル設定を書き込みます。パスはProfileManagerから取得されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.ProfileName());
+    UO.SaveConfig();
+    return null;
+}
+```
+
+<a name="uo-saveconfig-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SaveConfig();
+        UO.Print(UO.ShardPath());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-savehotkeys"></a>
+## UO.SaveHotkeys
+
+[Українська](UO-Topic-profiles-configuration#uo-savehotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uo-savehotkeys) · [English](EN-UO-Topic-profiles-configuration#uo-savehotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-savehotkeys) · [Français](FR-UO-Topic-profiles-configuration#uo-savehotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uo-savehotkeys) · [Español](ES-UO-Topic-profiles-configuration#uo-savehotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-savehotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uo-savehotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uo-savehotkeys)
+
+<a name="uo-savehotkeys-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SaveHotkeys();
+```
+
+マクロとホットキーを保存します。
+
+<a name="uo-savehotkeys-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-savehotkeys-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-savehotkeys-動作"></a>
+### 動作
+
+- SaveHotkeys は、Invoke 経由で _world.Macros.Save を呼び出します。現在のプロファイルのローカル マクロ テーブルが保存されます。
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+<a name="uo-savehotkeys-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-savehotkeys-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- マクロとホットキーを保存します。
+
+```csharp
+UO.SaveHotkeys();
+```
+
+<a name="uo-savehotkeys-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- SaveHotkeys は、Invoke 経由で _world.Macros.Save を呼び出します。現在のプロファイルのローカル マクロ テーブルが保存されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.ProfileName());
+    UO.SaveHotkeys();
+    return null;
+}
+```
+
+<a name="uo-savehotkeys-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 指定されたローカル データのみを変更または表示します。このコマンドにはサーバーの確認はありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SaveHotkeys();
+        UO.LoadHotkeys();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-set"></a>
+## UO.Set
+
+[Українська](UO-Topic-profiles-configuration#uo-set) · [Русский](RU-UO-Topic-profiles-configuration#uo-set) · [English](EN-UO-Topic-profiles-configuration#uo-set) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-set) · [Français](FR-UO-Topic-profiles-configuration#uo-set) · [Italiano](IT-UO-Topic-profiles-configuration#uo-set) · [Español](ES-UO-Topic-profiles-configuration#uo-set) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-set) · [日本語](JA-UO-Topic-profiles-configuration#uo-set) · [한국어](KO-UO-Topic-profiles-configuration#uo-set)
+
+<a name="uo-set-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.Set(object? arg0, object? arg1);
+```
+
+3 つの従来の設定の 1 つを変更します。
+
+<a name="uo-set-引数"></a>
+### 引数
+
+- `name` — 大文字と小文字を区別しない文字列: "find distance"、"grablay"、または "equipfordress"。不明な名前は黙って無視されます。
+- `value` - int または double/0x-text。文字列形式の場合は TryStr2Int;間違ったテキストはエラーではなく 0 になります。
+- `valueStr` - int または double/0x-text。文字列形式の場合は TryStr2Int;間違ったテキストはエラーではなく 0 になります。
+
+<a name="uo-set-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-set-動作"></a>
+### 動作
+
+- find distance は Bridge.SetFindDistance を呼び出し、grabDelay は Bridge.SetGrabDelay を呼び出し、equipfordress は state を割り当てます。UseEquipForDress。これらは 3 つの個別の設定です。任意のプロパティに対する汎用セッターはありません。
+- 文字列値は最初に、fallback=0 を使用して TryStr2Int に変換されます。したがって、タイプミスにより、認識された設定に 0 が書き込まれる可能性があります。 Set 自身は物を探したり、服を着替えたりしません。
+
+<a name="uo-set-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-set-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 3 つの従来の設定の 1 つを変更します。
+
+```csharp
+UO.Set("finddistance", 10);
+```
+
+<a name="uo-set-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- find distance は Bridge.SetFindDistance を呼び出し、grabDelay は Bridge.SetGrabDelay を呼び出し、equipfordress は state を割り当てます。UseEquipForDress。これらは 3 つの個別の設定です。任意のプロパティに対する汎用セッターはありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Set("grabdelay", "250");
+    return null;
+}
+```
+
+<a name="uo-set-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 文字列値は最初に、fallback=0 を使用して TryStr2Int に変換されます。したがって、タイプミスにより、認識された設定に 0 が書き込まれる可能性があります。 Set 自身は物を探したり、服を着替えたりしません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Set("equipfordress", 1);
+        UO.Print(UO.FindDistance());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setdefault"></a>
+## UO.SetDefault
+
+[Українська](UO-Topic-profiles-configuration#uo-setdefault) · [Русский](RU-UO-Topic-profiles-configuration#uo-setdefault) · [English](EN-UO-Topic-profiles-configuration#uo-setdefault) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setdefault) · [Français](FR-UO-Topic-profiles-configuration#uo-setdefault) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setdefault) · [Español](ES-UO-Topic-profiles-configuration#uo-setdefault) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setdefault) · [日本語](JA-UO-Topic-profiles-configuration#uo-setdefault) · [한국어](KO-UO-Topic-profiles-configuration#uo-setdefault)
+
+<a name="uo-setdefault-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SetDefault(object? arg0, object? arg1);
+```
+
+名前付きエイリアス serial を実行時状態で保存します。
+
+<a name="uo-setdefault-引数"></a>
+### 引数
+
+- `name` — エイリアスをテキストとして名前付けし、大文字と小文字を区別してオブジェクト ディクショナリを処理します。
+- `object` — Arg/GetObject を介したシリアル/エイリアス。名前、serialの順です。
+
+<a name="uo-setdefault-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-setdefault-動作"></a>
+### 動作
+
+- ExecuteLegacyManualAlias は state.Objects.Set(Text(0),Arg(1)) を呼び出します。インタラクティブな選択肢はありません。 serial の存在は確認されていません。
+- これはオブジェクト名を記録するものであり、プロファイルをリセットしたり、すべての設定をデフォルトに変更したりするものではありません。後続の呼び出しでは、エイリアスが再度解決されます。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-setdefault-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-setdefault-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 名前付きエイリアス serial を実行時状態で保存します。
+
+```csharp
+UO.SetDefault("manualObject", UO.Self());
+```
+
+<a name="uo-setdefault-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteLegacyManualAlias は state.Objects.Set(Text(0),Arg(1)) を呼び出します。インタラクティブな選択肢はありません。 serial の存在は確認されていません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetDefault("manualBag", UO.Backpack());
+    UO.Print(UO.GetSerial("manualBag"));
+    return null;
+}
+```
+
+<a name="uo-setdefault-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- これはオブジェクト名を記録するものであり、プロファイルをリセットしたり、すべての設定をデフォルトに変更したりするものではありません。後続の呼び出しでは、エイリアスが再度解決されます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.SetDefault("manualTarget", id);
+            UO.Print(UO.GetName("manualTarget"));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-seteasyuo"></a>
+## UO.SetEasyUO
+
+[Українська](UO-Topic-profiles-configuration#uo-seteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uo-seteasyuo) · [English](EN-UO-Topic-profiles-configuration#uo-seteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-seteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uo-seteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uo-seteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uo-seteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-seteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uo-seteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uo-seteasyuo)
+
+<a name="uo-seteasyuo-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SetEasyUO(object? arg0, object? arg1);
+```
+
+文字列値を Windows レジストリ EasyUO に書き込みます。
+
+<a name="uo-seteasyuo-引数"></a>
+### 引数
+
+- `number` — int 値の番号。* プレフィックスのない double でフォーマットされます。
+- `value` — テキスト経由 ToString;送信済みとして保存されます。
+
+<a name="uo-seteasyuo-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-seteasyuo-動作"></a>
+### 動作
+
+- Windows では、書き込み権限、SetValue(decimalNumber,value,RegistryValueKind.string) を使用して HKCU\Software\EasyUO を開く/作成します。他の OS では、メッセージが表示されますが、記録されません。
+- これは、現在のユーザーのレジストリ内の外部永続エントリであり、スコープ指定されたグローバル ランタイムやゲーム serial ではありません。この機能ではレジストリアクセスエラーは隠蔽されません。
+
+<a name="uo-seteasyuo-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-seteasyuo-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 文字列値を Windows レジストリ EasyUO に書き込みます。
+
+```csharp
+UO.SetEasyUO(9001, "manual-example");
+```
+
+<a name="uo-seteasyuo-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- Windows では、書き込み権限、SetValue(decimalNumber,value,RegistryValueKind.String) を使用して HKCU\Software\EasyUO を開く/作成します。他の OS では、メッセージが表示されますが、記録されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetEasyUO(9001, "");
+    return null;
+}
+```
+
+<a name="uo-seteasyuo-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- これは、現在のユーザーのレジストリ内の外部永続エントリであり、スコープ指定されたグローバル ランタイムやゲーム serial ではありません。この機能ではレジストリアクセスエラーは隠蔽されません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetEasyUO(9001, "manual-example");
+        UO.Print(UO.GetEasyUO(9001));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setglobal"></a>
+## UO.SetGlobal
+
+[Українська](UO-Topic-profiles-configuration#uo-setglobal) · [Русский](RU-UO-Topic-profiles-configuration#uo-setglobal) · [English](EN-UO-Topic-profiles-configuration#uo-setglobal) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setglobal) · [Français](FR-UO-Topic-profiles-configuration#uo-setglobal) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setglobal) · [Español](ES-UO-Topic-profiles-configuration#uo-setglobal) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setglobal) · [日本語](JA-UO-Topic-profiles-configuration#uo-setglobal) · [한국어](KO-UO-Topic-profiles-configuration#uo-setglobal)
+
+<a name="uo-setglobal-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SetGlobal(object? arg0, object? arg1);
+void UO.SetGlobal(object? arg0, object? arg1, object? arg2);
+```
+
+後で UO.GetGlobal 経由で読み取れるように、名前付きスクリプト設定を書き込みます。エントリを繰り返すと、同じキーの値が置き換えられます。
+
+<a name="uo-setglobal-引数"></a>
+### 引数
+
+- `name` — 短い形式の名前。大文字と小文字は重要です。「Loot」と「loot」は異なるキーです。これはファイルパスではありません。
+- `GlobalRegion` - GlobalRegion - カスタム領域ラベル、VarName - その中の名前。どちらも文字列に変換されます。この形式では、両方の部分の大文字と小文字は重要ではありません。ラベル 0 および 1 は有効ですが、クロスプロファイル共有は有効にならず、サーバー ストレージも選択されません。これらの名前には U+001F 制御区切り文字を使用しないでください。
+- `VarName` - GlobalRegion - カスタム領域ラベル、VarName - その中の名前。どちらも文字列に変換されます。この形式では、両方の部分の大文字と小文字は重要ではありません。ラベル 0 および 1 は有効ですが、クロスプロファイル共有は有効にならず、サーバー ストレージも選択されません。これらの名前には U+001F 制御区切り文字を使用しないでください。
+
+<a name="uo-setglobal-戻り値"></a>
+### 戻り値
+
+void - 戻り値はありません。結果を代入してtrueと比較することなく、別の行として呼び出します。
+
+<a name="uo-setglobal-動作"></a>
+### 動作
+
+- ショートフォームとリージョンフォームは、現在の実行時状態では 2 つの独立したストアです。 SetGlobal("x", value) は、GetGlobal(0, "x") に書き込みません。スナップショットには両方のストアが含まれていますが、呼び出し自体はファイルを保存しません。ディスクへの書き込みはプロファイル保存メカニズムによって行われます。他のプロファイルはこれらの値を自動的に受け取りません。グローバル var/変数宣言と GList は別のメカニズムです。
+- 保持されている「N/A」（短縮形）と「」（地域別形式）は、GetGlobal が 1 つ存在しないことと区別できません。設定については、不在マーカー以外の有効な値を選択するか、別の不在キーを作成します。まず文字列を確認してから、数値を変換します。
+- [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget)
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-setglobal-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-setglobal-1-setglobal---1---直接スクリプト"></a>
+#### 1。 SetGlobal - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 遅延:マニュアル.遅延 - 名前; 350/600 - ミリ秒。 GetGlobal は行を読み取り、IsNumeric は Val の前にそれをチェックします。 UO.Wait はこのスクリプトのみを一時停止します。この例では、ネットワーク速度は変更されません。
+
+```csharp
+UO.SetGlobal("manual.delay", 350);
+UO.SetGlobal("manual.delay", 600);
+var text = UO.GetGlobal("manual.delay");
+if (Truth(IsNumeric(text)))
+{
+    await Delay(Val(text));
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+```
+
+<a name="uo-setglobal-2-setglobal--2--スクリプト関数"></a>
+#### 2。 SetGlobal — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- モード: 手動および収集 - 異なるエリアラベル。モード - キー。 MANUAL/MODE を読み取ると、マニュアル/モードが見つかります。非表示モードのみが非表示スキルをトリガーします。 SetGlobal自体はゲーム内で何も行いません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetGlobal("manual", "mode", "idle");
+    UO.SetGlobal("gather", "mode", "hide");
+    UO.SetGlobal("MANUAL", "MODE", "hide");
+    if (Truth(UO.GetGlobal("manual", "mode") == "hide"))
+    {
+        UO.UseSkill("Hiding");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setglobal-3-setglobal---3---シナリオクラス"></a>
+#### 3。 SetGlobal - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- ReadDelay(名前、フォールバック) は完全に表示されます: 欠落、数値以外、または範囲 50–5000 設定外の場合は、予備の 350 ミリ秒を返します。このサイクルは、無限ではなく、3 回の待機試行に制限されています。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetGlobal("manual.delay", "invalid");
+        for (int attempt = (int)(1); attempt <= 3; attempt += (int)(1))
+        {
+            await Delay(ReadDelay("manual.delay", 350));
+        }
+
+        return null;
+    }
+
+    dynamic ReadDelay(dynamic name, dynamic fallback)
+    {
+        var text = UO.GetGlobal(name);
+        if (Truth(text == "N/A"))
+        {
+            return fallback;
+        }
+
+        if (!(Truth(IsNumeric(text))))
+        {
+            return fallback;
+        }
+
+        var value = Val(text);
+        if (Truth(value < 50) || Truth(value > 5000))
+        {
+            return fallback;
+        }
+
+        return value;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+}
+```
+
+---
+
+<a name="uo-setmulpath"></a>
+## UO.SetMulPath
+
+[Українська](UO-Topic-profiles-configuration#uo-setmulpath) · [Русский](RU-UO-Topic-profiles-configuration#uo-setmulpath) · [English](EN-UO-Topic-profiles-configuration#uo-setmulpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setmulpath) · [Français](FR-UO-Topic-profiles-configuration#uo-setmulpath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setmulpath) · [Español](ES-UO-Topic-profiles-configuration#uo-setmulpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setmulpath) · [日本語](JA-UO-Topic-profiles-configuration#uo-setmulpath) · [한국어](KO-UO-Topic-profiles-configuration#uo-setmulpath)
+
+<a name="uo-setmulpath-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.SetMulPath(object? arg0);
+```
+
+実行時にパス文字列 mulPath を保存します。
+
+<a name="uo-setmulpath-引数"></a>
+### 引数
+
+- `pathValue` — テキスト経由 ToString;送信済みとして保存されます。
+
+<a name="uo-setmulpath-戻り値"></a>
+### 戻り値
+
+void - 値がありません。別の回線で電話してください。完了してもサーバーのアクションは確認されません。
+
+<a name="uo-setmulpath-動作"></a>
+### 動作
+
+- mulPath = ToString または空の文字列を割り当てます。この機能では、ファイルは開かず、地図データは再ロードされず、パスの利用可能性もチェックされません。
+- これは、現在のランタイムの互換性ストレージです。プロジェクトのプライベート mulPath/showZ にはコンシューマがありません。この変更によってアセットが再ロードされたり、高さの表示が変更されることはありません。
+
+<a name="uo-setmulpath-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-setmulpath-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 実行時にパス文字列 mulPath を保存します。
+
+```csharp
+UO.SetMulPath("C:\\Ultima Online");
+```
+
+<a name="uo-setmulpath-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- mulPath = ToString または空の文字列を割り当てます。この機能では、ファイルは開かず、地図データは再ロードされず、パスの利用可能性もチェックされません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetMulPath("");
+    return null;
+}
+```
+
+<a name="uo-setmulpath-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- これは、現在のランタイムの互換性ストレージです。プロジェクトのプライベート mulPath/showZ にはコンシューマがありません。この変更によってアセットが再ロードされたり、高さの表示が変更されることはありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyValue("C:\\Ultima Online");
+        return null;
+    }
+
+    void ApplyValue(dynamic value)
+    {
+        UO.SetMulPath(value);
+    }
+}
 ```

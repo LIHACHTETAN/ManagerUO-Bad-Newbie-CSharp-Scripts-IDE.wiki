@@ -7,42 +7,42 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](DE-API-UO-Drop)
+### [UO.Drop](DE-UO-Topic-items#uo-drop)
 
 [Gegenstände](DE-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](DE-API-UO-DropCheckCoord)
+### [UO.DropCheckCoord](DE-UO-Topic-items#uo-dropcheckcoord)
 
 [Gegenstände](DE-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](DE-API-UO-DropDelay)
+### [UO.DropDelay](DE-UO-Topic-items#uo-dropdelay)
 
 [Gegenstände](DE-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](DE-API-UO-DropHere)
+### [UO.DropHere](DE-UO-Topic-items#uo-drophere)
 
 [Gegenstände](DE-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](DE-API-UO-DropItem)
+### [UO.DropItem](DE-UO-Topic-items#uo-dropitem)
 
 [Gegenstände](DE-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](DE-API-UO-Grab)
+### [UO.Grab](DE-UO-Topic-items#uo-grab)
 
 [Gegenstände](DE-UO-Topic-items)
 

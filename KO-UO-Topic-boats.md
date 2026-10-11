@@ -10,15 +10,15 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| MoveBoat | [UO.MoveBoat](KO-API-UO-MoveBoat) |
-| StopBoat | [UO.StopBoat](KO-API-UO-StopBoat) |
+| MoveBoat | [UO.MoveBoat](KO-UO-Topic-boats#uo-moveboat) |
+| StopBoat | [UO.StopBoat](KO-UO-Topic-boats#uo-stopboat) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 보트 제어
 
-[UO.MoveBoat](KO-API-UO-MoveBoat) · [UO.StopBoat](KO-API-UO-StopBoat)
+[UO.MoveBoat](KO-UO-Topic-boats#uo-moveboat) · [UO.StopBoat](KO-UO-Topic-boats#uo-stopboat)
 
 ## 주제에 대한 예
 
@@ -26,7 +26,7 @@
 
 ### UO.MoveBoat
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-MoveBoat)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-boats#uo-moveboat)
 
 ```csharp
 UO.MoveBoat(0, 1);
@@ -34,8 +34,215 @@ UO.MoveBoat(0, 1);
 
 ### UO.StopBoat
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-StopBoat)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-boats#uo-stopboat)
 
 ```csharp
 UO.StopBoat();
+```
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-moveboat"></a>
+## UO.MoveBoat
+
+[Українська](UO-Topic-boats#uo-moveboat) · [Русский](RU-UO-Topic-boats#uo-moveboat) · [English](EN-UO-Topic-boats#uo-moveboat) · [Deutsch](DE-UO-Topic-boats#uo-moveboat) · [Français](FR-UO-Topic-boats#uo-moveboat) · [Italiano](IT-UO-Topic-boats#uo-moveboat) · [Español](ES-UO-Topic-boats#uo-moveboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-moveboat) · [日本語](JA-UO-Topic-boats#uo-moveboat) · [한국어](KO-UO-Topic-boats#uo-moveboat)
+
+<a name="uo-moveboat-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.MoveBoat(object? arg0, object? arg1);
+```
+
+보트의 방향과 속도를 요청합니다.
+
+<a name="uo-moveboat-매개변수"></a>
+### 매개변수
+
+- `Direction` - int, 낮은 3 비트는 방향을 설정합니다. 0..7: N,NE,E,SE,S,SW,W,NW.
+- `Speed` - int, 0..255로 제한되고 byte로 축소됩니다. 0—중지 요청. 셀/초 단위의 속도가 아닌 프로토콜 코드입니다.
+
+<a name="uo-moveboat-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-moveboat-동작"></a>
+### 동작
+
+- Bridge.MoveBoat는 BoatMovingManager.MoveRequest((Direction)(방향&7), 클램프(속도,0,255))를 호출합니다. 현재 보트 및 제어 권한은 클라이언트/서버에 의해 결정됩니다.
+- 패스파인더를 통해 캐릭터를 이동하지 않고, 발걸음을 기다리지 않으며, 보트 좌표를 반환하지 않습니다. 서버가 요청을 거부할 수 있습니다.
+
+<a name="uo-moveboat-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-moveboat-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 보트의 방향과 속도를 요청합니다.
+
+```csharp
+UO.MoveBoat(0, 1);
+```
+
+<a name="uo-moveboat-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Bridge.MoveBoat는 BoatMovingManager.MoveRequest((Direction)(방향&7), 클램프(속도,0,255))를 호출합니다. 현재 보트 및 제어 권한은 클라이언트/서버에 의해 결정됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MoveBoat(2, 1);
+    UO.Wait(500);
+    UO.StopBoat();
+    return null;
+}
+```
+
+<a name="uo-moveboat-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 패스파인더를 통해 캐릭터를 이동하지 않고, 발걸음을 기다리지 않으며, 보트 좌표를 반환하지 않습니다. 서버가 요청을 거부할 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.MoveBoat(0, 0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-stopboat"></a>
+## UO.StopBoat
+
+[Українська](UO-Topic-boats#uo-stopboat) · [Русский](RU-UO-Topic-boats#uo-stopboat) · [English](EN-UO-Topic-boats#uo-stopboat) · [Deutsch](DE-UO-Topic-boats#uo-stopboat) · [Français](FR-UO-Topic-boats#uo-stopboat) · [Italiano](IT-UO-Topic-boats#uo-stopboat) · [Español](ES-UO-Topic-boats#uo-stopboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-stopboat) · [日本語](JA-UO-Topic-boats#uo-stopboat) · [한국어](KO-UO-Topic-boats#uo-stopboat)
+
+<a name="uo-stopboat-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.StopBoat();
+```
+
+보트의 이동을 중지하도록 요청합니다.
+
+<a name="uo-stopboat-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-stopboat-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-stopboat-동작"></a>
+### 동작
+
+- StopBoat는 Player.Direction(또는 플레이어가 없는 북쪽) 및 속도=0를 사용하여 BoatMovingManager.MoveRequest를 호출합니다. 요청은 보트의 서버 위치를 반환하지 않습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+<a name="uo-stopboat-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-stopboat-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 보트의 이동을 중지하도록 요청합니다.
+
+```csharp
+UO.StopBoat();
+```
+
+<a name="uo-stopboat-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- StopBoat는 Player.Direction(또는 플레이어가 없는 북쪽) 및 속도=0를 사용하여 BoatMovingManager.MoveRequest를 호출합니다. 요청은 보트의 서버 위치를 반환하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsOnline()))
+    {
+        UO.StopBoat();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-stopboat-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.StopBoat();
+        UO.Wait(250);
+        UO.Print(UO.GetX());
+        return null;
+    }
+}
 ```

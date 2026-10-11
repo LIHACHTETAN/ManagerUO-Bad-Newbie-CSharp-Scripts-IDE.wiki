@@ -10,62 +10,62 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| X / Y / Z | [UO.GetX](JA-API-UO-GetX) · [UO.GetY](JA-API-UO-GetY) · [UO.GetZ](JA-API-UO-GetZ) |
-| Distance | [UO.GetDistance](JA-API-UO-GetDistance) · [UO.Dist](JA-API-UO-Dist) |
-| LOS | [UO.CheckLOS](JA-API-UO-CheckLOS) · [UO.LOSOptions](JA-API-UO-LOSOptions) |
-| World Number | [UO.WorldNum](JA-API-UO-WorldNum) |
-| World Cells | [UO.GetWorldCell](JA-API-UO-GetWorldCell) · [UO.GetWorldTilesArray](JA-API-UO-GetWorldTilesArray) |
-| Passability | [UO.IsWorldCellPassable](JA-API-UO-IsWorldCellPassable) · [UO.GetNextStepZ](JA-API-UO-GetNextStepZ) |
-| Surface Z | [UO.GetSurfaceZ](JA-API-UO-GetSurfaceZ) |
-| Map Cells | [UO.GetMapCell](JA-API-UO-GetMapCell) |
-| Land Tiles | [UO.GetLandTileAt](JA-API-UO-GetLandTileAt) · [UO.GetLandTileData](JA-API-UO-GetLandTileData) · [UO.GetLandTilesArray](JA-API-UO-GetLandTilesArray) · [UO.GetLandTilesArrayEx](JA-API-UO-GetLandTilesArrayEx) |
-| Static Tiles | [UO.GetStaticTileAt](JA-API-UO-GetStaticTileAt) · [UO.GetStaticTileData](JA-API-UO-GetStaticTileData) · [UO.GetStaticTiles](JA-API-UO-GetStaticTiles) · [UO.GetStaticTilesArray](JA-API-UO-GetStaticTilesArray) · [UO.GetStaticTilesArrayEx](JA-API-UO-GetStaticTilesArrayEx) |
-| Tile Flags | [UO.GetTileFlags](JA-API-UO-GetTileFlags) · [UO.ConvertIntegerToFlags](JA-API-UO-ConvertIntegerToFlags) |
-| Tile Height | [UO.GetTileHeight](JA-API-UO-GetTileHeight) |
-| Tile Layer | [UO.GetTileLayer](JA-API-UO-GetTileLayer) |
-| Tile Name | [UO.GetTileName](JA-API-UO-GetTileName) |
-| Water Tiles | [UO.IsWaterTile](JA-API-UO-IsWaterTile) |
-| Tree Tiles | [UO.IsTreeTile](JA-API-UO-IsTreeTile) |
-| Mine Tiles | [UO.IsMineTile](JA-API-UO-IsMineTile) |
+| X / Y / Z | [UO.GetX](JA-UO-Topic-world-geometry#uo-getx) · [UO.GetY](JA-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](JA-UO-Topic-world-geometry#uo-getz) |
+| Distance | [UO.GetDistance](JA-UO-Topic-world-geometry#uo-getdistance) · [UO.Dist](JA-UO-Topic-world-geometry#uo-dist) |
+| LOS | [UO.CheckLOS](JA-UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](JA-UO-Topic-world-geometry#uo-losoptions) |
+| World Number | [UO.WorldNum](JA-UO-Topic-world-geometry#uo-worldnum) |
+| World Cells | [UO.GetWorldCell](JA-UO-Topic-world-geometry#uo-getworldcell) · [UO.GetWorldTilesArray](JA-UO-Topic-world-geometry#uo-getworldtilesarray) |
+| Passability | [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetNextStepZ](JA-UO-Topic-world-geometry#uo-getnextstepz) |
+| Surface Z | [UO.GetSurfaceZ](JA-UO-Topic-world-geometry#uo-getsurfacez) |
+| Map Cells | [UO.GetMapCell](JA-UO-Topic-world-geometry#uo-getmapcell) |
+| Land Tiles | [UO.GetLandTileAt](JA-UO-Topic-world-geometry#uo-getlandtileat) · [UO.GetLandTileData](JA-UO-Topic-world-geometry#uo-getlandtiledata) · [UO.GetLandTilesArray](JA-UO-Topic-world-geometry#uo-getlandtilesarray) · [UO.GetLandTilesArrayEx](JA-UO-Topic-world-geometry#uo-getlandtilesarrayex) |
+| Static Tiles | [UO.GetStaticTileAt](JA-UO-Topic-world-geometry#uo-getstatictileat) · [UO.GetStaticTileData](JA-UO-Topic-world-geometry#uo-getstatictiledata) · [UO.GetStaticTiles](JA-UO-Topic-world-geometry#uo-getstatictiles) · [UO.GetStaticTilesArray](JA-UO-Topic-world-geometry#uo-getstatictilesarray) · [UO.GetStaticTilesArrayEx](JA-UO-Topic-world-geometry#uo-getstatictilesarrayex) |
+| Tile Flags | [UO.GetTileFlags](JA-UO-Topic-world-geometry#uo-gettileflags) · [UO.ConvertIntegerToFlags](JA-UO-Topic-world-geometry#uo-convertintegertoflags) |
+| Tile Height | [UO.GetTileHeight](JA-UO-Topic-world-geometry#uo-gettileheight) |
+| Tile Layer | [UO.GetTileLayer](JA-UO-Topic-world-geometry#uo-gettilelayer) |
+| Tile Name | [UO.GetTileName](JA-UO-Topic-world-geometry#uo-gettilename) |
+| Water Tiles | [UO.IsWaterTile](JA-UO-Topic-world-geometry#uo-iswatertile) |
+| Tree Tiles | [UO.IsTreeTile](JA-UO-Topic-world-geometry#uo-istreetile) |
+| Mine Tiles | [UO.IsMineTile](JA-UO-Topic-world-geometry#uo-isminetile) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### X / Y / Z
 
-[UO.X](JA-API-UO-X) · [UO.Y](JA-API-UO-Y) · [UO.Z](JA-API-UO-Z) · [UO.GetX](JA-API-UO-GetX) · [UO.GetY](JA-API-UO-GetY) · [UO.GetZ](JA-API-UO-GetZ)
+[UO.X](JA-UO-Topic-world-geometry-Part-2#uo-x) · [UO.Y](JA-UO-Topic-world-geometry-Part-2#uo-y) · [UO.Z](JA-UO-Topic-world-geometry-Part-2#uo-z) · [UO.GetX](JA-UO-Topic-world-geometry#uo-getx) · [UO.GetY](JA-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](JA-UO-Topic-world-geometry#uo-getz)
 
 ### 距離
 
-[UO.Dist](JA-API-UO-Dist) · [UO.GetDistance](JA-API-UO-GetDistance)
+[UO.Dist](JA-UO-Topic-world-geometry#uo-dist) · [UO.GetDistance](JA-UO-Topic-world-geometry#uo-getdistance)
 
 ### LOS
 
-[UO.CheckLOS](JA-API-UO-CheckLOS) · [UO.LOSOptions](JA-API-UO-LOSOptions)
+[UO.CheckLOS](JA-UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](JA-UO-Topic-world-geometry#uo-losoptions)
 
 ### 世界番号
 
-[UO.WorldNum](JA-API-UO-WorldNum) · [UO.GetWorldNum](JA-API-UO-GetWorldNum)
+[UO.WorldNum](JA-UO-Topic-world-geometry#uo-worldnum) · [UO.GetWorldNum](JA-UO-Topic-world-geometry#uo-getworldnum)
 
 ### ワールドセル / 通行可能性
 
-[UO.GetWorldCell](JA-API-UO-GetWorldCell) · [UO.GetMapCell](JA-API-UO-GetMapCell) · [UO.IsWorldCellPassable](JA-API-UO-IsWorldCellPassable) · [UO.GetSurfaceZ](JA-API-UO-GetSurfaceZ) · [UO.GetNextStepZ](JA-API-UO-GetNextStepZ) · [UO.GetWorldTilesArray](JA-API-UO-GetWorldTilesArray)
+[UO.GetWorldCell](JA-UO-Topic-world-geometry#uo-getworldcell) · [UO.GetMapCell](JA-UO-Topic-world-geometry#uo-getmapcell) · [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry#uo-isworldcellpassable) · [UO.GetSurfaceZ](JA-UO-Topic-world-geometry#uo-getsurfacez) · [UO.GetNextStepZ](JA-UO-Topic-world-geometry#uo-getnextstepz) · [UO.GetWorldTilesArray](JA-UO-Topic-world-geometry#uo-getworldtilesarray)
 
 ### 土地タイル
 
-[UO.GetLandscapeTile](JA-API-UO-GetLandscapeTile) · [UO.GetLandTileAt](JA-API-UO-GetLandTileAt) · [UO.GetLandTileData](JA-API-UO-GetLandTileData) · [UO.GetLandTilesArray](JA-API-UO-GetLandTilesArray) · [UO.GetLandTilesArrayEx](JA-API-UO-GetLandTilesArrayEx)
+[UO.GetLandscapeTile](JA-UO-Topic-world-geometry#uo-getlandscapetile) · [UO.GetLandTileAt](JA-UO-Topic-world-geometry#uo-getlandtileat) · [UO.GetLandTileData](JA-UO-Topic-world-geometry#uo-getlandtiledata) · [UO.GetLandTilesArray](JA-UO-Topic-world-geometry#uo-getlandtilesarray) · [UO.GetLandTilesArrayEx](JA-UO-Topic-world-geometry#uo-getlandtilesarrayex)
 
 ### 静的タイル
 
-[UO.GetStaticArt](JA-API-UO-GetStaticArt) · [UO.GetStaticTileAt](JA-API-UO-GetStaticTileAt) · [UO.GetStaticTileData](JA-API-UO-GetStaticTileData) · [UO.GetStaticTiles](JA-API-UO-GetStaticTiles) · [UO.GetStaticTilesArray](JA-API-UO-GetStaticTilesArray) · [UO.GetStaticTilesArrayEx](JA-API-UO-GetStaticTilesArrayEx) · [UO.ReadStaticsXY](JA-API-UO-ReadStaticsXY) · [UO.PrivateGetTile](JA-API-UO-PrivateGetTile) · [UO.GetTileXYM](JA-API-UO-GetTileXYM) · [UO.GetLayerCount](JA-API-UO-GetLayerCount)
+[UO.GetStaticArt](JA-UO-Topic-world-geometry#uo-getstaticart) · [UO.GetStaticTileAt](JA-UO-Topic-world-geometry#uo-getstatictileat) · [UO.GetStaticTileData](JA-UO-Topic-world-geometry#uo-getstatictiledata) · [UO.GetStaticTiles](JA-UO-Topic-world-geometry#uo-getstatictiles) · [UO.GetStaticTilesArray](JA-UO-Topic-world-geometry#uo-getstatictilesarray) · [UO.GetStaticTilesArrayEx](JA-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [UO.ReadStaticsXY](JA-UO-Topic-world-geometry#uo-readstaticsxy) · [UO.PrivateGetTile](JA-UO-Topic-world-geometry#uo-privategettile) · [UO.GetTileXYM](JA-UO-Topic-world-geometry#uo-gettilexym) · [UO.GetLayerCount](JA-UO-Topic-world-geometry#uo-getlayercount)
 
 ### タイルのプロパティ
 
-[UO.GetTileFlags](JA-API-UO-GetTileFlags) · [UO.GetTileHeight](JA-API-UO-GetTileHeight) · [UO.GetTileLayer](JA-API-UO-GetTileLayer) · [UO.GetTileName](JA-API-UO-GetTileName) · [UO.IsWaterTile](JA-API-UO-IsWaterTile) · [UO.IsTreeTile](JA-API-UO-IsTreeTile) · [UO.IsMineTile](JA-API-UO-IsMineTile) · [UO.ConvertIntegerToFlags](JA-API-UO-ConvertIntegerToFlags)
+[UO.GetTileFlags](JA-UO-Topic-world-geometry#uo-gettileflags) · [UO.GetTileHeight](JA-UO-Topic-world-geometry#uo-gettileheight) · [UO.GetTileLayer](JA-UO-Topic-world-geometry#uo-gettilelayer) · [UO.GetTileName](JA-UO-Topic-world-geometry#uo-gettilename) · [UO.IsWaterTile](JA-UO-Topic-world-geometry#uo-iswatertile) · [UO.IsTreeTile](JA-UO-Topic-world-geometry#uo-istreetile) · [UO.IsMineTile](JA-UO-Topic-world-geometry#uo-isminetile) · [UO.ConvertIntegerToFlags](JA-UO-Topic-world-geometry#uo-convertintegertoflags)
 
 ### クライアントの統計
 
-[UO.AddUserStatic](JA-API-UO-AddUserStatic) · [UO.ClearUserStatics](JA-API-UO-ClearUserStatics) · [UO.GetUserStatic](JA-API-UO-GetUserStatic) · [UO.GetUserStatics](JA-API-UO-GetUserStatics) · [UO.RemoveUserStatic](JA-API-UO-RemoveUserStatic) · [UO.UserStaticExists](JA-API-UO-UserStaticExists)
+[UO.AddUserStatic](JA-UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](JA-UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](JA-UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](JA-UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](JA-UO-Topic-world-geometry#uo-removeuserstatic) · [UO.UserStaticExists](JA-UO-Topic-world-geometry#uo-userstaticexists)
 
 ## このトピックに関する例
 
@@ -73,7 +73,7 @@
 
 ### UO.GetDistance
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-GetDistance)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-world-geometry#uo-getdistance)
 
 ```csharp
 var target = UO.GetSerial("lasttarget");
@@ -91,7 +91,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.IsWorldCellPassable
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-IsWorldCellPassable)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-world-geometry#uo-isworldcellpassable)
 
 ```csharp
 var x = UO.GetX();
@@ -108,4 +108,5674 @@ else
 }
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## リファレンスの各部
+
+[1](JA-UO-Topic-world-geometry) · [2](JA-UO-Topic-world-geometry-Part-2)
+
+## コマンドの完全なリファレンス
+
+---
+
+<a name="uo-adduserstatic"></a>
+## UO.AddUserStatic
+
+[Українська](UO-Topic-world-geometry#uo-adduserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-adduserstatic) · [English](EN-UO-Topic-world-geometry#uo-adduserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-adduserstatic) · [Français](FR-UO-Topic-world-geometry#uo-adduserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-adduserstatic) · [Español](ES-UO-Topic-world-geometry#uo-adduserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-adduserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-adduserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-adduserstatic)
+
+<a name="uo-adduserstatic-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.AddUserStatic(object? arg0, object? arg1);
+int UO.AddUserStatic(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+カスタム静的エントリをローカル スクリプト状態に追加します。数値 graphic は、パスファインダーによるローカル障害物チェックに使用されます。オブジェクトはサーバー上に作成されません。番号なしのテキストを使用した 2 つの引数の呼び出しでは、従来の値が保持され、パスファインダーに静的値が追加されません。
+
+<a name="uo-adduserstatic-引数"></a>
+### 引数
+
+- `StaticItem` — 数値 graphic または従来のテキスト値。
+- `WorldNum` - 記録またはローカル静的カードのインデックス。
+- `graphic` — ID `0` から `65535` までの静的。
+- `z` — 高さ。パスファインダーに追加される場合、値は符号付きの byte の範囲に制限されます。
+- `hue` - hue;追加する場合は`0`～`65535`の範囲に限定されます。
+- `map` — マップインデックス。マネージャー処理の場合、範囲は`0`–`255`に制限されます。
+- `x` — 世界のX ユーザー統計。 int。マネージャーは、現在ロードされているマップ内の座標を受け入れます。
+- `y` — 世界のY ユーザー統計。 int。マネージャーは、現在ロードされているマップ内の座標を受け入れます。
+
+<a name="uo-adduserstatic-戻り値"></a>
+### 戻り値
+
+作成したエントリのポジティブ ID。 6 パラメーター形式の場合、負の `graphic`、`x`、`y`、または `map`、および `65535` 上の `graphic` は、`-1` になります。 ID は、`UO.UserStaticExists`、`UO.RemoveUserStatic` に渡すことも、レガシー レコードの確認/削除に使用することもできます。返された ID 自体は、静的がサーバー上で表示または適用されることを確認するものではありません。
+
+<a name="uo-adduserstatic-動作"></a>
+### 動作
+
+- - `UO.AddUserStatic('tree', 0)` - `tree` は数値ではないため、元の値のペアを実行時状態のレガシー レコードとして保存します。パスファインダーは使用しません。
+- 数値 graphic を使用した 2 つのパラメーター呼び出しは、その graphic のスタティックを、キャラクターの `z` と hue `0` を使用してキャラクターの現在の座標に追加します。
+- 6 つのパラメーターの呼び出しでは、指定された graphic、座標、高度、hue、および地図を使用して静的データが追加されます。パスファインディングでは、アクティブなマップ上で、クライアント タイルデータの graphic フラグに従ってのみ考慮されます。
+
+これらのエントリはスクリプト クライアントに対してローカルです。ゲーム オブジェクトの作成、ネットワーク リクエストの作成、シャード データの変更は行いません。
+
+<a name="uo-adduserstatic-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-adduserstatic-1ペアをレガシー-データとして保存しますテキスト-staticitem-はパスファインダーの障害物にはなりません---直接スクリプト"></a>
+#### 1。ペアをレガシー データとして保存します。テキスト StaticItem はパスファインダーの障害物にはなりません。 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ペアをレガシー データとして保存します。テキスト StaticItem はパスファインダーの障害物にはなりません。
+
+```csharp
+var legacyId = UO.AddUserStatic("tree", 0);
+UO.Print(Convert.ToString(legacyId));
+```
+
+<a name="uo-adduserstatic-2現在のマップ上のキャラクターの位置に数値-graphic-が追加されます---スクリプト機能"></a>
+#### 2。現在のマップ上のキャラクターの位置に数値 graphic が追加されます。 - スクリプト機能
+
+**引数と実行の流れ：**
+
+- 現在のマップ上のキャラクターの位置に数値 graphic が追加されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var staticId = UO.AddUserStatic(0x0CCA, UO.GetWorldNum());
+    UO.Print(Convert.ToString(staticId));
+    return null;
+}
+```
+
+<a name="uo-adduserstatic-3ローカル静的-graphic-を指定された位置と指定されたマップに明示的に追加します---スクリプトクラス"></a>
+#### 3。ローカル静的 graphic を指定された位置と指定されたマップに明示的に追加します。 - スクリプトクラス
+
+**引数と実行の流れ：**
+
+- ローカル静的 graphic を指定された位置と指定されたマップに明示的に追加します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var staticId = UO.AddUserStatic(0x0CCA, UO.GetX(), UO.GetY(), UO.GetZ(), 0, UO.GetWorldNum());
+        UO.Print(Convert.ToString(staticId));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-checklos"></a>
+## UO.CheckLOS
+
+[Українська](UO-Topic-world-geometry#uo-checklos) · [Русский](RU-UO-Topic-world-geometry#uo-checklos) · [English](EN-UO-Topic-world-geometry#uo-checklos) · [Deutsch](DE-UO-Topic-world-geometry#uo-checklos) · [Français](FR-UO-Topic-world-geometry#uo-checklos) · [Italiano](IT-UO-Topic-world-geometry#uo-checklos) · [Español](ES-UO-Topic-world-geometry#uo-checklos) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-checklos) · [日本語](JA-UO-Topic-world-geometry#uo-checklos) · [한국어](KO-UO-Topic-world-geometry#uo-checklos)
+
+<a name="uo-checklos-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.CheckLOS(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+```
+
+CheckPortableLineOfSight を介して 2 つのマップポイント間のラインのローカル通過可能性をチェックします。
+
+<a name="uo-checklos-引数"></a>
+### 引数
+
+- `Xfrom` — ソース X: 0..65535。
+- `Yfrom` — ソース Y: 0..65535。
+- `Zfrom` — イニシャル Z、int。
+- `Xto` - 終了 X: 0..65535。
+- `Yto` - 終了 Y: 0..65535。
+- `Zto` — 最終 Z、int。
+- `WorldNum` - 0..255。ゼロ以外の長さのビームは、現在ロードされている _world.Map/World.Map のみを読み取ります。 CheckWorldStep を介して、WorldNum == _world.MapIndex とライブ Player.Pathfinder が必要です。別のファセットはロードまたは要求されていません。マップ/キャラクター/パスファインダーがないか、ステップが利用できません - 0。同一の X/Y を除外すると、セルのサイクル全体がスキップされます。X/Y が 0..65535、WorldNum が 0..255 で、abs(Zfrom-Zto)<=20 は、カードがロードされていない場合やカード番号が異なる場合でも、1 を返します。これは、ジオメトリや到達可能性を証明するものではありません。結果はローカルであり、LOS サーバー ソリューションではありません。
+
+<a name="uo-checklos-戻り値"></a>
+### 戻り値
+
+int 1 — ローカル光線は X/Y に到達し、最終的な高さは Zto との差が 20 以内です。 0 - 無効な座標、障害物、またはチェック限界。
+
+<a name="uo-checklos-動作"></a>
+### 動作
+
+- ビームはブレゼンハム アルゴリズムを使用して、最大 4096 ステップで移動します。各セルでは、BadLocations、CheckWorldStep、および返された高さが考慮されます。
+- LosOptions != 0 に加えて CheckLosCell が使用される場合。ビット 0x100 は、対角線の両側の正方形をチェックします。ローカル ジオメトリ チェックでは、サーバー固有の LOS ルールは検証されず、何も移動されません。
+- マイナー byte (値 & 0xFF) はアルゴリズム 1..4 を選択します。 CheckLosCell のマイナー byte の他の値には、3 アルゴリズムが使用されます。アルゴリズム1/2は壁と通行不能をブロックし、3はさらにNoShootをブロックし、4は0x200でのみNoShootを有効にし、0x400でのみ窓の障害物を許可します。ビット 0x100 は、選択されたアルゴリズムの各対角ビーム ステップの両側のセルをさらにチェックします。 value=0 は追加の CheckLosCell/対角チェックを無効にしますが、BadLocations と CheckWorldStep は残ります。たとえば、4+0x100+0x200+0x400 は 3 つのフラグを持つカスタムを選択します。 setter は、正規化されたアルゴリズムではなく、元の int を保持します。
+- ゼロ以外の長さのビームは、現在ロードされている _world.Map/World.Map のみを読み取ります。 CheckWorldStep を介して、WorldNum == _world.MapIndex とライブ Player.Pathfinder が必要です。別のファセットはロードまたは要求されていません。マップ/キャラクター/パスファインダーがないか、ステップが利用できません - 0。同一の X/Y を除外すると、セルのサイクル全体がスキップされます。X/Y が 0..65535、WorldNum が 0..255 で、abs(Zfrom-Zto)<=20 は、ロードされているカードがなくても、または異なるカード番号があっても、1 を返します。これは、ジオメトリや到達可能性を証明するものではありません。結果はローカルであり、LOS サーバー ソリューションではありません。
+- CheckLosCell は、1 つのセルのロードされた Land/Static/Multi/Item をバイパスします。 ABS(rayZ-land.Z)<=20 の通行不能な土地ブロック。 Static/Multi/Item フラグは、tile.Z-2 .. tile.Z+max(1,Height)+2; の範囲でのみ有効です。許可されたカスタム ウィンドウは、Wall/Impassable/NoShoot がチェックされるまでスキップされます。 X/Y ビームはブレゼンハムを使用し、最大 4096 ステップ。 Z はサーフェス CheckWorldStep から取得され、Zto に補間されません。最終的な高さの許容差は 20 です。
+
+<a name="uo-checklos-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-checklos-1現在のセルの行---直接スクリプト"></a>
+#### 1。現在のセルの行 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 同一の点が許容される X/Y/マップ内を通過します。
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var z = UO.GetZ();
+var visible = UO.CheckLOS(x,y,z,x,y,z,UO.WorldNum());
+UO.Print(Convert.ToString(visible));
+```
+
+<a name="uo-checklos-2-checking-adjacent-cell---script-function"></a>
+#### 2。 Checking adjacent cell - script function
+
+**引数と実行の流れ：**
+
+- 隣接セルの高さと透過率はローカル マップから読み取られます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var z = UO.GetZ();
+    var clear = UO.CheckLOS(x, y, z, x + 1, y, z, UO.WorldNum());
+    UO.Print(Convert.ToString(clear));
+    return null;
+}
+```
+
+<a name="uo-checklos-3無効な座標--スクリプト-クラス"></a>
+#### 3。無効な座標 — スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 負の X は、マップを通過せずに 0 という結果で拒否されます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var clear = UO.CheckLOS(-1, 0, 0, 0, 0, 0, 0);
+        UO.Print(Convert.ToString(clear));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-clearuserstatics"></a>
+## UO.ClearUserStatics
+
+[Українська](UO-Topic-world-geometry#uo-clearuserstatics) · [Русский](RU-UO-Topic-world-geometry#uo-clearuserstatics) · [English](EN-UO-Topic-world-geometry#uo-clearuserstatics) · [Deutsch](DE-UO-Topic-world-geometry#uo-clearuserstatics) · [Français](FR-UO-Topic-world-geometry#uo-clearuserstatics) · [Italiano](IT-UO-Topic-world-geometry#uo-clearuserstatics) · [Español](ES-UO-Topic-world-geometry#uo-clearuserstatics) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-clearuserstatics) · [日本語](JA-UO-Topic-world-geometry#uo-clearuserstatics) · [한국어](KO-UO-Topic-world-geometry#uo-clearuserstatics)
+
+<a name="uo-clearuserstatics-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+void UO.ClearUserStatics();
+```
+
+すべてのユーザー静的ランタイム エントリとローカル静的マネージャー オブジェクトを削除します。
+
+<a name="uo-clearuserstatics-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-clearuserstatics-戻り値"></a>
+### 戻り値
+
+void - 戻り値はありません。
+
+<a name="uo-clearuserstatics-動作"></a>
+### 動作
+
+- 状態。UserStatics およびマネージャー オブジェクトはクリアされます。アップロードされたマップ ファイルと実サーバーのアイテムは削除されません。
+
+<a name="uo-clearuserstatics-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-clearuserstatics-1状態のクリア---直接スクリプト"></a>
+#### 1。状態のクリア - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- すべてのユーザー静的ランタイム エントリとローカル静的マネージャー オブジェクトを削除します。
+
+```csharp
+UO.ClearUserStatics();
+```
+
+<a name="uo-clearuserstatics-2セットアップ後にクリア---スクリプト機能"></a>
+#### 2。セットアップ後にクリア - スクリプト機能
+
+**引数と実行の流れ：**
+
+- 現在のセルにローカル静的静的を追加し、すべてのカスタム静的静的を削除します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var localStatic = UO.AddUserStatic(0x0CCA, UO.GetX(), UO.GetY(), UO.GetZ(), 0, UO.WorldNum());
+    UO.ClearUserStatics();
+    return null;
+}
+```
+
+<a name="uo-clearuserstatics-3再パージ---スクリプト-クラス"></a>
+#### 3。再パージ - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 空のセットをクリアすることは許容され、新しい設定は作成されません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ClearUserStatics();
+        UO.ClearUserStatics();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-convertintegertoflags"></a>
+## UO.ConvertIntegerToFlags
+
+[Українська](UO-Topic-world-geometry#uo-convertintegertoflags) · [Русский](RU-UO-Topic-world-geometry#uo-convertintegertoflags) · [English](EN-UO-Topic-world-geometry#uo-convertintegertoflags) · [Deutsch](DE-UO-Topic-world-geometry#uo-convertintegertoflags) · [Français](FR-UO-Topic-world-geometry#uo-convertintegertoflags) · [Italiano](IT-UO-Topic-world-geometry#uo-convertintegertoflags) · [Español](ES-UO-Topic-world-geometry#uo-convertintegertoflags) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-convertintegertoflags) · [日本語](JA-UO-Topic-world-geometry#uo-convertintegertoflags) · [한국어](KO-UO-Topic-world-geometry#uo-convertintegertoflags)
+
+<a name="uo-convertintegertoflags-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ConvertIntegerToFlags(object? arg0, object? arg1);
+```
+
+タイル フラグの数値マスクを解析して列挙名 TileFlag の配列にします。
+
+<a name="uo-convertintegertoflags-引数"></a>
+### 引数
+
+- `Group` - int: 1 または 2 のみが変換を有効にします。他の値を指定すると空の配列になります。
+- `Value` — Arg が符号付き 32 ビット int に変換し、ブリッジして ulong に導くマスク。上位 64 ビット フラグの場合、この形式では完全なマスクが保持されません。
+
+<a name="uo-convertintegertoflags-戻り値"></a>
+### 戻り値
+
+非ゼロ TileFlag という名前の文字列の配列。そのビットはマスク内に完全に存在します。マスク 0 は空の配列を生成します。
+
+<a name="uo-convertintegertoflags-動作"></a>
+### 動作
+
+- グループ 1 と 2 は、異なるディレクトリではなく、同じ Enum.GetValues<TileFlag> を使用します。これはローカル マスク変換です。タイルデータは要求されません。
+- API-登録は object? を使用しますが、Arg(1) ディスパッチャは int を渡します。 ulong にキャストする場合、負の int は符号拡張されます。 GetTileFlags は、下位の 32 ビットのみを signed int として返します。この互換性のあるペアは、完全な 64 ビットのタイルデータ コントラクトを提供しません。
+
+<a name="uo-convertintegertoflags-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-convertintegertoflags-1-null-マスク---直接スクリプト"></a>
+#### 1。 Null マスク - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- マスク 0 にはゼロ以外のフラグが存在しません。
+
+```csharp
+var flags = UO.ConvertIntegerToFlags(1,0);
+UO.Print(Convert.ToString(ArrayLength(flags)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-convertintegertoflags-2下位ビットマスク---スクリプト関数"></a>
+#### 2。下位ビットマスク - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 配列には、選択したマスクの実際の名前 TileFlag が含まれます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var flags = UO.ConvertIntegerToFlags(2, 1);
+    for (int i = (int)(0); i <= ArrayLength(flags) - 1; i += (int)(1))
+    {
+        UO.Print(flags[i]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-convertintegertoflags-3無効なグループ---スクリプト-クラス"></a>
+#### 3。無効なグループ - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- グループ 0 はこのコマンドでは受け入れられず、空の配列を返します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var flags = UO.ConvertIntegerToFlags(0, 1);
+        UO.Print(Convert.ToString(ArrayLength(flags)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-dist"></a>
+## UO.Dist
+
+[Українська](UO-Topic-world-geometry#uo-dist) · [Русский](RU-UO-Topic-world-geometry#uo-dist) · [English](EN-UO-Topic-world-geometry#uo-dist) · [Deutsch](DE-UO-Topic-world-geometry#uo-dist) · [Français](FR-UO-Topic-world-geometry#uo-dist) · [Italiano](IT-UO-Topic-world-geometry#uo-dist) · [Español](ES-UO-Topic-world-geometry#uo-dist) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-dist) · [日本語](JA-UO-Topic-world-geometry#uo-dist) · [한국어](KO-UO-Topic-world-geometry#uo-dist)
+
+<a name="uo-dist-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.Dist(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+2 つのワールド ポイント間のセル単位の距離、つまり X と Y の間の絶対差の最大値を計算します。
+
+<a name="uo-dist-引数"></a>
+### 引数
+
+- `Xfrom` — 開始点の X 座標。
+- `Yfrom` — 開始点の Y 座標。
+- `Xto` — X 割り当て座標。
+- `Yto` — Y 割り当て座標。
+
+<a name="uo-dist-戻り値"></a>
+### 戻り値
+
+int — セル内の距離。有効な座標では負ではありません。 0 は同じ XY、1 - 1 つのセルを意味します。これは量であり、成功の兆候ではありません。別の比較距離 <= 2 は、bool true または false を返します。距離自体はintのままです。
+
+<a name="uo-dist-動作"></a>
+### 動作
+
+- 座標のみを計算します。バッチなし、待機なし、マップ読み込みなし、障害物チェックなし、Z なし、世界地図なし。チームは通行可能なルートを探索するものではなく、目標の達成を保証するものではありません。点は同じ座標系に属している必要があります。障害物を避けると道が長くなる可能性があります。
+- 4 つのパラメータすべてが必要です。世界座標 int を文書化された範囲 0..65535 で送信します。 object?署名内の は、商品の ID ではなく、ユニバーサルアダプターを示します。これらのコマンドには、デフォルト値、胸部内の座標、5 番目の Z および 1 つのオブジェクトによるオーバーロードはありません。
+- 式: Max(Abs(Xto-Xfrom)、Abs(Yto-Yfrom))。点を並べ替えても結果は同じになります。これはユークリッド距離、差の合計、障害物を迂回するときの歩数ではありません。
+
+<a name="uo-dist-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-dist-1直接計算---直接スクリプト"></a>
+#### 1。直接計算 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- (100,100) ​​から (103,104) まで: 絶対的な差は 3 と 4 で、最大は 4 です。メインは int 4 を返します。
+- int — セル内の距離。有効な座標では負ではありません。 0 は同じ XY、1 - 1 つのセルを意味します。これは量であり、成功の兆候ではありません。別の比較距離 <= 2 は、bool true または false を返します。距離自体はintのままです。
+- 式: Max(Abs(Xto-Xfrom)、Abs(Yto-Yfrom))。点を並べ替えても結果は同じになります。これはユークリッド距離、差の合計、障害物を迂回するときの歩数ではありません。
+
+```csharp
+return UO.Dist(100,100,103,104);
+```
+
+<a name="uo-dist-2結果を正しくチェックするのはスクリプトの機能です"></a>
+#### 2。結果を正しくチェックするのはスクリプトの機能です
+
+**引数と実行の流れ：**
+
+- (100,100) ​​から (101,99) までの距離は 1 です。距離 <=2 を個別に比較すると、true=1 が得られます。 Main は「1:1」を返します。最初の単位は距離で、2 番目の単位は比較の論理結果です。
+- int — セル内の距離。有効な座標では負ではありません。 0 は同じ XY、1 - 1 つのセルを意味します。これは量であり、成功の兆候ではありません。別の比較距離 <= 2 は、bool true または false を返します。距離自体はintのままです。
+- 式: Max(Abs(Xto-Xfrom)、Abs(Yto-Yfrom))。点を並べ替えても結果は同じになります。これはユークリッド距離、差の合計、障害物を迂回するときの歩数ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var distance = UO.Dist(100, 100, 101, 99);
+    var close = distance <= 2;
+    return Convert.ToString(distance) + ":" + Convert.ToString(close);
+    return null;
+}
+```
+
+<a name="uo-dist-3完全なスクリプト解析---スクリプト-クラス"></a>
+#### 3。完全なスクリプト解析 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- UO.Dist は 4 を返します。 RebuildTileDistance は Abs を介して差を計算し、それらを比較して、大きい方を返します。4 も同様です。メインは「4:4」を返します。アシスタントは例で完全に示されており、別のエンジン コマンドではありません。
+- int — セル内の距離。有効な座標では負ではありません。 0 は同じ XY、1 - 1 つのセルを意味します。これは量であり、成功の兆候ではありません。別の比較距離 <= 2 は、bool true または false を返します。距離自体はintのままです。
+- 式: Max(Abs(Xto-Xfrom)、Abs(Yto-Yfrom))。点を並べ替えても結果は同じになります。これはユークリッド距離、差の合計、障害物を迂回するときの歩数ではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var actual = UO.Dist(100, 100, 103, 104);
+        var rebuilt = RebuildTileDistance(100, 100, 103, 104);
+        return Convert.ToString(actual) + ":" + Convert.ToString(rebuilt);
+        return null;
+    }
+
+    dynamic RebuildTileDistance(dynamic Xfrom, dynamic Yfrom, dynamic Xto, dynamic Yto)
+    {
+        var dx = Math.Abs(Xto - Xfrom);
+        var dy = Math.Abs(Yto - Yfrom);
+        if (Truth(dx > dy))
+        {
+            return dx;
+        }
+
+        return dy;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getdistance"></a>
+## UO.GetDistance
+
+[Українська](UO-Topic-world-geometry#uo-getdistance) · [Русский](RU-UO-Topic-world-geometry#uo-getdistance) · [English](EN-UO-Topic-world-geometry#uo-getdistance) · [Deutsch](DE-UO-Topic-world-geometry#uo-getdistance) · [Français](FR-UO-Topic-world-geometry#uo-getdistance) · [Italiano](IT-UO-Topic-world-geometry#uo-getdistance) · [Español](ES-UO-Topic-world-geometry#uo-getdistance) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getdistance) · [日本語](JA-UO-Topic-world-geometry#uo-getdistance) · [한국어](KO-UO-Topic-world-geometry#uo-getdistance)
+
+<a name="uo-getdistance-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetDistance(object? arg0);
+int UO.GetDistance(object? arg0, object? arg1);
+int UO.GetDistance(object? arg0, object? arg1, object? arg2);
+int UO.GetDistance(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+最大の X/Y 差に基づいてセル内の距離を測定します。これは経路探索を行わない幾何学的推定です。
+
+<a name="uo-getdistance-引数"></a>
+### 引数
+
+- `id` — 1 つの引数: serial またはロードされたオブジェクトのエイリアス、取得したい距離。
+- `ObjID` — 1 つの引数: serial またはロードされたオブジェクトのエイリアス、取得したい距離。
+- `x` — 2 つの引数: 世界の目的地。始まりはGetX(self)、GetY(self)です。
+- `y` — 2 つの引数: 世界の目的地。始まりはGetX(self)、GetY(self)です。
+- `id1` - 3 つの引数形式 - serial/座標が原点となるオブジェクトのエイリアス。
+- `x1` — 4 つの引数形式での原点の座標。このフォームにはオブジェクトは必要ありません。
+- `y1` — 4 つの引数形式での原点の座標。このフォームにはオブジェクトは必要ありません。
+- `x2` — 3 つまたは 4 つの引数を持つフォームでは、終了座標。 2 番目のオブジェクトの serial と混同しないでください。
+- `y2` — 3 つまたは 4 つの引数を持つフォームでは、終了座標。 2 番目のオブジェクトの serial と混同しないでください。
+
+<a name="uo-getdistance-戻り値"></a>
+### 戻り値
+
+int - max(abs(x2-x1), abs(y2-y1)): 隣接するセルまでの水平、垂直、対角線には距離 1 があります。高さ Z と障害物は考慮されません。未知の serial の場合、1 引数形式は 0 を返します。文字が存在しない既存のオブジェクトの場合 - 65535。不明な id1 の場合、3 引数形式では (0,0) が使用されるため、最初に Exists(id1) を確認します。
+
+<a name="uo-getdistance-動作"></a>
+### 動作
+
+- 単一オブジェクト フォームでは、現在の World.RangeSize 範囲の中心と、移動するMob のステップ キューの最後の位置が使用されます。移動中はGetX/GetYによる計算結果と異なる場合があります。
+- 座標フォームは渡された数値を使用して機能します。ゲーム座標の場合、範囲 0..65535 を使用します。極端な int 値と差分のオーバーフローはサポートされていない座標です。
+- チームは目標が達成可能であることを約束しません。移動するには、MoveXY/NewMoveXY を実行し、その結果を確認する必要があります。壁があると実際のパスが長くなる可能性があります。
+
+<a name="uo-getdistance-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getdistance-1-check-range-to-target---direct-script"></a>
+#### 1。 Check range to target - direct script
+
+**引数と実行の流れ：**
+
+- ターゲットは type ではなく serial です。 Exists チェックは、未知のオブジェクトのゼロが近くのターゲットと間違われるのを防ぎます。
+- distance<=2 は X/Y 範囲をチェックします。視認性と通過性は個別にチェックされます。
+
+```csharp
+var target = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(target)))
+{
+    var distance = UO.GetDistance(target);
+    if (Truth(distance <= 2))
+    {
+        UO.Print("Target is within two tiles");
+    }
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getdistance-2-2点間の距離---スクリプト関数"></a>
+#### 2。 2点間の距離 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- x1=100、y1=200、x2=103、y2=204。違いは3と4です。
+- 結果は、7 ではなく、ユークリッド 5 ではなく、4 です。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var distance = UO.GetDistance(100, 200, 103, 204);
+    UO.Print(Convert.ToString(distance));
+    return null;
+}
+```
+
+<a name="uo-getdistance-3オブジェクトとキャラクターから開始---スクリプト-クラス"></a>
+#### 3。オブジェクトとキャラクターから開始 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 2 つの x/y 引数は、self の現在位置を使用します。 3 つの引数 id1/x2/y2 を使用すると、開始オブジェクトを明示的に指定できます。
+- 一定の位置では、両方の量は 3 に等しくなります。座標はマップの境界内にとどまる必要があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX() + 3;
+        var y = UO.GetY() + 1;
+        var fromSelf = UO.GetDistance(x, y);
+        var fromObject = UO.GetDistance("self", x, y);
+        UO.Print(Convert.ToString(fromSelf) + " / " + Convert.ToString(fromObject));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getlandtileat"></a>
+## UO.GetLandTileAt
+
+[Українська](UO-Topic-world-geometry#uo-getlandtileat) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtileat) · [English](EN-UO-Topic-world-geometry#uo-getlandtileat) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtileat) · [Français](FR-UO-Topic-world-geometry#uo-getlandtileat) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtileat) · [Español](ES-UO-Topic-world-geometry#uo-getlandtileat) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtileat) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtileat) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtileat)
+
+<a name="uo-getlandtileat-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetLandTileAt(object? arg0, object? arg1);
+dynamic UO.GetLandTileAt(object? arg0, object? arg1, object? arg2);
+```
+
+選択したセルの拡張土地レコードを返します。
+
+<a name="uo-getlandtileat-引数"></a>
+### 引数
+
+- `x` — 現在ロードされているマップの X セル。ガンプ内の位置ではなく、世界座標。
+- `y` — 現在ロードされているマップの Y セル。ガンプ内の位置ではなく、世界座標。
+- `map` — カード番号。この引数が選択したフォームに存在しない場合は、現在のマップが使用されます。実際のクライアントは、現在ロードされているマップからタイルを読み取るだけです。
+
+<a name="uo-getlandtileat-戻り値"></a>
+### 戻り値
+
+1 つのレコードの 11 フィールドの配列。インデックスは 0 で始まります:
+
+- `[0] kind` — string: 「ランド」、「静的」、または「object」。
+- `[1] serial` - int: serial 動的アイテム。陸上/静的の場合は 0 です。
+- `[2] graphic` - int: type グラフィックス。
+- `[3] x`、`[4] y` - int: セルの世界座標。
+- `[5] z` - int: ワールドのベースの高さ。
+- `[6] hue` - int: 地面 0 に近い色。
+- `[7] flags` - int: タイルデータ フラグの下位 32 ビット。
+- `[8] name` - string: タイルデータからの名前。
+- `[9] layer` - int: タイルデータからの機器のレイヤー、地面 0 の近く。静的インデックスではありません。
+- `[10] height` - int: タイルデータからの高さ graphic、地面 0 付近。座標Zではありません。
+
+空の配列 `[]` は、エントリがない、またはアクセスできないカード/セルを意味します。 GetStaticTileAt の場合、負のインデックスまたは大きすぎるインデックスは `[]` も生成します。インデックス オーバーフローでは、他の人のエントリは選択されません。
+
+<a name="uo-getlandtileat-動作"></a>
+### 動作
+
+- データは現在ロードされているマップを参照します。別のカードまたは到達不能なセルがあると、空の配列になります。直接タイル クエリでは、さらにマップの不一致が報告される場合があります。 GetWorldCell と GetWorldTilesArray は、そのようなメッセージを表示せずに、すぐに空の配列を返します。
+- 配列インデックスは 0 で始まります。フィールドを読み取る前に、ArrayLength を確認してください。 Z は世界高度を表します。 Layer はタイルデータからの機器プロパティ、index はセル エントリのシリアル番号です。
+
+<a name="uo-getlandtileat-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtileat-1-typez-とレイヤーを個別に読み取る---直接スクリプト"></a>
+#### 1。 type、Z とレイヤーを個別に読み取る - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y — 文字の位置。カードが下げられ、自動的に選択されます。 GetStaticTileAtの場合、index=0は最初のエントリを意味します。
+- フィールド [2]、[5]、[9] は異なる意味を持っています。 11 の長さを確認した後、すべて読み取り専用になります。
+
+```csharp
+var tile = UO.GetLandTileAt(UO.GetX(), UO.GetY());
+if (Truth(ArrayLength(tile) == 11))
+{
+    UO.Print("Type: " + Convert.ToString(tile[2]));
+    UO.Print("World Z: " + Convert.ToString(tile[5]));
+    UO.Print("Equipment layer: " + Convert.ToString(tile[9]));
+}
+else
+{
+    UO.Print("Tile is unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandtileat-2名前と身長を取得-graphic---スクリプト関数"></a>
+#### 2。名前と身長を取得 graphic - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 同じ座標が使用されます。 GetStaticTileAt はインデックス=0 を読み取ります。
+- tile[8] は名前文字列、tile[10] は Z ベースではなく、タイルデータからの高さの寸法です。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var tile = UO.GetLandTileAt(UO.GetX(), UO.GetY());
+    if (Truth(ArrayLength(tile) == 11))
+    {
+        UO.Print(tile[8]);
+        UO.Print("Graphic height: " + Convert.ToString(tile[10]));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandtileat-3-typeと座標によるターゲットの準備---シナリオクラス"></a>
+#### 3。 typeと座標によるターゲットの準備 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- WaitTargetTile は、2…5 フィールドから graphic、x、y、z を受け取ります。
+- これは次のターゲットへの準備にすぎません。この例では、ツールや呪文はトリガーされません。静的な値の serial=0 をアイテムの ID として渡すことはできません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tile = UO.GetLandTileAt(UO.GetX(), UO.GetY());
+        if (Truth(ArrayLength(tile) == 11))
+        {
+            UO.WaitTargetTile(tile[2], tile[3], tile[4], tile[5]);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlandtiledata"></a>
+## UO.GetLandTileData
+
+[Українська](UO-Topic-world-geometry#uo-getlandtiledata) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtiledata) · [English](EN-UO-Topic-world-geometry#uo-getlandtiledata) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtiledata) · [Français](FR-UO-Topic-world-geometry#uo-getlandtiledata) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtiledata) · [Español](ES-UO-Topic-world-geometry#uo-getlandtiledata) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtiledata) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtiledata) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtiledata)
+
+<a name="uo-getlandtiledata-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetLandTileData(object? arg0);
+```
+
+タイルデータから拡張土地参照​​レコードを読み取ります。
+
+<a name="uo-getlandtiledata-引数"></a>
+### 引数
+
+- `Tile` はグラフィック/type エントリであり、serial ではなく、セル内のインデックスでもありません。ランドテーブルはチーム名そのものによって選択されます。
+
+<a name="uo-getlandtiledata-戻り値"></a>
+### 戻り値
+
+有効な graphic の 7 フィールドの配列。名前 (string) を除くすべてのフィールド int:
+
+- `[0] graphic` — graphic/type レコード。
+- `[1] flags` — 下位の32 フラグビット。
+- `[2] name` - タイルデータからの名前 (string)。
+- `[3] texId` - ID 地面テクスチャ。
+- `[4] wet` — ウェットが取り付けられている場合は 1、それ以外の場合は 0。
+- `[5] impassable` — 通行できない場合は 1、通行できない場合は 0。
+- `[6] noDiagonal` — noDiagonal の場合は 1、そうでない場合は 0。
+
+無効な graphic の場合、参照プロパティはありません。短い配列 `[переданный graphic, 0, ""]` が返されます。プロパティを読む前に全長を確認してください。これは Pascal レコードやオブジェクトのリストではありません。
+
+<a name="uo-getlandtiledata-動作"></a>
+### 動作
+
+- このコマンドはタイルデータを読み取り、ワールド内にその graphic を持つアイテムを必要としません。フラグはリソースを説明します。この結果は、完全なルート チェックに代わるものではありません。
+
+<a name="uo-getlandtiledata-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtiledata-1エントリ名の読み取り---直接スクリプト"></a>
+#### 1。エントリ名の読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- タイルは、選択したテーブルの数値 graphic です。
+- data[2]には名前が含まれます。長さチェックにより、完全なエントリと無効な graphic の短いエントリが分離されます。
+
+```csharp
+var data = UO.GetLandTileData(0x0003);
+if (Truth(ArrayLength(data) == 7))
+{
+    UO.Print(data[2]);
+}
+else
+{
+    UO.Print("Tiledata entry is unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandtiledata-2個々のブールフラグのチェック---スクリプト関数"></a>
+#### 2。個々のブールフラグのチェック - スクリプト関数
+
+**引数と実行の流れ：**
+
+- data[5] は別の通過不可能なフィールドです: 1 (条件が満たされた)、0 (条件が満たされていない)。
+- このチェックでは、セル内の他のオブジェクトやキャラクターの能力は考慮されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var data = UO.GetLandTileData(0x0003);
+    if (Truth(ArrayLength(data) == 7))
+    {
+        if (Truth(data[5]))
+        {
+            UO.Print("Impassable flag is set");
+        }
+        else
+        {
+            UO.Print("Impassable flag is not set");
+        }
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandtiledata-3-graphic-と一般フラグマスクを出力します---スクリプトクラス"></a>
+#### 3。 graphic と一般フラグマスクを出力します - スクリプトクラス
+
+**引数と実行の流れ：**
+
+- data[0]は送信されたgraphicを繰り返し、data[1]は一般的なフラグマスクです。
+- マスクには同時に複数のビットを含めることができます。その数値はserialではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var data = UO.GetLandTileData(0x0003);
+        if (Truth(ArrayLength(data) == 7))
+        {
+            UO.Print("Graphic: " + Convert.ToString(data[0]));
+            UO.Print("Flags: " + Convert.ToString(data[1]));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlandtilesarray"></a>
+## UO.GetLandTilesArray
+
+[Українська](UO-Topic-world-geometry#uo-getlandtilesarray) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtilesarray) · [English](EN-UO-Topic-world-geometry#uo-getlandtilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtilesarray) · [Français](FR-UO-Topic-world-geometry#uo-getlandtilesarray) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtilesarray) · [Español](ES-UO-Topic-world-geometry#uo-getlandtilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtilesarray) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtilesarray) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtilesarray)
+
+<a name="uo-getlandtilesarray-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetLandTilesArray(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+長方形内のgraphic/typeにある土地タイルを検索します。
+
+<a name="uo-getlandtilesarray-引数"></a>
+### 引数
+
+- `Xmin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Xmax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `WorldNum` — マップ/ファセット 0..255; UO.WorldNum() を使用してください。別のマップでは空の配列が得られます。マップがチャンク間で変更される場合、部分的な結果は破棄されます。
+- `TileType` - 1 つの graphic/type タイル、通常は 0..65535;これはserialではありません。 0 は正確な graphic 0 であり、-1 は type を意味しません。 type が一致しない場合、結果は空白になります。
+
+<a name="uo-getlandtilesarray-戻り値"></a>
+### 戻り値
+
+Array of entries [graphic, X, Y, Z];すべてのフィールドは int です。 graphic — type of earth, Z — its base.一致するものはありません: 空の配列。数量は ArrayLength(結果) であり、結果そのものではありません。 The indices start with 0. This is not a bool, serial or Pascal record; there is no seventh output parameter.
+
+<a name="uo-getlandtilesarray-動作"></a>
+### 動作
+
+- ローカルデータが読み取られます。検索では FindItem/FindCount は変更されず、移動、ターゲット、またはネットワーク コマンドは実行されません。
+- 順序: X の昇順、X - Y 以内の昇順。 1 つのセルの記録にはブリッジの順序が保存されます。距離や高さによって並べ替えられることはありません。
+- 検索は、約 1 ミリ秒のソフト バジェットで、最大 32 セルのチャンクで処理されます。キャンセルはサービングの間にチェックされます。複雑なセルまたはコールドリードは予算を超える可能性があります。広い領域を分割することをお勧めします。読んでいる間に世界が変わるかもしれません。
+
+<a name="uo-getlandtilesarray-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtilesarray-1文字の近くを検索---直接スクリプト"></a>
+#### 1。文字の近くを検索 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y — 位置 self、地図 — 現在の地図。領域3×3には境界が含まれます。 Ex では 2 つの type が送信され、通常の形式では 1 つになります。リソースに合わせてサンプルを変更します。これは ID オブジェクトではなく、graphic です。
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var map = UO.WorldNum();
+var rows = UO.GetLandTilesArray(x, y, x + 2, y + 2, map, 0x0003);
+UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getlandtilesarray-2再配置された角度とすべてのフィールドの出力---スクリプト関数"></a>
+#### 2。再配置された角度とすべてのフィールドの出力 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 領域2×2は、大きい角度から小さい角度に移動されます。アルゴリズム自体が境界を正規化します。行 - 1 つのレコード。 PrintTile は全体が宣言されており、数値のみをフォーマットし、何も移動しません。 graphic - type、x/y - 座標、z - 高さ、hue - 色。土地の場合、条件付き hue=0 が渡されます。土地レコードにはカラー フィールドがありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var map = UO.WorldNum();
+    var rows = UO.GetLandTilesArray(x + 1, y + 1, x, y, map, 0x0003);
+    var i = 0;
+    while (Truth(i < ArrayLength(rows)))
+    {
+        var row = rows[i];
+        PrintTile(row[0], row[1], row[2], row[3], 0);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+void PrintTile(dynamic graphic, dynamic x, dynamic y, dynamic z, dynamic hue)
+{
+    UO.Print("Type=" + Convert.ToString(graphic) + " X=" + Convert.ToString(x) + " Y=" + Convert.ToString(y));
+    UO.Print("Z=" + Convert.ToString(z) + " hue=" + Convert.ToString(hue));
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandtilesarray-3再試行制限付きの再ポーリング---スクリプト-クラス"></a>
+#### 3。再試行制限付きの再ポーリング - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 1 つのセルに対する検索は 3 回までです。試行間 WaitAsync(250)。呼び出しごとに新しい結果が作成されます。長さがゼロであることは、オブジェクトがサーバーから永久に欠落しているのではなく、一致するものが存在しないことを意味します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var map = UO.WorldNum();
+        var attempt = 0;
+        while (Truth(attempt < 3))
+        {
+            var rows = UO.GetLandTilesArray(x, y, x, y, map, 0x0003);
+            UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+            attempt = attempt + 1;
+            await Delay(250);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlandtilesarrayex"></a>
+## UO.GetLandTilesArrayEx
+
+[Українська](UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [English](EN-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Français](FR-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Español](ES-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtilesarrayex)
+
+<a name="uo-getlandtilesarrayex-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetLandTilesArrayEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+長方形内のgraphic/typeにある土地タイルを検索します。
+
+<a name="uo-getlandtilesarrayex-引数"></a>
+### 引数
+
+- `Xmin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Xmax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `WorldNum` — マップ/ファセット 0..255; UO.WorldNum() を使用してください。別のマップでは空の配列が得られます。マップがチャンク間で変更される場合、部分的な結果は破棄されます。
+- `TileTypes` — 数値 graphic/type の配列;一致するそれぞれの type がオンになります。 type を繰り返してもエントリは重複しません。スカラーも 1 つの type として扱われます。空の配列はすべてを意味します type; 1 つの 0 の配列は 0 のみを検索します。
+
+<a name="uo-getlandtilesarrayex-戻り値"></a>
+### 戻り値
+
+Array of entries [graphic, X, Y, Z];すべてのフィールドは int です。 graphic — type of earth, Z — its base.一致するものはありません: 空の配列。数量は ArrayLength(結果) であり、結果そのものではありません。 The indices start with 0. This is not a bool, serial or Pascal record; there is no seventh output parameter.
+
+<a name="uo-getlandtilesarrayex-動作"></a>
+### 動作
+
+- ローカルデータが読み取られます。検索では FindItem/FindCount は変更されず、移動、ターゲット、またはネットワーク コマンドは実行されません。
+- 順序: X の昇順、X - Y 以内の昇順。 1 つのセルの記録にはブリッジの順序が保存されます。距離や高さによって並べ替えられることはありません。
+- 検索は、約 1 ミリ秒のソフト バジェットで、最大 32 セルのチャンクで処理されます。キャンセルはサービングの間にチェックされます。複雑なセルまたはコールドリードは予算を超える可能性があります。広い領域を分割することをお勧めします。読んでいる間に世界が変わるかもしれません。
+
+<a name="uo-getlandtilesarrayex-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandtilesarrayex-1文字の近くを検索---直接スクリプト"></a>
+#### 1。文字の近くを検索 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y — 位置 self、地図 — 現在の地図。領域3×3には境界が含まれます。 Ex では 2 つの type が送信され、通常の形式では 1 つになります。リソースに合わせてサンプルを変更します。これは ID オブジェクトではなく、graphic です。
+
+```csharp
+dynamic[] types = new dynamic[checked((int)(1) + 1)];
+types[0] = 0x0003;
+types[1] = 0x0004;
+var x = UO.GetX();
+var y = UO.GetY();
+var map = UO.WorldNum();
+var rows = UO.GetLandTilesArrayEx(x, y, x + 2, y + 2, map, types);
+UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getlandtilesarrayex-2再配置された角度とすべてのフィールドの出力---スクリプト関数"></a>
+#### 2。再配置された角度とすべてのフィールドの出力 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 領域2×2は、大きい角度から小さい角度に移動されます。アルゴリズム自体が境界を正規化します。行 - 1 つのレコード。 PrintTile は全体が宣言されており、数値のみをフォーマットし、何も移動しません。 graphic - type、x/y - 座標、z - 高さ、hue - 色。土地の場合、条件付き hue=0 が渡されます。土地レコードにはカラー フィールドがありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    dynamic[] types = new dynamic[checked((int)(1) + 1)];
+    types[0] = 0x0003;
+    types[1] = 0x0004;
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var map = UO.WorldNum();
+    var rows = UO.GetLandTilesArrayEx(x + 1, y + 1, x, y, map, types);
+    var i = 0;
+    while (Truth(i < ArrayLength(rows)))
+    {
+        var row = rows[i];
+        PrintTile(row[0], row[1], row[2], row[3], 0);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+void PrintTile(dynamic graphic, dynamic x, dynamic y, dynamic z, dynamic hue)
+{
+    UO.Print("Type=" + Convert.ToString(graphic) + " X=" + Convert.ToString(x) + " Y=" + Convert.ToString(y));
+    UO.Print("Z=" + Convert.ToString(z) + " hue=" + Convert.ToString(hue));
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandtilesarrayex-3再試行制限付きの再ポーリング---スクリプト-クラス"></a>
+#### 3。再試行制限付きの再ポーリング - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 1 つのセルに対する検索は 3 回までです。試行間 WaitAsync(250)。呼び出しごとに新しい結果が作成されます。長さがゼロであることは、オブジェクトがサーバーから永久に欠落しているのではなく、一致するものが存在しないことを意味します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        dynamic[] types = new dynamic[checked((int)(1) + 1)];
+        types[0] = 0x0003;
+        types[1] = 0x0004;
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var map = UO.WorldNum();
+        var attempt = 0;
+        while (Truth(attempt < 3))
+        {
+            var rows = UO.GetLandTilesArrayEx(x, y, x, y, map, types);
+            UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+            attempt = attempt + 1;
+            await Delay(250);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlandscapetile"></a>
+## UO.GetLandscapeTile
+
+[Українська](UO-Topic-world-geometry#uo-getlandscapetile) · [Русский](RU-UO-Topic-world-geometry#uo-getlandscapetile) · [English](EN-UO-Topic-world-geometry#uo-getlandscapetile) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandscapetile) · [Français](FR-UO-Topic-world-geometry#uo-getlandscapetile) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandscapetile) · [Español](ES-UO-Topic-world-geometry#uo-getlandscapetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandscapetile) · [日本語](JA-UO-Topic-world-geometry#uo-getlandscapetile) · [한국어](KO-UO-Topic-world-geometry#uo-getlandscapetile)
+
+<a name="uo-getlandscapetile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetLandscapeTile(object? arg0, object? arg1, object? arg2);
+```
+
+現在のカードの 1 つのセルのランドを読み取ります。
+
+<a name="uo-getlandscapetile-引数"></a>
+### 引数
+
+- `x` — 現在ロードされているマップの X セル。ガンプ内の位置ではなく、世界座標。
+- `y` — 現在ロードされているマップの Y セル。ガンプ内の位置ではなく、世界座標。
+- `map` — カード番号。この引数が選択したフォームに存在しない場合は、現在のマップが使用されます。実際のクライアントは、現在ロードされているマップからタイルを読み取るだけです。
+
+<a name="uo-getlandscapetile-戻り値"></a>
+### 戻り値
+
+3 つの int の配列: `[0] graphic` - type ランド。 `[1] z` — 地球の世界高度。 `[2] flags` — タイルデータ フラグの下位 32 ビット。カード/タイルが利用できない場合、または土地がない場合は、空の配列 `[]` が返されます。これはフラットなレコードであり、3 つのタイルのリストではありません。
+
+<a name="uo-getlandscapetile-動作"></a>
+### 動作
+
+- データは現在ロードされているマップを参照します。別のカードまたは到達不能なセルがあると、空の配列になります。直接タイル クエリでは、さらにマップの不一致が報告される場合があります。 GetWorldCell と GetWorldTilesArray は、そのようなメッセージを表示せずに、すぐに空の配列を返します。
+- 配列インデックスは 0 で始まります。フィールドを読み取る前に、ArrayLength を確認してください。 Z は世界高度を表します。 Layer はタイルデータからの機器プロパティ、index はセル エントリのシリアル番号です。
+
+<a name="uo-getlandscapetile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlandscapetile-1キャラクターの下の地面を表示---直接スクリプト"></a>
+#### 1。キャラクターの下の地面を表示 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y はキャラクターの位置から取得されます。 map=WorldNum() は現在のマップを選択します。
+- インデックス付けの前に、3 つのフィールドの存在がチェックされます。土地[0] - graphic、土地[1] - Z。
+
+```csharp
+var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+if (Truth(ArrayLength(land) >= 3))
+{
+    UO.Print("Graphic: " + Convert.ToString(land[0]));
+    UO.Print("Ground Z: " + Convert.ToString(land[1]));
+}
+else
+{
+    UO.Print("Land is unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandscapetile-2隣接するセルの高さを比較する---スクリプト関数"></a>
+#### 2。隣接するセルの高さを比較する - スクリプト関数
+
+**引数と実行の流れ：**
+
+- x+1 は隣接するセルで、y とマップは保存されます。
+- deltaZは土地と性格を比較します。これは合格可能性テストではありません。ブリッジと静電気は別々にカウントされます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var land = UO.GetLandscapeTile(UO.GetX() + 1, UO.GetY(), UO.WorldNum());
+    if (Truth(ArrayLength(land) >= 3))
+    {
+        var deltaZ = land[1] - UO.GetZ();
+        UO.Print("Ground height difference: " + Convert.ToString(deltaZ));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlandscapetile-3見つけた土地の名前を読む---シナリオクラス"></a>
+#### 3。見つけた土地の名前を読む - シナリオクラス
+
+**引数と実行の流れ：**
+
+- group=0 は土地を選択します。土地[0] — graphic。
+- GetTileName はテキストを返しますが、GetLandscapeTile は配列を返します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+        if (Truth(ArrayLength(land) >= 3))
+        {
+            var name = UO.GetTileName(0, land[0]);
+            UO.Print(name);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlayercount"></a>
+## UO.GetLayerCount
+
+[Українська](UO-Topic-world-geometry#uo-getlayercount) · [Русский](RU-UO-Topic-world-geometry#uo-getlayercount) · [English](EN-UO-Topic-world-geometry#uo-getlayercount) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlayercount) · [Français](FR-UO-Topic-world-geometry#uo-getlayercount) · [Italiano](IT-UO-Topic-world-geometry#uo-getlayercount) · [Español](ES-UO-Topic-world-geometry#uo-getlayercount) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlayercount) · [日本語](JA-UO-Topic-world-geometry#uo-getlayercount) · [한국어](KO-UO-Topic-world-geometry#uo-getlayercount)
+
+<a name="uo-getlayercount-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetLayerCount(object? arg0, object? arg1, object? arg2);
+```
+
+1 つのセル内の地球以外のジオメトリ レコードをカウントします。
+
+<a name="uo-getlayercount-引数"></a>
+### 引数
+
+- `X` — ガンプ内の位置ではなく、現在のマップのセルの世界座標 X。
+- `Y` — 現在のマップ セルのワールド Y 座標。
+- `WorldNum` — カード/ファセット番号。 UO.WorldNum() を使用してください。現在ロードされているカードのみが読み取られます。
+
+<a name="uo-getlayercount-戻り値"></a>
+### 戻り値
+
+int — GetStaticTiles が受信したトリプル graphic/Z/hue の数。現在のクライアントでは、Static、Multi、Item が考慮されます。同じ高さの複数のレコードは個別にカウントされます。空のマス/別のカードは 0 を与えます。これは、機器の階層数、フロア数、固有の高さの数、または bool ではありません。
+
+<a name="uo-getlayercount-動作"></a>
+### 動作
+
+- このコマンドはローカル マップを読み取りますが、移動やターゲットをトリガーしません。マップのサイズ外のセルは、隣接する列のセルに置き換えられません。
+- Z、graphic/typeの高さ、hueの色、旗、装備レイヤーはそれぞれ意味が異なります。 Null graphic または Z=0 は有効なデータである可能性があります。結果フォームを確認してください。
+- この組成は、GetLayer や ObjAtLayer ではなく、ReadStaticsXY に対応します。このクライアントには、動的アイテムとマルチパーツが含まれています。
+
+<a name="uo-getlayercount-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getlayercount-1文字の下のレコードを数える---直接スクリプト"></a>
+#### 1。文字の下のレコードを数える - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- count — セルレコードの数。 1 は 1 つのエントリを意味し、論理的な成功ではありません。
+
+```csharp
+var count = UO.GetLayerCount(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print("Tile records: " + Convert.ToString(count));
+```
+
+<a name="uo-getlayercount-2隣接セルのチェック---スクリプト関数"></a>
+#### 2。隣接セルのチェック - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 記録がないからといって土地の通行を証明することはできません。録音の存在も、それが壁であることを証明するものではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX() + 1;
+    var y = UO.GetY();
+    var count = UO.GetLayerCount(x, y, UO.WorldNum());
+    if (Truth(count > 0))
+    {
+        UO.Print("Non-land geometry exists: " + Convert.ToString(count));
+    }
+    else
+    {
+        UO.Print("No loaded non-land records");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlayercount-3-2-つのマップ-レイヤーの内容を比較する---スクリプト-クラス"></a>
+#### 3。 2 つのマップ レイヤーの内容を比較する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 同じワールド内の現在のセルと隣接するセルがチェックされます。レイヤーの数は、その高さやgraphicではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        int x = UO.GetX();
+        int y = UO.GetY();
+        int world = UO.WorldNum();
+        int land = UO.GetLayerCount(x, y, world);
+        int nearby = UO.GetLayerCount(x + 1, y, world);
+        UO.Print($"Layers here: {land}; adjacent tile: {nearby}");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getmapcell"></a>
+## UO.GetMapCell
+
+[Українська](UO-Topic-world-geometry#uo-getmapcell) · [Русский](RU-UO-Topic-world-geometry#uo-getmapcell) · [English](EN-UO-Topic-world-geometry#uo-getmapcell) · [Deutsch](DE-UO-Topic-world-geometry#uo-getmapcell) · [Français](FR-UO-Topic-world-geometry#uo-getmapcell) · [Italiano](IT-UO-Topic-world-geometry#uo-getmapcell) · [Español](ES-UO-Topic-world-geometry#uo-getmapcell) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getmapcell) · [日本語](JA-UO-Topic-world-geometry#uo-getmapcell) · [한국어](KO-UO-Topic-world-geometry#uo-getmapcell)
+
+<a name="uo-getmapcell-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetMapCell(object? arg0, object? arg1, object? arg2);
+```
+
+1 つのマップ スクエア内のgraphic、高さ、および土地フラグを読み取ります。
+
+<a name="uo-getmapcell-引数"></a>
+### 引数
+
+- `X` — ガンプ内の位置ではなく、現在のマップのセルの世界座標 X。
+- `Y` — 現在のマップ セルのワールド Y 座標。
+- `WorldNum` — カード/ファセット番号。 UO.WorldNum() を使用してください。現在ロードされているカードのみが読み取られます。
+
+<a name="uo-getmapcell-戻り値"></a>
+### 戻り値
+
+3 つの int の配列: [0] graphic/type ランド、[1] ワールド Z ベース ランド、タイルデータ フラグの [2] マイナー 32 ビット。アクセスできないセルまたは他のカードがあると、空の配列になります。これは、serial、bool、または Pascal のレコードではありません。 .Tile/.Z フィールドは使用しないでください。フィールドの数については、ArrayLength(セル)を呼び出します。
+
+<a name="uo-getmapcell-動作"></a>
+### 動作
+
+- このコマンドはローカル マップを読み取りますが、移動やターゲットをトリガーしません。マップのサイズ外のセルは、隣接する列のセルに置き換えられません。
+- Z、graphic/typeの高さ、hueの色、旗、装備レイヤーはそれぞれ意味が異なります。 Null graphic または Z=0 は有効なデータである可能性があります。結果フォームを確認してください。
+
+<a name="uo-getmapcell-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getmapcell-1キャラクターの下の地面を読む---直接スクリプト"></a>
+#### 1。キャラクターの下の地面を読む - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- X/Y は self から取得され、WorldNum が現在のカードです。 cell には 1 回の呼び出しのすべてのフィールドが格納されます。
+- インデックスは 0 で始まります。 cell[1] は高さであり、検索が成功したことを示すものではありません。空の配列はインデックス付けの前にチェックされます。
+
+```csharp
+var cell = UO.GetMapCell(UO.GetX(), UO.GetY(), UO.WorldNum());
+if (Truth(ArrayLength(cell) == 3))
+{
+    UO.Print("Type: " + Convert.ToString(cell[0]));
+    UO.Print("Land Z: " + Convert.ToString(cell[1]));
+    UO.Print("Flags: " + Convert.ToString(cell[2]));
+}
+else
+{
+    UO.Print("Map cell unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmapcell-2-2-つの隣接するセルを比較---スクリプト関数"></a>
+#### 2。 2 つの隣接するセルを比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 2 回目のコールでは、どちらも同じカードを使用して東の広場を読み取ります。
+- 地面の高さの違いは通行可能であることを証明するものではありません。壁、静電気、その他の物体は個別にチェックされます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var map = UO.WorldNum();
+    var here = UO.GetMapCell(x, y, map);
+    var east = UO.GetMapCell(x + 1, y, map);
+    if (Truth(ArrayLength(here) == 3) && Truth(ArrayLength(east) == 3))
+    {
+        UO.Print("Land difference: " + Convert.ToString(east[1] - here[1]));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmapcell-3地球の底面と平均的な表面を比較する---スクリプト-クラス"></a>
+#### 3。地球の底面と平均的な表面を比較する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- GetMapCell は Land.Z を読み取ります。 GetSurfaceZ は Land.AverageZ を読み取ります。
+- どちらの値も高さです。傾斜地では異なる場合があります。これは家の床の高さではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var map = UO.WorldNum();
+        var cell = UO.GetMapCell(x, y, map);
+        if (Truth(ArrayLength(cell) == 3))
+        {
+            var average = UO.GetSurfaceZ(x, y, map);
+            UO.Print("Base: " + Convert.ToString(cell[1]) + ", average: " + Convert.ToString(average));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getnextstepz"></a>
+## UO.GetNextStepZ
+
+[Українська](UO-Topic-world-geometry#uo-getnextstepz) · [Русский](RU-UO-Topic-world-geometry#uo-getnextstepz) · [English](EN-UO-Topic-world-geometry#uo-getnextstepz) · [Deutsch](DE-UO-Topic-world-geometry#uo-getnextstepz) · [Français](FR-UO-Topic-world-geometry#uo-getnextstepz) · [Italiano](IT-UO-Topic-world-geometry#uo-getnextstepz) · [Español](ES-UO-Topic-world-geometry#uo-getnextstepz) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getnextstepz) · [日本語](JA-UO-Topic-world-geometry#uo-getnextstepz) · [한국어](KO-UO-Topic-world-geometry#uo-getnextstepz)
+
+<a name="uo-getnextstepz-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetNextStepZ(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+指定された方向の次のステップの推定高さを計算します。
+
+<a name="uo-getnextstepz-引数"></a>
+### 引数
+
+- `CurrX` — 初期ワールド X、通常は UO.GetX()。
+- `CurrY` — 初期ワールド Y、通常は UO.GetY()。
+- `DestX` — X の目的地。特定のステップを確認するには、隣接するセルを通過します。
+- `DestY` — Y の宛先。 DestX と組み合わせて、完全なルートではなく 1 つのステップの方向を設定します。
+- `WorldNum` — カード/ファセット番号。 UO.WorldNum() を使用してください。現在ロードされているカードのみが読み取られます。
+- `CurrZ` — 初期の高さ Z、通常は UO.GetZ();幾何学的計算では、範囲 -128..127 が使用されます。
+
+<a name="uo-getnextstepz-戻り値"></a>
+### 戻り値
+
+int — 次のステップの計算された Z。 0 と負の数値は有効な高さです。キャラクターまたは他のカード0が無効化された場合。このメソッドは、チェックが失敗した場合でも、チェックの Z コンポーネントを返します。番号自体は通過を確認するものではありません。フラグと高さを合わせて指定するには、IsWorldCellPassable を使用し、[0]/[1] を読み取ります。
+
+<a name="uo-getnextstepz-動作"></a>
+### 動作
+
+- このコマンドはローカル マップを読み取りますが、移動やターゲットをトリガーしません。マップのサイズ外のセルは、隣接する列のセルに置き換えられません。
+- Z、graphic/typeの高さ、hueの色、旗、装備レイヤーはそれぞれ意味が異なります。 Null graphic または Z=0 は有効なデータである可能性があります。結果フォームを確認してください。
+- 計算は一歩も進まず、ドアも開きません。ローカルのジオメトリをチェックします。サーバーが実際の動きを拒否する可能性があります。ブリッジが Z を返さない場合は、CurrZ が使用されます。
+
+<a name="uo-getnextstepz-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getnextstepz-1東側の階段の推定高さを調べる---直接スクリプト"></a>
+#### 1。東側の階段の推定高さを調べる - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 6 つのパラメータ: 元の X/Y、隣接する X/Y、マップおよび元の Z。 nextZ - 高さ、true/false ではありません。
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var z = UO.GetZ();
+var nextZ = UO.GetNextStepZ(x, y, x + 1, y, UO.WorldNum(), z);
+UO.Print("Candidate Z: " + Convert.ToString(nextZ));
+```
+
+<a name="uo-getnextstepz-2真の高度からの分離旅行-0---スクリプト関数"></a>
+#### 2。真の高度からの分離旅行 0 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 通話は、既知の接続がある場合にのみ行われます。チェックと読み取りの間に接続が失われる可能性があります。 Z=0 はまだ成功コードではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(Truth(UO.Connected()) == true))
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var z = UO.GetNextStepZ(x, y, x, y + 1, UO.WorldNum(), UO.GetZ());
+        UO.Print("South candidate Z: " + Convert.ToString(z));
+    }
+    else
+    {
+        UO.Print("Character disconnected");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getnextstepz-3現在の高さから次のステップを確認する---スクリプトクラス"></a>
+#### 3。現在の高さから次のステップを確認する - スクリプトクラス
+
+**引数と実行の流れ：**
+
+- ソースセルとターゲットセルの座標は別々に送信されます。結果は、障害物があっても期待どおりの高さになります。パスフラグは別途IsWorldCellPassableを与えます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        int x = UO.GetX();
+        int y = UO.GetY();
+        int z = UO.GetZ();
+        int nextZ = UO.GetNextStepZ(x, y, x + 1, y, UO.WorldNum(), z);
+        UO.Print($"Current height: {z}; next-step result: {nextZ}");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getstaticart"></a>
+## UO.GetStaticArt
+
+[Українська](UO-Topic-world-geometry#uo-getstaticart) · [Русский](RU-UO-Topic-world-geometry#uo-getstaticart) · [English](EN-UO-Topic-world-geometry#uo-getstaticart) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstaticart) · [Français](FR-UO-Topic-world-geometry#uo-getstaticart) · [Italiano](IT-UO-Topic-world-geometry#uo-getstaticart) · [Español](ES-UO-Topic-world-geometry#uo-getstaticart) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstaticart) · [日本語](JA-UO-Topic-world-geometry#uo-getstaticart) · [한국어](KO-UO-Topic-world-geometry#uo-getstaticart)
+
+<a name="uo-getstaticart-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetStaticArt(object? arg0, object? arg1);
+```
+
+インストールされている Ultima Online グラフィック ファイルから 1 つのグラフィック イメージを取得し、それを BMP 形式でメモリに返します。ゲーム リソース、アイコン サイズの確認、ピクセル カラーの読み取り、アイテムのカラー バージョンの比較に役立ちます。コマンド自体は、ウィンドウを開いたり、ファイルを保存したり、ワールド内のアイテムを検索したりしません。
+
+<a name="uo-getstaticart-引数"></a>
+### 引数
+
+- `ObjType` — 静的アートセクションの必須グラフィック/type: 整数 0..65535、その番号を含む文字列、または保存された名前 AddType。たとえば、0x0EED は金の山のアートです。これはアイテムのserial、マップ/タイル座標、またはボディアニメーション番号ではありません。ロードされたアイテムのアートを取得するには、UO.GetType(item) を渡します。ここで、アイテムはその serial です。数値 type が範囲外の場合、結果は空の配列になります。不明な文字列名は変換エラーを引き起こします。
+- `Hue` — 必須の整数カラー値: 0 — アートの元の色。正の値はクライアント ファイルからの hue です。結果 UO.GetColor(item) を含む数値文字列を使用できます。値は 0..65535 の範囲に制限されます。負の場合は 0 になり、大きすぎる場合は 65535 になります。ここで、-1 は色を意味するものではありません。 PartialHueのフラッグアートは部分的にカラーリングを使用しています。他の人にとっては - 完了です。特定の hue の結果は、ロードされたカラー テーブルによって異なります。
+
+<a name="uo-getstaticart-戻り値"></a>
+### 戻り値
+
+配列は 1 次元配列 int で、各要素 0..255 は、ヘッダーから始まる完全な BMP ファイルの 1 バイトを表します。 0 によるインデックス作成。これは、bool、ID、パス、ビットマップ オブジェクト、およびカラー配列 RGB ではありません。空の配列は、数値 type が無効であるか、アートが欠落しているか、必要なゲーム ファイルがロードされていないことを意味します。タイトルを読む前にArrayLengthをご確認ください。空の配列は数値 0 と等しくありません。
+
+<a name="uo-getstaticart-動作"></a>
+### 動作
+
+- 引数は 2 つだけ必要です。読み取りは、サーバーへのリクエストを行わずに、クライアントのローカル リソースから実行されます。世界にオブジェクトが存在する必要はありません。 mobile の場合、GetType の番号は body を意味します。ここでは、同じ番号が別のリソース セクションを指しており、キャラクター アニメーションのイメージは提供されていません。
+- 結果の形式: 非圧縮 24 ビット BMP。バイト [0]=66 および [1]=77 - BM; [2..5] - ファイル全体のサイズ。 [10..13] - ピクセルの始まり、今は54; [14..17] - DIB ヘッダーのサイズ、現在は 40; [18..21] - 幅; [22..25] - 正の高さ。 [26..27] - 1 飛行機; [28..29] - 24 ビット。マルチバイト数値はリトルエンディアンで書き込まれます。
+- 各ピクセルは B、G、R の順で 3 バイトを占めます。ラインは下から上に進み、4 の倍数までゼロ バイトが埋め込まれます。文字列の長さ = Int((幅 * 3 + 3) / 4) * 4。左上隅からの X、Y 座標の場合、オフセット = 54 + (高さ - 1 - y) * ストライド + x * 3。アクセスする前に配列の境界とサイズを確認してください。
+- 元のアートの透明度は保持されません。ここでは、BMP にはアルファが含まれません。透明な背景が黒くなり、元の黒ピクセルと区別できなくなります。スクリーンショット、ゲーム ウィンドウのスケーリング、ライト、可視範囲、オブジェクトの座標は関係ありません。
+- 呼び出しごとに、画像配列が生成されます。アートが何度も必要な場合は、結果を変数に保存し、再度処理します。ループ内のすべてのピクセルに対して読み込み/色付けを呼び出さないでください。同じパラメータと変更されていないファイルでは、同じ結果が得られます。異なる hue は、特に PartialHue の場合、すべてのピクセルを変更する必要はありません。
+- 実際の .bmp では、テキスト エンコードを行わずに正確なバイトのバイナリ出力が必要です。通常の File.WriteLine または JsonSave は BMP を作成しません。以下の例はメモリ内の配列を処理し、存在しないファイルの存在を保証するものではありません。WriteBytes。
+
+<a name="uo-getstaticart-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstaticart-1自分で処理する前にアイコンのサイズを確認する---直接スクリプト"></a>
+#### 1。自分で処理する前にアイコンのサイズを確認する - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ObjType=0x0EED はリソースを選択し、Hue=0 は元の色を残します。配列は、オフセット 18 および 22 を読み取る前にチェックされます。 64 はコマンドの制限ではなく、サンプル自体の制限です。
+- ArtSizeField はユーザー定義関数 C# であり、UO コマンドではありません。重み 1、256、65536、16777216 を含む 4 バイトを追加します。このスクリプトは、セルのサイズを選択するのに役立ちます。ガンプは自動的には作成されません。
+
+```csharp
+var bmp = UO.GetStaticArt(0x0EED, 0);
+if (Truth(ArrayLength(bmp) < 54))
+{
+    UO.Print("Gold art is unavailable");
+    return null;
+}
+var width = ArtSizeField(bmp, 18);
+var height = ArtSizeField(bmp, 22);
+if (Truth(width > 64) || Truth(height > 64))
+{
+    UO.Print("Use a larger cell for this icon");
+    return null;
+}
+UO.Print("Icon fits: " + Convert.ToString(width) + " x " + Convert.ToString(height));
+
+dynamic ArtSizeField(dynamic bytes, dynamic offset)
+{
+    return bytes[offset] + bytes[offset+1]*256 + bytes[offset+2]*65536 + bytes[offset+3]*16777216;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstaticart-2反転ラインbmpを考慮してピクセルのrgbを計算する---スクリプト関数"></a>
+#### 2。反転ラインBMPを考慮してピクセルのRGBを計算する - スクリプト関数
+
+**引数と実行の流れ：**
+
+- GetStaticArt は BMP を返します。 ArtPixelRGB は、この形式の別の関数例です。 x=0,y=0 は、世界座標ではなく、画像の左上のピクセルを意味します。線の順序が下から上にあるため、置換高さ-1-yが必要です。
+- この関数は RGB int 0..16777215 を返し、 -1 はピクセルが存在しないことを示す指標としてのみ使用されます。黒 0 は有効な色ですが、false ではなく、エラーではありません。したがって、rgb < 0 の場合のテストは、rgb = 0 の場合とは別のものになります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var bmp = UO.GetStaticArt(0x0EED, 0);
+    var rgb = ArtPixelRGB(bmp, 0, 0);
+    if (Truth(rgb < 0))
+    {
+        UO.Print("No pixel at this position");
+        return null;
+    }
+
+    if (Truth(rgb == 0))
+    {
+        UO.Print("Black pixel: may also be the original transparent background");
+    }
+
+    return null;
+}
+
+dynamic ArtPixelRGB(dynamic bmp, dynamic x, dynamic y)
+{
+    if (Truth(ArrayLength(bmp) < 54))
+    {
+        return -1;
+    }
+
+    var width = bmp[18] + bmp[19] * 256 + bmp[20] * 65536 + bmp[21] * 16777216;
+    var height = bmp[22] + bmp[23] * 256 + bmp[24] * 65536 + bmp[25] * 16777216;
+    if (Truth(x < 0) || Truth(y < 0) || Truth(x >= width) || Truth(y >= height))
+    {
+        return -1;
+    }
+
+    var stride = Math.Floor((width * 3 + 3) / 4) * 4;
+    var offset = 54 + (height - 1 - y) * stride + x * 3;
+    if (Truth(offset + 2 >= ArrayLength(bmp)))
+    {
+        return -1;
+    }
+
+    return bmp[offset + 2] * 65536 + bmp[offset + 1] * 256 + bmp[offset];
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstaticart-3同じアートのオリジナル-バージョンとカラー-バージョンを比較する---スクリプト-クラス"></a>
+#### 3。同じアートのオリジナル バージョンとカラー バージョンを比較する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 0x1F03 — グラフィックローブ。 0 と 0x0044 はオリジナルであり、選択された hue です。同じグラフィックは同じ寸法を与えます。結果が空の場合、比較は開始されません。
+- 変更された場合は、オブジェクトやピクセル数ではなく、カラー チャネルのさまざまなバイトをカウントします。 1 つのピクセルは最大 3 バイトまで変更できます。 PartialHue、カラーテーブルと元の色は、画像の一部または全体が同じままになる場合があります。これはチームのミスの証拠ではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var original = UO.GetStaticArt(0x1F03, 0);
+        var colored = UO.GetStaticArt(0x1F03, 0x0044);
+        var size = ArrayLength(original);
+        if (Truth(size < 54) || Truth(size != ArrayLength(colored)))
+        {
+            UO.Print("Cannot compare these art resources");
+            return null;
+        }
+
+        var changed = 0;
+        for (int offset = (int)(54); offset <= size - 1; offset += (int)(1))
+        {
+            if (Truth(original[offset] != colored[offset]))
+            {
+                changed = changed + 1;
+            }
+        }
+
+        if (Truth(changed == 0))
+        {
+            UO.Print("This hue did not change the exported bytes");
+        }
+        else
+        {
+            UO.Print("Changed color bytes: " + Convert.ToString(changed));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getstatictileat"></a>
+## UO.GetStaticTileAt
+
+[Українська](UO-Topic-world-geometry#uo-getstatictileat) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictileat) · [English](EN-UO-Topic-world-geometry#uo-getstatictileat) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictileat) · [Français](FR-UO-Topic-world-geometry#uo-getstatictileat) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictileat) · [Español](ES-UO-Topic-world-geometry#uo-getstatictileat) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictileat) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictileat) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictileat)
+
+<a name="uo-getstatictileat-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetStaticTileAt(object? arg0, object? arg1, object? arg2);
+dynamic UO.GetStaticTileAt(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+選択したセルの地上 1 レコードの拡張レコードを返します。
+
+<a name="uo-getstatictileat-引数"></a>
+### 引数
+
+- `x` — 現在ロードされているマップの X セル。ガンプ内の位置ではなく、世界座標。
+- `y` — 現在ロードされているマップの Y セル。ガンプ内の位置ではなく、世界座標。
+- `map` — カード番号。この引数が選択したフォームに存在しない場合は、現在のマップが使用されます。実際のクライアントは、現在ロードされているマップからタイルを読み取るだけです。
+- `index` — 結果 GetStaticTiles のレコードのシーケンス番号 (0 で始まる)。これは graphic ではなく、Z ではなく、また機器の層でもありません。 3 引数の形式では、インデックスが 3 番目になります。 4 の形式で、引数は 3 番目にマップされ、4 番目にインデックスが付けられます。
+
+<a name="uo-getstatictileat-戻り値"></a>
+### 戻り値
+
+1 つのレコードの 11 フィールドの配列。インデックスは 0 で始まります:
+
+- `[0] kind` — string: 「ランド」、「静的」、または「object」。
+- `[1] serial` - int: serial 動的アイテム。陸上/静的の場合は 0 です。
+- `[2] graphic` - int: type グラフィックス。
+- `[3] x`、`[4] y` - int: セルの世界座標。
+- `[5] z` - int: ワールドのベースの高さ。
+- `[6] hue` - int: 地面 0 に近い色。
+- `[7] flags` - int: タイルデータ フラグの下位 32 ビット。
+- `[8] name` - string: タイルデータからの名前。
+- `[9] layer` - int: タイルデータからの機器のレイヤー、地面 0 の近く。静的インデックスではありません。
+- `[10] height` - int: タイルデータからの高さ graphic、地面 0 付近。座標Zではありません。
+
+空の配列 `[]` は、エントリがない、またはアクセスできないカード/セルを意味します。 GetStaticTileAt の場合、負のインデックスまたは大きすぎるインデックスは `[]` も生成します。インデックス オーバーフローでは、他の人のエントリは選択されません。
+
+<a name="uo-getstatictileat-動作"></a>
+### 動作
+
+- データは現在ロードされているマップを参照します。別のカードまたは到達不能なセルがあると、空の配列になります。直接タイル クエリでは、さらにマップの不一致が報告される場合があります。 GetWorldCell と GetWorldTilesArray は、そのようなメッセージを表示せずに、すぐに空の配列を返します。
+- 配列インデックスは 0 で始まります。フィールドを読み取る前に、ArrayLength を確認してください。 Z は世界高度を表します。 Layer はタイルデータからの機器プロパティ、index はセル エントリのシリアル番号です。
+
+<a name="uo-getstatictileat-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictileat-1-typez-とレイヤーを個別に読み取る---直接スクリプト"></a>
+#### 1。 type、Z とレイヤーを個別に読み取る - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y — 文字の位置。カードが下げられ、自動的に選択されます。 GetStaticTileAtの場合、index=0は最初のエントリを意味します。
+- フィールド [2]、[5]、[9] は異なる意味を持っています。 11 の長さを確認した後、すべて読み取り専用になります。
+
+```csharp
+var tile = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
+if (Truth(ArrayLength(tile) == 11))
+{
+    UO.Print("Type: " + Convert.ToString(tile[2]));
+    UO.Print("World Z: " + Convert.ToString(tile[5]));
+    UO.Print("Equipment layer: " + Convert.ToString(tile[9]));
+}
+else
+{
+    UO.Print("Tile is unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictileat-2名前と身長を取得-graphic---スクリプト関数"></a>
+#### 2。名前と身長を取得 graphic - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 同じ座標が使用されます。 GetStaticTileAt はインデックス=0 を読み取ります。
+- tile[8] は名前文字列、tile[10] は Z ベースではなく、タイルデータからの高さの寸法です。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var tile = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
+    if (Truth(ArrayLength(tile) == 11))
+    {
+        UO.Print(tile[8]);
+        UO.Print("Graphic height: " + Convert.ToString(tile[10]));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictileat-3-typeと座標によるターゲットの準備---シナリオクラス"></a>
+#### 3。 typeと座標によるターゲットの準備 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- WaitTargetTile は、2…5 フィールドから graphic、x、y、z を受け取ります。
+- これは次のターゲットへの準備にすぎません。この例では、ツールや呪文はトリガーされません。静的な値の serial=0 をアイテムの ID として渡すことはできません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tile = UO.GetStaticTileAt(UO.GetX(), UO.GetY(), 0);
+        if (Truth(ArrayLength(tile) == 11))
+        {
+            UO.WaitTargetTile(tile[2], tile[3], tile[4], tile[5]);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getstatictiledata"></a>
+## UO.GetStaticTileData
+
+[Українська](UO-Topic-world-geometry#uo-getstatictiledata) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictiledata) · [English](EN-UO-Topic-world-geometry#uo-getstatictiledata) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictiledata) · [Français](FR-UO-Topic-world-geometry#uo-getstatictiledata) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictiledata) · [Español](ES-UO-Topic-world-geometry#uo-getstatictiledata) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictiledata) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictiledata) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictiledata)
+
+<a name="uo-getstatictiledata-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetStaticTileData(object? arg0);
+```
+
+タイルデータから静的拡張参照エントリ graphic を読み取ります。
+
+<a name="uo-getstatictiledata-引数"></a>
+### 引数
+
+- `Tile` はグラフィック/type エントリであり、serial ではなく、セル内のインデックスでもありません。静的テーブルはコマンド名自体によって選択されます。
+
+<a name="uo-getstatictiledata-戻り値"></a>
+### 戻り値
+
+有効な graphic の 17 フィールドの配列。名前 (string) を除くすべてのフィールド int:
+
+- `[0] graphic` — graphic/type レコード。
+- `[1] flags` — 下位の32 フラグビット。
+- `[2] name` - タイルデータからの名前 (string)。
+- `[3] weight` — タイルデータからの重み。
+- `[4] layer` — 機器レイヤー番号。
+- `[5] count` は、タイルデータの Count フィールドであり、ワールド内のアイテムの数ではありません。
+- `[6] animId` - ID アニメーション。
+- `[7] hue` — タイルデータからの hue。
+- `[8] lightIndex` — 光源のインデックス。
+- `[9] height` — 高さ graphic、ワールド高さ Z ではありません。
+- `[10] wet` — ウェットが取り付けられている場合は 1、それ以外の場合は 0。
+- `[11] impassable` — 通行できない場合は 1、通行できない場合は 0。
+- `[12] surface` — 表面の場合は 1、そうでない場合は 0。
+- `[13] foliage` — 葉の場合は 1、そうでない場合は 0。
+- `[14] door` — ドアの場合は 1、それ以外の場合は 0。
+- `[15] wall` — 壁の場合は 1、そうでない場合は 0。
+- `[16] container` — コンテナの場合は 1、そうでない場合は 0。
+
+無効な graphic の場合、参照プロパティはありません。短い配列 `[переданный graphic, 0, ""]` が返されます。プロパティを読む前に全長を確認してください。これは Pascal レコードやオブジェクトのリストではありません。
+
+<a name="uo-getstatictiledata-動作"></a>
+### 動作
+
+- このコマンドはタイルデータを読み取り、ワールド内にその graphic を持つアイテムを必要としません。フラグはリソースを説明します。この結果は、完全なルート チェックに代わるものではありません。
+
+<a name="uo-getstatictiledata-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictiledata-1エントリ名の読み取り---直接スクリプト"></a>
+#### 1。エントリ名の読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- タイルは、選択したテーブルの数値 graphic です。
+- data[2]には名前が含まれます。長さチェックにより、完全なエントリと無効な graphic の短いエントリが分離されます。
+
+```csharp
+var data = UO.GetStaticTileData(0x0CCA);
+if (Truth(ArrayLength(data) == 17))
+{
+    UO.Print(data[2]);
+}
+else
+{
+    UO.Print("Tiledata entry is unavailable");
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictiledata-2個々のブールフラグのチェック---スクリプト関数"></a>
+#### 2。個々のブールフラグのチェック - スクリプト関数
+
+**引数と実行の流れ：**
+
+- data[11] は別の通過不可能なフィールドです: 1 (条件が満たされた)、0 (条件が満たされていない)。
+- このチェックでは、セル内の他のオブジェクトやキャラクターの能力は考慮されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var data = UO.GetStaticTileData(0x0CCA);
+    if (Truth(ArrayLength(data) == 17))
+    {
+        if (Truth(data[11]))
+        {
+            UO.Print("Impassable flag is set");
+        }
+        else
+        {
+            UO.Print("Impassable flag is not set");
+        }
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictiledata-3-graphic-と一般フラグマスクを出力します---スクリプトクラス"></a>
+#### 3。 graphic と一般フラグマスクを出力します - スクリプトクラス
+
+**引数と実行の流れ：**
+
+- data[0]は送信されたgraphicを繰り返し、data[1]は一般的なフラグマスクです。
+- マスクには同時に複数のビットを含めることができます。その数値はserialではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var data = UO.GetStaticTileData(0x0CCA);
+        if (Truth(ArrayLength(data) == 17))
+        {
+            UO.Print("Graphic: " + Convert.ToString(data[0]));
+            UO.Print("Flags: " + Convert.ToString(data[1]));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getstatictiles"></a>
+## UO.GetStaticTiles
+
+[Українська](UO-Topic-world-geometry#uo-getstatictiles) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictiles) · [English](EN-UO-Topic-world-geometry#uo-getstatictiles) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictiles) · [Français](FR-UO-Topic-world-geometry#uo-getstatictiles) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictiles) · [Español](ES-UO-Topic-world-geometry#uo-getstatictiles) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictiles) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictiles) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictiles)
+
+<a name="uo-getstatictiles-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetStaticTiles(object? arg0, object? arg1, object? arg2);
+```
+
+現在のマップの 1 つのセルの地上のエントリを読み取ります。
+
+<a name="uo-getstatictiles-引数"></a>
+### 引数
+
+- `x` — 現在ロードされているマップの X セル。ガンプ内の位置ではなく、世界座標。
+- `y` — 現在ロードされているマップの Y セル。ガンプ内の位置ではなく、世界座標。
+- `map` — カード番号。この引数が選択したフォームに存在しない場合は、現在のマップが使用されます。実際のクライアントは、現在ロードされているマップからタイルを読み取るだけです。
+
+<a name="uo-getstatictiles-戻り値"></a>
+### 戻り値
+
+配列は、int-トリプル `[graphic0, z0, hue0, graphic1, z1, hue1, …]` のフラットなシーケンスです。エントリの数は配列の長さ / 3 と同じです。 i 表記の場合、graphic は `[i*3]` に、Z は `[i*3+1]` に、hue は `[i*3+2]` にあります。空の配列は、エントリがない、またはアクセスできないカード/セルを意味します。ここではシリアル番号とレイヤー番号は返されません。
+
+<a name="uo-getstatictiles-動作"></a>
+### 動作
+
+- データは現在ロードされているマップを参照します。別のカードまたは到達不能なセルがあると、空の配列になります。直接タイル クエリでは、さらにマップの不一致が報告される場合があります。 GetWorldCell と GetWorldTilesArray は、そのようなメッセージを表示せずに、すぐに空の配列を返します。
+- 配列インデックスは 0 で始まります。フィールドを読み取る前に、ArrayLength を確認してください。 Z は世界高度を表します。 Layer はタイルデータからの機器プロパティ、index はセル エントリのシリアル番号です。
+- 現在のブリッジには、セル チェーン内の静的アイテム、マルチ アイテム、およびワールド アイテムがリストされます。コマンドの名前によって、結果が statics.mul エントリのみに限定されるわけではありません。チェーンの順序は Z ソートを保証しません。
+
+<a name="uo-getstatictiles-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictiles-1セルレコードのカウント---直接スクリプト"></a>
+#### 1。セルレコードのカウント - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y/map は現在のセルを選択します。
+- 配列の長さはフィールドの数です。 3 で割ると、エントリの数が得られます。
+
+```csharp
+var tiles = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum());
+var count = ArrayLength(tiles) / 3;
+UO.Print("Tile records: " + Convert.ToString(count));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getstatictiles-2-graphic-とすべてのエントリの高さをループする---スクリプト関数"></a>
+#### 2。 graphic とすべてのエントリの高さをループする - スクリプト関数
+
+**引数と実行の流れ：**
+
+- offset は、次のトリプルの最初のフィールドのインデックスで、3 だけ増加します。
+- offset+2 チェックは、レコード全体が読み取られるのを防ぎます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var tiles = UO.GetStaticTiles(UO.GetX(), UO.GetY(), UO.WorldNum());
+    var offset = 0;
+    while (Truth(offset + 2 < ArrayLength(tiles)))
+    {
+        UO.Print("Type: " + Convert.ToString(tiles[offset]) + ", Z: " + Convert.ToString(tiles[offset + 1]));
+        offset = offset + 3;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictiles-3最初のエントリの-hue-を読み取ります---スクリプト-クラス"></a>
+#### 3。最初のエントリの hue を読み取ります - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- x+1 は隣接するセルを選択します。
+- タイル[2] — 最初のエントリの色。これは 3 番目のタイルではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tiles = UO.GetStaticTiles(UO.GetX() + 1, UO.GetY(), UO.WorldNum());
+        if (Truth(ArrayLength(tiles) >= 3))
+        {
+            var hue = tiles[2];
+            UO.Print("First tile hue: " + Convert.ToString(hue));
+        }
+        else
+        {
+            UO.Print("No tile records");
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getstatictilesarray"></a>
+## UO.GetStaticTilesArray
+
+[Українська](UO-Topic-world-geometry#uo-getstatictilesarray) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictilesarray) · [English](EN-UO-Topic-world-geometry#uo-getstatictilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictilesarray) · [Français](FR-UO-Topic-world-geometry#uo-getstatictilesarray) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictilesarray) · [Español](ES-UO-Topic-world-geometry#uo-getstatictilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictilesarray) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictilesarray) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictilesarray)
+
+<a name="uo-getstatictilesarray-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetStaticTilesArray(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+四角形内のgraphic/type によって静的/マルチ/アイテムのエントリを検索します。
+
+<a name="uo-getstatictilesarray-引数"></a>
+### 引数
+
+- `Xmin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Xmax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `WorldNum` — マップ/ファセット 0..255; UO.WorldNum() を使用してください。別のマップでは空の配列が得られます。マップがチャンク間で変更される場合、部分的な結果は破棄されます。
+- `TileType` - 1 つの graphic/type タイル、通常は 0..65535;これはserialではありません。 0 は正確な graphic 0 であり、-1 は type を意味しません。 type が一致しない場合、結果は空白になります。
+
+<a name="uo-getstatictilesarray-戻り値"></a>
+### 戻り値
+
+配列エントリ [graphic, X, Y, Z, hue];すべてのフィールド int。 graphic - type、Z - ベース、hue - カラー。複数のセルエントリは分離されたままになります。一致するものはありません: 空の配列。数量は ArrayLength(結果) であり、結果そのものではありません。下付き文字は 0 で始まります。これは、bool、serial、または Pascal レコードではありません。 7 番目の出力パラメータはありません。
+
+<a name="uo-getstatictilesarray-動作"></a>
+### 動作
+
+- ローカルデータが読み取られます。検索では FindItem/FindCount は変更されず、移動、ターゲット、またはネットワーク コマンドは実行されません。
+- 順序: X の昇順、X - Y 以内の昇順。 1 つのセルの記録にはブリッジの順序が保存されます。距離や高さによって並べ替えられることはありません。
+- 検索は、約 1 ミリ秒のソフト バジェットで、最大 32 セルのチャンクで処理されます。キャンセルはサービングの間にチェックされます。複雑なセルまたはコールドリードは予算を超える可能性があります。広い領域を分割することをお勧めします。読んでいる間に世界が変わるかもしれません。
+- 現在のクライアントの静的ブランチには、セルからの静的、マルチ、アイテムが含まれており、地上にロードされたアイテムも含まれます。土地と移動体は含まれません。これは、静的ファイルのみを選択する従来の方法よりも幅広いです。
+
+<a name="uo-getstatictilesarray-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictilesarray-1文字の近くを検索---直接スクリプト"></a>
+#### 1。文字の近くを検索 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y — 位置 self、地図 — 現在の地図。領域3×3には境界が含まれます。 Ex では 2 つの type が送信され、通常の形式では 1 つになります。リソースに合わせてサンプルを変更します。これは ID オブジェクトではなく、graphic です。
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var map = UO.WorldNum();
+var rows = UO.GetStaticTilesArray(x, y, x + 2, y + 2, map, 0x0CCA);
+UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getstatictilesarray-2再配置された角度とすべてのフィールドの出力---スクリプト関数"></a>
+#### 2。再配置された角度とすべてのフィールドの出力 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 領域2×2は、大きい角度から小さい角度に移動されます。アルゴリズム自体が境界を正規化します。行 - 1 つのレコード。 PrintTile は全体が宣言されており、数値のみをフォーマットし、何も移動しません。 graphic - type、x/y - 座標、z - 高さ、hue - 色。土地の場合、条件付き hue=0 が渡されます。土地レコードにはカラー フィールドがありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var map = UO.WorldNum();
+    var rows = UO.GetStaticTilesArray(x + 1, y + 1, x, y, map, 0x0CCA);
+    var i = 0;
+    while (Truth(i < ArrayLength(rows)))
+    {
+        var row = rows[i];
+        PrintTile(row[0], row[1], row[2], row[3], row[4]);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+void PrintTile(dynamic graphic, dynamic x, dynamic y, dynamic z, dynamic hue)
+{
+    UO.Print("Type=" + Convert.ToString(graphic) + " X=" + Convert.ToString(x) + " Y=" + Convert.ToString(y));
+    UO.Print("Z=" + Convert.ToString(z) + " hue=" + Convert.ToString(hue));
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictilesarray-3再試行制限付きの再ポーリング---スクリプト-クラス"></a>
+#### 3。再試行制限付きの再ポーリング - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 1 つのセルに対する検索は 3 回までです。試行間 WaitAsync(250)。呼び出しごとに新しい結果が作成されます。長さがゼロであることは、オブジェクトがサーバーから永久に欠落しているのではなく、一致するものが存在しないことを意味します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var map = UO.WorldNum();
+        var attempt = 0;
+        while (Truth(attempt < 3))
+        {
+            var rows = UO.GetStaticTilesArray(x, y, x, y, map, 0x0CCA);
+            UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+            attempt = attempt + 1;
+            await Delay(250);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getstatictilesarrayex"></a>
+## UO.GetStaticTilesArrayEx
+
+[Українська](UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [English](EN-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Français](FR-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Español](ES-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictilesarrayex)
+
+<a name="uo-getstatictilesarrayex-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetStaticTilesArrayEx(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+四角形内のgraphic/type によって静的/マルチ/アイテムのエントリを検索します。
+
+<a name="uo-getstatictilesarrayex-引数"></a>
+### 引数
+
+- `Xmin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymin` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Xmax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `Ymax` — 2 つの角度の世界座標。 0..65535。再配置された角度は正規化されます。面積は 1 000 000 細胞以下。境界が無効であると、マップが読み取られる前にスクリプト エラーが発生します。
+- `WorldNum` — マップ/ファセット 0..255; UO.WorldNum() を使用してください。別のマップでは空の配列が得られます。マップがチャンク間で変更される場合、部分的な結果は破棄されます。
+- `TileTypes` — 数値 graphic/type の配列;一致するそれぞれの type がオンになります。 type を繰り返してもエントリは重複しません。スカラーも 1 つの type として扱われます。空の配列はすべてを意味します type; 1 つの 0 の配列は 0 のみを検索します。
+
+<a name="uo-getstatictilesarrayex-戻り値"></a>
+### 戻り値
+
+配列エントリ [graphic, X, Y, Z, hue];すべてのフィールド int。 graphic - type、Z - ベース、hue - カラー。複数のセルエントリは分離されたままになります。一致するものはありません: 空の配列。数量は ArrayLength(結果) であり、結果そのものではありません。下付き文字は 0 で始まります。これは、bool、serial、または Pascal レコードではありません。 7 番目の出力パラメータはありません。
+
+<a name="uo-getstatictilesarrayex-動作"></a>
+### 動作
+
+- ローカルデータが読み取られます。検索では FindItem/FindCount は変更されず、移動、ターゲット、またはネットワーク コマンドは実行されません。
+- 順序: X の昇順、X - Y 以内の昇順。 1 つのセルの記録にはブリッジの順序が保存されます。距離や高さによって並べ替えられることはありません。
+- 検索は、約 1 ミリ秒のソフト バジェットで、最大 32 セルのチャンクで処理されます。キャンセルはサービングの間にチェックされます。複雑なセルまたはコールドリードは予算を超える可能性があります。広い領域を分割することをお勧めします。読んでいる間に世界が変わるかもしれません。
+- 現在のクライアントの静的ブランチには、セルからの静的、マルチ、アイテムが含まれており、地上にロードされたアイテムも含まれます。土地と移動体は含まれません。これは、静的ファイルのみを選択する従来の方法よりも幅広いです。
+
+<a name="uo-getstatictilesarrayex-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getstatictilesarrayex-1文字の近くを検索---直接スクリプト"></a>
+#### 1。文字の近くを検索 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y — 位置 self、地図 — 現在の地図。領域3×3には境界が含まれます。 Ex では 2 つの type が送信され、通常の形式では 1 つになります。リソースに合わせてサンプルを変更します。これは ID オブジェクトではなく、graphic です。
+
+```csharp
+dynamic[] types = new dynamic[checked((int)(1) + 1)];
+types[0] = 0x0CCA;
+types[1] = 0x0CCB;
+var x = UO.GetX();
+var y = UO.GetY();
+var map = UO.WorldNum();
+var rows = UO.GetStaticTilesArrayEx(x, y, x + 2, y + 2, map, types);
+UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getstatictilesarrayex-2再配置された角度とすべてのフィールドの出力---スクリプト関数"></a>
+#### 2。再配置された角度とすべてのフィールドの出力 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 領域2×2は、大きい角度から小さい角度に移動されます。アルゴリズム自体が境界を正規化します。行 - 1 つのレコード。 PrintTile は全体が宣言されており、数値のみをフォーマットし、何も移動しません。 graphic - type、x/y - 座標、z - 高さ、hue - 色。土地の場合、条件付き hue=0 が渡されます。土地レコードにはカラー フィールドがありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    dynamic[] types = new dynamic[checked((int)(1) + 1)];
+    types[0] = 0x0CCA;
+    types[1] = 0x0CCB;
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var map = UO.WorldNum();
+    var rows = UO.GetStaticTilesArrayEx(x + 1, y + 1, x, y, map, types);
+    var i = 0;
+    while (Truth(i < ArrayLength(rows)))
+    {
+        var row = rows[i];
+        PrintTile(row[0], row[1], row[2], row[3], row[4]);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+void PrintTile(dynamic graphic, dynamic x, dynamic y, dynamic z, dynamic hue)
+{
+    UO.Print("Type=" + Convert.ToString(graphic) + " X=" + Convert.ToString(x) + " Y=" + Convert.ToString(y));
+    UO.Print("Z=" + Convert.ToString(z) + " hue=" + Convert.ToString(hue));
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getstatictilesarrayex-3再試行制限付きの再ポーリング---スクリプト-クラス"></a>
+#### 3。再試行制限付きの再ポーリング - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 1 つのセルに対する検索は 3 回までです。試行間 WaitAsync(250)。呼び出しごとに新しい結果が作成されます。長さがゼロであることは、オブジェクトがサーバーから永久に欠落しているのではなく、一致するものが存在しないことを意味します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        dynamic[] types = new dynamic[checked((int)(1) + 1)];
+        types[0] = 0x0CCA;
+        types[1] = 0x0CCB;
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var map = UO.WorldNum();
+        var attempt = 0;
+        while (Truth(attempt < 3))
+        {
+            var rows = UO.GetStaticTilesArrayEx(x, y, x, y, map, types);
+            UO.Print("Records: " + Convert.ToString(ArrayLength(rows)));
+            attempt = attempt + 1;
+            await Delay(250);
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getsurfacez"></a>
+## UO.GetSurfaceZ
+
+[Українська](UO-Topic-world-geometry#uo-getsurfacez) · [Русский](RU-UO-Topic-world-geometry#uo-getsurfacez) · [English](EN-UO-Topic-world-geometry#uo-getsurfacez) · [Deutsch](DE-UO-Topic-world-geometry#uo-getsurfacez) · [Français](FR-UO-Topic-world-geometry#uo-getsurfacez) · [Italiano](IT-UO-Topic-world-geometry#uo-getsurfacez) · [Español](ES-UO-Topic-world-geometry#uo-getsurfacez) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getsurfacez) · [日本語](JA-UO-Topic-world-geometry#uo-getsurfacez) · [한국어](KO-UO-Topic-world-geometry#uo-getsurfacez)
+
+<a name="uo-getsurfacez-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetSurfaceZ(object? arg0, object? arg1, object? arg2);
+```
+
+セル内の地表の平均高さを読み取ります。
+
+<a name="uo-getsurfacez-引数"></a>
+### 引数
+
+- `X` — ガンプ内の位置ではなく、現在のマップのセルの世界座標 X。
+- `Y` — 現在のマップ セルのワールド Y 座標。
+- `WorldNum` — カード/ファセット番号。 UO.WorldNum() を使用してください。現在ロードされているカードのみが読み取られます。
+
+<a name="uo-getsurfacez-戻り値"></a>
+### 戻り値
+
+int - Land.AverageZ、負の高さと 0 を含みます。地図/地面がない場合、または地図の不一致がある場合は、0 が返されるため、この値は欠落データと真の高さ 0 を区別しません。それは、bool、床、または最も近い静的なものの高さではありません。
+
+<a name="uo-getsurfacez-動作"></a>
+### 動作
+
+- このコマンドはローカル マップを読み取りますが、移動やターゲットをトリガーしません。マップのサイズ外のセルは、隣接する列のセルに置き換えられません。
+- Z、graphic/typeの高さ、hueの色、旗、装備レイヤーはそれぞれ意味が異なります。 Null graphic または Z=0 は有効なデータである可能性があります。結果フォームを確認してください。
+
+<a name="uo-getsurfacez-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getsurfacez-1キャラクターの下の平均高さ---直接スクリプト"></a>
+#### 1。キャラクターの下の平均高さ - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 3 つのパラメータはすべて、マップの現在のセルに関連します。 z は数値的な高さであり、動きの結果ではありません。
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var map = UO.WorldNum();
+var z = UO.GetSurfaceZ(x, y, map);
+UO.Print("Average land Z: " + Convert.ToString(z));
+```
+
+<a name="uo-getsurfacez-2読む前に地面の空き状況を確認---スクリプト機能"></a>
+#### 2。読む前に地面の空き状況を確認 - スクリプト機能
+
+**引数と実行の流れ：**
+
+- GetMapCell は、欠損データと高さ 0 を区別するために必要です。マップは 2 回の呼び出しの間でも変化する可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX() + 1;
+    var y = UO.GetY();
+    var map = UO.WorldNum();
+    var cell = UO.GetMapCell(x, y, map);
+    if (Truth(ArrayLength(cell) == 3))
+    {
+        UO.Print("Average: " + Convert.ToString(UO.GetSurfaceZ(x, y, map)));
+    }
+    else
+    {
+        UO.Print("No land data");
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getsurfacez-3東への平均高さの変化を表示---シナリオ-クラス"></a>
+#### 3。東への平均高さの変化を表示 - シナリオ クラス
+
+**引数と実行の流れ：**
+
+- その違いは地球の傾きを示しています。この例では何も移動せず、ルートも計算しません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var map = UO.WorldNum();
+        var a = UO.GetMapCell(x, y, map);
+        var b = UO.GetMapCell(x + 1, y, map);
+        if (Truth(ArrayLength(a) == 3) && Truth(ArrayLength(b) == 3))
+        {
+            var difference = UO.GetSurfaceZ(x + 1, y, map) - UO.GetSurfaceZ(x, y, map);
+            UO.Print("Average difference: " + Convert.ToString(difference));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-gettileflags"></a>
+## UO.GetTileFlags
+
+[Українська](UO-Topic-world-geometry#uo-gettileflags) · [Русский](RU-UO-Topic-world-geometry#uo-gettileflags) · [English](EN-UO-Topic-world-geometry#uo-gettileflags) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettileflags) · [Français](FR-UO-Topic-world-geometry#uo-gettileflags) · [Italiano](IT-UO-Topic-world-geometry#uo-gettileflags) · [Español](ES-UO-Topic-world-geometry#uo-gettileflags) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettileflags) · [日本語](JA-UO-Topic-world-geometry#uo-gettileflags) · [한국어](KO-UO-Topic-world-geometry#uo-gettileflags)
+
+<a name="uo-gettileflags-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetTileFlags(object? arg0, object? arg1);
+```
+
+プロパティ ビットマスク graphic をタイルデータ エントリから読み取ります。
+
+<a name="uo-gettileflags-引数"></a>
+### 引数
+
+- `group` - 0 - 土地テーブル。 1 — 静的graphic のテーブル。実装では、null 以外のグループはすべて 2 番目のテーブルであると見なされます。 0 または 1 を使用してください。
+- `tileId` — タイルデータ内のグラフィック/type エントリ。通常は整数 0…65535。これはオブジェクトの serial やセル内の静的なインデックスではありません。
+
+<a name="uo-gettileflags-戻り値"></a>
+### 戻り値
+
+int — タイルデータ フラグの下位 32 ビット。最上位ビットを設定すると、負の符号の数値になります。 0 は、これらのフラグが存在しない、または無効な tileId を意味します。これは、bool ではなく、エラーの独立した兆候ではありません。複数のプロパティを同時に設定できます。
+
+<a name="uo-gettileflags-動作"></a>
+### 動作
+
+- このコマンドは、参照エントリ graphic を読み取ります。世界座標は必要ありません。 group=0 と group=1 は、tileId が同じであっても、異なるテーブルを選択します。
+- プロパティは、特定の項目の現在の状態からではなく、graphic データから読み取られます。
+
+<a name="uo-gettileflags-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettileflags-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
+#### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- group=1 は静的タイルデータを選択します。 tileId=0x0CCA - graphic ツリー。
+- value には、「戻り値」セクションで説明されている結果が含まれます。その意味はserialとは一致しません。
+
+```csharp
+var value = UO.GetTileFlags(1, 0x0CCA);
+if (Truth((Convert.ToUInt64(value) & 0x40UL) != 0))
+{
+    UO.Print("Impassable flag is set");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettileflags-2見つかったアイテムのプロパティgraphicを読み取る---スクリプト関数"></a>
+#### 2。見つかったアイテムのプロパティgraphicを読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- FindType は serial を返します。 GetType はそれを数値の graphic に変換します。
+- group=1 は項目に使用されます。 tileId graphic ではアイテムではなく送信されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.FindType(0x0EED, -1, "backpack");
+    if (Truth(item != ""))
+    {
+        var graphic = UO.GetType(item);
+        var value = UO.GetTileFlags(1, graphic);
+        UO.Print(Convert.ToString(value));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettileflags-3キャラクターの下の地面のプロパティを読み取る---シナリオクラス"></a>
+#### 3。キャラクターの下の地面のプロパティを読み取る - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 最初の 2 つの引数 GetLandscapeTile は現在のワールド X/Y です。 3 番目は現在のマップです。
+- land[0] には graphic ランドが含まれています。 group=0 は土地タイルデータを選択します。 GetTileLayer/GetTileHeight の場合、地面は 0 を与えます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+        if (Truth(ArrayLength(land) >= 3))
+        {
+            var graphic = land[0];
+            var value = UO.GetTileFlags(0, graphic);
+            UO.Print(Convert.ToString(value));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-gettileheight"></a>
+## UO.GetTileHeight
+
+[Українська](UO-Topic-world-geometry#uo-gettileheight) · [Русский](RU-UO-Topic-world-geometry#uo-gettileheight) · [English](EN-UO-Topic-world-geometry#uo-gettileheight) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettileheight) · [Français](FR-UO-Topic-world-geometry#uo-gettileheight) · [Italiano](IT-UO-Topic-world-geometry#uo-gettileheight) · [Español](ES-UO-Topic-world-geometry#uo-gettileheight) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettileheight) · [日本語](JA-UO-Topic-world-geometry#uo-gettileheight) · [한국어](KO-UO-Topic-world-geometry#uo-gettileheight)
+
+<a name="uo-gettileheight-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetTileHeight(object? arg0, object? arg1);
+```
+
+tiledata エントリから高さ graphic を読み取ります。
+
+<a name="uo-gettileheight-引数"></a>
+### 引数
+
+- `group` - 0 - 土地テーブル。 1 — 静的graphic のテーブル。実装では、null 以外のグループはすべて 2 番目のテーブルであると見なされます。 0 または 1 を使用してください。
+- `tileId` — タイルデータ内のグラフィック/type エントリ。通常は整数 0…65535。これはオブジェクトの serial やセル内の静的なインデックスではありません。
+
+<a name="uo-gettileheight-戻り値"></a>
+### 戻り値
+
+int は、tiledata からの Z 単位でのグラフィックの高さです。これはグラフィックの高さのサイズであり、ベース Z のワールド座標ではありません。地面、エントリの欠落、または高さがゼロの場合、0 が返されます。身長そのものがクロスカントリー能力を証明するものではありません。
+
+<a name="uo-gettileheight-動作"></a>
+### 動作
+
+- このコマンドは、参照エントリ graphic を読み取ります。世界座標は必要ありません。 group=0 と group=1 は、tileId が同じであっても、異なるテーブルを選択します。
+- プロパティは、特定の項目の現在の状態からではなく、graphic データから読み取られます。
+
+<a name="uo-gettileheight-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettileheight-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
+#### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- group=1 は静的タイルデータを選択します。 tileId=0x0CCA - graphic ツリー。
+- value には、「戻り値」セクションで説明されている結果が含まれます。その意味はserialとは一致しません。
+
+```csharp
+var value = UO.GetTileHeight(1, 0x0CCA);
+UO.Print("Tiledata height: " + Convert.ToString(value));
+```
+
+<a name="uo-gettileheight-2見つかったアイテムのプロパティgraphicを読み取る---スクリプト関数"></a>
+#### 2。見つかったアイテムのプロパティgraphicを読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- FindType は serial を返します。 GetType はそれを数値の graphic に変換します。
+- group=1 は項目に使用されます。 tileId graphic ではアイテムではなく送信されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.FindType(0x0EED, -1, "backpack");
+    if (Truth(item != ""))
+    {
+        var graphic = UO.GetType(item);
+        var value = UO.GetTileHeight(1, graphic);
+        UO.Print(Convert.ToString(value));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettileheight-3キャラクターの下の地面のプロパティを読み取る---シナリオクラス"></a>
+#### 3。キャラクターの下の地面のプロパティを読み取る - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 最初の 2 つの引数 GetLandscapeTile は現在のワールド X/Y です。 3 番目は現在のマップです。
+- land[0] には graphic ランドが含まれています。 group=0 は土地タイルデータを選択します。 GetTileLayer/GetTileHeight の場合、地面は 0 を与えます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+        if (Truth(ArrayLength(land) >= 3))
+        {
+            var graphic = land[0];
+            var value = UO.GetTileHeight(0, graphic);
+            UO.Print(Convert.ToString(value));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-gettilelayer"></a>
+## UO.GetTileLayer
+
+[Українська](UO-Topic-world-geometry#uo-gettilelayer) · [Русский](RU-UO-Topic-world-geometry#uo-gettilelayer) · [English](EN-UO-Topic-world-geometry#uo-gettilelayer) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettilelayer) · [Français](FR-UO-Topic-world-geometry#uo-gettilelayer) · [Italiano](IT-UO-Topic-world-geometry#uo-gettilelayer) · [Español](ES-UO-Topic-world-geometry#uo-gettilelayer) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettilelayer) · [日本語](JA-UO-Topic-world-geometry#uo-gettilelayer) · [한국어](KO-UO-Topic-world-geometry#uo-gettilelayer)
+
+<a name="uo-gettilelayer-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetTileLayer(object? arg0, object? arg1);
+```
+
+タイルデータエントリから機器レイヤー番号を読み取ります。
+
+<a name="uo-gettilelayer-引数"></a>
+### 引数
+
+- `group` - 0 - 土地テーブル。 1 — 静的graphic のテーブル。実装では、null 以外のグループはすべて 2 番目のテーブルであると見なされます。 0 または 1 を使用してください。
+- `tileId` — タイルデータ内のグラフィック/type エントリ。通常は整数 0…65535。これはオブジェクトの serial やセル内の静的なインデックスではありません。
+
+<a name="uo-gettilelayer-戻り値"></a>
+### 戻り値
+
+int — 機器層 graphic の番号: 例: 1=Rhand、2=Lhand、21=Backpack。グラウンド層、エントリの欠落、またはヌル層の場合は、0 が返されます。これは、セル内の静電気の順序ではなく、フロアでも、Z でもありません。
+
+<a name="uo-gettilelayer-動作"></a>
+### 動作
+
+- このコマンドは、参照エントリ graphic を読み取ります。世界座標は必要ありません。 group=0 と group=1 は、tileId が同じであっても、異なるテーブルを選択します。
+- プロパティは、特定の項目の現在の状態からではなく、graphic データから読み取られます。
+
+<a name="uo-gettilelayer-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettilelayer-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
+#### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- group=1 は静的タイルデータを選択します。 tileId=0x0CCA - graphic ツリー。
+- value には、「戻り値」セクションで説明されている結果が含まれます。その意味はserialとは一致しません。
+
+```csharp
+var value = UO.GetTileLayer(1, 0x0CCA);
+if (Truth(value == 1))
+{
+    UO.Print("Right-hand graphic");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettilelayer-2見つかったアイテムのプロパティgraphicを読み取る---スクリプト関数"></a>
+#### 2。見つかったアイテムのプロパティgraphicを読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- FindType は serial を返します。 GetType はそれを数値の graphic に変換します。
+- group=1 は項目に使用されます。 tileId graphic ではアイテムではなく送信されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.FindType(0x0EED, -1, "backpack");
+    if (Truth(item != ""))
+    {
+        var graphic = UO.GetType(item);
+        var value = UO.GetTileLayer(1, graphic);
+        UO.Print(Convert.ToString(value));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettilelayer-3キャラクターの下の地面のプロパティを読み取る---シナリオクラス"></a>
+#### 3。キャラクターの下の地面のプロパティを読み取る - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 最初の 2 つの引数 GetLandscapeTile は現在のワールド X/Y です。 3 番目は現在のマップです。
+- land[0] には graphic ランドが含まれています。 group=0 は土地タイルデータを選択します。 GetTileLayer/GetTileHeight の場合、地面は 0 を与えます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+        if (Truth(ArrayLength(land) >= 3))
+        {
+            var graphic = land[0];
+            var value = UO.GetTileLayer(0, graphic);
+            UO.Print(Convert.ToString(value));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-gettilename"></a>
+## UO.GetTileName
+
+[Українська](UO-Topic-world-geometry#uo-gettilename) · [Русский](RU-UO-Topic-world-geometry#uo-gettilename) · [English](EN-UO-Topic-world-geometry#uo-gettilename) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettilename) · [Français](FR-UO-Topic-world-geometry#uo-gettilename) · [Italiano](IT-UO-Topic-world-geometry#uo-gettilename) · [Español](ES-UO-Topic-world-geometry#uo-gettilename) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettilename) · [日本語](JA-UO-Topic-world-geometry#uo-gettilename) · [한국어](KO-UO-Topic-world-geometry#uo-gettilename)
+
+<a name="uo-gettilename-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.GetTileName(object? arg0, object? arg1);
+```
+
+tiledata エントリから名前 graphic を読み取ります。
+
+<a name="uo-gettilename-引数"></a>
+### 引数
+
+- `group` - 0 - 土地テーブル。 1 — 静的graphic のテーブル。実装では、null 以外のグループはすべて 2 番目のテーブルであると見なされます。 0 または 1 を使用してください。
+- `tileId` — タイルデータ内のグラフィック/type エントリ。通常は整数 0…65535。これはオブジェクトの serial やセル内の静的なインデックスではありません。
+
+<a name="uo-gettilename-戻り値"></a>
+### 戻り値
+
+string - ゲームのタイルデータ ファイルからの名前。空の文字列は、空の名前または無効な tileId を意味します。名前はゲーム リソースから取得され、インターフェイス言語 IDE に自動的に翻訳されません。これは、サーバーからの特定のアイテムの名前ではありません。
+
+<a name="uo-gettilename-動作"></a>
+### 動作
+
+- このコマンドは、参照エントリ graphic を読み取ります。世界座標は必要ありません。 group=0 と group=1 は、tileId が同じであっても、異なるテーブルを選択します。
+- プロパティは、特定の項目の現在の状態からではなく、graphic データから読み取られます。
+
+<a name="uo-gettilename-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettilename-1既知の静的-graphic-のプロパティの読み取り---直接スクリプト"></a>
+#### 1。既知の静的 graphic のプロパティの読み取り - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- group=1 は静的タイルデータを選択します。 tileId=0x0CCA - graphic ツリー。
+- value には、「戻り値」セクションで説明されている結果が含まれます。その意味はserialとは一致しません。
+
+```csharp
+var value = UO.GetTileName(1, 0x0CCA);
+if (Truth(value != ""))
+{
+    UO.Print(value);
+}
+else
+{
+    UO.Print("No tiledata name");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettilename-2見つかったアイテムのプロパティgraphicを読み取る---スクリプト関数"></a>
+#### 2。見つかったアイテムのプロパティgraphicを読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- FindType は serial を返します。 GetType はそれを数値の graphic に変換します。
+- group=1 は項目に使用されます。 tileId graphic ではアイテムではなく送信されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.FindType(0x0EED, -1, "backpack");
+    if (Truth(item != ""))
+    {
+        var graphic = UO.GetType(item);
+        var value = UO.GetTileName(1, graphic);
+        UO.Print(Convert.ToString(value));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettilename-3キャラクターの下の地面のプロパティを読み取る---シナリオクラス"></a>
+#### 3。キャラクターの下の地面のプロパティを読み取る - シナリオクラス
+
+**引数と実行の流れ：**
+
+- 最初の 2 つの引数 GetLandscapeTile は現在のワールド X/Y です。 3 番目は現在のマップです。
+- land[0] には graphic ランドが含まれています。 group=0 は土地タイルデータを選択します。 GetTileLayer/GetTileHeight の場合、地面は 0 を与えます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), UO.WorldNum());
+        if (Truth(ArrayLength(land) >= 3))
+        {
+            var graphic = land[0];
+            var value = UO.GetTileName(0, graphic);
+            UO.Print(Convert.ToString(value));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-gettilexym"></a>
+## UO.GetTileXYM
+
+[Українська](UO-Topic-world-geometry#uo-gettilexym) · [Русский](RU-UO-Topic-world-geometry#uo-gettilexym) · [English](EN-UO-Topic-world-geometry#uo-gettilexym) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettilexym) · [Français](FR-UO-Topic-world-geometry#uo-gettilexym) · [Italiano](IT-UO-Topic-world-geometry#uo-gettilexym) · [Español](ES-UO-Topic-world-geometry#uo-gettilexym) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettilexym) · [日本語](JA-UO-Topic-world-geometry#uo-gettilexym) · [한국어](KO-UO-Topic-world-geometry#uo-gettilexym)
+
+<a name="uo-gettilexym-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetTileXYM(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+現在ロードされているゲーム カードのセルのオブジェクト チェーンから、一致する graphic ID を読み取ります。
+
+<a name="uo-gettilexym-引数"></a>
+### 引数
+
+- `x` — X セル、int を調整します。
+- `y` — Y セル、int を調整します。
+- `map` — カード番号。 World.MapIndex と一致し、World.Map が存在する必要があります。
+- `tileStart` — 下部の有効なグラフィック境界線。
+- `tileEnd` — グラフィックの上部に含まれる境界線。逆の範囲は再配置されず、一致は生成されません。
+- `uoPath` - 互換性パラメータは string に変換されますが、現在のブリッジはそれを使用せず、他のファイル フォルダ UO をロードしません。
+
+<a name="uo-gettilexym-戻り値"></a>
+### 戻り値
+
+フラットクワッドを含む int 配列 [graphic,x,y,z,graphic,x,y,z,...]。マップ エラーでは、空の配列とメッセージが表示されます。一致しない場合も空の配列になります。
+
+<a name="uo-gettilexym-動作"></a>
+### 動作
+
+- World.Map.GetTile(x,y).TNext に従い、tileStart<=Graphic<=tileEnd をチェックします。オブジェクト タイプは個別にフィルタリングされません。オブジェクト タイプは単なる静的なものではなく、セルのチェーンです。
+- このコマンドは、クライアントのロードされたジオメトリを読み取ります。別のマップ/ファセットからのデータはロードされません。 uoPath パラメータはファイルのダウンロードには使用されません。エントリの数は配列の長さ/4と同じです。
+
+<a name="uo-gettilexym-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gettilexym-1現在のセルのすべてのグラフは直接スクリプトです"></a>
+#### 1。現在のセルのすべてのグラフは直接スクリプトです
+
+**引数と実行の流れ：**
+
+- 各エントリには 4 つの int が必要です。
+
+```csharp
+var tiles = UO.GetTileXYM(UO.GetX(),UO.GetY(),UO.WorldNum(),0,65535,"");
+UO.Print(Convert.ToString(ArrayLength(tiles)/4));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-gettilexym-2-graphic-と高さを印刷---スクリプト関数"></a>
+#### 2。 graphic と高さを印刷 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- インデックス i と i+3 は、同じレコードの graphic と z に対応します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var tiles = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 0, 65535, "");
+    for (int i = (int)(0); i <= ArrayLength(tiles) - 1; i += (int)(4))
+    {
+        UO.Print(Convert.ToString(tiles[i]) + " " + Convert.ToString(tiles[i + 3]));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-gettilexym-3逆範囲---スクリプトクラス"></a>
+#### 3。逆範囲 - スクリプトクラス
+
+**引数と実行の流れ：**
+
+- 範囲 100..99 には graphic が含まれず、空の配列が生成されます。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tiles = UO.GetTileXYM(UO.GetX(), UO.GetY(), UO.WorldNum(), 100, 99, "");
+        UO.Print(Convert.ToString(ArrayLength(tiles)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getuserstatic"></a>
+## UO.GetUserStatic
+
+[Українська](UO-Topic-world-geometry#uo-getuserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-getuserstatic) · [English](EN-UO-Topic-world-geometry#uo-getuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-getuserstatic) · [Français](FR-UO-Topic-world-geometry#uo-getuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-getuserstatic) · [Español](ES-UO-Topic-world-geometry#uo-getuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getuserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-getuserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-getuserstatic)
+
+<a name="uo-getuserstatic-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.GetUserStatic(object? arg0);
+```
+
+保存されたユーザー静的レコードを読み取ります。
+
+<a name="uo-getuserstatic-引数"></a>
+### 引数
+
+- `id` - int ID、AddUserStatic によって取得。世界のgraphic/typeやserialではありません。
+
+<a name="uo-getuserstatic-戻り値"></a>
+### 戻り値
+
+string — 保存されたシリアル化されたレコード。不明 ID は空の文字列を返します。
+
+<a name="uo-getuserstatic-動作"></a>
+### 動作
+
+- state.UserStatics.TryGetValue は文字列を解析せずに返します。幾何学表記 - "graphic|x|y|z|hue|map";古いテキストエントリは異なるテキストである可能性があります。
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-getuserstatic-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getuserstatic-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 保存されたユーザー静的レコードを読み取ります。
+
+```csharp
+UO.Print(UO.GetUserStatic(1));
+```
+
+<a name="uo-getuserstatic-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- state.UserStatics.TryGetValue は文字列を解析せずに返します。幾何学表記 - "graphic|x|y|z|hue|map";古いテキストエントリは異なるテキストである可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.UserStaticExists(1)))
+    {
+        UO.Print(UO.GetUserStatic(1));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getuserstatic-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var records = UO.GetUserStatics();
+        if (Truth(UO.GetArrayLength(records) > 0))
+        {
+            UO.Print(UO.GetUserStatic(records[0][0]));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getuserstatics"></a>
+## UO.GetUserStatics
+
+[Українська](UO-Topic-world-geometry#uo-getuserstatics) · [Русский](RU-UO-Topic-world-geometry#uo-getuserstatics) · [English](EN-UO-Topic-world-geometry#uo-getuserstatics) · [Deutsch](DE-UO-Topic-world-geometry#uo-getuserstatics) · [Français](FR-UO-Topic-world-geometry#uo-getuserstatics) · [Italiano](IT-UO-Topic-world-geometry#uo-getuserstatics) · [Español](ES-UO-Topic-world-geometry#uo-getuserstatics) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getuserstatics) · [日本語](JA-UO-Topic-world-geometry#uo-getuserstatics) · [한국어](KO-UO-Topic-world-geometry#uo-getuserstatics)
+
+<a name="uo-getuserstatics-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetUserStatics();
+```
+
+状態を読み取ります。UserStatics。
+
+<a name="uo-getuserstatics-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-getuserstatics-戻り値"></a>
+### 戻り値
+
+ID でソートされた文字列 [id, serializedText] の配列。各 ID は int、serializedText - string です。空の辞書は空の配列を返します。
+
+<a name="uo-getuserstatics-動作"></a>
+### 動作
+
+- 状態を読み取ります。UserStatics。幾何学的表記は「graphic|x|y|z|hue|map」として保存されます。古いテキスト エントリ AddUserStatic の形式は異なる場合があります。これらはローカル ユーザー エントリであり、すべての静的マップではありません。
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-getuserstatics-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getuserstatics-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 状態を読み取ります。UserStatics。
+
+```csharp
+var records = UO.GetUserStatics();
+UO.Print(UO.GetArrayLength(records));
+```
+
+<a name="uo-getuserstatics-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 状態を読み取ります。UserStatics。幾何学的表記は「graphic|x|y|z|hue|map」として保存されます。古いテキスト エントリ AddUserStatic の形式は異なる場合があります。これらはローカル ユーザー エントリであり、すべての静的マップではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var records = UO.GetUserStatics();
+    if (Truth(UO.GetArrayLength(records) > 0))
+    {
+        UO.Print(records[0][0]);
+        UO.Print(records[0][1]);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getuserstatics-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetUserStatics();
+        UO.Wait(500);
+        var after = UO.GetUserStatics();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getworldcell"></a>
+## UO.GetWorldCell
+
+[Українська](UO-Topic-world-geometry#uo-getworldcell) · [Русский](RU-UO-Topic-world-geometry#uo-getworldcell) · [English](EN-UO-Topic-world-geometry#uo-getworldcell) · [Deutsch](DE-UO-Topic-world-geometry#uo-getworldcell) · [Français](FR-UO-Topic-world-geometry#uo-getworldcell) · [Italiano](IT-UO-Topic-world-geometry#uo-getworldcell) · [Español](ES-UO-Topic-world-geometry#uo-getworldcell) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getworldcell) · [日本語](JA-UO-Topic-world-geometry#uo-getworldcell) · [한국어](KO-UO-Topic-world-geometry#uo-getworldcell)
+
+<a name="uo-getworldcell-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetWorldCell(object? arg0, object? arg1);
+dynamic UO.GetWorldCell(object? arg0, object? arg1, object? arg2);
+```
+
+選択したエリアの拡張地上レコード、地上レコード、およびロードされたワールド アイテムを読み取ります。
+
+<a name="uo-getworldcell-引数"></a>
+### 引数
+
+- `x` — 現在ロードされているマップの X セル。ガンプ内の位置ではなく、世界座標。
+- `y` — 現在ロードされているマップの Y セル。ガンプ内の位置ではなく、世界座標。
+- `map` — カード番号。この引数が選択したフォームに存在しない場合は、現在のマップが使用されます。実際のクライアントは、現在ロードされているマップからタイルを読み取るだけです。
+
+<a name="uo-getworldcell-戻り値"></a>
+### 戻り値
+
+レコードの配列。各 result[i] 要素の形式は次のとおりです。
+
+1 つのレコードの 11 フィールドの配列。インデックスは 0 で始まります:
+
+- `[0] kind` — string: 「ランド」、「静的」、または「object」。
+- `[1] serial` - int: serial 動的アイテム。陸上/静的の場合は 0 です。
+- `[2] graphic` - int: type グラフィックス。
+- `[3] x`、`[4] y` - int: セルの世界座標。
+- `[5] z` - int: ワールドのベースの高さ。
+- `[6] hue` - int: 地面 0 に近い色。
+- `[7] flags` - int: タイルデータ フラグの下位 32 ビット。
+- `[8] name` - string: タイルデータからの名前。
+- `[9] layer` - int: タイルデータからの機器のレイヤー、地面 0 の近く。静的インデックスではありません。
+- `[10] height` - int: タイルデータからの高さ graphic、地面 0 付近。座標Zではありません。
+
+ArrayLength(結果) - セルの数やルート ステップの数ではなく、レコードの数です。結果は空になる可能性があります。 1 つの x/y には、異なる Z を持つ複数のエントリを含めることができます。エントリ "object" には serial があります。エントリ「static」には使用可能な serial がありません。
+
+<a name="uo-getworldcell-動作"></a>
+### 動作
+
+- データは現在ロードされているマップを参照します。別のカードまたは到達不能なセルがあると、空の配列になります。直接タイル クエリでは、さらにマップの不一致が報告される場合があります。 GetWorldCell と GetWorldTilesArray は、そのようなメッセージを表示せずに、すぐに空の配列を返します。
+- 配列インデックスは 0 で始まります。フィールドを読み取る前に、ArrayLength を確認してください。 Z は世界高度を表します。 Layer はタイルデータからの機器プロパティ、index はセル エントリのシリアル番号です。
+- 静的部分は GetStaticTiles を使用します。現在の選択にはマルチ/アイテムも含まれます。ワールド アイテムは、さらに「object」と serial として表示される場合があります。各エントリを一意の項目として扱わないでください。
+- GetWorldTilesArray は、1 000 000 セルの領域を制限します。 0…65535 / 0…255 の外側の座標を超えると、部分的な配列ではなくコマンド エラーが発生します。頻繁にポーリングを行う場合は、小さなエリアを選択してください。
+
+<a name="uo-getworldcell-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getworldcell-1レコードのカウントとリスト---直接スクリプト"></a>
+#### 1。レコードのカウントとリスト - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- GetWorldCell は 1 つのセルを読み取ります。この例の GetWorldTilesArray は、境界線が有効になっている正方形 3×3 を読み取ります。
+- cell[i] は入れ子になった配列です。タイル[0] - カテゴリ、[2] - graphic、[5] - Z。
+
+```csharp
+var cells = UO.GetWorldCell(UO.GetX(), UO.GetY());
+var i = 0;
+while (Truth(i < ArrayLength(cells)))
+{
+    var tile = cells[i];
+    UO.Print(tile[0] + ": " + Convert.ToString(tile[2]) + ", Z=" + Convert.ToString(tile[5]));
+    i = i + 1;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getworldcell-2項目-serial-を持つエントリのみを表示---スクリプト関数"></a>
+#### 2。項目 serial を持つエントリのみを表示 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 領域はコンテナではなく座標によって選択されます。
+- kind="object" チェックは、シリアル項目をグランド/静的項目から分離します。 [1]にはserialが含まれます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var cells = UO.GetWorldCell(UO.GetX(), UO.GetY());
+    var i = 0;
+    while (Truth(i < ArrayLength(cells)))
+    {
+        var tile = cells[i];
+        if (Truth(tile[0] == "object"))
+        {
+            UO.Print("Object serial: " + Convert.ToString(tile[1]));
+        }
+
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getworldcell-3文字の高さでレコードを選択---スクリプト-クラス"></a>
+#### 3。文字の高さでレコードを選択 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- tile[5] と GetZ() は同じワールド高さ単位で比較されます。
+- 等価 Z はベースをフィルタリングしますが、フロア全体の通過可能性や一致を意味するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var cells = UO.GetWorldCell(UO.GetX(), UO.GetY());
+        var i = 0;
+        while (Truth(i < ArrayLength(cells)))
+        {
+            var tile = cells[i];
+            if (Truth(tile[5] == UO.GetZ()))
+            {
+                UO.Print(tile[8]);
+            }
+
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getworldnum"></a>
+## UO.GetWorldNum
+
+[Українська](UO-Topic-world-geometry#uo-getworldnum) · [Русский](RU-UO-Topic-world-geometry#uo-getworldnum) · [English](EN-UO-Topic-world-geometry#uo-getworldnum) · [Deutsch](DE-UO-Topic-world-geometry#uo-getworldnum) · [Français](FR-UO-Topic-world-geometry#uo-getworldnum) · [Italiano](IT-UO-Topic-world-geometry#uo-getworldnum) · [Español](ES-UO-Topic-world-geometry#uo-getworldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getworldnum) · [日本語](JA-UO-Topic-world-geometry#uo-getworldnum) · [한국어](KO-UO-Topic-world-geometry#uo-getworldnum)
+
+<a name="uo-getworldnum-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetWorldNum();
+```
+
+クライアントモデルから現在のカード番号を読み取ります。
+
+<a name="uo-getworldnum-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-getworldnum-戻り値"></a>
+### 戻り値
+
+int — クライアントの現在のカードのインデックス。通常は、0=フェルッカ、1=トランメル、2=イルシェナー、3=マラス、4=トクノ、5=テル・ムールです。ユーザー サーバーは異なるカード セットを使用する場合があります。 0 は本格的なマップであり、エラーの兆候ではありません。
+
+<a name="uo-getworldnum-動作"></a>
+### 動作
+
+- 受信済みのローカルデータを読み込みます。このリクエストはステータスをオープンせず、サーバーに更新の送信を強制しません。死亡、マップの遷移、またはオブジェクトの削除後、2 つの呼び出しの間で値が変化する可能性があります。
+- これらは読み取り関数です。結果を変数に代入すると、スナップショットが保存されます。キャラクターの特性は変わりません。名前では大文字と小文字が区別されません。必要な数の引数を指定して、示されている形式を正確に使用してください。
+
+<a name="uo-getworldnum-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getworldnum-1キャラクターの現在の値を表示---直接スクリプト"></a>
+#### 1。キャラクターの現在の値を表示 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数なしの呼び出しは、self を参照します。 valueには現在のカード番号が格納されます。
+- Convert.ToString は出力する数値を変換するもので、結果の意味は変わりません。
+
+```csharp
+var value = UO.GetWorldNum();
+UO.Print("GetWorldNum: " + Convert.ToString(value));
+```
+
+<a name="uo-getworldnum-2アプリケーション検証での値の使用---スクリプト関数"></a>
+#### 2。アプリケーション検証での値の使用 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 値は引数なしで 1 回読み取られます。現在のカード番号は、表示される計算または条件に使用されます。
+- 数値しきい値はスクリプト条件の例であり、新しいクライアントの制限ではありません。このフィールドには、上記のサーバー単位と制限が格納されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.GetWorldNum();
+    var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), value);
+    UO.Print("Land record length: " + Convert.ToString(ArrayLength(land)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getworldnum-3変化を-1-秒で監視する---スクリプト-クラス"></a>
+#### 3。変化を 1 秒で監視する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 引数なしの両方の呼び出しは、現在の値を読み取ります。 UO.Wait(1000) はショット間にミリ秒単位の一時停止を与えます。
+- 比較される変化は現在のカードの番号です。例は世界を変えることはなく、無限に待つこともありません。この 1 秒以内のイベントは見逃される可能性があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetWorldNum();
+        await Delay(1000);
+        var after = UO.GetWorldNum();
+        if (Truth(before != after))
+        {
+            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getworldtilesarray"></a>
+## UO.GetWorldTilesArray
+
+[Українська](UO-Topic-world-geometry#uo-getworldtilesarray) · [Русский](RU-UO-Topic-world-geometry#uo-getworldtilesarray) · [English](EN-UO-Topic-world-geometry#uo-getworldtilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uo-getworldtilesarray) · [Français](FR-UO-Topic-world-geometry#uo-getworldtilesarray) · [Italiano](IT-UO-Topic-world-geometry#uo-getworldtilesarray) · [Español](ES-UO-Topic-world-geometry#uo-getworldtilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getworldtilesarray) · [日本語](JA-UO-Topic-world-geometry#uo-getworldtilesarray) · [한국어](KO-UO-Topic-world-geometry#uo-getworldtilesarray)
+
+<a name="uo-getworldtilesarray-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetWorldTilesArray(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
+
+選択したエリアの拡張地上レコード、地上レコード、およびロードされたワールド アイテムを読み取ります。
+
+<a name="uo-getworldtilesarray-引数"></a>
+### 引数
+
+- `minX` — 長方形の最初の X 境界線が含まれます。 0…65535。
+- `minY` — 長方形の最初の Y 境界線が含まれます。 0…65535。
+- `maxX` — 2 番目に含まれる境界 X; 2 つの X のうち小さい方/大きい方が自動的に選択されます。
+- `maxY` — 2 番目に含まれる境界 Y; 2 つの Y のうち小さい方/大きい方が自動的に選択されます。
+- `map` — カード番号。この引数が選択したフォームに存在しない場合は、現在のマップが使用されます。実際のクライアントは、現在ロードされているマップからタイルを読み取るだけです。
+
+<a name="uo-getworldtilesarray-戻り値"></a>
+### 戻り値
+
+レコードの配列。各 result[i] 要素の形式は次のとおりです。
+
+1 つのレコードの 11 フィールドの配列。インデックスは 0 で始まります:
+
+- `[0] kind` — string: 「ランド」、「静的」、または「object」。
+- `[1] serial` - int: serial 動的アイテム。陸上/静的の場合は 0 です。
+- `[2] graphic` - int: type グラフィックス。
+- `[3] x`、`[4] y` - int: セルの世界座標。
+- `[5] z` - int: ワールドのベースの高さ。
+- `[6] hue` - int: 地面 0 に近い色。
+- `[7] flags` - int: タイルデータ フラグの下位 32 ビット。
+- `[8] name` - string: タイルデータからの名前。
+- `[9] layer` - int: タイルデータからの機器のレイヤー、地面 0 の近く。静的インデックスではありません。
+- `[10] height` - int: タイルデータからの高さ graphic、地面 0 付近。座標Zではありません。
+
+ArrayLength(結果) - セルの数やルート ステップの数ではなく、レコードの数です。結果は空になる可能性があります。 1 つの x/y には、異なる Z を持つ複数のエントリを含めることができます。エントリ "object" には serial があります。エントリ「static」には使用可能な serial がありません。
+
+<a name="uo-getworldtilesarray-動作"></a>
+### 動作
+
+- データは現在ロードされているマップを参照します。別のカードまたは到達不能なセルがあると、空の配列になります。直接タイル クエリでは、さらにマップの不一致が報告される場合があります。 GetWorldCell と GetWorldTilesArray は、そのようなメッセージを表示せずに、すぐに空の配列を返します。
+- 配列インデックスは 0 で始まります。フィールドを読み取る前に、ArrayLength を確認してください。 Z は世界高度を表します。 Layer はタイルデータからの機器プロパティ、index はセル エントリのシリアル番号です。
+- 静的部分は GetStaticTiles を使用します。現在の選択にはマルチ/アイテムも含まれます。ワールド アイテムは、さらに「object」と serial として表示される場合があります。各エントリを一意の項目として扱わないでください。
+- GetWorldTilesArray は、1 000 000 セルの領域を制限します。 0…65535 / 0…255 の外側の座標を超えると、部分的な配列ではなくコマンド エラーが発生します。頻繁にポーリングを行う場合は、小さなエリアを選択してください。
+
+<a name="uo-getworldtilesarray-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getworldtilesarray-1レコードのカウントとリスト---直接スクリプト"></a>
+#### 1。レコードのカウントとリスト - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- GetWorldCell は 1 つのセルを読み取ります。この例の GetWorldTilesArray は、境界線が有効になっている正方形 3×3 を読み取ります。
+- cell[i] は入れ子になった配列です。タイル[0] - カテゴリ、[2] - graphic、[5] - Z。
+
+```csharp
+var cells = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
+var i = 0;
+while (Truth(i < ArrayLength(cells)))
+{
+    var tile = cells[i];
+    UO.Print(tile[0] + ": " + Convert.ToString(tile[2]) + ", Z=" + Convert.ToString(tile[5]));
+    i = i + 1;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getworldtilesarray-2項目-serial-を持つエントリのみを表示---スクリプト関数"></a>
+#### 2。項目 serial を持つエントリのみを表示 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 領域はコンテナではなく座標によって選択されます。
+- kind="object" チェックは、シリアル項目をグランド/静的項目から分離します。 [1]にはserialが含まれます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var cells = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
+    var i = 0;
+    while (Truth(i < ArrayLength(cells)))
+    {
+        var tile = cells[i];
+        if (Truth(tile[0] == "object"))
+        {
+            UO.Print("Object serial: " + Convert.ToString(tile[1]));
+        }
+
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getworldtilesarray-3文字の高さでレコードを選択---スクリプト-クラス"></a>
+#### 3。文字の高さでレコードを選択 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- tile[5] と GetZ() は同じワールド高さ単位で比較されます。
+- 等価 Z はベースをフィルタリングしますが、フロア全体の通過可能性や一致を意味するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var cells = UO.GetWorldTilesArray(UO.GetX() - 1, UO.GetY() - 1, UO.GetX() + 1, UO.GetY() + 1, UO.WorldNum());
+        var i = 0;
+        while (Truth(i < ArrayLength(cells)))
+        {
+            var tile = cells[i];
+            if (Truth(tile[5] == UO.GetZ()))
+            {
+                UO.Print(tile[8]);
+            }
+
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getx"></a>
+## UO.GetX
+
+[Українська](UO-Topic-world-geometry#uo-getx) · [Русский](RU-UO-Topic-world-geometry#uo-getx) · [English](EN-UO-Topic-world-geometry#uo-getx) · [Deutsch](DE-UO-Topic-world-geometry#uo-getx) · [Français](FR-UO-Topic-world-geometry#uo-getx) · [Italiano](IT-UO-Topic-world-geometry#uo-getx) · [Español](ES-UO-Topic-world-geometry#uo-getx) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getx) · [日本語](JA-UO-Topic-world-geometry#uo-getx) · [한국어](KO-UO-Topic-world-geometry#uo-getx)
+
+<a name="uo-getx-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetX();
+int UO.GetX(object? arg0);
+```
+
+ロードされたオブジェクトまたは現在のキャラクターの X フィールドを読み取ります。
+
+<a name="uo-getx-引数"></a>
+### 引数
+
+- `id` はオブジェクトのシリアル/ID であり、graphic/type ではありません。数値、16 進文字列、標準名 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse または名前 AddObject。エイリアスを設定する必要があります。 Existsで存在を確認します。引数なしで登録されたフォームは self を使用します。
+- `ObjID` はオブジェクトのシリアル/ID であり、graphic/type ではありません。数値、16 進文字列、標準名 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse または名前 AddObject。エイリアスを設定する必要があります。 Existsで存在を確認します。引数なしで登録されたフォームは self を使用します。
+
+<a name="uo-getx-戻り値"></a>
+### 戻り値
+
+int は X 座標です。不明なオブジェクトの場合は、0 が返されます。ゼロも有効な座標です。ワールド オブジェクトのセルで測定されます。これらは画面のピクセルではありません。
+
+<a name="uo-getx-動作"></a>
+### 動作
+
+- クライアントがすでに知っている最新のデータが読み取られます。更新リクエストはサーバーに送信されません。
+- 不明なオブジェクトおよびまだ取得されていないプロパティは、null/空の値を持つ可能性があります。 Exists と特定のアクションの条件を確認してください。
+- 地面上のキャラクターまたはオブジェクトの場合、これはワールド座標です。コンテナ内のアイテムはガンプ内で X/Y 位置を持ちます。このコマンドは、それらをオーナーのワールド座標に変換しません。
+- オブジェクトの現在の座標が読み取られます。保留中のステップは、このコマンドではルート計算に変換されません。
+
+<a name="uo-getx-例-csx"></a>
+### 例 .csx
+
+```csharp
+int x = UO.GetX();
+UO.Print($"X = {x}");
+```
+
+<a name="uo-getx-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getx-1座標を読み取る---直接スクリプト"></a>
+#### 1。座標を読み取る - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数のない形式では、現在の文字である self が選択されます。
+- 位置には、serial ではなく、X の座標が含まれます。
+
+```csharp
+var position = UO.GetX();
+UO.Print("X: " + Convert.ToString(position));
+```
+
+<a name="uo-getx-2選択した文字と比較---スクリプト関数"></a>
+#### 2。選択した文字と比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- lasttarget は、地面にロードされたキャラクターまたはアイテムを指す必要があります。
+- デルタ — 1 つの軸に沿った差。ルートの長さではありません。値は負の値になる可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var other = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(other)))
+    {
+        var delta = UO.GetX(other) - UO.GetX();
+        UO.Print("Difference: " + Convert.ToString(delta));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getx-3ポイントを覚えて後で比較する---スクリプト-クラス"></a>
+#### 3。ポイントを覚えて後で比較する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- id="self" は文字選択の明示的な形式です。 UO.Wait=500 ミリ秒。
+- 比較では、X 軸の変化のみが表示されます。他の軸または回転の変更はここでは考慮されません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetX("self");
+        await Delay(500);
+        var after = UO.GetX("self");
+        if (Truth(before != after))
+        {
+            UO.Print("Coordinate changed");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-gety"></a>
+## UO.GetY
+
+[Українська](UO-Topic-world-geometry#uo-gety) · [Русский](RU-UO-Topic-world-geometry#uo-gety) · [English](EN-UO-Topic-world-geometry#uo-gety) · [Deutsch](DE-UO-Topic-world-geometry#uo-gety) · [Français](FR-UO-Topic-world-geometry#uo-gety) · [Italiano](IT-UO-Topic-world-geometry#uo-gety) · [Español](ES-UO-Topic-world-geometry#uo-gety) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gety) · [日本語](JA-UO-Topic-world-geometry#uo-gety) · [한국어](KO-UO-Topic-world-geometry#uo-gety)
+
+<a name="uo-gety-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetY();
+int UO.GetY(object? arg0);
+```
+
+ロードされたオブジェクトまたは現在のキャラクターの Y フィールドを読み取ります。
+
+<a name="uo-gety-引数"></a>
+### 引数
+
+- `id` はオブジェクトのシリアル/ID であり、graphic/type ではありません。数値、16 進文字列、標準名 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse または名前 AddObject。エイリアスを設定する必要があります。 Existsで存在を確認します。引数なしで登録されたフォームは self を使用します。
+- `ObjID` はオブジェクトのシリアル/ID であり、graphic/type ではありません。数値、16 進文字列、標準名 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse または名前 AddObject。エイリアスを設定する必要があります。 Existsで存在を確認します。引数なしで登録されたフォームは self を使用します。
+
+<a name="uo-gety-戻り値"></a>
+### 戻り値
+
+int は Y 座標です。不明なオブジェクトの場合は、0 が返されます。ゼロも有効な座標です。ワールド オブジェクトのセルで測定されます。これらは画面のピクセルではありません。
+
+<a name="uo-gety-動作"></a>
+### 動作
+
+- クライアントがすでに知っている最新のデータが読み取られます。更新リクエストはサーバーに送信されません。
+- 不明なオブジェクトおよびまだ取得されていないプロパティは、null/空の値を持つ可能性があります。 Exists と特定のアクションの条件を確認してください。
+- 地面上のキャラクターまたはオブジェクトの場合、これはワールド座標です。コンテナ内のアイテムはガンプ内で X/Y 位置を持ちます。このコマンドは、それらをオーナーのワールド座標に変換しません。
+- オブジェクトの現在の座標が読み取られます。保留中のステップは、このコマンドではルート計算に変換されません。
+
+<a name="uo-gety-例-csx"></a>
+### 例 .csx
+
+```csharp
+int y = UO.GetY();
+UO.Print($"Y = {y}");
+```
+
+<a name="uo-gety-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-gety-1座標を読み取る---直接スクリプト"></a>
+#### 1。座標を読み取る - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数のない形式では、現在の文字である self が選択されます。
+- 位置には、serial ではなく、Y の座標が含まれます。
+
+```csharp
+var position = UO.GetY();
+UO.Print("Y: " + Convert.ToString(position));
+```
+
+<a name="uo-gety-2選択した文字と比較---スクリプト関数"></a>
+#### 2。選択した文字と比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- lasttarget は、地面にロードされたキャラクターまたはアイテムを指す必要があります。
+- デルタ — 1 つの軸に沿った差。ルートの長さではありません。値は負の値になる可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var other = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(other)))
+    {
+        var delta = UO.GetY(other) - UO.GetY();
+        UO.Print("Difference: " + Convert.ToString(delta));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gety-3ポイントを覚えて後で比較する---スクリプト-クラス"></a>
+#### 3。ポイントを覚えて後で比較する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- id="self" は文字選択の明示的な形式です。 UO.Wait=500 ミリ秒。
+- 比較では、Y 軸の変化のみが表示されます。他の軸または回転の変更はここでは考慮されません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetY("self");
+        await Delay(500);
+        var after = UO.GetY("self");
+        if (Truth(before != after))
+        {
+            UO.Print("Coordinate changed");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getz"></a>
+## UO.GetZ
+
+[Українська](UO-Topic-world-geometry#uo-getz) · [Русский](RU-UO-Topic-world-geometry#uo-getz) · [English](EN-UO-Topic-world-geometry#uo-getz) · [Deutsch](DE-UO-Topic-world-geometry#uo-getz) · [Français](FR-UO-Topic-world-geometry#uo-getz) · [Italiano](IT-UO-Topic-world-geometry#uo-getz) · [Español](ES-UO-Topic-world-geometry#uo-getz) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getz) · [日本語](JA-UO-Topic-world-geometry#uo-getz) · [한국어](KO-UO-Topic-world-geometry#uo-getz)
+
+<a name="uo-getz-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.GetZ();
+int UO.GetZ(object? arg0);
+```
+
+ロードされたオブジェクトまたは現在のキャラクターの Z フィールドを読み取ります。
+
+<a name="uo-getz-引数"></a>
+### 引数
+
+- `id` はオブジェクトのシリアル/ID であり、graphic/type ではありません。数値、16 進文字列、標準名 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse または名前 AddObject。エイリアスを設定する必要があります。 Existsで存在を確認します。引数なしで登録されたフォームは self を使用します。
+- `ObjID` はオブジェクトのシリアル/ID であり、graphic/type ではありません。数値、16 進文字列、標準名 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse または名前 AddObject。エイリアスを設定する必要があります。 Existsで存在を確認します。引数なしで登録されたフォームは self を使用します。
+
+<a name="uo-getz-戻り値"></a>
+### 戻り値
+
+int は Z の高さです。未知のオブジェクトの場合は、0 が返されます。ゼロも有効な座標です。高さは負の値にすることもできます。これは機器レイヤーや静的インデックスではありません。
+
+<a name="uo-getz-動作"></a>
+### 動作
+
+- クライアントがすでに知っている最新のデータが読み取られます。更新リクエストはサーバーに送信されません。
+- 不明なオブジェクトおよびまだ取得されていないプロパティは、null/空の値を持つ可能性があります。 Exists と特定のアクションの条件を確認してください。
+- 地面上のキャラクターまたはオブジェクトの場合、これはワールド座標です。コンテナ内のアイテムはガンプ内で X/Y 位置を持ちます。このコマンドは、それらをオーナーのワールド座標に変換しません。
+- オブジェクトの現在の座標が読み取られます。保留中のステップは、このコマンドではルート計算に変換されません。
+
+<a name="uo-getz-例-csx"></a>
+### 例 .csx
+
+```csharp
+int z = UO.GetZ();
+UO.Print($"Z = {z}");
+```
+
+<a name="uo-getz-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getz-1座標を読み取る---直接スクリプト"></a>
+#### 1。座標を読み取る - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数のない形式では、現在の文字である self が選択されます。
+- 位置には、serial ではなく、Z の高さが含まれます。
+
+```csharp
+var position = UO.GetZ();
+UO.Print("Z: " + Convert.ToString(position));
+```
+
+<a name="uo-getz-2選択した文字と比較---スクリプト関数"></a>
+#### 2。選択した文字と比較 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- lasttarget は、地面にロードされたキャラクターまたはアイテムを指す必要があります。
+- デルタ — 1 つの軸に沿った差。ルートの長さではありません。値は負の値になる可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var other = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(other)))
+    {
+        var delta = UO.GetZ(other) - UO.GetZ();
+        UO.Print("Difference: " + Convert.ToString(delta));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getz-3ポイントを覚えて後で比較する---スクリプト-クラス"></a>
+#### 3。ポイントを覚えて後で比較する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- id="self" は文字選択の明示的な形式です。 UO.Wait=500 ミリ秒。
+- 比較では、Z 軸の変化のみが表示されます。他の軸または回転の変更はここでは考慮されません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetZ("self");
+        await Delay(500);
+        var after = UO.GetZ("self");
+        if (Truth(before != after))
+        {
+            UO.Print("Coordinate changed");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-isminetile"></a>
+## UO.IsMineTile
+
+[Українська](UO-Topic-world-geometry#uo-isminetile) · [Русский](RU-UO-Topic-world-geometry#uo-isminetile) · [English](EN-UO-Topic-world-geometry#uo-isminetile) · [Deutsch](DE-UO-Topic-world-geometry#uo-isminetile) · [Français](FR-UO-Topic-world-geometry#uo-isminetile) · [Italiano](IT-UO-Topic-world-geometry#uo-isminetile) · [Español](ES-UO-Topic-world-geometry#uo-isminetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-isminetile) · [日本語](JA-UO-Topic-world-geometry#uo-isminetile) · [한국어](KO-UO-Topic-world-geometry#uo-isminetile)
+
+<a name="uo-isminetile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.IsMineTile(object? arg0, object? arg1);
+```
+
+セルの特性をローカル マップ データと照合してチェックします。
+
+<a name="uo-isminetile-引数"></a>
+### 引数
+
+- `x` — 現在のカードの int X セル。画面ピクセルではなく世界座標。
+- `y` — 現在のカードの int Y セル。画面ピクセルではなく世界座標。
+
+<a name="uo-isminetile-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 — 条件に一致するオブジェクトが見つかりました。 0 - そのようなオブジェクトが存在しないか、セル/カードにアクセスできません。
+
+<a name="uo-isminetile-動作"></a>
+### 動作
+
+- AnyTileAt はロードされたセルの TNext チェーンをバイパスします。条件 IsMineTile: StaticFilters.IsRock または洞窟、山、岩を含む名前を含む静的/マルチ (大文字と小文字は区別されません)。
+- このチェックでは、ローカルのタイルデータ/フィルターについて説明します。マイニングされたリソースの可用性、国を越えた能力、範囲、またはマイニングのためのサーバー許可を約束するものではありません。
+
+<a name="uo-isminetile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-isminetile-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- セルの特性をローカル マップ データと照合してチェックします。
+
+```csharp
+UO.Print(UO.IsMineTile(UO.GetX(), UO.GetY()));
+```
+
+<a name="uo-isminetile-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- AnyTileAt はロードされたセルの TNext チェーンをバイパスします。条件 IsMineTile: StaticFilters.IsRock または洞窟、山、岩を含む名前を含む静的/マルチ (大文字と小文字は区別されません)。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX() + 1;
+    var y = UO.GetY();
+    if (Truth(UO.IsMineTile(x, y)))
+    {
+        UO.Print("Local tile predicate matched");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isminetile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- このチェックでは、ローカルのタイルデータ/フィルターについて説明します。マイニングされたリソースの可用性、国を越えた能力、範囲、またはマイニングのためのサーバー許可を約束するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var before = UO.IsMineTile(x, y);
+        UO.Wait(500);
+        UO.Print(before = UO.IsMineTile(x, y));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-istreetile"></a>
+## UO.IsTreeTile
+
+[Українська](UO-Topic-world-geometry#uo-istreetile) · [Русский](RU-UO-Topic-world-geometry#uo-istreetile) · [English](EN-UO-Topic-world-geometry#uo-istreetile) · [Deutsch](DE-UO-Topic-world-geometry#uo-istreetile) · [Français](FR-UO-Topic-world-geometry#uo-istreetile) · [Italiano](IT-UO-Topic-world-geometry#uo-istreetile) · [Español](ES-UO-Topic-world-geometry#uo-istreetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-istreetile) · [日本語](JA-UO-Topic-world-geometry#uo-istreetile) · [한국어](KO-UO-Topic-world-geometry#uo-istreetile)
+
+<a name="uo-istreetile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.IsTreeTile(object? arg0, object? arg1);
+```
+
+セルの特性をローカル マップ データと照合してチェックします。
+
+<a name="uo-istreetile-引数"></a>
+### 引数
+
+- `x` — 現在のカードの int X セル。画面ピクセルではなく世界座標。
+- `y` — 現在のカードの int Y セル。画面ピクセルではなく世界座標。
+
+<a name="uo-istreetile-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 — 条件に一致するオブジェクトが見つかりました。 0 - そのようなオブジェクトが存在しないか、セル/カードにアクセスできません。
+
+<a name="uo-istreetile-動作"></a>
+### 動作
+
+- AnyTileAt はロードされたセルの TNext チェーンをバイパスします。条件 IsTreeTile: StaticFilters.IsTree によってスタティック/マルチが認識されます。
+- このチェックでは、ローカルのタイルデータ/フィルターについて説明します。マイニングされたリソースの可用性、国を越えた能力、範囲、またはマイニングのためのサーバー許可を約束するものではありません。
+
+<a name="uo-istreetile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-istreetile-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- セルの特性をローカル マップ データと照合してチェックします。
+
+```csharp
+UO.Print(UO.IsTreeTile(UO.GetX(), UO.GetY()));
+```
+
+<a name="uo-istreetile-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- AnyTileAt はロードされたセルの TNext チェーンをバイパスします。条件 IsTreeTile: StaticFilters.IsTree によってスタティック/マルチが認識されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX() + 1;
+    var y = UO.GetY();
+    if (Truth(UO.IsTreeTile(x, y)))
+    {
+        UO.Print("Local tile predicate matched");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-istreetile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- このチェックでは、ローカルのタイルデータ/フィルターについて説明します。マイニングされたリソースの可用性、国を越えた能力、範囲、またはマイニングのためのサーバー許可を約束するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var before = UO.IsTreeTile(x, y);
+        UO.Wait(500);
+        UO.Print(before = UO.IsTreeTile(x, y));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-iswatertile"></a>
+## UO.IsWaterTile
+
+[Українська](UO-Topic-world-geometry#uo-iswatertile) · [Русский](RU-UO-Topic-world-geometry#uo-iswatertile) · [English](EN-UO-Topic-world-geometry#uo-iswatertile) · [Deutsch](DE-UO-Topic-world-geometry#uo-iswatertile) · [Français](FR-UO-Topic-world-geometry#uo-iswatertile) · [Italiano](IT-UO-Topic-world-geometry#uo-iswatertile) · [Español](ES-UO-Topic-world-geometry#uo-iswatertile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-iswatertile) · [日本語](JA-UO-Topic-world-geometry#uo-iswatertile) · [한국어](KO-UO-Topic-world-geometry#uo-iswatertile)
+
+<a name="uo-iswatertile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.IsWaterTile(object? arg0, object? arg1);
+```
+
+セルの特性をローカル マップ データと照合してチェックします。
+
+<a name="uo-iswatertile-引数"></a>
+### 引数
+
+- `x` — 現在のカードの int X セル。画面ピクセルではなく世界座標。
+- `y` — 現在のカードの int Y セル。画面ピクセルではなく世界座標。
+
+<a name="uo-iswatertile-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 — 条件に一致するオブジェクトが見つかりました。 0 - そのようなオブジェクトが存在しないか、セル/カードにアクセスできません。
+
+<a name="uo-iswatertile-動作"></a>
+### 動作
+
+- AnyTileAt はロードされたセルの TNext チェーンをバイパスします。条件 IsWaterTile: TileData.IsWet または有効な静的 graphic とフラグ IsWet を持つオブジェクトで着陸します。
+- このチェックでは、ローカルのタイルデータ/フィルターについて説明します。マイニングされたリソースの可用性、国を越えた能力、範囲、またはマイニングのためのサーバー許可を約束するものではありません。
+
+<a name="uo-iswatertile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-iswatertile-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- セルの特性をローカル マップ データと照合してチェックします。
+
+```csharp
+UO.Print(UO.IsWaterTile(UO.GetX(), UO.GetY()));
+```
+
+<a name="uo-iswatertile-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- AnyTileAt はロードされたセルの TNext チェーンをバイパスします。条件 IsWaterTile: TileData.IsWet または有効な静的 graphic とフラグ IsWet を持つオブジェクトで着陸します。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX() + 1;
+    var y = UO.GetY();
+    if (Truth(UO.IsWaterTile(x, y)))
+    {
+        UO.Print("Local tile predicate matched");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-iswatertile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- このチェックでは、ローカルのタイルデータ/フィルターについて説明します。マイニングされたリソースの可用性、国を越えた能力、範囲、またはマイニングのためのサーバー許可を約束するものではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var before = UO.IsWaterTile(x, y);
+        UO.Wait(500);
+        UO.Print(before = UO.IsWaterTile(x, y));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-isworldcellpassable"></a>
+## UO.IsWorldCellPassable
+
+[Українська](UO-Topic-world-geometry#uo-isworldcellpassable) · [Русский](RU-UO-Topic-world-geometry#uo-isworldcellpassable) · [English](EN-UO-Topic-world-geometry#uo-isworldcellpassable) · [Deutsch](DE-UO-Topic-world-geometry#uo-isworldcellpassable) · [Français](FR-UO-Topic-world-geometry#uo-isworldcellpassable) · [Italiano](IT-UO-Topic-world-geometry#uo-isworldcellpassable) · [Español](ES-UO-Topic-world-geometry#uo-isworldcellpassable) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-isworldcellpassable) · [日本語](JA-UO-Topic-world-geometry#uo-isworldcellpassable) · [한국어](KO-UO-Topic-world-geometry#uo-isworldcellpassable)
+
+<a name="uo-isworldcellpassable-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.IsWorldCellPassable(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+```
+
+隣接するワールド セルへの 1 つの遷移をチェックし、高さとともに通過可能フラグを返します。
+
+<a name="uo-isworldcellpassable-引数"></a>
+### 引数
+
+- `CurrX` — ソースセルの必須のワールド X 座標。ロードされたマップ内の整数 0..65535。これはガンプコーディネートではありません。
+- `CurrY` — ソースセルの必須のワールド Y 座標。ロードされたマップ内の整数 0..65535。これはガンプコーディネートではありません。
+- `CurrZ` — 必須の初期高さ −128..127。これは階数ではなく、世界の高さです。無効な高さは拒否され、トリミングされません。
+- `DestX` — ターゲット セルの必須のワールド X 座標。ロードされたマップ内の整数 0..65535。これはガンプコーディネートではありません。
+- `DestY` — ターゲット セルの必須のワールド Y 座標。ロードされたマップ内の整数 0..65535。これはガンプコーディネートではありません。
+- `DestZ` - 必須の入力スペア Z、通常は CurrZ。これは var ではありません。変数は変更されず、必要な下限も設定されません。結果から計算された高さを読み取ります[1]。この橋は常にその高さを返します。引数は Pascal 形式との互換性のために必要です。
+- `WorldNum` — 必須のカード番号: UO.WorldNum()。既知の寸法を持つ現在のマップのみがチェックされます。他のマップは読み込まれません。
+
+<a name="uo-isworldcellpassable-戻り値"></a>
+### 戻り値
+
+2 つの int の配列: [0] - 通過可能性、1 (条件が満たされた)、0 (条件が満たされていない)。 [1] - Z を計算しました。最初の要素のみが論理的です。アレイ自体を true と比較することはできません。身長 0/マイナスも許容されます。 [0]=0 の場合、高さは到達可能性を証明しません。引数を拒否すると、[0, CurrZ] が返されます。
+
+<a name="uo-isworldcellpassable-動作"></a>
+### 動作
+
+- 動きはなく、ドアが開き、十字線もネットワークパケットもありません。既存のローカル ジオメトリが読み取られます。サーバーは後でステップを拒否する可能性があります。 2 つのリクエストには異なる状態が表示される場合があります。
+- 隣接するセルは受け入れられます (X/Y の差は 1 以下です)。より遠くのターゲット、マップを超えている場合、キャラクター/カードがない場合、および IsDestroyed は計算前に拒否します。完全なルートを表示するには、GetPathArray または NewMoveXY を使用します。
+- 同じ有効な X/Y は、衝突チェックなしで [1, CurrZ] を与えます。ステップは必要ありません。これは檻から脱出する能力を試すものではありません。キャラクターの状態と現在のパスファインダー ルールは、隣接するステップに影響します。ロードされたジオメトリがないと拒否される可能性があります。
+
+<a name="uo-isworldcellpassable-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-isworldcellpassable-1東のセルをチェック---直接スクリプト"></a>
+#### 1。東のセルをチェック - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- x/y/z は開始位置、x+1/y は隣接するセル、6 番目のパラメーター z は予備の Z、最後のパラメーターは現在のカードです。 result[0]はresult[1]を使用する前にチェックされます。
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var z = UO.GetZ();
+var result = UO.IsWorldCellPassable(x,y,z,x+1,y,z,UO.WorldNum());
+if (Truth(Truth(result[0]) == true))
+{
+    UO.Print("Passable, Z=" + Convert.ToString(result[1]));
+}
+else
+{
+    UO.Print("Blocked");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isworldcellpassable-2入力引数を変更せずに-z-を読み取る---スクリプト関数"></a>
+#### 2。入力引数を変更せずに Z を読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 呼び出し後、proposedZ は 0 のままです。 targetZ は引数からではなく、結果 [1] から取得されます。失敗した場合、この例では高さについての推論は行われません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = UO.GetX();
+    var y = UO.GetY();
+    var z = UO.GetZ();
+    var proposedZ = 0;
+    var result = UO.IsWorldCellPassable(x, y, z, x, y + 1, proposedZ, UO.WorldNum());
+    if (Truth(result[0] == 1))
+    {
+        var targetZ = result[1];
+        UO.Print("Input=" + Convert.ToString(proposedZ) + "; result=" + Convert.ToString(targetZ));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isworldcellpassable-3フル機能-iscellopen---スクリプトクラス"></a>
+#### 3。フル機能 IsCellOpen - スクリプトクラス
+
+**引数と実行の流れ：**
+
+- Main の下の完全なヘルパーは、ソース X/Y/Z、ターゲット X/Y、およびマップを受け入れます。必要な 6 番目の引数を追加し、配列ではなく int 1/0 のみを返します。したがって、IsCellOpen の結果は true と比較できます。コードはキャラクターを動かしません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var openCell = IsCellOpen(x, y, UO.GetZ(), x + 1, y + 1, UO.WorldNum());
+        if (Truth(Truth(openCell) == true))
+        {
+            UO.Print("Diagonal cell is locally passable");
+        }
+
+        return null;
+    }
+
+    dynamic IsCellOpen(dynamic x, dynamic y, dynamic z, dynamic toX, dynamic toY, dynamic map)
+    {
+        var cellResult = UO.IsWorldCellPassable(x, y, z, toX, toY, z, map);
+        if (Truth(ArrayLength(cellResult) != 2))
+        {
+            return 0;
+        }
+
+        return cellResult[0];
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-losoptions"></a>
+## UO.LOSOptions
+
+[Українська](UO-Topic-world-geometry#uo-losoptions) · [Русский](RU-UO-Topic-world-geometry#uo-losoptions) · [English](EN-UO-Topic-world-geometry#uo-losoptions) · [Deutsch](DE-UO-Topic-world-geometry#uo-losoptions) · [Français](FR-UO-Topic-world-geometry#uo-losoptions) · [Italiano](IT-UO-Topic-world-geometry#uo-losoptions) · [Español](ES-UO-Topic-world-geometry#uo-losoptions) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-losoptions) · [日本語](JA-UO-Topic-world-geometry#uo-losoptions) · [한국어](KO-UO-Topic-world-geometry#uo-losoptions)
+
+<a name="uo-losoptions-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.LOSOptions();
+dynamic UO.LOSOptions(object? arg0);
+```
+
+ローカルパラメータマスクLOSランタイムを読み取るか保存します。
+
+<a name="uo-losoptions-引数"></a>
+### 引数
+
+- `value` - オプションのint;引数なしは読み取り専用です。このスレッドでは、範囲と個々のビットはチェックされません。マイナー byte (値 & 0xFF) はアルゴリズム 1..4 を選択します。 CheckLosCell のマイナー byte の他の値には、3 アルゴリズムが使用されます。アルゴリズム1/2は壁と通行不能をブロックし、3はさらにNoShootをブロックし、4は0x200でのみNoShootを有効にし、0x400でのみ窓の障害物を許可します。ビット 0x100 は、選択されたアルゴリズムの各対角ビーム ステップの両側のセルをさらにチェックします。 value=0 は追加の CheckLosCell/対角チェックを無効にしますが、BadLocations と CheckWorldStep は残ります。たとえば、4+0x100+0x200+0x400 は 3 つのフラグでカスタムを選択します。 setter は、正規化されたアルゴリズムではなく、元の int を保持します。
+
+<a name="uo-losoptions-戻り値"></a>
+### 戻り値
+
+int - 可能な記録後の状態。LosOptions。これはパラメーター コード/マスクであり、bool ではなく、可視性チェックの結果でもありません。
+
+<a name="uo-losoptions-動作"></a>
+### 動作
+
+- ExecuteClientApiCompatibility は状態を割り当てます。 LosOptions には引数が与えられ、同じフィールドが返されます。この呼び出しは CheckLOS を実行せず、壁をチェックしません。
+- 設定はランタイムに属します。これはサーバーの可視性を保証するものではなく、障害物を通り抜ける方法でもありません。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+- マイナー byte (値 & 0xFF) はアルゴリズム 1..4 を選択します。 CheckLosCell のマイナー byte の他の値には、3 アルゴリズムが使用されます。アルゴリズム1/2は壁と通行不能をブロックし、3はさらにNoShootをブロックし、4は0x200でのみNoShootを有効にし、0x400でのみ窓の障害物を許可します。ビット 0x100 は、選択されたアルゴリズムの各対角ビーム ステップの両側のセルをさらにチェックします。 value=0 は追加の CheckLosCell/対角チェックを無効にしますが、BadLocations と CheckWorldStep は残ります。たとえば、4+0x100+0x200+0x400 は 3 つのフラグを持つカスタムを選択します。 setter は、正規化されたアルゴリズムではなく、元の int を保持します。
+- ゼロ以外の長さのビームは、現在ロードされている _world.Map/World.Map のみを読み取ります。 CheckWorldStep を介して、WorldNum == _world.MapIndex とライブ Player.Pathfinder が必要です。別のファセットはロードまたは要求されていません。マップ/キャラクター/パスファインダーがないか、ステップが利用できません - 0。同一の X/Y を除外すると、セルのサイクル全体がスキップされます。X/Y が 0..65535、WorldNum が 0..255 で、abs(Zfrom-Zto)<=20 は、ロードされているカードがなくても、または異なるカード番号があっても、1 を返します。これは、ジオメトリや到達可能性を証明するものではありません。結果はローカルであり、LOS サーバー ソリューションではありません。
+- CheckLosCell は、1 つのセルのロードされた Land/Static/Multi/Item をバイパスします。 ABS(rayZ-land.Z)<=20 の通行不能な土地ブロック。 Static/Multi/Item フラグは、tile.Z-2 .. tile.Z+max(1,Height)+2; の範囲でのみ有効です。許可されたカスタム ウィンドウは、Wall/Impassable/NoShoot がチェックされるまでスキップされます。 X/Y ビームはブレゼンハムを使用し、最大 4096 ステップ。 Z はサーフェス CheckWorldStep から取得され、Zto に補間されません。最終的な高さの許容差は 20 です。
+
+<a name="uo-losoptions-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-losoptions-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ローカルパラメータマスクLOSランタイムを読み取るか保存します。
+
+```csharp
+UO.Print(UO.LOSOptions());
+```
+
+<a name="uo-losoptions-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- ExecuteClientApiCompatibility は状態を割り当てます。 LosOptions には引数が与えられ、同じフィールドが返されます。この呼び出しは CheckLOS を実行せず、壁をチェックしません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.LOSOptions();
+    UO.Print(UO.LOSOptions(0));
+    UO.LOSOptions(before);
+    return null;
+}
+```
+
+<a name="uo-losoptions-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 設定はランタイムに属します。これはサーバーの可視性を保証するものではなく、障害物を通り抜ける方法でもありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var original = UO.LOSOptions();
+        UO.LOSOptions(original);
+        UO.Print(Convert.ToString(UO.LOSOptions() == original));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-privategettile"></a>
+## UO.PrivateGetTile
+
+[Українська](UO-Topic-world-geometry#uo-privategettile) · [Русский](RU-UO-Topic-world-geometry#uo-privategettile) · [English](EN-UO-Topic-world-geometry#uo-privategettile) · [Deutsch](DE-UO-Topic-world-geometry#uo-privategettile) · [Français](FR-UO-Topic-world-geometry#uo-privategettile) · [Italiano](IT-UO-Topic-world-geometry#uo-privategettile) · [Español](ES-UO-Topic-world-geometry#uo-privategettile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-privategettile) · [日本語](JA-UO-Topic-world-geometry#uo-privategettile) · [한국어](KO-UO-Topic-world-geometry#uo-privategettile)
+
+<a name="uo-privategettile-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+string UO.PrivateGetTile(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
+
+ローカル セル内の指定された範囲で最初の graphic を検索します。
+
+<a name="uo-privategettile-引数"></a>
+### 引数
+
+- `x` — 現在のマップの int ワールド座標。
+- `y` — 現在のマップの int ワールド座標。
+- `unknown` — 従来のパラメーター int は構文内に保持されますが、ブリッジはそれを使用しません。
+- `minTile` - int 包含境界 graphic。順序は自動的に変更されません。 minTile>maxTile が一致しません。
+- `maxTile` - int 包含境界 graphic。順序は自動的に変更されません。 minTile>maxTile が一致しません。
+
+<a name="uo-privategettile-戻り値"></a>
+### 戻り値
+
+string 最初に一致したgraphicの「0xXXXX」; 「0x0000」 - 一致しないか、マップがロードされていません。実際のgraphic=0 もこの表現を持ちます。
+
+<a name="uo-privategettile-動作"></a>
+### 動作
+
+- PrivateGetTile は、すべてのセル オブジェクトの TNext チェーンをマップ順に走査し、graphic>=minTile && graphic<=maxTile を比較します。静的のみフィルタリングされず、hue/高さは考慮されません。
+- パスファインダー/サーバー要求はありません。正確に構造化されたジオメトリを作成するには、GetWorldCell/ReadStaticsXY を使用します。不足しているカードのガードは、以前の不一致のセンチネルを返します。
+
+<a name="uo-privategettile-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-privategettile-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ローカル セル内の指定された範囲で最初の graphic を検索します。
+
+```csharp
+UO.Print(UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535));
+```
+
+<a name="uo-privategettile-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- PrivateGetTile は、すべてのセル オブジェクトの TNext チェーンをマップ順に走査し、graphic>=minTile && graphic<=maxTile を比較します。静的のみフィルタリングされず、hue/高さは考慮されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0x0E21, 0x0E21));
+    return null;
+}
+```
+
+<a name="uo-privategettile-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- パスファインダー/サーバー要求はありません。正確に構造化されたジオメトリを作成するには、GetWorldCell/ReadStaticsXY を使用します。不足しているカードのガードは、以前の不一致のセンチネルを返します。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tile = UO.PrivateGetTile(UO.GetX(), UO.GetY(), 0, 0, 65535);
+        if (Truth(tile != "0x0000"))
+        {
+            UO.Print(tile);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-readstaticsxy"></a>
+## UO.ReadStaticsXY
+
+[Українська](UO-Topic-world-geometry#uo-readstaticsxy) · [Русский](RU-UO-Topic-world-geometry#uo-readstaticsxy) · [English](EN-UO-Topic-world-geometry#uo-readstaticsxy) · [Deutsch](DE-UO-Topic-world-geometry#uo-readstaticsxy) · [Français](FR-UO-Topic-world-geometry#uo-readstaticsxy) · [Italiano](IT-UO-Topic-world-geometry#uo-readstaticsxy) · [Español](ES-UO-Topic-world-geometry#uo-readstaticsxy) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-readstaticsxy) · [日本語](JA-UO-Topic-world-geometry#uo-readstaticsxy) · [한국어](KO-UO-Topic-world-geometry#uo-readstaticsxy)
+
+<a name="uo-readstaticsxy-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ReadStaticsXY(object? arg0, object? arg1, object? arg2);
+```
+
+セル内の現在のカードのフラット静的レコードを読み取ります。
+
+<a name="uo-readstaticsxy-引数"></a>
+### 引数
+
+- `X` — セルの int ワールド座標。
+- `Y` — セルの int ワールド座標。
+- `WorldNum` — int 現在のカード番号。別のマップはロードされず、空の配列が返されます。
+
+<a name="uo-readstaticsxy-戻り値"></a>
+### 戻り値
+
+配列 int、トリプル [graphic, Z, hue, graphic, Z, hue, ...]。マップなし/不一致 WorldNum は空の配列です。
+
+<a name="uo-readstaticsxy-動作"></a>
+### 動作
+
+- Bridge.GetStaticTiles には、セルの TNext チェーンからの Static、Multi、Item が含まれます。土地は除きます。これは、Pascal レコードや、ネストされた 3 要素レコードの配列ではありません。
+- レコード数 = ArrayLength(結果)/3。ダウンロードされたデータのみが読み取られます。サーバーに対する未知のジオメトリのリクエストはありません。
+
+<a name="uo-readstaticsxy-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-readstaticsxy-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- セル内の現在のカードのフラット静的レコードを読み取ります。
+
+```csharp
+var records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
+UO.Print(UO.GetArrayLength(records) / 3);
+```
+
+<a name="uo-readstaticsxy-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- Bridge.GetStaticTiles には、セルの TNext チェーンからの Static、Multi、Item が含まれます。土地は除きます。これは、Pascal レコードや、ネストされた 3 要素レコードの配列ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), UO.WorldNum());
+    if (Truth(UO.GetArrayLength(records) >= 3))
+    {
+        UO.Print(records[0]);
+        UO.Print(records[1]);
+        UO.Print(records[2]);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-readstaticsxy-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- レコード数 = ArrayLength(結果)/3。ダウンロードされたデータのみが読み取られます。サーバーに対する未知のジオメトリのリクエストはありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var map = UO.WorldNum();
+        var records = UO.ReadStaticsXY(UO.GetX(), UO.GetY(), map);
+        var i = 0;
+        while (Truth(i + 2 < UO.GetArrayLength(records)))
+        {
+            UO.Print(Convert.ToString(records[i]) + " " + Convert.ToString(records[i + 1]) + " " + Convert.ToString(records[i + 2]));
+            i = i + 3;
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-removeuserstatic"></a>
+## UO.RemoveUserStatic
+
+[Українська](UO-Topic-world-geometry#uo-removeuserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-removeuserstatic) · [English](EN-UO-Topic-world-geometry#uo-removeuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-removeuserstatic) · [Français](FR-UO-Topic-world-geometry#uo-removeuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-removeuserstatic) · [Español](ES-UO-Topic-world-geometry#uo-removeuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-removeuserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-removeuserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-removeuserstatic)
+
+<a name="uo-removeuserstatic-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.RemoveUserStatic(object? arg0);
+```
+
+カスタム静的エントリを削除します。 ID.
+
+<a name="uo-removeuserstatic-引数"></a>
+### 引数
+
+- `ID` - int ID、返された AddUserStatic; graphic/type ではありません。
+
+<a name="uo-removeuserstatic-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 - レコードが削除されました、0 - ID が見つかりませんでした。
+
+<a name="uo-removeuserstatic-動作"></a>
+### 動作
+
+- 最初の状態。UserStatics。削除します。削除が成功した場合のみ、bridge.RemoveUserStatic(id) が呼び出されます。削除は標準の静的マップ ファイルには適用されません。
+- ローカルのカスタム ジオメトリが現在の状態から削除されます。サーバー項目およびその他の ID 項目は変更されません。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-removeuserstatic-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-removeuserstatic-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- カスタム静的エントリを削除します。 ID.
+
+```csharp
+UO.Print(UO.RemoveUserStatic(1));
+```
+
+<a name="uo-removeuserstatic-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 最初の状態。UserStatics。削除します。削除が成功した場合のみ、bridge.RemoveUserStatic(id) が呼び出されます。削除は標準の静的マップ ファイルには適用されません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.UserStaticExists(1)))
+    {
+        UO.Print(UO.RemoveUserStatic(1));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-removeuserstatic-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- ローカルのカスタム ジオメトリが現在の状態から削除されます。サーバー項目およびその他の ID 項目は変更されません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var records = UO.GetUserStatics();
+        if (Truth(UO.GetArrayLength(records) > 0))
+        {
+            var id = records[0][0];
+            UO.Print(UO.RemoveUserStatic(id));
+            UO.Print(UO.UserStaticExists(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-userstaticexists"></a>
+## UO.UserStaticExists
+
+[Українська](UO-Topic-world-geometry#uo-userstaticexists) · [Русский](RU-UO-Topic-world-geometry#uo-userstaticexists) · [English](EN-UO-Topic-world-geometry#uo-userstaticexists) · [Deutsch](DE-UO-Topic-world-geometry#uo-userstaticexists) · [Français](FR-UO-Topic-world-geometry#uo-userstaticexists) · [Italiano](IT-UO-Topic-world-geometry#uo-userstaticexists) · [Español](ES-UO-Topic-world-geometry#uo-userstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-userstaticexists) · [日本語](JA-UO-Topic-world-geometry#uo-userstaticexists) · [한국어](KO-UO-Topic-world-geometry#uo-userstaticexists)
+
+<a name="uo-userstaticexists-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.UserStaticExists(object? arg0);
+```
+
+ユーザーの静的レコードに ID が存在するかどうかを確認します。
+
+<a name="uo-userstaticexists-引数"></a>
+### 引数
+
+- `id` — int ID AddUserStatic; graphic/type ではなく、serial ではありません。
+
+<a name="uo-userstaticexists-戻り値"></a>
+### 戻り値
+
+数値フラグ int: 1 - キーは状態にあります。 UserStatics、0 - 不在。
+
+<a name="uo-userstaticexists-動作"></a>
+### 動作
+
+- 実行時辞書では ContainsKey のみがチェックされます。マップ上のオブジェクトの可視性、ブリッジ オブジェクトの正常な作成、およびサーバー ワールドはチェックされません。
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+
+<a name="uo-userstaticexists-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-userstaticexists-1直接呼び出し---直接スクリプト"></a>
+#### 1。直接呼び出し - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ユーザーの静的レコードに ID が存在するかどうかを確認します。
+
+```csharp
+UO.Print(UO.UserStaticExists(1));
+```
+
+<a name="uo-userstaticexists-2明示的なオプション---スクリプト関数"></a>
+#### 2。明示的なオプション - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 実行時辞書では ContainsKey のみがチェックされます。マップ上のオブジェクトの可視性、ブリッジ オブジェクトの正常な作成、およびサーバー ワールドはチェックされません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.UserStaticExists(1)))
+    {
+        UO.Print(UO.GetUserStatic(1));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-userstaticexists-3完全なヘルパー関数---スクリプト-クラス"></a>
+#### 3。完全なヘルパー関数 - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var records = UO.GetUserStatics();
+        if (Truth(UO.GetArrayLength(records) > 0))
+        {
+            UO.Print(UO.UserStaticExists(records[0][0]));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-worldnum"></a>
+## UO.WorldNum
+
+[Українська](UO-Topic-world-geometry#uo-worldnum) · [Русский](RU-UO-Topic-world-geometry#uo-worldnum) · [English](EN-UO-Topic-world-geometry#uo-worldnum) · [Deutsch](DE-UO-Topic-world-geometry#uo-worldnum) · [Français](FR-UO-Topic-world-geometry#uo-worldnum) · [Italiano](IT-UO-Topic-world-geometry#uo-worldnum) · [Español](ES-UO-Topic-world-geometry#uo-worldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-worldnum) · [日本語](JA-UO-Topic-world-geometry#uo-worldnum) · [한국어](KO-UO-Topic-world-geometry#uo-worldnum)
+
+<a name="uo-worldnum-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.WorldNum();
+```
+
+クライアントモデルから現在のカード番号を読み取ります。
+
+<a name="uo-worldnum-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-worldnum-戻り値"></a>
+### 戻り値
+
+int — クライアントの現在のカードのインデックス。通常は、0=フェルッカ、1=トランメル、2=イルシェナー、3=マラス、4=トクノ、5=テル・ムールです。ユーザー サーバーは異なるカード セットを使用する場合があります。 0 は本格的なマップであり、エラーの兆候ではありません。
+
+<a name="uo-worldnum-動作"></a>
+### 動作
+
+- 受信済みのローカルデータを読み込みます。このリクエストはステータスをオープンせず、サーバーに更新の送信を強制しません。死亡、マップの遷移、またはオブジェクトの削除後、2 つの呼び出しの間で値が変化する可能性があります。
+- これらは読み取り関数です。結果を変数に代入すると、スナップショットが保存されます。キャラクターの特性は変わりません。名前では大文字と小文字が区別されません。必要な数の引数を指定して、示されている形式を正確に使用してください。
+
+<a name="uo-worldnum-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-worldnum-1キャラクターの現在の値を表示---直接スクリプト"></a>
+#### 1。キャラクターの現在の値を表示 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- 引数なしの呼び出しは、self を参照します。 valueには現在のカード番号が格納されます。
+- Convert.ToString は出力する数値を変換するもので、結果の意味は変わりません。
+
+```csharp
+var value = UO.WorldNum();
+UO.Print("WorldNum: " + Convert.ToString(value));
+```
+
+<a name="uo-worldnum-2アプリケーション検証での値の使用---スクリプト関数"></a>
+#### 2。アプリケーション検証での値の使用 - スクリプト関数
+
+**引数と実行の流れ：**
+
+- 値は引数なしで 1 回読み取られます。現在のカード番号は、表示される計算または条件に使用されます。
+- 数値しきい値はスクリプト条件の例であり、新しいクライアントの制限ではありません。このフィールドには、上記のサーバー単位と制限が格納されます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.WorldNum();
+    var land = UO.GetLandscapeTile(UO.GetX(), UO.GetY(), value);
+    UO.Print("Land record length: " + Convert.ToString(ArrayLength(land)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-worldnum-3変化を-1-秒で監視する---スクリプト-クラス"></a>
+#### 3。変化を 1 秒で監視する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 引数なしの両方の呼び出しは、現在の値を読み取ります。 UO.Wait(1000) はショット間にミリ秒単位の一時停止を与えます。
+- 比較される変化は現在のカードの番号です。例は世界を変えることはなく、無限に待つこともありません。この 1 秒以内のイベントは見逃される可能性があります。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.WorldNum();
+        await Delay(1000);
+        var after = UO.WorldNum();
+        if (Truth(before != after))
+        {
+            UO.Print("Before: " + Convert.ToString(before) + "; after: " + Convert.ToString(after));
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

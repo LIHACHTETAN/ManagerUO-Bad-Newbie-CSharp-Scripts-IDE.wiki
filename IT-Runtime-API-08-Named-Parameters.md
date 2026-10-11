@@ -7,196 +7,196 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](IT-API-UO-Backpack)
+### [UO.Backpack](IT-UO-Topic-containers#uo-backpack)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Restituisce ID dello zaino del personaggio attuale.
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](IT-API-UO-Connected)
+### [UO.Connected](IT-UO-Topic-client-connection#uo-connected)
 
 [Cliente e connessione](IT-UO-Topic-client-connection)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](IT-API-UO-Dir)
+### [UO.Dir](IT-UO-Topic-movement#uo-dir)
 
 [Movimento](IT-UO-Topic-movement)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](IT-API-UO-Direction)
+### [UO.Direction](IT-UO-Topic-movement#uo-direction)
 
 [Movimento](IT-UO-Topic-movement)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](IT-API-UO-FindItem)
+### [UO.FindItem](IT-UO-Topic-search#uo-finditem)
 
 [Cerca](IT-UO-Topic-search)
 
 Restituisce ID dell'ultimo oggetto trovato tramite FindType , FindTypeEx o FindTypesArrayEx .
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](IT-API-UO-Followers)
+### [UO.Followers](IT-UO-Topic-mobiles#uo-followers)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](IT-API-UO-FollowersMax)
+### [UO.FollowersMax](IT-UO-Topic-mobiles#uo-followersmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](IT-API-UO-GetFollowers)
+### [UO.GetFollowers](IT-UO-Topic-mobiles#uo-getfollowers)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](IT-API-UO-GetFollowersMax)
+### [UO.GetFollowersMax](IT-UO-Topic-mobiles#uo-getfollowersmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](IT-API-UO-GetGold)
+### [UO.GetGold](IT-UO-Topic-character#uo-getgold)
 
 [Carattere](IT-UO-Topic-character)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](IT-API-UO-GetPetsCurrent)
+### [UO.GetPetsCurrent](IT-UO-Topic-mobiles#uo-getpetscurrent)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](IT-API-UO-GetPetsMax)
+### [UO.GetPetsMax](IT-UO-Topic-mobiles#uo-getpetsmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](IT-API-UO-GetWorldNum)
+### [UO.GetWorldNum](IT-UO-Topic-world-geometry#uo-getworldnum)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](IT-API-UO-Gold)
+### [UO.Gold](IT-UO-Topic-character-Part-2#uo-gold)
 
 [Carattere](IT-UO-Topic-character)
 
 Restituisce l'attuale quantità di oro del personaggio (come visualizzato nella finestra di stato).
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](IT-API-UO-IsMoving)
+### [UO.IsMoving](IT-UO-Topic-movement#uo-ismoving)
 
 [Movimento](IT-UO-Topic-movement)
 
 Legge lo stato di movimento attuale del personaggio: 1 - in movimento, 0 - non in movimento. La lettura in sé non innesca il movimento.
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](IT-API-UO-IsOnline)
+### [UO.IsOnline](IT-UO-Topic-client-connection#uo-isonline)
 
 [Cliente e connessione](IT-UO-Topic-client-connection)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](IT-API-UO-LastStatus)
+### [UO.LastStatus](IT-UO-Topic-character-Part-3#uo-laststatus)
 
 [Carattere](IT-UO-Topic-character)
 
 Restituisce il numero di serie (ID) dell'ultimo cellulare o oggetto per il quale è stato ottenuto lo stato.
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](IT-API-UO-LastTarget)
+### [UO.LastTarget](IT-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](IT-UO-Topic-targeting)
 
 Restituisce il numero di serie (ID) dell'ultimo oggetto o cellulare preso di mira.
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](IT-API-UO-Moving)
+### [UO.Moving](IT-UO-Topic-movement#uo-moving)
 
 [Movimento](IT-UO-Topic-movement)
 
 Legge lo stato di movimento attuale del personaggio: 1 - in movimento, 0 - non in movimento. La lettura in sé non innesca il movimento.
 
 <a id="api-uo-name"></a>
-### [UO.Name](IT-API-UO-Name)
+### [UO.Name](IT-UO-Topic-items#uo-name)
 
 [Oggetti](IT-UO-Topic-items)
 
 Per impostare i nomi delle liste di acquisto e vendita delle squadre Buy, Sell, liste di capi di abbigliamento delle squadre Dress, Arm, tipi e oggetti individuali, squadre AddObject, AddType, vengono utilizzati i nomi che l'utente fornisce.
 
 <a id="api-uo-online"></a>
-### [UO.Online](IT-API-UO-Online)
+### [UO.Online](IT-UO-Topic-client-connection#uo-online)
 
 [Cliente e connessione](IT-UO-Topic-client-connection)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](IT-API-UO-PetsCurrent)
+### [UO.PetsCurrent](IT-UO-Topic-mobiles#uo-petscurrent)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Restituisce il numero attuale di animali domestici/seguaci del personaggio.
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](IT-API-UO-PetsMax)
+### [UO.PetsMax](IT-UO-Topic-mobiles#uo-petsmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Restituisce il numero massimo di animali/seguaci che un personaggio può avere.
 
 <a id="api-uo-self"></a>
-### [UO.Self](IT-API-UO-Self)
+### [UO.Self](IT-UO-Topic-character-Part-3#uo-self)
 
 [Carattere](IT-UO-Topic-character)
 
 Restituisce serial (ID) del personaggio corrente (giocatore).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](IT-API-UO-WorldNum)
+### [UO.WorldNum](IT-UO-Topic-world-geometry#uo-worldnum)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
 Restituisce il numero del mondo corrente (sfaccettatura) in cui si trova il personaggio.
 
 <a id="api-uo-x"></a>
-### [UO.X](IT-API-UO-X)
+### [UO.X](IT-UO-Topic-world-geometry-Part-2#uo-x)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-y"></a>
-### [UO.Y](IT-API-UO-Y)
+### [UO.Y](IT-UO-Topic-world-geometry-Part-2#uo-y)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
 Legge il valore registrato dello stato corrente del carattere/client o del runtime. La tipologia è specificata nella firma; per scrivere utilizzare l'apposito metodo Set se registrato.
 
 <a id="api-uo-z"></a>
-### [UO.Z](IT-API-UO-Z)
+### [UO.Z](IT-UO-Topic-world-geometry-Part-2#uo-z)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 

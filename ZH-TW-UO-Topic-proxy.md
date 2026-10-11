@@ -10,17 +10,17 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| UseProxy | [UO.UseProxy](ZH-TW-API-UO-UseProxy) |
-| ProxyIP | [UO.ProxyIP](ZH-TW-API-UO-ProxyIP) |
-| ProxyPort | [UO.ProxyPort](ZH-TW-API-UO-ProxyPort) |
-| Authentication | [UO.UseProxy](ZH-TW-API-UO-UseProxy) |
+| UseProxy | [UO.UseProxy](ZH-TW-UO-Topic-proxy#uo-useproxy) |
+| ProxyIP | [UO.ProxyIP](ZH-TW-UO-Topic-proxy#uo-proxyip) |
+| ProxyPort | [UO.ProxyPort](ZH-TW-UO-Topic-proxy#uo-proxyport) |
+| Authentication | [UO.UseProxy](ZH-TW-UO-Topic-proxy#uo-useproxy) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 代理配置
 
-[UO.UseProxy](ZH-TW-API-UO-UseProxy) · [UO.ProxyIP](ZH-TW-API-UO-ProxyIP) · [UO.ProxyPort](ZH-TW-API-UO-ProxyPort)
+[UO.UseProxy](ZH-TW-UO-Topic-proxy#uo-useproxy) · [UO.ProxyIP](ZH-TW-UO-Topic-proxy#uo-proxyip) · [UO.ProxyPort](ZH-TW-UO-Topic-proxy#uo-proxyport)
 
 ## 關於該主題的範例
 
@@ -28,7 +28,7 @@
 
 ### UO.ProxyIP
 
-[參數、結果及所有場景](ZH-TW-API-UO-ProxyIP)
+[參數、結果及所有場景](ZH-TW-UO-Topic-proxy#uo-proxyip)
 
 ```csharp
 return UO.ProxyIP();
@@ -36,8 +36,396 @@ return UO.ProxyIP();
 
 ### UO.ProxyPort
 
-[參數、結果及所有場景](ZH-TW-API-UO-ProxyPort)
+[參數、結果及所有場景](ZH-TW-UO-Topic-proxy#uo-proxyport)
 
 ```csharp
 return UO.ProxyPort();
+```
+
+## 完整指令說明
+
+---
+
+<a name="uo-proxyip"></a>
+## UO.ProxyIP
+
+[Українська](UO-Topic-proxy#uo-proxyip) · [Русский](RU-UO-Topic-proxy#uo-proxyip) · [English](EN-UO-Topic-proxy#uo-proxyip) · [Deutsch](DE-UO-Topic-proxy#uo-proxyip) · [Français](FR-UO-Topic-proxy#uo-proxyip) · [Italiano](IT-UO-Topic-proxy#uo-proxyip) · [Español](ES-UO-Topic-proxy#uo-proxyip) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyip) · [日本語](JA-UO-Topic-proxy#uo-proxyip) · [한국어](KO-UO-Topic-proxy#uo-proxyip)
+
+<a name="uo-proxyip-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.ProxyIP();
+```
+
+讀取目前設定檔的代理位址以在連接之前驗證所選路由。
+
+<a name="uo-proxyip-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-proxyip-傳回值"></a>
+### 傳回值
+
+string：指定的 IP 或 DNS 代理名稱。用於直接連接的空字串。 DNS-name 這裡沒有轉換為IP；這不是遊戲伺服器位址。
+
+<a name="uo-proxyip-行為"></a>
+### 行為
+
+- 沒有參數。讀取此會話擁有者的設置，包括在沒有連接的情況下。不啟用或停用代理、不存取代理、不重新連線或洩漏密碼。沒有託管代理程式的常規 Full 傳回直接連線值。若要套用連線更改，請變更設定檔並重新啟動其會話。此設定檔用於登入和遊戲連線。
+
+<a name="uo-proxyip-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-proxyip-1-uoproxyip---1---直接脚本"></a>
+#### 1。 UO.ProxyIP - 1 - 直接脚本
+
+**參數與執行流程：**
+
+- Main 返回目前設定。對於 proxy.example.invalid:1080，位址為“proxy.example.invalid”，連接埠1080，UseProxy == 1。對於直接連接，分別為「」、0、0。範例域是存根，而不是工作代理。
+
+```csharp
+return UO.ProxyIP();
+```
+
+<a name="uo-proxyip-2-uoproxyip--2--腳本函數"></a>
+#### 2。 UO.ProxyIP — 2 — 腳本函數
+
+**參數與執行流程：**
+
+- 此數組包含兩個完全匹配的已解析位址。只有當 UseProxy == 1 時，循環才會比較配置的名稱，如果匹配則回傳 1，否則回傳 0。將名稱替換為您自己的名稱。這是配置檢查，而不是遠端代理的真實性。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    dynamic[] allowed = new dynamic[checked((int)(1) + 1)];
+    allowed[0] = "proxy.example.invalid";
+    allowed[1] = "127.0.0.1";
+    if (Truth(UO.UseProxy()))
+    {
+        var index = 0;
+        while (Truth(index < ArrayLength(allowed)))
+        {
+            if (Truth(UO.ProxyIP() == allowed[index]))
+            {
+                return 1;
+            }
+
+            index = index + 1;
+        }
+    }
+
+    return 0;
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-proxyip-3-uoproxyip---3---場景類"></a>
+#### 3。 UO.ProxyIP - 3 - 場景類
+
+**參數與執行流程：**
+
+- RequireRoute 接收位址=“proxy.example.invalid”，連接埠=1080。檢查直到 UO.Connect 的所有三個設定。不匹配導致 0 沒有連接。比賽要求連接並給予1；這是一個請求，而不是進入遊戲的確認。更換兩個插頭； UO.Connected 單獨檢查。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-proxyport"></a>
+## UO.ProxyPort
+
+[Українська](UO-Topic-proxy#uo-proxyport) · [Русский](RU-UO-Topic-proxy#uo-proxyport) · [English](EN-UO-Topic-proxy#uo-proxyport) · [Deutsch](DE-UO-Topic-proxy#uo-proxyport) · [Français](FR-UO-Topic-proxy#uo-proxyport) · [Italiano](IT-UO-Topic-proxy#uo-proxyport) · [Español](ES-UO-Topic-proxy#uo-proxyport) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyport) · [日本語](JA-UO-Topic-proxy#uo-proxyport) · [한국어](KO-UO-Topic-proxy#uo-proxyport)
+
+<a name="uo-proxyport-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.ProxyPort();
+```
+
+讀取目前設定檔的代理埠以檢查位址/連接埠對。
+
+<a name="uo-proxyport-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-proxyport-傳回值"></a>
+### 傳回值
+
+int: 1..65535中配置的代理埠； 0 用於直接連接。這不是遊戲伺服器連接埠。
+
+<a name="uo-proxyport-行為"></a>
+### 行為
+
+- 沒有參數。讀取此會話擁有者的設置，包括在沒有連接的情況下。不啟用或停用代理、不存取代理、不重新連線或洩漏密碼。沒有託管代理程式的常規 Full 傳回直接連線值。若要套用連線更改，請變更設定檔並重新啟動其會話。此設定檔用於登入和遊戲連線。
+
+<a name="uo-proxyport-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-proxyport-1-uoproxyport---1---直接脚本"></a>
+#### 1。 UO.ProxyPort - 1 - 直接脚本
+
+**參數與執行流程：**
+
+- Main 返回目前設定。對於 proxy.example.invalid:1080，位址為“proxy.example.invalid”，連接埠1080，UseProxy == 1。對於直接連接，分別為「」、0、0。範例域是存根，而不是工作代理。
+
+```csharp
+return UO.ProxyPort();
+```
+
+<a name="uo-proxyport-2-uoproxyport--2--腳本函數"></a>
+#### 2。 UO.ProxyPort — 2 — 腳本函數
+
+**參數與執行流程：**
+
+- RouteLabel 建構已設定路由的簽章：位址：連接埠或直接連接的「direct」。登入名稱和密碼不可讀。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    return RouteLabel();
+    return null;
+}
+
+dynamic RouteLabel()
+{
+    if (Truth(UO.UseProxy()))
+    {
+        return UO.ProxyIP() + ":" + Convert.ToString(UO.ProxyPort());
+    }
+
+    return "direct";
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-proxyport-3-uoproxyport---3---場景類"></a>
+#### 3。 UO.ProxyPort - 3 - 場景類
+
+**參數與執行流程：**
+
+- RequireRoute 接收位址=“proxy.example.invalid”，連接埠=1080。檢查直到 UO.Connect 的所有三個設定。不匹配導致 0 沒有連接。比賽要求連接並給予1；這是一個請求，而不是進入遊戲的確認。更換兩個插頭； UO.Connected 單獨檢查。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useproxy"></a>
+## UO.UseProxy
+
+[Українська](UO-Topic-proxy#uo-useproxy) · [Русский](RU-UO-Topic-proxy#uo-useproxy) · [English](EN-UO-Topic-proxy#uo-useproxy) · [Deutsch](DE-UO-Topic-proxy#uo-useproxy) · [Français](FR-UO-Topic-proxy#uo-useproxy) · [Italiano](IT-UO-Topic-proxy#uo-useproxy) · [Español](ES-UO-Topic-proxy#uo-useproxy) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-useproxy) · [日本語](JA-UO-Topic-proxy#uo-useproxy) · [한국어](KO-UO-Topic-proxy#uo-useproxy)
+
+<a name="uo-useproxy-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.UseProxy();
+```
+
+檢查此會話是否配置為透過代理連線。
+
+<a name="uo-useproxy-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-useproxy-傳回值"></a>
+### 傳回值
+
+若配置了代理，則為int 1 (true)，否則為0 (false)。在 C# 中檢查 if (result != 0) 或 if (result == 1); result 的類型為 int，因此不允許 if (result) 和與 true 進行比較。該單位不確認代理可用性或成功授權。
+
+<a name="uo-useproxy-行為"></a>
+### 行為
+
+- 沒有參數。讀取此會話擁有者的設置，包括在沒有連接的情況下。不啟用或停用代理、不存取代理、不重新連線或洩漏密碼。沒有託管代理程式的常規 Full 傳回直接連線值。若要套用連線更改，請變更設定檔並重新啟動其會話。此設定檔用於登入和遊戲連線。
+
+<a name="uo-useproxy-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-useproxy-1-uouseproxy---1---直接脚本"></a>
+#### 1。 UO.UseProxy - 1 - 直接脚本
+
+**參數與執行流程：**
+
+- Main 返回目前設定。對於 proxy.example.invalid:1080，位址為“proxy.example.invalid”，連接埠1080，UseProxy == 1。對於直接連接，分別為「」、0、0。範例域是存根，而不是工作代理。
+
+```csharp
+return UO.UseProxy();
+```
+
+<a name="uo-useproxy-2-uouseproxy--2--腳本函數"></a>
+#### 2。 UO.UseProxy — 2 — 腳本函數
+
+**參數與執行流程：**
+
+- RouteLabel 建構已設定路由的簽章：位址：連接埠或直接連接的「direct」。登入名稱和密碼不可讀。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    return RouteLabel();
+    return null;
+}
+
+dynamic RouteLabel()
+{
+    if (Truth(UO.UseProxy()))
+    {
+        return UO.ProxyIP() + ":" + Convert.ToString(UO.ProxyPort());
+    }
+
+    return "direct";
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useproxy-3-uouseproxy---3---場景類"></a>
+#### 3。 UO.UseProxy - 3 - 場景類
+
+**參數與執行流程：**
+
+- RequireRoute 接收位址=“proxy.example.invalid”，連接埠=1080。檢查直到 UO.Connect 的所有三個設定。不匹配導致 0 沒有連接。比賽要求連接並給予1；這是一個請求，而不是進入遊戲的確認。更換兩個插頭； UO.Connected 單獨檢查。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

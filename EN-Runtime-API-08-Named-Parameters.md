@@ -7,196 +7,196 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](EN-API-UO-Backpack)
+### [UO.Backpack](EN-UO-Topic-containers#uo-backpack)
 
 [Containers](EN-UO-Topic-containers)
 
 Returns ID of the current character's backpack.
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](EN-API-UO-Connected)
+### [UO.Connected](EN-UO-Topic-client-connection#uo-connected)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](EN-API-UO-Dir)
+### [UO.Dir](EN-UO-Topic-movement#uo-dir)
 
 [Movement](EN-UO-Topic-movement)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](EN-API-UO-Direction)
+### [UO.Direction](EN-UO-Topic-movement#uo-direction)
 
 [Movement](EN-UO-Topic-movement)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](EN-API-UO-FindItem)
+### [UO.FindItem](EN-UO-Topic-search#uo-finditem)
 
 [Search](EN-UO-Topic-search)
 
 Returns ID of the last object found through FindType , FindTypeEx or FindTypesArrayEx .
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](EN-API-UO-Followers)
+### [UO.Followers](EN-UO-Topic-mobiles#uo-followers)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](EN-API-UO-FollowersMax)
+### [UO.FollowersMax](EN-UO-Topic-mobiles#uo-followersmax)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](EN-API-UO-GetFollowers)
+### [UO.GetFollowers](EN-UO-Topic-mobiles#uo-getfollowers)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](EN-API-UO-GetFollowersMax)
+### [UO.GetFollowersMax](EN-UO-Topic-mobiles#uo-getfollowersmax)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](EN-API-UO-GetGold)
+### [UO.GetGold](EN-UO-Topic-character#uo-getgold)
 
 [Character](EN-UO-Topic-character)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](EN-API-UO-GetPetsCurrent)
+### [UO.GetPetsCurrent](EN-UO-Topic-mobiles#uo-getpetscurrent)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](EN-API-UO-GetPetsMax)
+### [UO.GetPetsMax](EN-UO-Topic-mobiles#uo-getpetsmax)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](EN-API-UO-GetWorldNum)
+### [UO.GetWorldNum](EN-UO-Topic-world-geometry#uo-getworldnum)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](EN-API-UO-Gold)
+### [UO.Gold](EN-UO-Topic-character-Part-2#uo-gold)
 
 [Character](EN-UO-Topic-character)
 
 Returns the character's current gold amount (as displayed in the status window).
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](EN-API-UO-IsMoving)
+### [UO.IsMoving](EN-UO-Topic-movement#uo-ismoving)
 
 [Movement](EN-UO-Topic-movement)
 
 Reads the current character's movement state: 1 - moving, 0 - not moving. Reading itself does not trigger movement.
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](EN-API-UO-IsOnline)
+### [UO.IsOnline](EN-UO-Topic-client-connection#uo-isonline)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](EN-API-UO-LastStatus)
+### [UO.LastStatus](EN-UO-Topic-character-Part-3#uo-laststatus)
 
 [Character](EN-UO-Topic-character)
 
 Returns the serial number (ID) of the last mobile or object for which the status was obtained.
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](EN-API-UO-LastTarget)
+### [UO.LastTarget](EN-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](EN-UO-Topic-targeting)
 
 Returns the serial number (ID) of the last object or mobile that was targeted.
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](EN-API-UO-Moving)
+### [UO.Moving](EN-UO-Topic-movement#uo-moving)
 
 [Movement](EN-UO-Topic-movement)
 
 Reads the current character's movement state: 1 - moving, 0 - not moving. Reading itself does not trigger movement.
 
 <a id="api-uo-name"></a>
-### [UO.Name](EN-API-UO-Name)
+### [UO.Name](EN-UO-Topic-items#uo-name)
 
 [Items](EN-UO-Topic-items)
 
 To set the names of buy and sell lists of the Buy, Sell commands, lists of clothing items of the Dress, Arm commands, individual types and objects, commands AddObject, AddType, names that the user comes up with are used.
 
 <a id="api-uo-online"></a>
-### [UO.Online](EN-API-UO-Online)
+### [UO.Online](EN-UO-Topic-client-connection#uo-online)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](EN-API-UO-PetsCurrent)
+### [UO.PetsCurrent](EN-UO-Topic-mobiles#uo-petscurrent)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Returns the character's current number of pets/followers.
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](EN-API-UO-PetsMax)
+### [UO.PetsMax](EN-UO-Topic-mobiles#uo-petsmax)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Returns the maximum number of pets/followers a character can have.
 
 <a id="api-uo-self"></a>
-### [UO.Self](EN-API-UO-Self)
+### [UO.Self](EN-UO-Topic-character-Part-3#uo-self)
 
 [Character](EN-UO-Topic-character)
 
 Returns serial (ID) of the current character (player).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](EN-API-UO-WorldNum)
+### [UO.WorldNum](EN-UO-Topic-world-geometry#uo-worldnum)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Returns the number of the current world (facet) in which the character is located.
 
 <a id="api-uo-x"></a>
-### [UO.X](EN-API-UO-X)
+### [UO.X](EN-UO-Topic-world-geometry-Part-2#uo-x)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-y"></a>
-### [UO.Y](EN-API-UO-Y)
+### [UO.Y](EN-UO-Topic-world-geometry-Part-2#uo-y)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the registered value of the current character/client state or runtime. The type is specified in the signature; to write, use the appropriate Set method if it is registered.
 
 <a id="api-uo-z"></a>
-### [UO.Z](EN-API-UO-Z)
+### [UO.Z](EN-UO-Topic-world-geometry-Part-2#uo-z)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

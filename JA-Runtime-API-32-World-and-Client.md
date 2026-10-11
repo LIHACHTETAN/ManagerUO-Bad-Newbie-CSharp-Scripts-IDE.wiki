@@ -7,56 +7,56 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](JA-API-UO-ActivateHandle)
+### [UO.ActivateHandle](JA-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](JA-UO-Topic-client-ui)
 
 Windows/SDL に現在のクライアント ウィンドウを最前面に表示するよう要求します。引数や結果はありません。これはウィンドウ コマンドであり、アイテム、スキル、ターゲット アプリケーションではありません。実際のフォーカスはウィンドウ システムによって異なります。
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](JA-API-UO-GetMultiAllParts)
+### [UO.GetMultiAllParts](JA-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
 Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](JA-API-UO-GetMultiPartsAtPosition)
+### [UO.GetMultiPartsAtPosition](JA-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
 現在ロードされているすべての ClassicUO ハウス/マルチを検索し、要求された world タイルにあるコンポーネントを返します。各コンポーネントは `GetMultiAllParts` と同じレイアウトを使用します。
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](JA-API-UO-GetMultis)
+### [UO.GetMultis](JA-UO-Topic-multis-houses#uo-getmultis)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
 クライアントが IsHouse を定義する、ロードされたワールド オブジェクトの配列 serial を返します。これは数値識別子の配列であり、Pascal TMultiItem エントリではありません。特定のマルチコンポーネントには、GetMultiAllParts を使用します。
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](JA-API-UO-GetWorldCell)
+### [UO.GetWorldCell](JA-UO-Topic-world-geometry#uo-getworldcell)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
 セル x、y にある土地、静的、およびロードされたワールド アイテムのレコードの配列を返します。マップがない場合は、現在のマップが使用されます。各エントリは、レイヤー タイプ、serial、graphic、座標、色、およびタイルデータのプロパティを説明します。これは文字列 serial ではなく、レコードの配列です。
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](JA-API-UO-GetWorldItems)
+### [UO.GetWorldItems](JA-UO-Topic-search#uo-getworlditems)
 
 [検索](JA-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](JA-API-UO-IsWorldCellPassable)
+### [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry#uo-isworldcellpassable)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
 Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](JA-API-UO-UseWorldObject)
+### [UO.UseWorldObject](JA-UO-Topic-items-Part-2#uo-useworldobject)
 
 [アイテム](JA-UO-Topic-items)
 

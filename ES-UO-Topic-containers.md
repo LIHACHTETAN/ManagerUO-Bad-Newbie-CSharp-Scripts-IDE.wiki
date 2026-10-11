@@ -10,51 +10,51 @@ Lea el contenido, abra y seleccione el contenedor de destino. Un contenedor cerr
 
 | Tema | Comandos y explicaciones |
 | --- | --- |
-| Backpack | [UO.Backpack](ES-API-UO-Backpack) |
-| Bank | [UO.ObjAtLayerEx](ES-API-UO-ObjAtLayerEx) · [UO.OpenContainer](ES-API-UO-OpenContainer) |
-| OpenContainer | [UO.OpenContainer](ES-API-UO-OpenContainer) |
-| LastContainer | [UO.LastContainer](ES-API-UO-LastContainer) |
-| ContainerOf | [UO.ContainerOf](ES-API-UO-ContainerOf) · [UO.GetParent](ES-API-UO-GetParent) |
-| IsContainer | [UO.IsContainer](ES-API-UO-IsContainer) |
-| Contenedores anidados | [UO.GetContent](ES-API-UO-GetContent) · [UO.FindTypeEx](ES-API-UO-FindTypeEx) · [UO.FindTypesArrayEx](ES-API-UO-FindTypesArrayEx) |
-| Receiving Container | [UO.SetReceivingContainer](ES-API-UO-SetReceivingContainer) · [UO.UnsetReceivingContainer](ES-API-UO-UnsetReceivingContainer) |
-| Catch Bag | [UO.SetCatchBag](ES-API-UO-SetCatchBag) · [UO.UnsetCatchBag](ES-API-UO-UnsetCatchBag) |
-| Container Transfers | [UO.MoveItem](ES-API-UO-MoveItem) · [UO.MoveItems](ES-API-UO-MoveItems) · [UO.MassMove](ES-API-UO-MassMove) · [UO.EmptyContainer](ES-API-UO-EmptyContainer) |
+| Backpack | [UO.Backpack](ES-UO-Topic-containers#uo-backpack) |
+| Bank | [UO.ObjAtLayerEx](ES-UO-Topic-character-Part-3#uo-objatlayerex) · [UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer) |
+| OpenContainer | [UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer) |
+| LastContainer | [UO.LastContainer](ES-UO-Topic-containers#uo-lastcontainer) |
+| ContainerOf | [UO.ContainerOf](ES-UO-Topic-containers#uo-containerof) · [UO.GetParent](ES-UO-Topic-containers#uo-getparent) |
+| IsContainer | [UO.IsContainer](ES-UO-Topic-containers#uo-iscontainer) |
+| Contenedores anidados | [UO.GetContent](ES-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](ES-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](ES-UO-Topic-search#uo-findtypesarrayex) |
+| Receiving Container | [UO.SetReceivingContainer](ES-UO-Topic-containers#uo-setreceivingcontainer) · [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uo-unsetreceivingcontainer) |
+| Catch Bag | [UO.SetCatchBag](ES-UO-Topic-containers#uo-setcatchbag) · [UO.UnsetCatchBag](ES-UO-Topic-containers#uo-unsetcatchbag) |
+| Container Transfers | [UO.MoveItem](ES-UO-Topic-items#uo-moveitem) · [UO.MoveItems](ES-UO-Topic-items#uo-moveitems) · [UO.MassMove](ES-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](ES-UO-Topic-items#uo-emptycontainer) |
 
 <a id="все-команды-темы"></a>
 ## Todos los comandos del tema
 
 ### Backpack / Ground
 
-[UO.Backpack](ES-API-UO-Backpack) · [UO.Ground](ES-API-UO-Ground)
+[UO.Backpack](ES-UO-Topic-containers#uo-backpack) · [UO.Ground](ES-UO-Topic-containers#uo-ground)
 
 ### OpenContainer
 
-[UO.OpenContainer](ES-API-UO-OpenContainer)
+[UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer)
 
 ### LastContainer
 
-[UO.LastContainer](ES-API-UO-LastContainer)
+[UO.LastContainer](ES-UO-Topic-containers#uo-lastcontainer)
 
 ### ContainerOf
 
-[UO.ContainerOf](ES-API-UO-ContainerOf) · [UO.GetParent](ES-API-UO-GetParent) · [UO.ContainerOff](ES-API-UO-ContainerOff)
+[UO.ContainerOf](ES-UO-Topic-containers#uo-containerof) · [UO.GetParent](ES-UO-Topic-containers#uo-getparent) · [UO.ContainerOff](ES-UO-Topic-containers#uo-containeroff)
 
 ### IsContainer
 
-[UO.IsContainer](ES-API-UO-IsContainer)
+[UO.IsContainer](ES-UO-Topic-containers#uo-iscontainer)
 
 ### Contenedores anidados
 
-[UO.GetContent](ES-API-UO-GetContent)
+[UO.GetContent](ES-UO-Topic-containers#uo-getcontent)
 
 ### Contenedor receptor
 
-[UO.SetReceivingContainer](ES-API-UO-SetReceivingContainer) · [UO.UnsetReceivingContainer](ES-API-UO-UnsetReceivingContainer)
+[UO.SetReceivingContainer](ES-UO-Topic-containers#uo-setreceivingcontainer) · [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 ### Bolsa de captura
 
-[UO.SetCatchBag](ES-API-UO-SetCatchBag) · [UO.UnsetCatchBag](ES-API-UO-UnsetCatchBag)
+[UO.SetCatchBag](ES-UO-Topic-containers#uo-setcatchbag) · [UO.UnsetCatchBag](ES-UO-Topic-containers#uo-unsetcatchbag)
 
 ## Ejemplos sobre el tema.
 
@@ -62,7 +62,7 @@ Cada tarjeta de comando tiene varios escenarios independientes: código directo,
 
 ### UO.OpenContainer
 
-[Parámetros, resultado y todos los escenarios](ES-API-UO-OpenContainer)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-containers#uo-opencontainer)
 
 ```csharp
 UO.OpenContainer("lasttarget");
@@ -70,7 +70,7 @@ UO.OpenContainer("lasttarget");
 
 ### UO.EmptyContainer
 
-[Parámetros, resultado y todos los escenarios](ES-API-UO-EmptyContainer)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-items#uo-emptycontainer)
 
 ```csharp
 UO.Print("Select a chest or corpse");
@@ -81,4 +81,1553 @@ if (Truth(sent == 0))
 }
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## Referencia completa de comandos
+
+---
+
+<a name="uo-backpack"></a>
+## UO.Backpack
+
+[Українська](UO-Topic-containers#uo-backpack) · [Русский](RU-UO-Topic-containers#uo-backpack) · [English](EN-UO-Topic-containers#uo-backpack) · [Deutsch](DE-UO-Topic-containers#uo-backpack) · [Français](FR-UO-Topic-containers#uo-backpack) · [Italiano](IT-UO-Topic-containers#uo-backpack) · [Español](ES-UO-Topic-containers#uo-backpack) · [繁體中文](ZH-TW-UO-Topic-containers#uo-backpack) · [日本語](JA-UO-Topic-containers#uo-backpack) · [한국어](KO-UO-Topic-containers#uo-backpack)
+
+<a name="uo-backpack-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.Backpack();
+```
+
+Devuelve el ID de la mochila equipada del personaje actual.
+
+<a name="uo-backpack-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-backpack-valor-devuelto"></a>
+### Valor devuelto
+
+int - serial/ID, no graphic/type, capa, número de elementos o bool. 0: no hay ningún objeto actual. Se guardan todos los bits 32 serial; marque != 0, no == true o > 0. El resultado guardado no se actualiza por sí solo. Busca un elemento recuperado en la capa Backpack del reproductor actual. No hay jugador/destruido, no se ha quitado ninguna mochila o bolsa - 0. Devuelve el contenedor, no el contenido; no crea una nueva bolsa.
+
+<a name="uo-backpack-comportamiento"></a>
+### Comportamiento
+
+- No hay parámetros. Lee datos locales a través de Invoke en la transmisión del juego; cancelar el script interrumpe la espera de ese hilo. No envía el paquete, no abre el contenedor/destino y no transfiere el artículo.
+- El self/backpack integrado sin paréntesis se lee nuevamente a menos que lo anule una variable de script. Los nombres de cadenas son procesados ​​por el comando de recepción. En el destino de transporte, "self" significa la mochila y UO.Self() devuelve el serial del personaje. Para el contenedor ID, utilice UO.Backpack() explícitamente.
+- World.Clear elimina al jugador; las lecturas posteriores arrojan 0. Entrar al mundo o cambiar la bolsa equipada puede cambiar ID. Las lecturas individuales no son atómicas. Un ID distinto de cero no prueba la conexión, la resolución del servidor ni la carga de contenido.
+
+<a name="uo-backpack-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-backpack-1-lectura-y-salida-id---script-directo"></a>
+#### 1. Lectura y salida ID - script directo
+
+**Parámetros y flujo de ejecución:**
+
+- id almacena el resultado de una llamada; HEX formatea serial para el registro. El ejemplo no selecciona ni usa nada.
+
+```csharp
+var id = UO.Backpack();
+UO.Print("ID: " + Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-backpack-2-detectar-cambio-id---función-de-secuencia-de-comandos"></a>
+#### 2. Detectar cambio ID - Función de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- antes/después se leen a intervalos de 250 ms. UO.Wait agregado solo por ejemplo. Igualdad significa idéntica final ID; Es posible que se pasen por alto los cambios intermedios.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var before = UO.Backpack();
+    await Delay(250);
+    var after = UO.Backpack();
+    if (Truth(before != after))
+    {
+        UO.Print("ID changed: " + Hex(after));
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-backpack-3-función-completa-isownserial---clase-de-script"></a>
+#### 3. Función completa IsOwnSerial - clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- candidato - guardado ID LastTarget. IsOwnSerial(candidato) toma uno serial y devuelve bool: true para el actual ID distinto de cero; de lo contrario, false. La definición de la función se proporciona en su totalidad; El objetivo no cambia.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var candidate = UO.LastTarget();
+        if (Truth(Truth(IsOwnSerial(candidate)) == true))
+        {
+            UO.Print("Own object selected");
+        }
+        else
+        {
+            UO.Print("Different object or no own object");
+        }
+
+        return null;
+    }
+
+    dynamic IsOwnSerial(dynamic candidate)
+    {
+        var current = UO.Backpack();
+        return Truth(current != 0) && Truth(current == candidate);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-containerof"></a>
+## UO.ContainerOf
+
+[Українська](UO-Topic-containers#uo-containerof) · [Русский](RU-UO-Topic-containers#uo-containerof) · [English](EN-UO-Topic-containers#uo-containerof) · [Deutsch](DE-UO-Topic-containers#uo-containerof) · [Français](FR-UO-Topic-containers#uo-containerof) · [Italiano](IT-UO-Topic-containers#uo-containerof) · [Español](ES-UO-Topic-containers#uo-containerof) · [繁體中文](ZH-TW-UO-Topic-containers#uo-containerof) · [日本語](JA-UO-Topic-containers#uo-containerof) · [한국어](KO-UO-Topic-containers#uo-containerof)
+
+<a name="uo-containerof-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+string UO.ContainerOf(object? arg0);
+```
+
+Lee el padre inmediato del elemento.
+
+<a name="uo-containerof-parámetros"></a>
+### Parámetros
+
+- `name` — Serie/ID de un objeto específico: int, cadena decimal/hexadecimal o alias de conjunto self, backpack, lasttarget, lastobject o nombre AddObject. Esto no es graphic/type.
+
+<a name="uo-containerof-valor-devuelto"></a>
+### Valor devuelto
+
+string de la forma "0x40001234" - serial del propietario del contenedor/carácter. Para un elemento en el suelo, es "0x00000000" o "0xFFFFFFFF". Para nombre/objeto desconocido o móvil: "0x00000000". No es el graphic del contenedor, ni el ID del elemento en sí, ni el propietario raíz de la bolsa anidada.
+
+<a name="uo-containerof-comportamiento"></a>
+### Comportamiento
+
+- Se lee el campo Contenedor de un elemento local, sin recorrido recursivo ni llamada al servidor. Marque Exists antes de interpretar un resultado nulo. Ground utiliza dos representaciones válidas.
+
+<a name="uo-containerof-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-containerof-1-descubra-el-contenedor-de-un-artículo-guión-directo"></a>
+#### 1. Descubra el contenedor de un artículo: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- El elemento es serial de la pila encontrada. type=0x0EED se transmite únicamente por FindType.
+- padre denota la mochila real, no el carácter que contiene la mochila.
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    var parent = UO.ContainerOf(item);
+    UO.Print(Convert.ToString(parent));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-containerof-2-descubra-el-propietario-de-la-mochila---función-de-script"></a>
+#### 2. Descubra el propietario de la mochila - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- El argumento es la propia mochila.
+- El padre de la mochila equipada será el serial del personaje.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var bag = UO.GetSerial("backpack");
+    if (Truth(UO.Exists(bag)))
+    {
+        UO.Print(Convert.ToString(UO.ContainerOf(bag)));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-containerof-3-verificar-elemento-en-el-terreno---clase-de-script"></a>
+#### 3. Verificar elemento en el terreno - Clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- GetContent("ground") proporciona ID elementos fuera de los contenedores.
+- Ambas representaciones de la tierra son válidas. Un padre nulo sin Exists no es suficiente para inferir la posición de un objeto.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetContent("ground");
+        if (Truth(ArrayLength(items) > 0))
+        {
+            var item = items[0];
+            if (Truth(UO.Exists(item)))
+            {
+                UO.Print(Convert.ToString(UO.ContainerOf(item)));
+            }
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-containeroff"></a>
+## UO.ContainerOff
+
+[Українська](UO-Topic-containers#uo-containeroff) · [Русский](RU-UO-Topic-containers#uo-containeroff) · [English](EN-UO-Topic-containers#uo-containeroff) · [Deutsch](DE-UO-Topic-containers#uo-containeroff) · [Français](FR-UO-Topic-containers#uo-containeroff) · [Italiano](IT-UO-Topic-containers#uo-containeroff) · [Español](ES-UO-Topic-containers#uo-containeroff) · [繁體中文](ZH-TW-UO-Topic-containers#uo-containeroff) · [日本語](JA-UO-Topic-containers#uo-containeroff) · [한국어](KO-UO-Topic-containers#uo-containeroff)
+
+<a name="uo-containeroff-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.ContainerOff();
+```
+
+Restablece el contenedor de tiempo de ejecución de recepción designado.
+
+<a name="uo-containeroff-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-containeroff-valor-devuelto"></a>
+### Valor devuelto
+
+void: sin valor de retorno.
+
+<a name="uo-containeroff-comportamiento"></a>
+### Comportamiento
+
+- Llama a UnsetReceivingContainer y escribe Estado.ReceivingContainer=0. Las siguientes operaciones de Grab sin una asignación explícita utilizan la mochila, si hay una disponible. Los artículos no se mueven y la ventana del contenedor no se cierra.
+
+<a name="uo-containeroff-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-containeroff-1-restablecer-asignación-guión-directo"></a>
+#### 1. Restablecer asignación: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- El estado ReceivingContainer se convierte en 0.
+
+```csharp
+UO.ContainerOff();
+```
+
+<a name="uo-containeroff-2-restablecer-después-de-la-asignación---función-de-script"></a>
+#### 2. Restablecer después de la asignación - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- La asignación está borrada; la acción no mueve el contenido.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetReceivingContainer("backpack");
+    UO.ContainerOff();
+    return null;
+}
+```
+
+<a name="uo-containeroff-3-restablecer---clase-de-secuencia-de-comandos"></a>
+#### 3. Restablecer - Clase de secuencia de comandos
+
+**Parámetros y flujo de ejecución:**
+
+- El estado nulo permite un reinicio repetido.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ContainerOff();
+        UO.ContainerOff();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getcontent"></a>
+## UO.GetContent
+
+[Українська](UO-Topic-containers#uo-getcontent) · [Русский](RU-UO-Topic-containers#uo-getcontent) · [English](EN-UO-Topic-containers#uo-getcontent) · [Deutsch](DE-UO-Topic-containers#uo-getcontent) · [Français](FR-UO-Topic-containers#uo-getcontent) · [Italiano](IT-UO-Topic-containers#uo-getcontent) · [Español](ES-UO-Topic-containers#uo-getcontent) · [繁體中文](ZH-TW-UO-Topic-containers#uo-getcontent) · [日本語](JA-UO-Topic-containers#uo-getcontent) · [한국어](KO-UO-Topic-containers#uo-getcontent)
+
+<a name="uo-getcontent-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+dynamic UO.GetContent(object? arg0);
+```
+
+Lee el contenido directo de un contenedor o artículos cargados en el suelo.
+
+<a name="uo-getcontent-parámetros"></a>
+### Parámetros
+
+- `ID` — Serie/ID de un objeto específico: int, cadena decimal/hexadecimal o alias de conjunto self, backpack, lasttarget, lastobject o nombre AddObject. Esto no es graphic/type. Las líneas my/backpack seleccionan la mochila. Sólo se seleccionan terrenos explícitos 0, "0" o "ground". Un alias desconocido, una mochila perdida, un ID negativo o un tipo de valor inadecuado dan como resultado una matriz vacía.
+
+<a name="uo-getcontent-valor-devuelto"></a>
+### Valor devuelto
+
+Matriz<int> - serial de cada hijo directo. Para ground/0 - artículos fuera de contenedores; Se tienen en cuenta ambas marcas normales del suelo 0 y 0xFFFFFFFF. Sin entradas, se devuelve una matriz vacía. La lista contiene ID, no type y ninguna capa.
+
+<a name="uo-getcontent-comportamiento"></a>
+### Comportamiento
+
+- Se leen los datos ya descargados por el cliente. El comando no abre el contenedor, no mueve elementos ni descarga objetos de todo el servidor.
+- Matriz: matriz con índices que comienzan desde 0. Guárdalo en var, marca ArrayLength antes de acceder. Los elementos pueden desaparecer del mundo después de tomar una instantánea: marque Exists(serial) antes de actuar.
+- No hay recorrido recursivo de bolsas anidadas, clasificación por distancia, filtro Ignore o FindDistance/FindVertical. La instantánea normal de FindType permanece sin cambios.
+- Un cofre sin abrir puede parecer vacío: la ausencia de datos recibidos no prueba que el servidor esté vacío. Primero use un recipiente abierto y espere su contenido.
+
+<a name="uo-getcontent-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getcontent-1-obtener-tamaño-de-lista---script-directo"></a>
+#### 1. Obtener tamaño de lista - script directo
+
+**Parámetros y flujo de ejecución:**
+
+- ID="backpack" - mochila del personaje actual, solo elementos anidados directos.
+- Longitud: número de registros/ID. Esta no es la cantidad de Monto en pilas. La lista vacía da 0.
+
+```csharp
+var items = UO.GetContent("backpack");
+UO.Print(Convert.ToString(ArrayLength(items)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getcontent-2-recorrer-todo-lo-encontrado-id---función-de-script"></a>
+#### 2. Recorrer todo lo encontrado ID - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- ID="backpack" - mochila del personaje actual, solo elementos anidados directos.
+- elementos [i] - numérico serial. Hex se utiliza sólo para salida. El bucle no accede al último índice.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetContent("backpack");
+    var i = 0;
+    while (Truth(i < ArrayLength(items)))
+    {
+        UO.Print("0x" + Hex(items[i]));
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getcontent-3-verifique-el-primer-registro-antes-de-leer-clase-de-guión"></a>
+#### 3. Verifique el primer registro antes de leer: clase de guión
+
+**Parámetros y flujo de ejecución:**
+
+- ID="backpack" - mochila del personaje actual, solo elementos anidados directos.
+- Se verifican dos cosas diferentes: el registro en la instantánea y la existencia del objeto ahora. Orden sin clasificación explícita no significa cercanía.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetContent("backpack");
+        if (Truth(ArrayLength(items) > 0))
+        {
+            var first = items[0];
+            if (Truth(UO.Exists(first)))
+            {
+                UO.Print(UO.GetName(first));
+            }
+        }
+        else
+        {
+            UO.Print("Empty list");
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-getcontent-4-obtenga-todos-los-elementos-terrestres-descargados-secuencia-de-comandos-directa"></a>
+#### 4. Obtenga todos los elementos terrestres descargados: secuencia de comandos directa
+
+**Parámetros y flujo de ejecución:**
+
+- ID="ground" selecciona explícitamente el terreno. NPC/jugadores no están incluidos en esta lista.
+- El radio de búsqueda aquí no se limita a FindDistance. Para el filtro type y la distancia hay GetWorldItems(type,color,distancia).
+
+```csharp
+var groundItems = UO.GetContent("ground");
+UO.Print(Convert.ToString(ArrayLength(groundItems)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+---
+
+<a name="uo-getparent"></a>
+## UO.GetParent
+
+[Українська](UO-Topic-containers#uo-getparent) · [Русский](RU-UO-Topic-containers#uo-getparent) · [English](EN-UO-Topic-containers#uo-getparent) · [Deutsch](DE-UO-Topic-containers#uo-getparent) · [Français](FR-UO-Topic-containers#uo-getparent) · [Italiano](IT-UO-Topic-containers#uo-getparent) · [Español](ES-UO-Topic-containers#uo-getparent) · [繁體中文](ZH-TW-UO-Topic-containers#uo-getparent) · [日本語](JA-UO-Topic-containers#uo-getparent) · [한국어](KO-UO-Topic-containers#uo-getparent)
+
+<a name="uo-getparent-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+dynamic UO.GetParent(object? arg0);
+```
+
+Lee el padre inmediato del elemento.
+
+<a name="uo-getparent-parámetros"></a>
+### Parámetros
+
+- `ObjID` — Serie/ID de un objeto específico: int, cadena decimal/hexadecimal o alias de conjunto self, backpack, lasttarget, lastobject o nombre AddObject. Esto no es graphic/type.
+
+<a name="uo-getparent-valor-devuelto"></a>
+### Valor devuelto
+
+int - serial propietario del contenedor/carácter. Para un artículo en tierra, es 0 o -1 (bits 0xFFFFFFFF), dependiendo de la entrada del cliente. Para un objeto o móvil desconocido: 0. No es el graphic del contenedor, ni el ID del elemento en sí, ni el propietario raíz de la bolsa anidada.
+
+<a name="uo-getparent-comportamiento"></a>
+### Comportamiento
+
+- Se lee el campo Contenedor de un elemento local, sin recorrido recursivo ni llamada al servidor. Marque Exists antes de interpretar un resultado nulo. Ground utiliza dos representaciones válidas.
+
+<a name="uo-getparent-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-getparent-1-descubra-el-contenedor-de-un-artículo-guión-directo"></a>
+#### 1. Descubra el contenedor de un artículo: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- El elemento es serial de la pila encontrada. type=0x0EED se transmite únicamente por FindType.
+- padre denota la mochila real, no el carácter que contiene la mochila.
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    var parent = UO.GetParent(item);
+    UO.Print(Convert.ToString(parent));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getparent-2-descubra-el-propietario-de-la-mochila---función-de-script"></a>
+#### 2. Descubra el propietario de la mochila - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- El argumento es la propia mochila.
+- El padre de la mochila equipada será el serial del personaje.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var bag = UO.GetSerial("backpack");
+    if (Truth(UO.Exists(bag)))
+    {
+        UO.Print(Convert.ToString(UO.GetParent(bag)));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getparent-3-verificar-elemento-en-el-terreno---clase-de-script"></a>
+#### 3. Verificar elemento en el terreno - Clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- GetContent("ground") proporciona ID elementos fuera de los contenedores.
+- Ambas representaciones de la tierra son válidas. Un padre nulo sin Exists no es suficiente para inferir la posición de un objeto.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetContent("ground");
+        if (Truth(ArrayLength(items) > 0))
+        {
+            var item = items[0];
+            if (Truth(UO.Exists(item)))
+            {
+                UO.Print(Convert.ToString(UO.GetParent(item)));
+            }
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ground"></a>
+## UO.Ground
+
+[Українська](UO-Topic-containers#uo-ground) · [Русский](RU-UO-Topic-containers#uo-ground) · [English](EN-UO-Topic-containers#uo-ground) · [Deutsch](DE-UO-Topic-containers#uo-ground) · [Français](FR-UO-Topic-containers#uo-ground) · [Italiano](IT-UO-Topic-containers#uo-ground) · [Español](ES-UO-Topic-containers#uo-ground) · [繁體中文](ZH-TW-UO-Topic-containers#uo-ground) · [日本語](JA-UO-Topic-containers#uo-ground) · [한국어](KO-UO-Topic-containers#uo-ground)
+
+<a name="uo-ground-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.Ground();
+```
+
+Devuelve un designador de terreno especial para el parámetro de búsqueda del contenedor o el destino de transferencia.
+
+<a name="uo-ground-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-ground-valor-devuelto"></a>
+### Valor devuelto
+
+int, siempre 0. Este cero es un designador de terreno válido, no false, ni un error de búsqueda, ni un elemento ID, graphic, un número de mapa o una coordenada. No marque Ground() como señal de éxito; verifique el resultado de búsqueda o transferencia al que se le pasó este valor.
+
+<a name="uo-ground-comportamiento"></a>
+### Comportamiento
+
+- No hay parámetros. La llamada Ground() en sí no busca nada, no mueve nada, no abre el objetivo, no envía paquetes y no cambia los resultados de la búsqueda anterior. Antes de entrar al juego, también devuelve 0.
+- Envíe los comandos FindType, FindList, Count, FindTypeEx, FindTypesArrayEx, CountEx o MoveItem a la posición del contenedor/destino. La búsqueda ve objetos del mundo cargados, pero no carga celdas distantes. Para la transferencia al suelo, X/Y/Z son las coordenadas mundiales, no los píxeles de la ventana del contenedor.
+- FindType(type, color) todavía aparece en el inventario: el segundo parámetro es el color. Para tierra, escriba FindType(type, color, UO.Ground()). En el antiguo compacto FindType/MoveItem el número -1 indica inventario; en compatible FindTypeEx/FindTypesArrayEx/CountEx - 1 también se permite como tierra. Utilice UO.Ground() o el nombre explícito ground, no transfiera designaciones numéricas entre diferentes comandos sin verificar.
+- Las diferencias de notación entre los comandos y los ejemplos anteriores describen este cliente.
+
+<a name="uo-ground-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-ground-1-leer-símbolo-de-tierra---guión-directo"></a>
+#### 1. Leer símbolo de tierra - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- el destino recibe int 0, Print genera este número. La llamada en sí no descarta nada.
+
+```csharp
+var destination = UO.Ground();
+UO.Print(Convert.ToString(destination));
+```
+
+<a name="uo-ground-2-encuentra-una-pila-de-oro-en-el-suelo---función-de-script"></a>
+#### 2. Encuentra una pila de oro en el suelo - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- 0x0EED - gráficos dorados; el segundo -1 significa cualquier hue. Ground() establece una búsqueda en el mundo, false desactiva la recursividad del contenedor. FindTypeEx devuelve uno serial o 0 si no hay resultado. != 0 comprueba esto serial. Se utilizan el FindDistance/FindVertical actual y la lista Ignore.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.FindTypeEx(0x0EED, -1, UO.Ground(), false);
+    if (Truth(id != 0))
+    {
+        UO.Print(Hex(id));
+    }
+    else
+    {
+        UO.Print("0");
+    }
+
+    return null;
+}
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ground-3-función-completa-para-encontrar-dos-gráficos-en-la-tierra---clase-de-script"></a>
+#### 3. Función completa para encontrar dos gráficos en la Tierra - clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- FindGroundTypes(firstType, secondType, radio, altura) busca oro 0x0EED y perla negra 0x0F7A con radio=5 y altura=10. declarar los tipos de variables [1] crea dos celdas; colores[0] y contenedores[0] - uno cada uno. Toda la pila cuenta como un resultado; los tipos/colores son alternativos, los contenedores que se cruzan no se duplican ID. La función devuelve la matriz guardada serial; Finalmente restablece ambos límites. Salidas principales cada ID. El código de función se proporciona completo.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ids = FindGroundTypes(0x0EED, 0x0F7A, 5, 10);
+        foreach (var id in ids)
+        {
+            UO.Print(Hex(id));
+        }
+
+        return null;
+    }
+
+    dynamic FindGroundTypes(dynamic firstType, dynamic secondType, dynamic radius, dynamic height)
+    {
+        var oldDistance = UO.FindDistance();
+        var oldVertical = UO.FindVertical();
+        dynamic[] types = new dynamic[checked((int)(1) + 1)];
+        types[0] = firstType;
+        types[1] = secondType;
+        dynamic[] colors = new dynamic[checked((int)(0) + 1)];
+        colors[0] = -1;
+        dynamic[] containers = new dynamic[checked((int)(0) + 1)];
+        containers[0] = UO.Ground();
+        try
+        {
+            UO.FindDistance(radius);
+            UO.FindVertical(height);
+            UO.FindTypesArrayEx(types, colors, containers, false);
+            return UO.GetFoundItems();
+        }
+        finally
+        {
+            UO.FindDistance(oldDistance);
+            UO.FindVertical(oldVertical);
+        }
+    }
+
+    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+}
+```
+
+<a name="uo-ground-4-mover-un-elemento-conocido-a-la-celda-de-un-personaje-guión-directo"></a>
+#### 4. Mover un elemento conocido a la celda de un personaje: guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Reemplace 0x40001001 con serial de un artículo disponible. IsObjectExists primero verifica el objeto cargado. MoveItem(artículo, cantidad, destino, X, Y, Z): cantidad=0 - toda la pila, Ground() - tierra, GetX/GetY/GetZ - la celda mundial del personaje. El resultado es 1 si el cliente aceptó la solicitud de transferencia, en caso contrario 0. Este es el resultado de MoveItem, no de Ground(), y no de una confirmación de entrega del servidor.
+
+```csharp
+var item = 0x40001001;
+if (Truth(UO.IsObjectExists(item)))
+{
+    var result = UO.MoveItem(item, 0, UO.Ground(), UO.GetX("self"), UO.GetY("self"), UO.GetZ("self"));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+---
+
+<a name="uo-iscontainer"></a>
+## UO.IsContainer
+
+[Українська](UO-Topic-containers#uo-iscontainer) · [Русский](RU-UO-Topic-containers#uo-iscontainer) · [English](EN-UO-Topic-containers#uo-iscontainer) · [Deutsch](DE-UO-Topic-containers#uo-iscontainer) · [Français](FR-UO-Topic-containers#uo-iscontainer) · [Italiano](IT-UO-Topic-containers#uo-iscontainer) · [Español](ES-UO-Topic-containers#uo-iscontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-iscontainer) · [日本語](JA-UO-Topic-containers#uo-iscontainer) · [한국어](KO-UO-Topic-containers#uo-iscontainer)
+
+<a name="uo-iscontainer-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+int UO.IsContainer(object? arg0);
+```
+
+Comprueba la bandera del contenedor en los datos del mosaico del tipo gráfico del elemento cargado.
+
+<a name="uo-iscontainer-parámetros"></a>
+### Parámetros
+
+- `ObjID` — Obligatorio serial/ID de un objeto específico: int, cadena hexadecimal o alias self, backpack, lasttarget, lastobject, lastcontainer, último estado, elemento de búsqueda, último cadáver o nombre AddObject. Esto no es graphic/type. El nombre no especificado se resuelve en 0; el comando no abre ningún objetivo nuevo.
+
+<a name="uo-iscontainer-valor-devuelto"></a>
+### Valor devuelto
+
+int 1: un elemento conocido tiene un atributo de contenedor en sus datos graphic. int 0: no existe tal signo, el objeto es mobile, desconocido o eliminado. Esta no es la cantidad de cosas en el contenedor, ni una señal de que el contenedor está abierto, ni una confirmación del acceso al contenido.
+
+El resultado del comando es una bandera numérica: 1 significa una condición cumplida, 0 significa una condición no cumplida. Después de var resultado = comando(...) verifique si (resultado! = 0) o si (resultado == 0). Guarde el resultado de una llamada: una llamada repetida puede realizar la acción nuevamente o leer el estado que ya cambió.
+
+<a name="uo-iscontainer-comportamiento"></a>
+### Comportamiento
+
+- Se lee el modelo del cliente local; No hay solicitudes al servidor, ni esperas ni movimientos.
+- El resultado se refiere al momento de la lectura. Después de UO.Wait u otra acción, el objeto y sus indicadores pueden cambiar.
+
+<a name="uo-iscontainer-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-iscontainer-1-verifique-el-último-elemento-usado-secuencia-de-comandos-directa"></a>
+#### 1. Verifique el último elemento usado: secuencia de comandos directa
+
+**Parámetros y flujo de ejecución:**
+
+- El elemento es el serial del objeto lastobject, no su type.
+- El comando solo lee el atributo del contenedor y no lo abre.
+
+```csharp
+var item = UO.GetSerial("lastobject");
+if (Truth(UO.IsContainer(item)))
+{
+    UO.Print("Known container: " + item);
+}
+else
+{
+    UO.Print("Not a known container");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-iscontainer-2-seleccionar-contenedor-antes-de-buscar---función-de-script"></a>
+#### 2. Seleccionar contenedor antes de buscar - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- La bolsa debe ser seleccionada con antelación y el cliente debe conocer su contenido.
+- FindType recibe oro type, cualquier contenedor hue y serial. Un resultado vacío no prueba que el contenedor del servidor esté vacío.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var bag = UO.GetSerial("lasttarget");
+    if (Truth(UO.IsContainer(bag)))
+    {
+        var found = UO.FindType(0x0EED, -1, bag);
+        UO.Print("Known gold item: " + found);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-iscontainer-3-verifique-por-separado-la-presencia-y-clasificación---clase-de-escenario"></a>
+#### 3. Verifique por separado la presencia y clasificación - clase de escenario
+
+**Parámetros y flujo de ejecución:**
+
+- Exists y IsContainer responden preguntas diferentes sobre el mismo serial.
+- Si los TileData no son adecuados o aún no están disponibles, la clasificación puede diferir de lo esperado; no lo utilices como control de los derechos del cofre.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = UO.GetSerial("backpack");
+        var exists = UO.Exists(bag);
+        var container = UO.IsContainer(bag);
+        UO.Print("Loaded: " + Convert.ToString(exists));
+        UO.Print("Container flag: " + Convert.ToString(container));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-lastcontainer"></a>
+## UO.LastContainer
+
+[Українська](UO-Topic-containers#uo-lastcontainer) · [Русский](RU-UO-Topic-containers#uo-lastcontainer) · [English](EN-UO-Topic-containers#uo-lastcontainer) · [Deutsch](DE-UO-Topic-containers#uo-lastcontainer) · [Français](FR-UO-Topic-containers#uo-lastcontainer) · [Italiano](IT-UO-Topic-containers#uo-lastcontainer) · [Español](ES-UO-Topic-containers#uo-lastcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-lastcontainer) · [日本語](JA-UO-Topic-containers#uo-lastcontainer) · [한국어](KO-UO-Topic-containers#uo-lastcontainer)
+
+<a name="uo-lastcontainer-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+dynamic UO.LastContainer();
+```
+
+Lee el serial del último contenedor.
+
+<a name="uo-lastcontainer-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-lastcontainer-valor-devuelto"></a>
+### Valor devuelto
+
+int — guardado serial; 0 significa serial no está instalado. No es bool ni graphic/type; Es posible que un ID distinto de cero ya no exista en el mundo.
+
+<a name="uo-lastcontainer-comportamiento"></a>
+### Comportamiento
+
+- Fuente del campo: _world.LastContainer. El comando no selecciona, usa ni ataca el objeto.
+- Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
+
+<a name="uo-lastcontainer-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-lastcontainer-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Lee el serial del último contenedor.
+
+```csharp
+var id = UO.LastContainer();
+UO.Print(Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-lastcontainer-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Fuente del campo: _world.LastContainer. El comando no selecciona, usa ni ataca el objeto.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastContainer();
+    if (Truth(id != 0) && Truth(UO.Exists(id)))
+    {
+        UO.Print(UO.GetName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-lastcontainer-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Lee el estado local actual. No hay paquete, objetivo o actualización automática; las lecturas individuales pueden ver diferentes estados.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.LastContainer();
+        UO.Wait(500);
+        var after = UO.LastContainer();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-opencontainer"></a>
+## UO.OpenContainer
+
+[Українська](UO-Topic-containers#uo-opencontainer) · [Русский](RU-UO-Topic-containers#uo-opencontainer) · [English](EN-UO-Topic-containers#uo-opencontainer) · [Deutsch](DE-UO-Topic-containers#uo-opencontainer) · [Français](FR-UO-Topic-containers#uo-opencontainer) · [Italiano](IT-UO-Topic-containers#uo-opencontainer) · [Español](ES-UO-Topic-containers#uo-opencontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-opencontainer) · [日本語](JA-UO-Topic-containers#uo-opencontainer) · [한국어](KO-UO-Topic-containers#uo-opencontainer)
+
+<a name="uo-opencontainer-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.OpenContainer(object? arg0);
+void UO.OpenContainer(object? arg0, object? arg1);
+```
+
+Solicitudes para abrir un contenedor.
+
+<a name="uo-opencontainer-parámetros"></a>
+### Parámetros
+
+- `id` — Objeto serial/ID: int, cadena numérica/hexadecimal o alias establecido, por ejemplo "lasttarget". Esto no es graphic/type. Verifique el objeto cargado antes de actuar.
+- `timeout` — Opcional int, milisegundos; el valor predeterminado es 0. Un valor negativo no añade anticipación.
+
+<a name="uo-opencontainer-valor-devuelto"></a>
+### Valor devuelto
+
+void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
+
+<a name="uo-opencontainer-comportamiento"></a>
+### Comportamiento
+
+- Bridge.OpenContainer llama a UseObject(id), luego UO.Wait(timeout) solo si se agota el tiempo de espera>0. La pausa es fija; no se comprueba la presencia/contenido del contenedor.
+- Sin tiempo de espera no hay pausa. El final de la pausa no debe tomarse como evidencia de que el contenido se ha abierto o cargado por completo.
+
+<a name="uo-opencontainer-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-opencontainer-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Solicitudes para abrir un contenedor.
+
+```csharp
+UO.OpenContainer("lasttarget");
+```
+
+<a name="uo-opencontainer-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Bridge.OpenContainer llama a UseObject(id), luego UO.Wait(timeout) solo si se agota el tiempo de espera>0. La pausa es fija; no se comprueba la presencia/contenido del contenedor.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        UO.OpenContainer("lasttarget", 1000);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-opencontainer-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Sin tiempo de espera no hay pausa. El final de la pausa no debe tomarse como evidencia de que el contenido se ha abierto o cargado por completo.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.OpenContainer(id, 1000);
+            UO.Print(UO.GetName(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setcatchbag"></a>
+## UO.SetCatchBag
+
+[Українська](UO-Topic-containers#uo-setcatchbag) · [Русский](RU-UO-Topic-containers#uo-setcatchbag) · [English](EN-UO-Topic-containers#uo-setcatchbag) · [Deutsch](DE-UO-Topic-containers#uo-setcatchbag) · [Français](FR-UO-Topic-containers#uo-setcatchbag) · [Italiano](IT-UO-Topic-containers#uo-setcatchbag) · [Español](ES-UO-Topic-containers#uo-setcatchbag) · [繁體中文](ZH-TW-UO-Topic-containers#uo-setcatchbag) · [日本語](JA-UO-Topic-containers#uo-setcatchbag) · [한국어](KO-UO-Topic-containers#uo-setcatchbag)
+
+<a name="uo-setcatchbag-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.SetCatchBag();
+void UO.SetCatchBag(object? arg0);
+```
+
+<a name="uo-setcatchbag-parámetros"></a>
+### Parámetros
+
+- `container` — Serie del contenedor, su nombre guardado, "backpack" o "my". 0 desasigna. Sin argumentos, se utiliza lastobject: el último objeto aplicado, no restablecido. Si el nombre no resulta positivo serial, se elimina la asignación. La instalación en sí no verifica la disponibilidad del servidor ni la idoneidad del objeto para la migración.
+
+<a name="uo-setcatchbag-valor-devuelto"></a>
+### Valor devuelto
+
+void: Sin valor de retorno. No puede usar var resultado = UO.SetCatchBag(...), si UO.SetCatchBag(...), ni esperar el número 1 como confirmación. El movimiento real se realiza mediante un comando independiente, por ejemplo Grab.
+
+<a name="uo-setcatchbag-comportamiento"></a>
+### Comportamiento
+
+- UO.SetCatchBag() y UO.SetReceivingContainer() tienen valores de forma diferentes sin argumentos: el primero toma lastobject, el segundo restablece el contenedor.
+- Restablecimiento explícito: UO.UnsetCatchBag(), UO.UnsetReceivingContainer() o UO.SetCatchBag(0). Después del reinicio, Grab usa su mochila sin una tarea separada.
+- Tener instalado el serial no significa que el servidor permitirá colocar el artículo allí. La distancia, la existencia y la disponibilidad se comprueban durante el propio traslado.
+- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
+
+<a name="uo-setcatchbag-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setcatchbag-1-asigna-explícitamente-tu-mochila---guión-directo"></a>
+#### 1. Asigna explícitamente tu mochila - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- El parámetro de contenedor único recibe la cadena "backpack". El tiempo de ejecución lo permite en serial de tu mochila.
+- La llamada se escribe en una línea separada sin resultado var porque devuelve Unidad. El mensaje Print describe la configuración y no confirma la transferencia del artículo.
+
+```csharp
+var destination = "backpack";
+UO.SetCatchBag(destination);
+UO.Print("Receiving container: own backpack");
+```
+
+<a name="uo-setcatchbag-2-seleccionar-el-último-contenedor-usado---función-de-script"></a>
+#### 2. Seleccionar el último contenedor usado - función de script
+
+**Parámetros y flujo de ejecución:**
+
+- Esta sobrecarga no tiene parámetros: internamente se utiliza el nombre lastobject.
+- Los paréntesis vacíos no significan restablecer. Preseleccione el contenedor apropiado simplemente haciendo doble clic. La disponibilidad de bolsas para su transporte real depende del estado actual del juego.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetCatchBag();
+    UO.Print("Destination taken from lastobject");
+    return null;
+}
+```
+
+<a name="uo-setcatchbag-3-establezca-un-serial-específico-y-luego-devuelva-el-destino-predeterminado-clase-de-script"></a>
+#### 3. Establezca un serial específico y luego devuelva el destino predeterminado: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- En la primera llamada, contenedor=bolsa contiene la cadena hexadecimal serial. 0x40001234 es un ejemplo, debes reemplazarlo con tu propio valor.
+- En la segunda llamada, contenedor=0 lo desasigna. Los siguientes Grab sin un contenedor explícito usan una mochila.
+- El reinicio se encuentra después del bloque de acarreo previsto. Configurar y restablecer no devuelven ningún resultado y no mueven elementos por sí solos.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = "0x40001234";
+        UO.SetCatchBag(bag);
+        UO.Print("Configured destination: " + bag);
+        UO.SetCatchBag(0);
+        UO.Print("Destination reset to the normal backpack fallback");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setreceivingcontainer"></a>
+## UO.SetReceivingContainer
+
+[Українська](UO-Topic-containers#uo-setreceivingcontainer) · [Русский](RU-UO-Topic-containers#uo-setreceivingcontainer) · [English](EN-UO-Topic-containers#uo-setreceivingcontainer) · [Deutsch](DE-UO-Topic-containers#uo-setreceivingcontainer) · [Français](FR-UO-Topic-containers#uo-setreceivingcontainer) · [Italiano](IT-UO-Topic-containers#uo-setreceivingcontainer) · [Español](ES-UO-Topic-containers#uo-setreceivingcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-setreceivingcontainer) · [日本語](JA-UO-Topic-containers#uo-setreceivingcontainer) · [한국어](KO-UO-Topic-containers#uo-setreceivingcontainer)
+
+<a name="uo-setreceivingcontainer-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.SetReceivingContainer();
+void UO.SetReceivingContainer(object? arg0);
+```
+
+Establece el contenedor receptor para el futuro Grab.
+
+<a name="uo-setreceivingcontainer-parámetros"></a>
+### Parámetros
+
+- `id` - Opcional serial/alias. "my"/"backpack" - mochila actual. El positivo ID se conserva sin verificación de existencia; 0/negativo/sin argumento borra la configuración.
+
+<a name="uo-setreceivingcontainer-valor-devuelto"></a>
+### Valor devuelto
+
+void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
+
+<a name="uo-setreceivingcontainer-comportamiento"></a>
+### Comportamiento
+
+- La cadena se resuelve GetObject, excepto el especial my/backpack. Puente.SetReceivingContainer asigna Estado.ReceivingContainer. El artículo no es transferido por esta llamada.
+- Después de limpiar, Grab usa la mochila sin un propósito explícito. Un ID positivo por sí solo no confirma que el contenedor esté cargado o sea accesible para el servidor.
+- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
+
+<a name="uo-setreceivingcontainer-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-setreceivingcontainer-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Establece el contenedor receptor para el futuro Grab.
+
+```csharp
+UO.SetReceivingContainer("backpack");
+```
+
+<a name="uo-setreceivingcontainer-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- La cadena se resuelve GetObject, excepto el especial my/backpack. Puente.SetReceivingContainer asigna Estado.ReceivingContainer. El artículo no es transferido por esta llamada.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetReceivingContainer();
+    return null;
+}
+```
+
+<a name="uo-setreceivingcontainer-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Después de limpiar, Grab usa la mochila sin un propósito explícito. Un ID positivo por sí solo no confirma que el contenedor esté cargado o sea accesible para el servidor.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = UO.GetSerial("lastcontainer");
+        if (Truth(UO.IsContainer(bag)))
+        {
+            UO.SetReceivingContainer(bag);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-unsetcatchbag"></a>
+## UO.UnsetCatchBag
+
+[Українська](UO-Topic-containers#uo-unsetcatchbag) · [Русский](RU-UO-Topic-containers#uo-unsetcatchbag) · [English](EN-UO-Topic-containers#uo-unsetcatchbag) · [Deutsch](DE-UO-Topic-containers#uo-unsetcatchbag) · [Français](FR-UO-Topic-containers#uo-unsetcatchbag) · [Italiano](IT-UO-Topic-containers#uo-unsetcatchbag) · [Español](ES-UO-Topic-containers#uo-unsetcatchbag) · [繁體中文](ZH-TW-UO-Topic-containers#uo-unsetcatchbag) · [日本語](JA-UO-Topic-containers#uo-unsetcatchbag) · [한국어](KO-UO-Topic-containers#uo-unsetcatchbag)
+
+<a name="uo-unsetcatchbag-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.UnsetCatchBag();
+```
+
+Limpia el contenedor receptor para Grab.
+
+<a name="uo-unsetcatchbag-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-unsetcatchbag-valor-devuelto"></a>
+### Valor devuelto
+
+void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
+
+<a name="uo-unsetcatchbag-comportamiento"></a>
+### Comportamiento
+
+- ExecuteLegacyManualAlias llama a UnsetReceivingContainer; el puente asigna ReceivingContainer=0. El Grab posterior usa una mochila. Esto no es quitar la bolsa.
+- Modifica o muestra solo los datos locales especificados. Este comando no tiene confirmación del servidor.
+- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
+
+<a name="uo-unsetcatchbag-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-unsetcatchbag-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Limpia el contenedor receptor para Grab.
+
+```csharp
+UO.UnsetCatchBag();
+```
+
+<a name="uo-unsetcatchbag-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- ExecuteLegacyManualAlias llama a UnsetReceivingContainer; el puente asigna ReceivingContainer=0. El Grab posterior usa una mochila. Esto no es quitar la bolsa.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetCatchBag("backpack");
+    UO.UnsetCatchBag();
+    return null;
+}
+```
+
+<a name="uo-unsetcatchbag-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Modifica o muestra solo los datos locales especificados. Este comando no tiene confirmación del servidor.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.UnsetCatchBag();
+        UO.Print(UO.Backpack());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-unsetreceivingcontainer"></a>
+## UO.UnsetReceivingContainer
+
+[Українська](UO-Topic-containers#uo-unsetreceivingcontainer) · [Русский](RU-UO-Topic-containers#uo-unsetreceivingcontainer) · [English](EN-UO-Topic-containers#uo-unsetreceivingcontainer) · [Deutsch](DE-UO-Topic-containers#uo-unsetreceivingcontainer) · [Français](FR-UO-Topic-containers#uo-unsetreceivingcontainer) · [Italiano](IT-UO-Topic-containers#uo-unsetreceivingcontainer) · [Español](ES-UO-Topic-containers#uo-unsetreceivingcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-unsetreceivingcontainer) · [日本語](JA-UO-Topic-containers#uo-unsetreceivingcontainer) · [한국어](KO-UO-Topic-containers#uo-unsetreceivingcontainer)
+
+<a name="uo-unsetreceivingcontainer-firmas-de-c"></a>
+### Firmas de C#
+
+```csharp
+void UO.UnsetReceivingContainer();
+```
+
+Borra el contenedor de recepción guardado.
+
+<a name="uo-unsetreceivingcontainer-parámetros"></a>
+### Parámetros
+
+No hay parámetros.
+
+<a name="uo-unsetreceivingcontainer-valor-devuelto"></a>
+### Valor devuelto
+
+void - sin valor. Llame en una línea separada; la finalización no confirma la acción del servidor.
+
+<a name="uo-unsetreceivingcontainer-comportamiento"></a>
+### Comportamiento
+
+- UnsetReceivingContainer asigna ReceivingContainer=0. Posteriormente Grab usa una mochila sin un propósito explícito. Los artículos no se transfieren.
+- Modifica o muestra solo los datos locales especificados. Este comando no tiene confirmación del servidor.
+- En un host de cliente normal, estos datos de estado se toman del administrador GetPersistentState y son comunes a los scripts/chat/macros del mismo mundo/perfil, y no pertenecen a un solo script. Otro proceso o un InjectionRuntimeState aparentemente separado tiene un estado diferente. Cargar/borrar un perfil puede reemplazarlo; guardados serial todavía se comparan con el mundo cargado.
+
+<a name="uo-unsetreceivingcontainer-scripts-independientes-de-c"></a>
+### Scripts independientes de C#
+
+Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
+
+<a name="uo-unsetreceivingcontainer-1-llamada-directa---guión-directo"></a>
+#### 1. Llamada directa - guión directo
+
+**Parámetros y flujo de ejecución:**
+
+- Borra el contenedor de recepción guardado.
+
+```csharp
+UO.UnsetReceivingContainer();
+```
+
+<a name="uo-unsetreceivingcontainer-2-opción-explícita-función-de-script"></a>
+#### 2. Opción explícita: función de script
+
+**Parámetros y flujo de ejecución:**
+
+- UnsetReceivingContainer asigna ReceivingContainer=0. Posteriormente Grab usa una mochila sin un propósito explícito. Los artículos no se transfieren.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetReceivingContainer("backpack");
+    UO.UnsetReceivingContainer();
+    return null;
+}
+```
+
+<a name="uo-unsetreceivingcontainer-3-función-auxiliar-completa-clase-de-script"></a>
+#### 3. Función auxiliar completa: clase de script
+
+**Parámetros y flujo de ejecución:**
+
+- Modifica o muestra solo los datos locales especificados. Este comando no tiene confirmación del servidor.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.UnsetReceivingContainer();
+        UO.Print(UO.Backpack());
+        return null;
+    }
+}
 ```

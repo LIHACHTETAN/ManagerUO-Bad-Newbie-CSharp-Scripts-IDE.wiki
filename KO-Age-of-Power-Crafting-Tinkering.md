@@ -87,17 +87,17 @@ saw 스크립트에는 다른 문자열이 저장됩니다.
 
 | 제품 | 땜질 | 철괴/기타 자원 |
 | --- | ---: | --- |
-| Tinker Tools | 10% | 4 iron |
+| <a name="item-tinker-tools"></a>Tinker Tools | 10% | 4 iron |
 | Skinning Knife / Butcher | 15% | 3 iron |
 | Cleaver | 17% | 4 iron |
 | Lockpick | 20% | 3 iron |
 | Mortar | 25% | 4 iron |
 | Heating Stand | 45% | 2 golden + 4 iron |
 | Scissors | 25% | 6 iron |
-| Sewing Kit | 26% | 4 iron |
+| <a name="item-sewing-kit"></a>Sewing Kit | 26% | 4 iron |
 | Hatchet | 25% | 6 iron |
 | Tongs | 20% | 4 iron |
-| Smithy Hammer | 24% | 4 iron |
+| <a name="item-smithy-hammer"></a>Smithy Hammer | 24% | 4 iron |
 | Hammer | 26% | 4 iron |
 | Sliege Hammer | 30% | 6 iron |
 | Pickaxe | 28% | 4 iron |

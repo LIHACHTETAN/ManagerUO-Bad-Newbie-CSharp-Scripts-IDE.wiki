@@ -10,35 +10,35 @@ Attaque, mode de combat, capacités des armes et guérison des bandages. La dema
 
 | Sujet | Commandes et explications |
 | --- | --- |
-| Attack | [UO.Attack](FR-API-UO-Attack) |
-| AttackNearest | [UO.AttackNearest](FR-API-UO-AttackNearest) |
-| LastAttack | [UO.LastAttack](FR-API-UO-LastAttack) |
-| WarMode | [UO.WarMode](FR-API-UO-WarMode) |
-| WarTarget | [UO.WarTargetID](FR-API-UO-WarTargetID) |
-| Capacités des armes | [UO.GetWeaponAbilities](FR-API-UO-GetWeaponAbilities) · [UO.GetAbilityID](FR-API-UO-GetAbilityID) · [UO.GetAbilityName](FR-API-UO-GetAbilityName) · [UO.GetActiveAbility](FR-API-UO-GetActiveAbility) |
-| Primary Ability | [UO.UsePrimaryAbility](FR-API-UO-UsePrimaryAbility) |
-| Secondary Ability | [UO.UseSecondaryAbility](FR-API-UO-UseSecondaryAbility) |
-| Special Moves | [UO.Specmove](FR-API-UO-Specmove) |
-| BandageSelf | [UO.BandageSelf](FR-API-UO-BandageSelf) |
+| Attack | [UO.Attack](FR-UO-Topic-combat#uo-attack) |
+| AttackNearest | [UO.AttackNearest](FR-UO-Topic-combat#uo-attacknearest) |
+| LastAttack | [UO.LastAttack](FR-UO-Topic-combat#uo-lastattack) |
+| WarMode | [UO.WarMode](FR-UO-Topic-combat#uo-warmode) |
+| WarTarget | [UO.WarTargetID](FR-UO-Topic-combat#uo-wartargetid) |
+| Capacités des armes | [UO.GetWeaponAbilities](FR-UO-Topic-combat#uo-getweaponabilities) · [UO.GetAbilityID](FR-UO-Topic-combat#uo-getabilityid) · [UO.GetAbilityName](FR-UO-Topic-combat#uo-getabilityname) · [UO.GetActiveAbility](FR-UO-Topic-combat#uo-getactiveability) |
+| Primary Ability | [UO.UsePrimaryAbility](FR-UO-Topic-combat#uo-useprimaryability) |
+| Secondary Ability | [UO.UseSecondaryAbility](FR-UO-Topic-combat#uo-usesecondaryability) |
+| Special Moves | [UO.Specmove](FR-UO-Topic-combat#uo-specmove) |
+| BandageSelf | [UO.BandageSelf](FR-UO-Topic-combat#uo-bandageself) |
 
 <a id="все-команды-темы"></a>
 ## Toutes les commandes du thème
 
 ### Attack
 
-[UO.Attack](FR-API-UO-Attack) · [UO.AttackNearest](FR-API-UO-AttackNearest) · [UO.LastAttack](FR-API-UO-LastAttack) · [UO.WarMode](FR-API-UO-WarMode) · [UO.IsWarMode](FR-API-UO-IsWarMode) · [UO.SetWarMode](FR-API-UO-SetWarMode) · [UO.WarTargetID](FR-API-UO-WarTargetID)
+[UO.Attack](FR-UO-Topic-combat#uo-attack) · [UO.AttackNearest](FR-UO-Topic-combat#uo-attacknearest) · [UO.LastAttack](FR-UO-Topic-combat#uo-lastattack) · [UO.WarMode](FR-UO-Topic-combat#uo-warmode) · [UO.IsWarMode](FR-UO-Topic-combat#uo-iswarmode) · [UO.SetWarMode](FR-UO-Topic-combat#uo-setwarmode) · [UO.WarTargetID](FR-UO-Topic-combat#uo-wartargetid)
 
 ### Capacités des armes
 
-[UO.GetWeaponAbilities](FR-API-UO-GetWeaponAbilities) · [UO.GetAbilityID](FR-API-UO-GetAbilityID) · [UO.GetAbilityName](FR-API-UO-GetAbilityName) · [UO.GetActiveAbility](FR-API-UO-GetActiveAbility) · [UO.UseAbility](FR-API-UO-UseAbility) · [UO.UsePrimaryAbility](FR-API-UO-UsePrimaryAbility) · [UO.UseSecondaryAbility](FR-API-UO-UseSecondaryAbility) · [UO.Specmove](FR-API-UO-Specmove)
+[UO.GetWeaponAbilities](FR-UO-Topic-combat#uo-getweaponabilities) · [UO.GetAbilityID](FR-UO-Topic-combat#uo-getabilityid) · [UO.GetAbilityName](FR-UO-Topic-combat#uo-getabilityname) · [UO.GetActiveAbility](FR-UO-Topic-combat#uo-getactiveability) · [UO.UseAbility](FR-UO-Topic-combat#uo-useability) · [UO.UsePrimaryAbility](FR-UO-Topic-combat#uo-useprimaryability) · [UO.UseSecondaryAbility](FR-UO-Topic-combat#uo-usesecondaryability) · [UO.Specmove](FR-UO-Topic-combat#uo-specmove)
 
 ### BandageSelf
 
-[UO.BandageSelf](FR-API-UO-BandageSelf)
+[UO.BandageSelf](FR-UO-Topic-combat#uo-bandageself)
 
 ## Classes d'équipement personnalisées
 
-[UO.SetClassMask](FR-API-UO-SetClassMask) · [UO.ClearClassMask](FR-API-UO-ClearClassMask) · [UO.AttackNearest](FR-API-UO-AttackNearest)
+[UO.SetClassMask](FR-UO-Topic-combat#uo-setclassmask) · [UO.ClearClassMask](FR-UO-Topic-combat#uo-clearclassmask) · [UO.AttackNearest](FR-UO-Topic-combat#uo-attacknearest)
 
 Les noms des groupes et les types d'articles portés sont précisés par le script ; l'ordre des noms via `|` spécifie la priorité.
 
@@ -48,7 +48,7 @@ Chaque carte de commande possède plusieurs scénarios indépendants : code dire
 
 ### UO.Attack
 
-[Paramètres, résultat et tous les scénarios](FR-API-UO-Attack)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-combat#uo-attack)
 
 ```csharp
 var selected = UO.LastTarget();
@@ -71,9 +71,2246 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetWeaponAbilities
 
-[Paramètres, résultat et tous les scénarios](FR-API-UO-GetWeaponAbilities)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-combat#uo-getweaponabilities)
 
 ```csharp
 var abilities = UO.GetWeaponAbilities();
 UO.Print(UO.GetArrayLength(abilities));
+```
+
+## Référence complète des commandes
+
+---
+
+<a name="uo-attack"></a>
+## UO.Attack
+
+[Українська](UO-Topic-combat#uo-attack) · [Русский](RU-UO-Topic-combat#uo-attack) · [English](EN-UO-Topic-combat#uo-attack) · [Deutsch](DE-UO-Topic-combat#uo-attack) · [Français](FR-UO-Topic-combat#uo-attack) · [Italiano](IT-UO-Topic-combat#uo-attack) · [Español](ES-UO-Topic-combat#uo-attack) · [繁體中文](ZH-TW-UO-Topic-combat#uo-attack) · [日本語](JA-UO-Topic-combat#uo-attack) · [한국어](KO-UO-Topic-combat#uo-attack)
+
+<a name="uo-attack-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.Attack(object? arg0);
+```
+
+Dirige une demande d'attaque vers un serial spécifique. Convient lorsque la cible a déjà été sélectionnée par l'utilisateur ou trouvée par une autre équipe ; Il n’y a pas de recherche indépendante par vêtements/distance ici.
+
+<a name="uo-attack-paramètres"></a>
+### Paramètres
+
+- `id` — Série mobile : int, chaîne décimale/hexadécimale ou nom d'objet résoluble (par exemple lasttarget ou nom AddObject). Pas graphic/type ou le nom de la classe. Argument requis ; 0 n'est pas un ordre pour arrêter le combat. Pour sélectionner une cible sans son ID, utilisez la recherche ou la cible de jeu.
+- `ObjID` — Série mobile : int, chaîne décimale/hexadécimale ou nom d'objet résoluble (par exemple lasttarget ou nom AddObject). Pas graphic/type ou le nom de la classe. Argument requis ; 0 n'est pas un ordre pour arrêter le combat. Pour sélectionner une cible sans son ID, utilisez la recherche ou la cible de jeu.
+
+<a name="uo-attack-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Écrivez UO.Attack(enemy) sur une ligne séparée, pas var result=UO.Attack(...). La fin d'un appel ne confirme pas un succès, un dommage ou l'acceptation du serveur.
+
+<a name="uo-attack-comportement"></a>
+### Comportement
+
+- Le défi lui-même ne repousse pas les morts, les lointains, les self, les alliés, les serial vides ou les objets. Vérifiez la cible sélectionnée ; filtrer de préférence mobile à partir de GetMobiles/FindMan.
+- Le standard GameActions.Attack est utilisé : la question d'une attaque criminelle avec EnabledCriminalActionQuery est possible. En cours normal, LastAttack/NewTargetSystemSerial sont mis à jour et un paquet de demande d'attaque est envoyé.
+- La commande n’active pas WarMode, n’effectue pas de double-clic, ne calcule pas d’itinéraire et ne démarre pas de boucle d’attaques répétées. Le mode combat et la suite du combat dépendent du serveur.
+- Une erreur de résolution peut se produire pour une chaîne avec un nom d'objet inconnu. Le test Exists prouve la présence d'un objet, mais pas qu'il s'agit de mobile ; GetMobiles est donné par les mobiles.
+
+<a name="uo-attack-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-attack-1-attaquez-la-dernière-cible-active-sélectionnée-après-vérification---script-direct"></a>
+#### 1. Attaquez la dernière cible active sélectionnée après vérification - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- lasttarget peut être un objet ou un personnage amical. La liste autorisée exclut ces cas ; Attack est appelé au maximum une fois.
+
+```csharp
+var selected = UO.LastTarget();
+var allowed = UO.GetMobiles(10, "5|6", -1, 8, false, false, true, true);
+var i = 0;
+while (Truth(i < ArrayLength(allowed)))
+{
+    if (Truth(allowed[i] == selected))
+    {
+        UO.Attack(selected);
+        return null;
+    }
+    i += 1;
+}
+UO.Print("Selected target does not pass the filters");
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-attack-2-trouvez-dabord-lennemi-puis-attaquez-lorsque-laltitude-est-disponible---fonction-de-script"></a>
+#### 2. Trouvez d'abord l'ennemi, puis attaquez lorsque l'altitude est disponible - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- FindMan renvoie serial et n'attaque pas. La vérification IsDead est ajoutée séparément car FindMan n'a pas de aliveOnly.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var enemy = UO.FindMan(5, 6, true, 4, -1, -1, false);
+    if (Truth(enemy == 0))
+    {
+        return null;
+    }
+
+    if (Truth(UO.IsDead(enemy) == 0))
+    {
+        UO.AddObject("enemy", enemy);
+        UO.Attack(enemy);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-attack-3-cible-la-plus-proche-avec-contrôle-de-géométrie-séparé---classe-de-scénario"></a>
+#### 3. Cible la plus proche avec contrôle de géométrie séparé - classe de scénario
+
+**Paramètres et déroulement de l’exécution :**
+
+- GetMobiles est déjà ordonné le plus proche=true. S'il y a un mur devant la première cible, la suivante est vérifiée ; la présence de visibleOnly ne remplace pas en soi CheckLOS. La vérification du serveur peut varier.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var targets = UO.GetMobiles(8, 5, -1, 10, true, false, true, true);
+        var i = 0;
+        while (Truth(i < ArrayLength(targets)))
+        {
+            var enemy = targets[i];
+            if (Truth(UO.CheckLOS(UO.GetX("self"), UO.GetY("self"), UO.GetZ("self"), UO.GetX(enemy), UO.GetY(enemy), UO.GetZ(enemy), UO.WorldNum())))
+            {
+                UO.Attack(enemy);
+                return null;
+            }
+
+            i += 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-attacknearest"></a>
+## UO.AttackNearest
+
+[Українська](UO-Topic-combat#uo-attacknearest) · [Русский](RU-UO-Topic-combat#uo-attacknearest) · [English](EN-UO-Topic-combat#uo-attacknearest) · [Deutsch](DE-UO-Topic-combat#uo-attacknearest) · [Français](FR-UO-Topic-combat#uo-attacknearest) · [Italiano](IT-UO-Topic-combat#uo-attacknearest) · [Español](ES-UO-Topic-combat#uo-attacknearest) · [繁體中文](ZH-TW-UO-Topic-combat#uo-attacknearest) · [日本語](JA-UO-Topic-combat#uo-attacknearest) · [한국어](KO-UO-Topic-combat#uo-attacknearest)
+
+<a name="uo-attacknearest-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.AttackNearest(object? arg0);
+int UO.AttackNearest(object? arg0, object? arg1);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+int UO.AttackNearest(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7, object? arg8);
+```
+
+Sélectionne une cible de combat appropriée et la transmet au gestionnaire d'attaque. Les filtres limitent les caractères acceptables ; personnalisé classMask définit la priorité de l'équipement et de la classe, le choix le plus proche au sein d'une classe.
+
+<a name="uo-attacknearest-paramètres"></a>
+### Paramètres
+
+- `notoriety` — Statut de la relation avec le personnage reçu du serveur : 0 — inconnu, 1 — Innocent, 2 — Allié, 3 — Gris, 4 — Criminel, 5 — Ennemi, 6 — Meurtrier, 7 - Invulnérable. Le nombre signifie un statut ; "5|6" ou un tableau de nombres - l'un des éléments ci-dessus. Ce n'est pas la couleur des vêtements ou de la classe. Un nombre négatif (généralement -1), 0xFFFF, "any", une chaîne vide ou un tableau vide désactive séparément ce filtre. Une chaîne invalide sans nombres valides ne trouve personne. L'ordre des statuts ne définit pas la priorité. Le filtre 5 sélectionne l'ennemi plutôt que de sélectionner automatiquement n'importe quel NPC/monstre ; les valeurs réelles dépendent du serveur.
+- `distance` — Rayon horizontal en cellules incluses : 5 permet la distance 0..5. La distance est max(abs(dx),abs(dy)), donc la diagonale adjacente est également 1. Par défaut ou si le nombre est négatif, c'est UO.FindDistance() qui est utilisé plutôt qu'une recherche illimitée. 0 laisse la même cellule X/Y. Pas la longueur du parcours ; les obstacles et les sols ne sont pas vérifiés par ce paramètre.
+- `body` - Graphique du corps du personnage/NPC, pas ID d'un personnage spécifique et non type de l'armure portée. Un nombre, une chaîne hexadécimale, la chaîne "0x0190|0x0191" ou un tableau de nombres. 0x0190 (400) - mâle humain ; 0x0191 (401) - femme humaine. Le masque unit les deux corps. La liste n'inclut pas automatiquement d'autres races, fantômes ou transformations ; tableau des types de corps graphiques standard. Un nombre négatif (-1 par défaut), 0xFFFF, "any", une chaîne vide ou un tableau vide seul - n'importe quel corps. Un texte inconnu sans numéro valide produit un résultat vide.
+- `maxZ` — Abs maximum (Z de la cible - Z du propre personnage), inclus, en unités Z du monde. Il ne s'agit pas du nombre d'étages ou de cellules X/Y. maxZ=4 avec le joueur Z 10 autorise la cible Z 6..14 ; 0 nécessite exactement la même hauteur. Par défaut/pour un nombre négatif, UO.FindVertical() est pris. Dans les escaliers, un Z égal peut éliminer la cible souhaitée. Même une petite différence de Z ne prouve pas l’accessibilité du sol.
+- `nearest` - true/1 sélectionne par défaut le caractère correspondant le plus proche ; une distance égale est autorisée par un serial plus petit. false/0 conserve le premier objet correspondant dans l'ordre de la liste des clients, ne sélectionne pas le plus éloigné. Avec classMask, la priorité de classe s'applique en premier, puis la distance intra-classe.
+- `color` — Teinte de mobile lui-même : int ou chaîne numérique/hexadécimale. Nombre négatif (-1 par défaut) et 0xFFFF - n'importe quel hue ; 0 est exactement hue 0, et non n'importe quelle valeur. Pas la couleur de la bande de notoriété ni la teinte des vêtements. Ce paramètre ne vérifie pas la couleur de l'article porté.
+- `classMask` — Noms des règles prédéfinies par UO.SetClassMask dans le même runtime de script. Par exemple, "DTMH|hunter|spare" - priorité de gauche à droite ; un tableau de chaînes est également autorisé. Tous les noms, la casse n'est pas important. Séparateurs de lignes : |, virgule ou ;. Tout nom inconnu/élément vide à l'intérieur de la liste désélectionne toute la sélection : résultat 0, pas d'attaque. Ce n'est pas un masque de bits numérique : 7 ne signifie pas trois classes. Un argument manquant, -1, "-1", "any", "all" ou la chaîne vide désactive séparément le filtre de classe. Mage/Tank/Archer ne sont pas intégrés : sans enregistrer de telles règles, il n'y aura pas de matchs.
+- `aliveOnly` - true/1 exclut les mobiles avec IsDead != 0 ; false/0 n'ajoute pas cette condition par défaut. Ne pas comparer HP à zéro, ne pas rechercher d'objets cadavres et ne pas garantir que la cible restera en vie après avoir été invoquée.
+- `visibleOnly` - true/1 nécessite IsVisible=1 selon l'état actuel de ClassicUO ; false/0 n'ajoute pas de condition par défaut. Il s'agit de la visibilité de l'objet chargé pour le client, et non d'une vérification du mur/de la ligne de vue. Pour la vérification géométrique, il existe un UO.CheckLOS séparé avec des coordonnées ; le serveur peut toujours rejeter l'action.
+
+<a name="uo-attacknearest-valeur-de-retour"></a>
+### Valeur de retour
+
+int - serial sélectionné mobile, ou 0 lorsqu'il n'y a pas de cible appropriée ou classMask n'est pas valide. Ce n'est pas un drapeau 1/0, ni un body/type, ni une distance ou une confirmation de frappe. Vérifiez l'ennemi != 0; ennemis == true n'est pas valide dans C# : int n'est pas comparable à bool. Si ID est différent de zéro, le gestionnaire ClassicUO peut toujours afficher la confirmation de l'attaque innocente ; le serveur peut rejeter l'action.
+
+<a name="uo-attacknearest-comportement"></a>
+### Comportement
+
+- Recherche locale : uniquement les mobiles déjà téléchargés. Ignore est pris en compte ; self est exclu, à l'exception du includeSelf=true explicite dans les commandes qui le prennent en charge. Les conteneurs et les objets ne sont pas mobiles.
+- Les conditions s'appliquent ensemble (AND). Les alternatives valides au sein de body/notoriété sont combinées via OR. La recherche ne change pas FindItem, FindCount et GetFoundItems.
+- Dans body/notoriété, le masque avec les numéros valides utilise ceux-ci : "any|5" le limite toujours à 5. Les éléments vides/invalides à côté des nombres valides sont ignorés. Sans restriction, passez -1 séparément. Ne portez pas cette règle à classMask : le nom de classe inconnu rejette la liste entière.
+- Les équipes n'ouvrent pas de zone du monde, ne courent pas vers le but et ne vérifient pas la praticabilité du parcours. Entre la sélection et le traitement par le serveur, l'état du monde peut changer.
+- La transmission de true et 1 est équivalente pour les drapeaux, false et 0 également. D'autres nombres non nuls sont également convertis en true, mais 8/9 ne sont pas des modes séparés ; utilisez clair true/false.
+- Le nom est une étiquette personnalisée, pas un métier de serveur. Vous pouvez appeler la règle DTMH, my_group ou tout autre mot. Le moteur ne détermine pas les compétences/classes sur le serveur par nom de personnage.
+- En cas d'obligation, un type ou un tableau plat signifie au moins un élément de la liste. Un tableau de groupes signifie : vous avez besoin d’au moins un élément de CHAQUE groupe. Par exemple, [cuir, douelles] nécessite du cuir ET un bâton. Il s’agit d’un ensemble d’alternatives et non d’une obligation de porter toute la garde-robe répertoriée.
+- Tout objet porté depuis l'interdit exclut le personnage de cette règle, même si les conditions requises sont remplies. Le cuir et une chaîne interdite ne satisfont pas à la règle du cuir. D'autres règles continuent d'être testées.
+- Seuls les articles chargés portés sur les couches 1..24 à l'exception du sac à dos 21 sont comptés. Le contenu du sac à dos/coffre, de la monture 25, du magazine 26..28 et de la banque 29 ne sont pas considérés comme des vêtements. Compare graphic/type ; Les éléments serial, nom et hue ne sont pas utilisés ici.
+- La liste ne correspond pas sans l’équipement approprié chargé. L'absence d'un élément interdit dans les données locales ne prouve pas son absence sur le serveur si le serveur n'a pas encore envoyé le matériel. Le client ne devine pas les données cachées.
+- Les règles appartiennent à un script d'exécution, y compris ses fonctions et Comprend ; ne sont pas transférés vers d'autres lancements indépendants et ne sont pas enregistrés dans le profil. Au redémarrage, définissez-les à nouveau, par exemple par la procédure générale de configuration. Un SetClassMask répété remplace la règle du même nom, seulement après que les nouvelles données ont été entièrement vérifiées.
+- Les tableaux sont copiés lors de l'enregistrement. Changer le tableau d'origine ne change pas la règle : répétez SetClassMask. Plusieurs règles de correspondance sont résolues par l'ordre des noms dans classMask. Il n’existe pas de tables standard pour les vêtements des serveurs.
+- Les arguments de position 1..9 sont pris en charge. Vous pouvez sauter la queue ; pour définir classMask, les six premiers arguments doivent être transmis. Utilisez nommé var pour voir la signification de chaque position.
+- Une cible est sélectionnée et l'attaque est envoyée une fois. Il ne s’agit pas d’un cycle de combat automatique. Sans classMask le filtrage des équipements et la lecture des éléments ne sont pas effectués.
+- D'abord les filtres généraux, puis la priorité de gauche à droite, puis la plus proche. close=false conserve toujours la priorité de classe, mais dans la première classe correspondante, il sélectionne le premier mobile de la liste des clients.
+- L'ancienne tentative de recherche d'une sous-chaîne dans un nom/titre a été remplacée par des règles d'équipement. Déplacez ces scripts vers un SetClassMask explicite ; Le nom du personnage ne l'identifie plus comme une classe spécifique.
+
+<a name="uo-attacknearest-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-attacknearest-1-ennemi-le-plus-proche-dans-cinq-cellules--forme-courte---script-direct"></a>
+#### 1. Ennemi le plus proche dans cinq cellules : forme courte - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- body=-1, maxZ=FindVertical(), le plus proche=true, color=-1, classMask désactivé, aliveOnly=false, visibleOnly=false. Pour être sûr d’exclure les personnes décédées, utilisez le formulaire complet ci-dessous.
+
+```csharp
+var enemy = UO.AttackNearest(5, 5);
+if (Truth(enemy == 0))
+{
+    return null;
+}
+UO.AddObject("combat_target", enemy);
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-attacknearest-2-uniquement-des-corps-donnés-et-même-hauteur--tous-les-drapeaux-sans-classes---fonction-script"></a>
+#### 2. Uniquement des corps donnés et même hauteur : tous les drapeaux sans classes - fonction script
+
+**Paramètres et déroulement de l’exécution :**
+
+- maxZ=0 est utile pour des comparaisons strictes de hauteur, mais peut couper la cible au niveau du pas. visibleOnly ne vérifie pas le mur. Les neuf arguments sont signés ; renvoie ID, pas true.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var status = "5|6";
+    var radius = 8;
+    var bodies = "0x0190|0x0191";
+    var heightTolerance = 0;
+    dynamic chooseNearest = true;
+    var bodyHue = -1;
+    var equipmentClasses = -1;
+    dynamic requireAlive = true;
+    dynamic requireVisible = true;
+    var enemy = UO.AttackNearest(status, radius, bodies, heightTolerance, chooseNearest, bodyHue, equipmentClasses, requireAlive, requireVisible);
+    if (Truth(enemy != 0))
+    {
+        UO.AddObject("enemy_same_height", enemy);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-attacknearest-3-vos-propres-noms-vos-propres-choses-et-ordre-dattaque---classe-de-scénario"></a>
+#### 3. Vos propres noms, vos propres choses et ordre d'attaque - classe de scénario
+
+**Paramètres et déroulement de l’exécution :**
+
+- DTMH est sélectionné en premier ; seulement s'il n'y a pas de DTMH approprié - lourd, alors chasseur. DTMH sur les cellules 10 a la priorité sur lourd sur les cellules 2. Pour inverser l'ordre, modifiez la ligne classMask. Parmi les deux DTMH, le plus proche est sélectionné.
+- Gear est une fonction utilisateur complètement réduite C#, pas une commande distincte UO. Les deux tableaux dans Gear (cuir, portées) forment deux groupes obligatoires. L'ajout d'un type au cuir élargit les alternatives ; ne nécessite pas le port de deux articles en cuir.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var leather = Gear(0x13C4, 0x13C7);
+        var staves = Gear(0x0DF0, 0x0E81);
+        var chain = Gear(0x13BF, 0x13C0);
+        var plate = Gear(0x1415, 0x1411);
+        var bows = Gear(0x13B2, 0x0F50);
+        UO.SetClassMask("DTMH", Gear(leather, staves), chain);
+        UO.SetClassMask("охотник", bows);
+        UO.SetClassMask("тяжёлый", plate);
+        var notoriety = "5|6";
+        var distance = 12;
+        var body = -1;
+        var maxZ = 8;
+        dynamic nearest = true;
+        var color = -1;
+        var classMask = "DTMH|тяжёлый|охотник";
+        dynamic aliveOnly = true;
+        dynamic visibleOnly = true;
+        var enemy = UO.AttackNearest(notoriety, distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly);
+        if (Truth(enemy == 0))
+        {
+            UO.Print("No matching enemy; no attack sent");
+            return null;
+        }
+
+        UO.AddObject("selected_enemy", enemy);
+        return null;
+    }
+
+    dynamic Gear(params dynamic[] values)
+    {
+        return values;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-attacknearest-4-le-plus-prochefalse--premier-dans-la-liste-pas-le-plus-éloigné---script-direct"></a>
+#### 4. le plus proche=false : premier dans la liste, pas le plus éloigné - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- 10 est le rayon, 4 est la différence admissible Z, les deux -1 après la couleur de désactivation du drapeau et classMask. L'ordre de la liste des clients n'est pas garanti entre les mises à jour mondiales. Pour une proximité prévisible, utilisez true.
+
+```csharp
+dynamic sortByDistance = false;
+var target = UO.AttackNearest(5, 10, -1, 4, sortByDistance, -1, -1, true, true);
+if (Truth(target == 0))
+{
+    return null;
+}
+UO.AddObject("current_enemy", target);
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-attacknearest-5-réorganiser-les-groupes-dutilisateurs---fonction-de-script"></a>
+#### 5. Réorganiser les groupes d'utilisateurs - Fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Seul l'ordre des étiquettes change : aucun nouveau tableau de vêtements ou nom ne doit être ajouté au client. Pour éviter de recourir à un système lourd, supprimez-le de la priorité.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var leather = Gear(0x13C4, 0x13C7);
+    var staves = Gear(0x0DF0, 0x0E81);
+    var chain = Gear(0x13BF, 0x13C0);
+    var plate = Gear(0x1415, 0x1411);
+    var bows = Gear(0x13B2, 0x0F50);
+    UO.SetClassMask("DTMH", Gear(leather, staves), chain);
+    UO.SetClassMask("охотник", bows);
+    UO.SetClassMask("тяжёлый", plate);
+    var priority = "охотник|DTMH|тяжёлый";
+    var enemy = UO.AttackNearest(5, 12, -1, 8, true, -1, priority, true, true);
+    if (Truth(enemy != 0))
+    {
+        UO.AddObject("priority_enemy", enemy);
+    }
+
+    return null;
+}
+
+dynamic Gear(params dynamic[] values)
+{
+    return values;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+---
+
+<a name="uo-bandageself"></a>
+## UO.BandageSelf
+
+[Українська](UO-Topic-combat#uo-bandageself) · [Русский](RU-UO-Topic-combat#uo-bandageself) · [English](EN-UO-Topic-combat#uo-bandageself) · [Deutsch](DE-UO-Topic-combat#uo-bandageself) · [Français](FR-UO-Topic-combat#uo-bandageself) · [Italiano](IT-UO-Topic-combat#uo-bandageself) · [Español](ES-UO-Topic-combat#uo-bandageself) · [繁體中文](ZH-TW-UO-Topic-combat#uo-bandageself) · [日本語](JA-UO-Topic-combat#uo-bandageself) · [한국어](KO-UO-Topic-combat#uo-bandageself)
+
+<a name="uo-bandageself-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.BandageSelf();
+```
+
+Place le personnage comme cible UO.Wait et utilise un bandage de type `0x0E21` sélectionné dans le sac à dos. L'opération est envoyée par le client et exécutée de manière asynchrone par le serveur.
+
+<a name="uo-bandageself-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-bandageself-valeur-de-retour"></a>
+### Valeur de retour
+
+`void`. La méthode ne renvoie pas l'état du traitement et n'attend pas la fin du bandage.
+
+<a name="uo-bandageself-comportement"></a>
+### Comportement
+
+- Le runtime définit la cible `Self`, puis recherche dans le sac à dos l'élément correspondant le plus proche de type `0x0E21` à n'importe quel hue et l'utilise. Si le pansement n'est pas trouvé, la recherche le signale dans le journal système ; le résultat de la recherche n'est pas renvoyé au script appelant. La possibilité et le résultat du traitement dépendent de l'état du serveur sur le personnage.
+
+<a name="uo-bandageself-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-bandageself-1-utilisez-le-bandage-trouvé-dans-le-sac-à-dos-sur-vous-même-une-fois---scénario-direct"></a>
+#### 1. Utilisez le bandage trouvé dans le sac à dos sur vous-même une fois. - scénario direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Utilisez le bandage trouvé dans le sac à dos sur vous-même une fois.
+
+```csharp
+UO.BandageSelf();
+```
+
+<a name="uo-bandageself-2-vérifiez-dabord-la-connexion-puis-envoyez-laction--lappel-nattend-pas-la-fin-du-traitement---fonction-de-script"></a>
+#### 2. Vérifiez d’abord la connexion, puis envoyez l’action ; l'appel n'attend pas la fin du traitement. - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Vérifiez d’abord la connexion, puis envoyez l’action ; l'appel n'attend pas la fin du traitement.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Connected()))
+    {
+        UO.BandageSelf();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-bandageself-3-la-procédure-rapporte-uniquement-lutilisation-du-bandage-et-ne-rend-pas-compte-du-succès-du-traitement---cours-de-script"></a>
+#### 3. La procédure rapporte uniquement l’utilisation du bandage et ne rend pas compte du succès du traitement. - cours de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- La procédure rapporte uniquement l’utilisation du bandage et ne rend pas compte du succès du traitement.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyBandage();
+        return null;
+    }
+
+    void ApplyBandage()
+    {
+        UO.BandageSelf();
+    }
+}
+```
+
+---
+
+<a name="uo-clearclassmask"></a>
+## UO.ClearClassMask
+
+[Українська](UO-Topic-combat#uo-clearclassmask) · [Русский](RU-UO-Topic-combat#uo-clearclassmask) · [English](EN-UO-Topic-combat#uo-clearclassmask) · [Deutsch](DE-UO-Topic-combat#uo-clearclassmask) · [Français](FR-UO-Topic-combat#uo-clearclassmask) · [Italiano](IT-UO-Topic-combat#uo-clearclassmask) · [Español](ES-UO-Topic-combat#uo-clearclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uo-clearclassmask) · [日本語](JA-UO-Topic-combat#uo-clearclassmask) · [한국어](KO-UO-Topic-combat#uo-clearclassmask)
+
+<a name="uo-clearclassmask-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.ClearClassMask();
+int UO.ClearClassMask(object? arg0);
+```
+
+Supprime une règle d'équipement personnalisée ou toutes les règles du runtime de script actuel. Utile avant de reconfigurer des ensembles ou de désactiver la priorité temporaire.
+
+<a name="uo-clearclassmask-paramètres"></a>
+### Paramètres
+
+- `name` — Nom facultatif transmis à SetClassMask. Le cas n'est pas important. Sans arguments, toutes les règles de ce runtime sont supprimées. Ce n'est pas une chaîne de priorité : "mage|tank" n'est pas autorisé ici ; supprimez-en un à la fois ou appelez sans arguments.
+
+<a name="uo-clearclassmask-valeur-de-retour"></a>
+### Valeur de retour
+
+int — nombre de règles supprimées. Avec le nom 1 signifie supprimé, 0 - une telle règle n'existait pas. Sans arguments, 0..N, et non un indicateur booléen, est renvoyé. Par conséquent, comparez le résultat global avec > 0, et non avec true.
+
+<a name="uo-clearclassmask-comportement"></a>
+### Comportement
+
+- N'annule pas une attaque déjà envoyée et n'arrête pas le script. Ne change pas l'équipement du personnage.
+- Une fois supprimé, le nom reste inconnu du prochain AttackNearest. Supprimez-le également de classMask ou enregistrez-le à nouveau ; un nom inconnu bloque toute sélection.
+- Les temps d'exécution des autres personnes et leurs règles ne sont pas affectés. Pour une recherche régulière sans cours, utilisez classMask=-1 plutôt que l'ensemble de vêtements obligatoire vide.
+
+<a name="uo-clearclassmask-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-clearclassmask-1-supprimez-la-classe-temporaire-et-utilisez-la-classe-restante---script-direct"></a>
+#### 1. Supprimez la classe temporaire et utilisez la classe restante - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- La suppression ne change pas d’arme et ne met pas fin au combat. Cela ne fait que modifier la classification ultérieure.
+
+```csharp
+UO.SetClassMask("временный", 0x13B2);
+UO.SetClassMask("основной", 0x1415);
+UO.ClearClassMask("временный");
+var enemy = UO.AttackNearest(5, 10, -1, 8, true, -1, "основной", true, true);
+if (Truth(enemy != 0))
+{
+    UO.AddObject("main_enemy", enemy);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clearclassmask-2-recréer-toutes-les-règles-pour-une-autre-tâche---fonction-de-script"></a>
+#### 2. Recréer toutes les règles pour une autre tâche - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- supprimé — nombre de règles supprimées. Un nouvel ensemble est créé dans le même runtime, sans redémarrer le client.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetClassMask("старый_набор", 0x13B2);
+    var removed = UO.ClearClassMask();
+    UO.SetClassMask("новый_набор", 0x0F50);
+    var enemy = UO.AttackNearest(5, 8, -1, 4, true, -1, "новый_набор", true, true);
+    if (Truth(enemy != 0))
+    {
+        UO.AddObject("new_enemy", enemy);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clearclassmask-3-réinitialiser-les-règles-et-accéder-à-la-cible-immédiate-normale---classe-de-scénario"></a>
+#### 3. Réinitialiser les règles et accéder à la cible immédiate normale - classe de scénario
+
+**Paramètres et déroulement de l’exécution :**
+
+- Ne transmettez pas le nom distant : le résultat serait 0. -1 désactive uniquement les vêtements ; d'autres filtres continuent de fonctionner.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetClassMask("по_одежде", 0x13C4);
+        UO.ClearClassMask();
+        var classes = -1;
+        var enemy = UO.AttackNearest(5, 5, -1, 4, true, -1, classes, true, true);
+        if (Truth(enemy != 0))
+        {
+            UO.AddObject("enemy_without_classes", enemy);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getabilityid"></a>
+## UO.GetAbilityID
+
+[Українська](UO-Topic-combat#uo-getabilityid) · [Русский](RU-UO-Topic-combat#uo-getabilityid) · [English](EN-UO-Topic-combat#uo-getabilityid) · [Deutsch](DE-UO-Topic-combat#uo-getabilityid) · [Français](FR-UO-Topic-combat#uo-getabilityid) · [Italiano](IT-UO-Topic-combat#uo-getabilityid) · [Español](ES-UO-Topic-combat#uo-getabilityid) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getabilityid) · [日本語](JA-UO-Topic-combat#uo-getabilityid) · [한국어](KO-UO-Topic-combat#uo-getabilityid)
+
+<a name="uo-getabilityid-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.GetAbilityID(object? arg0);
+```
+
+Résout un nom de capacité d'arme ou une chaîne numérique dans le répertoire client ID.
+
+<a name="uo-getabilityid-paramètres"></a>
+### Paramètres
+
+- `abilityName` - string : nom AbilityData, enum Nom de la capacité ou décimal ID. Les espaces/ponctuations sont supprimés lors de la comparaison des noms et ne sont pas sensibles à la casse.
+
+<a name="uo-getabilityid-valeur-de-retour"></a>
+### Valeur de retour
+
+int 1..AbilityData.Abilities.Length - capacité connue ; 0 est un nom inconnu, une chaîne normalisée vide ou un ID numérique en dehors du répertoire.
+
+<a name="uo-getabilityid-comportement"></a>
+### Comportement
+
+- ResolveClassicUOAbilityId analyse d'abord la décimale int, puis compare le répertoire normalisé et les noms d'énumération. La commande n'active pas la capacité et ne vérifie pas la compatibilité avec l'arme actuelle.
+
+<a name="uo-getabilityid-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getabilityid-1-résoudre-le-nom---script-direct"></a>
+#### 1. Résoudre le nom - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le nombre représente le ID du catalogue, pas l'utilisation de la capacité.
+
+```csharp
+var id = UO.GetAbilityID("Armor Ignore");
+UO.Print(Convert.ToString(id));
+```
+
+<a name="uo-getabilityid-2-chaîne-numérique---fonction-de-script"></a>
+#### 2. Chaîne numérique - Fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- La ligne 1 parcourt le chemin numérique du résolveur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetAbilityID("1");
+    UO.Print(Convert.ToString(id));
+    return null;
+}
+```
+
+<a name="uo-getabilityid-3-nom-inconnu---classe-de-script"></a>
+#### 3. Nom inconnu - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Un nom manquant renvoie 0.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetAbilityID("unknown-example-ability");
+        UO.Print(Convert.ToString(id));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getabilityname"></a>
+## UO.GetAbilityName
+
+[Українська](UO-Topic-combat#uo-getabilityname) · [Русский](RU-UO-Topic-combat#uo-getabilityname) · [English](EN-UO-Topic-combat#uo-getabilityname) · [Deutsch](DE-UO-Topic-combat#uo-getabilityname) · [Français](FR-UO-Topic-combat#uo-getabilityname) · [Italiano](IT-UO-Topic-combat#uo-getabilityname) · [Español](ES-UO-Topic-combat#uo-getabilityname) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getabilityname) · [日本語](JA-UO-Topic-combat#uo-getabilityname) · [한국어](KO-UO-Topic-combat#uo-getabilityname)
+
+<a name="uo-getabilityname-signatures-c"></a>
+### Signatures C#
+
+```csharp
+string UO.GetAbilityName(object? arg0);
+```
+
+Renvoie le nom de la capacité d'une arme depuis son répertoire ID.
+
+<a name="uo-getabilityname-paramètres"></a>
+### Paramètres
+
+- `abilityId` - int : l'indexation ID commence par 1 ; le pont indique AbilityData.Abilities[abilityId-1].
+
+<a name="uo-getabilityname-valeur-de-retour"></a>
+### Valeur de retour
+
+string nom du répertoire. Pour ID inférieur à 1 ou supérieur à la longueur du répertoire, une chaîne vide est renvoyée.
+
+<a name="uo-getabilityname-comportement"></a>
+### Comportement
+
+- La lecture est locale et n'active pas la capacité. ID du catalogue ne signifie pas que la capacité est présente dans l'arme actuelle.
+
+<a name="uo-getabilityname-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getabilityname-1-prénom---écriture-directe"></a>
+#### 1. Prénom - écriture directe
+
+**Paramètres et déroulement de l’exécution :**
+
+- ID 1 correspond au premier élément du répertoire.
+
+```csharp
+var name = UO.GetAbilityName(1);
+UO.Print(name);
+```
+
+<a name="uo-getabilityname-2-résolution-inversée---fonction-script"></a>
+#### 2. Résolution inversée - fonction script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le nom est renvoyé en fonction de ID trouvé par le résolveur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetAbilityID("Armor Ignore");
+    if (Truth(id > 0))
+    {
+        UO.Print(UO.GetAbilityName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getabilityname-3-id-invalide---classe-de-script"></a>
+#### 3. ID invalide - classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- ID 0 renvoie une chaîne de longueur 0.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = UO.GetAbilityName(0);
+        UO.Print(Convert.ToString(Len(name)));
+        return null;
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+}
+```
+
+---
+
+<a name="uo-getactiveability"></a>
+## UO.GetActiveAbility
+
+[Українська](UO-Topic-combat#uo-getactiveability) · [Русский](RU-UO-Topic-combat#uo-getactiveability) · [English](EN-UO-Topic-combat#uo-getactiveability) · [Deutsch](DE-UO-Topic-combat#uo-getactiveability) · [Français](FR-UO-Topic-combat#uo-getactiveability) · [Italiano](IT-UO-Topic-combat#uo-getactiveability) · [Español](ES-UO-Topic-combat#uo-getactiveability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getactiveability) · [日本語](JA-UO-Topic-combat#uo-getactiveability) · [한국어](KO-UO-Topic-combat#uo-getactiveability)
+
+<a name="uo-getactiveability-signatures-c"></a>
+### Signatures C#
+
+```csharp
+dynamic UO.GetActiveAbility();
+```
+
+Lit le nom de la capacité de combat activée de votre personnage.
+
+<a name="uo-getactiveability-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-getactiveability-valeur-de-retour"></a>
+### Valeur de retour
+
+string est le nom anglais de la capacité activée, par exemple Armor Ignore. Chaîne "0" si aucune capacité n'est activée ou si un personnage est manquant. Ce n'est pas un int 0, ni une capacité ID, ni une confirmation d'un coup réussi.
+
+<a name="uo-getactiveability-comportement"></a>
+### Comportement
+
+- Les drapeaux PrimaryAbility/SecondaryAbility du caractère courant sont lus. Si les deux sont actifs, la capacité principale est choisie. L'indicateur d'activité est supprimé du numéro avant la recherche du nom.
+- Les données sont lues localement ; le getter lui-même n'active pas la capacité et ne consomme pas de mana. Après l'attaque, le serveur peut supprimer l'activation.
+
+<a name="uo-getactiveability-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getactiveability-1-montrer-la-capacité-active---script-direct"></a>
+#### 1. Montrer la capacité active - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Il n’y a pas d’arguments ; le caractère du client actuel est lu.
+- S'il n'y a pas d'activation, la chaîne 0 est imprimée.
+
+```csharp
+var name = UO.GetActiveAbility();
+UO.Print(name);
+```
+
+<a name="uo-getactiveability-2-activez-une-capacité-principale-uniquement-sil-ny-en-a-pas---fonction-de-script"></a>
+#### 2. Activez une capacité principale uniquement s'il n'y en a pas - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- La comparaison se fait avec la chaîne 0. UsePrimaryAbility est appelé séparément.
+- Il s'agit d'une demande d'activation et non d'une preuve d'une frappe réussie. La disponibilité dépend des armes et des règles du serveur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.GetActiveAbility() == "0"))
+    {
+        UO.UsePrimaryAbility();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getactiveability-3-convertir-le-nom-en-capacités-id---classe-de-script"></a>
+#### 3. Convertir le nom en capacités ID - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- GetAbilityID reçoit le nom renvoyé par le getter.
+- La capacité ID n'est pas l'arme ou le personnage serial. Premièrement, l’absence de capacité active est exclue.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = UO.GetActiveAbility();
+        if (Truth(name != "0"))
+        {
+            var id = UO.GetAbilityID(name);
+            UO.Print("Ability ID: " + Convert.ToString(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getweaponabilities"></a>
+## UO.GetWeaponAbilities
+
+[Українська](UO-Topic-combat#uo-getweaponabilities) · [Русский](RU-UO-Topic-combat#uo-getweaponabilities) · [English](EN-UO-Topic-combat#uo-getweaponabilities) · [Deutsch](DE-UO-Topic-combat#uo-getweaponabilities) · [Français](FR-UO-Topic-combat#uo-getweaponabilities) · [Italiano](IT-UO-Topic-combat#uo-getweaponabilities) · [Español](ES-UO-Topic-combat#uo-getweaponabilities) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getweaponabilities) · [日本語](JA-UO-Topic-combat#uo-getweaponabilities) · [한국어](KO-UO-Topic-combat#uo-getweaponabilities)
+
+<a name="uo-getweaponabilities-signatures-c"></a>
+### Signatures C#
+
+```csharp
+dynamic UO.GetWeaponAbilities();
+```
+
+Bridge lit Player.Abilities, applique ((byte)valeur & 0x7F), stocke ID positif dans l'ordre d'origine.
+
+<a name="uo-getweaponabilities-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-getweaponabilities-valeur-de-retour"></a>
+### Valeur de retour
+
+Tableau de capacités int positives ID de l'arme actuelle. Le drapeau haut 0x80 est supprimé ; les valeurs nulles sont exclues. Sans Player - un tableau vide.
+
+<a name="uo-getweaponabilities-comportement"></a>
+### Comportement
+
+- Bridge lit Player.Abilities, applique ((byte)valeur & 0x7F), stocke ID positif dans l'ordre d'origine. Renvoie le ID disponible, pas le fait du mode actif ni les noms.
+- Lit l'état local actuel. Il n’y a pas de package, de cible ou de mise à jour automatique ; les lectures individuelles peuvent voir différents états.
+
+<a name="uo-getweaponabilities-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-getweaponabilities-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Bridge lit Player.Abilities, applique ((byte)valeur & 0x7F), stocke ID positif dans l'ordre d'origine.
+
+```csharp
+var abilities = UO.GetWeaponAbilities();
+UO.Print(UO.GetArrayLength(abilities));
+```
+
+<a name="uo-getweaponabilities-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Bridge lit Player.Abilities, applique ((byte)valeur & 0x7F), stocke ID positif dans l'ordre d'origine. Renvoie le ID disponible, pas le fait du mode actif ni les noms.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var abilities = UO.GetWeaponAbilities();
+    if (Truth(UO.GetArrayLength(abilities) > 0))
+    {
+        UO.Print(UO.GetAbilityName(abilities[0]));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getweaponabilities-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Lit l'état local actuel. Il n’y a pas de package, de cible ou de mise à jour automatique ; les lectures individuelles peuvent voir différents états.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetWeaponAbilities();
+        UO.Wait(500);
+        var after = UO.GetWeaponAbilities();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-iswarmode"></a>
+## UO.IsWarMode
+
+[Українська](UO-Topic-combat#uo-iswarmode) · [Русский](RU-UO-Topic-combat#uo-iswarmode) · [English](EN-UO-Topic-combat#uo-iswarmode) · [Deutsch](DE-UO-Topic-combat#uo-iswarmode) · [Français](FR-UO-Topic-combat#uo-iswarmode) · [Italiano](IT-UO-Topic-combat#uo-iswarmode) · [Español](ES-UO-Topic-combat#uo-iswarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-iswarmode) · [日本語](JA-UO-Topic-combat#uo-iswarmode) · [한국어](KO-UO-Topic-combat#uo-iswarmode)
+
+<a name="uo-iswarmode-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.IsWarMode(object? arg0);
+```
+
+Vérifie la position de combat du mobile.
+
+<a name="uo-iswarmode-paramètres"></a>
+### Paramètres
+
+- `id` — Obligatoire serial/ID d'un objet spécifique : int, chaîne hexadécimale ou alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse ou nom AddObject. Ce n'est pas graphic/type. Le nom non spécifié se résout en 0 ; la commande n'ouvre aucune nouvelle cible. L'argument est requis; pour vous-même, passez self.
+- `ObjID` — Obligatoire serial/ID d'un objet spécifique : int, chaîne hexadécimale ou alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse ou nom AddObject. Ce n'est pas graphic/type. Le nom non spécifié se résout en 0 ; la commande n'ouvre aucune nouvelle cible. L'argument est requis; pour vous-même, passez self.
+- `MobID` — Obligatoire serial/ID d'un objet spécifique : int, chaîne hexadécimale ou alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse ou nom AddObject. Ce n'est pas graphic/type. Le nom non spécifié se résout en 0 ; la commande n'ouvre aucune nouvelle cible. L'argument est requis; pour vous-même, passez self.
+
+<a name="uo-iswarmode-valeur-de-retour"></a>
+### Valeur de retour
+
+int 1 — le mobile chargé a l'attribut InWarMode. int 0 - l'attribut est manquant, l'objet n'est pas mobile, inconnu ou supprimé. Ne vous dit pas qui le personnage attaque et n'active pas le mode combat. La lecture du mode étranger est limitée aux données reçues du serveur.
+
+Le résultat de la commande est un indicateur numérique : 1 signifie une condition remplie, 0 signifie une condition non remplie. Après var result = command(...) vérifiez si (result != 0) ou if (result == 0). Enregistrez le résultat d'un appel : un appel répété peut effectuer à nouveau l'action ou lire l'état qui a déjà changé.
+
+<a name="uo-iswarmode-comportement"></a>
+### Comportement
+
+- Le modèle client local est lu ; Il n'y a aucune requête au serveur, pas d'attente ni de déplacement.
+- Le résultat fait référence au moment de la lecture. Après UO.Wait ou une autre action, l'objet et ses drapeaux peuvent changer.
+- Ne vous dit pas qui le personnage attaque et n'active pas le mode combat. La lecture du mode étranger est limitée aux données reçues du serveur.
+
+<a name="uo-iswarmode-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-iswarmode-1-vérifiez-votre-propre-état---script-direct"></a>
+#### 1. Vérifiez votre propre état - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- L'argument self sélectionne explicitement son caractère. état - 1/0 uniquement.
+- Ne vous dit pas qui le personnage attaque et n'active pas le mode combat. La lecture du mode étranger est limitée aux données reçues du serveur.
+
+```csharp
+var state = UO.IsWarMode("self");
+if (Truth(state))
+{
+    UO.Print("Combat stance is active");
+}
+else
+{
+    UO.Print("Combat stance is inactive");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-iswarmode-2-vérifier-le-mobile-sélectionné---fonction-de-script"></a>
+#### 2. Vérifier le mobile sélectionné - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- IsNpc exclut le sujet et l'objet inconnu. target stocke un seul serial plutôt qu'une référence en direct à un lasttarget changeant.
+- Le résultat fait référence au champ InWarMode. Les données ne sont mises à jour qu'une fois que le client a reçu l'état approprié.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(UO.IsNPC(target)))
+    {
+        var state = UO.IsWarMode(target);
+        UO.Print("Selected mobile state 1/0: " + Convert.ToString(state));
+    }
+    else
+    {
+        UO.Print("No loaded mobile selected");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-iswarmode-3-comparez-létat-avant-et-après-la-pause---classe-de-script"></a>
+#### 3. Comparez l'état avant et après la pause - classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- UO.Wait(500) — pause en millisecondes. Après cela, il est vérifié séparément que mobile existe toujours.
+- Deux photographies sont comparées. Des modifications intermédiaires peuvent être manquées, et il ne s'agit pas d'un abonnement continu aux événements du serveur.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var target = UO.GetSerial("lasttarget");
+        if (Truth(UO.IsNPC(target)))
+        {
+            var before = UO.IsWarMode(target);
+            await Delay(500);
+            if (Truth(UO.IsNPC(target)))
+            {
+                var after = UO.IsWarMode(target);
+                if (Truth(before != after))
+                {
+                    UO.Print("Flag changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+                }
+            }
+            else
+            {
+                UO.Print("Mobile left the local world");
+            }
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-lastattack"></a>
+## UO.LastAttack
+
+[Українська](UO-Topic-combat#uo-lastattack) · [Русский](RU-UO-Topic-combat#uo-lastattack) · [English](EN-UO-Topic-combat#uo-lastattack) · [Deutsch](DE-UO-Topic-combat#uo-lastattack) · [Français](FR-UO-Topic-combat#uo-lastattack) · [Italiano](IT-UO-Topic-combat#uo-lastattack) · [Español](ES-UO-Topic-combat#uo-lastattack) · [繁體中文](ZH-TW-UO-Topic-combat#uo-lastattack) · [日本語](JA-UO-Topic-combat#uo-lastattack) · [한국어](KO-UO-Topic-combat#uo-lastattack)
+
+<a name="uo-lastattack-signatures-c"></a>
+### Signatures C#
+
+```csharp
+dynamic UO.LastAttack();
+```
+
+Lit serial de la dernière cible d'attaque.
+
+<a name="uo-lastattack-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-lastattack-valeur-de-retour"></a>
+### Valeur de retour
+
+int — enregistré serial ; 0 signifie que serial n'est pas installé. Ce n'est pas bool ni graphic/type ; un ID différent de zéro peut ne plus exister dans le monde.
+
+<a name="uo-lastattack-comportement"></a>
+### Comportement
+
+- Source du champ : pont.LastAttack. La commande ne sélectionne, n’utilise ou n’attaque pas l’objet.
+- Lit l'état local actuel. Il n’y a pas de package, de cible ou de mise à jour automatique ; les lectures individuelles peuvent voir différents états.
+
+<a name="uo-lastattack-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-lastattack-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Lit serial de la dernière cible d'attaque.
+
+```csharp
+var id = UO.LastAttack();
+UO.Print(Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-lastattack-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Source du champ : pont.LastAttack. La commande ne sélectionne, n’utilise ou n’attaque pas l’objet.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastAttack();
+    if (Truth(id != 0) && Truth(UO.Exists(id)))
+    {
+        UO.Print(UO.GetName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-lastattack-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Lit l'état local actuel. Il n’y a pas de package, de cible ou de mise à jour automatique ; les lectures individuelles peuvent voir différents états.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.LastAttack();
+        UO.Wait(500);
+        var after = UO.LastAttack();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-setclassmask"></a>
+## UO.SetClassMask
+
+[Українська](UO-Topic-combat#uo-setclassmask) · [Русский](RU-UO-Topic-combat#uo-setclassmask) · [English](EN-UO-Topic-combat#uo-setclassmask) · [Deutsch](DE-UO-Topic-combat#uo-setclassmask) · [Français](FR-UO-Topic-combat#uo-setclassmask) · [Italiano](IT-UO-Topic-combat#uo-setclassmask) · [Español](ES-UO-Topic-combat#uo-setclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uo-setclassmask) · [日本語](JA-UO-Topic-combat#uo-setclassmask) · [한국어](KO-UO-Topic-combat#uo-setclassmask)
+
+<a name="uo-setclassmask-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.SetClassMask(object? arg0, object? arg1);
+int UO.SetClassMask(object? arg0, object? arg1, object? arg2);
+```
+
+Crée ou remplace une classe d'équipement personnalisée pour classMask dans UO.AttackNearest. Vous choisissez un nom et des choses graphic/type ; les titres de poste intégrés ne sont pas requis.
+
+<a name="uo-setclassmask-paramètres"></a>
+### Paramètres
+
+- `name` — Une chaîne non vide avec votre nom, par exemple "DTMH", "my_group", "archer_with_shield". La casse n'a pas d'importance, les espaces autour des bords sont supprimés. | , ; interdit : ce sont des séparateurs prioritaires. any/all/-1 sont réservés à la désactivation du filtre.
+- `required` — Un type, un tableau plat d'alternatives ou un tableau de groupes obligatoires. Chaque groupe est type ou un tableau plat. Vous avez besoin d'au moins une chose de chaque groupe ; Les groupes obligatoires vides ne sont pas autorisés. Chaque type est une chaîne int/numérique/hexadécimale 1..65534. L'imbrication plus profonde qu'un ensemble de groupes n'est pas acceptée. Ce sont des choses graphic, pas des caractères serial et non body.
+- `forbidden` — type facultatif ou tableau plat de types illégaux. Par défaut, il n’y a aucun élément interdit ; un tableau vide est également autorisé. Si un tel article est porté, la règle ne correspond pas. Les mêmes limites 1..65534 ; -1/any ne sont pas acceptés ici. Il est impossible d’interdire complètement toutes les alternatives à un groupe obligatoire.
+
+<a name="uo-setclassmask-valeur-de-retour"></a>
+### Valeur de retour
+
+int 1 - la règle a été vérifiée et enregistrée. Un type/nom non valide/un groupe requis vide/une incohérence provoque une erreur de script, qui peut être détectée par try/CATCH ; la règle précédente demeure. Ne renvoie pas serial ou les caractères trouvés, et ne démarre pas d'attaque.
+
+<a name="uo-setclassmask-comportement"></a>
+### Comportement
+
+- Le nom est une étiquette personnalisée, pas un métier de serveur. Vous pouvez appeler la règle DTMH, my_group ou tout autre mot. Le moteur ne détermine pas les compétences/classes sur le serveur par nom de personnage.
+- En cas d'obligation, un type ou un tableau plat signifie au moins un élément de la liste. Un tableau de groupes signifie : vous avez besoin d’au moins un élément de CHAQUE groupe. Par exemple, [cuir, douelles] nécessite du cuir ET un bâton. Il s’agit d’un ensemble d’alternatives et non d’une obligation de porter toute la garde-robe répertoriée.
+- Tout objet porté depuis l'interdit exclut le personnage de cette règle, même si les conditions requises sont remplies. Le cuir et une chaîne interdite ne satisfont pas à la règle du cuir. D'autres règles continuent d'être testées.
+- Seuls les articles chargés portés sur les couches 1..24 à l'exception du sac à dos 21 sont comptés. Le contenu du sac à dos/coffre, de la monture 25, du magazine 26..28 et de la banque 29 ne sont pas considérés comme des vêtements. Compare graphic/type ; Les éléments serial, nom et hue ne sont pas utilisés ici.
+- La liste ne correspond pas sans l’équipement approprié chargé. L'absence d'un élément interdit dans les données locales ne prouve pas son absence sur le serveur si le serveur n'a pas encore envoyé le matériel. Le client ne devine pas les données cachées.
+- Les règles appartiennent à un script d'exécution, y compris ses fonctions et Comprend ; ne sont pas transférés vers d'autres lancements indépendants et ne sont pas enregistrés dans le profil. Au redémarrage, définissez-les à nouveau, par exemple par la procédure générale de configuration. Un SetClassMask répété remplace la règle du même nom, seulement après que les nouvelles données ont été entièrement vérifiées.
+- Les tableaux sont copiés lors de l'enregistrement. Changer le tableau d'origine ne change pas la règle : répétez SetClassMask. Plusieurs règles de correspondance sont résolues par l'ordre des noms dans classMask. Il n’existe pas de tables standard pour les vêtements des serveurs.
+
+<a name="uo-setclassmask-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setclassmask-1-dtmh--votre-propre-skin-sans-chaîne---script-direct"></a>
+#### 1. DTMH : votre propre skin sans chaîne - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- DTMH - juste votre nom. Les valeurs dans myLeather/forbiddenChain sont des exemples : remplacez/complétez par le vrai graphic de votre serveur. Une liste plate signifie OR, pas un ensemble complet.
+
+```csharp
+var myLeather = Gear(0x13C4, 0x13C7);
+var forbiddenChain = Gear(0x13BF, 0x13C0);
+UO.SetClassMask("DTMH", myLeather, forbiddenChain);
+var enemy = UO.AttackNearest(5, 10, -1, 8, true, -1, "DTMH", true, true);
+if (Truth(enemy != 0))
+{
+    UO.AddObject("leather_enemy", enemy);
+}
+
+dynamic Gear(params dynamic[] values)
+{
+    return values;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setclassmask-2-vos-noms-vos-affaires-et-lordre-dattaque---une-fonction-du-script"></a>
+#### 2. Vos noms, vos affaires et l'ordre d'attaque - une fonction du script
+
+**Paramètres et déroulement de l’exécution :**
+
+- DTMH est sélectionné en premier ; seulement s'il n'y a pas de DTMH approprié - lourd, alors chasseur. DTMH sur les cellules 10 a la priorité sur lourd sur les cellules 2. Pour inverser l'ordre, modifiez la ligne classMask. Parmi les deux DTMH, le plus proche est sélectionné.
+- Gear est une fonction utilisateur complètement réduite C#, pas une commande distincte UO. Les deux tableaux dans Gear (cuir, portées) forment deux groupes obligatoires. L'ajout d'un type au cuir élargit les alternatives ; ne nécessite pas le port de deux articles en cuir.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var leather = Gear(0x13C4, 0x13C7);
+    var staves = Gear(0x0DF0, 0x0E81);
+    var chain = Gear(0x13BF, 0x13C0);
+    var plate = Gear(0x1415, 0x1411);
+    var bows = Gear(0x13B2, 0x0F50);
+    UO.SetClassMask("DTMH", Gear(leather, staves), chain);
+    UO.SetClassMask("охотник", bows);
+    UO.SetClassMask("тяжёлый", plate);
+    var notoriety = "5|6";
+    var distance = 12;
+    var body = -1;
+    var maxZ = 8;
+    dynamic nearest = true;
+    var color = -1;
+    var classMask = "DTMH|тяжёлый|охотник";
+    dynamic aliveOnly = true;
+    dynamic visibleOnly = true;
+    var enemy = UO.AttackNearest(notoriety, distance, body, maxZ, nearest, color, classMask, aliveOnly, visibleOnly);
+    if (Truth(enemy == 0))
+    {
+        UO.Print("No matching enemy; no attack sent");
+        return null;
+    }
+
+    UO.AddObject("selected_enemy", enemy);
+    return null;
+}
+
+dynamic Gear(params dynamic[] values)
+{
+    return values;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-setclassmask-3-ensemble-complet-des-types-requis-via-déclaration-de-variable---classe-de-script"></a>
+#### 3. Ensemble complet des types requis via déclaration de variable - classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- déclarer la variable requise[1] crée deux éléments avec les index 0 et 1. Les deux groupes imbriqués nécessitent un torse ET une arme ; plat [torsoType,weaponType] signifierait torse OU arme.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        dynamic[] required = new dynamic[checked((int)(1) + 1)];
+        dynamic[] torso = new dynamic[checked((int)(0) + 1)];
+        dynamic[] weapon = new dynamic[checked((int)(0) + 1)];
+        torso[0] = 0x13C4;
+        weapon[0] = 0x0DF0;
+        required[0] = torso;
+        required[1] = weapon;
+        UO.SetClassMask("мой_комплект", required);
+        var enemy = UO.AttackNearest(5, 6, -1, 4, true, -1, "мой_комплект", true, true);
+        if (Truth(enemy != 0))
+        {
+            UO.AddObject("outfit_enemy", enemy);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-setclassmask-4-changez-de-vêtements-en-règle-avant-la-prochaine-attaque---script-direct"></a>
+#### 4. Changez de vêtements en règle avant la prochaine attaque - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- La réinscription remplace une copie du règlement. L'ancien nom reste le même, il n'est donc pas nécessaire de réécrire la ligne de priorité.
+
+```csharp
+dynamic[] allowed = new dynamic[checked((int)(0) + 1)];
+allowed[0] = 0x13B2;
+UO.SetClassMask("приоритетный", allowed);
+allowed[0] = 0x0F50;
+UO.SetClassMask("приоритетный", allowed);
+var enemy = UO.AttackNearest(5, 10, -1, 8, true, -1, "приоритетный", true, true);
+if (Truth(enemy != 0))
+{
+    UO.AddObject("updated_outfit", enemy);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+---
+
+<a name="uo-setwarmode"></a>
+## UO.SetWarMode
+
+[Українська](UO-Topic-combat#uo-setwarmode) · [Русский](RU-UO-Topic-combat#uo-setwarmode) · [English](EN-UO-Topic-combat#uo-setwarmode) · [Deutsch](DE-UO-Topic-combat#uo-setwarmode) · [Français](FR-UO-Topic-combat#uo-setwarmode) · [Italiano](IT-UO-Topic-combat#uo-setwarmode) · [Español](ES-UO-Topic-combat#uo-setwarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-setwarmode) · [日本語](JA-UO-Topic-combat#uo-setwarmode) · [한국어](KO-UO-Topic-combat#uo-setwarmode)
+
+<a name="uo-setwarmode-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetWarMode(object? arg0);
+```
+
+Demande le mode combat ou pacifique du personnage.
+
+<a name="uo-setwarmode-paramètres"></a>
+### Paramètres
+
+- `Value` - 0 - mode paisible ; tout entier non nul est le mode combat.
+
+<a name="uo-setwarmode-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-setwarmode-comportement"></a>
+### Comportement
+
+- WarMode passe le mode à GameActions.ToggleWarMode : 0 désactive, toute valeur non nulle est activée. Sans Player, il n'y a pas d'action.
+- Bridge envoie la requête sur le flux du jeu. Les règles du serveur s'appliquent ; Il n’y a pas d’attente de confirmation intégrée.
+
+<a name="uo-setwarmode-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setwarmode-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Demande le mode combat ou pacifique du personnage.
+
+```csharp
+UO.SetWarMode(1);
+```
+
+<a name="uo-setwarmode-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- WarMode passe le mode à GameActions.ToggleWarMode : 0 désactive, toute valeur non nulle est activée. Sans Player, il n'y a pas d'action.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetWarMode(0);
+    return null;
+}
+```
+
+<a name="uo-setwarmode-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Bridge envoie la requête sur le flux du jeu. Les règles du serveur s'appliquent ; Il n’y a pas d’attente de confirmation intégrée.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(1);
+        return null;
+    }
+
+    void ApplyMode(dynamic mode)
+    {
+        UO.SetWarMode(mode);
+    }
+}
+```
+
+---
+
+<a name="uo-specmove"></a>
+## UO.Specmove
+
+[Українська](UO-Topic-combat#uo-specmove) · [Русский](RU-UO-Topic-combat#uo-specmove) · [English](EN-UO-Topic-combat#uo-specmove) · [Deutsch](DE-UO-Topic-combat#uo-specmove) · [Français](FR-UO-Topic-combat#uo-specmove) · [Italiano](IT-UO-Topic-combat#uo-specmove) · [Español](ES-UO-Topic-combat#uo-specmove) · [繁體中文](ZH-TW-UO-Topic-combat#uo-specmove) · [日本語](JA-UO-Topic-combat#uo-specmove) · [한국어](KO-UO-Topic-combat#uo-specmove)
+
+<a name="uo-specmove-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.Specmove(object? arg0);
+void UO.Specmove(object? arg0, object? arg1);
+```
+
+Envoie une requête en une étape directement au pont.
+
+<a name="uo-specmove-paramètres"></a>
+### Paramètres
+
+- `direction` — int ; direction & 7 jour 0..7 N,NE,E,SE,S,SW,W,NW.
+- `running` - Indicateur numérique facultatif int : 0/aucun - marche, non nul - course.
+
+<a name="uo-specmove-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-specmove-comportement"></a>
+### Comportement
+
+- ExecuteLegacyManualAlias appelle bridge.Step(direction & 7, running != 0) et supprime tous les codes de résultat 0/2/3/4/5/7 ; void revient dehors. Il s’agit d’un pas/tour, pas d’un itinéraire. L'attente entre Step et 10000 ms est maintenue, mais le script ne reçoit pas d'accusé de réception, d'échec ou de code de délai d'attente.
+- La branche ne remplit pas les conditions d'exécution MoveCheckStamina/MoveExitOnDisconnect/MoveOpenDoor de UO.Step. Bridge/Player.Walk lui-même et le serveur vérifient toujours le mouvement.
+- QueueStep sur le flux de jeu vérifie le joueur, la connexion, la direction, la file d'attente, le tempo et le trafic local. Avant Player.Walk, chaque appel enregistre séparément les générations Confirm/Deny de sa séquence et de Walker ; renvoie ensuite le résultat avec cet instantané. Step et en attente StepControlled vérifient uniquement cette paire stockée, pas les champs communs de la requête suivante ; le joueur/marcheur remplaçant termine l'attente par un refus général. La confirmation d'une autre commande régulière ne confirme pas cette étape. La rotation sans mouvement reste un cas à part.
+
+<a name="uo-specmove-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-specmove-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Envoie une requête en une étape directement au pont.
+
+```csharp
+UO.Specmove(0);
+```
+
+<a name="uo-specmove-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- ExecuteLegacyManualAlias appelle bridge.Step(direction&7,running!=0), puis rejette le 1/0 renvoyé. Il s'agit d'une étape, pas d'un chemin vers une coordonnée.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Specmove(2, 1);
+    return null;
+}
+```
+
+<a name="uo-specmove-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- La branche ne remplit pas les conditions d'exécution MoveCheckStamina/MoveExitOnDisconnect/MoveOpenDoor de UO.Step. Bridge/Player.Walk lui-même et le serveur vérifient toujours le mouvement.
+
+<a name="uo-specmove-vitesse-de-conduite-standard"></a>
+### Vitesse de conduite standard
+
+Intervalle minimum de pas : marche - marche 400 ms, course 200 ms ; équitation - marche 200 ms, course 100 ms.
+
+Il s'agit de limites client standard et non de paramètres automatiquement définis pour votre partition. La vitesse du serveur et les modes de vol sont comptés séparément. Les minuteries de script peuvent ralentir le mouvement, mais ne réduisent pas ces limites.
+
+Les étapes, les itinéraires, Follow, les commandes souris/touches et la carte utilisent la file d'attente partagée du personnage. Le remplacement de l'itinéraire, le virage ou l'ajustement de la position par le serveur n'annule pas la pause restante après la demande d'étape. Après le délai, il n'y a pas de rafale rapide pour compenser les images perdues. L’attente de confirmation, les obstacles et une mauvaise communication peuvent ralentir le mouvement.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetX();
+        UO.Specmove(2, 0);
+        UO.Wait(500);
+        UO.Print(UO.GetX() - before);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-useability"></a>
+## UO.UseAbility
+
+[Українська](UO-Topic-combat#uo-useability) · [Русский](RU-UO-Topic-combat#uo-useability) · [English](EN-UO-Topic-combat#uo-useability) · [Deutsch](DE-UO-Topic-combat#uo-useability) · [Français](FR-UO-Topic-combat#uo-useability) · [Italiano](IT-UO-Topic-combat#uo-useability) · [Español](ES-UO-Topic-combat#uo-useability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-useability) · [日本語](JA-UO-Topic-combat#uo-useability) · [한국어](KO-UO-Topic-combat#uo-useability)
+
+<a name="uo-useability-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.UseAbility(object? arg0);
+```
+
+Demande la capacité disponible pour l’arme actuelle.
+
+<a name="uo-useability-paramètres"></a>
+### Paramètres
+
+- `abilityName` - Le nom de la capacité ou int ID 1..AbilityData.Abilities.Length. Les noms sont normalisés : seuls les lettres/chiffres sont stockés et comparés en majuscules. Le texte numérique signifie ID.
+- `abilityId` - Le nom de la capacité ou int ID 1..AbilityData.Abilities.Length. Les noms sont normalisés : seuls les lettres/chiffres sont stockés et comparés en majuscules. Le texte numérique signifie ID.
+
+<a name="uo-useability-valeur-de-retour"></a>
+### Valeur de retour
+
+Indicateur numérique int : 1 - ID correspond à la capacité primaire/secondaire du joueur actuel et le GameActions correspondant est appelé ; 0 - aucun joueur, inconnu ID/nom ou capacité n'appartient pas à l'arme actuelle.
+
+<a name="uo-useability-comportement"></a>
+### Comportement
+
+- La forme chaîne utilise ResolveAbility ; pont numérique immédiatement.UseAbility. Bridge masque 0x80 de deux capacités actuelles et correspond à ID, puis appelle UsePrimaryAbility ou UseSecondaryAbility.
+- Il s'agit d'une acceptation d'une demande locale, et non d'une confirmation d'un succès, d'une dépense de mana ou d'une activation par le serveur. Les ID disponibles sont lus GetWeaponAbilities, le nom actif est GetActiveAbility.
+- GameActions bascule le bit de sélection de capacité 0x80. Une capacité déjà sélectionnée envoie ID 0 et la désélectionne ; sinon, les deux bits de sélection sont effacés, le ID sélectionné est envoyé, puis son bit est défini localement. Par conséquent, l’appeler à nouveau peut désactiver cette capacité. Un changement local ne signifie pas un hit réussi ou une confirmation du serveur.
+
+<a name="uo-useability-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-useability-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Demande la capacité disponible pour l’arme actuelle.
+
+```csharp
+UO.Print(UO.UseAbility("Armor Ignore"));
+```
+
+<a name="uo-useability-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- La forme chaîne utilise ResolveAbility ; pont numérique immédiatement.UseAbility. Bridge masque 0x80 de deux capacités actuelles et correspond à ID, puis appelle UsePrimaryAbility ou UseSecondaryAbility.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var abilities = UO.GetWeaponAbilities();
+    if (Truth(UO.GetArrayLength(abilities) > 0))
+    {
+        UO.Print(UO.UseAbility(abilities[0]));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useability-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Il s'agit d'une acceptation d'une demande locale, et non d'une confirmation d'un succès, d'une dépense de mana ou d'une activation par le serveur. Les ID disponibles sont lus GetWeaponAbilities, le nom actif est GetActiveAbility.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetAbilityID("Armor Ignore");
+        if (Truth(id > 0))
+        {
+            var accepted = UO.UseAbility(id);
+            UO.Print(accepted);
+            UO.Print(UO.GetActiveAbility());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useprimaryability"></a>
+## UO.UsePrimaryAbility
+
+[Українська](UO-Topic-combat#uo-useprimaryability) · [Русский](RU-UO-Topic-combat#uo-useprimaryability) · [English](EN-UO-Topic-combat#uo-useprimaryability) · [Deutsch](DE-UO-Topic-combat#uo-useprimaryability) · [Français](FR-UO-Topic-combat#uo-useprimaryability) · [Italiano](IT-UO-Topic-combat#uo-useprimaryability) · [Español](ES-UO-Topic-combat#uo-useprimaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-useprimaryability) · [日本語](JA-UO-Topic-combat#uo-useprimaryability) · [한국어](KO-UO-Topic-combat#uo-useprimaryability)
+
+<a name="uo-useprimaryability-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.UsePrimaryAbility();
+```
+
+Invoque la capacité principale de l'arme.
+
+<a name="uo-useprimaryability-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-useprimaryability-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-useprimaryability-comportement"></a>
+### Comportement
+
+- UsePrimaryAbility transmet GameActions.UsePrimaryAbility(_world) via Invoke. Aucun signe d'acceptation n'est renvoyé ; la capacité active est vérifiée séparément.
+- Dans les exemples, UO.Wait spécifie uniquement une pause de script ; la fin de la pause ne prouve pas que le serveur a complété la requête.
+- GameActions bascule le bit de sélection de capacité 0x80. Une capacité déjà sélectionnée envoie ID 0 et la désélectionne ; sinon, les deux bits de sélection sont effacés, le ID sélectionné est envoyé, puis son bit est défini localement. Par conséquent, l’appeler à nouveau peut désactiver cette capacité. Un changement local ne signifie pas un hit réussi ou une confirmation du serveur.
+
+<a name="uo-useprimaryability-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-useprimaryability-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Invoque la capacité principale de l'arme.
+
+```csharp
+UO.UsePrimaryAbility();
+```
+
+<a name="uo-useprimaryability-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- UsePrimaryAbility transmet GameActions.UsePrimaryAbility(_world) via Invoke. Aucun signe d'acceptation n'est renvoyé ; la capacité active est vérifiée séparément.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.GetWeaponAbilities());
+    UO.UsePrimaryAbility();
+    return null;
+}
+```
+
+<a name="uo-useprimaryability-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Dans les exemples, UO.Wait spécifie uniquement une pause de script ; la fin de la pause ne prouve pas que le serveur a complété la requête.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.UsePrimaryAbility();
+        UO.Print(UO.GetActiveAbility());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-usesecondaryability"></a>
+## UO.UseSecondaryAbility
+
+[Українська](UO-Topic-combat#uo-usesecondaryability) · [Русский](RU-UO-Topic-combat#uo-usesecondaryability) · [English](EN-UO-Topic-combat#uo-usesecondaryability) · [Deutsch](DE-UO-Topic-combat#uo-usesecondaryability) · [Français](FR-UO-Topic-combat#uo-usesecondaryability) · [Italiano](IT-UO-Topic-combat#uo-usesecondaryability) · [Español](ES-UO-Topic-combat#uo-usesecondaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-usesecondaryability) · [日本語](JA-UO-Topic-combat#uo-usesecondaryability) · [한국어](KO-UO-Topic-combat#uo-usesecondaryability)
+
+<a name="uo-usesecondaryability-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.UseSecondaryAbility();
+```
+
+Invoque une capacité d'arme supplémentaire.
+
+<a name="uo-usesecondaryability-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-usesecondaryability-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-usesecondaryability-comportement"></a>
+### Comportement
+
+- UseSecondaryAbility transmet GameActions.UseSecondaryAbility(_world) via Invoke. Aucun signe d'acceptation n'est renvoyé ; la capacité active est vérifiée séparément.
+- Dans les exemples, UO.Wait spécifie uniquement une pause de script ; la fin de la pause ne prouve pas que le serveur a complété la requête.
+- GameActions bascule le bit de sélection de capacité 0x80. Une capacité déjà sélectionnée envoie ID 0 et la désélectionne ; sinon, les deux bits de sélection sont effacés, le ID sélectionné est envoyé, puis son bit est défini localement. Par conséquent, l’appeler à nouveau peut désactiver cette capacité. Un changement local ne signifie pas un hit réussi ou une confirmation du serveur.
+
+<a name="uo-usesecondaryability-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-usesecondaryability-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Invoque une capacité d'arme supplémentaire.
+
+```csharp
+UO.UseSecondaryAbility();
+```
+
+<a name="uo-usesecondaryability-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- UseSecondaryAbility transmet GameActions.UseSecondaryAbility(_world) via Invoke. Aucun signe d'acceptation n'est renvoyé ; la capacité active est vérifiée séparément.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.GetWeaponAbilities());
+    UO.UseSecondaryAbility();
+    return null;
+}
+```
+
+<a name="uo-usesecondaryability-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Dans les exemples, UO.Wait spécifie uniquement une pause de script ; la fin de la pause ne prouve pas que le serveur a complété la requête.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.UseSecondaryAbility();
+        UO.Print(UO.GetActiveAbility());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-warmode"></a>
+## UO.WarMode
+
+[Українська](UO-Topic-combat#uo-warmode) · [Русский](RU-UO-Topic-combat#uo-warmode) · [English](EN-UO-Topic-combat#uo-warmode) · [Deutsch](DE-UO-Topic-combat#uo-warmode) · [Français](FR-UO-Topic-combat#uo-warmode) · [Italiano](IT-UO-Topic-combat#uo-warmode) · [Español](ES-UO-Topic-combat#uo-warmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-warmode) · [日本語](JA-UO-Topic-combat#uo-warmode) · [한국어](KO-UO-Topic-combat#uo-warmode)
+
+<a name="uo-warmode-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.WarMode();
+void UO.WarMode(object? arg0);
+```
+
+Lit ou interroge le mode de combat du personnage.
+
+<a name="uo-warmode-paramètres"></a>
+### Paramètres
+
+- `mode` - Facultatif int : 0 est désactivé, toute valeur non nulle est activée. Le formulaire sans arguments lit uniquement.
+
+<a name="uo-warmode-valeur-de-retour"></a>
+### Valeur de retour
+
+Aucun argument Drapeau numérique int : 1 - Joueur actuel en mode combat, 0 - mode paisible/aucun joueur. Avec le mode - null, il n'y a aucun résultat.
+
+<a name="uo-warmode-comportement"></a>
+### Comportement
+
+- WarMode() lit Player.InWarMode localement. WarMode(mode) appelle GameActions.ToggleWarMode avec le mode sélectionné ; sans Player, la demande n'est pas exécutée.
+- N'attribuez pas le résultat d'un formulaire avec un argument à une variable. Une relecture immédiate ne constitue pas une confirmation en ligne.
+
+<a name="uo-warmode-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-warmode-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Lit ou interroge le mode de combat du personnage.
+
+```csharp
+var active = UO.WarMode();
+UO.Print(active);
+```
+
+<a name="uo-warmode-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- WarMode() lit Player.InWarMode localement. WarMode(mode) appelle GameActions.ToggleWarMode avec le mode sélectionné ; sans Player, la demande n'est pas exécutée.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WarMode(1);
+    UO.Wait(250);
+    UO.Print(UO.WarMode());
+    return null;
+}
+```
+
+<a name="uo-warmode-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- N'attribuez pas le résultat d'un formulaire avec un argument à une variable. Une relecture immédiate ne constitue pas une confirmation en ligne.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.WarMode();
+        UO.WarMode(0);
+        UO.Print(before);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-wartargetid"></a>
+## UO.WarTargetID
+
+[Українська](UO-Topic-combat#uo-wartargetid) · [Русский](RU-UO-Topic-combat#uo-wartargetid) · [English](EN-UO-Topic-combat#uo-wartargetid) · [Deutsch](DE-UO-Topic-combat#uo-wartargetid) · [Français](FR-UO-Topic-combat#uo-wartargetid) · [Italiano](IT-UO-Topic-combat#uo-wartargetid) · [Español](ES-UO-Topic-combat#uo-wartargetid) · [繁體中文](ZH-TW-UO-Topic-combat#uo-wartargetid) · [日本語](JA-UO-Topic-combat#uo-wartargetid) · [한국어](KO-UO-Topic-combat#uo-wartargetid)
+
+<a name="uo-wartargetid-signatures-c"></a>
+### Signatures C#
+
+```csharp
+dynamic UO.WarTargetID();
+```
+
+Lit serial de la dernière cible d'attaque.
+
+<a name="uo-wartargetid-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-wartargetid-valeur-de-retour"></a>
+### Valeur de retour
+
+int — enregistré serial ; 0 signifie que serial n'est pas installé. Ce n'est pas bool ni graphic/type ; un ID différent de zéro peut ne plus exister dans le monde.
+
+<a name="uo-wartargetid-comportement"></a>
+### Comportement
+
+- Source du champ : pont.LastAttack. La commande ne sélectionne, n’utilise ou n’attaque pas l’objet.
+- Lit l'état local actuel. Il n’y a pas de package, de cible ou de mise à jour automatique ; les lectures individuelles peuvent voir différents états.
+
+<a name="uo-wartargetid-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-wartargetid-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Lit serial de la dernière cible d'attaque.
+
+```csharp
+var id = UO.WarTargetID();
+UO.Print(Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-wartargetid-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Source du champ : pont.LastAttack. La commande ne sélectionne, n’utilise ou n’attaque pas l’objet.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.WarTargetID();
+    if (Truth(id != 0) && Truth(UO.Exists(id)))
+    {
+        UO.Print(UO.GetName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-wartargetid-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Lit l'état local actuel. Il n’y a pas de package, de cible ou de mise à jour automatique ; les lectures individuelles peuvent voir différents états.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.WarTargetID();
+        UO.Wait(500);
+        var after = UO.WarTargetID();
+        UO.Print(before = after);
+        return null;
+    }
+}
 ```

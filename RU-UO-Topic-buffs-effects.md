@@ -10,19 +10,19 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
-| Buff Bar | [UO.GetBuffBarInfo](RU-API-UO-GetBuffBarInfo) |
-| Poison | [UO.Poisoned](RU-API-UO-Poisoned) |
-| Paralyze | [UO.Paralyzed](RU-API-UO-Paralyzed) |
-| Frozen | [UO.Frozen](RU-API-UO-Frozen) |
-| Flying | [UO.Flying](RU-API-UO-Flying) |
-| Сопротивление | [UO.GetResist](RU-API-UO-GetResist) · [UO.GetPhysicalResist](RU-API-UO-GetPhysicalResist) · [UO.GetFireResist](RU-API-UO-GetFireResist) · [UO.GetColdResist](RU-API-UO-GetColdResist) · [UO.GetPoisonResist](RU-API-UO-GetPoisonResist) · [UO.GetEnergyResist](RU-API-UO-GetEnergyResist) |
+| Buff Bar | [UO.GetBuffBarInfo](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
+| Poison | [UO.Poisoned](RU-UO-Topic-character-Part-3#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](RU-UO-Topic-character-Part-3#uo-paralyzed) |
+| Frozen | [UO.Frozen](RU-UO-Topic-character#uo-frozen) |
+| Flying | [UO.Flying](RU-UO-Topic-character#uo-flying) |
+| Сопротивление | [UO.GetResist](RU-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](RU-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](RU-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](RU-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](RU-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](RU-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## Все команды темы
 
 ### Бафф Бар
 
-[UO.GetBuffBarInfo](RU-API-UO-GetBuffBarInfo)
+[UO.GetBuffBarInfo](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ## Примеры по теме
 
@@ -30,7 +30,7 @@
 
 ### UO.GetBuffBarInfo
 
-[Параметры, результат и все сценарии](RU-API-UO-GetBuffBarInfo)
+[Параметры, результат и все сценарии](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[Параметры, результат и все сценарии](RU-API-UO-Paralyzed)
+[Параметры, результат и все сценарии](RU-UO-Topic-character-Part-3#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -58,4 +58,117 @@ else
 }
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## Полное описание команд
+
+---
+
+<a name="uo-getbuffbarinfo"></a>
+## UO.GetBuffBarInfo
+
+[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+
+<a name="uo-getbuffbarinfo-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+dynamic UO.GetBuffBarInfo();
+```
+
+Возвращает снимок buff icons текущего персонажа.
+
+<a name="uo-getbuffbarinfo-параметры"></a>
+### Параметры
+
+Параметров нет.
+
+<a name="uo-getbuffbarinfo-возвращает"></a>
+### Возвращает
+
+Array строк формата type|graphic|remainingMilliseconds|text. remainingMilliseconds=-1 для Timer=uint.MaxValue; иначе max(0,Timer-Time.Ticks). Нет персонажа/иконок — пустой массив.
+
+<a name="uo-getbuffbarinfo-поведение"></a>
+### Поведение
+
+- Данные берутся из Player.BuffIcons.Values, без запроса серверу. Значение remainingMilliseconds относится к клиентскому таймеру и может быть устаревшим; -1 обозначает неограниченный таймер, а не ошибку. Text может содержать символы |, поэтому не предполагается ровно четыре простых слова.
+
+<a name="uo-getbuffbarinfo-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-getbuffbarinfo-1-вывести-снимок-buff-bar--прямой-скрипт"></a>
+#### 1. Вывести снимок buff bar — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Каждая строка содержит type, graphic, остаток таймера и текст.
+
+```csharp
+var buffs = UO.GetBuffBarInfo();
+for (int i = (int)(0); i <= ArrayLength(buffs)-1; i += (int)(1))
+{
+    UO.Print(buffs[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-2-число-известных-buffs--функция-сценария"></a>
+#### 2. Число известных buffs — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Размер отражает текущие клиентские иконки.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var buffs = UO.GetBuffBarInfo();
+    UO.Print(Convert.ToString(ArrayLength(buffs)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-3-свежий-снимок-после-паузы--класс-сценария"></a>
+#### 3. Свежий снимок после паузы — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Новый вызов перечитывает текущий набор; старый массив остаётся снимком.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetBuffBarInfo();
+        await Delay(1000);
+        var after = UO.GetBuffBarInfo();
+        UO.Print(Convert.ToString(ArrayLength(before)) + " " + Convert.ToString(ArrayLength(after)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
 ```

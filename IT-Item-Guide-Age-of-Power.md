@@ -23,74 +23,74 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 
 | Immagine | Oggetto | Ricezione | Ricetta/fonte | Abilità | Strumento |
 | --- | --- | --- | --- | --- | --- |
-| [<img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Ringmail Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-tunic"></a>[Tunica Ringmail](#item-detail-item-ringmail-tunic) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 31% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Ringmail Leggings" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-leggings"></a>[Ringmail Leggings](#item-detail-item-ringmail-leggings) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 27% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Ringmail Gloves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-gloves"></a>[Guanti Ringmail](#item-detail-item-ringmail-gloves) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 17% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Ringmail Sleeves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-sleeves"></a>[Ringmail Sleeves](#item-detail-item-ringmail-sleeves) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 24% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-coif.jpg" alt="Chain Coif" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-coif"></a>[Catena coif](#item-detail-item-chain-coif) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 27% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-tunic.jpg" alt="Chain Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-tunic"></a>[Tunica a catena](#item-detail-item-chain-tunic) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 43% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-leggings.jpg" alt="Chain Leggings" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-leggings"></a>[Gambiere a catena](#item-detail-item-chain-leggings) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 40% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Platemail Gorget" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gorget"></a>[Platemail Gorget](#item-detail-item-platemail-gorget) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gloves.jpg" alt="Platemail Gloves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gloves"></a>[Guanti di maglia](#item-detail-item-platemail-gloves) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 47% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-helm.jpg" alt="Platemail Helm" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-helm"></a>[Platemail Helm](#item-detail-item-platemail-helm) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-sleeves.jpg" alt="Platemail Sleeves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-sleeves"></a>[Custodie in maglia di ferro](#item-detail-item-platemail-sleeves) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 43% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-legs.jpg" alt="Platemail Legs" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-legs"></a>[Gambe di maglia metallica](#item-detail-item-platemail-legs) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 46% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-breast.jpg" alt="Platemail Breast" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-breast"></a>[Seno di corazza](#item-detail-item-platemail-breast) | Artigianato | [25 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 49% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-heater.jpg" alt="Platemail Heater" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-heater"></a>[Platemail Heater](#item-detail-item-platemail-heater) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 40% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/female-plate.jpg" alt="Female Plate" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-female-plate"></a>[Piatto femminile](#item-detail-item-female-plate) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 43% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/close-helmet.jpg" alt="Close helmet" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-close-helmet"></a>[Chiudi casco](#item-detail-item-close-helmet) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/helmet.jpg" alt="Helmet" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-helmet"></a>[Casco](#item-detail-item-helmet) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/nose-helm.jpg" alt="Nose Helm" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-nose-helm"></a>[Elmo del naso](#item-detail-item-nose-helm) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bascinet.jpg" alt="Bascinet" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bascinet"></a>[Bascinet](#item-detail-item-bascinet) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 19% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/consumables/cap.jpg" alt="Cap / Gloves / Gorget" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-cap-gloves-gorget"></a>[Cap / Gloves / Gorget](#item-detail-item-cap-gloves-gorget) | Mestiere | [2 / 3 / 4 Liealter tagliati](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 56 / 60 / 58% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Sleeves / Leggings / Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sleeves-leggings-tunic"></a>[Sleeves / Leggings / Tunic](#item-detail-item-sleeves-leggings-tunic) | Mestiere | [6 / 10 / 12](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 61 / 63 / 65% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Gloves / Gorget / Sleeves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-gloves-gorget-sleeves"></a>[Gloves / Gorget / Sleeves](#item-detail-item-gloves-gorget-sleeves) | Mestiere | [8 / 6 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 70 / 68 / 71% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Leggings / Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-leggings-tunic"></a>[Leggings / Tunic](#item-detail-item-leggings-tunic) | Mestiere | [12 / 14](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 73 / 75% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/leather-armor.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/shorts.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/skirt.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-skirt-bustier-shorts-leather-armor"></a>[Skirt / Bustier / Shorts / Leather Armor](#item-detail-item-skirt-bustier-shorts-leather-armor) | Mestiere | [6 / 6 / 7 / 8](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 62 / 64 / 62 / 65% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Bustier / Female" width="96"><br><img src="images/aop/crafting/armor/female-plate.jpg" alt="Bustier / Female" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bustier-female"></a>[Bustier / Female](#item-detail-item-bustier-female) | Mestiere | [8 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 74 / 75% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/sandals.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/shoes.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/thigh-boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sandals-shoes-boots-thigh"></a>[Sandals / Shoes / Boots / Thigh](#item-detail-item-sandals-shoes-boots-thigh) | Mestiere | [4 / 5 / 8 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 30 / 25 / 35 / 45% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/large-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/medium-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/small-leather-pillows.jpg" alt="Pillow small / medium / large" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-pillow-small-medium-large"></a>[Pillow small / medium / large](#item-detail-item-pillow-small-medium-large) | Mestiere | [6 / 8 / 12](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 35 / 45 / 55% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/blank-map.jpg" alt="Blank Map" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-blank-map"></a>[Mappa vuota](#item-detail-item-blank-map) | Artigianato | [1 risorsa](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 40% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/backpack.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/bag.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/pouch.jpg" alt="Bag / Pouch / Backpack" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bag-pouch-backpack"></a>[Bag / Pouch / Backpack](#item-detail-item-bag-pouch-backpack) | Mestiere | [4 / 4 / 6](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 25 / 25 / 36% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/dagger.jpg" alt="Dagger" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dagger"></a>[Pugnale](#item-detail-item-dagger) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 11% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/skining-knife.jpg" alt="Skining Knife" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-skining-knife"></a>[Coltello per scuoiare](#item-detail-item-skining-knife) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 26% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/cutlass.jpg" alt="Cutlass" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cutlass"></a>[Sciabola](#item-detail-item-cutlass) | Artigianato | [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 22% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/kryss.jpg" alt="Kryss" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-kryss"></a>[Kryss](#item-detail-item-kryss) | Artigianato | [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 31% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/katana.jpg" alt="Katana" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana"></a>[Katana](#item-detail-item-katana) | Artigianato | [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 43% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/scimitar.jpg" alt="Scimitar" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-scimitar"></a>[Scimitarra](#item-detail-item-scimitar) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 37% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/broad-sword.jpg" alt="Broad Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-broad-sword"></a>[Spada larga](#item-detail-item-broad-sword) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 22% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/long-sword.jpg" alt="Long Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-long-sword"></a>[Spada lunga](#item-detail-item-long-sword) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 35% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/viking-sword.jpg" alt="Viking Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-viking-sword"></a>[Spada vichinga](#item-detail-item-viking-sword) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 43% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/mace.jpg" alt="Mace" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-mace"></a>[Mazza](#item-detail-item-mace) | Artigianato | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 19% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/maul.jpg" alt="Maul" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-maul"></a>[Maul](#item-detail-item-maul) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 34% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-mace.jpg" alt="War Mace" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-mace"></a>[Mazza da guerra](#item-detail-item-war-mace) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 40% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-hammer.jpg" alt="War Hammer" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-hammer"></a>[Martello da guerra](#item-detail-item-war-hammer) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 16% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/hammer-pick.jpg" alt="Hammer Pick" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hammer-pick"></a>[Pickup del martello](#item-detail-item-hammer-pick) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/short-spear.jpg" alt="Short Spear" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-short-spear"></a>[Lancia corta](#item-detail-item-short-spear) | Artigianato | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 42% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-fork.jpg" alt="War Fork" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-fork"></a>[War Fork](#item-detail-item-war-fork) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 31% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/spear.jpg" alt="Spear" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-spear"></a>[Lancia](#item-detail-item-spear) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 24% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/pitchfork.jpg" alt="Pitchfork" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-pitchfork"></a>[Forcone](#item-detail-item-pitchfork) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 24% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/double-axe.jpg" alt="Double Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-double-axe"></a>[Double Ascia](#item-detail-item-double-axe) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 30% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/battle-axe.jpg" alt="Battle Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-battle-axe"></a>[Ascia da battaglia](#item-detail-item-battle-axe) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/large-ballte-axe.jpg" alt="Large Ballte Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-large-ballte-axe"></a>[Ascia Ballte grande](#item-detail-item-large-ballte-axe) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 35% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/axe.jpg" alt="Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-axe"></a>[Ascia](#item-detail-item-axe) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/two-handed-axe.jpg" alt="Two-Handed Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-two-handed-axe"></a>[Ascia a due mani](#item-detail-item-two-handed-axe) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/executioners-axe.jpg" alt="Executioner’s Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-executioner-s-axe"></a>[Ascia del boia](#item-detail-item-executioner-s-axe) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-axe.jpg" alt="War Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-axe"></a>[Ascia da guerra](#item-detail-item-war-axe) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 38% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/bardiche.jpg" alt="Bardiche" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-bardiche"></a>[Bardiche](#item-detail-item-bardiche) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/haleberd.jpg" alt="Haleberd" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-haleberd"></a>[Aleberdo](#item-detail-item-haleberd) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 39% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/cannon-ball.jpg" alt="Cannon Ball" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cannon-ball"></a>[Palla di cannone](#item-detail-item-cannon-ball) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 40% | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/exhanced-long-sword.jpg" alt="Enhanced long sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-long-sword"></a>[Enhanced long sword](#item-detail-item-enhanced-long-sword) | Mestiere | [12 iron](IT-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](IT-Age-of-Power-Resources) + [200 old cupper](IT-Age-of-Power-Resources) + [20 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](IT-Age-of-Power-Resources#metals-and-ingots); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/exhanced-large-battle-axe.jpg" alt="Enhanced large battle axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-large-battle-axe"></a>[Enhanced large battle axe](#item-detail-item-enhanced-large-battle-axe) | Mestiere | [14 iron](IT-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](IT-Age-of-Power-Resources) + [200 old cupper](IT-Age-of-Power-Resources) + [20 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](IT-Age-of-Power-Resources#metals-and-ingots); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/katana-of-spirit.jpg" alt="Katana of Spirit" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana-of-spirit"></a>[Katana of Spirit](#item-detail-item-katana-of-spirit) | Mestiere | [1 Sapphire Stone](IT-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 iron](IT-Age-of-Power-Resources#metals-and-ingots) + [200 dull cupper](IT-Age-of-Power-Resources) + [200 shadow](IT-Age-of-Power-Resources#metals-and-ingots) + [10 silver](IT-Age-of-Power-Resources#metals-and-ingots) + [10 mythril ingots](IT-Age-of-Power-Resources#metals-and-ingots); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | 97% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-kryss.jpg" alt="Golden Kryss" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-kryss"></a>[Kryss d'oro](#item-detail-item-golden-kryss) | Artigianato | [8 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-viking-sword.jpg" alt="Golden Viking Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-viking-sword"></a>[Spada vichinga d'oro](#item-detail-item-golden-viking-sword) | Artigianato | [14 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-war-mace.jpg" alt="Golden War Mace" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-war-mace"></a>[Mazza da guerra d'oro](#item-detail-item-golden-war-mace) | Artigianato | [14 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-double-axe.jpg" alt="Golden Double Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-double-axe"></a>[Ascia dorata Double](#item-detail-item-golden-double-axe) | Artigianato | [12 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="10 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-10-gold-coins"></a>[10 Gold Monete](#item-detail-item-10-gold-coins) | Artigianato | [10 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 92% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="20 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-20-gold-coins"></a>[20 Gold Monete](#item-detail-item-20-gold-coins) | Artigianato | [20 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 92% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="40 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-40-gold-coins"></a>[40 Gold Monete](#item-detail-item-40-gold-coins) | Artigianato | [40 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 93% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="80 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-80-gold-coins"></a>[80 Gold Monete](#item-detail-item-80-gold-coins) | Artigianato | [80 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 93% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Ringmail Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-tunic"></a>[Tunica Ringmail](#item-detail-item-ringmail-tunic) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 31% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Ringmail Leggings" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-leggings"></a>[Ringmail Leggings](#item-detail-item-ringmail-leggings) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 27% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Ringmail Gloves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-gloves"></a>[Guanti Ringmail](#item-detail-item-ringmail-gloves) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 17% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Ringmail Sleeves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-sleeves"></a>[Ringmail Sleeves](#item-detail-item-ringmail-sleeves) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 24% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-coif.jpg" alt="Chain Coif" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-coif"></a>[Catena coif](#item-detail-item-chain-coif) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 27% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-tunic.jpg" alt="Chain Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-tunic"></a>[Tunica a catena](#item-detail-item-chain-tunic) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 43% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-leggings.jpg" alt="Chain Leggings" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-leggings"></a>[Gambiere a catena](#item-detail-item-chain-leggings) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 40% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Platemail Gorget" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gorget"></a>[Platemail Gorget](#item-detail-item-platemail-gorget) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gloves.jpg" alt="Platemail Gloves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gloves"></a>[Guanti di maglia](#item-detail-item-platemail-gloves) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 47% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-helm.jpg" alt="Platemail Helm" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-helm"></a>[Platemail Helm](#item-detail-item-platemail-helm) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-sleeves.jpg" alt="Platemail Sleeves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-sleeves"></a>[Custodie in maglia di ferro](#item-detail-item-platemail-sleeves) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 43% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-legs.jpg" alt="Platemail Legs" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-legs"></a>[Gambe di maglia metallica](#item-detail-item-platemail-legs) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 46% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-breast.jpg" alt="Platemail Breast" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-breast"></a>[Seno di corazza](#item-detail-item-platemail-breast) | Artigianato | [25 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 49% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-heater.jpg" alt="Platemail Heater" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-heater"></a>[Platemail Heater](#item-detail-item-platemail-heater) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 40% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/female-plate.jpg" alt="Female Plate" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-female-plate"></a>[Piatto femminile](#item-detail-item-female-plate) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Armor) | 43% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/close-helmet.jpg" alt="Close helmet" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-close-helmet"></a>[Chiudi casco](#item-detail-item-close-helmet) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/helmet.jpg" alt="Helmet" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-helmet"></a>[Casco](#item-detail-item-helmet) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/nose-helm.jpg" alt="Nose Helm" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-nose-helm"></a>[Elmo del naso](#item-detail-item-nose-helm) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 48% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bascinet.jpg" alt="Bascinet" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bascinet"></a>[Bascinet](#item-detail-item-bascinet) | Artigianato | [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor) | 19% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/consumables/cap.jpg" alt="Cap / Gloves / Gorget" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-cap-gloves-gorget"></a>[Cap / Gloves / Gorget](#item-detail-item-cap-gloves-gorget) | Mestiere | [2 / 3 / 4 Liealter tagliati](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 56 / 60 / 58% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Sleeves / Leggings / Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sleeves-leggings-tunic"></a>[Sleeves / Leggings / Tunic](#item-detail-item-sleeves-leggings-tunic) | Mestiere | [6 / 10 / 12](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 61 / 63 / 65% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Gloves / Gorget / Sleeves" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-gloves-gorget-sleeves"></a>[Gloves / Gorget / Sleeves](#item-detail-item-gloves-gorget-sleeves) | Mestiere | [8 / 6 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 70 / 68 / 71% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Leggings / Tunic" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-leggings-tunic"></a>[Leggings / Tunic](#item-detail-item-leggings-tunic) | Mestiere | [12 / 14](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 73 / 75% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/leather-armor.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/shorts.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/skirt.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-skirt-bustier-shorts-leather-armor"></a>[Skirt / Bustier / Shorts / Leather Armor](#item-detail-item-skirt-bustier-shorts-leather-armor) | Mestiere | [6 / 6 / 7 / 8](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 62 / 64 / 62 / 65% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Bustier / Female" width="96"><br><img src="images/aop/crafting/armor/female-plate.jpg" alt="Bustier / Female" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bustier-female"></a>[Bustier / Female](#item-detail-item-bustier-female) | Mestiere | [8 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 74 / 75% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/sandals.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/shoes.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/thigh-boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sandals-shoes-boots-thigh"></a>[Sandals / Shoes / Boots / Thigh](#item-detail-item-sandals-shoes-boots-thigh) | Mestiere | [4 / 5 / 8 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 30 / 25 / 35 / 45% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/large-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/medium-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/small-leather-pillows.jpg" alt="Pillow small / medium / large" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-pillow-small-medium-large"></a>[Pillow small / medium / large](#item-detail-item-pillow-small-medium-large) | Mestiere | [6 / 8 / 12](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 35 / 45 / 55% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/blank-map.jpg" alt="Blank Map" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-blank-map"></a>[Mappa vuota](#item-detail-item-blank-map) | Artigianato | [1 risorsa](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 40% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/backpack.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/bag.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/pouch.jpg" alt="Bag / Pouch / Backpack" width="96">](IT-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bag-pouch-backpack"></a>[Bag / Pouch / Backpack](#item-detail-item-bag-pouch-backpack) | Mestiere | [4 / 4 / 6](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor) | 25 / 25 / 36% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/dagger.jpg" alt="Dagger" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dagger"></a>[Pugnale](#item-detail-item-dagger) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 11% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/skining-knife.jpg" alt="Skining Knife" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-skining-knife"></a>[Coltello per scuoiare](#item-detail-item-skining-knife) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 26% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/cutlass.jpg" alt="Cutlass" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cutlass"></a>[Sciabola](#item-detail-item-cutlass) | Artigianato | [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 22% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/kryss.jpg" alt="Kryss" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-kryss"></a>[Kryss](#item-detail-item-kryss) | Artigianato | [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 31% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/katana.jpg" alt="Katana" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana"></a>[Katana](#item-detail-item-katana) | Artigianato | [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 43% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/scimitar.jpg" alt="Scimitar" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-scimitar"></a>[Scimitarra](#item-detail-item-scimitar) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 37% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/broad-sword.jpg" alt="Broad Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-broad-sword"></a>[Spada larga](#item-detail-item-broad-sword) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 22% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/long-sword.jpg" alt="Long Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-long-sword"></a>[Spada lunga](#item-detail-item-long-sword) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 35% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/viking-sword.jpg" alt="Viking Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-viking-sword"></a>[Spada vichinga](#item-detail-item-viking-sword) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 43% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/mace.jpg" alt="Mace" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-mace"></a>[Mazza](#item-detail-item-mace) | Artigianato | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 19% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/maul.jpg" alt="Maul" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-maul"></a>[Maul](#item-detail-item-maul) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 34% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-mace.jpg" alt="War Mace" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-mace"></a>[Mazza da guerra](#item-detail-item-war-mace) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 40% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-hammer.jpg" alt="War Hammer" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-hammer"></a>[Martello da guerra](#item-detail-item-war-hammer) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 16% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/hammer-pick.jpg" alt="Hammer Pick" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hammer-pick"></a>[Pickup del martello](#item-detail-item-hammer-pick) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/short-spear.jpg" alt="Short Spear" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-short-spear"></a>[Lancia corta](#item-detail-item-short-spear) | Artigianato | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 42% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-fork.jpg" alt="War Fork" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-fork"></a>[War Fork](#item-detail-item-war-fork) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 31% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/spear.jpg" alt="Spear" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-spear"></a>[Lancia](#item-detail-item-spear) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 24% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/pitchfork.jpg" alt="Pitchfork" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-pitchfork"></a>[Forcone](#item-detail-item-pitchfork) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 24% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/double-axe.jpg" alt="Double Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-double-axe"></a>[Double Ascia](#item-detail-item-double-axe) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 30% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/battle-axe.jpg" alt="Battle Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-battle-axe"></a>[Ascia da battaglia](#item-detail-item-battle-axe) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/large-ballte-axe.jpg" alt="Large Ballte Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-large-ballte-axe"></a>[Ascia Ballte grande](#item-detail-item-large-ballte-axe) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 35% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/axe.jpg" alt="Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-axe"></a>[Ascia](#item-detail-item-axe) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/two-handed-axe.jpg" alt="Two-Handed Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-two-handed-axe"></a>[Ascia a due mani](#item-detail-item-two-handed-axe) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/executioners-axe.jpg" alt="Executioner’s Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-executioner-s-axe"></a>[Ascia del boia](#item-detail-item-executioner-s-axe) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-axe.jpg" alt="War Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-axe"></a>[Ascia da guerra](#item-detail-item-war-axe) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 38% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/bardiche.jpg" alt="Bardiche" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-bardiche"></a>[Bardiche](#item-detail-item-bardiche) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 45% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/haleberd.jpg" alt="Haleberd" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-haleberd"></a>[Aleberdo](#item-detail-item-haleberd) | Artigianato | [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 39% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/cannon-ball.jpg" alt="Cannon Ball" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cannon-ball"></a>[Palla di cannone](#item-detail-item-cannon-ball) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 40% | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/exhanced-long-sword.jpg" alt="Enhanced long sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-long-sword"></a>[Enhanced long sword](#item-detail-item-enhanced-long-sword) | Mestiere | [12 iron](IT-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](IT-Age-of-Power-Resources) + [200 old cupper](IT-Age-of-Power-Resources) + [20 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](IT-Age-of-Power-Resources#metals-and-ingots); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/exhanced-large-battle-axe.jpg" alt="Enhanced large battle axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-large-battle-axe"></a>[Enhanced large battle axe](#item-detail-item-enhanced-large-battle-axe) | Mestiere | [14 iron](IT-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](IT-Age-of-Power-Resources) + [200 old cupper](IT-Age-of-Power-Resources) + [20 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](IT-Age-of-Power-Resources#metals-and-ingots); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/katana-of-spirit.jpg" alt="Katana of Spirit" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana-of-spirit"></a>[Katana of Spirit](#item-detail-item-katana-of-spirit) | Mestiere | [1 Sapphire Stone](IT-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 iron](IT-Age-of-Power-Resources#metals-and-ingots) + [200 dull cupper](IT-Age-of-Power-Resources) + [200 shadow](IT-Age-of-Power-Resources#metals-and-ingots) + [10 silver](IT-Age-of-Power-Resources#metals-and-ingots) + [10 mythril ingots](IT-Age-of-Power-Resources#metals-and-ingots); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | 97% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-kryss.jpg" alt="Golden Kryss" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-kryss"></a>[Kryss d'oro](#item-detail-item-golden-kryss) | Artigianato | [8 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-viking-sword.jpg" alt="Golden Viking Sword" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-viking-sword"></a>[Spada vichinga d'oro](#item-detail-item-golden-viking-sword) | Artigianato | [14 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-war-mace.jpg" alt="Golden War Mace" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-war-mace"></a>[Mazza da guerra d'oro](#item-detail-item-golden-war-mace) | Artigianato | [14 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-double-axe.jpg" alt="Golden Double Axe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-double-axe"></a>[Ascia dorata Double](#item-detail-item-golden-double-axe) | Artigianato | [12 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 89% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="10 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-10-gold-coins"></a>[10 Gold Monete](#item-detail-item-10-gold-coins) | Artigianato | [10 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 92% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="20 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-20-gold-coins"></a>[20 Gold Monete](#item-detail-item-20-gold-coins) | Artigianato | [20 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 92% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="40 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-40-gold-coins"></a>[40 Gold Monete](#item-detail-item-40-gold-coins) | Artigianato | [40 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 93% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="80 Gold Coins" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-80-gold-coins"></a>[80 Gold Monete](#item-detail-item-80-gold-coins) | Artigianato | [80 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | 93% | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/newbybow.jpg" alt="Newbybow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-newbybow"></a>[Newbybow](#item-detail-item-newbybow) | Artigianato | [6 registri normali](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Weapons) | Bowcraft 30% | [Strumenti di Fletcher (strumento Bowcraft standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/hunterbow.jpg" alt="Hunterbow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hunterbow"></a>[Hunterbow](#item-detail-item-hunterbow) | Artigianato | [8 normale](IT-Age-of-Power-Resources#wood-and-boards) + [1 registri del passo](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Weapons) | Bowcraft 55% | [Strumenti di Fletcher (strumento Bowcraft standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/rangerbow.jpg" alt="Rangerbow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-rangerbow"></a>[Rangerbow](#item-detail-item-rangerbow) | Artigianato | [6 normale](IT-Age-of-Power-Resources#wood-and-boards) + [4 tronchi flessibili](IT-Age-of-Power-Resources#wood-and-boards) + [1 corda](IT-Age-of-Power-Resources#mechanical-components); [Creazione](IT-Age-of-Power-Crafting-Weapons) | Bowcraft 60% | [Strumenti di Fletcher (strumento Bowcraft standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -110,11 +110,11 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [<img src="images/aop/crafting/weapons/heavy-siege-crossbow.jpg" alt="Heavy Siege Crossbow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-heavy-siege-crossbow"></a>[Balestra da assedio pesante](#item-detail-item-heavy-siege-crossbow) | Artigianato | [1 filo di ferro](IT-Age-of-Power-Resources#metals-and-ingots) + [2 fili d'oro](IT-Age-of-Power-Resources#metals-and-ingots) + [2 ingranaggi agapite](IT-Age-of-Power-Resources#metals-and-ingots) + [18 normale](IT-Age-of-Power-Resources#wood-and-boards) + [10 glaciale registri](IT-Age-of-Power-Resources#wood-and-boards); [Lavorazione](IT-Age-of-Power-Crafting-Weapons) | Bowcraft 97.5%, Armeggiare 85% | [Strumenti Fletcher + Strumenti Tinker (strumenti standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/heavy-yew-crossbow.jpg" alt="Heavy Yew Crossbow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-heavy-yew-crossbow"></a>[Balestra di tasso pesante](#item-detail-item-heavy-yew-crossbow) | Artigianato | [1 filo di ferro](IT-Age-of-Power-Resources#metals-and-ingots) + [1 Filo sacro](IT-Age-of-Power-Resources#metals-and-ingots) + [2 ingranaggi mithril](IT-Age-of-Power-Resources#metals-and-ingots) + [18 normale](IT-Age-of-Power-Resources#wood-and-boards) + [12 affumicato registri](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Weapons) | Bowcraft 99.9%, Armeggiare 90% | [Strumenti Fletcher + Strumenti Tinker (strumenti standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/improved-heavy-yew-crossbow.png" alt="Improved Heavy Yew" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-improved-heavy-yew"></a>[Improved Heavy Yew](#item-detail-item-improved-heavy-yew) | Mestiere | [5 Heavy Yew](IT-Age-of-Power-Resources) + [5 Army](IT-Age-of-Power-Resources) + [5 Hunting Crossbows](IT-Age-of-Power-Resources) + [20 pitch logs](IT-Age-of-Power-Resources#wood-and-boards); [Mestiere](IT-Age-of-Power-Crafting-Weapons) | Bowcraft 99.9%, Tinkering 97.5% | [Fletcher's Tools + Tinker Tools (standard tools)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-might"></a>[Potrebbe](#item-detail-item-might) | Artigianato | [2 armi Rovina identiche](IT-Age-of-Power-Resources) + [1 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-force"></a>[Forza](#item-detail-item-force) | Artigianato | [2 armi Might identiche](IT-Age-of-Power-Resources) + [2 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-power"></a>[Potenza](#item-detail-item-power) | Artigianato | [2 Armi Force identiche](IT-Age-of-Power-Resources) + [3 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-vanquishing"></a>[Vanquishing](#item-detail-item-vanquishing) | Artigianato | [2 Armi potenziate identiche](IT-Age-of-Power-Resources) + [4 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-arcane"></a>[Arcano](#item-detail-item-arcane) | Artigianato | [Arma di distruzione](IT-Age-of-Power-Resources) + [risorse mostrate con double-clic; elenco pubblico esatto non specificato](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-might"></a>[Potrebbe](#item-detail-item-might) | Artigianato | [2 armi Rovina identiche](IT-Age-of-Power-Resources) + [1 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-force"></a>[Forza](#item-detail-item-force) | Artigianato | [2 armi Might identiche](IT-Age-of-Power-Resources) + [2 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-power"></a>[Potenza](#item-detail-item-power) | Artigianato | [2 Armi Force identiche](IT-Age-of-Power-Resources) + [3 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-vanquishing"></a>[Vanquishing](#item-detail-item-vanquishing) | Artigianato | [2 Armi potenziate identiche](IT-Age-of-Power-Resources) + [4 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-arcane"></a>[Arcano](#item-detail-item-arcane) | Artigianato | [Arma di distruzione](IT-Age-of-Power-Resources) + [risorse mostrate con double-clic; elenco pubblico esatto non specificato](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Weapons) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-counter-block"></a>[Controblocco](#item-detail-item-counter-block) | Artigianato | [15 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 43% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-counter-section"></a>[Sezione contatore](#item-detail-item-counter-section) | Artigianato | [11 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 43% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-large-table"></a>[Tabella grande](#item-detail-item-large-table) | Artigianato | [23 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 45% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -122,7 +122,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-oak-table"></a>[Tavolo in quercia](#item-detail-item-oak-table) | Artigianato | [50 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 61% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-oak-section"></a>[Sezione quercia](#item-detail-item-oak-section) | Artigianato | [40 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 61% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-sparkling-bar"></a>[Sparkling Bar](#item-detail-item-sparkling-bar) | Artigianato | [18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 Tavole scintillanti](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 78% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-stol-s-tkanyu"></a>[Tavolo con tessuto](#item-detail-item-stol-s-tkanyu) | Artigianato | [50 tavole](IT-Age-of-Power-Resources#wood-and-boards) + [6 stoffa tagliata](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 80%, Sartoria 60% | [Kit da cucito (strumento di sartoria standard)](#item-sewing-kit); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-stol-s-tkanyu"></a>[Tavolo con tessuto](#item-detail-item-stol-s-tkanyu) | Artigianato | [50 tavole](IT-Age-of-Power-Resources#wood-and-boards) + [6 stoffa tagliata](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 80%, Sartoria 60% | [Kit da cucito (strumento di sartoria standard)](IT-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif" alt="Wooden Box" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-box"></a>[Scatola di legno](#item-detail-item-wooden-box) | Artigianato | [8 Tavole di pece](IT-Age-of-Power-Resources#wood-and-boards) + [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 35%, Riparazioni 35% | [Strumento di falegnameria + Strumenti di armeggiamento (strumenti standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/small-crate-boards-9.gif" alt="Small Crate" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-small-crate"></a>[Cassa piccola](#item-detail-item-small-crate) | Artigianato | [9 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 15% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/medium-crate-boards-11.gif" alt="Medium Crate" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-medium-crate"></a>[Cassa media](#item-detail-item-medium-crate) | Artigianato | [11 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 31% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -135,7 +135,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-armorie"></a>[Armeria](#item-detail-item-armorie) | Artigianato | [20 Tavole sonore](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 78% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-armorie-2"></a>[Armorie](#item-detail-item-armorie-2) | Artigianato | [20 Tavole profumate](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 80% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dresser"></a>[Comò](#item-detail-item-dresser) | Artigianato | [25 Tavole di sequoia](IT-Age-of-Power-Resources#wood-and-boards) + [8 Lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 90%, Riparazioni 60% | [Strumento di falegnameria + Strumenti di armeggiamento (strumenti standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dress-form"></a>[Dress Modulo](#item-detail-item-dress-form) | Artigianato | [15 Tavole sonore](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 88%, Sartoria 60% | [Kit da cucito (strumento di sartoria standard)](#item-sewing-kit); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dress-form"></a>[Dress Modulo](#item-detail-item-dress-form) | Artigianato | [15 Tavole sonore](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 88%, Sartoria 60% | [Kit da cucito (strumento di sartoria standard)](IT-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/globe-redwood-boards-15.gif" alt="Globe" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-globe"></a>[Globo](#item-detail-item-globe) | Artigianato | [15 Tavole di sequoia](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Carpenteria 90%, Cartografia 60% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-piano"></a>[Piano](#item-detail-item-piano) | Artigianato | [Tavole 100](IT-Age-of-Power-Resources#wood-and-boards) + [Tavole per pianoforte nere](#item-black-piano-boards) + [Tavole per pianoforte grandi](#item-big-piano-board) + [Gambe per pianoforte nere](#item-black-piano-legs) + [Parti per pianoforte](IT-Age-of-Power-Resources#mechanical-components); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 96%, Musicista 85% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-barstool-small-big"></a>[Sgabello piccolo / grande](#item-detail-item-barstool-small-big) | Artigianato | [schede 9 / 10](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | 20% | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -153,10 +153,10 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-sign"></a>[Segno](#item-detail-item-sign) | Artigianato | [10 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | 45% | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-sign"></a>[Cartello in legno](#item-detail-item-wooden-sign) | Artigianato | [10 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | 47% | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-brass-sign"></a>[Segno di ottone](#item-detail-item-brass-sign) | Artigianato | [10 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | 55% | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/buckler.jpg" alt="Buckler" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-buckler"></a>[Buckler](#item-detail-item-buckler) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 10%, armatura 2 | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/metal-shield.jpg" alt="Metal Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-metal-shield"></a>[Scudo metallico](#item-detail-item-metal-shield) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 32%, armatura 7 | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/bronze-shield.jpg" alt="Bronze Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-bronze-shield"></a>[Scudo di bronzo](#item-detail-item-bronze-shield) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 47%, armatura 5 | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/kite-shield.jpg" alt="Kite Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-kite-shield"></a>[Scudo dell'aquilone](#item-detail-item-kite-shield) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 35%, armatura 10 | [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/buckler.jpg" alt="Buckler" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-buckler"></a>[Buckler](#item-detail-item-buckler) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 10%, armatura 2 | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/metal-shield.jpg" alt="Metal Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-metal-shield"></a>[Scudo metallico](#item-detail-item-metal-shield) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 32%, armatura 7 | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/bronze-shield.jpg" alt="Bronze Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-bronze-shield"></a>[Scudo di bronzo](#item-detail-item-bronze-shield) | Artigianato | [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 47%, armatura 5 | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/kite-shield.jpg" alt="Kite Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-kite-shield"></a>[Scudo dell'aquilone](#item-detail-item-kite-shield) | Artigianato | [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Carpentry) | Fucina 35%, armatura 10 | [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-recall-rune"></a>[Runa del richiamo](#item-detail-item-recall-rune) | Artigianato | [5 Tavole di sequoia](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 62% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/wooden-shield-boards-9.gif" alt="Wooden Shield" width="96">](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-shield"></a>[Scudo di legno](#item-detail-item-wooden-shield) | Artigianato | [9 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 35% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-kite"></a>[Aquilone di legno](#item-detail-item-wooden-kite) | Artigianato | [15 tavole](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 45% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -191,81 +191,81 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-fish-trophy"></a>[Trofeo Pesce](#item-detail-item-fish-trophy) | Artigianato | [10 Tavole sonore](IT-Age-of-Power-Resources#wood-and-boards) + [1 pesce](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | 72% | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wood-fences"></a>[Recinzioni in legno](#item-detail-item-wood-fences) | Artigianato | [Tavole 50–75, il significato esatto dipende dalla variante](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | 80–85% | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wood-gates"></a>[Cancelli in legno](#item-detail-item-wood-gates) | Artigianato | [25 Tavole di pece](IT-Age-of-Power-Resources#wood-and-boards) + [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry) | Falegnameria 96%, Riparazioni 35% | [Strumento di falegnameria + Strumenti di armeggiamento (strumenti standard)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/gears.jpg" alt="Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-gears"></a>[Ingranaggi](#item-detail-item-gears) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 1% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hinge.jpg" alt="Hinge" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hinge"></a>[Cerniera](#item-detail-item-hinge) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/springs.jpg" alt="Springs" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-springs"></a>[Molle](#item-detail-item-springs) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/iron-crossbow-gears.jpg" alt="Iron Crossbow Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-crossbow-gears"></a>[Ingranaggi balestra di ferro](#item-detail-item-iron-crossbow-gears) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 50% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/agapite-crossbow-gears.jpg" alt="Agapite Crossbow Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-agapite-crossbow-gears"></a>[Agapite Crossbow Gears](#item-detail-item-agapite-crossbow-gears) | Mestiere | [5 lingotti di agapite](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/mythril-crossbow-gears.jpg" alt="Mythril Crossbow Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mythril-crossbow-gears"></a>[Mythril Crossbow Gears](#item-detail-item-mythril-crossbow-gears) | Mestiere | [5 lingotti di muthril](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/iron-key.png" alt="Iron Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-key"></a>[Chiave di ferro](#item-detail-item-iron-key) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 35% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bronze-key.png" alt="Bronze Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bronze-key"></a>[Chiave di bronzo](#item-detail-item-bronze-key) | Artigianato | [15 lingotti di bronzo](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-key.png" alt="Golden Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-key"></a>[Chiave d'oro](#item-detail-item-golden-key) | Artigianato | [18 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/magik-key.png" alt="Magic Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-magic-key"></a>[Chiave magica](#item-detail-item-magic-key) | Artigianato | [3 santo](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti d'oro; chiave di casa per principianti](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/beads.jpg" alt="Beads" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-beads"></a>[Perline](#item-detail-item-beads) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 68% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-necklace.jpg" alt="Silver Necklace" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-necklace"></a>[Collana d'argento](#item-detail-item-silver-necklace) | Artigianato | [4 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 71% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-earrings.jpg" alt="Silver Earrings" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-earrings"></a>[Orecchini in argento](#item-detail-item-silver-earrings) | Artigianato | [6 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 73% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-ring.jpg" alt="Silver Ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-ring"></a>[Anello d'argento](#item-detail-item-silver-ring) | Artigianato | [3 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 74% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-bracelet.jpg" alt="Silver Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-bracelet"></a>[Braccialetto d'argento](#item-detail-item-silver-bracelet) | Artigianato | [6 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-necklace-variant-1.jpg" alt="Golden Necklace, 2 varianti" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-necklace-2-vida"></a>[Collana d'oro, vista 2](#item-detail-item-golden-necklace-2-vida) | Artigianato | [4 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-earrings.jpg" alt="Golden Earrings" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-earrings"></a>[Orecchini d'oro](#item-detail-item-golden-earrings) | Artigianato | [6 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-ring.jpg" alt="Golden Ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-ring"></a>[Anello d'oro](#item-detail-item-golden-ring) | Artigianato | [3 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-bracelet.jpg" alt="Golden Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-bracelet"></a>[Braccialetto d'oro](#item-detail-item-golden-bracelet) | Artigianato | [6 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Reflection Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-reflection-bracelet"></a>[Braccialetto riflettente](#item-detail-item-reflection-bracelet) | Artigianato | [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [15 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti verite](IT-Age-of-Power-Resources#metals-and-ingots) + [Cenere vulcanica](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Improved Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-improved-bracelet"></a>[Braccialetto migliorato](#item-detail-item-improved-bracelet) | Artigianato | [5 braccialetti](IT-Age-of-Power-Resources) + [15 dorati](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti sacri](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 99% / 99.8% - entrambi i valori sono specificati | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg" alt="Mana regeneration ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mana-regeneration-ring"></a>[Mana regeneration ring](#item-detail-item-mana-regeneration-ring) | Artigianato | [15 golden](IT-Age-of-Power-Resources#metals-and-ingots) + [12 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](IT-Age-of-Power-Resources#metals-and-ingots) + [Blackmoor](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-life-regeneration.jpg" alt="Life regeneration ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-life-regeneration-ring"></a>[Life regeneration ring](#item-detail-item-life-regeneration-ring) | Mestiere | [15 golden](IT-Age-of-Power-Resources#metals-and-ingots) + [12 rose](IT-Age-of-Power-Resources) + [12 blood rock ingots](IT-Age-of-Power-Resources#metals-and-ingots) + [Dead Wood](IT-Age-of-Power-Resources#wood-and-boards); [Mestiere](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-move-regeneration.jpg" alt="Move regeneration ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-move-regeneration-ring"></a>[Move regeneration ring](#item-detail-item-move-regeneration-ring) | Mestiere | [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [12 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [12 lingotti di rosa](IT-Age-of-Power-Resources#metals-and-ingots) + [Terriccio fertile](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/gears.jpg" alt="Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-gears"></a>[Ingranaggi](#item-detail-item-gears) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 1% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hinge.jpg" alt="Hinge" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hinge"></a>[Cerniera](#item-detail-item-hinge) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/springs.jpg" alt="Springs" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-springs"></a>[Molle](#item-detail-item-springs) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/iron-crossbow-gears.jpg" alt="Iron Crossbow Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-crossbow-gears"></a>[Ingranaggi balestra di ferro](#item-detail-item-iron-crossbow-gears) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 50% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/agapite-crossbow-gears.jpg" alt="Agapite Crossbow Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-agapite-crossbow-gears"></a>[Agapite Crossbow Gears](#item-detail-item-agapite-crossbow-gears) | Mestiere | [5 lingotti di agapite](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/mythril-crossbow-gears.jpg" alt="Mythril Crossbow Gears" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mythril-crossbow-gears"></a>[Mythril Crossbow Gears](#item-detail-item-mythril-crossbow-gears) | Mestiere | [5 lingotti di muthril](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/iron-key.png" alt="Iron Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-key"></a>[Chiave di ferro](#item-detail-item-iron-key) | Artigianato | [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 35% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bronze-key.png" alt="Bronze Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bronze-key"></a>[Chiave di bronzo](#item-detail-item-bronze-key) | Artigianato | [15 lingotti di bronzo](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-key.png" alt="Golden Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-key"></a>[Chiave d'oro](#item-detail-item-golden-key) | Artigianato | [18 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/magik-key.png" alt="Magic Key" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-magic-key"></a>[Chiave magica](#item-detail-item-magic-key) | Artigianato | [3 santo](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti d'oro; chiave di casa per principianti](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/beads.jpg" alt="Beads" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-beads"></a>[Perline](#item-detail-item-beads) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 68% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-necklace.jpg" alt="Silver Necklace" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-necklace"></a>[Collana d'argento](#item-detail-item-silver-necklace) | Artigianato | [4 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 71% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-earrings.jpg" alt="Silver Earrings" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-earrings"></a>[Orecchini in argento](#item-detail-item-silver-earrings) | Artigianato | [6 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 73% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-ring.jpg" alt="Silver Ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-ring"></a>[Anello d'argento](#item-detail-item-silver-ring) | Artigianato | [3 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 74% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-bracelet.jpg" alt="Silver Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-bracelet"></a>[Braccialetto d'argento](#item-detail-item-silver-bracelet) | Artigianato | [6 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-necklace-variant-1.jpg" alt="Golden Necklace, 2 varianti" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-necklace-2-vida"></a>[Collana d'oro, vista 2](#item-detail-item-golden-necklace-2-vida) | Artigianato | [4 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-earrings.jpg" alt="Golden Earrings" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-earrings"></a>[Orecchini d'oro](#item-detail-item-golden-earrings) | Artigianato | [6 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-ring.jpg" alt="Golden Ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-ring"></a>[Anello d'oro](#item-detail-item-golden-ring) | Artigianato | [3 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-bracelet.jpg" alt="Golden Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-bracelet"></a>[Braccialetto d'oro](#item-detail-item-golden-bracelet) | Artigianato | [6 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Reflection Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-reflection-bracelet"></a>[Braccialetto riflettente](#item-detail-item-reflection-bracelet) | Artigianato | [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [15 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti verite](IT-Age-of-Power-Resources#metals-and-ingots) + [Cenere vulcanica](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Improved Bracelet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-improved-bracelet"></a>[Braccialetto migliorato](#item-detail-item-improved-bracelet) | Artigianato | [5 braccialetti](IT-Age-of-Power-Resources) + [15 dorati](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti sacri](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 99% / 99.8% - entrambi i valori sono specificati | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg" alt="Mana regeneration ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mana-regeneration-ring"></a>[Mana regeneration ring](#item-detail-item-mana-regeneration-ring) | Artigianato | [15 golden](IT-Age-of-Power-Resources#metals-and-ingots) + [12 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](IT-Age-of-Power-Resources#metals-and-ingots) + [Blackmoor](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-life-regeneration.jpg" alt="Life regeneration ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-life-regeneration-ring"></a>[Life regeneration ring](#item-detail-item-life-regeneration-ring) | Mestiere | [15 golden](IT-Age-of-Power-Resources#metals-and-ingots) + [12 rose](IT-Age-of-Power-Resources) + [12 blood rock ingots](IT-Age-of-Power-Resources#metals-and-ingots) + [Dead Wood](IT-Age-of-Power-Resources#wood-and-boards); [Mestiere](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (standard tool; recipe row does not specify a variant)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-move-regeneration.jpg" alt="Move regeneration ring" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-move-regeneration-ring"></a>[Move regeneration ring](#item-detail-item-move-regeneration-ring) | Mestiere | [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [12 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [12 lingotti di rosa](IT-Age-of-Power-Resources#metals-and-ingots) + [Terriccio fertile](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/draw-knife.jpg" alt="Draw Knife" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-draw-knife"></a>[Draw Knife](#item-detail-item-draw-knife) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/froe.jpg" alt="Froe" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-froe"></a>[Froe](#item-detail-item-froe) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/inchave.jpg" alt="Inchave" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-inchave"></a>[Inchave](#item-detail-item-inchave) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/scorp.jpg" alt="Scorp" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scorp"></a>[Scorp](#item-detail-item-scorp) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/dovetail-saw.jpg" alt="Dovetail Saw" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dovetail-saw"></a>[Sega a coda di rondine](#item-detail-item-dovetail-saw) | Artigianato | [4 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/dowetail-saw.jpg" alt="Dowetail Saw" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dowetail-saw"></a>[Sega a coda di rondine](#item-detail-item-dowetail-saw) | Artigianato | [4 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 24% | [Strumento di carpenteria (strumento standard; variante esatta non specificata)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tinker-tools.jpg" alt="Tinker Tools" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tinker-tools"></a>[Tinker Tools](#item-detail-item-tinker-tools) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/skinning-knife.jpg" alt="Skinning Knife / Butcher" width="96"><br><img src="images/aop/crafting/tinkering/butcher-knife.jpg" alt="Skinning Knife / Butcher" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skinning-knife-butcher"></a>[Skinning Knife / Butcher](#item-detail-item-skinning-knife-butcher) | Mestiere | [3 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/cleaver.jpg" alt="Cleaver" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-cleaver"></a>[Mannaia](#item-detail-item-cleaver) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/lockpick.jpg" alt="Lockpick" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lockpick"></a>[grimaldello](#item-detail-item-lockpick) | Artigianato | [3 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/mortar-and-pestal.jpg" alt="Mortar" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mortar"></a>[Mortaio](#item-detail-item-mortar) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/heating-stand.jpg" alt="Heating Stand" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-heating-stand"></a>[Supporto riscaldante](#item-detail-item-heating-stand) | Artigianato | [2 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/scissors.jpg" alt="Scissors" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scissors"></a>[Forbici](#item-detail-item-scissors) | Artigianato | [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sewing-kit.jpg" alt="Sewing Kit" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sewing-kit"></a>[Kit da cucito](#item-detail-item-sewing-kit) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hatchet.jpg" alt="Hatchet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hatchet"></a>[Accetta](#item-detail-item-hatchet) | Artigianato | [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tongs.jpg" alt="Tongs" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tongs"></a>[Pinze](#item-detail-item-tongs) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/smithy-hammer.jpg" alt="Smithy Hammer" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-smithy-hammer"></a>[Martello della fucina](#item-detail-item-smithy-hammer) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hammer.jpg" alt="Hammer" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hammer"></a>[Martello](#item-detail-item-hammer) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sliege-hammer.jpg" alt="Sliege Hammer" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sliege-hammer"></a>[Martello Sliege](#item-detail-item-sliege-hammer) | Artigianato | [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 30% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pickaxe.jpg" alt="Pickaxe" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pickaxe"></a>[Piccone](#item-detail-item-pickaxe) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 28% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/showel.jpg" alt="Showel" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-showel"></a>[Showel](#item-detail-item-showel) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/brass-box.jpg" alt="Brass Box" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-brass-box"></a>[Scatola di ottone](#item-detail-item-brass-box) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-metal-chest"></a>[Cassa di metallo](#item-detail-item-metal-chest) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-chest.jpg" alt="Silver Chest" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-chest"></a>[Scrigno d'argento](#item-detail-item-silver-chest) | Artigianato | [18 lingotti di ferro - esattamente come indicato](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-bottle.jpg" alt="Empty Bottle" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-bottle"></a>[Bottiglia vuota](#item-detail-item-empty-bottle) | Artigianato | [4 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-vessel.jpg" alt="Empty Vessel" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vessel"></a>[Vaso vuoto](#item-detail-item-empty-vessel) | Artigianato | [2 Merkite](IT-Age-of-Power-Resources#metals-and-ingots) + [1 Lingotto d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-vial.jpg" alt="Empty Vial" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vial"></a>[Fiala vuota](#item-detail-item-empty-vial) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 58% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bottle.jpg" alt="Bottle" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bottle"></a>[Bottiglia](#item-detail-item-bottle) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/glass-pitcher.jpg" alt="Glass Pitcher" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-glass-pitcher"></a>[Brocca di vetro](#item-detail-item-glass-pitcher) | Artigianato | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-flask.jpg" alt="Empty Flask" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-flask"></a>[Boccetta vuota](#item-detail-item-empty-flask) | Artigianato | [1 Argento](IT-Age-of-Power-Resources#metals-and-ingots) + [2 Lingotti ombra](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sceptre.jpg" alt="Sceptre" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sceptre"></a>[Sceptre](#item-detail-item-sceptre) | Artigianato | [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/goblet.jpg" alt="Goblet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-goblet"></a>[Calice](#item-detail-item-goblet) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pewter-mug.jpg" alt="Pewter Mug" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pewter-mug"></a>[Tazza in peltro](#item-detail-item-pewter-mug) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pitcher.jpg" alt="Pitcher" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pitcher"></a>[lanciatore](#item-detail-item-pitcher) | Artigianato | [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/small-vase-variant-1.jpg" alt="Small Vase, 2 varianti" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-vase-2-vida"></a>[Vaso piccolo, 2 vida](#item-detail-item-small-vase-2-vida) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/vase-variant-1.jpg" alt="Vase, 2 varianti" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vase-2-vida"></a>[Vaso, 2 vida](#item-detail-item-vase-2-vida) | Artigianato | [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/jars.jpg" alt="Jars" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-jars"></a>[Vasi](#item-detail-item-jars) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/vials.jpg" alt="Vials" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vials"></a>[Fiale](#item-detail-item-vials) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/candles.jpg" alt="Small Candle / Candles" width="96"><br><img src="images/aop/crafting/tinkering/small-candle.jpg" alt="Small Candle / Candles" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-candle-candles"></a>[Small Candle / Candles](#item-detail-item-small-candle-candles) | Mestiere | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/dipping-stick.jpg" alt="Dipping Stick" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dipping-stick"></a>[Bastone da immersione](#item-detail-item-dipping-stick) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/lantern.jpg" alt="Lantern" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lantern"></a>[Lanterna](#item-detail-item-lantern) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/candelabra.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/skull-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/tall-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skull-candle-tall-candle-candelabra"></a>[Skull Candle / Tall Candle / Candelabra](#item-detail-item-skull-candle-tall-candle-candelabra) | Mestiere | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tall-candelabra.jpg" alt="Tall Candelabra" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tall-candelabra"></a>[Candelabri alti](#item-detail-item-tall-candelabra) | Artigianato | [9 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 40% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/torch-holder.jpg" alt="Wall Scone / Torch Holder" width="96"><br><img src="images/aop/crafting/tinkering/wall-scone.jpg" alt="Wall Scone / Torch Holder" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-wall-scone-torch-holder"></a>[Wall Scone / Torch Holder](#item-detail-item-wall-scone-torch-holder) | Mestiere | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/round-lamppost.jpg" alt="Round Lamppost" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-round-lamppost"></a>[Lampione rotondo](#item-detail-item-round-lamppost) | Artigianato | [100 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 85% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/fancy-lamppost.jpg" alt="Fancy Lamppost" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fancy-lamppost"></a>[Lampione fantasia](#item-detail-item-fancy-lamppost) | Artigianato | [120 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 90% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/anvil.png" alt="Anvil" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-anvil"></a>[Incudine](#item-detail-item-anvil) | Artigianato | [150 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/small-forge.png" alt="Small Forge" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-forge"></a>[Small Forge](#item-detail-item-small-forge) | Mestiere | [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 70% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/large-forge.png" alt="Large Forge" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-large-forge"></a>[Grande Forgia](#item-detail-item-large-forge) | Artigianato | [250 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/fireplace.jpg" alt="Fireplace" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fireplace"></a>[Camino](#item-detail-item-fireplace) | Artigianato | [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-oven"></a>[Forno](#item-detail-item-oven) | Artigianato | [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 80% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tinker-tools.jpg" alt="Tinker Tools" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tinker-tools"></a>[Tinker Tools](#item-detail-item-tinker-tools) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/skinning-knife.jpg" alt="Skinning Knife / Butcher" width="96"><br><img src="images/aop/crafting/tinkering/butcher-knife.jpg" alt="Skinning Knife / Butcher" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skinning-knife-butcher"></a>[Skinning Knife / Butcher](#item-detail-item-skinning-knife-butcher) | Mestiere | [3 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/cleaver.jpg" alt="Cleaver" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-cleaver"></a>[Mannaia](#item-detail-item-cleaver) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/lockpick.jpg" alt="Lockpick" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lockpick"></a>[grimaldello](#item-detail-item-lockpick) | Artigianato | [3 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/mortar-and-pestal.jpg" alt="Mortar" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mortar"></a>[Mortaio](#item-detail-item-mortar) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/heating-stand.jpg" alt="Heating Stand" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-heating-stand"></a>[Supporto riscaldante](#item-detail-item-heating-stand) | Artigianato | [2 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/scissors.jpg" alt="Scissors" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scissors"></a>[Forbici](#item-detail-item-scissors) | Artigianato | [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sewing-kit.jpg" alt="Sewing Kit" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sewing-kit"></a>[Kit da cucito](#item-detail-item-sewing-kit) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hatchet.jpg" alt="Hatchet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hatchet"></a>[Accetta](#item-detail-item-hatchet) | Artigianato | [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tongs.jpg" alt="Tongs" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tongs"></a>[Pinze](#item-detail-item-tongs) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/smithy-hammer.jpg" alt="Smithy Hammer" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-smithy-hammer"></a>[Martello della fucina](#item-detail-item-smithy-hammer) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hammer.jpg" alt="Hammer" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hammer"></a>[Martello](#item-detail-item-hammer) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sliege-hammer.jpg" alt="Sliege Hammer" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sliege-hammer"></a>[Martello Sliege](#item-detail-item-sliege-hammer) | Artigianato | [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 30% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pickaxe.jpg" alt="Pickaxe" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pickaxe"></a>[Piccone](#item-detail-item-pickaxe) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 28% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/showel.jpg" alt="Showel" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-showel"></a>[Showel](#item-detail-item-showel) | Artigianato | [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/brass-box.jpg" alt="Brass Box" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-brass-box"></a>[Scatola di ottone](#item-detail-item-brass-box) | Artigianato | [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-metal-chest"></a>[Cassa di metallo](#item-detail-item-metal-chest) | Artigianato | [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-chest.jpg" alt="Silver Chest" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-chest"></a>[Scrigno d'argento](#item-detail-item-silver-chest) | Artigianato | [18 lingotti di ferro - esattamente come indicato](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-bottle.jpg" alt="Empty Bottle" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-bottle"></a>[Bottiglia vuota](#item-detail-item-empty-bottle) | Artigianato | [4 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-vessel.jpg" alt="Empty Vessel" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vessel"></a>[Vaso vuoto](#item-detail-item-empty-vessel) | Artigianato | [2 Merkite](IT-Age-of-Power-Resources#metals-and-ingots) + [1 Lingotto d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-vial.jpg" alt="Empty Vial" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vial"></a>[Fiala vuota](#item-detail-item-empty-vial) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 58% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bottle.jpg" alt="Bottle" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bottle"></a>[Bottiglia](#item-detail-item-bottle) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/glass-pitcher.jpg" alt="Glass Pitcher" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-glass-pitcher"></a>[Brocca di vetro](#item-detail-item-glass-pitcher) | Artigianato | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-flask.jpg" alt="Empty Flask" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-flask"></a>[Boccetta vuota](#item-detail-item-empty-flask) | Artigianato | [1 Argento](IT-Age-of-Power-Resources#metals-and-ingots) + [2 Lingotti ombra](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sceptre.jpg" alt="Sceptre" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sceptre"></a>[Sceptre](#item-detail-item-sceptre) | Artigianato | [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/goblet.jpg" alt="Goblet" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-goblet"></a>[Calice](#item-detail-item-goblet) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pewter-mug.jpg" alt="Pewter Mug" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pewter-mug"></a>[Tazza in peltro](#item-detail-item-pewter-mug) | Artigianato | [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pitcher.jpg" alt="Pitcher" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pitcher"></a>[lanciatore](#item-detail-item-pitcher) | Artigianato | [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/small-vase-variant-1.jpg" alt="Small Vase, 2 varianti" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-vase-2-vida"></a>[Vaso piccolo, 2 vida](#item-detail-item-small-vase-2-vida) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/vase-variant-1.jpg" alt="Vase, 2 varianti" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vase-2-vida"></a>[Vaso, 2 vida](#item-detail-item-vase-2-vida) | Artigianato | [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/jars.jpg" alt="Jars" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-jars"></a>[Vasi](#item-detail-item-jars) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/vials.jpg" alt="Vials" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vials"></a>[Fiale](#item-detail-item-vials) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Lavorazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/candles.jpg" alt="Small Candle / Candles" width="96"><br><img src="images/aop/crafting/tinkering/small-candle.jpg" alt="Small Candle / Candles" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-candle-candles"></a>[Small Candle / Candles](#item-detail-item-small-candle-candles) | Mestiere | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/dipping-stick.jpg" alt="Dipping Stick" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dipping-stick"></a>[Bastone da immersione](#item-detail-item-dipping-stick) | Artigianato | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/lantern.jpg" alt="Lantern" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lantern"></a>[Lanterna](#item-detail-item-lantern) | Artigianato | [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/candelabra.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/skull-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/tall-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skull-candle-tall-candle-candelabra"></a>[Skull Candle / Tall Candle / Candelabra](#item-detail-item-skull-candle-tall-candle-candelabra) | Mestiere | [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tall-candelabra.jpg" alt="Tall Candelabra" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tall-candelabra"></a>[Candelabri alti](#item-detail-item-tall-candelabra) | Artigianato | [9 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 40% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/torch-holder.jpg" alt="Wall Scone / Torch Holder" width="96"><br><img src="images/aop/crafting/tinkering/wall-scone.jpg" alt="Wall Scone / Torch Holder" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-wall-scone-torch-holder"></a>[Wall Scone / Torch Holder](#item-detail-item-wall-scone-torch-holder) | Mestiere | [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/round-lamppost.jpg" alt="Round Lamppost" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-round-lamppost"></a>[Lampione rotondo](#item-detail-item-round-lamppost) | Artigianato | [100 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 85% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/fancy-lamppost.jpg" alt="Fancy Lamppost" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fancy-lamppost"></a>[Lampione fantasia](#item-detail-item-fancy-lamppost) | Artigianato | [120 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 90% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/anvil.png" alt="Anvil" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-anvil"></a>[Incudine](#item-detail-item-anvil) | Artigianato | [150 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/small-forge.png" alt="Small Forge" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-forge"></a>[Small Forge](#item-detail-item-small-forge) | Mestiere | [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 70% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/large-forge.png" alt="Large Forge" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-large-forge"></a>[Grande Forgia](#item-detail-item-large-forge) | Artigianato | [250 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/fireplace.jpg" alt="Fireplace" width="96">](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fireplace"></a>[Camino](#item-detail-item-fireplace) | Artigianato | [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | non elencato nella voce | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-oven"></a>[Forno](#item-detail-item-oven) | Artigianato | [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering) | 80% | [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/bandana.jpg" alt="Bandana" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana"></a>[Bandana](#item-detail-item-bandana) | Artigianato | [2 tagliare la stoffa](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 1% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/skullcap.jpg" alt="Skullcap" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-skullcap"></a>[Skullcap](#item-detail-item-skullcap) | Artigianato | [3 tagliare la stoffa](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 1% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/straw-hat.jpg" alt="Straw Hat" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-straw-hat"></a>[Cappello di paglia](#item-detail-item-straw-hat) | Artigianato | [10 tagliare la stoffa](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 6% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -273,7 +273,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [<img src="images/aop/crafting/consumables/tricorne-hat.jpg" alt="Wide-brim Hat / Tricorne Hat" width="96"><br><img src="images/aop/crafting/consumables/wide-brim-hat.jpg" alt="Wide-brim Hat / Tricorne Hat" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-wide-brim-hat-tricorne-hat"></a>[Wide-brim Hat / Tricorne Hat](#item-detail-item-wide-brim-hat-tricorne-hat) | Mestiere | [12 tagliare il tessuto](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 6% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/tall-straw-hat.jpg" alt="Tall Straw Hat" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-tall-straw-hat"></a>[Cappello di paglia alto](#item-detail-item-tall-straw-hat) | Artigianato | [12 tagliare la stoffa](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 7% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/jester-hat.jpg" alt="Jester Hat / Wizard Hat" width="96"><br><img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Jester Hat / Wizard Hat" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-jester-hat-wizard-hat"></a>[Jester Hat / Wizard Hat](#item-detail-item-jester-hat-wizard-hat) | Mestiere | [15 tagliare il tessuto](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 7% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/bandana-of-agility.jpg" alt="Bandana Agility" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana-agility"></a>[Bandana Agility](#item-detail-item-bandana-agility) | Mestiere | [2 Green Band](IT-Age-of-Power-Resources#unique-reagents) + [50 Bloodmoss](IT-Age-of-Power-Resources) + [50 Mandrake](IT-Age-of-Power-Resources#ordinary-alchemical-reagents); [Mestiere](IT-Age-of-Power-Crafting-Consumables) | Tailoring 99%, Magery 99%, Archery 99% | [Sewing Kit (standard Tailoring tool)](#item-sewing-kit); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/bandana-of-agility.jpg" alt="Bandana Agility" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana-agility"></a>[Bandana Agility](#item-detail-item-bandana-agility) | Mestiere | [2 Green Band](IT-Age-of-Power-Resources#unique-reagents) + [50 Bloodmoss](IT-Age-of-Power-Resources) + [50 Mandrake](IT-Age-of-Power-Resources#ordinary-alchemical-reagents); [Mestiere](IT-Age-of-Power-Crafting-Consumables) | Tailoring 99%, Magery 99%, Archery 99% | [Sewing Kit (standard Tailoring tool)](IT-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/small-banner.jpg" alt="Small Banner" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-small-banner"></a>[Banner piccolo](#item-detail-item-small-banner) | Artigianato | [20 tagliare la stoffa](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 60% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/banner-variant-1.jpg" alt="Banner" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-banner"></a>[Banner](#item-detail-item-banner) | Artigianato | [30 tagliare il tessuto](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Consumables) | 65 / 70 / 75% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/fine-curtain.jpg" alt="Fine Curtain" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-fine-curtain"></a>[Fine Curtain](#item-detail-item-fine-curtain) | Artigianato | [40 tagliare la stoffa](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Lavorazione](IT-Age-of-Power-Crafting-Consumables) | 80% | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento aprire la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
@@ -306,14 +306,14 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked peach cobbler" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-peach-cobbler"></a>[Unbaked peach cobbler](#item-detail-item-unbaked-peach-cobbler) | Mestiere | [Pesche](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Consumables) | non elencato nella voce | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked apple pie" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-apple-pie"></a>[Torta di mele non cotta](#item-detail-item-unbaked-apple-pie) | Artigianato | [Mela](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Consumables) | non elencato nella voce | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked pumpkin pie" width="96">](IT-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-pumpkin-pie"></a>[Torta di zucca non cotta](#item-detail-item-unbaked-pumpkin-pie) | Artigianato | [Zucca](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Consumables) | non elencato nella voce | [Strumento specifico per l'artigianato (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cold-bow"></a>[Cold Bow](#item-detail-item-cold-bow) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-venomstrike"></a>[Venomstrike](#item-detail-item-venomstrike) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-orc-s-blade"></a>[Lama dell'Orco](#item-detail-item-orc-s-blade) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Secret Wizard’s Hat" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-secret-wizard-s-hat"></a>[Cappello del mago segreto](#item-detail-item-secret-wizard-s-hat) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/elven-glefa.jpg" alt="Elven Glefa" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-elven-glefa"></a>[Elven Glefa](#item-detail-item-elven-glefa) | Bottino/ricompensa | Richiede lo scorrimento delle istruzioni; la ricetta completa e la fonte del rotolo non vengono fornite. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/dragon-bone-bow.jpg" alt="Dragon bone bow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dragon-bone-bow"></a>[Arco di ossa di drago](#item-detail-item-dragon-bone-bow) | Bottino/ricompensa | Richiede lo scorrimento delle istruzioni; la ricetta completa e la fonte del rotolo non vengono fornite. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/blood-crossbow.png" alt="Blood Crossbow blueprint" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-blood-crossbow-blueprint"></a>[Progetto di Blood Crossbow](#item-detail-item-blood-crossbow-blueprint) | Bottino/ricompensa | Ricompensa per le missioni Mortram a Vesper; Coordinate NPC: 2857, 808. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/deadly-poison.png" alt="Poison/Fire Blood Crossbow recipe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-poison-fire-blood-crossbow-recipe"></a>[Poison/Fire Blood Crossbow ricetta](#item-detail-item-poison-fire-blood-crossbow-recipe) | Bottino/ricompensa | Venduto da Van a Vesper; Coordinate NPC: 2857, 808. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cold-bow"></a>[Cold Bow](#item-detail-item-cold-bow) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-venomstrike"></a>[Venomstrike](#item-detail-item-venomstrike) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [non specificato nella voce](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-orc-s-blade"></a>[Lama dell'Orco](#item-detail-item-orc-s-blade) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Secret Wizard’s Hat" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-secret-wizard-s-hat"></a>[Cappello del mago segreto](#item-detail-item-secret-wizard-s-hat) | Bottino/ricompensa | Il bottino è elencato nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/elven-glefa.jpg" alt="Elven Glefa" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-elven-glefa"></a>[Elven Glefa](#item-detail-item-elven-glefa) | Bottino/ricompensa | Richiede lo scorrimento delle istruzioni; la ricetta completa e la fonte del rotolo non vengono fornite. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/dragon-bone-bow.jpg" alt="Dragon bone bow" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dragon-bone-bow"></a>[Arco di ossa di drago](#item-detail-item-dragon-bone-bow) | Bottino/ricompensa | Richiede lo scorrimento delle istruzioni; la ricetta completa e la fonte del rotolo non vengono fornite. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/blood-crossbow.png" alt="Blood Crossbow blueprint" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-blood-crossbow-blueprint"></a>[Progetto di Blood Crossbow](#item-detail-item-blood-crossbow-blueprint) | Bottino/ricompensa | Ricompensa per le missioni Mortram a Vesper; Coordinate NPC: 2857, 808. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/deadly-poison.png" alt="Poison/Fire Blood Crossbow recipe" width="96">](IT-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-poison-fire-blood-crossbow-recipe"></a>[Poison/Fire Blood Crossbow ricetta](#item-detail-item-poison-fire-blood-crossbow-recipe) | Bottino/ricompensa | Venduto da Van a Vesper; Coordinate NPC: 2857, 808. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 | [non specificato nella voce](IT-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-piano-scheme"></a>[Schema pianoforte](#item-detail-item-piano-scheme) | Bottino/ricompensa | Vende NPC acquistati in negozio in Gran Bretagna per 50 000 mo; nome e coordinate non forniti. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests)) | non elencato nella voce | [Strumento di falegnameria (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering); [Per lo strumento, apri la sezione Tinkering](IT-Age-of-Power-Crafting-Tinkering) |
 
 ## Schede dettagliate
@@ -324,7 +324,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 31%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -334,7 +334,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 27%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -344,7 +344,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 17%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -354,7 +354,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 24%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -364,7 +364,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 27%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -374,7 +374,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 43%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -384,7 +384,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 40%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -394,7 +394,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 48%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -404,7 +404,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 47%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -414,7 +414,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 48%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -424,7 +424,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 43%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -434,7 +434,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 46%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -444,7 +444,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [25 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 49%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -454,7 +454,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 40%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -464,7 +464,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 43%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -474,7 +474,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 48%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -484,7 +484,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 48%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -494,7 +494,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 48%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -504,7 +504,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 19%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -514,7 +514,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 / 3 / 4 pelli tagliate](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 56 / 60 / 58%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -524,7 +524,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 / 10 / 12](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 61 / 63 / 65%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -534,7 +534,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [8 / 6 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 70 / 68 / 71%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -544,7 +544,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/Fonte:** [12 / 14](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 73 / 75%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -554,7 +554,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 / 6 / 7 / 8](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 62 / 64 / 62 / 65%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -564,7 +564,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/Fonte:** [8 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 74 / 75%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -574,7 +574,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 / 5 / 8 / 10](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 30 / 25 / 35 / 45%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -584,7 +584,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 / 8 / 12](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 35 / 45 / 55%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -594,7 +594,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [1 risorsa](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 40%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -604,7 +604,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 / 4 / 6](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Armor)
 - **Abilità:** 25 / 25 / 36%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Armor-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Armor)
 
@@ -614,7 +614,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 11%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -624,7 +624,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 26%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -634,7 +634,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 22%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -644,7 +644,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 31%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -654,7 +654,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [8 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 43%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -664,7 +664,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 37%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -674,7 +674,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 22%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -684,7 +684,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 35%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -694,7 +694,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 43%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -704,7 +704,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 19%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -714,7 +714,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 34%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -724,7 +724,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 40%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -734,7 +734,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 16%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -744,7 +744,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 45%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -754,7 +754,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 42%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -764,7 +764,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 31%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -774,7 +774,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 24%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -784,7 +784,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 24%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -794,7 +794,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 30%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -804,7 +804,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 45%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -814,7 +814,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 35%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -824,7 +824,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 45%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -834,7 +834,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 45%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -844,7 +844,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 45%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -854,7 +854,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 38%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -864,7 +864,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 45%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -874,7 +874,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [20 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 39%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -884,7 +884,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 40%
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -894,7 +894,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta / fonte:** [12 ferro](IT-Age-of-Power-Resources#metals-and-ingots) + [200 arrugginito](IT-Age-of-Power-Resources) + [200 rame vecchio](IT-Age-of-Power-Resources) + [20 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [10 lingotti di roccia nera](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 96%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -904,7 +904,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta / fonte:** [14 ferro](IT-Age-of-Power-Resources#metals-and-ingots) + [200 arrugginito](IT-Age-of-Power-Resources) + [200 rame vecchio](IT-Age-of-Power-Resources) + [20 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [10 lingotti di roccia nera](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 96%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -914,7 +914,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [1 Pietra zaffiro](IT-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 ferro](IT-Age-of-Power-Resources#metals-and-ingots) + [200 rame opaco](IT-Age-of-Power-Resources) + [200 ombra](IT-Age-of-Power-Resources#metals-and-ingots) + [10 argento](IT-Age-of-Power-Resources#metals-and-ingots) + [10 lingotti di mitrile](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 97%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -924,7 +924,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [8 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 89%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -934,7 +934,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 89%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -944,7 +944,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 89%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -954,7 +954,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 89%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -964,7 +964,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 92%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -974,7 +974,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [20 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 92%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -984,7 +984,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [40 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 93%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -994,7 +994,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [80 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** 93%
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -1194,7 +1194,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 arma Rovina identica](IT-Age-of-Power-Resources) + [1 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -1204,7 +1204,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 arma Might identica](IT-Age-of-Power-Resources) + [2 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -1214,7 +1214,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 arma della Forza identica](IT-Age-of-Power-Resources) + [3 essenza di ignifugo](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -1224,7 +1224,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 arma potenziata identica](IT-Age-of-Power-Resources) + [4 essenza ignifuga](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -1234,7 +1234,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/Fonte:** [Arma di distruzione](IT-Age-of-Power-Resources) + [risorse mostrate con double-clic; elenco pubblico esatto non specificato](IT-Age-of-Power-Resources); [Creazione](IT-Age-of-Power-Crafting-Weapons)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -1314,7 +1314,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [50 tavole](IT-Age-of-Power-Resources#wood-and-boards) + [6 stoffa tagliata](IT-Age-of-Power-Resources#leather-cloth-and-remains); [Creazione](IT-Age-of-Power-Crafting-Carpentry)
 - **Abilità:** Falegnameria 80%, Sartoria 60%
-- **Strumento:** [Kit da cucito (strumento di sartoria standard)](#item-sewing-kit)
+- **Strumento:** [Kit da cucito (strumento di sartoria standard)](IT-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Carpentry-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Carpentry)
 
@@ -1444,7 +1444,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/Fonte:** [15 Tavole sonore](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Carpentry)
 - **Abilità:** Falegnameria 88%, Sartoria 60%
-- **Strumento:** [Kit da cucito (strumento di sartoria standard)](#item-sewing-kit)
+- **Strumento:** [Kit da cucito (strumento di sartoria standard)](IT-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Carpentry-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Carpentry)
 
@@ -1624,7 +1624,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry)
 - **Abilità:** Fucina 10%, armatura 2
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Carpentry-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Carpentry)
 
@@ -1634,7 +1634,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry)
 - **Abilità:** Fucina 32%, armatura 7
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Carpentry-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Carpentry)
 
@@ -1644,7 +1644,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [12 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry)
 - **Abilità:** Fucina 47%, armatura 5
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Carpentry-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Carpentry)
 
@@ -1654,7 +1654,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [16 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Carpentry)
 - **Abilità:** Fucina 35%, armatura 10
-- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](#item-smithy-hammer)
+- **Strumento:** [Martello da fabbro (strumento standard da fabbro)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Carpentry-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Carpentry)
 
@@ -2004,7 +2004,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 1%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2014,7 +2014,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 15%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2024,7 +2024,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 20%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2034,7 +2034,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 50%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2044,7 +2044,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di agapite](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 55%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2054,7 +2054,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di muthril](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 65%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2064,7 +2064,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [10 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 35%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2074,7 +2074,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 lingotti di bronzo](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 45%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2084,7 +2084,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 60%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2094,7 +2094,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 santo](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti d'oro; chiave di casa per principianti](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 99%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2104,7 +2104,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 68%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2114,7 +2114,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 71%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2124,7 +2124,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 73%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2134,7 +2134,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 74%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2144,7 +2144,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 75%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2154,7 +2154,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2164,7 +2164,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2174,7 +2174,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2184,7 +2184,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti d'oro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2194,7 +2194,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [15 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti verite](IT-Age-of-Power-Resources#metals-and-ingots) + [Cenere vulcanica](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 99%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2204,7 +2204,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 braccialetti](IT-Age-of-Power-Resources) + [15 dorati](IT-Age-of-Power-Resources#metals-and-ingots) + [15 lingotti sacri](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 99% / 99.8% - vengono forniti entrambi i valori
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2214,7 +2214,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [12 valorite](IT-Age-of-Power-Resources#metals-and-ingots) + [12 lingotti di rosa](IT-Age-of-Power-Resources#metals-and-ingots) + [Blackmoor](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2224,7 +2224,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [12 rosa](IT-Age-of-Power-Resources) + [12 lingotti di roccia sanguigna](IT-Age-of-Power-Resources#metals-and-ingots) + [Dead Legno](IT-Age-of-Power-Resources#wood-and-boards); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2234,7 +2234,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta / Fonte:** [15 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [12 verite](IT-Age-of-Power-Resources#metals-and-ingots) + [12 lingotti di rosa](IT-Age-of-Power-Resources#metals-and-ingots) + [Terriccio fertile](IT-Age-of-Power-Resources#unique-reagents); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2304,7 +2304,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 10%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2314,7 +2314,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 15%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2324,7 +2324,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 17%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2334,7 +2334,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 20%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2344,7 +2344,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 25%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2354,7 +2354,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 dorato](IT-Age-of-Power-Resources#metals-and-ingots) + [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 45%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2364,7 +2364,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 25%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2374,7 +2374,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 26%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2384,7 +2384,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 25%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2394,7 +2394,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 20%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2404,7 +2404,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 24%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2414,7 +2414,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 26%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2424,7 +2424,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 30%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2434,7 +2434,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 28%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2444,7 +2444,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 24%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2454,7 +2454,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [14 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 55%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2464,7 +2464,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 65%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2474,7 +2474,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [18 lingotti di ferro - esattamente come indicato](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 75%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2484,7 +2484,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [4 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 55%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2494,7 +2494,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 Merkite](IT-Age-of-Power-Resources#metals-and-ingots) + [1 Lingotto d'argento](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 65%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2504,7 +2504,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 58%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2514,7 +2514,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 65%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2524,7 +2524,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 60%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2534,7 +2534,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/Fonte:** [1 Argento](IT-Age-of-Power-Resources#metals-and-ingots) + [2 Lingotti ombra](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 65%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2544,7 +2544,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 60%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2554,7 +2554,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 10%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2564,7 +2564,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [3 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 10%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2574,7 +2574,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 65%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2584,7 +2584,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 15%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2594,7 +2594,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [7 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 17%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2604,7 +2604,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 15%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2614,7 +2614,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 15%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2624,7 +2624,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 10%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2634,7 +2634,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 15%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2644,7 +2644,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [2 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 10%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2654,7 +2654,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [5 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 25%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2664,7 +2664,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [9 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 40%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2674,7 +2674,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [6 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 25%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2684,7 +2684,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [100 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 85%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2694,7 +2694,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [120 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 90%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2704,7 +2704,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [150 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 60%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2714,7 +2714,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 70%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2724,7 +2724,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [250 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2734,7 +2734,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2744,7 +2744,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta/fonte:** [200 lingotti di ferro](IT-Age-of-Power-Resources#metals-and-ingots); [Creazione](IT-Age-of-Power-Crafting-Tinkering)
 - **Abilità:** 80%
-- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](#item-tinker-tools)
+- **Istruzione:** [Tinker Tools (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Tinkering-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Tinkering)
 
@@ -2824,7 +2824,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ottieni:** Crea
 - **Ricetta / Fonte:** [2 Banda Verde](IT-Age-of-Power-Resources#unique-reagents) + [50 Muschio Sanguigno](IT-Age-of-Power-Resources) + [50 Mandragora](IT-Age-of-Power-Resources#ordinary-alchemical-reagents); [Creazione](IT-Age-of-Power-Crafting-Consumables)
 - **Abilità:** Tailoring 99%, Magery 99%, Archery 99%
-- **Strumento:** [Kit da cucito (strumento di sartoria standard)](#item-sewing-kit)
+- **Strumento:** [Kit da cucito (strumento di sartoria standard)](IT-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Consumables-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Consumables)
 
@@ -3154,7 +3154,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/Fonte:** i drop sono elencati nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3164,7 +3164,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/Fonte:** i drop sono elencati nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3174,7 +3174,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/Fonte:** i drop sono elencati nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3184,7 +3184,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/Fonte:** i drop sono elencati nella sezione degli oggetti unici non artigianali; l'esatto NPC/quest non è specificato. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3194,7 +3194,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/fonte:** È richiesta la pergamena delle istruzioni; la ricetta completa e la fonte del rotolo non vengono fornite. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3204,7 +3204,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/fonte:** È richiesta la pergamena delle istruzioni; la ricetta completa e la fonte del rotolo non vengono fornite. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3214,7 +3214,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/fonte:** Ricompensa per le missioni Mortram a Vesper; Coordinate NPC: 2857, 808. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 
@@ -3224,7 +3224,7 @@ Un unico indice di elementi con collegamenti a ricette, risorse, competenze e fo
 - **Ricevuta:** Bottino/ricompensa
 - **Ricetta/Fonte:** Venduto da Van a Vesper; Coordinate NPC: 2857, 808. ([Dove trovare e missione NPC](IT-Age-of-Power-Quests))
 - **Abilità:** non elencata nella voce
-- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](#item-smithy-hammer)
+- **Istruzione:** [Martello da fabbro (strumento standard; la riga della ricetta non specifica una variante)](IT-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **Galleria oggetti:** [Galleria oggetti](IT-Age-of-Power-Crafting-Weapons-Gallery)
 - **Ricette per professione:** [Ricette per professione](IT-Age-of-Power-Crafting-Weapons)
 

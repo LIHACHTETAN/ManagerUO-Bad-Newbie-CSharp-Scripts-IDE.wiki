@@ -10,19 +10,19 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Click | [UO.Click](KO-API-UO-Click) |
-| LClick | [UO.LClick](KO-API-UO-LClick) |
-| RClick | [UO.RClick](KO-API-UO-RClick) |
-| DoubleClick | [UO.LDblClick](KO-API-UO-LDblClick) · [UO.RDblClick](KO-API-UO-RDblClick) |
-| KeyPress | [UO.KeyPress](KO-API-UO-KeyPress) |
-| Press | [UO.Press](KO-API-UO-Press) |
+| Click | [UO.Click](KO-UO-Topic-mouse-keyboard#uo-click) |
+| LClick | [UO.LClick](KO-UO-Topic-mouse-keyboard#uo-lclick) |
+| RClick | [UO.RClick](KO-UO-Topic-mouse-keyboard#uo-rclick) |
+| DoubleClick | [UO.LDblClick](KO-UO-Topic-mouse-keyboard#uo-ldblclick) · [UO.RDblClick](KO-UO-Topic-mouse-keyboard#uo-rdblclick) |
+| KeyPress | [UO.KeyPress](KO-UO-Topic-mouse-keyboard#uo-keypress) |
+| Press | [UO.Press](KO-UO-Topic-mouse-keyboard#uo-press) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 입력
 
-[UO.Click](KO-API-UO-Click) · [UO.LClick](KO-API-UO-LClick) · [UO.RClick](KO-API-UO-RClick) · [UO.LDblClick](KO-API-UO-LDblClick) · [UO.RDblClick](KO-API-UO-RDblClick) · [UO.KeyPress](KO-API-UO-KeyPress) · [UO.Press](KO-API-UO-Press)
+[UO.Click](KO-UO-Topic-mouse-keyboard#uo-click) · [UO.LClick](KO-UO-Topic-mouse-keyboard#uo-lclick) · [UO.RClick](KO-UO-Topic-mouse-keyboard#uo-rclick) · [UO.LDblClick](KO-UO-Topic-mouse-keyboard#uo-ldblclick) · [UO.RDblClick](KO-UO-Topic-mouse-keyboard#uo-rdblclick) · [UO.KeyPress](KO-UO-Topic-mouse-keyboard#uo-keypress) · [UO.Press](KO-UO-Topic-mouse-keyboard#uo-press)
 
 ## 주제에 대한 예
 
@@ -30,7 +30,7 @@
 
 ### UO.LClick
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-LClick)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-mouse-keyboard#uo-lclick)
 
 ```csharp
 UO.LClick(100, 100);
@@ -38,8 +38,744 @@ UO.LClick(100, 100);
 
 ### UO.KeyPress
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-KeyPress)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-mouse-keyboard#uo-keypress)
 
 ```csharp
 UO.KeyPress(0x70);
+```
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-click"></a>
+## UO.Click
+
+[Українська](UO-Topic-mouse-keyboard#uo-click) · [Русский](RU-UO-Topic-mouse-keyboard#uo-click) · [English](EN-UO-Topic-mouse-keyboard#uo-click) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-click) · [Français](FR-UO-Topic-mouse-keyboard#uo-click) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-click) · [Español](ES-UO-Topic-mouse-keyboard#uo-click) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-click) · [日本語](JA-UO-Topic-mouse-keyboard#uo-click) · [한국어](KO-UO-Topic-mouse-keyboard#uo-click)
+
+<a name="uo-click-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.Click(object? arg0);
+```
+
+GameActions.SingleClick를 통해 개체에 대한 단일 클릭을 보냅니다.
+
+<a name="uo-click-매개변수"></a>
+### 매개변수
+
+- `name` — self/backpack/lasttarget/저장된 객체의 객체 일련번호 또는 지원되는 이름입니다. 숫자 문자열과 0x 문자열은 런타임에 의해 해결됩니다.
+
+<a name="uo-click-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-click-동작"></a>
+### 동작
+
+- Click는 ObjectChecked를 통해 링크를 해결합니다. ClickOnObject는 먼저 serial에 Arg를 사용하고 Click(int)를 호출합니다. 이는 DoubleClick 또는 아이템 사용이 아닌 아이템의 서명/정보에 대한 요청입니다. 서버 응답은 비동기적으로 제공됩니다.
+
+<a name="uo-click-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-click-1-캐릭터-클릭---직접-스크립트"></a>
+#### 1. 캐릭터 클릭 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 한 번의 클릭은 self로 전송됩니다.
+
+```csharp
+UO.Click("self");
+```
+
+<a name="uo-click-2-마지막-대상-클릭---스크립트-기능"></a>
+#### 2. 마지막 대상 클릭 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 전송하기 전에 대상의 로컬 존재 여부를 확인합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.LastTarget();
+    if (Truth(UO.Exists(target)))
+    {
+        UO.Click(target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-click-3-그들은-배낭을-클릭할-것입니다---스크립트-클래스"></a>
+#### 3. 그들은 배낭을 클릭할 것입니다 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 배낭을 한 번 클릭하면 두 번 클릭하는 것처럼 열리지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = UO.Backpack();
+        if (Truth(bag != 0))
+        {
+            UO.Click(bag);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-keypress"></a>
+## UO.KeyPress
+
+[Українська](UO-Topic-mouse-keyboard#uo-keypress) · [Русский](RU-UO-Topic-mouse-keyboard#uo-keypress) · [English](EN-UO-Topic-mouse-keyboard#uo-keypress) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-keypress) · [Français](FR-UO-Topic-mouse-keyboard#uo-keypress) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-keypress) · [Español](ES-UO-Topic-mouse-keyboard#uo-keypress) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-keypress) · [日本語](JA-UO-Topic-mouse-keyboard#uo-keypress) · [한국어](KO-UO-Topic-mouse-keyboard#uo-keypress)
+
+<a name="uo-keypress-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.KeyPress(object? arg0);
+void UO.KeyPress(object? arg0, object? arg1);
+void UO.KeyPress(object? arg0, object? arg1, object? arg2);
+```
+
+하나 이상의 가상 키 누르기를 합성합니다.
+
+<a name="uo-keypress-매개변수"></a>
+### 매개변수
+
+- `key` - int 가상 키 Windows, byte로 축소되었습니다. 문자열도 아니고 ID 대상도 아닙니다.
+- `count` — 선택적 반복 횟수, 기본값 1. 0/음수 - 누르거나 기다리지 않습니다.
+- `delay` - 마지막 버튼을 포함하여 각 버튼을 누른 후 밀리초 동안 일시 중지할 수 있습니다. 기본값은 105입니다. 브리지를 통해 전송됩니다.Wait 이 기능에 의한 추가 제한은 없습니다.
+
+<a name="uo-keypress-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-keypress-동작"></a>
+### 동작
+
+- Press는 모든 양식을 KeyPress로 전달합니다. KeyPress 루프 카운트 실행>0: 브리지.KeyPress(키), 브리지.Wait(지연), 카운트--. Bridge는 user32 keybd_event를 다운/업으로 보냅니다.
+- 입력 포커스가 있는 개방형 그래픽 ClassicUO이 필요합니다. 그렇지 않으면 RequireGameInput에서 오류가 발생합니다. 클릭은 현재 인터페이스/매크로를 처리하며 서버 명령의 결과는 반환되지 않습니다.
+
+<a name="uo-keypress-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-keypress-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 하나 이상의 가상 키 누르기를 합성합니다.
+
+```csharp
+UO.KeyPress(0x70);
+```
+
+<a name="uo-keypress-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Press는 모든 양식을 KeyPress로 전달합니다. KeyPress 루프 카운트 실행>0: 브리지.KeyPress(키), 브리지.Wait(지연), 카운트--. Bridge는 user32 keybd_event를 다운/업으로 보냅니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.KeyPress(0x70, 2, 250);
+    return null;
+}
+```
+
+<a name="uo-keypress-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 입력 포커스가 있는 개방형 그래픽 ClassicUO이 필요합니다. 그렇지 않으면 RequireGameInput에서 오류가 발생합니다. 클릭은 현재 인터페이스/매크로를 처리하며 서버 명령의 결과는 반환되지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.KeyPress(0x70, 0);
+        UO.Print("Zero count sends no key");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-lclick"></a>
+## UO.LClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-lclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-lclick) · [English](EN-UO-Topic-mouse-keyboard#uo-lclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-lclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-lclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-lclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-lclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-lclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-lclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-lclick)
+
+<a name="uo-lclick-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.LClick(object? arg0, object? arg1);
+```
+
+단일 마우스 클릭을 합성합니다: 왼쪽 버튼.
+
+<a name="uo-lclick-매개변수"></a>
+### 매개변수
+
+- `x` - int X 창 픽셀 ClassicUO, 세계 좌표 아님.
+- `y` - int Y 창 픽셀 ClassicUO, 세계 좌표 아님.
+
+<a name="uo-lclick-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-lclick-동작"></a>
+### 동작
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위로 한 번 실행합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+<a name="uo-lclick-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-lclick-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 단일 마우스 클릭을 합성합니다: 왼쪽 버튼.
+
+```csharp
+UO.LClick(100, 100);
+```
+
+<a name="uo-lclick-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위로 한 번 실행합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.LClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-lclick-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.LClick(x, y);
+    }
+}
+```
+
+---
+
+<a name="uo-ldblclick"></a>
+## UO.LDblClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-ldblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-ldblclick) · [English](EN-UO-Topic-mouse-keyboard#uo-ldblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-ldblclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-ldblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-ldblclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-ldblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-ldblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-ldblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-ldblclick)
+
+<a name="uo-ldblclick-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.LDblClick(object? arg0, object? arg1);
+```
+
+더블 마우스 클릭을 합성합니다: 왼쪽 버튼.
+
+<a name="uo-ldblclick-매개변수"></a>
+### 매개변수
+
+- `x` - int X 창 픽셀 ClassicUO, 세계 좌표 아님.
+- `y` - int Y 창 픽셀 ClassicUO, 세계 좌표 아님.
+
+<a name="uo-ldblclick-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-ldblclick-동작"></a>
+### 동작
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위를 두 번 업데이트합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+<a name="uo-ldblclick-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ldblclick-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 더블 마우스 클릭을 합성합니다: 왼쪽 버튼.
+
+```csharp
+UO.LDblClick(100, 100);
+```
+
+<a name="uo-ldblclick-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위를 두 번 업데이트합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.LDblClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-ldblclick-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.LDblClick(x, y);
+    }
+}
+```
+
+---
+
+<a name="uo-press"></a>
+## UO.Press
+
+[Українська](UO-Topic-mouse-keyboard#uo-press) · [Русский](RU-UO-Topic-mouse-keyboard#uo-press) · [English](EN-UO-Topic-mouse-keyboard#uo-press) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-press) · [Français](FR-UO-Topic-mouse-keyboard#uo-press) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-press) · [Español](ES-UO-Topic-mouse-keyboard#uo-press) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-press) · [日本語](JA-UO-Topic-mouse-keyboard#uo-press) · [한국어](KO-UO-Topic-mouse-keyboard#uo-press)
+
+<a name="uo-press-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.Press(object? arg0);
+void UO.Press(object? arg0, object? arg1);
+void UO.Press(object? arg0, object? arg1, object? arg2);
+```
+
+하나 이상의 가상 키 누르기를 합성합니다.
+
+<a name="uo-press-매개변수"></a>
+### 매개변수
+
+- `key` - int 가상 키 Windows, byte로 축소되었습니다. 문자열도 아니고 ID 대상도 아닙니다.
+- `count` — 선택적 반복 횟수, 기본값 1. 0/음수 - 누르거나 기다리지 않습니다.
+- `delay` - 마지막 버튼을 포함하여 각 버튼을 누른 후 밀리초 동안 일시 중지할 수 있습니다. 기본값은 105입니다. 브리지를 통해 전송됩니다.Wait 이 기능에 의한 추가 제한은 없습니다.
+
+<a name="uo-press-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-press-동작"></a>
+### 동작
+
+- Press는 모든 양식을 KeyPress로 전달합니다. KeyPress 루프 카운트 실행>0: 브리지.KeyPress(키), 브리지.Wait(지연), 카운트--. Bridge는 user32 keybd_event를 다운/업으로 보냅니다.
+- 입력 포커스가 있는 개방형 그래픽 ClassicUO이 필요합니다. 그렇지 않으면 RequireGameInput에서 오류가 발생합니다. 클릭은 현재 인터페이스/매크로를 처리하며 서버 명령의 결과는 반환되지 않습니다.
+
+<a name="uo-press-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-press-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 하나 이상의 가상 키 누르기를 합성합니다.
+
+```csharp
+UO.Press(0x70);
+```
+
+<a name="uo-press-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Press는 모든 양식을 KeyPress로 전달합니다. KeyPress 루프 카운트 실행>0: 브리지.KeyPress(키), 브리지.Wait(지연), 카운트--. Bridge는 user32 keybd_event를 다운/업으로 보냅니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Press(0x70, 2, 250);
+    return null;
+}
+```
+
+<a name="uo-press-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 입력 포커스가 있는 개방형 그래픽 ClassicUO이 필요합니다. 그렇지 않으면 RequireGameInput에서 오류가 발생합니다. 클릭은 현재 인터페이스/매크로를 처리하며 서버 명령의 결과는 반환되지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Press(0x70, 0);
+        UO.Print("Zero count sends no key");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-rclick"></a>
+## UO.RClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-rclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-rclick) · [English](EN-UO-Topic-mouse-keyboard#uo-rclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-rclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-rclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-rclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-rclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-rclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-rclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-rclick)
+
+<a name="uo-rclick-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.RClick(object? arg0, object? arg1);
+```
+
+단일 마우스 클릭을 합성합니다: 오른쪽 버튼.
+
+<a name="uo-rclick-매개변수"></a>
+### 매개변수
+
+- `x` - int X 창 픽셀 ClassicUO, 세계 좌표 아님.
+- `y` - int Y 창 픽셀 ClassicUO, 세계 좌표 아님.
+
+<a name="uo-rclick-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-rclick-동작"></a>
+### 동작
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위로 한 번 실행합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+<a name="uo-rclick-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-rclick-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 단일 마우스 클릭을 합성합니다: 오른쪽 버튼.
+
+```csharp
+UO.RClick(100, 100);
+```
+
+<a name="uo-rclick-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위로 한 번 실행합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.RClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-rclick-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.RClick(x, y);
+    }
+}
+```
+
+---
+
+<a name="uo-rdblclick"></a>
+## UO.RDblClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-rdblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-rdblclick) · [English](EN-UO-Topic-mouse-keyboard#uo-rdblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-rdblclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-rdblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-rdblclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-rdblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-rdblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-rdblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-rdblclick)
+
+<a name="uo-rdblclick-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.RDblClick(object? arg0, object? arg1);
+```
+
+더블 마우스 클릭을 합성합니다: 오른쪽 버튼.
+
+<a name="uo-rdblclick-매개변수"></a>
+### 매개변수
+
+- `x` - int X 창 픽셀 ClassicUO, 세계 좌표 아님.
+- `y` - int Y 창 픽셀 ClassicUO, 세계 좌표 아님.
+
+<a name="uo-rdblclick-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-rdblclick-동작"></a>
+### 동작
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위를 두 번 업데이트합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+<a name="uo-rdblclick-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-rdblclick-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 더블 마우스 클릭을 합성합니다: 오른쪽 버튼.
+
+```csharp
+UO.RDblClick(100, 100);
+```
+
+<a name="uo-rdblclick-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 브리지는 WarpMouse(x,y)를 호출하고 Mouse.Position 및 SDL_WarpMouseInWindow를 업데이트한 다음 MouseButton 아래/위를 두 번 업데이트합니다. 두 번 클릭 사이에는 일시 중지가 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.RDblClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-rdblclick-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 입력 포커스가 있는 열린 ClassicUO 그래픽 창이 필요합니다. 그렇지 않으면 RequireGameInput가 InvalidOperationException을 던집니다. user32 mouse_event는 Windows에서 사용할 수 있습니다. 점 아래의 버튼/개체는 현재 인터페이스에 따라 다릅니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.RDblClick(x, y);
+    }
+}
 ```

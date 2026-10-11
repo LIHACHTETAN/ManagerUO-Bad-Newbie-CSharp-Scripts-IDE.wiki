@@ -23,74 +23,74 @@
 
 |圖|主題 |接收|食譜/來源|技能|工具|
 | --- | --- | --- | --- | --- | --- |
-| [<img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Ringmail Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-tunic"></a>[Ringmail Tunic](#item-detail-item-ringmail-tunic) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 31% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Ringmail Leggings" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-leggings"></a>[Ringmail Leggings](#item-detail-item-ringmail-leggings) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 27% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Ringmail Gloves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-gloves"></a>[Ringmail Gloves](#item-detail-item-ringmail-gloves) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 17% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Ringmail Sleeves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-sleeves"></a>[Ringmail Sleeves](#item-detail-item-ringmail-sleeves) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 24% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-coif.jpg" alt="Chain Coif" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-coif"></a>[Chain Coif](#item-detail-item-chain-coif) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 27% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-tunic.jpg" alt="Chain Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-tunic"></a>[Chain Tunic](#item-detail-item-chain-tunic) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 43% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/chain-leggings.jpg" alt="Chain Leggings" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-leggings"></a>[Chain Leggings](#item-detail-item-chain-leggings) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 40% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Platemail Gorget" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gorget"></a>[Platemail Gorget](#item-detail-item-platemail-gorget) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gloves.jpg" alt="Platemail Gloves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gloves"></a>[Platemail Gloves](#item-detail-item-platemail-gloves) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 47% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-helm.jpg" alt="Platemail Helm" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-helm"></a>[Platemail Helm](#item-detail-item-platemail-helm) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-sleeves.jpg" alt="Platemail Sleeves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-sleeves"></a>[Platemail Sleeves](#item-detail-item-platemail-sleeves) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 43% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-legs.jpg" alt="Platemail Legs" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-legs"></a>[Platemail Legs](#item-detail-item-platemail-legs) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 46% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-breast.jpg" alt="Platemail Breast" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-breast"></a>[Platemail Breast](#item-detail-item-platemail-breast) | 工藝 | [25鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 49% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-heater.jpg" alt="Platemail Heater" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-heater"></a>[Platemail Heater](#item-detail-item-platemail-heater) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 40% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/female-plate.jpg" alt="Female Plate" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-female-plate"></a>[Female Plate](#item-detail-item-female-plate) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 43% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/close-helmet.jpg" alt="Close helmet" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-close-helmet"></a>[Close helmet](#item-detail-item-close-helmet) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/helmet.jpg" alt="Helmet" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-helmet"></a>[Helmet](#item-detail-item-helmet) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/nose-helm.jpg" alt="Nose Helm" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-nose-helm"></a>[Nose Helm](#item-detail-item-nose-helm) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bascinet.jpg" alt="Bascinet" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bascinet"></a>[Bascinet](#item-detail-item-bascinet) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 19% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/consumables/cap.jpg" alt="Cap / Gloves / Gorget" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-cap-gloves-gorget"></a>[Cap / Gloves / Gorget](#item-detail-item-cap-gloves-gorget) | 工藝 | [2 / 3 / 4 剪掉謊言](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 56 / 60 / 58% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Sleeves / Leggings / Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sleeves-leggings-tunic"></a>[Sleeves / Leggings / Tunic](#item-detail-item-sleeves-leggings-tunic) | 工藝 | [6 / 10 / 12](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 61 / 63 / 65% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Gloves / Gorget / Sleeves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-gloves-gorget-sleeves"></a>[Gloves / Gorget / Sleeves](#item-detail-item-gloves-gorget-sleeves) | 工藝 | [8 / 6 / 10](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 70 / 68 / 71% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Leggings / Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-leggings-tunic"></a>[Leggings / Tunic](#item-detail-item-leggings-tunic) | 工藝 | [12 / 14](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 73 / 75% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/leather-armor.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/shorts.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/skirt.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-skirt-bustier-shorts-leather-armor"></a>[Skirt / Bustier / Shorts / Leather Armor](#item-detail-item-skirt-bustier-shorts-leather-armor) | 工藝 | [6 / 6 / 7 / 8](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 62 / 64 / 62 / 65% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Bustier / Female" width="96"><br><img src="images/aop/crafting/armor/female-plate.jpg" alt="Bustier / Female" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bustier-female"></a>[Bustier / Female](#item-detail-item-bustier-female) | 工藝 | [8 / 10](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 74 / 75% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/sandals.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/shoes.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/thigh-boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sandals-shoes-boots-thigh"></a>[Sandals / Shoes / Boots / Thigh](#item-detail-item-sandals-shoes-boots-thigh) | 工藝 | [4 / 5 / 8 / 10](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 30 / 25 / 35 / 45% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/large-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/medium-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/small-leather-pillows.jpg" alt="Pillow small / medium / large" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-pillow-small-medium-large"></a>[Pillow small / medium / large](#item-detail-item-pillow-small-medium-large) | 工藝 | [6 / 8 / 12](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 35 / 45 / 55% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/blank-map.jpg" alt="Blank Map" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-blank-map"></a>[Blank Map](#item-detail-item-blank-map) | 工藝 | [1資源](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 40% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/armor/backpack.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/bag.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/pouch.jpg" alt="Bag / Pouch / Backpack" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bag-pouch-backpack"></a>[Bag / Pouch / Backpack](#item-detail-item-bag-pouch-backpack) | 工藝 | [4 / 4 / 6](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 25 / 25 / 36% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/dagger.jpg" alt="Dagger" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dagger"></a>[Dagger](#item-detail-item-dagger) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 11% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/skining-knife.jpg" alt="Skining Knife" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-skining-knife"></a>[Skining Knife](#item-detail-item-skining-knife) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 26% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/cutlass.jpg" alt="Cutlass" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cutlass"></a>[Cutlass](#item-detail-item-cutlass) | 工藝 | [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 22% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/kryss.jpg" alt="Kryss" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-kryss"></a>[Kryss](#item-detail-item-kryss) | 工藝 | [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 31% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/katana.jpg" alt="Katana" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana"></a>[Katana](#item-detail-item-katana) | 工藝 | [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 43% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/scimitar.jpg" alt="Scimitar" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-scimitar"></a>[Scimitar](#item-detail-item-scimitar) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 37% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/broad-sword.jpg" alt="Broad Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-broad-sword"></a>[Broad Sword](#item-detail-item-broad-sword) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 22% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/long-sword.jpg" alt="Long Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-long-sword"></a>[Long Sword](#item-detail-item-long-sword) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 35% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/viking-sword.jpg" alt="Viking Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-viking-sword"></a>[Viking Sword](#item-detail-item-viking-sword) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 43% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/mace.jpg" alt="Mace" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-mace"></a>[Mace](#item-detail-item-mace) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 19% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/maul.jpg" alt="Maul" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-maul"></a>[Maul](#item-detail-item-maul) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 34% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-mace.jpg" alt="War Mace" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-mace"></a>[War Mace](#item-detail-item-war-mace) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 40% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-hammer.jpg" alt="War Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-hammer"></a>[War Hammer](#item-detail-item-war-hammer) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 16% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/hammer-pick.jpg" alt="Hammer Pick" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hammer-pick"></a>[Hammer Pick](#item-detail-item-hammer-pick) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/short-spear.jpg" alt="Short Spear" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-short-spear"></a>[Short Spear](#item-detail-item-short-spear) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 42% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-fork.jpg" alt="War Fork" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-fork"></a>[War Fork](#item-detail-item-war-fork) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 31% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/spear.jpg" alt="Spear" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-spear"></a>[Spear](#item-detail-item-spear) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 24% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/pitchfork.jpg" alt="Pitchfork" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-pitchfork"></a>[Pitchfork](#item-detail-item-pitchfork) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 24% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/double-axe.jpg" alt="Double Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-double-axe"></a>[Double Axe](#item-detail-item-double-axe) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 30% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/battle-axe.jpg" alt="Battle Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-battle-axe"></a>[Battle Axe](#item-detail-item-battle-axe) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/large-ballte-axe.jpg" alt="Large Ballte Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-large-ballte-axe"></a>[Large Ballte Axe](#item-detail-item-large-ballte-axe) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 35% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/axe.jpg" alt="Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-axe"></a>[Axe](#item-detail-item-axe) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/two-handed-axe.jpg" alt="Two-Handed Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-two-handed-axe"></a>[Two-Handed Axe](#item-detail-item-two-handed-axe) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/executioners-axe.jpg" alt="Executioner’s Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-executioner-s-axe"></a>[Executioner’s Axe](#item-detail-item-executioner-s-axe) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/war-axe.jpg" alt="War Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-axe"></a>[War Axe](#item-detail-item-war-axe) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 38% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/bardiche.jpg" alt="Bardiche" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-bardiche"></a>[Bardiche](#item-detail-item-bardiche) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/haleberd.jpg" alt="Haleberd" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-haleberd"></a>[Haleberd](#item-detail-item-haleberd) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 39% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/cannon-ball.jpg" alt="Cannon Ball" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cannon-ball"></a>[Cannon Ball](#item-detail-item-cannon-ball) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 40% | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/exhanced-long-sword.jpg" alt="Enhanced long sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-long-sword"></a>[Enhanced long sword](#item-detail-item-enhanced-long-sword) | 工藝 | [12 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](ZH-TW-Age-of-Power-Resources) + [200 old cupper](ZH-TW-Age-of-Power-Resources) + [20 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/exhanced-large-battle-axe.jpg" alt="Enhanced large battle axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-large-battle-axe"></a>[Enhanced large battle axe](#item-detail-item-enhanced-large-battle-axe) | 工藝 | [14 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](ZH-TW-Age-of-Power-Resources) + [200 old cupper](ZH-TW-Age-of-Power-Resources) + [20 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/katana-of-spirit.jpg" alt="Katana of Spirit" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana-of-spirit"></a>[Katana of Spirit](#item-detail-item-katana-of-spirit) | 工藝 | [1 Sapphire Stone](ZH-TW-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 dull cupper](ZH-TW-Age-of-Power-Resources) + [200 shadow](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 silver](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 mythril ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 97% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-kryss.jpg" alt="Golden Kryss" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-kryss"></a>[Golden Kryss](#item-detail-item-golden-kryss) | 工藝 | [8金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-viking-sword.jpg" alt="Golden Viking Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-viking-sword"></a>[Golden Viking Sword](#item-detail-item-golden-viking-sword) | 工藝 | [14金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-war-mace.jpg" alt="Golden War Mace" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-war-mace"></a>[Golden War Mace](#item-detail-item-golden-war-mace) | 工藝 | [14金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/golden-double-axe.jpg" alt="Golden Double Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-double-axe"></a>[Golden Double Axe](#item-detail-item-golden-double-axe) | 工藝 | [12金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="10 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-10-gold-coins"></a>[10 Gold Coins](#item-detail-item-10-gold-coins) | 工藝 | [10金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 92% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="20 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-20-gold-coins"></a>[20 Gold Coins](#item-detail-item-20-gold-coins) | 工藝 | [20金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 92% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="40 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-40-gold-coins"></a>[40 Gold Coins](#item-detail-item-40-gold-coins) | 工藝 | [40金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 93% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="80 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-80-gold-coins"></a>[80 Gold Coins](#item-detail-item-80-gold-coins) | 工藝 | [80金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 93% | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Ringmail Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-tunic"></a>[Ringmail Tunic](#item-detail-item-ringmail-tunic) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 31% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Ringmail Leggings" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-leggings"></a>[Ringmail Leggings](#item-detail-item-ringmail-leggings) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 27% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Ringmail Gloves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-gloves"></a>[Ringmail Gloves](#item-detail-item-ringmail-gloves) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 17% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Ringmail Sleeves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-ringmail-sleeves"></a>[Ringmail Sleeves](#item-detail-item-ringmail-sleeves) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 24% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-coif.jpg" alt="Chain Coif" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-coif"></a>[Chain Coif](#item-detail-item-chain-coif) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 27% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-tunic.jpg" alt="Chain Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-tunic"></a>[Chain Tunic](#item-detail-item-chain-tunic) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 43% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/chain-leggings.jpg" alt="Chain Leggings" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-chain-leggings"></a>[Chain Leggings](#item-detail-item-chain-leggings) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 40% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Platemail Gorget" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gorget"></a>[Platemail Gorget](#item-detail-item-platemail-gorget) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gloves.jpg" alt="Platemail Gloves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-gloves"></a>[Platemail Gloves](#item-detail-item-platemail-gloves) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 47% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-helm.jpg" alt="Platemail Helm" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-helm"></a>[Platemail Helm](#item-detail-item-platemail-helm) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-sleeves.jpg" alt="Platemail Sleeves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-sleeves"></a>[Platemail Sleeves](#item-detail-item-platemail-sleeves) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 43% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-legs.jpg" alt="Platemail Legs" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-legs"></a>[Platemail Legs](#item-detail-item-platemail-legs) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 46% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-breast.jpg" alt="Platemail Breast" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-breast"></a>[Platemail Breast](#item-detail-item-platemail-breast) | 工藝 | [25鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 49% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-heater.jpg" alt="Platemail Heater" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-platemail-heater"></a>[Platemail Heater](#item-detail-item-platemail-heater) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 40% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/female-plate.jpg" alt="Female Plate" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-female-plate"></a>[Female Plate](#item-detail-item-female-plate) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 43% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/close-helmet.jpg" alt="Close helmet" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-close-helmet"></a>[Close helmet](#item-detail-item-close-helmet) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/helmet.jpg" alt="Helmet" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-helmet"></a>[Helmet](#item-detail-item-helmet) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/nose-helm.jpg" alt="Nose Helm" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-nose-helm"></a>[Nose Helm](#item-detail-item-nose-helm) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 48% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bascinet.jpg" alt="Bascinet" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bascinet"></a>[Bascinet](#item-detail-item-bascinet) | 工藝 | [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 19% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Cap / Gloves / Gorget" width="96"><br><img src="images/aop/crafting/consumables/cap.jpg" alt="Cap / Gloves / Gorget" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-cap-gloves-gorget"></a>[Cap / Gloves / Gorget](#item-detail-item-cap-gloves-gorget) | 工藝 | [2 / 3 / 4 剪掉謊言](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 56 / 60 / 58% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Sleeves / Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Sleeves / Leggings / Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sleeves-leggings-tunic"></a>[Sleeves / Leggings / Tunic](#item-detail-item-sleeves-leggings-tunic) | 工藝 | [6 / 10 / 12](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 61 / 63 / 65% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/platemail-gorget.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-gloves.jpg" alt="Gloves / Gorget / Sleeves" width="96"><br><img src="images/aop/crafting/armor/ringmail-sleeves.jpg" alt="Gloves / Gorget / Sleeves" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-gloves-gorget-sleeves"></a>[Gloves / Gorget / Sleeves](#item-detail-item-gloves-gorget-sleeves) | 工藝 | [8 / 6 / 10](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 70 / 68 / 71% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/ringmail-leggings.jpg" alt="Leggings / Tunic" width="96"><br><img src="images/aop/crafting/armor/ringmail-tunic.jpg" alt="Leggings / Tunic" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-leggings-tunic"></a>[Leggings / Tunic](#item-detail-item-leggings-tunic) | 工藝 | [12 / 14](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 73 / 75% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/leather-armor.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/shorts.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96"><br><img src="images/aop/crafting/armor/skirt.jpg" alt="Skirt / Bustier / Shorts / Leather Armor" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-skirt-bustier-shorts-leather-armor"></a>[Skirt / Bustier / Shorts / Leather Armor](#item-detail-item-skirt-bustier-shorts-leather-armor) | 工藝 | [6 / 6 / 7 / 8](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 62 / 64 / 62 / 65% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/bustier.jpg" alt="Bustier / Female" width="96"><br><img src="images/aop/crafting/armor/female-plate.jpg" alt="Bustier / Female" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bustier-female"></a>[Bustier / Female](#item-detail-item-bustier-female) | 工藝 | [8 / 10](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 74 / 75% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/sandals.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/shoes.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96"><br><img src="images/aop/crafting/armor/thigh-boots.jpg" alt="Sandals / Shoes / Boots / Thigh" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-sandals-shoes-boots-thigh"></a>[Sandals / Shoes / Boots / Thigh](#item-detail-item-sandals-shoes-boots-thigh) | 工藝 | [4 / 5 / 8 / 10](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 30 / 25 / 35 / 45% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/large-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/medium-leather-pillows.jpg" alt="Pillow small / medium / large" width="96"><br><img src="images/aop/crafting/armor/small-leather-pillows.jpg" alt="Pillow small / medium / large" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-pillow-small-medium-large"></a>[Pillow small / medium / large](#item-detail-item-pillow-small-medium-large) | 工藝 | [6 / 8 / 12](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 35 / 45 / 55% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/blank-map.jpg" alt="Blank Map" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-blank-map"></a>[Blank Map](#item-detail-item-blank-map) | 工藝 | [1資源](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Armor) | 40% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/armor/backpack.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/bag.jpg" alt="Bag / Pouch / Backpack" width="96"><br><img src="images/aop/crafting/armor/pouch.jpg" alt="Bag / Pouch / Backpack" width="96">](ZH-TW-Age-of-Power-Crafting-Armor-Gallery) | <a id="item-bag-pouch-backpack"></a>[Bag / Pouch / Backpack](#item-detail-item-bag-pouch-backpack) | 工藝 | [4 / 4 / 6](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Armor) | 25 / 25 / 36% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/dagger.jpg" alt="Dagger" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dagger"></a>[Dagger](#item-detail-item-dagger) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 11% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/skining-knife.jpg" alt="Skining Knife" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-skining-knife"></a>[Skining Knife](#item-detail-item-skining-knife) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 26% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/cutlass.jpg" alt="Cutlass" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cutlass"></a>[Cutlass](#item-detail-item-cutlass) | 工藝 | [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 22% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/kryss.jpg" alt="Kryss" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-kryss"></a>[Kryss](#item-detail-item-kryss) | 工藝 | [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 31% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/katana.jpg" alt="Katana" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana"></a>[Katana](#item-detail-item-katana) | 工藝 | [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 43% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/scimitar.jpg" alt="Scimitar" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-scimitar"></a>[Scimitar](#item-detail-item-scimitar) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 37% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/broad-sword.jpg" alt="Broad Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-broad-sword"></a>[Broad Sword](#item-detail-item-broad-sword) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 22% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/long-sword.jpg" alt="Long Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-long-sword"></a>[Long Sword](#item-detail-item-long-sword) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 35% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/viking-sword.jpg" alt="Viking Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-viking-sword"></a>[Viking Sword](#item-detail-item-viking-sword) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 43% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/mace.jpg" alt="Mace" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-mace"></a>[Mace](#item-detail-item-mace) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 19% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/maul.jpg" alt="Maul" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-maul"></a>[Maul](#item-detail-item-maul) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 34% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-mace.jpg" alt="War Mace" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-mace"></a>[War Mace](#item-detail-item-war-mace) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 40% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-hammer.jpg" alt="War Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-hammer"></a>[War Hammer](#item-detail-item-war-hammer) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 16% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/hammer-pick.jpg" alt="Hammer Pick" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hammer-pick"></a>[Hammer Pick](#item-detail-item-hammer-pick) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/short-spear.jpg" alt="Short Spear" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-short-spear"></a>[Short Spear](#item-detail-item-short-spear) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 42% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-fork.jpg" alt="War Fork" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-fork"></a>[War Fork](#item-detail-item-war-fork) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 31% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/spear.jpg" alt="Spear" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-spear"></a>[Spear](#item-detail-item-spear) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 24% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/pitchfork.jpg" alt="Pitchfork" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-pitchfork"></a>[Pitchfork](#item-detail-item-pitchfork) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 24% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/double-axe.jpg" alt="Double Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-double-axe"></a>[Double Axe](#item-detail-item-double-axe) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 30% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/battle-axe.jpg" alt="Battle Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-battle-axe"></a>[Battle Axe](#item-detail-item-battle-axe) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/large-ballte-axe.jpg" alt="Large Ballte Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-large-ballte-axe"></a>[Large Ballte Axe](#item-detail-item-large-ballte-axe) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 35% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/axe.jpg" alt="Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-axe"></a>[Axe](#item-detail-item-axe) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/two-handed-axe.jpg" alt="Two-Handed Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-two-handed-axe"></a>[Two-Handed Axe](#item-detail-item-two-handed-axe) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/executioners-axe.jpg" alt="Executioner’s Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-executioner-s-axe"></a>[Executioner’s Axe](#item-detail-item-executioner-s-axe) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/war-axe.jpg" alt="War Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-war-axe"></a>[War Axe](#item-detail-item-war-axe) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 38% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/bardiche.jpg" alt="Bardiche" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-bardiche"></a>[Bardiche](#item-detail-item-bardiche) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 45% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/haleberd.jpg" alt="Haleberd" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-haleberd"></a>[Haleberd](#item-detail-item-haleberd) | 工藝 | [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 39% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/cannon-ball.jpg" alt="Cannon Ball" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cannon-ball"></a>[Cannon Ball](#item-detail-item-cannon-ball) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | 40% | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/exhanced-long-sword.jpg" alt="Enhanced long sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-long-sword"></a>[Enhanced long sword](#item-detail-item-enhanced-long-sword) | 工藝 | [12 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](ZH-TW-Age-of-Power-Resources) + [200 old cupper](ZH-TW-Age-of-Power-Resources) + [20 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/exhanced-large-battle-axe.jpg" alt="Enhanced large battle axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-enhanced-large-battle-axe"></a>[Enhanced large battle axe](#item-detail-item-enhanced-large-battle-axe) | 工藝 | [14 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](ZH-TW-Age-of-Power-Resources) + [200 old cupper](ZH-TW-Age-of-Power-Resources) + [20 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 96% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/katana-of-spirit.jpg" alt="Katana of Spirit" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-katana-of-spirit"></a>[Katana of Spirit](#item-detail-item-katana-of-spirit) | 工藝 | [1 Sapphire Stone](ZH-TW-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 dull cupper](ZH-TW-Age-of-Power-Resources) + [200 shadow](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 silver](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 mythril ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 97% | [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-kryss.jpg" alt="Golden Kryss" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-kryss"></a>[Golden Kryss](#item-detail-item-golden-kryss) | 工藝 | [8金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-viking-sword.jpg" alt="Golden Viking Sword" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-viking-sword"></a>[Golden Viking Sword](#item-detail-item-golden-viking-sword) | 工藝 | [14金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-war-mace.jpg" alt="Golden War Mace" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-war-mace"></a>[Golden War Mace](#item-detail-item-golden-war-mace) | 工藝 | [14金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/golden-double-axe.jpg" alt="Golden Double Axe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-golden-double-axe"></a>[Golden Double Axe](#item-detail-item-golden-double-axe) | 工藝 | [12金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 89% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="10 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-10-gold-coins"></a>[10 Gold Coins](#item-detail-item-10-gold-coins) | 工藝 | [10金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 92% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="20 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-20-gold-coins"></a>[20 Gold Coins](#item-detail-item-20-gold-coins) | 工藝 | [20金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 92% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="40 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-40-gold-coins"></a>[40 Gold Coins](#item-detail-item-40-gold-coins) | 工藝 | [40金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 93% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/10-gold-coins.jpg" alt="80 Gold Coins" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-80-gold-coins"></a>[80 Gold Coins](#item-detail-item-80-gold-coins) | 工藝 | [80金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | 93% | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/newbybow.jpg" alt="Newbybow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-newbybow"></a>[Newbybow](#item-detail-item-newbybow) | 工藝 | [6正常日誌](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Weapons) | Bowcraft 30% | [Fletcher's Tools（標準Bowcraft工具）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/hunterbow.jpg" alt="Hunterbow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-hunterbow"></a>[Hunterbow](#item-detail-item-hunterbow) | 工藝 | [8 normal](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [1 pitch logs](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | Bowcraft 55% | [Fletcher's Tools (standard Bowcraft tool)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/rangerbow.jpg" alt="Rangerbow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-rangerbow"></a>[Rangerbow](#item-detail-item-rangerbow) | 工藝 | [6 normal](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [4 flexible logs](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [1 bowstring](ZH-TW-Age-of-Power-Resources#mechanical-components); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | Bowcraft 60% | [Fletcher's Tools (standard Bowcraft tool)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -110,11 +110,11 @@
 | [<img src="images/aop/crafting/weapons/heavy-siege-crossbow.jpg" alt="Heavy Siege Crossbow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-heavy-siege-crossbow"></a>[Heavy Siege Crossbow](#item-detail-item-heavy-siege-crossbow) | 工藝 | [1 iron wire](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [2 gold wires](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [2 agapite gears](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [18 normal](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [10 glacial logs](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | Bowcraft 97.5%, Tinkering 85% | [Fletcher's Tools + Tinker Tools (standard tools)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/heavy-yew-crossbow.jpg" alt="Heavy Yew Crossbow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-heavy-yew-crossbow"></a>[Heavy Yew Crossbow](#item-detail-item-heavy-yew-crossbow) | 工藝 | [1 iron wire](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [1 Holy wire](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [2 mythril gears](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [18 normal](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [12 fumed logs](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | Bowcraft 99.9%, Tinkering 90% | [Fletcher's Tools + Tinker Tools (standard tools)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/weapons/improved-heavy-yew-crossbow.png" alt="Improved Heavy Yew" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-improved-heavy-yew"></a>[Improved Heavy Yew](#item-detail-item-improved-heavy-yew) | 工藝 | [5 Heavy Yew](ZH-TW-Age-of-Power-Resources) + [5 Army](ZH-TW-Age-of-Power-Resources) + [5 Hunting Crossbows](ZH-TW-Age-of-Power-Resources) + [20 pitch logs](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons) | Bowcraft 99.9%, Tinkering 97.5% | [Fletcher's Tools + Tinker Tools (standard tools)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-might"></a>[Might](#item-detail-item-might) | 工藝 | [2同款毀滅武器](ZH-TW-Age-of-Power-Resources)+[1防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-force"></a>[Force](#item-detail-item-force) | 工藝 | [2同威武器](ZH-TW-Age-of-Power-Resources)+[2防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-power"></a>[Power](#item-detail-item-power) | 工藝 | [2同種原力武器](ZH-TW-Age-of-Power-Resources)+[3防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-vanquishing"></a>[Vanquishing](#item-detail-item-vanquishing) | 工藝 | [2同動力武器](ZH-TW-Age-of-Power-Resources) + [4防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-arcane"></a>[Arcane](#item-detail-item-arcane) | 工藝 | [克敵利器](ZH-TW-Age-of-Power-Resources) + [double顯示的資源-點擊；未指定確切的公開清單](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-might"></a>[Might](#item-detail-item-might) | 工藝 | [2同款毀滅武器](ZH-TW-Age-of-Power-Resources)+[1防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-force"></a>[Force](#item-detail-item-force) | 工藝 | [2同威武器](ZH-TW-Age-of-Power-Resources)+[2防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-power"></a>[Power](#item-detail-item-power) | 工藝 | [2同種原力武器](ZH-TW-Age-of-Power-Resources)+[3防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-vanquishing"></a>[Vanquishing](#item-detail-item-vanquishing) | 工藝 | [2同動力武器](ZH-TW-Age-of-Power-Resources) + [4防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-arcane"></a>[Arcane](#item-detail-item-arcane) | 工藝 | [克敵利器](ZH-TW-Age-of-Power-Resources) + [double顯示的資源-點擊；未指定確切的公開清單](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Weapons) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-counter-block"></a>[Counter block](#item-detail-item-counter-block) | 工藝 | [15板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 43% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-counter-section"></a>[Counter section](#item-detail-item-counter-section) | 工藝 | [11板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 43% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-large-table"></a>[Large Table](#item-detail-item-large-table) | 工藝 | [23板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 45% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -122,7 +122,7 @@
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-oak-table"></a>[Oak table](#item-detail-item-oak-table) | 工藝 | [50板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 61% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-oak-section"></a>[Oak section](#item-detail-item-oak-section) | 工藝 | [40板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 61% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [未在條目中列出](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-sparkling-bar"></a>[Sparkling Bar](#item-detail-item-sparkling-bar) | 工藝 | [18 / 18 / 18 / 18 / 20 / 15 / 18 / 18 Sparkling boards](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 78% | [Carpentry tool (standard tool; exact variant not specified)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [未在條目中列出](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-stol-s-tkanyu"></a>[帶布料的桌子](#item-detail-item-stol-s-tkanyu) | 工藝 | [50 boards](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [6 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 80%, Tailoring 60% | [Sewing Kit (standard Tailoring tool)](#item-sewing-kit); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [未在條目中列出](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-stol-s-tkanyu"></a>[帶布料的桌子](#item-detail-item-stol-s-tkanyu) | 工藝 | [50 boards](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [6 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 80%, Tailoring 60% | [Sewing Kit (standard Tailoring tool)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/wooden-box-pitch-boards-8-iron-ingots-10.gif" alt="Wooden Box" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-box"></a>[Wooden Box](#item-detail-item-wooden-box) | 工藝 | [8 Pitch boards](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [10 iron ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 35%, Tinkering 35% | [Carpentry tool + Tinker Tools (standard tools)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/small-crate-boards-9.gif" alt="Small Crate" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-small-crate"></a>[Small Crate](#item-detail-item-small-crate) | 工藝 | [9板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 15% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/medium-crate-boards-11.gif" alt="Medium Crate" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-medium-crate"></a>[Medium Crate](#item-detail-item-medium-crate) | 工藝 | [11板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 31% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -135,7 +135,7 @@
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-armorie"></a>[Armorie](#item-detail-item-armorie) | 工藝 | [20響亮板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 78% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-armorie-2"></a>[Armorie](#item-detail-item-armorie-2) | 工藝 | [20香板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 80% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [未在條目中列出](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dresser"></a>[Dresser](#item-detail-item-dresser) | 工藝 | [25 Redwood boards](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [8 Silver ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 90%, Tinkering 60% | [Carpentry tool + Tinker Tools (standard tools)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dress-form"></a>[Dress Form](#item-detail-item-dress-form) | 工藝 | [15響亮板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 88%, Tailoring 60% | [縫紉套件（標準裁縫工具）](#item-sewing-kit)； [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-dress-form"></a>[Dress Form](#item-detail-item-dress-form) | 工藝 | [15響亮板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 88%, Tailoring 60% | [縫紉套件（標準裁縫工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-sewing-kit)； [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/globe-redwood-boards-15.gif" alt="Globe" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-globe"></a>[Globe](#item-detail-item-globe) | 工藝 | [15紅木板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 90%, Cartography 60% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [未在條目中列出](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-piano"></a>[Piano](#item-detail-item-piano) | 工藝 | [100 boards](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [Black Piano Boards](#item-black-piano-boards) + [Big Piano Board](#item-big-piano-board) + [Black Piano Legs](#item-black-piano-legs) + [Piano Parts](ZH-TW-Age-of-Power-Resources#mechanical-components); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 96%, Musicianship 85% | [Carpentry tool (standard tool; exact variant not specified)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-barstool-small-big"></a>[Barstool small / big](#item-detail-item-barstool-small-big) | 工藝 | [9 / 10 板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | 20% | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -153,10 +153,10 @@
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-sign"></a>[Sign](#item-detail-item-sign) | 工藝 | [10板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | 45% | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-sign"></a>[Wooden Sign](#item-detail-item-wooden-sign) | 工藝 | [10板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | 47% | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-brass-sign"></a>[Brass Sign](#item-detail-item-brass-sign) | 工藝 | [10板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | 55% | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/buckler.jpg" alt="Buckler" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-buckler"></a>[Buckler](#item-detail-item-buckler) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 10%, armor 2 | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/metal-shield.jpg" alt="Metal Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-metal-shield"></a>[Metal Shield](#item-detail-item-metal-shield) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 32%, armor 7 | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/bronze-shield.jpg" alt="Bronze Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-bronze-shield"></a>[Bronze Shield](#item-detail-item-bronze-shield) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 47%, armor 5 | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/carpentry/kite-shield.jpg" alt="Kite Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-kite-shield"></a>[Kite Shield](#item-detail-item-kite-shield) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 35%, armor 10 | [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/buckler.jpg" alt="Buckler" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-buckler"></a>[Buckler](#item-detail-item-buckler) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 10%, armor 2 | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/metal-shield.jpg" alt="Metal Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-metal-shield"></a>[Metal Shield](#item-detail-item-metal-shield) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 32%, armor 7 | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/bronze-shield.jpg" alt="Bronze Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-bronze-shield"></a>[Bronze Shield](#item-detail-item-bronze-shield) | 工藝 | [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 47%, armor 5 | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/carpentry/kite-shield.jpg" alt="Kite Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-kite-shield"></a>[Kite Shield](#item-detail-item-kite-shield) | 工藝 | [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Blacksmithy 35%, armor 10 | [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [条目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-recall-rune"></a>[召回符文](#item-detail-item-recall-rune) ​​|工艺| [5红木板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [制作](ZH-TW-Age-of-Power-Crafting-Carpentry) |木工62%| [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/carpentry/wooden-shield-boards-9.gif" alt="Wooden Shield" width="96">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-shield"></a>[Wooden Shield](#item-detail-item-wooden-shield) | 工藝 | [9板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 35% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wooden-kite"></a>[Wooden Kite](#item-detail-item-wooden-kite) | 工藝 | [15板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 45% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -191,81 +191,81 @@
 | [条目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-fish-trophy"></a>[鱼奖杯](#item-detail-item-fish-trophy) ​​|工艺| [10响板](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [1鱼](ZH-TW-Age-of-Power-Resources); [工艺](ZH-TW-Age-of-Power-Crafting-Carpentry) | 72% | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wood-fences"></a>[Wood fences](#item-detail-item-wood-fences) | 工藝 | [50–75板，具體意義取決於變體](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | 80–85% | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [未在條目中列出](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-wood-gates"></a>[Wood gates](#item-detail-item-wood-gates) | 工藝 | [25 Pitch boards](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [6 iron ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry) | Carpentry 96%, Tinkering 35% | [Carpentry tool + Tinker Tools (standard tools)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/gears.jpg" alt="Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-gears"></a>[Gears](#item-detail-item-gears) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 1% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hinge.jpg" alt="Hinge" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hinge"></a>[Hinge](#item-detail-item-hinge) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/springs.jpg" alt="Springs" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-springs"></a>[Springs](#item-detail-item-springs) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/iron-crossbow-gears.jpg" alt="Iron Crossbow Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-crossbow-gears"></a>[Iron Crossbow Gears](#item-detail-item-iron-crossbow-gears) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 50% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/agapite-crossbow-gears.jpg" alt="Agapite Crossbow Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-agapite-crossbow-gears"></a>[Agapite Crossbow Gears](#item-detail-item-agapite-crossbow-gears) | 工藝 | [5靈石錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/mythril-crossbow-gears.jpg" alt="Mythril Crossbow Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mythril-crossbow-gears"></a>[Mythril Crossbow Gears](#item-detail-item-mythril-crossbow-gears) | 工藝 | [5穆斯瑞爾錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/iron-key.png" alt="Iron Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-key"></a>[Iron Key](#item-detail-item-iron-key) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 35% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bronze-key.png" alt="Bronze Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bronze-key"></a>[Bronze Key](#item-detail-item-bronze-key) | 工藝 | [15青銅錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-key.png" alt="Golden Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-key"></a>[Golden Key](#item-detail-item-golden-key) | 工藝 | [18金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/magik-key.png" alt="Magic Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-magic-key"></a>[魔法鑰匙](#item-detail-item-magic-key) | 工藝 | [3 holy](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 金錠；新手家的鑰匙](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/beads.jpg" alt="Beads" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-beads"></a>[Beads](#item-detail-item-beads) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 68% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-necklace.jpg" alt="Silver Necklace" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-necklace"></a>[Silver Necklace](#item-detail-item-silver-necklace) | 工藝 | [4銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 71% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-earrings.jpg" alt="Silver Earrings" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-earrings"></a>[Silver Earrings](#item-detail-item-silver-earrings) | 工藝 | [6銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 73% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-ring.jpg" alt="Silver Ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-ring"></a>[Silver Ring](#item-detail-item-silver-ring) | 工藝 | [3銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 74% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-bracelet.jpg" alt="Silver Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-bracelet"></a>[Silver Bracelet](#item-detail-item-silver-bracelet) | 工藝 | [6銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-necklace-variant-1.jpg" alt="Golden Necklace, 2 種" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-necklace-2-vida"></a>[Golden Necklace, 2 種](#item-detail-item-golden-necklace-2-vida) | 工藝 | [4 golden ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-earrings.jpg" alt="Golden Earrings" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-earrings"></a>[Golden Earrings](#item-detail-item-golden-earrings) | 工藝 | [6金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-ring.jpg" alt="Golden Ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-ring"></a>[Golden Ring](#item-detail-item-golden-ring) | 工藝 | [3金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/golden-bracelet.jpg" alt="Golden Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-bracelet"></a>[Golden Bracelet](#item-detail-item-golden-bracelet) | 工藝 | [6金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Reflection Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-reflection-bracelet"></a>[Reflection Bracelet](#item-detail-item-reflection-bracelet) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 verite ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Volcanic Ash](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Improved Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-improved-bracelet"></a>[Improved Bracelet](#item-detail-item-improved-bracelet) | 工藝 | [5 bracelets](ZH-TW-Age-of-Power-Resources) + [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 holy ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 99% / 99.8% - 兩個值均已指定 | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg" alt="Mana regeneration ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mana-regeneration-ring"></a>[Mana regeneration ring](#item-detail-item-mana-regeneration-ring) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Blackmoor](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-life-regeneration.jpg" alt="Life regeneration ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-life-regeneration-ring"></a>[Life regeneration ring](#item-detail-item-life-regeneration-ring) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose](ZH-TW-Age-of-Power-Resources) + [12 blood rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Dead Wood](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/ring-of-move-regeneration.jpg" alt="Move regeneration ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-move-regeneration-ring"></a>[Move regeneration ring](#item-detail-item-move-regeneration-ring) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Fertile Dirt](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/gears.jpg" alt="Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-gears"></a>[Gears](#item-detail-item-gears) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 1% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hinge.jpg" alt="Hinge" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hinge"></a>[Hinge](#item-detail-item-hinge) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/springs.jpg" alt="Springs" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-springs"></a>[Springs](#item-detail-item-springs) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/iron-crossbow-gears.jpg" alt="Iron Crossbow Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-crossbow-gears"></a>[Iron Crossbow Gears](#item-detail-item-iron-crossbow-gears) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 50% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/agapite-crossbow-gears.jpg" alt="Agapite Crossbow Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-agapite-crossbow-gears"></a>[Agapite Crossbow Gears](#item-detail-item-agapite-crossbow-gears) | 工藝 | [5靈石錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/mythril-crossbow-gears.jpg" alt="Mythril Crossbow Gears" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mythril-crossbow-gears"></a>[Mythril Crossbow Gears](#item-detail-item-mythril-crossbow-gears) | 工藝 | [5穆斯瑞爾錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/iron-key.png" alt="Iron Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-iron-key"></a>[Iron Key](#item-detail-item-iron-key) | 工藝 | [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 35% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bronze-key.png" alt="Bronze Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bronze-key"></a>[Bronze Key](#item-detail-item-bronze-key) | 工藝 | [15青銅錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-key.png" alt="Golden Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-key"></a>[Golden Key](#item-detail-item-golden-key) | 工藝 | [18金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/magik-key.png" alt="Magic Key" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-magic-key"></a>[魔法鑰匙](#item-detail-item-magic-key) | 工藝 | [3 holy](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 金錠；新手家的鑰匙](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/beads.jpg" alt="Beads" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-beads"></a>[Beads](#item-detail-item-beads) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 68% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-necklace.jpg" alt="Silver Necklace" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-necklace"></a>[Silver Necklace](#item-detail-item-silver-necklace) | 工藝 | [4銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 71% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-earrings.jpg" alt="Silver Earrings" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-earrings"></a>[Silver Earrings](#item-detail-item-silver-earrings) | 工藝 | [6銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 73% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-ring.jpg" alt="Silver Ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-ring"></a>[Silver Ring](#item-detail-item-silver-ring) | 工藝 | [3銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 74% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-bracelet.jpg" alt="Silver Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-bracelet"></a>[Silver Bracelet](#item-detail-item-silver-bracelet) | 工藝 | [6銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-necklace-variant-1.jpg" alt="Golden Necklace, 2 種" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-necklace-2-vida"></a>[Golden Necklace, 2 種](#item-detail-item-golden-necklace-2-vida) | 工藝 | [4 golden ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-earrings.jpg" alt="Golden Earrings" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-earrings"></a>[Golden Earrings](#item-detail-item-golden-earrings) | 工藝 | [6金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-ring.jpg" alt="Golden Ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-ring"></a>[Golden Ring](#item-detail-item-golden-ring) | 工藝 | [3金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/golden-bracelet.jpg" alt="Golden Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-golden-bracelet"></a>[Golden Bracelet](#item-detail-item-golden-bracelet) | 工藝 | [6金元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Reflection Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-reflection-bracelet"></a>[Reflection Bracelet](#item-detail-item-reflection-bracelet) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 verite ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Volcanic Ash](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 99% | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bracelet-of-reflection.jpg" alt="Improved Bracelet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-improved-bracelet"></a>[Improved Bracelet](#item-detail-item-improved-bracelet) | 工藝 | [5 bracelets](ZH-TW-Age-of-Power-Resources) + [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 holy ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 99% / 99.8% - 兩個值均已指定 | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-mana-regeneration.jpg" alt="Mana regeneration ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mana-regeneration-ring"></a>[Mana regeneration ring](#item-detail-item-mana-regeneration-ring) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Blackmoor](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-life-regeneration.jpg" alt="Life regeneration ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-life-regeneration-ring"></a>[Life regeneration ring](#item-detail-item-life-regeneration-ring) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose](ZH-TW-Age-of-Power-Resources) + [12 blood rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Dead Wood](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/ring-of-move-regeneration.jpg" alt="Move regeneration ring" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-move-regeneration-ring"></a>[Move regeneration ring](#item-detail-item-move-regeneration-ring) | 工藝 | [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Fertile Dirt](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/draw-knife.jpg" alt="Draw Knife" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-draw-knife"></a>[Draw Knife](#item-detail-item-draw-knife) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/froe.jpg" alt="Froe" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-froe"></a>[Froe](#item-detail-item-froe) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/inchave.jpg" alt="Inchave" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-inchave"></a>[Inchave](#item-detail-item-inchave) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/scorp.jpg" alt="Scorp" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scorp"></a>[Scorp](#item-detail-item-scorp) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/dovetail-saw.jpg" alt="Dovetail Saw" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dovetail-saw"></a>[Dovetail Saw](#item-detail-item-dovetail-saw) | 工藝 | [4鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/tinkering/dowetail-saw.jpg" alt="Dowetail Saw" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dowetail-saw"></a>[Dowetail Saw](#item-detail-item-dowetail-saw) | 工藝 | [4鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 24% | [木工工具（標準工具；未指定特定型號）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tinker-tools.jpg" alt="Tinker Tools" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tinker-tools"></a>[Tinker Tools](#item-detail-item-tinker-tools) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/skinning-knife.jpg" alt="Skinning Knife / Butcher" width="96"><br><img src="images/aop/crafting/tinkering/butcher-knife.jpg" alt="Skinning Knife / Butcher" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skinning-knife-butcher"></a>[Skinning Knife / Butcher](#item-detail-item-skinning-knife-butcher) | 工藝 | [3鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/cleaver.jpg" alt="Cleaver" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-cleaver"></a>[Cleaver](#item-detail-item-cleaver) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/lockpick.jpg" alt="Lockpick" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lockpick"></a>[Lockpick](#item-detail-item-lockpick) | 工藝 | [3鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/mortar-and-pestal.jpg" alt="Mortar" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mortar"></a>[Mortar](#item-detail-item-mortar) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/heating-stand.jpg" alt="Heating Stand" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-heating-stand"></a>[Heating Stand](#item-detail-item-heating-stand) | 工藝 | [2 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [4 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/scissors.jpg" alt="Scissors" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scissors"></a>[Scissors](#item-detail-item-scissors) | 工藝 | [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sewing-kit.jpg" alt="Sewing Kit" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sewing-kit"></a>[Sewing Kit](#item-detail-item-sewing-kit) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hatchet.jpg" alt="Hatchet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hatchet"></a>[Hatchet](#item-detail-item-hatchet) | 工藝 | [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tongs.jpg" alt="Tongs" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tongs"></a>[Tongs](#item-detail-item-tongs) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/smithy-hammer.jpg" alt="Smithy Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-smithy-hammer"></a>[Smithy Hammer](#item-detail-item-smithy-hammer) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/hammer.jpg" alt="Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hammer"></a>[Hammer](#item-detail-item-hammer) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sliege-hammer.jpg" alt="Sliege Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sliege-hammer"></a>[Sliege Hammer](#item-detail-item-sliege-hammer) | 工藝 | [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 30% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pickaxe.jpg" alt="Pickaxe" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pickaxe"></a>[Pickaxe](#item-detail-item-pickaxe) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 28% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/showel.jpg" alt="Showel" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-showel"></a>[Showel](#item-detail-item-showel) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/brass-box.jpg" alt="Brass Box" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-brass-box"></a>[Brass Box](#item-detail-item-brass-box) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-metal-chest"></a>[Metal Chest](#item-detail-item-metal-chest) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/silver-chest.jpg" alt="Silver Chest" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-chest"></a>[Silver Chest](#item-detail-item-silver-chest) | 工藝 | [18鐵錠 - 與所述完全一致](ZH-TW-Age-of-Power-Resources#metals-and-ingots)； [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-bottle.jpg" alt="Empty Bottle" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-bottle"></a>[Empty Bottle](#item-detail-item-empty-bottle) | 工藝 | [4鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-vessel.jpg" alt="Empty Vessel" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vessel"></a>[Empty Vessel](#item-detail-item-empty-vessel) | 工藝 | [2默凱特](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [1銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-vial.jpg" alt="Empty Vial" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vial"></a>[Empty Vial](#item-detail-item-empty-vial) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 58% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/bottle.jpg" alt="Bottle" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bottle"></a>[Bottle](#item-detail-item-bottle) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/glass-pitcher.jpg" alt="Glass Pitcher" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-glass-pitcher"></a>[Glass Pitcher](#item-detail-item-glass-pitcher) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/empty-flask.jpg" alt="Empty Flask" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-flask"></a>[Empty Flask](#item-detail-item-empty-flask) | 工藝 | [1銀](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [2暗影元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/sceptre.jpg" alt="Sceptre" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sceptre"></a>[Sceptre](#item-detail-item-sceptre) | 工藝 | [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/goblet.jpg" alt="Goblet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-goblet"></a>[Goblet](#item-detail-item-goblet) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pewter-mug.jpg" alt="Pewter Mug" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pewter-mug"></a>[Pewter Mug](#item-detail-item-pewter-mug) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/pitcher.jpg" alt="Pitcher" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pitcher"></a>[Pitcher](#item-detail-item-pitcher) | 工藝 | [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/small-vase-variant-1.jpg" alt="Small Vase, 2 種" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-vase-2-vida"></a>[Small Vase, 2 種](#item-detail-item-small-vase-2-vida) | 工藝 | [5 iron ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/vase-variant-1.jpg" alt="Vase, 2 種" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vase-2-vida"></a>[花瓶，2 vida](#item-detail-item-vase-2-vida) | 工藝 | [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/jars.jpg" alt="Jars" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-jars"></a>[Jars](#item-detail-item-jars) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/vials.jpg" alt="Vials" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vials"></a>[Vials](#item-detail-item-vials) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/candles.jpg" alt="Small Candle / Candles" width="96"><br><img src="images/aop/crafting/tinkering/small-candle.jpg" alt="Small Candle / Candles" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-candle-candles"></a>[Small Candle / Candles](#item-detail-item-small-candle-candles) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/dipping-stick.jpg" alt="Dipping Stick" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dipping-stick"></a>[Dipping Stick](#item-detail-item-dipping-stick) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/lantern.jpg" alt="Lantern" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lantern"></a>[Lantern](#item-detail-item-lantern) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/candelabra.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/skull-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/tall-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skull-candle-tall-candle-candelabra"></a>[Skull Candle / Tall Candle / Candelabra](#item-detail-item-skull-candle-tall-candle-candelabra) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/tall-candelabra.jpg" alt="Tall Candelabra" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tall-candelabra"></a>[Tall Candelabra](#item-detail-item-tall-candelabra) | 工藝 | [9鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 40% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/torch-holder.jpg" alt="Wall Scone / Torch Holder" width="96"><br><img src="images/aop/crafting/tinkering/wall-scone.jpg" alt="Wall Scone / Torch Holder" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-wall-scone-torch-holder"></a>[Wall Scone / Torch Holder](#item-detail-item-wall-scone-torch-holder) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/round-lamppost.jpg" alt="Round Lamppost" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-round-lamppost"></a>[Round Lamppost](#item-detail-item-round-lamppost) | 工藝 | [100鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 85% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/fancy-lamppost.jpg" alt="Fancy Lamppost" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fancy-lamppost"></a>[Fancy Lamppost](#item-detail-item-fancy-lamppost) | 工藝 | [120鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 90% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/anvil.png" alt="Anvil" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-anvil"></a>[Anvil](#item-detail-item-anvil) | 工藝 | [150鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/small-forge.png" alt="Small Forge" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-forge"></a>[Small Forge](#item-detail-item-small-forge) | 工藝 | [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 70% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/large-forge.png" alt="Large Forge" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-large-forge"></a>[Large Forge](#item-detail-item-large-forge) | 工藝 | [250鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/tinkering/fireplace.jpg" alt="Fireplace" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fireplace"></a>[Fireplace](#item-detail-item-fireplace) | 工藝 | [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-oven"></a>[Oven](#item-detail-item-oven) | 工藝 | [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 80% | [Tinker Tools（標準工具；配方行未指定變體）](#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tinker-tools.jpg" alt="Tinker Tools" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tinker-tools"></a>[Tinker Tools](#item-detail-item-tinker-tools) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/skinning-knife.jpg" alt="Skinning Knife / Butcher" width="96"><br><img src="images/aop/crafting/tinkering/butcher-knife.jpg" alt="Skinning Knife / Butcher" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skinning-knife-butcher"></a>[Skinning Knife / Butcher](#item-detail-item-skinning-knife-butcher) | 工藝 | [3鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/cleaver.jpg" alt="Cleaver" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-cleaver"></a>[Cleaver](#item-detail-item-cleaver) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/lockpick.jpg" alt="Lockpick" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lockpick"></a>[Lockpick](#item-detail-item-lockpick) | 工藝 | [3鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/mortar-and-pestal.jpg" alt="Mortar" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-mortar"></a>[Mortar](#item-detail-item-mortar) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/heating-stand.jpg" alt="Heating Stand" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-heating-stand"></a>[Heating Stand](#item-detail-item-heating-stand) | 工藝 | [2 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [4 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 45% | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/scissors.jpg" alt="Scissors" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-scissors"></a>[Scissors](#item-detail-item-scissors) | 工藝 | [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sewing-kit.jpg" alt="Sewing Kit" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sewing-kit"></a>[Sewing Kit](#item-detail-item-sewing-kit) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hatchet.jpg" alt="Hatchet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hatchet"></a>[Hatchet](#item-detail-item-hatchet) | 工藝 | [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tongs.jpg" alt="Tongs" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tongs"></a>[Tongs](#item-detail-item-tongs) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 20% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/smithy-hammer.jpg" alt="Smithy Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-smithy-hammer"></a>[Smithy Hammer](#item-detail-item-smithy-hammer) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/hammer.jpg" alt="Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-hammer"></a>[Hammer](#item-detail-item-hammer) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 26% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sliege-hammer.jpg" alt="Sliege Hammer" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sliege-hammer"></a>[Sliege Hammer](#item-detail-item-sliege-hammer) | 工藝 | [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 30% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pickaxe.jpg" alt="Pickaxe" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pickaxe"></a>[Pickaxe](#item-detail-item-pickaxe) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 28% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/showel.jpg" alt="Showel" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-showel"></a>[Showel](#item-detail-item-showel) | 工藝 | [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 24% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/brass-box.jpg" alt="Brass Box" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-brass-box"></a>[Brass Box](#item-detail-item-brass-box) | 工藝 | [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-metal-chest"></a>[Metal Chest](#item-detail-item-metal-chest) | 工藝 | [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/silver-chest.jpg" alt="Silver Chest" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-silver-chest"></a>[Silver Chest](#item-detail-item-silver-chest) | 工藝 | [18鐵錠 - 與所述完全一致](ZH-TW-Age-of-Power-Resources#metals-and-ingots)； [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 75% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-bottle.jpg" alt="Empty Bottle" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-bottle"></a>[Empty Bottle](#item-detail-item-empty-bottle) | 工藝 | [4鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 55% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-vessel.jpg" alt="Empty Vessel" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vessel"></a>[Empty Vessel](#item-detail-item-empty-vessel) | 工藝 | [2默凱特](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [1銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-vial.jpg" alt="Empty Vial" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-vial"></a>[Empty Vial](#item-detail-item-empty-vial) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 58% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/bottle.jpg" alt="Bottle" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-bottle"></a>[Bottle](#item-detail-item-bottle) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/glass-pitcher.jpg" alt="Glass Pitcher" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-glass-pitcher"></a>[Glass Pitcher](#item-detail-item-glass-pitcher) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/empty-flask.jpg" alt="Empty Flask" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-empty-flask"></a>[Empty Flask](#item-detail-item-empty-flask) | 工藝 | [1銀](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [2暗影元寶](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/sceptre.jpg" alt="Sceptre" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-sceptre"></a>[Sceptre](#item-detail-item-sceptre) | 工藝 | [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/goblet.jpg" alt="Goblet" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-goblet"></a>[Goblet](#item-detail-item-goblet) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pewter-mug.jpg" alt="Pewter Mug" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pewter-mug"></a>[Pewter Mug](#item-detail-item-pewter-mug) | 工藝 | [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/pitcher.jpg" alt="Pitcher" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-pitcher"></a>[Pitcher](#item-detail-item-pitcher) | 工藝 | [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 65% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/small-vase-variant-1.jpg" alt="Small Vase, 2 種" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-vase-2-vida"></a>[Small Vase, 2 種](#item-detail-item-small-vase-2-vida) | 工藝 | [5 iron ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/vase-variant-1.jpg" alt="Vase, 2 種" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vase-2-vida"></a>[花瓶，2 vida](#item-detail-item-vase-2-vida) | 工藝 | [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 17% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/jars.jpg" alt="Jars" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-jars"></a>[Jars](#item-detail-item-jars) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/vials.jpg" alt="Vials" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-vials"></a>[Vials](#item-detail-item-vials) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/candles.jpg" alt="Small Candle / Candles" width="96"><br><img src="images/aop/crafting/tinkering/small-candle.jpg" alt="Small Candle / Candles" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-candle-candles"></a>[Small Candle / Candles](#item-detail-item-small-candle-candles) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/dipping-stick.jpg" alt="Dipping Stick" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-dipping-stick"></a>[Dipping Stick](#item-detail-item-dipping-stick) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 15% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/lantern.jpg" alt="Lantern" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-lantern"></a>[Lantern](#item-detail-item-lantern) | 工藝 | [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 10% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/candelabra.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/skull-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96"><br><img src="images/aop/crafting/tinkering/tall-candle.jpg" alt="Skull Candle / Tall Candle / Candelabra" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-skull-candle-tall-candle-candelabra"></a>[Skull Candle / Tall Candle / Candelabra](#item-detail-item-skull-candle-tall-candle-candelabra) | 工藝 | [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/tall-candelabra.jpg" alt="Tall Candelabra" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-tall-candelabra"></a>[Tall Candelabra](#item-detail-item-tall-candelabra) | 工藝 | [9鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 40% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/torch-holder.jpg" alt="Wall Scone / Torch Holder" width="96"><br><img src="images/aop/crafting/tinkering/wall-scone.jpg" alt="Wall Scone / Torch Holder" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-wall-scone-torch-holder"></a>[Wall Scone / Torch Holder](#item-detail-item-wall-scone-torch-holder) | 工藝 | [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 25% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/round-lamppost.jpg" alt="Round Lamppost" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-round-lamppost"></a>[Round Lamppost](#item-detail-item-round-lamppost) | 工藝 | [100鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 85% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/fancy-lamppost.jpg" alt="Fancy Lamppost" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fancy-lamppost"></a>[Fancy Lamppost](#item-detail-item-fancy-lamppost) | 工藝 | [120鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 90% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/anvil.png" alt="Anvil" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-anvil"></a>[Anvil](#item-detail-item-anvil) | 工藝 | [150鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 60% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/small-forge.png" alt="Small Forge" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-small-forge"></a>[Small Forge](#item-detail-item-small-forge) | 工藝 | [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 70% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/large-forge.png" alt="Large Forge" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-large-forge"></a>[Large Forge](#item-detail-item-large-forge) | 工藝 | [250鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/tinkering/fireplace.jpg" alt="Fireplace" width="96">](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-fireplace"></a>[Fireplace](#item-detail-item-fireplace) | 工藝 | [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 未在條目中列出 | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery) | <a id="item-oven"></a>[Oven](#item-detail-item-oven) | 工藝 | [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering) | 80% | [Tinker Tools（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/bandana.jpg" alt="Bandana" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana"></a>[Bandana](#item-detail-item-bandana) | 工藝 | [2 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 1% | [Craft-specific tool (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/skullcap.jpg" alt="Skullcap" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-skullcap"></a>[Skullcap](#item-detail-item-skullcap) | 工藝 | [3 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 1% | [Craft-specific tool (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/straw-hat.jpg" alt="Straw Hat" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-straw-hat"></a>[Straw Hat](#item-detail-item-straw-hat) | 工藝 | [10 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 6% | [Craft-specific tool (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -273,7 +273,7 @@
 | [<img src="images/aop/crafting/consumables/tricorne-hat.jpg" alt="Wide-brim Hat / Tricorne Hat" width="96"><br><img src="images/aop/crafting/consumables/wide-brim-hat.jpg" alt="Wide-brim Hat / Tricorne Hat" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-wide-brim-hat-tricorne-hat"></a>[Wide-brim Hat / Tricorne Hat](#item-detail-item-wide-brim-hat-tricorne-hat) | 工藝 | [12剪布](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [製程](ZH-TW-Age-of-Power-Crafting-Consumables) | 6% | [製程專用工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/tall-straw-hat.jpg" alt="Tall Straw Hat" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-tall-straw-hat"></a>[Tall Straw Hat](#item-detail-item-tall-straw-hat) | 工藝 | [12 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 7% | [Craft-specific tool (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/jester-hat.jpg" alt="Jester Hat / Wizard Hat" width="96"><br><img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Jester Hat / Wizard Hat" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-jester-hat-wizard-hat"></a>[Jester Hat / Wizard Hat](#item-detail-item-jester-hat-wizard-hat) | 工藝 | [15剪布](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [製程](ZH-TW-Age-of-Power-Crafting-Consumables) | 7% | [製程專用工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/bandana-of-agility.jpg" alt="Bandana Agility" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana-agility"></a>[Bandana Agility](#item-detail-item-bandana-agility) | 工藝 | [2 Green Band](ZH-TW-Age-of-Power-Resources#unique-reagents) + [50 Bloodmoss](ZH-TW-Age-of-Power-Resources) + [50 Mandrake](ZH-TW-Age-of-Power-Resources#ordinary-alchemical-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | Tailoring 99%, Magery 99%, Archery 99% | [Sewing Kit (standard Tailoring tool)](#item-sewing-kit); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/bandana-of-agility.jpg" alt="Bandana Agility" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-bandana-agility"></a>[Bandana Agility](#item-detail-item-bandana-agility) | 工藝 | [2 Green Band](ZH-TW-Age-of-Power-Resources#unique-reagents) + [50 Bloodmoss](ZH-TW-Age-of-Power-Resources) + [50 Mandrake](ZH-TW-Age-of-Power-Resources#ordinary-alchemical-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | Tailoring 99%, Magery 99%, Archery 99% | [Sewing Kit (standard Tailoring tool)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-sewing-kit); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/small-banner.jpg" alt="Small Banner" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-small-banner"></a>[Small Banner](#item-detail-item-small-banner) | 工藝 | [20 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 60% | [Craft-specific tool (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/banner-variant-1.jpg" alt="Banner" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-banner"></a>[Banner](#item-detail-item-banner) | 工藝 | [30剪布](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [製程](ZH-TW-Age-of-Power-Crafting-Consumables) | 65 / 70 / 75% | [製程專用工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/fine-curtain.jpg" alt="Fine Curtain" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-fine-curtain"></a>[Fine Curtain](#item-detail-item-fine-curtain) | 工藝 | [40 cut cloth](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 80% | [Craft-specific tool (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於該工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
@@ -306,14 +306,14 @@
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked peach cobbler" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-peach-cobbler"></a>[Unbaked peach cobbler](#item-detail-item-unbaked-peach-cobbler) | 工藝 | [桃子](ZH-TW-Age-of-Power-Resources); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables) | 未在條目中列出 | [製程專用工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked apple pie" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-apple-pie"></a>[Unbaked apple pie](#item-detail-item-unbaked-apple-pie) | 工藝 | [蘋果](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Consumables) | 未在條目中列出 | [製程專用工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [<img src="images/aop/crafting/consumables/uncooked-quiche.gif" alt="Unbaked pumpkin pie" width="96">](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery) | <a id="item-unbaked-pumpkin-pie"></a>[Unbaked pumpkin pie](#item-detail-item-unbaked-pumpkin-pie) | 工藝 | [南瓜](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Consumables) | 未在條目中列出 | [製程專用工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cold-bow"></a>[Cold Bow](#item-detail-item-cold-bow) | 戰利品/獎勵 | 战利品列在非工艺独特物品部分；未指定确切的NPC/任务。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-venomstrike"></a>[毒液攻擊](#item-detail-item-venomstrike) ​​​​|戰利品/獎勵 |戰利品列在非工藝獨特物品部分；未指定確切的NPC/任務。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) |未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-orc-s-blade"></a>[獸人之刃](#item-detail-item-orc-s-blade) ​​​​|戰利品/獎勵 |戰利品列在非工藝物品部分；未指定確切的NPC/任務。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) |未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Secret Wizard’s Hat" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-secret-wizard-s-hat"></a>[Secret Wizard’s Hat](#item-detail-item-secret-wizard-s-hat) | 戰利品/獎勵 | 战利品列在非工艺独特物品部分；未指定确切的NPC/任务。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/elven-glefa.jpg" alt="Elven Glefa" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-elven-glefa"></a>[Elven Glefa](#item-detail-item-elven-glefa) | 戰利品/獎勵 | 需要指令捲軸；沒有給出捲軸的完整配方和來源。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/dragon-bone-bow.jpg" alt="Dragon bone bow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dragon-bone-bow"></a>[Dragon bone bow](#item-detail-item-dragon-bone-bow) | 戰利品/獎勵 | 需要指令捲軸；沒有給出捲軸的完整配方和來源。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/weapons/blood-crossbow.png" alt="Blood Crossbow blueprint" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-blood-crossbow-blueprint"></a>[Blood Crossbow blueprint](#item-detail-item-blood-crossbow-blueprint) | 戰利品/獎勵 | 莫特拉姆在維斯珀的任務獎勵； NPC座標：2857、808。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
-| [<img src="images/aop/crafting/consumables/deadly-poison.png" alt="Poison/Fire Blood Crossbow recipe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-poison-fire-blood-crossbow-recipe"></a>[Poison/Fire Blood Crossbow recipe](#item-detail-item-poison-fire-blood-crossbow-recipe) | 戰利品/獎勵 | 由 Vesper 的 Van 出售； NPC座標：2857、808。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-cold-bow"></a>[Cold Bow](#item-detail-item-cold-bow) | 戰利品/獎勵 | 战利品列在非工艺独特物品部分；未指定确切的NPC/任务。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-venomstrike"></a>[毒液攻擊](#item-detail-item-venomstrike) ​​​​|戰利品/獎勵 |戰利品列在非工藝獨特物品部分；未指定確切的NPC/任務。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) |未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [條目中未指定](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-orc-s-blade"></a>[獸人之刃](#item-detail-item-orc-s-blade) ​​​​|戰利品/獎勵 |戰利品列在非工藝物品部分；未指定確切的NPC/任務。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) |未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/wizards-hat.jpg" alt="Secret Wizard’s Hat" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-secret-wizard-s-hat"></a>[Secret Wizard’s Hat](#item-detail-item-secret-wizard-s-hat) | 戰利品/獎勵 | 战利品列在非工艺独特物品部分；未指定确切的NPC/任务。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/elven-glefa.jpg" alt="Elven Glefa" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-elven-glefa"></a>[Elven Glefa](#item-detail-item-elven-glefa) | 戰利品/獎勵 | 需要指令捲軸；沒有給出捲軸的完整配方和來源。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/dragon-bone-bow.jpg" alt="Dragon bone bow" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-dragon-bone-bow"></a>[Dragon bone bow](#item-detail-item-dragon-bone-bow) | 戰利品/獎勵 | 需要指令捲軸；沒有給出捲軸的完整配方和來源。 ([哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/weapons/blood-crossbow.png" alt="Blood Crossbow blueprint" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-blood-crossbow-blueprint"></a>[Blood Crossbow blueprint](#item-detail-item-blood-crossbow-blueprint) | 戰利品/獎勵 | 莫特拉姆在維斯珀的任務獎勵； NPC座標：2857、808。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
+| [<img src="images/aop/crafting/consumables/deadly-poison.png" alt="Poison/Fire Blood Crossbow recipe" width="96">](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery) | <a id="item-poison-fire-blood-crossbow-recipe"></a>[Poison/Fire Blood Crossbow recipe](#item-detail-item-poison-fire-blood-crossbow-recipe) | 戰利品/獎勵 | 由 Vesper 的 Van 出售； NPC座標：2857、808。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [鐵匠錘（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer); [對於工具，請打開修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 | [條目中未指定](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery) | <a id="item-piano-scheme"></a>[Piano Scheme](#item-detail-item-piano-scheme) | 戰利品/獎勵 | 在英國以 50 000 gp 的價格出售商店購買的 NPC；未提供名稱和座標。 ([取得地點與任務NPC](ZH-TW-Age-of-Power-Quests)) | 未在條目中列出 | [木工工具（標準工具；配方行未指定變體）](ZH-TW-Age-of-Power-Crafting-Tinkering); [對於工具，請開啟修補部分](ZH-TW-Age-of-Power-Crafting-Tinkering) |
 
 ## 詳細卡片
@@ -324,7 +324,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 31%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -334,7 +334,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 27%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -344,7 +344,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 17%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -354,7 +354,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 24%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -364,7 +364,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 27%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -374,7 +374,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 43%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -384,7 +384,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 40%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -394,7 +394,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 48%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -404,7 +404,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 47%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -414,7 +414,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 48%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -424,7 +424,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 43%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -434,7 +434,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 46%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -444,7 +444,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [25鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 49%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -454,7 +454,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 40%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -464,7 +464,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 43%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -474,7 +474,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 48%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -484,7 +484,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 48%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -494,7 +494,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 48%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -504,7 +504,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 19%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -514,7 +514,7 @@
 - **獲得：**工藝品
 - **食譜/來源：** [2 / 3 / 4 切碎皮革](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 56 / 60 / 58%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -524,7 +524,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6 / 10 / 12](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 61 / 63 / 65%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -534,7 +534,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [8 / 6 / 10](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 70 / 68 / 71%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -544,7 +544,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12 / 14](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 73 / 75%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -554,7 +554,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6 / 6 / 7 / 8](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 62 / 64 / 62 / 65%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -564,7 +564,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [8 / 10](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 74 / 75%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -574,7 +574,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4 / 5 / 8 / 10](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 30 / 25 / 35 / 45%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -584,7 +584,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6 / 8 / 12](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 35 / 45 / 55%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -594,7 +594,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [1資源](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 40%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -604,7 +604,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4 / 4 / 6](ZH-TW-Age-of-Power-Resources); [製作](ZH-TW-Age-of-Power-Crafting-Armor)
 - **技能：** 25 / 25 / 36%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Armor-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Armor)
 
@@ -614,7 +614,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 11%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -624,7 +624,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 26%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -634,7 +634,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 22%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -644,7 +644,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 31%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -654,7 +654,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [8鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 43%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -664,7 +664,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 37%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -674,7 +674,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 22%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -684,7 +684,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 35%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -694,7 +694,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 43%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -704,7 +704,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 19%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -714,7 +714,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 34%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -724,7 +724,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 40%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -734,7 +734,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 16%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -744,7 +744,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 45%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -754,7 +754,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 42%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -764,7 +764,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 31%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -774,7 +774,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 24%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -784,7 +784,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 24%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -794,7 +794,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 30%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -804,7 +804,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 45%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -814,7 +814,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 35%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -824,7 +824,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 45%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -834,7 +834,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 45%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -844,7 +844,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 45%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -854,7 +854,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 38%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -864,7 +864,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 45%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -874,7 +874,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [20鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 39%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -884,7 +884,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 40%
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -894,7 +894,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](ZH-TW-Age-of-Power-Resources) + [200 old cupper](ZH-TW-Age-of-Power-Resources) + [20 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 96%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -904,7 +904,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 rusty](ZH-TW-Age-of-Power-Resources) + [200 old cupper](ZH-TW-Age-of-Power-Resources) + [20 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [20 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 black rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 96%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -914,7 +914,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [1 Sapphire Stone](ZH-TW-Age-of-Power-Resources#gemstones-and-alchemy-stones) + [8 iron](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [200 dull cupper](ZH-TW-Age-of-Power-Resources) + [200 shadow](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 silver](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [10 mythril ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 97%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -924,7 +924,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [8金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 89%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -934,7 +934,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 89%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -944,7 +944,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 89%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -954,7 +954,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 89%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -964,7 +964,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 92%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -974,7 +974,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [20金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 92%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -984,7 +984,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [40金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 93%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -994,7 +994,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [80金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：** 93%
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -1194,7 +1194,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2同款毀滅武器](ZH-TW-Age-of-Power-Resources) + [1防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -1204,7 +1204,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2同威武器](ZH-TW-Age-of-Power-Resources) + [2防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製程](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -1214,7 +1214,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2同種原力武器](ZH-TW-Age-of-Power-Resources) + [3防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製程](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -1224,7 +1224,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2同動力武器](ZH-TW-Age-of-Power-Resources) + [4防火精華](ZH-TW-Age-of-Power-Resources#unique-reagents); [製程](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -1234,7 +1234,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [克制武器](ZH-TW-Age-of-Power-Resources) + [double點擊顯示的資源；未指定確切的公開清單](ZH-TW-Age-of-Power-Resources); [製程](ZH-TW-Age-of-Power-Crafting-Weapons)
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -1314,7 +1314,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [50板](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [6剪布](ZH-TW-Age-of-Power-Resources#leather-cloth-and-remains); [製程](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：** 木工80%，裁縫60%
-- **工具：** [縫紉套件（標準裁縫工具）](#item-sewing-kit)
+- **工具：** [縫紉套件（標準裁縫工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Carpentry)
 
@@ -1444,7 +1444,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15響板](ZH-TW-Age-of-Power-Resources#wood-and-boards); [製作](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：** 木工88%，裁縫60%
-- **工具：** [縫紉套件（標準裁縫工具）](#item-sewing-kit)
+- **工具：** [縫紉套件（標準裁縫工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Carpentry)
 
@@ -1624,7 +1624,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：** 鐵匠10%、鎧甲2
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Carpentry)
 
@@ -1634,7 +1634,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：** 鐵匠32%、鎧甲7
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Carpentry)
 
@@ -1644,7 +1644,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [12鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：** 鐵匠47%、鎧甲5
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Carpentry)
 
@@ -1654,7 +1654,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [16鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：** 鐵匠35%、鎧甲10
-- **工具：** [鐵匠錘（標準鐵匠工具）](#item-smithy-hammer)
+- **工具：** [鐵匠錘（標準鐵匠工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Carpentry)
 
@@ -2004,7 +2004,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 1%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2014,7 +2014,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 15%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2024,7 +2024,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 20%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2034,7 +2034,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 50%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2044,7 +2044,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5石膏錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 55%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2054,7 +2054,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5穆斯瑞爾錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 65%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2064,7 +2064,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [10鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 35%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2074,7 +2074,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15青銅錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 45%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2084,7 +2084,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 60%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2094,7 +2094,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3聖](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15金錠；新手房子鑰匙](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 99%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2104,7 +2104,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 68%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2114,7 +2114,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 71%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2124,7 +2124,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 73%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2134,7 +2134,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 74%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2144,7 +2144,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 75%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2154,7 +2154,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2164,7 +2164,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2174,7 +2174,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2184,7 +2184,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6金錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2194,7 +2194,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 verite ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Volcanic Ash](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 99%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2204,7 +2204,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5 bracelets](ZH-TW-Age-of-Power-Resources) + [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [15 holy ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 99% / 99.8% - 兩個值都已給出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2214,7 +2214,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 valorite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Blackmoor](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2224,7 +2224,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose](ZH-TW-Age-of-Power-Resources) + [12 blood rock ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Dead Wood](ZH-TW-Age-of-Power-Resources#wood-and-boards); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2234,7 +2234,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [15 golden](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 verite](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [12 rose ingots](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [Fertile Dirt](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2304,7 +2304,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 10%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2314,7 +2314,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 15%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2324,7 +2324,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 17%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2334,7 +2334,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 20%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2344,7 +2344,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 25%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2354,7 +2354,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2金色](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 45%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2364,7 +2364,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 25%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2374,7 +2374,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 26%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2384,7 +2384,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 25%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2394,7 +2394,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 20%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2404,7 +2404,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 24%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2414,7 +2414,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 26%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2424,7 +2424,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 30%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2434,7 +2434,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 28%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2444,7 +2444,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 24%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2454,7 +2454,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [14鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 55%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2464,7 +2464,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 65%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2474,7 +2474,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [18鐵錠 - 與所述完全一致](ZH-TW-Age-of-Power-Resources#metals-and-ingots)； [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 75%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2484,7 +2484,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [4鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 55%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2494,7 +2494,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2默凱特](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [1銀錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [工藝](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 65%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2504,7 +2504,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 58%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2514,7 +2514,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 65%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2524,7 +2524,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 60%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2534,7 +2534,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [1銀](ZH-TW-Age-of-Power-Resources#metals-and-ingots) + [2暗影錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製程](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 65%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2544,7 +2544,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 60%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2554,7 +2554,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 10%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2564,7 +2564,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [3鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 10%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2574,7 +2574,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 65%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2584,7 +2584,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 15%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2594,7 +2594,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [7鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 17%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2604,7 +2604,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 15%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2614,7 +2614,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 15%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2624,7 +2624,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 10%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2634,7 +2634,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 15%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2644,7 +2644,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 10%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2654,7 +2654,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [5鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 25%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2664,7 +2664,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [9鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 40%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2674,7 +2674,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [6鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 25%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2684,7 +2684,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [100鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 85%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2694,7 +2694,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [120鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 90%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2704,7 +2704,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [150鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 60%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2714,7 +2714,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 70%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2724,7 +2724,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [250鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2734,7 +2734,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：**未在條目中列出
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2744,7 +2744,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [200鐵錠](ZH-TW-Age-of-Power-Resources#metals-and-ingots); [製作](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **技能：** 80%
-- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](#item-tinker-tools)
+- **工具：** [Tinker Tools (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-tinker-tools)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Tinkering-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Tinkering)
 
@@ -2824,7 +2824,7 @@
 - **獲得：**工藝品
 - **配方/來源：** [2綠帶](ZH-TW-Age-of-Power-Resources#unique-reagents) + [50血苔](ZH-TW-Age-of-Power-Resources) ​​+ [50曼德拉草](ZH-TW-Age-of-Power-Resources#ordinary-alchemical-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Consumables)
 - **技能：** Tailoring 99%, Magery 99%, Archery 99%
-- **工具：** [縫紉套件（標準裁縫工具）](#item-sewing-kit)
+- **工具：** [縫紉套件（標準裁縫工具）](ZH-TW-Age-of-Power-Crafting-Tinkering#item-sewing-kit)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Consumables-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Consumables)
 
@@ -3154,7 +3154,7 @@
 - **收據：** 戰利品/獎勵
 - **配方/來源：** 掉落物列在非工藝獨特物品部分；未指定確切的NPC/任務。 ([在哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3164,7 +3164,7 @@
 - **收據：** 戰利品/獎勵
 - **配方/來源：** 掉落物列在非工藝獨特物品部分；未指定確切的NPC/任務。 ([在哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3174,7 +3174,7 @@
 - **收據：** 戰利品/獎勵
 - **配方/來源：** 掉落物列在非工藝獨特物品部分；未指定確切的NPC/任務。 ([在哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3184,7 +3184,7 @@
 - **收據：** 戰利品/獎勵
 - **配方/來源：** 掉落物列在非工藝獨特物品部分；未指定確切的NPC/任務。 ([在哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3194,7 +3194,7 @@
 - **收據：** 戰利品/獎勵
 - **食譜/來源：** 需要說明捲軸；沒有給出捲軸的完整配方和來源。 ([在哪裡取得和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3204,7 +3204,7 @@
 - **收據：** 戰利品/獎勵
 - **食譜/來源：** 需要說明捲軸；沒有給出捲軸的完整配方和來源。 ([在哪裡取得和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3214,7 +3214,7 @@
 - **收據：** 戰利品/獎勵
 - **配方/來源：** Vesper中莫特拉姆任務的獎勵； NPC座標：2857，808。 ([在哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 
@@ -3224,7 +3224,7 @@
 - **收據：** 戰利品/獎勵
 - **配方/來源：** 由 Vesper 的 Van 出售； NPC坐標：2857，808。 ([在哪裡獲取和任務NPC](ZH-TW-Age-of-Power-Quests))
 - **技能：**未在條目中列出
-- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](#item-smithy-hammer)
+- **工具：** [Smithy Hammer (standard tool; recipe row does not specify a variant)](ZH-TW-Age-of-Power-Crafting-Tinkering#item-smithy-hammer)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Weapons-Gallery)
 - **職業食譜：** [職業食譜](ZH-TW-Age-of-Power-Crafting-Weapons)
 

@@ -7,161 +7,161 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](EN-API-UO-AddUserStatic)
+### [UO.AddUserStatic](EN-UO-Topic-world-geometry#uo-adduserstatic)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](EN-API-UO-ClearUserStatics)
+### [UO.ClearUserStatics](EN-UO-Topic-world-geometry#uo-clearuserstatics)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](EN-API-UO-GetLandscapeTile)
+### [UO.GetLandscapeTile](EN-UO-Topic-world-geometry#uo-getlandscapetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](EN-API-UO-GetLandTileAt)
+### [UO.GetLandTileAt](EN-UO-Topic-world-geometry#uo-getlandtileat)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](EN-API-UO-GetLandTileData)
+### [UO.GetLandTileData](EN-UO-Topic-world-geometry#uo-getlandtiledata)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](EN-API-UO-GetStaticArt)
+### [UO.GetStaticArt](EN-UO-Topic-world-geometry#uo-getstaticart)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Loads the requested static art from the active ClassicUO asset loaders (MUL/UOP), applies hue/partial-hue rules and encodes a complete 24-bit BMP byte array.
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](EN-API-UO-GetStaticTileAt)
+### [UO.GetStaticTileAt](EN-UO-Topic-world-geometry#uo-getstatictileat)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](EN-API-UO-GetStaticTileData)
+### [UO.GetStaticTileData](EN-UO-Topic-world-geometry#uo-getstatictiledata)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](EN-API-UO-GetStaticTiles)
+### [UO.GetStaticTiles](EN-UO-Topic-world-geometry#uo-getstatictiles)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](EN-API-UO-GetTileFlags)
+### [UO.GetTileFlags](EN-UO-Topic-world-geometry#uo-gettileflags)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](EN-API-UO-GetTileHeight)
+### [UO.GetTileHeight](EN-UO-Topic-world-geometry#uo-gettileheight)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](EN-API-UO-GetTileName)
+### [UO.GetTileName](EN-UO-Topic-world-geometry#uo-gettilename)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](EN-API-UO-GetTileXYM)
+### [UO.GetTileXYM](EN-UO-Topic-world-geometry#uo-gettilexym)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](EN-API-UO-GetUserStatic)
+### [UO.GetUserStatic](EN-UO-Topic-world-geometry#uo-getuserstatic)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](EN-API-UO-GetUserStatics)
+### [UO.GetUserStatics](EN-UO-Topic-world-geometry#uo-getuserstatics)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](EN-API-UO-InfoTile)
+### [UO.InfoTile](EN-UO-Topic-diagnostics-introspection#uo-infotile)
 
 [Diagnostics & Introspection](EN-UO-Topic-diagnostics-introspection)
 
 Without arguments, enables the selection of a land or static tile and reveals information about the selected tile. An item or character is not considered such a tile. The form with coordinates displays information about the cell of the current map in the log; without interactive selection, the character's coordinates are used.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](EN-API-UO-IsMineTile)
+### [UO.IsMineTile](EN-UO-Topic-world-geometry#uo-isminetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](EN-API-UO-IsTreeTile)
+### [UO.IsTreeTile](EN-UO-Topic-world-geometry#uo-istreetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](EN-API-UO-IsWaterTile)
+### [UO.IsWaterTile](EN-UO-Topic-world-geometry#uo-iswatertile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](EN-API-UO-LastTile)
+### [UO.LastTile](EN-UO-Topic-targeting#uo-lasttile)
 
 [Targeting](EN-UO-Topic-targeting)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](EN-API-UO-PrivateGetTile)
+### [UO.PrivateGetTile](EN-UO-Topic-world-geometry#uo-privategettile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](EN-API-UO-ReadStaticsXY)
+### [UO.ReadStaticsXY](EN-UO-Topic-world-geometry#uo-readstaticsxy)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](EN-API-UO-UserStaticExists)
+### [UO.UserStaticExists](EN-UO-Topic-world-geometry#uo-userstaticexists)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

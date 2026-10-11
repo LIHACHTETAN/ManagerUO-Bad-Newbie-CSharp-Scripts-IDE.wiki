@@ -10,22 +10,22 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| InParty | [UO.InParty](KO-API-UO-InParty) |
-| Invite | [UO.InviteToParty](KO-API-UO-InviteToParty) |
-| Accept | [UO.PartyAcceptInvite](KO-API-UO-PartyAcceptInvite) |
-| Decline | [UO.PartyDeclineInvite](KO-API-UO-PartyDeclineInvite) |
-| Leave | [UO.PartyLeave](KO-API-UO-PartyLeave) |
-| Remove Member | [UO.RemoveFromParty](KO-API-UO-RemoveFromParty) |
-| Members List | [UO.PartyMembersList](KO-API-UO-PartyMembersList) |
-| PartySay | [UO.PartySay](KO-API-UO-PartySay) |
-| 비공개 파티 메시지 | [UO.PartyPrivateMessageTo](KO-API-UO-PartyPrivateMessageTo) |
+| InParty | [UO.InParty](KO-UO-Topic-party#uo-inparty) |
+| Invite | [UO.InviteToParty](KO-UO-Topic-party#uo-invitetoparty) |
+| Accept | [UO.PartyAcceptInvite](KO-UO-Topic-party#uo-partyacceptinvite) |
+| Decline | [UO.PartyDeclineInvite](KO-UO-Topic-party#uo-partydeclineinvite) |
+| Leave | [UO.PartyLeave](KO-UO-Topic-party#uo-partyleave) |
+| Remove Member | [UO.RemoveFromParty](KO-UO-Topic-party#uo-removefromparty) |
+| Members List | [UO.PartyMembersList](KO-UO-Topic-party#uo-partymemberslist) |
+| PartySay | [UO.PartySay](KO-UO-Topic-party#uo-partysay) |
+| 비공개 파티 메시지 | [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uo-partyprivatemessageto) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 파티
 
-[UO.InParty](KO-API-UO-InParty) · [UO.InviteToParty](KO-API-UO-InviteToParty) · [UO.PartyAcceptInvite](KO-API-UO-PartyAcceptInvite) · [UO.PartyDeclineInvite](KO-API-UO-PartyDeclineInvite) · [UO.PartyLeave](KO-API-UO-PartyLeave) · [UO.RemoveFromParty](KO-API-UO-RemoveFromParty) · [UO.PartyMembersList](KO-API-UO-PartyMembersList) · [UO.PartyCanLootMe](KO-API-UO-PartyCanLootMe) · [UO.PartySay](KO-API-UO-PartySay) · [UO.PartyPrivateMessageTo](KO-API-UO-PartyPrivateMessageTo)
+[UO.InParty](KO-UO-Topic-party#uo-inparty) · [UO.InviteToParty](KO-UO-Topic-party#uo-invitetoparty) · [UO.PartyAcceptInvite](KO-UO-Topic-party#uo-partyacceptinvite) · [UO.PartyDeclineInvite](KO-UO-Topic-party#uo-partydeclineinvite) · [UO.PartyLeave](KO-UO-Topic-party#uo-partyleave) · [UO.RemoveFromParty](KO-UO-Topic-party#uo-removefromparty) · [UO.PartyMembersList](KO-UO-Topic-party#uo-partymemberslist) · [UO.PartyCanLootMe](KO-UO-Topic-party#uo-partycanlootme) · [UO.PartySay](KO-UO-Topic-party#uo-partysay) · [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uo-partyprivatemessageto)
 
 ## 주제에 대한 예
 
@@ -33,7 +33,7 @@
 
 ### UO.PartyMembersList
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-PartyMembersList)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-party#uo-partymemberslist)
 
 ```csharp
 var members = UO.PartyMembersList();
@@ -42,8 +42,1133 @@ UO.Print(UO.GetArrayLength(members));
 
 ### UO.PartySay
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-PartySay)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-party#uo-partysay)
 
 ```csharp
 UO.PartySay("Ready");
+```
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-inparty"></a>
+## UO.InParty
+
+[Українська](UO-Topic-party#uo-inparty) · [Русский](RU-UO-Topic-party#uo-inparty) · [English](EN-UO-Topic-party#uo-inparty) · [Deutsch](DE-UO-Topic-party#uo-inparty) · [Français](FR-UO-Topic-party#uo-inparty) · [Italiano](IT-UO-Topic-party#uo-inparty) · [Español](ES-UO-Topic-party#uo-inparty) · [繁體中文](ZH-TW-UO-Topic-party#uo-inparty) · [日本語](JA-UO-Topic-party#uo-inparty) · [한국어](KO-UO-Topic-party#uo-inparty)
+
+<a name="uo-inparty-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.InParty();
+```
+
+클라이언트의 파티 상태를 기준으로 현재 그룹의 존재 여부를 확인합니다.
+
+<a name="uo-inparty-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-inparty-반환값"></a>
+### 반환값
+
+int 1 — 0이 아닌 serial 리더가 파티에 알려져 있습니다. int 0 - 리더가 없습니다. 이는 참가자 수나 목록에 있는 자신의 캐릭터 지수가 아닙니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-inparty-동작"></a>
+### 동작
+
+- 로컬 클라이언트 모델을 읽습니다. 서버에 대한 요청도 없고 기다리거나 이동할 필요도 없습니다.
+- 결과는 읽는 순간을 가리킨다. UO.Wait 또는 다른 작업 후에 개체와 해당 플래그가 변경될 수 있습니다.
+- 이 클라이언트는 비어 있지 않은 목록 줄의 수뿐만 아니라 Party.Leader를 확인합니다. 초대가 수락되면 서버 업데이트 이후 상태가 변경됩니다.
+
+<a name="uo-inparty-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-inparty-1-그룹-존재에-따른-포크-스크립트---직접-스크립트"></a>
+#### 1. 그룹 존재에 따른 포크 스크립트 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 논쟁이 없습니다. 현재 캐릭터의 그룹을 확인합니다.
+- 팀이 그룹을 생성하지 않으며 초대를 수락하지 않습니다.
+
+```csharp
+if (Truth(UO.InParty()))
+{
+    UO.Print("Party is active");
+}
+else
+{
+    UO.Print("No active party");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-inparty-2-상태를-한-번-저장---스크립트-기능"></a>
+#### 2. 상태를 한 번 저장 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- inParty는 참가자 수가 아닌 숫자 bool입니다.
+- 변수를 재사용해도 변경된 그룹을 다시 읽지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var inParty = UO.InParty();
+    UO.Print("Party 1/0: " + Convert.ToString(inParty));
+    return null;
+}
+```
+
+<a name="uo-inparty-3-몇-번의-확인만으로-업데이트를-기다립니다---스크립트-클래스"></a>
+#### 3. 몇 번의 확인만으로 업데이트를 기다립니다 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 200ms 동안 10 이상 일시 중지되지 않습니다. 주기는 약 2초 + 명령 실행으로 제한됩니다.
+- 기다리는 것은 초대장을 보내거나 그룹 멤버십을 보장하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var attempts = 0;
+        while (Truth(UO.InParty() == 0) && Truth(attempts < 10))
+        {
+            await Delay(200);
+            attempts = attempts + 1;
+        }
+
+        if (Truth(UO.InParty()))
+        {
+            UO.Print("Party state received");
+        }
+        else
+        {
+            UO.Print("Party still absent");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-invitetoparty"></a>
+## UO.InviteToParty
+
+[Українська](UO-Topic-party#uo-invitetoparty) · [Русский](RU-UO-Topic-party#uo-invitetoparty) · [English](EN-UO-Topic-party#uo-invitetoparty) · [Deutsch](DE-UO-Topic-party#uo-invitetoparty) · [Français](FR-UO-Topic-party#uo-invitetoparty) · [Italiano](IT-UO-Topic-party#uo-invitetoparty) · [Español](ES-UO-Topic-party#uo-invitetoparty) · [繁體中文](ZH-TW-UO-Topic-party#uo-invitetoparty) · [日本語](JA-UO-Topic-party#uo-invitetoparty) · [한국어](KO-UO-Topic-party#uo-invitetoparty)
+
+<a name="uo-invitetoparty-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.InviteToParty(object? arg0);
+```
+
+그룹에 가입할 캐릭터의 초대를 요청합니다.
+
+<a name="uo-invitetoparty-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-invitetoparty-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-invitetoparty-동작"></a>
+### 동작
+
+- PartyInvite는 serial를 _manager.QueueTarget에 넣은 다음 RequestPartyInviteByTarget를 호출합니다. 먼저 대상의 대기열이 준비된 다음 초대 요청이 전송됩니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-invitetoparty-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-invitetoparty-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 그룹에 가입할 캐릭터의 초대를 요청합니다.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.InviteToParty(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-invitetoparty-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyInvite는 serial를 _manager.QueueTarget에 넣은 다음 RequestPartyInviteByTarget를 호출합니다. 먼저 대상의 대기열이 준비된 다음 초대 요청이 전송됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.InviteToParty(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-invitetoparty-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.InviteToParty(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-partyacceptinvite"></a>
+## UO.PartyAcceptInvite
+
+[Українська](UO-Topic-party#uo-partyacceptinvite) · [Русский](RU-UO-Topic-party#uo-partyacceptinvite) · [English](EN-UO-Topic-party#uo-partyacceptinvite) · [Deutsch](DE-UO-Topic-party#uo-partyacceptinvite) · [Français](FR-UO-Topic-party#uo-partyacceptinvite) · [Italiano](IT-UO-Topic-party#uo-partyacceptinvite) · [Español](ES-UO-Topic-party#uo-partyacceptinvite) · [繁體中文](ZH-TW-UO-Topic-party#uo-partyacceptinvite) · [日本語](JA-UO-Topic-party#uo-partyacceptinvite) · [한국어](KO-UO-Topic-party#uo-partyacceptinvite)
+
+<a name="uo-partyacceptinvite-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.PartyAcceptInvite();
+```
+
+저장된 그룹 초대를 수락합니다.
+
+<a name="uo-partyacceptinvite-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-partyacceptinvite-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-partyacceptinvite-동작"></a>
+### 동작
+
+- PartyAcceptInvite Party.Inviter가 0이 아닌 경우 RequestPartyAccept를 보내고 로컬에서 Leader=Inviter를 할당하고 Inviter를 지웁니다. 초대가 없으면 아무 조치도 없습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+<a name="uo-partyacceptinvite-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partyacceptinvite-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 저장된 그룹 초대를 수락합니다.
+
+```csharp
+UO.PartyAcceptInvite();
+```
+
+<a name="uo-partyacceptinvite-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyAcceptInvite Party.Inviter가 0이 아닌 경우 RequestPartyAccept를 보내고 로컬에서 Leader=Inviter를 할당하고 Inviter를 지웁니다. 초대가 없으면 아무 조치도 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.PartyAcceptInvite();
+    UO.Print(UO.InParty());
+    return null;
+}
+```
+
+<a name="uo-partyacceptinvite-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.PartyAcceptInvite();
+        UO.Wait(500);
+        UO.Print(UO.GetArrayLength(UO.PartyMembersList()));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-partycanlootme"></a>
+## UO.PartyCanLootMe
+
+[Українська](UO-Topic-party#uo-partycanlootme) · [Русский](RU-UO-Topic-party#uo-partycanlootme) · [English](EN-UO-Topic-party#uo-partycanlootme) · [Deutsch](DE-UO-Topic-party#uo-partycanlootme) · [Français](FR-UO-Topic-party#uo-partycanlootme) · [Italiano](IT-UO-Topic-party#uo-partycanlootme) · [Español](ES-UO-Topic-party#uo-partycanlootme) · [繁體中文](ZH-TW-UO-Topic-party#uo-partycanlootme) · [日本語](JA-UO-Topic-party#uo-partycanlootme) · [한국어](KO-UO-Topic-party#uo-partycanlootme)
+
+<a name="uo-partycanlootme-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.PartyCanLootMe(object? arg0);
+```
+
+파티원이 시체에서 아이템을 제거할 수 있는지 여부를 변경합니다.
+
+<a name="uo-partycanlootme-매개변수"></a>
+### 매개변수
+
+- `Value` - 0가 꺼집니다. 0이 아닌 모든 정수가 포함됩니다.
+
+<a name="uo-partycanlootme-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-partycanlootme-동작"></a>
+### 동작
+
+- PartyCanLoot는 로컬에서 Party.CanLoot를 설정하고 RequestPartyLootState(활성화)를 호출합니다. 0이 아닌 값이 켜지고, 0가 꺼집니다. 서버는 여전히 규칙을 확인합니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-partycanlootme-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partycanlootme-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 파티원이 시체에서 아이템을 제거할 수 있는지 여부를 변경합니다.
+
+```csharp
+UO.PartyCanLootMe(1);
+```
+
+<a name="uo-partycanlootme-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyCanLoot는 로컬에서 Party.CanLoot를 설정하고 RequestPartyLootState(활성화)를 호출합니다. 0이 아닌 값이 켜지고, 0가 꺼집니다. 서버는 여전히 규칙을 확인합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.PartyCanLootMe(0);
+    return null;
+}
+```
+
+<a name="uo-partycanlootme-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyMode(1);
+        return null;
+    }
+
+    void ApplyMode(dynamic mode)
+    {
+        UO.PartyCanLootMe(mode);
+    }
+}
+```
+
+---
+
+<a name="uo-partydeclineinvite"></a>
+## UO.PartyDeclineInvite
+
+[Українська](UO-Topic-party#uo-partydeclineinvite) · [Русский](RU-UO-Topic-party#uo-partydeclineinvite) · [English](EN-UO-Topic-party#uo-partydeclineinvite) · [Deutsch](DE-UO-Topic-party#uo-partydeclineinvite) · [Français](FR-UO-Topic-party#uo-partydeclineinvite) · [Italiano](IT-UO-Topic-party#uo-partydeclineinvite) · [Español](ES-UO-Topic-party#uo-partydeclineinvite) · [繁體中文](ZH-TW-UO-Topic-party#uo-partydeclineinvite) · [日本語](JA-UO-Topic-party#uo-partydeclineinvite) · [한국어](KO-UO-Topic-party#uo-partydeclineinvite)
+
+<a name="uo-partydeclineinvite-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.PartyDeclineInvite();
+```
+
+저장된 그룹 초대를 거절합니다.
+
+<a name="uo-partydeclineinvite-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-partydeclineinvite-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-partydeclineinvite-동작"></a>
+### 동작
+
+- PartyDeclineInvite Party.Inviter가 0이 아니면 Send_PartyDecline을 보내고 Inviter를 지웁니다. 초대가 없으면 아무 조치도 없습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+<a name="uo-partydeclineinvite-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partydeclineinvite-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 저장된 그룹 초대를 거절합니다.
+
+```csharp
+UO.PartyDeclineInvite();
+```
+
+<a name="uo-partydeclineinvite-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyDeclineInvite Party.Inviter가 0이 아니면 Send_PartyDecline을 보내고 Inviter를 지웁니다. 초대가 없으면 아무 조치도 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.PartyDeclineInvite();
+    UO.Print(UO.InParty());
+    return null;
+}
+```
+
+<a name="uo-partydeclineinvite-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.PartyDeclineInvite();
+        UO.Wait(500);
+        UO.Print(UO.GetArrayLength(UO.PartyMembersList()));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-partyleave"></a>
+## UO.PartyLeave
+
+[Українська](UO-Topic-party#uo-partyleave) · [Русский](RU-UO-Topic-party#uo-partyleave) · [English](EN-UO-Topic-party#uo-partyleave) · [Deutsch](DE-UO-Topic-party#uo-partyleave) · [Français](FR-UO-Topic-party#uo-partyleave) · [Italiano](IT-UO-Topic-party#uo-partyleave) · [Español](ES-UO-Topic-party#uo-partyleave) · [繁體中文](ZH-TW-UO-Topic-party#uo-partyleave) · [日本語](JA-UO-Topic-party#uo-partyleave) · [한국어](KO-UO-Topic-party#uo-partyleave)
+
+<a name="uo-partyleave-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.PartyLeave();
+```
+
+현재 캐릭터에게 그룹 탈퇴를 요청합니다.
+
+<a name="uo-partyleave-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-partyleave-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-partyleave-동작"></a>
+### 동작
+
+- PartyLeave 플레이어가 있으면 GameActions.RequestPartyQuit(_world.Player)를 호출합니다. 플레이어가 없으면 아무 것도 보내지 않습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+<a name="uo-partyleave-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partyleave-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 현재 캐릭터에게 그룹 탈퇴를 요청합니다.
+
+```csharp
+UO.PartyLeave();
+```
+
+<a name="uo-partyleave-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyLeave 플레이어가 있으면 GameActions.RequestPartyQuit(_world.Player)를 호출합니다. 플레이어가 없으면 아무 것도 보내지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.InParty()))
+    {
+        UO.PartyLeave();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-partyleave-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.PartyLeave();
+        UO.Wait(500);
+        UO.Print(UO.InParty());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-partymemberslist"></a>
+## UO.PartyMembersList
+
+[Українська](UO-Topic-party#uo-partymemberslist) · [Русский](RU-UO-Topic-party#uo-partymemberslist) · [English](EN-UO-Topic-party#uo-partymemberslist) · [Deutsch](DE-UO-Topic-party#uo-partymemberslist) · [Français](FR-UO-Topic-party#uo-partymemberslist) · [Italiano](IT-UO-Topic-party#uo-partymemberslist) · [Español](ES-UO-Topic-party#uo-partymemberslist) · [繁體中文](ZH-TW-UO-Topic-party#uo-partymemberslist) · [日本語](JA-UO-Topic-party#uo-partymemberslist) · [한국어](KO-UO-Topic-party#uo-partymemberslist)
+
+<a name="uo-partymemberslist-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.PartyMembersList();
+```
+
+Bridge는 비어 있지 않은 Party.Members 항목을 필터링하고 목록 순서대로 serial 저장합니다.
+
+<a name="uo-partymemberslist-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-partymemberslist-반환값"></a>
+### 반환값
+
+로컬 Party.Members의 int serial 멤버 배열. 빈 항목/일련번호=0는 제외됩니다. 배열이 비어 있을 수 있습니다.
+
+<a name="uo-partymemberslist-동작"></a>
+### 동작
+
+- Bridge는 비어 있지 않은 Party.Members 항목을 필터링하고 목록 순서대로 serial 저장합니다. 호출은 서버에서 그룹을 업데이트하지 않으며 구성원을 초대하지 않습니다.
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+<a name="uo-partymemberslist-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partymemberslist-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 비어 있지 않은 Party.Members 항목을 필터링하고 목록 순서대로 serial 저장합니다.
+
+```csharp
+var members = UO.PartyMembersList();
+UO.Print(UO.GetArrayLength(members));
+```
+
+<a name="uo-partymemberslist-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 비어 있지 않은 Party.Members 항목을 필터링하고 목록 순서대로 serial 저장합니다. 호출은 서버에서 그룹을 업데이트하지 않으며 구성원을 초대하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var members = UO.PartyMembersList();
+    if (Truth(UO.GetArrayLength(members) > 0))
+    {
+        UO.Print(Hex(members[0]));
+    }
+
+    return null;
+}
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-partymemberslist-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.PartyMembersList();
+        UO.Wait(500);
+        var after = UO.PartyMembersList();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-partyprivatemessageto"></a>
+## UO.PartyPrivateMessageTo
+
+[Українська](UO-Topic-party#uo-partyprivatemessageto) · [Русский](RU-UO-Topic-party#uo-partyprivatemessageto) · [English](EN-UO-Topic-party#uo-partyprivatemessageto) · [Deutsch](DE-UO-Topic-party#uo-partyprivatemessageto) · [Français](FR-UO-Topic-party#uo-partyprivatemessageto) · [Italiano](IT-UO-Topic-party#uo-partyprivatemessageto) · [Español](ES-UO-Topic-party#uo-partyprivatemessageto) · [繁體中文](ZH-TW-UO-Topic-party#uo-partyprivatemessageto) · [日本語](JA-UO-Topic-party#uo-partyprivatemessageto) · [한국어](KO-UO-Topic-party#uo-partyprivatemessageto)
+
+<a name="uo-partyprivatemessageto-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.PartyPrivateMessageTo(object? arg0, object? arg1);
+```
+
+그룹 구성원에게 비공개 메시지를 보냅니다.
+
+<a name="uo-partyprivatemessageto-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `Msg` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
+
+<a name="uo-partyprivatemessageto-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-partyprivatemessageto-동작"></a>
+### 동작
+
+- PartySay는 Text(1) 및 Arg(0)를 가져옵니다. GameActions.SayParty(text, serial)는 전송된 serial에 메시지 주소를 지정합니다. 순서는 먼저 ObjID이고 그 다음이 Msg입니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-partyprivatemessageto-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partyprivatemessageto-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 그룹 구성원에게 비공개 메시지를 보냅니다.
+
+```csharp
+UO.PartyPrivateMessageTo("lasttarget", "Ready");
+```
+
+<a name="uo-partyprivatemessageto-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartySay는 Text(1) 및 Arg(0)를 가져옵니다. GameActions.SayParty(text, serial)는 전송된 serial에 메시지 주소를 지정합니다. 순서는 먼저 ObjID이고 그 다음이 Msg입니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.PartyPrivateMessageTo(id, "Ready");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-partyprivatemessageto-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        SendPartyMessage(UO.GetSerial("lasttarget"), "Ready");
+        return null;
+    }
+
+    void SendPartyMessage(dynamic id, dynamic message)
+    {
+        if (Truth(id != "0x00000000") && Truth(Len(message) > 0))
+        {
+            UO.PartyPrivateMessageTo(id, message);
+        }
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-partysay"></a>
+## UO.PartySay
+
+[Українська](UO-Topic-party#uo-partysay) · [Русский](RU-UO-Topic-party#uo-partysay) · [English](EN-UO-Topic-party#uo-partysay) · [Deutsch](DE-UO-Topic-party#uo-partysay) · [Français](FR-UO-Topic-party#uo-partysay) · [Italiano](IT-UO-Topic-party#uo-partysay) · [Español](ES-UO-Topic-party#uo-partysay) · [繁體中文](ZH-TW-UO-Topic-party#uo-partysay) · [日本語](JA-UO-Topic-party#uo-partysay) · [한국어](KO-UO-Topic-party#uo-partysay)
+
+<a name="uo-partysay-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.PartySay(object? arg0);
+```
+
+전체 그룹에 메시지를 보냅니다.
+
+<a name="uo-partysay-매개변수"></a>
+### 매개변수
+
+- `Msg` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
+
+<a name="uo-partysay-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-partysay-동작"></a>
+### 동작
+
+- GameActions.SayParty(문자, 0)로 전화합니다. Null serial는 그룹 메시지를 의미합니다. 그룹 구성 및 전달은 서버에 의해 결정됩니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-partysay-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-partysay-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 전체 그룹에 메시지를 보냅니다.
+
+```csharp
+UO.PartySay("Ready");
+```
+
+<a name="uo-partysay-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- GameActions.SayParty(문자, 0)로 전화합니다. Null serial는 그룹 메시지를 의미합니다. 그룹 구성 및 전달은 서버에 의해 결정됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var message = "Ready";
+    if (Truth(UO.IsOnline()))
+    {
+        UO.PartySay(message);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-partysay-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        SendText("Ready");
+        return null;
+    }
+
+    void SendText(dynamic message)
+    {
+        if (Truth(Len(message) > 0))
+        {
+            UO.PartySay(message);
+        }
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-removefromparty"></a>
+## UO.RemoveFromParty
+
+[Українська](UO-Topic-party#uo-removefromparty) · [Русский](RU-UO-Topic-party#uo-removefromparty) · [English](EN-UO-Topic-party#uo-removefromparty) · [Deutsch](DE-UO-Topic-party#uo-removefromparty) · [Français](FR-UO-Topic-party#uo-removefromparty) · [Italiano](IT-UO-Topic-party#uo-removefromparty) · [Español](ES-UO-Topic-party#uo-removefromparty) · [繁體中文](ZH-TW-UO-Topic-party#uo-removefromparty) · [日本語](JA-UO-Topic-party#uo-removefromparty) · [한국어](KO-UO-Topic-party#uo-removefromparty)
+
+<a name="uo-removefromparty-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.RemoveFromParty(object? arg0);
+```
+
+serial까지 그룹 회원 삭제를 요청합니다.
+
+<a name="uo-removefromparty-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-removefromparty-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-removefromparty-동작"></a>
+### 동작
+
+- PartyRemove가 RequestPartyRemoveMember에게 전화를 겁니다. 해상도는 현재 캐릭터와 서버의 역할에 따라 다릅니다. 참가자 목록은 이 명령에 의해 동기적으로 변경되지 않습니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-removefromparty-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-removefromparty-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- serial까지 그룹 회원 삭제를 요청합니다.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.RemoveFromParty(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-removefromparty-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- PartyRemove가 RequestPartyRemoveMember에게 전화를 겁니다. 해상도는 현재 캐릭터와 서버의 역할에 따라 다릅니다. 참가자 목록은 이 명령에 의해 동기적으로 변경되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.RemoveFromParty(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-removefromparty-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.RemoveFromParty(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

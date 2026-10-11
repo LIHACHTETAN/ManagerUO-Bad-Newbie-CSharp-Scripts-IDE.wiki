@@ -7,21 +7,21 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](ZH-TW-API-UO-UseItemOnMobile)
+### [UO.UseItemOnMobile](ZH-TW-UO-Topic-items#uo-useitemonmobile)
 
 [物品](ZH-TW-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](ZH-TW-API-UO-UseObject)
+### [UO.UseObject](ZH-TW-UO-Topic-items#uo-useobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](ZH-TW-API-UO-UseType)
+### [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype)
 
 [物品](ZH-TW-UO-Topic-items)
 

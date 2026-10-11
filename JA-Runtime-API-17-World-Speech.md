@@ -7,21 +7,21 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](JA-API-UO-PartySay)
+### [UO.PartySay](JA-UO-Topic-party#uo-partysay)
 
 [パーティー](JA-UO-Topic-party)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-say"></a>
-### [UO.Say](JA-API-UO-Say)
+### [UO.Say](JA-UO-Topic-speech-chat#uo-say)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](JA-API-UO-UOSay)
+### [UO.UOSay](JA-UO-Topic-speech-chat#uo-uosay)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 

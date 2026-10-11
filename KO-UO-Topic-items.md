@@ -10,41 +10,41 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Item Properties | [UO.GetSerial](KO-API-UO-GetSerial) · [UO.GetType](KO-API-UO-GetType) · [UO.GetGraphic](KO-API-UO-GetGraphic) · [UO.GetColor](KO-API-UO-GetColor) · [UO.GetQuantity](KO-API-UO-GetQuantity) · [UO.GetName](KO-API-UO-GetName) · [UO.GetTooltip](KO-API-UO-GetTooltip) · [UO.ContainerOf](KO-API-UO-ContainerOf) · [UO.GetParent](KO-API-UO-GetParent) · [UO.GetLayer](KO-API-UO-GetLayer) · [UO.IsMovable](KO-API-UO-IsMovable) · [UO.GetX](KO-API-UO-GetX) · [UO.GetY](KO-API-UO-GetY) · [UO.GetZ](KO-API-UO-GetZ) |
-| 아이템 찾기 | [UO.FindType](KO-API-UO-FindType) · [UO.FindTypeEx](KO-API-UO-FindTypeEx) · [UO.FindTypesArrayEx](KO-API-UO-FindTypesArrayEx) · [UO.FindItem](KO-API-UO-FindItem) · [UO.FindAnyType](KO-API-UO-FindAnyType) · [UO.FindAtCoord](KO-API-UO-FindAtCoord) · [UO.FindList](KO-API-UO-FindList) · [UO.FindDistance](KO-API-UO-FindDistance) · [UO.FindVertical](KO-API-UO-FindVertical) |
-| 아이템 사용 | [UO.UseObject](KO-API-UO-UseObject) · [UO.UseType](KO-API-UO-UseType) · [UO.UseFromGround](KO-API-UO-UseFromGround) · [UO.UseWorldObject](KO-API-UO-UseWorldObject) · [UO.UseItemOnMobile](KO-API-UO-UseItemOnMobile) |
-| Moving 아이템 | [UO.Grab](KO-API-UO-Grab) · [UO.Drag](KO-API-UO-Drag) · [UO.Drop](KO-API-UO-Drop) · [UO.MoveItem](KO-API-UO-MoveItem) · [UO.MoveItems](KO-API-UO-MoveItems) · [UO.MassMove](KO-API-UO-MassMove) · [UO.EmptyContainer](KO-API-UO-EmptyContainer) |
-| Ground 아이템 | [UO.GetWorldItems](KO-API-UO-GetWorldItems) · [UO.FindType](KO-API-UO-FindType) · [UO.CountGround](KO-API-UO-CountGround) · [UO.MoveItem](KO-API-UO-MoveItem) |
-| 컨테이너 품목 | [UO.GetContent](KO-API-UO-GetContent) · [UO.FindTypeEx](KO-API-UO-FindTypeEx) · [UO.OpenContainer](KO-API-UO-OpenContainer) |
-| 가짜/클라이언트 품목 | [UO.MakeFakeItem](KO-API-UO-MakeFakeItem) · [UO.DeleteObject](KO-API-UO-DeleteObject) |
-| Dye | [UO.Dye](KO-API-UO-Dye) |
+| Item Properties | [UO.GetSerial](KO-UO-Topic-items#uo-getserial) · [UO.GetType](KO-UO-Topic-items#uo-gettype) · [UO.GetGraphic](KO-UO-Topic-items#uo-getgraphic) · [UO.GetColor](KO-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](KO-UO-Topic-items#uo-getquantity) · [UO.GetName](KO-UO-Topic-items#uo-getname) · [UO.GetTooltip](KO-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](KO-UO-Topic-containers#uo-containerof) · [UO.GetParent](KO-UO-Topic-containers#uo-getparent) · [UO.GetLayer](KO-UO-Topic-items#uo-getlayer) · [UO.IsMovable](KO-UO-Topic-items#uo-ismovable) · [UO.GetX](KO-UO-Topic-world-geometry#uo-getx) · [UO.GetY](KO-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](KO-UO-Topic-world-geometry#uo-getz) |
+| 아이템 찾기 | [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](KO-UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](KO-UO-Topic-search#uo-finditem) · [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](KO-UO-Topic-search#uo-findatcoord) · [UO.FindList](KO-UO-Topic-search#uo-findlist) · [UO.FindDistance](KO-UO-Topic-search#uo-finddistance) · [UO.FindVertical](KO-UO-Topic-search#uo-findvertical) |
+| 아이템 사용 | [UO.UseObject](KO-UO-Topic-items#uo-useobject) · [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](KO-UO-Topic-items#uo-useitemonmobile) |
+| Moving 아이템 | [UO.Grab](KO-UO-Topic-items#uo-grab) · [UO.Drag](KO-UO-Topic-items#uo-drag) · [UO.Drop](KO-UO-Topic-items#uo-drop) · [UO.MoveItem](KO-UO-Topic-items#uo-moveitem) · [UO.MoveItems](KO-UO-Topic-items#uo-moveitems) · [UO.MassMove](KO-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](KO-UO-Topic-items#uo-emptycontainer) |
+| Ground 아이템 | [UO.GetWorldItems](KO-UO-Topic-search#uo-getworlditems) · [UO.FindType](KO-UO-Topic-search#uo-findtype) · [UO.CountGround](KO-UO-Topic-search#uo-countground) · [UO.MoveItem](KO-UO-Topic-items#uo-moveitem) |
+| 컨테이너 품목 | [UO.GetContent](KO-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](KO-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](KO-UO-Topic-containers#uo-opencontainer) |
+| 가짜/클라이언트 품목 | [UO.MakeFakeItem](KO-UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](KO-UO-Topic-items#uo-deleteobject) |
+| Dye | [UO.Dye](KO-UO-Topic-items#uo-dye) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 아이템 속성
 
-[UO.Exists](KO-API-UO-Exists) · [UO.IsObjectExists](KO-API-UO-IsObjectExists) · [UO.GetSerial](KO-API-UO-GetSerial) · [UO.GetType](KO-API-UO-GetType) · [UO.GetGraphic](KO-API-UO-GetGraphic) · [UO.GetColor](KO-API-UO-GetColor) · [UO.GetQuantity](KO-API-UO-GetQuantity) · [UO.Name](KO-API-UO-Name) · [UO.GetName](KO-API-UO-GetName) · [UO.GetAltName](KO-API-UO-GetAltName) · [UO.GetTooltip](KO-API-UO-GetTooltip) · [UO.GetTooltipRec](KO-API-UO-GetTooltipRec) · [UO.GetLayer](KO-API-UO-GetLayer) · [UO.GetLocked](KO-API-UO-GetLocked) · [UO.IsMovable](KO-API-UO-IsMovable) · [UO.GetFlags](KO-API-UO-GetFlags) · [UO.ReceiveObjectName](KO-API-UO-ReceiveObjectName) · [UO.UpdateObject](KO-API-UO-UpdateObject)
+[UO.Exists](KO-UO-Topic-items#uo-exists) · [UO.IsObjectExists](KO-UO-Topic-items#uo-isobjectexists) · [UO.GetSerial](KO-UO-Topic-items#uo-getserial) · [UO.GetType](KO-UO-Topic-items#uo-gettype) · [UO.GetGraphic](KO-UO-Topic-items#uo-getgraphic) · [UO.GetColor](KO-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](KO-UO-Topic-items#uo-getquantity) · [UO.Name](KO-UO-Topic-items#uo-name) · [UO.GetName](KO-UO-Topic-items#uo-getname) · [UO.GetAltName](KO-UO-Topic-items#uo-getaltname) · [UO.GetTooltip](KO-UO-Topic-items#uo-gettooltip) · [UO.GetTooltipRec](KO-UO-Topic-items#uo-gettooltiprec) · [UO.GetLayer](KO-UO-Topic-items#uo-getlayer) · [UO.GetLocked](KO-UO-Topic-items#uo-getlocked) · [UO.IsMovable](KO-UO-Topic-items#uo-ismovable) · [UO.GetFlags](KO-UO-Topic-items#uo-getflags) · [UO.ReceiveObjectName](KO-UO-Topic-items#uo-receiveobjectname) · [UO.UpdateObject](KO-UO-Topic-items#uo-updateobject)
 
 ### 아이템 사용
 
-[UO.UseObject](KO-API-UO-UseObject) · [UO.UseType](KO-API-UO-UseType) · [UO.UseFromGround](KO-API-UO-UseFromGround) · [UO.UseWorldObject](KO-API-UO-UseWorldObject) · [UO.UseItemOnMobile](KO-API-UO-UseItemOnMobile) · [UO.ClickOnObject](KO-API-UO-ClickOnObject) · [UO.TicksUse](KO-API-UO-TicksUse)
+[UO.UseObject](KO-UO-Topic-items#uo-useobject) · [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](KO-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](KO-UO-Topic-items#uo-useitemonmobile) · [UO.ClickOnObject](KO-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](KO-UO-Topic-items#uo-ticksuse)
 
 ### Moving 아이템
 
-[UO.Grab](KO-API-UO-Grab) · [UO.Drag](KO-API-UO-Drag) · [UO.DragItem](KO-API-UO-DragItem) · [UO.Drop](KO-API-UO-Drop) · [UO.DropHere](KO-API-UO-DropHere) · [UO.DropItem](KO-API-UO-DropItem) · [UO.MoveItem](KO-API-UO-MoveItem) · [UO.MoveItems](KO-API-UO-MoveItems) · [UO.MassMove](KO-API-UO-MassMove) · [UO.EmptyContainer](KO-API-UO-EmptyContainer) · [UO.DropDelay](KO-API-UO-DropDelay) · [UO.DropCheckCoord](KO-API-UO-DropCheckCoord) · [UO.Picking](KO-API-UO-Picking)
+[UO.Grab](KO-UO-Topic-items#uo-grab) · [UO.Drag](KO-UO-Topic-items#uo-drag) · [UO.DragItem](KO-UO-Topic-items#uo-dragitem) · [UO.Drop](KO-UO-Topic-items#uo-drop) · [UO.DropHere](KO-UO-Topic-items#uo-drophere) · [UO.DropItem](KO-UO-Topic-items#uo-dropitem) · [UO.MoveItem](KO-UO-Topic-items#uo-moveitem) · [UO.MoveItems](KO-UO-Topic-items#uo-moveitems) · [UO.MassMove](KO-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](KO-UO-Topic-items#uo-emptycontainer) · [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay) · [UO.DropCheckCoord](KO-UO-Topic-items#uo-dropcheckcoord) · [UO.Picking](KO-UO-Topic-items#uo-picking)
 
 ### 가짜 / 고객 품목
 
-[UO.MakeFakeItem](KO-API-UO-MakeFakeItem) · [UO.DeleteObject](KO-API-UO-DeleteObject)
+[UO.MakeFakeItem](KO-UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](KO-UO-Topic-items#uo-deleteobject)
 
 ### Dye
 
-[UO.Dye](KO-API-UO-Dye)
+[UO.Dye](KO-UO-Topic-items#uo-dye)
 
 ### 저장된 객체
 
-[UO.AddObject](KO-API-UO-AddObject) · [UO.AddType](KO-API-UO-AddType) · [UO.EasyObject](KO-API-UO-EasyObject) · [UO.UserObject](KO-API-UO-UserObject) · [UO.LastObject](KO-API-UO-LastObject) · [UO.Forget](KO-API-UO-Forget)
+[UO.AddObject](KO-UO-Topic-items#uo-addobject) · [UO.AddType](KO-UO-Topic-items#uo-addtype) · [UO.EasyObject](KO-UO-Topic-items#uo-easyobject) · [UO.UserObject](KO-UO-Topic-items-Part-2#uo-userobject) · [UO.LastObject](KO-UO-Topic-items#uo-lastobject) · [UO.Forget](KO-UO-Topic-items#uo-forget)
 
 ## 주제에 대한 예
 
@@ -52,7 +52,7 @@
 
 ### UO.MoveItem
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-MoveItem)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-items#uo-moveitem)
 
 ```csharp
 var ok = UO.MoveItem("loot");
@@ -61,9 +61,5496 @@ UO.Print("Move request: " + Convert.ToString(ok));
 
 ### UO.MassMove
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-MassMove)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-items#uo-massmove)
 
 ```csharp
 UO.MassMove(350, 0);
 UO.Print("Drag one sample item to the destination container");
+```
+
+## 참조 구성
+
+[1](KO-UO-Topic-items) · [2](KO-UO-Topic-items-Part-2)
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-addobject"></a>
+## UO.AddObject
+
+[Українська](UO-Topic-items#uo-addobject) · [Русский](RU-UO-Topic-items#uo-addobject) · [English](EN-UO-Topic-items#uo-addobject) · [Deutsch](DE-UO-Topic-items#uo-addobject) · [Français](FR-UO-Topic-items#uo-addobject) · [Italiano](IT-UO-Topic-items#uo-addobject) · [Español](ES-UO-Topic-items#uo-addobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-addobject) · [日本語](JA-UO-Topic-items#uo-addobject) · [한국어](KO-UO-Topic-items#uo-addobject)
+
+<a name="uo-addobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.AddObject(object? arg0);
+void UO.AddObject(object? arg0, object? arg1);
+```
+
+나중에 스크립트에서 사용할 수 있도록 명명된 serial 개체를 저장합니다. 두 개의 인수 형식은 개체를 즉시 지정합니다. 단일 인수는 커서로 개체를 선택하도록 트리거합니다.
+
+<a name="uo-addobject-매개변수"></a>
+### 매개변수
+
+- `name`는 런타임에 객체를 사용할 수 있는 비어 있지 않은 이름입니다.
+- `objectRawId` - serial 또는 이미 저장된 개체 이름입니다. 단일 인수 오버로드는 이 매개 변수를 허용하지 않지만 대신 개체 선택을 요청합니다.
+
+<a name="uo-addobject-반환값"></a>
+### 반환값
+
+`void`. 이름별로 개체를 읽어서 저장된 바인딩을 확인하세요. 호출이 serial로 반환되지 않습니다.
+
+<a name="uo-addobject-동작"></a>
+### 동작
+
+- 두 개의 인수가 주어지면 런타임은 `objectRawId`를 확인하고 serial를 `name` 아래에 저장합니다. 하나의 인수를 사용하여 클라이언트는 개체 선택을 요청합니다. 즉, 항목 또는 mobile이 선택되지만 카드 셀은 선택되지 않습니다. 선택하기 전에 동일한 이름의 이전 바인딩이 삭제됩니다. 커서를 취소하거나 잃어도 커서가 복원되지 않습니다.
+
+<a name="uo-addobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-addobject-1-알려진-항목의-serial를-편리한-이름으로-저장하세요---직접-스크립트"></a>
+#### 1. 알려진 항목의 serial를 편리한 이름으로 저장하세요. - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 알려진 항목의 serial를 편리한 이름으로 저장하세요.
+
+```csharp
+UO.AddObject("supplyBox", "0x40012345");
+```
+
+<a name="uo-addobject-2-항목-선택을-요청하거나-커서로-mobile를-누르고-대상-이름을-지정합니다---스크립트-기능"></a>
+#### 2. 항목 선택을 요청하거나 커서로 mobile를 누르고 대상 이름을 지정합니다. - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 항목 선택을 요청하거나 커서로 mobile를 누르고 대상 이름을 지정합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddObject("target");
+    return null;
+}
+```
+
+<a name="uo-addobject-3-이름을-다시-저장하면-바인딩이-새-serial로-대체됩니다---스크립트-클래스"></a>
+#### 3. 이름을 다시 저장하면 바인딩이 새 serial로 대체됩니다. - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 이름을 다시 저장하면 바인딩이 새 serial로 대체됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var selectedSerial = "0x40012345";
+        UO.AddObject("supplyBox", selectedSerial);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-addtype"></a>
+## UO.AddType
+
+[Українська](UO-Topic-items#uo-addtype) · [Русский](RU-UO-Topic-items#uo-addtype) · [English](EN-UO-Topic-items#uo-addtype) · [Deutsch](DE-UO-Topic-items#uo-addtype) · [Français](FR-UO-Topic-items#uo-addtype) · [Italiano](IT-UO-Topic-items#uo-addtype) · [Español](ES-UO-Topic-items#uo-addtype) · [繁體中文](ZH-TW-UO-Topic-items#uo-addtype) · [日本語](JA-UO-Topic-items#uo-addtype) · [한국어](KO-UO-Topic-items#uo-addtype)
+
+<a name="uo-addtype-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.AddType(object? arg0);
+void UO.AddType(object? arg0, object? arg1);
+```
+
+항목 또는 본문 그래픽 유형 mobile에 대한 친숙한 이름을 저장합니다. 예를 들어, UO.AddType("bandage", 0x0E21) 뒤에는 각 줄에 숫자 type를 반복하지 않고도 "bandage"라는 이름을 통해 bandages를 검색하거나 사용할 수 있습니다. 이는 이름 설정 → 그래픽 매핑이며, 항목을 생성하거나 특정 항목을 기억하는 것이 아닙니다(ID).
+
+<a name="uo-addtype-매개변수"></a>
+### 매개변수
+
+- `name` - 따옴표로 묶인 필수 문자열 - 유형 이름. 가장자리 공간은 제거되며 대소문자는 중요하지 않습니다. "Bandage"와 "bandage"는 하나의 항목입니다. 빈 문자열, 숫자 이름, 임의의 단어, 문자 | 및 제어 문자는 금지됩니다. 이는 새 변수나 UO 명령이 아닌 매개변수 값입니다. 후속 호출에도 따옴표가 필요합니다.
+- `type` - 선택 사항 int 0..65535: 그래픽/type(예: 0x0E21 또는 3617). 10진수/16진수 숫자 또는 이미 저장된 유형의 이름이 포함된 문자열이 허용됩니다. 후자는 현재 번호를 복사하고 이름 간의 연결을 생성하지 않습니다. 0x40001001 형식의 ID, 음수, 분수 및 알 수 없는 이름은 허용되지 않습니다. 인수가 없으면 선택 커서가 나타납니다. 컨테이너 내부를 포함하여 로드된 항목을 클릭하거나 mobile를 클릭합니다. 선택한 개체의 그래픽이 저장됩니다. 지표면과 정적 타일은 적합하지 않습니다.
+
+<a name="uo-addtype-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다. var 결과 = 및 true/1와의 비교 없이 별도의 줄에 작성합니다. 이 명령은 선택한 type, serial 또는 성공 플래그를 반환하지 않습니다. 마우스로 취소하면 이전 항목이 유지됩니다. 이전에 이름이 없으면 정의되지 않은 상태로 유지됩니다. 일반적인 취소 후에 스크립트의 다음 줄이 실행되므로 사용자가 확실히 새 항목을 선택했다고 가정하고 작업을 자동으로 트리거하지 마세요.
+
+<a name="uo-addtype-동작"></a>
+### 동작
+
+- AddType(name, type) 형식은 커서나 네트워크 작업 없이 즉시 번호를 저장합니다. 동일한 이름의 반복이 해당 유형을 대체합니다. 잘못된 값은 이전 항목을 파괴하지 않습니다. AddType(이름) 양식이 선택을 기다리고 있습니다. Esc, 커서를 다른 작업으로 바꾸거나 부적절한 대상으로 인해 항목이 변경되지 않고 그대로 유지됩니다. 스크립트를 강제로 중지하면 대기가 중단되고 해당 대기에 속한 커서만 해제됩니다.
+- 유형 이름은 AddObject와 별도로 유지됩니다. 동일한 단어가 FindType에서는 type을, UseObject에서는 serial를 나타낼 수 있습니다. AddType("공급", 0x0E21) 자체만으로는 UseObject("공급")이 유효하지 않습니다. 특정 항목의 경우 AddObject/GetSerial를 사용하세요. 항목군 - AddType 및 매개변수 type.
+- 이름은 매개변수 type FindType(모든 형식), FindTypeEx, FindTypesArrayEx, FindList, FindNotoriety, GetWorldItems, UseType, UseFromGround, Count, CountGround, CountEx, EquipT, WaitTargetType, WaitTargetGround 및 WaitTargetObjectType. GetMobiles/FindAnyType/WaitTarget 유형의 마스크에서는 |를 통해 이름을 결합할 수 있습니다. 또는 배열; 악명에 대한 규칙은 별도로 유지됩니다. 인간/가까운 단어 및 기타 FindMobile 필터는 재정의되지 않습니다.
+- 그래픽만 저장되며 색상, 수량, 컨테이너, 항목 이름, 레이어 또는 속성은 저장되지 않습니다. 색상이 다른 동일한 유형의 두 항목은 검색 시 별도의 색상이 필요합니다. 항목은 항목이 현재 존재하는지, 사용 가능한지 또는 서버가 해당 작업을 허용하는지 확인하지 않습니다.
+
+<a name="uo-addtype-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-addtype-1-발견된-금-더미-하나-올리기---직접-스크립트"></a>
+#### 1. 발견된 금 더미 하나 올리기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- gold_stack - 이름; 0x0EED – 그래픽 골드. FindType: -1 - 모든 색상, ground - 지구, 2 - 검색 반경. 문자열 serial 또는 빈 문자열이 반환됩니다.
+- MoveItem는 발견된 serial, 전체 스택에 대한 0, 그리고 대상으로 backpack를 받습니다. 이것은 반경 내 모든 스택이 아닌 하나의 스택입니다. 전송 가능 여부와 실제 결과는 서버에 따라 다릅니다. 유형 정의 자체에는 아무것도 포함되지 않습니다.
+
+```csharp
+UO.AddType("gold_stack", 0x0EED);
+var item = UO.FindType("gold_stack", -1, "ground", 2);
+if (Truth(item == ""))
+{
+    UO.Print("No loaded gold stack within 2 tiles");
+    return null;
+}
+var moved = UO.MoveItem(item, 0, "backpack");
+if (Truth(moved == 0))
+{
+    UO.Print("Move request failed");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-addtype-2-체력이-낮을-때만-붕대를-사용하세요---스크립트-기능"></a>
+#### 2. 체력이 낮을 때만 붕대를 사용하세요 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 문자열 번호 0x0E21는 int Graphic로 저장됩니다. Life/MaxHP HP 문자를 비교합니다. FindType 배낭에서 반복적으로 색상을 검색합니다. -1 거리에서는 표준 검색 동작을 사용합니다.
+- self은 적용 목적이고, FindType 이후의 붕대는 serial로 변수입니다. 아이템을 사용하기 전에 대상의 대기열이 준비됩니다. 스크립트는 사용법을 보내고 처리가 이미 완료되었다고 주장하지 않습니다. 타이머/처리 규칙은 서버에 따라 다릅니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddType("bandage", "0x0E21");
+    if (Truth(UO.Life() >= UO.MaxHP()))
+    {
+        return null;
+    }
+
+    var bandage = UO.FindType("bandage", -1, "backpack", -1, true);
+    if (Truth(bandage == ""))
+    {
+        UO.Print("No loaded bandages in backpack");
+        return null;
+    }
+
+    UO.WaitTargetObject("self");
+    UO.UseObject(bandage);
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-addtype-3-도구를-마우스에-할당하고-별도의-절차로-적용---스크립트-클래스"></a>
+#### 3. 도구를 마우스에 할당하고 별도의 절차로 적용 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Main에는 이름만 포함되어 있으므로 커서가 열립니다. 도구 유형은 ID 및 색상이 아닌 저장됩니다. UseSavedTool은 기본 제공 명령이 아닌 일반적인 독립 실행형 절차 C#입니다.
+- UseType 배낭에 저장된 모든 색상의 인스턴스를 검색하여 사용합니다. 누락된 경우 int serial 또는 0를 반환합니다. 이름이 정의되지 않은 경우 0의 결과가 아닌 인수 오류입니다. 할당 해제 후 Main은 UseSavedTool를 호출하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AddType("my_tool");
+        return null;
+    }
+
+    void UseSavedTool()
+    {
+        var used = UO.UseType("my_tool", -1, "backpack");
+        if (Truth(used == 0))
+        {
+            UO.Print("No matching loaded tool in backpack");
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-clickonobject"></a>
+## UO.ClickOnObject
+
+[Українська](UO-Topic-items#uo-clickonobject) · [Русский](RU-UO-Topic-items#uo-clickonobject) · [English](EN-UO-Topic-items#uo-clickonobject) · [Deutsch](DE-UO-Topic-items#uo-clickonobject) · [Français](FR-UO-Topic-items#uo-clickonobject) · [Italiano](IT-UO-Topic-items#uo-clickonobject) · [Español](ES-UO-Topic-items#uo-clickonobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-clickonobject) · [日本語](JA-UO-Topic-items#uo-clickonobject) · [한국어](KO-UO-Topic-items#uo-clickonobject)
+
+<a name="uo-clickonobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.ClickOnObject(object? arg0);
+```
+
+GameActions.SingleClick를 통해 개체에 대한 단일 클릭을 보냅니다.
+
+<a name="uo-clickonobject-매개변수"></a>
+### 매개변수
+
+- `ObjID` — self/backpack/lasttarget/저장된 객체의 객체 일련번호 또는 지원되는 이름입니다. 숫자 문자열과 0x 문자열은 런타임에 의해 해결됩니다.
+
+<a name="uo-clickonobject-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-clickonobject-동작"></a>
+### 동작
+
+- Click는 ObjectChecked를 통해 링크를 해결합니다. ClickOnObject는 먼저 serial에 Arg를 사용하고 Click(int)를 호출합니다. 이는 DoubleClick 또는 아이템 사용이 아닌 아이템의 서명/정보에 대한 요청입니다. 서버 응답은 비동기적으로 제공됩니다.
+
+<a name="uo-clickonobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-clickonobject-1-캐릭터-클릭---직접-스크립트"></a>
+#### 1. 캐릭터 클릭 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 한 번의 클릭은 self로 전송됩니다.
+
+```csharp
+UO.ClickOnObject("self");
+```
+
+<a name="uo-clickonobject-2-마지막-대상-클릭---스크립트-기능"></a>
+#### 2. 마지막 대상 클릭 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 전송하기 전에 대상의 로컬 존재 여부를 확인합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.LastTarget();
+    if (Truth(UO.Exists(target)))
+    {
+        UO.ClickOnObject(target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clickonobject-3-그들은-배낭을-클릭할-것입니다---스크립트-클래스"></a>
+#### 3. 그들은 배낭을 클릭할 것입니다 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 배낭을 한 번 클릭하면 두 번 클릭하는 것처럼 열리지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = UO.Backpack();
+        if (Truth(bag != 0))
+        {
+            UO.ClickOnObject(bag);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-deleteobject"></a>
+## UO.DeleteObject
+
+[Українська](UO-Topic-items#uo-deleteobject) · [Русский](RU-UO-Topic-items#uo-deleteobject) · [English](EN-UO-Topic-items#uo-deleteobject) · [Deutsch](DE-UO-Topic-items#uo-deleteobject) · [Français](FR-UO-Topic-items#uo-deleteobject) · [Italiano](IT-UO-Topic-items#uo-deleteobject) · [Español](ES-UO-Topic-items#uo-deleteobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-deleteobject) · [日本語](JA-UO-Topic-items#uo-deleteobject) · [한국어](KO-UO-Topic-items#uo-deleteobject)
+
+<a name="uo-deleteobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.DeleteObject(object? arg0);
+```
+
+런타임 테이블에서 저장된 개체 이름을 제거합니다.
+
+<a name="uo-deleteobject-매개변수"></a>
+### 매개변수
+
+- `name` - string 개체 테이블의 이름입니다. 이 항목만 삭제됩니다.
+
+<a name="uo-deleteobject-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-deleteobject-동작"></a>
+### 동작
+
+- 이름이 발견되면 항목을 삭제하고 확인 메시지를 인쇄합니다. 이름이 없으면 찾을 수 없다는 메시지를 인쇄합니다. 서버 개체와 해당 내용은 삭제되지 않습니다.
+
+<a name="uo-deleteobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-deleteobject-1-생성된-이름-삭제---직접-스크립트"></a>
+#### 1. 생성된 이름 삭제 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 해당 캐릭터의 serial와의 임시 연결만 해제됩니다.
+
+```csharp
+UO.AddObject("temporary",UO.Self());
+UO.DeleteObject("temporary");
+```
+
+<a name="uo-deleteobject-2-이름-누락---스크립트-기능"></a>
+#### 2. 이름 누락 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 이름이 누락되면 진단 메시지가 나타납니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.DeleteObject("missing-example-name");
+    return null;
+}
+```
+
+<a name="uo-deleteobject-3-변수에-이름-저장---스크립트-클래스"></a>
+#### 3. 변수에 이름 저장 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- string 변수는 삭제할 정확한 항목을 지정합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = "temporary";
+        UO.AddObject(name, UO.Self());
+        UO.DeleteObject(name);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-drag"></a>
+## UO.Drag
+
+[Українська](UO-Topic-items#uo-drag) · [Русский](RU-UO-Topic-items#uo-drag) · [English](EN-UO-Topic-items#uo-drag) · [Deutsch](DE-UO-Topic-items#uo-drag) · [Français](FR-UO-Topic-items#uo-drag) · [Italiano](IT-UO-Topic-items#uo-drag) · [Español](ES-UO-Topic-items#uo-drag) · [繁體中文](ZH-TW-UO-Topic-items#uo-drag) · [日本語](JA-UO-Topic-items#uo-drag) · [한국어](KO-UO-Topic-items#uo-drag)
+
+<a name="uo-drag-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.Drag(object? arg0);
+int UO.Drag(object? arg0, object? arg1);
+int UO.Drag(object? arg0, object? arg1, object? arg2);
+void UO.Drag(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+특정 항목을 커서로 올립니다. 별도의 4개 인수 형식은 Windows 창에서 마우스를 드래그합니다.
+
+<a name="uo-drag-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+- `amount` — 한 스택 안에 있는 단위 수입니다. 0 또는 음수 값은 전체 스택을 의미합니다. 긍정적인 것은 사용 가능한 수량에 의해 제한됩니다. MassMove를 제한하는 것은 스택 수가 아닙니다. 없으면 0와 같습니다.
+- `timeout` - 선택적인 세 번째 인수: 지정된 밀리초 수까지 관찰 가능 Picking을 기다립니다. 기본값은 0입니다. 음수 값은 0와 같습니다.
+- `fromX` - 4개의 int 형식만 해당: 클라이언트 창 픽셀에서 마우스의 초기 X.
+- `fromY` — 클라이언트 창 픽셀에 있는 마우스의 초기 Y입니다.
+- `toX` — 마우스의 끝 X(픽셀 단위)입니다.
+- `toY` — 마우스의 끝 Y(픽셀 단위)입니다.
+
+<a name="uo-drag-반환값"></a>
+### 반환값
+
+1..3 인수 int: 1 — 클라이언트가 리프트 요청을 수락했습니다(시간 초과>0 사용 중인 커서도 관찰됨). 0 - 리프트가 거부되었거나 시간 초과가 만료되었습니다. 4개의 인수 사용 null: 반환 값이 없습니다. ID 아이템이 아닙니다.
+
+<a name="uo-drag-동작"></a>
+### 동작
+
+- 게임 전송의 경우 선호되는 형식은 id[,amount[,timeout]] 뒤에 DropItem 또는 단일 MoveItem이 오는 형식입니다.
+- fromX/fromY/toX/toY 형식은 Windows 마우스 이벤트(이동, 누르기, 이동, 놓기)를 사용합니다. 서버 확인이 없으며 창의 실제 내용/초점에 따라 달라집니다.
+- 사용 중인 커서는 대상으로의 성공적인 전송과 같지 않습니다. 캡처와 릴리스는 별도의 작업입니다.
+
+<a name="uo-drag-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-drag-1-전체-스택을-집어-배낭에-넣습니다---직접-스크립트"></a>
+#### 1. 전체 스택을 집어 배낭에 넣습니다 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 전리품 - serial부터 AddObject까지. amount=0는 전체 스택을 의미합니다. -1/-1 검프의 자동 위치를 설정합니다.
+- DropItem는 동일한 런타임 캡처를 완료합니다. 하나는 서버의 확인이 아니라 요청이 전송되었음을 의미합니다.
+
+```csharp
+if (Truth(UO.Drag("loot", 0)))
+{
+    var dropped = UO.DropItem("backpack", -1, -1, 0);
+    UO.Print("Drop request: " + Convert.ToString(dropped));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-drag-2-제한된-대기로-스택에-참여---스크립트-기능"></a>
+#### 2. 제한된 대기로 스택에 참여 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- amount=10 — 한 스택의 최대 10개 단위; 시간 초과=500ms.
+- 44/55 - 지도가 아닌 배낭 내부의 좌표입니다. 항목을 가져올 수 없으면 DropItem가 호출되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Drag("loot", 10, 500)))
+    {
+        var dropped = UO.DropItem("backpack", 44, 55, 0);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-drag-3-그립-전-바쁜-손-확인---스크립트-수업"></a>
+#### 3. 그립 전 바쁜 손 확인 - 스크립트 수업
+
+**매개변수와 실행 흐름:**
+
+- 하나의 인수 Drag는 전체 스택을 의미하며 시간 초과=0입니다.
+- Picking 클라이언트의 공유 커서를 확인합니다. 동시에 두 개의 독립적인 마이그레이션을 실행하지 마십시오.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Picking() == 0))
+        {
+            if (Truth(UO.Drag("loot")))
+            {
+                var dropped = UO.DropItem("backpack", -1, -1, 0);
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-drag-4-4개의-마우스-좌표---직접-스크립트"></a>
+#### 4. 4개의 마우스 좌표 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 창 픽셀은 시작(100,120), 끝(260,180)입니다. serial, 금액 또는 시간 초과가 없습니다.
+- 원하는 요소가 이 위치에 있을 때만 사용하십시오. 객체의 경우 serial로 주소를 지정하는 것이 더 안정적입니다.
+
+```csharp
+UO.Drag(100, 120, 260, 180);
+```
+
+---
+
+<a name="uo-dragitem"></a>
+## UO.DragItem
+
+[Українська](UO-Topic-items#uo-dragitem) · [Русский](RU-UO-Topic-items#uo-dragitem) · [English](EN-UO-Topic-items#uo-dragitem) · [Deutsch](DE-UO-Topic-items#uo-dragitem) · [Français](FR-UO-Topic-items#uo-dragitem) · [Italiano](IT-UO-Topic-items#uo-dragitem) · [Español](ES-UO-Topic-items#uo-dragitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-dragitem) · [日本語](JA-UO-Topic-items#uo-dragitem) · [한국어](KO-UO-Topic-items#uo-dragitem)
+
+<a name="uo-dragitem-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.DragItem(object? arg0, object? arg1);
+```
+
+특정 항목을 선택하고 이번 런타임 동안 DropItem 동안 기억합니다.
+
+<a name="uo-dragitem-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+- `Count` — 한 스택 안에 있는 단위 수입니다. 0 또는 음수 값은 전체 스택을 의미합니다. 긍정적인 것은 사용 가능한 수량에 의해 제한됩니다. MassMove를 제한하는 것은 스택 수가 아닙니다.
+
+<a name="uo-dragitem-반환값"></a>
+### 반환값
+
+int 1 — 클라이언트가 상승을 수락했습니다. 0 - 항목을 찾을 수 없거나 PickUp 거부되었습니다. 호환성 메타데이터 object? 임의의 결과 유형을 의미하지는 않습니다. 이것은 serial가 아닙니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-dragitem-동작"></a>
+### 동작
+
+- 두 인수가 모두 필요합니다. 확인을 기다리는 내장 기능은 없습니다. Drag(id,amount,timeout) 형식은 로컬 Picking에 대한 대기 시간을 추가합니다.
+- 성공적인 캡처 후 작업 DropItem을 완료하세요. 마우스로 수동으로 선택한 항목은 이 런타임의 DragItem 메모리를 설정하지 않습니다.
+
+<a name="uo-dragitem-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dragitem-1-전체-스택-올리기---직접-스크립트"></a>
+#### 1. 전체 스택 올리기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- ObjID=loot via AddObject, Count=0는 전체 스택입니다.
+- 두 번째 팀은 동일한 주운 아이템을 떨어뜨립니다.
+
+```csharp
+if (Truth(UO.DragItem("loot", 0)))
+{
+    var ok = UO.DropItem("backpack", -1, -1, 0);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dragitem-2-다섯-유닛-키우기---스크립트-기능"></a>
+#### 2. 다섯 유닛 키우기 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ObjID를 serial로 바꾸세요. Count=5는 동일한 스택의 단위를 나타냅니다.
+- 위치 44/55는 백팩 검프 내부입니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.DragItem(0x40001234, 5)))
+    {
+        var ok = UO.DropItem("backpack", 44, 55, 0);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dragitem-3-실패한-캡처-표시---스크립트-클래스"></a>
+#### 3. 실패한 캡처 표시 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- picked — int 1/0.
+- 캡처가 실패한 후에는 DropItem를 호출하지 마세요. 커서가 다른 활동에 속할 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var picked = UO.DragItem("loot", 0);
+        if (Truth(picked == 0))
+        {
+            UO.Print("Item was not picked up");
+        }
+        else
+        {
+            var ok = UO.DropItem("backpack", -1, -1, 0);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-drop"></a>
+## UO.Drop
+
+[Українська](UO-Topic-items#uo-drop) · [Русский](RU-UO-Topic-items#uo-drop) · [English](EN-UO-Topic-items#uo-drop) · [Deutsch](DE-UO-Topic-items#uo-drop) · [Français](FR-UO-Topic-items#uo-drop) · [Italiano](IT-UO-Topic-items#uo-drop) · [Español](ES-UO-Topic-items#uo-drop) · [繁體中文](ZH-TW-UO-Topic-items#uo-drop) · [日本語](JA-UO-Topic-items#uo-drop) · [한국어](KO-UO-Topic-items#uo-drop)
+
+<a name="uo-drop-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.Drop(object? arg0);
+int UO.Drop(object? arg0, object? arg1);
+int UO.Drop(object? arg0, object? arg1, object? arg2);
+dynamic UO.Drop(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
+
+기본적으로 지정된 아이템을 캐릭터 아래의 지면으로 완전히 전송합니다.
+
+<a name="uo-drop-매개변수"></a>
+### 매개변수
+
+- `object` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+- `ObjID` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+- `count` — 한 스택 안에 있는 단위 수입니다. 0 또는 음수 값은 전체 스택을 의미합니다. 긍정적인 것은 사용 가능한 수량에 의해 제한됩니다. MassMove를 제한하는 것은 스택 수가 아닙니다. 셀 수 없는 짧은 형식은 0입니다.
+- `Count` — 한 스택 안에 있는 단위 수입니다. 0 또는 음수 값은 전체 스택을 의미합니다. 긍정적인 것은 사용 가능한 수량에 의해 제한됩니다. MassMove를 제한하는 것은 스택 수가 아닙니다. 셀 수 없는 짧은 형식은 0입니다.
+- `destination` - 세 개의 인수가 있는 형식으로만 사용: 컨테이너의 일련번호 또는 세트 이름 AddObject; backpack/self/my 배낭을 선택하고, receiving/catchbag - SetCatchBag를 선택하고, 배낭이 없으면 배낭을 선택합니다. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus는 올바른 컨테이너로 확인되면 유효합니다. ground 또는 0는 토지를 명시적으로 선택합니다. -1—동일한 배낭 선택기. 알 수 없거나 지정되지 않은 이름으로 인해 항목이 캡처되기 전에 오류가 발생합니다. 목적지 인수가 없으면 배낭이 사용됩니다.
+- `X` - 5개의 인수 형식으로만 사용됩니다: 세계 X 지구상의 목적지.
+- `Y` — 5개 인수 형식의 경우 World Y입니다.
+- `Z` — 5개 인수 형식의 표준 높이입니다.
+
+<a name="uo-drop-반환값"></a>
+### 반환값
+
+int 1—클라이언트가 전체 전송 요청을 수락했습니다. 0 - 실패했습니다. 5개 인수 호환 형식에는 object?라는 메타데이터가 있지만 실제로는 int 1/0도 반환합니다. 이는 이전에 수행한 DragItem의 재설정이 아닙니다. DropItem를 사용하세요.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-drop-동작"></a>
+### 동작
+
+- 1, 2, 3 및 5 인수가 포함된 양식이 등록됩니다. 인수가 4개 있는 형식은 없습니다.
+- Drop(item)은 전체 스택을 그 아래의 땅으로 옮깁니다. Drop(item,count)는 단위를 지정합니다. Drop(item,count,destination) 은 컨테이너를 허용합니다.
+- Drop(item,count,X,Y,Z)는 항상 토지를 의미합니다. 검프 좌표가 있는 컨테이너의 경우 MoveItem를 사용하세요.
+- 리프팅, DropCheckCoord 및 서버 점검 제한이 적용됩니다. 팀에서는 별도의 배송 확인을 기다리지 않습니다.
+
+<a name="uo-drop-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-drop-1-전체-스택이-당신의-발-아래에-있습니다---직접-스크립트"></a>
+#### 1. 전체 스택이 당신의 발 아래에 있습니다 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- object=AddObject를 통한 전리품, 기본적으로 개수=0.
+- 목적지 - 캐릭터가 현재 지상에 있는 지점입니다.
+
+```csharp
+var ok = UO.Drop("loot");
+```
+
+<a name="uo-drop-2-배낭에-5개-유닛---스크립트-기능"></a>
+#### 2. 배낭에 5개 유닛 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- count=5 한 스택의 단위; 목적지=backpack.
+- 여기서 세 번째 인수는 X가 아닌 컨테이너입니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.Drop("loot", 5, "backpack");
+    return null;
+}
+```
+
+<a name="uo-drop-3-지상의-명시적-지점---시나리오-클래스"></a>
+#### 3. 지상의 명시적 지점 - 시나리오 클래스
+
+**매개변수와 실행 흐름:**
+
+- ObjID를 serial로 바꾸세요. Count=0 전체 스택; X/Y/Z=1445/1690/0.
+- 이 형식의 경우 세 번째 값은 X입니다. 예비 Drag는 필요하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ok = UO.Drop(0x40001234, 0, 1445, 1690, 0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-dropcheckcoord"></a>
+## UO.DropCheckCoord
+
+[Українська](UO-Topic-items#uo-dropcheckcoord) · [Русский](RU-UO-Topic-items#uo-dropcheckcoord) · [English](EN-UO-Topic-items#uo-dropcheckcoord) · [Deutsch](DE-UO-Topic-items#uo-dropcheckcoord) · [Français](FR-UO-Topic-items#uo-dropcheckcoord) · [Italiano](IT-UO-Topic-items#uo-dropcheckcoord) · [Español](ES-UO-Topic-items#uo-dropcheckcoord) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropcheckcoord) · [日本語](JA-UO-Topic-items#uo-dropcheckcoord) · [한국어](KO-UO-Topic-items#uo-dropcheckcoord)
+
+<a name="uo-dropcheckcoord-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.DropCheckCoord();
+dynamic UO.DropCheckCoord(object? arg0);
+```
+
+아이템을 땅에 떨어뜨릴 때 좌표 범위 확인을 읽거나 변경합니다.
+
+<a name="uo-dropcheckcoord-매개변수"></a>
+### 매개변수
+
+- `value` — 선택 값: 0 비활성화, 0이 아닌 int 활성화. 인수가 없으면 상태는 읽기만 됩니다.
+
+<a name="uo-dropcheckcoord-반환값"></a>
+### 반환값
+
+int 0/1 — 가능한 녹화 후 현재 상태; 두 형식 모두 숫자를 반환합니다.
+
+<a name="uo-dropcheckcoord-동작"></a>
+### 동작
+
+- MoveItemChecked 지면에 할당되고 플래그가 켜지면 캐릭터로부터 2 셀보다 큰 체비쇼프 X/Y 거리를 거부합니다. 확인은 좌표를 변경하지 않으며 서버 전송 권한을 확인하지 않습니다. 컨테이너 할당은 이 플래그로 제한되지 않습니다.
+
+<a name="uo-dropcheckcoord-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dropcheckcoord-1-플래그-읽기---직접-스크립트"></a>
+#### 1. 플래그 읽기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 읽기는 현재 표준화된 설정을 반환합니다.
+
+```csharp
+var enabled = UO.DropCheckCoord();
+UO.Print(Convert.ToString(enabled));
+```
+
+<a name="uo-dropcheckcoord-2-범위-보호-활성화---스크립트-기능"></a>
+#### 2. 범위 보호 활성화 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- MoveItemChecked를 통한 지상 이동은 이제 두 개의 사각형으로 제한됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var enabled = UO.DropCheckCoord(1);
+    UO.Print(Convert.ToString(enabled));
+    return null;
+}
+```
+
+<a name="uo-dropcheckcoord-3-복원-설정---스크립트-클래스"></a>
+#### 3. 복원 설정 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 원래 값은 명시적으로 저장되고 복원됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var old = UO.DropCheckCoord();
+        var temporary = UO.DropCheckCoord(0);
+        var restored = UO.DropCheckCoord(old);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-dropdelay"></a>
+## UO.DropDelay
+
+[Українська](UO-Topic-items#uo-dropdelay) · [Русский](RU-UO-Topic-items#uo-dropdelay) · [English](EN-UO-Topic-items#uo-dropdelay) · [Deutsch](DE-UO-Topic-items#uo-dropdelay) · [Français](FR-UO-Topic-items#uo-dropdelay) · [Italiano](IT-UO-Topic-items#uo-dropdelay) · [Español](ES-UO-Topic-items#uo-dropdelay) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropdelay) · [日本語](JA-UO-Topic-items#uo-dropdelay) · [한국어](KO-UO-Topic-items#uo-dropdelay)
+
+<a name="uo-dropdelay-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.DropDelay();
+dynamic UO.DropDelay(object? arg0);
+```
+
+아이템 전송에 사용되는 GrabDelay 런타임 지연을 읽거나 변경합니다.
+
+<a name="uo-dropdelay-매개변수"></a>
+### 매개변수
+
+- `value` — 밀리초 단위의 선택적 지연; 한계를 50..10000로 제한합니다.
+
+<a name="uo-dropdelay-반환값"></a>
+### 반환값
+
+인수 int가 없고 현재 GrabDelay가 있습니다. 두 양식 모두의 메타데이터에 object?가 포함되어 있지만 항목 양식은 null를 반환합니다.
+
+<a name="uo-dropdelay-동작"></a>
+### 동작
+
+- SetDropDelay 및 GetDropDelay는 상태를 사용합니다. GrabDelay. 이 설정은 서버에서 전송 완료를 확인하는 대신 클라이언트 전송 지연을 지정합니다.
+
+<a name="uo-dropdelay-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dropdelay-1-읽기-지연---직접-스크립트"></a>
+#### 1. 읽기 지연 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 읽기는 밀리초를 반환합니다.
+
+```csharp
+var ms = UO.DropDelay();
+UO.Print(Convert.ToString(ms));
+```
+
+<a name="uo-dropdelay-2-지연-설정---스크립트-기능"></a>
+#### 2. 지연 설정 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 항목은 250 ms를 설정합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.DropDelay(250);
+    return null;
+}
+```
+
+<a name="uo-dropdelay-3-테두리-하단---스크립트-클래스"></a>
+#### 3. 테두리 하단 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 0은 50 ms로 제한되며, 이후에는 이전 값으로 복원됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.DropDelay();
+        UO.DropDelay(0);
+        UO.Print(Convert.ToString(UO.DropDelay()));
+        UO.DropDelay(previous);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-drophere"></a>
+## UO.DropHere
+
+[Українська](UO-Topic-items#uo-drophere) · [Русский](RU-UO-Topic-items#uo-drophere) · [English](EN-UO-Topic-items#uo-drophere) · [Deutsch](DE-UO-Topic-items#uo-drophere) · [Français](FR-UO-Topic-items#uo-drophere) · [Italiano](IT-UO-Topic-items#uo-drophere) · [Español](ES-UO-Topic-items#uo-drophere) · [繁體中文](ZH-TW-UO-Topic-items#uo-drophere) · [日本語](JA-UO-Topic-items#uo-drophere) · [한국어](KO-UO-Topic-items#uo-drophere)
+
+<a name="uo-drophere-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.DropHere(object? arg0);
+```
+
+지정된 아이템/스택 전체를 캐릭터의 현재 지점에 있는 지면으로 옮깁니다.
+
+<a name="uo-drophere-매개변수"></a>
+### 매개변수
+
+- `object` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+
+<a name="uo-drophere-반환값"></a>
+### 반환값
+
+int 1 — 클라이언트가 전송 요청을 수락했습니다. 0 - 완료되지 않았습니다. 이는 serial이나 서버 확인이 아닙니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-drophere-동작"></a>
+### 동작
+
+- 정확히 하나의 인수로 양식이 등록되었습니다. 스택의 일부에는 Drop(item,count) 또는 MoveItem를 사용하세요.
+- X/Y/Z는 챌린지 중에 캐릭터에서 가져옵니다. 사전 DragItem가 필요하지 않습니다.
+
+<a name="uo-drophere-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-drophere-1-알려진-항목-던지기---직접-스크립트"></a>
+#### 1. 알려진 항목 던지기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- object - serial, 실제로 대체합니다.
+- 전체 스택이 캐릭터로 전송됩니다.
+
+```csharp
+var ok = UO.DropHere(0x40001234);
+```
+
+<a name="uo-drophere-2-저장된-이름-사용---스크립트-기능"></a>
+#### 2. 저장된 이름 사용 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 전리품은 AddObject를 통해 지정됩니다.
+- Exists는 서버 권한보다는 가용성을 확인하여 이전합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("loot")))
+    {
+        var ok = UO.DropHere("loot");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-drophere-3-클라이언트-오류-처리---스크립트-클래스"></a>
+#### 3. 클라이언트 오류 처리 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- ok — int 1/0.
+- 서버 결과를 확인하려면 아이템의 위치와 용기를 별도로 확인하세요.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ok = UO.DropHere("loot");
+        if (Truth(ok == 0))
+        {
+            UO.Print("Drop request was not accepted");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-dropitem"></a>
+## UO.DropItem
+
+[Українська](UO-Topic-items#uo-dropitem) · [Русский](RU-UO-Topic-items#uo-dropitem) · [English](EN-UO-Topic-items#uo-dropitem) · [Deutsch](DE-UO-Topic-items#uo-dropitem) · [Français](FR-UO-Topic-items#uo-dropitem) · [Italiano](IT-UO-Topic-items#uo-dropitem) · [Español](ES-UO-Topic-items#uo-dropitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropitem) · [日本語](JA-UO-Topic-items#uo-dropitem) · [한국어](KO-UO-Topic-items#uo-dropitem)
+
+<a name="uo-dropitem-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.DropItem(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+동일한 런타임에서 이전에 Drag/DragItem로 선택한 항목을 재설정합니다.
+
+<a name="uo-dropitem-매개변수"></a>
+### 매개변수
+
+- `MoveIntoID` — 직렬 대상, backpack 또는 세트 이름 AddObject. 숫자 0는 지구를 의미합니다. self 대신 backpack 사용: 이 하위 수준 인수는 self를 캐릭터의 serial로 해석합니다.
+- `X` — 용기의 경우 — 검프 안에 넣습니다(-1/65535 자동). 지구를 위해 - 세계 X.
+- `Y` — 용기의 경우 — 검프 안에 넣습니다(-1/65535 자동). 지구를 위해 - 세계 Y.
+- `Z` — 높이 재설정; 컨테이너에서는 일반적으로 0, 지상에서는 실제 Z 지점입니다.
+
+<a name="uo-dropitem-반환값"></a>
+### 반환값
+
+int 1 - 재설정이 전송되었으며 커서가 삭제됨으로 표시됩니다. 0 - 성공하지 못했습니다. DragItem, 커서가 변경되었거나 액세스할 수 없거나 할당이 유효하지 않습니다. 메타데이터 object? 호환성은 이 결과를 변경하지 않습니다. 수량도 아니고 serial도 아닙니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-dropitem-동작"></a>
+### 동작
+
+- 네 가지 인수가 모두 필요합니다. 이 옵션은 항목을 다시 가져오지 않습니다. Drop 및 MoveItem는 serial를 완전히 이월합니다.
+- 보유하고 있는 것이 이번 런타임에 기억된 항목인지 확인합니다. 다른 사람이 가져가거나 손으로 가져간 물건을 실수로 떨어뜨리면 안 됩니다.
+- 전송 후에는 캡처 메모리가 지워집니다. GrabDelay를 설정하면 스크립트 흐름에 일시 중지가 추가됩니다. 반납 후 서버 장애가 발생할 수 있습니다.
+
+<a name="uo-dropitem-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dropitem-1-자동-배낭-공간---직접-스크립트"></a>
+#### 1. 자동 배낭 공간 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- MoveIntoID=backpack, X/Y=-1, Z=0.
+- 성공적인 캡처는 릴리스 전에 확인됩니다.
+
+```csharp
+if (Truth(UO.DragItem("loot", 0)))
+{
+    var ok = UO.DropItem("backpack", -1, -1, 0);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dropitem-2-가슴-안쪽-공간---스크립트-기능"></a>
+#### 2. 가슴 안쪽 공간 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 가슴은 AddObject를 통해 지정됩니다. X=60/Y=70 — 검프의 좌표입니다.
+- amount=10는 Drag을 의미하며, DropItem는 자체 수량이 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Drag("loot", 10)))
+    {
+        var ok = UO.DropItem("chest", 60, 70, 0);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dropitem-3-캐릭터-아래-바닥에-놓기---시나리오-클래스"></a>
+#### 3. 캐릭터 아래 바닥에 놓기 - 시나리오 클래스
+
+**매개변수와 실행 흐름:**
+
+- MoveIntoID=0 토지를 명확하게 선택합니다.
+- X/Y/Z는 컨테이너의 좌표가 아닌 월드 포인트입니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var z = UO.GetZ();
+        if (Truth(UO.DragItem("loot", 0)))
+        {
+            var ok = UO.DropItem(0, x, y, z);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-dye"></a>
+## UO.Dye
+
+[Українська](UO-Topic-items#uo-dye) · [Русский](RU-UO-Topic-items#uo-dye) · [English](EN-UO-Topic-items#uo-dye) · [Deutsch](DE-UO-Topic-items#uo-dye) · [Français](FR-UO-Topic-items#uo-dye) · [Italiano](IT-UO-Topic-items#uo-dye) · [Español](ES-UO-Topic-items#uo-dye) · [繁體中文](ZH-TW-UO-Topic-items#uo-dye) · [日本語](JA-UO-Topic-items#uo-dye) · [한국어](KO-UO-Topic-items#uo-dye)
+
+<a name="uo-dye-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.Dye(object? arg0);
+void UO.Dye(object? arg0, object? arg1);
+```
+
+전송된 컬러링 아이템을 사용합니다. 두 번째 인수는 UO.Wait-target 객체를 미리 설정합니다.
+
+<a name="uo-dye-매개변수"></a>
+### 매개변수
+
+- `dyeObject` — self/backpack/lasttarget/저장된 객체의 객체 일련번호 또는 지원되는 이름입니다. 숫자 문자열과 0x 문자열은 런타임에 의해 해결됩니다.
+- `target` - 선택적 개체/serial 다음 대상. 두 번째 인수가 없으면 새 목표가 설정되지 않습니다.
+
+<a name="uo-dye-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-dye-동작"></a>
+### 동작
+
+- 두 개의 인수 형식은 먼저 WaitTargetObject(target)을 호출한 다음 UseObject(dyeObject)를 호출합니다. 단일 인수 형식은 주어만 사용합니다. 이는 조치를 보내는 것입니다. 색상, 색상권, 합계는 서버에 의해 결정됩니다.
+
+<a name="uo-dye-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-dye-1-염색-아이템-사용---다이렉트-스크립트"></a>
+#### 1. 염색 아이템 사용 - 다이렉트 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 단일 인수 호출은 대상을 지정하지 않습니다.
+
+```csharp
+var dye = UO.LastObject();
+if (Truth(UO.Exists(dye)))
+{
+    UO.Dye(dye);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dye-2-색상이-선택된-대상---스크립트-기능"></a>
+#### 2. 색상이 선택된 대상 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Target는 염료를 더블클릭하기 전에 배치됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var dye = UO.LastObject();
+    var target = UO.LastTarget();
+    if (Truth(UO.Exists(dye)) && Truth(UO.Exists(target)))
+    {
+        UO.Dye(dye, target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dye-3-저장된-이름---스크립트-클래스"></a>
+#### 3. 저장된 이름 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 이 예에서는 이전에 저장된 이름인 염료와 천을 사용합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Exists("dye")) && Truth(UO.Exists("cloth")))
+        {
+            UO.Dye("dye", "cloth");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-easyobject"></a>
+## UO.EasyObject
+
+[Українська](UO-Topic-items#uo-easyobject) · [Русский](RU-UO-Topic-items#uo-easyobject) · [English](EN-UO-Topic-items#uo-easyobject) · [Deutsch](DE-UO-Topic-items#uo-easyobject) · [Français](FR-UO-Topic-items#uo-easyobject) · [Italiano](IT-UO-Topic-items#uo-easyobject) · [Español](ES-UO-Topic-items#uo-easyobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-easyobject) · [日本語](JA-UO-Topic-items#uo-easyobject) · [한국어](KO-UO-Topic-items#uo-easyobject)
+
+<a name="uo-easyobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.EasyObject(object? arg0);
+void UO.EasyObject(object? arg0, object? arg1);
+```
+
+대화형 대상 쿼리 없이 개체 이름을 저장합니다.
+
+<a name="uo-easyobject-매개변수"></a>
+### 매개변수
+
+- `name` — string로 확인되는 런타임 개체 항목의 이름입니다.
+- `object` - 선택사항 serial/링크. 그렇지 않으면 GetLastObject가 보존됩니다.
+
+<a name="uo-easyobject-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-easyobject-동작"></a>
+### 동작
+
+- State.Objects.Set는 이름 항목을 대체합니다. 단일 인수 형식은 LastTarget 대신 마지막으로 사용된 개체를 사용합니다. 이 분기에서는 세계에 객체가 있는지 별도로 확인하지 않습니다.
+
+<a name="uo-easyobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-easyobject-1-마지막-개체-저장---직접-스크립트"></a>
+#### 1. 마지막 개체 저장 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 이름은 현재 LastObject에 부여됩니다.
+
+```csharp
+UO.EasyObject("last-used");
+```
+
+<a name="uo-easyobject-2-자신을-구하세요---스크립트-기능"></a>
+#### 2. 자신을 구하세요 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 두 개의 인수 형식은 전달된 serial를 유지합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.EasyObject("me", UO.Self());
+    return null;
+}
+```
+
+<a name="uo-easyobject-3-임시-항목-삭제---스크립트-클래스"></a>
+#### 3. 임시 항목 삭제 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Forget는 저장된 이름 연관만 삭제합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.EasyObject("temporary", UO.Self());
+        UO.Forget("temporary");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-emptycontainer"></a>
+## UO.EmptyContainer
+
+[Українська](UO-Topic-items#uo-emptycontainer) · [Русский](RU-UO-Topic-items#uo-emptycontainer) · [English](EN-UO-Topic-items#uo-emptycontainer) · [Deutsch](DE-UO-Topic-items#uo-emptycontainer) · [Français](FR-UO-Topic-items#uo-emptycontainer) · [Italiano](IT-UO-Topic-items#uo-emptycontainer) · [Español](ES-UO-Topic-items#uo-emptycontainer) · [繁體中文](ZH-TW-UO-Topic-items#uo-emptycontainer) · [日本語](JA-UO-Topic-items#uo-emptycontainer) · [한국어](KO-UO-Topic-items#uo-emptycontainer)
+
+<a name="uo-emptycontainer-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.EmptyContainer(object? arg0);
+int UO.EmptyContainer(object? arg0, object? arg1);
+int UO.EmptyContainer(object? arg0, object? arg1, object? arg2);
+```
+
+상자, 가방, 시체 등의 직접적인 내용물을 모두 지정된 용기로 옮깁니다. 첫 번째 매개변수는 항상 밀리초 단위의 지연입니다. 소스가 지정되지 않으면 로컬 범위가 나타납니다. 소스 컨테이너를 선택합니다. 기본 목적지는 현재 캐릭터의 배낭입니다.
+
+<a name="uo-emptycontainer-매개변수"></a>
+### 매개변수
+
+- `delay` — 첫 번째 필수 매개변수: 전송 간 지연(밀리초). 예를 들어 350 - 0,35 초입니다. 정수 값이 사용됩니다. 부정적인 것은 0로 줄어듭니다. GrabDelay는 이 지연에 별도로 추가되지 않습니다. 다음 줄이 마지막 요청을 따라잡지 않도록 마지막 일시 중지가 저장됩니다.
+- `source` — 두 번째 선택적 매개변수: 소스 컨테이너의 serial, 숫자/16진수 문자열 또는 저장된 개체 이름. lastobject, lastcontainer, lasttarget, lastcorpse, backpack/my가 지원됩니다. 매개변수가 없거나 0와 같으면 십자선이 나타납니다. 컨테이너 아이템이나 시체를 선택하세요. Esc는 작업을 취소합니다.
+- `destination` - 세 번째 선택적 매개변수는 serial 또는 대상 컨테이너의 저장된 이름입니다. backpack/self/my 캐릭터의 배낭을 선택하세요. receiving/catchbag 설치된 SetCatchBag 컨테이너(또는 설치되지 않은 경우 배낭)를 선택합니다. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus는 액세스 가능한 컨테이너로 확인되는 경우 유효합니다. 알 수 없거나 설정되지 않은 별칭으로 인해 오류가 발생합니다. 매개변수가 지정되지 않으면 배낭이 사용됩니다. receiving 컨테이너 설정은 이 선택을 변경하지 않습니다. 대상은 존재해야 하며 소스와 달라야 합니다. Ground/0는 여기서 유효한 대상 컨테이너가 아닙니다.
+
+<a name="uo-emptycontainer-반환값"></a>
+### 반환값
+
+int: 1 소스가 비어 있지 않았고 선택한 각 직접 항목에 대해 전송 요청을 보낼 수 있는 경우; 0 소스가 비어 있거나, 범위가 취소되었거나, 대상이 올바르지 않거나, 다운로드 시간이 초과되었거나, 부분/전체 전송 실패가 발생한 경우입니다. 이는 클라이언트 요청의 결과이지 서버에서 비움을 확인했다는 보장은 없습니다.
+
+<a name="uo-emptycontainer-동작"></a>
+### 동작
+
+- 정확한 형식: EmptyContainer(지연), EmptyContainer(지연, 소스), EmptyContainer(지연, 소스, 대상). 표준 접두사를 사용하는 게임 채팅: ,emptycontainer 350; 스크립트에서: UO.EmptyContainer(350).
+- 조준 시 명령은 선택, 취소 또는 비상 정지를 기다립니다. 클라이언트는 계속해서 이미지와 네트워크를 업데이트합니다. Esc는 캐리를 보내지 않고 이전 개체를 사용하지 않으며 0를 반환합니다. 다른 조준경이 이 선택 사항을 대체하는 경우 작업도 취소됩니다.
+- 콘텐츠가 아직 다운로드되지 않은 경우 클라이언트는 소스를 열고 서버가 응답할 때까지 3000 ms까지 기다립니다. 클라이언트에서 숨겨진 콘텐츠는 서버 데이터를 얻지 않으면 전송할 수 없습니다. 접근할 수 없거나 상자가 너무 멀거나 서버가 금지되면 다른 상자를 선택하는 대신 실패하게 됩니다.
+- 데이터를 받은 후 직접 항목 목록이 생성됩니다. 각 스택은 한 번에 하나의 캡처 및 재설정 요청을 통해 전체적으로 마이그레이션됩니다. 동봉된 가방은 완전히 휴대됩니다. 그 내용은 별도로 검색되지 않습니다. 나중에 추가된 새 항목은 현재 목록에 포함되지 않습니다.
+- 각 요청 전에 해당 항목이 원래 컨테이너에 아직 있는지 다시 확인합니다. 컨테이너 자체 또는 자체 하위 컨테이너를 중첩할 수 없습니다. 커서가 다른 항목에 의해 점유되어 있는 경우 명령은 사용자를 대신하여 커서를 재설정하지 않습니다.
+- 누락된 목적지 컨테이너는 배낭으로 대체되지 않습니다. 1 결과는 서버가 모든 작업을 수락했다는 의미는 아닙니다. 필요한 경우 서버를 업데이트한 후 내용을 확인하세요. 비상 정지는 대기를 중단합니다. 이미 전송된 작업은 롤백되지 않습니다.
+- 알 수 없는 저장된 이름이나 잘못된 인수 형식으로 인해 0 반환이 아닌 API 오류가 발생합니다. 이를 유효한 serial 누락 개체와 구별하세요. 이에 대해 작업은 0를 반환합니다.
+
+<a name="uo-emptycontainer-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-emptycontainer-1-조준경이-있는-상자나-시체를-선택하고-배낭으로-옮깁니다---직접-스크립트"></a>
+#### 1. 조준경이 있는 상자나 시체를 선택하고 배낭으로 옮깁니다. - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 유일한 매개변수인 Delay=350는 간격 350 ms를 지정합니다. 소스가 누락되어 십자선이 나타납니다.
+- 목적지도 누락되었습니다. 내용물이 캐릭터의 배낭으로 이동합니다. 그 안에 있는 하나의 항목이 아니라 용기/시체 자체를 선택하십시오.
+- 전송된 내용은 1 또는 0을 수신합니다. 0의 의미는 취소, 공허함, 실패를 결합합니다. 자세한 내용은 잡지를 참조하세요.
+
+```csharp
+UO.Print("Select a chest or corpse");
+var sent = UO.EmptyContainer(350);
+if (Truth(sent == 0))
+{
+    UO.Print("Cancelled, empty, unavailable, or a transfer failed");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-emptycontainer-2-유명한-가슴부터-스코프-없는-백팩까지---스크립트-기능"></a>
+#### 2. 유명한 가슴부터 스코프 없는 백팩까지 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 지연=350; 소스는 가슴의 실제 serial입니다. 대략적인 ID를 귀하의 것으로 바꾸세요. 광경은 나타나지 않습니다.
+- 세 번째 매개변수는 지정되지 않았으므로 대상=backpack입니다. 모든 종류의 직접 아이템과 풀 스택이 이월에 포함됩니다.
+- Print에는 항목 수나 서버의 확인이 아닌 클라이언트의 제출 결과가 표시됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var source = "0x40001234";
+    var sent = UO.EmptyContainer(350, source);
+    UO.Print("Client request result: " + Convert.ToString(sent));
+    return null;
+}
+```
+
+<a name="uo-emptycontainer-3-선택한-두-컨테이너-사이---스크립트-클래스"></a>
+#### 3. 선택한 두 컨테이너 사이 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- AddObject 매개변수가 하나 있으면 개체를 선택하라는 메시지가 표시되고 해당 이름이 저장됩니다. 두 가지 선택이 순차적으로 이루어집니다.
+- 유 EmptyContainer delay=350; 소스=source_bag; 목적지=destination_bag. 세 번째 매개변수는 배낭 대신 특정 가방을 지정합니다.
+- 이름은 다른 컨테이너를 참조해야 합니다. 취소된 AddObject는 이름의 이전 의미를 제거하므로 이전 가방이 실수로 사용되는 일이 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Print("Select source");
+        UO.AddObject("source_bag");
+        UO.Print("Select destination");
+        UO.AddObject("destination_bag");
+        var sent = UO.EmptyContainer(350, "source_bag", "destination_bag");
+        UO.Print("Client request result: " + Convert.ToString(sent));
+        return null;
+    }
+}
+```
+
+<a name="uo-emptycontainer-4-마지막으로-열린-컨테이너부터-특정-상자까지---직접-스크립트"></a>
+#### 4. 마지막으로 열린 컨테이너부터 특정 상자까지 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- Delay=500 — 0.5초 간격. source=lastcontainer - 이 클라이언트에서 서버가 연 마지막 컨테이너입니다.
+- 목적지 - 가슴의 명시적인 ID; 예를 교체하십시오. lastcontainer 및 lastobject는 마지막으로 열린 컨테이너와 마지막으로 사용된 개체라는 의미가 다릅니다.
+- 시작하기 전에 마지막으로 열어본 소스가 필요한 소스인지 확인하세요. 캐리는 중첩된 백을 재귀적으로 열지 않습니다.
+
+```csharp
+var destination = "0x40005678";
+UO.EmptyContainer(500, "lastcontainer", destination);
+```
+
+<a name="uo-emptycontainer-5-소스를-눈으로-선택하고-목적지를-미리-지정---스크립트-기능"></a>
+#### 5. 소스를 눈으로 선택하고 목적지를 미리 지정 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 지연=350; source=0는 세 번째 매개변수를 전달하는 기능을 유지하면서 구체적으로 범위를 호출합니다.
+- 목적지=저장소는 이전에 저장된 상자를 가리킵니다. 소스를 선택하면 콘텐츠가 해당 소스로 전송됩니다.
+- Esc는 래핑 없이 sent=0를 반환합니다. 스토리지를 알 수 없거나 존재하지 않는 경우 다른 컨테이너가 자동으로 선택되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddObject("storage", "0x40005678");
+    var sent = UO.EmptyContainer(350, 0, "storage");
+    return null;
+}
+```
+
+---
+
+<a name="uo-exists"></a>
+## UO.Exists
+
+[Українська](UO-Topic-items#uo-exists) · [Русский](RU-UO-Topic-items#uo-exists) · [English](EN-UO-Topic-items#uo-exists) · [Deutsch](DE-UO-Topic-items#uo-exists) · [Français](FR-UO-Topic-items#uo-exists) · [Italiano](IT-UO-Topic-items#uo-exists) · [Español](ES-UO-Topic-items#uo-exists) · [繁體中文](ZH-TW-UO-Topic-items#uo-exists) · [日本語](JA-UO-Topic-items#uo-exists) · [한국어](KO-UO-Topic-items#uo-exists)
+
+<a name="uo-exists-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.Exists(object? arg0);
+```
+
+클라이언트의 로컬 세계에 삭제되지 않은 개체가 있는지 확인합니다.
+
+<a name="uo-exists-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다.
+- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다.
+
+<a name="uo-exists-반환값"></a>
+### 반환값
+
+int 1 - serial는 이제 로드된 항목 또는 mobile로 확인됩니다. int 0 - 개체가 클라이언트에 알려지지 않았거나 삭제되었거나 별칭이 설정되지 않았습니다. 이는 객체의 존재에 대한 서버 응답이 아닙니다. 가시 영역 외부의 항목이 서버에 존재할 수 있으며 여기에 0가 표시됩니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-exists-동작"></a>
+### 동작
+
+- 로컬 클라이언트 모델을 읽습니다. 서버에 대한 요청도 없고 기다리거나 이동할 필요도 없습니다.
+- 결과는 읽는 순간을 가리킨다. UO.Wait 또는 다른 작업 후에 개체와 해당 플래그가 변경될 수 있습니다.
+
+<a name="uo-exists-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-exists-1-배낭이-사용-가능한지-확인---직접-스크립트"></a>
+#### 1. 배낭이 사용 가능한지 확인 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 인수 backpack는 자신의 캐릭터 배낭의 별칭 serial입니다.
+- 1는 백팩의 내용물이 이미 완전히 수령되었거나 개봉되었다는 의미가 아닙니다.
+
+```csharp
+var present = UO.Exists("backpack");
+if (Truth(present))
+{
+    UO.Print("Backpack is loaded");
+}
+else
+{
+    UO.Print("Backpack is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-exists-2-저장된-serial-다시-확인---스크립트-기능"></a>
+#### 2. 저장된 serial 다시 확인 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- target은 특정 serial를 저장합니다. 새로운 값 lasttarget은 이를 대체하지 않습니다.
+- 일시정지 500ms 이후에는 객체가 표시되지 않을 수 있으므로 검사가 다시 수행됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    await Delay(500);
+    if (Truth(UO.Exists(target)))
+    {
+        UO.Print(UO.GetName(target));
+    }
+    else
+    {
+        UO.Print("Saved target is no longer loaded");
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-exists-3-id-형식과-객체-존재-구별---스크립트-클래스"></a>
+#### 3. ID 형식과 객체 존재 구별 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- GetSerial는 개체가 없더라도 숫자 1073746484를 0x40001234로 형식화합니다.
+- 다음 확인에서만 현재 로컬 세계에 이 serial가 있음을 보고합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var serial = UO.GetSerial("1073746484");
+        UO.Print("Serial: " + serial);
+        var present = UO.Exists(serial);
+        UO.Print("Present 1/0: " + Convert.ToString(present));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-forget"></a>
+## UO.Forget
+
+[Українська](UO-Topic-items#uo-forget) · [Русский](RU-UO-Topic-items#uo-forget) · [English](EN-UO-Topic-items#uo-forget) · [Deutsch](DE-UO-Topic-items#uo-forget) · [Français](FR-UO-Topic-items#uo-forget) · [Italiano](IT-UO-Topic-items#uo-forget) · [Español](ES-UO-Topic-items#uo-forget) · [繁體中文](ZH-TW-UO-Topic-items#uo-forget) · [日本語](JA-UO-Topic-items#uo-forget) · [한국어](KO-UO-Topic-items#uo-forget)
+
+<a name="uo-forget-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.Forget(object? arg0);
+```
+
+메시지 없이 런타임 개체에서 저장된 이름을 제거합니다.
+
+<a name="uo-forget-매개변수"></a>
+### 매개변수
+
+- `name` — string로 변환되는 항목 이름입니다.
+
+<a name="uo-forget-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-forget-동작"></a>
+### 동작
+
+- 분기는 state.Objects.Remove를 호출합니다. DeleteObject와 달리 이 양식은 확인을 인쇄하거나 누락된 이름을 보고하지 않습니다. 게임 월드 개체는 삭제되지 않습니다.
+
+<a name="uo-forget-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-forget-1-임시-이름-삭제---직접-스크립트"></a>
+#### 1. 임시 이름 삭제 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- serial와의 이름 연결만 제거됩니다.
+
+```csharp
+UO.EasyObject("temporary",UO.Self());
+UO.Forget("temporary");
+```
+
+<a name="uo-forget-2-이름-누락---스크립트-기능"></a>
+#### 2. 이름 누락 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 메시지 없이 누락된 이름이 허용됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Forget("missing-example-name");
+    return null;
+}
+```
+
+<a name="uo-forget-3-변수의-이름---스크립트-클래스"></a>
+#### 3. 변수의 이름 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 삭제는 정확한 이름 문자열을 참조합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = "temporary";
+        UO.EasyObject(name, UO.Self());
+        UO.Forget(name);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getaltname"></a>
+## UO.GetAltName
+
+[Українська](UO-Topic-items#uo-getaltname) · [Русский](RU-UO-Topic-items#uo-getaltname) · [English](EN-UO-Topic-items#uo-getaltname) · [Deutsch](DE-UO-Topic-items#uo-getaltname) · [Français](FR-UO-Topic-items#uo-getaltname) · [Italiano](IT-UO-Topic-items#uo-getaltname) · [Español](ES-UO-Topic-items#uo-getaltname) · [繁體中文](ZH-TW-UO-Topic-items#uo-getaltname) · [日本語](JA-UO-Topic-items#uo-getaltname) · [한국어](KO-UO-Topic-items#uo-getaltname)
+
+<a name="uo-getaltname-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetAltName(object? arg0);
+```
+
+클라이언트에게 알려진 캐릭터의 직함(예: 이름 뒤의 직업 또는 서명)을 읽습니다.
+
+<a name="uo-getaltname-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 필수 serial/ID 객체. type도 아니고 cliloc도 아닙니다. int, 10진수/16진수 문자열, self, backpack, lasttarget, finditem 또는 이름 AddObject를 허용합니다. 0는 개체가 없음을 의미합니다.
+
+<a name="uo-getaltname-반환값"></a>
+### 반환값
+
+string — 모바일용 제목 필드의 텍스트입니다. 제목을 알 수 없거나 개체가 문자가 아니거나 ID가 누락된 경우 빈 문자열입니다. serial, 전체 이름 또는 속성 배열이 아닙니다. GetAltName은 GetTitle와 동일한 필드를 사용합니다.
+
+<a name="uo-getaltname-동작"></a>
+### 동작
+
+- 호출 자체는 로컬 데이터를 읽고 서버를 기다리지 않으며 단일 클릭을 보내지 않습니다. 이름/직함을 요청하려면 ClickOnObject만 사용하세요. 응답은 비동기적으로 옵니다.
+- 기존 문자에는 빈 문자열도 허용됩니다. Exists 검사는 객체가 로드되었는지 여부라는 또 다른 질문에 답합니다.
+- 이 구현에서는 대체 이름이 캐릭터의 제목 필드에 매핑됩니다.
+
+<a name="uo-getaltname-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getaltname-1-캐릭터-이름---직접-스크립트"></a>
+#### 1. 캐릭터 이름 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- ObjID=self — 현재 클라이언트의 문자입니다.
+- 제목에는 제목만 포함됩니다. 빈 필드는 스크립트 오류를 ​​의미하지 않습니다.
+
+```csharp
+var title = UO.GetAltName("self");
+UO.Print(title);
+```
+
+<a name="uo-getaltname-2-선택한-캐릭터-확인---스크립트-기능"></a>
+#### 2. 선택한 캐릭터 확인 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ObjID=id — 마지막 대상의 serial GetName와 제목은 따로 읽습니다.
+- 항목 대상에는 제목 필드가 없으며 빈 문자열을 제공합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(id)))
+    {
+        var title = UO.GetAltName(id);
+        if (Truth(title != ""))
+        {
+            UO.Print(UO.GetName(id) + " " + title);
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getaltname-3-읽기-전에-이름을-묻는-메시지-표시---스크립트-클래스"></a>
+#### 3. 읽기 전에 이름을 묻는 메시지 표시 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 350 — 한 번 클릭한 후 밀리초 단위로 일시 중지되는 예; 이는 getter 매개변수가 아닙니다.
+- 서버가 나중에 응답할 수도 있고 소유권을 전송하지 않을 수도 있습니다. 빈 문자열 처리를 유지합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.ClickOnObject(id);
+            UO.Wait(350);
+            UO.Print(UO.GetAltName(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getcolor"></a>
+## UO.GetColor
+
+[Українська](UO-Topic-items#uo-getcolor) · [Русский](RU-UO-Topic-items#uo-getcolor) · [English](EN-UO-Topic-items#uo-getcolor) · [Deutsch](DE-UO-Topic-items#uo-getcolor) · [Français](FR-UO-Topic-items#uo-getcolor) · [Italiano](IT-UO-Topic-items#uo-getcolor) · [Español](ES-UO-Topic-items#uo-getcolor) · [繁體中文](ZH-TW-UO-Topic-items#uo-getcolor) · [日本語](JA-UO-Topic-items#uo-getcolor) · [한국어](KO-UO-Topic-items#uo-getcolor)
+
+<a name="uo-getcolor-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+string UO.GetColor();
+string UO.GetColor(object? arg0);
+```
+
+hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
+
+<a name="uo-getcolor-매개변수"></a>
+### 매개변수
+
+- `id`는 graphic/type가 아니라 객체의 Serial/ID입니다. 숫자, 16진수 문자열, 표준 이름 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse 또는 이름 AddObject. 별칭을 설정해야 합니다. 존재 여부는 Exists로 확인합니다. 인수가 없는 등록 양식은 self을 사용합니다.
+
+<a name="uo-getcolor-반환값"></a>
+### 반환값
+
+string 형식 "0x0481" - 코드 hue/color, 0x 뒤의 4자리 16진수. 누락된 객체의 경우 "0x0000"가 반환됩니다. 도색되지 않은 항목에도 동일한 코드가 발생합니다. 색상이 graphic/type 또는 고유한 serial가 아닙니다.
+
+<a name="uo-getcolor-동작"></a>
+### 동작
+
+- 클라이언트에 이미 알려진 최신 데이터를 읽습니다. 업데이트 요청이 서버로 전송되지 않습니다.
+- 알 수 없는 개체와 아직 검색되지 않은 속성은 null/빈 값을 가질 수 있습니다. Exists와 특정 동작의 조건을 확인하세요.
+
+<a name="uo-getcolor-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getcolor-1-마지막-항목의-색상-알아보기---직접-스크립트"></a>
+#### 1. 마지막 항목의 색상 알아보기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- id=lastobject - 마지막으로 사용된 개체입니다.
+- 결과는 이미 16진수 문자열이므로 Int2Hex가 필요하지 않습니다.
+
+```csharp
+var hue = UO.GetColor("lastobject");
+UO.Print(hue);
+```
+
+<a name="uo-getcolor-2-같은-색의-물체-찾기---스크립트-기능"></a>
+#### 2. 같은 색의 물체 찾기 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- type과 hue는 샘플의 서로 다른 특성입니다. FindType는 두 가지 16진수 표현을 모두 허용합니다.
+- 일치 - serial 또는 빈 문자열을 찾았습니다. 색상은 type을 대체하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var sample = UO.GetSerial("lastobject");
+    if (Truth(UO.Exists(sample)))
+    {
+        var type = UO.GetGraphic(sample);
+        var hue = UO.GetColor(sample);
+        var match = UO.FindType(type, hue, "backpack");
+        UO.Print(match);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getcolor-3-비교를-위해-hue를-정수로-변환---스크립트-클래스"></a>
+#### 3. 비교를 위해 hue를 정수로 변환 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- GetColor는 self을 읽습니다. Hex2Int는 16진수 텍스트를 int로 변환합니다.
+- null hue 자체만으로는 캐릭터가 세계에 존재하는지 여부를 알 수 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var hue = UO.Hex2Int(UO.GetColor("self"));
+        if (Truth(hue == 0))
+        {
+            UO.Print("Hue is zero");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getflags"></a>
+## UO.GetFlags
+
+[Українська](UO-Topic-items#uo-getflags) · [Русский](RU-UO-Topic-items#uo-getflags) · [English](EN-UO-Topic-items#uo-getflags) · [Deutsch](DE-UO-Topic-items#uo-getflags) · [Français](FR-UO-Topic-items#uo-getflags) · [Italiano](IT-UO-Topic-items#uo-getflags) · [Español](ES-UO-Topic-items#uo-getflags) · [繁體中文](ZH-TW-UO-Topic-items#uo-getflags) · [日本語](JA-UO-Topic-items#uo-getflags) · [한국어](KO-UO-Topic-items#uo-getflags)
+
+<a name="uo-getflags-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.GetFlags(object? arg0);
+```
+
+알려진 로컬 개체에서 Entity.Flags 비트마스크를 읽습니다.
+
+<a name="uo-getflags-매개변수"></a>
+### 매개변수
+
+- `id` — self/backpack/lasttarget/저장된 객체의 객체 일련번호 또는 지원되는 이름입니다. 숫자 문자열과 0x 문자열은 런타임에 의해 해결됩니다.
+
+<a name="uo-getflags-반환값"></a>
+### 반환값
+
+int - 원본 Entity.Flags. 알 수 없거나 누락된 엔터티가 0를 반환합니다. 그것은 논리적 결과가 아니라 마스크입니다.
+
+<a name="uo-getflags-동작"></a>
+### 동작
+
+- GetObject가 링크를 확인한 다음 bridge.World.Get이 게임 스트림에서 Entity.Flags를 읽습니다. null 값은 플래그나 모델이 없는 객체를 의미할 수 있습니다. Exists는 이러한 경우를 구분합니다. 이 명령은 상태 업데이트를 요청하지 않습니다.
+
+<a name="uo-getflags-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getflags-1-스스로-플래그-지정---직접-스크립트"></a>
+#### 1. 스스로 플래그 지정 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 현재 캐릭터의 마스크가 표시됩니다.
+
+```csharp
+var flags = UO.GetFlags("self");
+UO.Print(Convert.ToString(flags));
+```
+
+<a name="uo-getflags-2-알려진-대상-플래그---스크립트-기능"></a>
+#### 2. 알려진 대상 플래그 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Exists 테스트는 누락된 모델을 구별합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastTarget();
+    if (Truth(UO.Exists(id)))
+    {
+        var flags = UO.GetFlags(id);
+        UO.Print(Convert.ToString(flags));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getflags-3-serial-누락---스크립트-클래스"></a>
+#### 3. serial 누락 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- null serial는 일반적으로 엔터티와 일치하지 않으며 0를 반환합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var flags = UO.GetFlags(0);
+        UO.Print(Convert.ToString(flags));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getgraphic"></a>
+## UO.GetGraphic
+
+[Українська](UO-Topic-items#uo-getgraphic) · [Русский](RU-UO-Topic-items#uo-getgraphic) · [English](EN-UO-Topic-items#uo-getgraphic) · [Deutsch](DE-UO-Topic-items#uo-getgraphic) · [Français](FR-UO-Topic-items#uo-getgraphic) · [Italiano](IT-UO-Topic-items#uo-getgraphic) · [Español](ES-UO-Topic-items#uo-getgraphic) · [繁體中文](ZH-TW-UO-Topic-items#uo-getgraphic) · [日本語](JA-UO-Topic-items#uo-getgraphic) · [한국어](KO-UO-Topic-items#uo-getgraphic)
+
+<a name="uo-getgraphic-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+string UO.GetGraphic();
+string UO.GetGraphic(object? arg0);
+```
+
+항목의 graphic 또는 문자의 body을 읽고 16진수 텍스트로 반환합니다.
+
+<a name="uo-getgraphic-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 개체의 일련 번호 또는 확인 가능한 별칭(예: "self", "backpack", "lasttarget" 또는 AddObject에서 저장한 이름)입니다. 그래픽/type는 여기로 전송되지 않습니다. 인수 없는 형식에서는 self를 사용합니다.
+
+<a name="uo-getgraphic-반환값"></a>
+### 반환값
+
+string "0x0EED" 형식 - 그래픽 type/body 개체. 이는 고유한 ID/serial가 아닙니다. 알 수 없는 객체의 경우 브리지는 "0x0000" 형식의 graphic 0를 반환합니다. 이 명령은 true/false를 반환하지 않습니다.
+
+<a name="uo-getgraphic-동작"></a>
+### 동작
+
+- 이 명령은 클라이언트의 로컬 데이터를 읽습니다. 대상을 보내지 않으며 서버의 개체를 변경하지 않습니다.
+- 숫자 0는 유효한 데이터 값일 수 있습니다. 해당 속성 값뿐만 아니라 Exists(serial)를 통해 객체가 없는지 확인합니다.
+
+<a name="uo-getgraphic-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getgraphic-1-찾은-항목의-type-확인---직접-스크립트"></a>
+#### 1. 찾은 항목의 type 확인 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- FindType는 type 골드를 받고 serial를 반환합니다.
+- GetGraphic(serial)는 "0x0EED" 텍스트를 반환합니다. 변수 항목과 graphic는 다른 의미를 갖습니다.
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    var graphic = UO.GetGraphic(item);
+    UO.Print("Graphic: " + graphic);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getgraphic-2-캐릭터의-body-읽기---스크립트-기능"></a>
+#### 2. 캐릭터의 body 읽기 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 인수 없는 형식에서는 self를 사용합니다.
+- body는 serial이 아닌 캐릭터의 외모에 대한 코드입니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var body = UO.GetGraphic();
+    UO.Print("Body graphic: " + body);
+    return null;
+}
+```
+
+<a name="uo-getgraphic-3-읽기-graphic를-새-검색에-전달---스크립트-클래스"></a>
+#### 3. 읽기 graphic를 새 검색에 전달 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- lastobject—샘플; graphic는 FindType가 type로 허용하는 16진수 문자열입니다.
+- -1는 모든 색상을 허용하고, backpack는 검색 영역을 지정합니다. sameType는 다시 serial입니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var graphic = UO.GetGraphic("lastobject");
+        var sameType = UO.FindType(graphic, -1, "backpack");
+        if (Truth(sameType != ""))
+        {
+            UO.Print("Matching serial: " + sameType);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlayer"></a>
+## UO.GetLayer
+
+[Українська](UO-Topic-items#uo-getlayer) · [Русский](RU-UO-Topic-items#uo-getlayer) · [English](EN-UO-Topic-items#uo-getlayer) · [Deutsch](DE-UO-Topic-items#uo-getlayer) · [Français](FR-UO-Topic-items#uo-getlayer) · [Italiano](IT-UO-Topic-items#uo-getlayer) · [Español](ES-UO-Topic-items#uo-getlayer) · [繁體中文](ZH-TW-UO-Topic-items#uo-getlayer) · [日本語](JA-UO-Topic-items#uo-getlayer) · [한국어](KO-UO-Topic-items#uo-getlayer)
+
+<a name="uo-getlayer-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+string UO.GetLayer();
+string UO.GetLayer(object? arg0);
+```
+
+<a name="uo-getlayer-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 개체의 일련 번호 또는 확인 가능한 별칭(예: "self", "backpack", "lasttarget" 또는 AddObject에서 저장한 이름)입니다. 그래픽/type는 여기로 전송되지 않습니다. 인수 없는 형식에서는 self를 사용합니다.
+
+<a name="uo-getlayer-반환값"></a>
+### 반환값
+
+string는 "Rhand", "Lhand", "Hat", "Bpack" 또는 "Mount"과 같은 레이어 이름입니다. 레이어 번호의 첫 번째 정식 이름이 반환되므로 헬멧은 "Hat"으로, Backpack는 "Bpack"으로 출력됩니다. 레이어 0, 알 수 없는 항목 또는 self는 "잘못됨"을 제공합니다. 0이 아닌 알 수 없는 숫자는 "0xNN" 형식으로 지정됩니다. serial도 아니고 graphic도 아니고 높이 Z도 아닙니다.
+
+<a name="uo-getlayer-동작"></a>
+### 동작
+
+- 이 명령은 클라이언트의 로컬 데이터를 읽습니다. 대상을 보내지 않으며 서버의 개체를 변경하지 않습니다.
+- 숫자 0는 유효한 데이터 값일 수 있습니다. 해당 속성 값뿐만 아니라 Exists(serial)를 통해 객체가 없는지 확인합니다.
+
+<a name="uo-getlayer-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getlayer-1-오른손에-있는-객체의-레이어-결정---직접-스크립트"></a>
+#### 1. 오른손에 있는 객체의 레이어 결정 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- ObjAtLayer("Rhand")는 오른쪽에 있는 항목을 선택합니다. 0은 빈 슬롯을 의미합니다.
+- GetLayer는 발견된 항목의 serial을 수신하고 "Rhand" 문자열을 반환합니다.
+
+```csharp
+object? item = UO.ObjAtLayer("Rhand");
+if (item is string serial)
+{
+    var layer = UO.GetLayer(serial);
+    UO.Print(layer);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlayer-2-backpack-레이어-이름-확인---스크립트-기능"></a>
+#### 2. Backpack 레이어 이름 확인 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- id="backpack" — 현재 캐릭터 배낭의 serial
+- 별칭 Backpack이 아닌 표준 이름 Bpack이 확인됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var layer = UO.GetLayer("backpack");
+    if (Truth(layer == "Bpack"))
+    {
+        UO.Print("Player backpack layer");
+    }
+    else
+    {
+        UO.Print("Layer: " + layer);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlayer-3-장비-부족-처리---스크립트-클래스"></a>
+#### 3. 장비 부족 ​​처리 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- lastobject는 유효한 항목 별칭이어야 합니다.
+- 유효하지 않음은 레이어 0을 의미합니다. 이것 자체만으로는 아이템이 분실되었음을 증명할 수 없습니다. 가방에 있는 아이템도 장착되어 있지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var layer = UO.GetLayer("lastobject");
+        if (Truth(layer == "Invalid"))
+        {
+            UO.Print("No equipment layer");
+        }
+        else
+        {
+            UO.Print("Equipment layer: " + layer);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlocked"></a>
+## UO.GetLocked
+
+[Українська](UO-Topic-items#uo-getlocked) · [Русский](RU-UO-Topic-items#uo-getlocked) · [English](EN-UO-Topic-items#uo-getlocked) · [Deutsch](DE-UO-Topic-items#uo-getlocked) · [Français](FR-UO-Topic-items#uo-getlocked) · [Italiano](IT-UO-Topic-items#uo-getlocked) · [Español](ES-UO-Topic-items#uo-getlocked) · [繁體中文](ZH-TW-UO-Topic-items#uo-getlocked) · [日本語](JA-UO-Topic-items#uo-getlocked) · [한국어](KO-UO-Topic-items#uo-getlocked)
+
+<a name="uo-getlocked-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.GetLocked(object? arg0);
+```
+
+mobile 마비를 확인합니다.
+
+<a name="uo-getlocked-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
+- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
+- `MobID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다. 인수는 필수입니다. 직접 self를 통과하세요.
+
+<a name="uo-getlocked-반환값"></a>
+### 반환값
+
+int 1 - 로드됨 mobile에는 IsParalyzed 속성이 있습니다. int 0 - 속성이 누락되었거나 객체가 mobile가 아니거나 알 수 없거나 삭제되었습니다. Locked라는 이름에도 불구하고 이것은 가슴 자물쇠나 물건이 고정되어 있거나 움직일 수 없는 어떤 이유도 아닙니다. 동일한 플래그는 Paralyzed로 읽혀집니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-getlocked-동작"></a>
+### 동작
+
+- 로컬 클라이언트 모델을 읽습니다. 서버에 대한 요청도 없고 기다리거나 이동할 필요도 없습니다.
+- 결과는 읽는 순간을 가리킨다. UO.Wait 또는 다른 작업 후에 개체와 해당 플래그가 변경될 수 있습니다.
+- Locked라는 이름에도 불구하고 이것은 가슴 자물쇠나 물건이 고정되어 있거나 움직일 수 없는 어떤 이유도 아닙니다. Paralyzed와 동일한 플래그를 읽습니다.
+
+<a name="uo-getlocked-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getlocked-1-자신의-상태를-확인하세요---직접-스크립트"></a>
+#### 1. 자신의 상태를 확인하세요 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- self 인수는 해당 문자를 명시적으로 선택합니다. 상태 - 1/0에만 해당됩니다.
+- Locked라는 이름에도 불구하고 이것은 가슴 자물쇠나 물건이 고정되어 있거나 움직일 수 없는 어떤 이유도 아닙니다. Paralyzed와 동일한 플래그를 읽습니다.
+
+```csharp
+var state = UO.GetLocked("self");
+var paralyzed = UO.Paralyzed();
+UO.Print("GetLocked: " + Convert.ToString(state));
+UO.Print("Paralyzed: " + Convert.ToString(paralyzed));
+```
+
+<a name="uo-getlocked-2-선택됨-확인-mobile---스크립트-기능"></a>
+#### 2. 선택됨 확인 mobile - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- IsNpc 제목 및 알 수 없는 개체는 제외됩니다. target은 변경되는 lasttarget에 대한 실시간 참조가 아닌 단일 serial을 저장합니다.
+- 결과는 IsParalyzed 필드를 참조합니다. 클라이언트가 적절한 상태를 수신한 후에만 데이터가 업데이트됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(UO.IsNPC(target)))
+    {
+        var state = UO.GetLocked(target);
+        UO.Print("Selected mobile state 1/0: " + Convert.ToString(state));
+    }
+    else
+    {
+        UO.Print("No loaded mobile selected");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlocked-3-일시-중지-전과-후의-상태-비교---스크립트-클래스"></a>
+#### 3. 일시 중지 전과 후의 상태 비교 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- UO.Wait(500) — 밀리초 단위로 일시 중지됩니다. 이후에는 mobile이 여전히 존재하는지 별도로 확인합니다.
+- 두 이미지가 비교됩니다. 중간 변경 사항이 누락될 수 있으며 이는 서버 이벤트에 대한 지속적인 구독이 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var target = UO.GetSerial("lasttarget");
+        if (Truth(UO.IsNPC(target)))
+        {
+            var before = UO.GetLocked(target);
+            await Delay(500);
+            if (Truth(UO.IsNPC(target)))
+            {
+                var after = UO.GetLocked(target);
+                if (Truth(before != after))
+                {
+                    UO.Print("Flag changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+                }
+            }
+            else
+            {
+                UO.Print("Mobile left the local world");
+            }
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getname"></a>
+## UO.GetName
+
+[Українська](UO-Topic-items#uo-getname) · [Русский](RU-UO-Topic-items#uo-getname) · [English](EN-UO-Topic-items#uo-getname) · [Deutsch](DE-UO-Topic-items#uo-getname) · [Français](FR-UO-Topic-items#uo-getname) · [Italiano](IT-UO-Topic-items#uo-getname) · [Español](ES-UO-Topic-items#uo-getname) · [繁體中文](ZH-TW-UO-Topic-items#uo-getname) · [日本語](JA-UO-Topic-items#uo-getname) · [한국어](KO-UO-Topic-items#uo-getname)
+
+<a name="uo-getname-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+string UO.GetName();
+string UO.GetName(object? arg0);
+```
+
+클라이언트가 알고 있는 아이템이나 캐릭터의 이름을 읽습니다.
+
+<a name="uo-getname-매개변수"></a>
+### 매개변수
+
+- `id`는 graphic/type가 아니라 객체의 Serial/ID입니다. 숫자, 16진수 문자열, 표준 이름 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse 또는 이름 AddObject. 별칭을 설정해야 합니다. 존재 여부는 Exists로 확인합니다. 인수가 없는 등록 양식은 self을 사용합니다.
+- `ObjID`는 graphic/type가 아니라 객체의 Serial/ID입니다. 숫자, 16진수 문자열, 표준 이름 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse 또는 이름 AddObject. 별칭을 설정해야 합니다. 존재 여부는 Exists로 확인합니다. 인수가 없는 등록 양식은 self을 사용합니다.
+
+<a name="uo-getname-반환값"></a>
+### 반환값
+
+string — 객체 이름. 알 수 없는 개체 또는 아직 획득되지 않은 이름의 경우 빈 문자열 ""이 표시됩니다. 이것은 serial도 아니고 type도 아니며, 툴팁에 있는 전체 속성 목록도 아닙니다.
+
+<a name="uo-getname-동작"></a>
+### 동작
+
+- 클라이언트에 이미 알려진 최신 데이터를 읽습니다. 업데이트 요청이 서버로 전송되지 않습니다.
+- 알 수 없는 개체와 아직 검색되지 않은 속성은 null/빈 값을 가질 수 있습니다. Exists와 특정 동작의 조건을 확인하세요.
+
+<a name="uo-getname-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getname-1-캐릭터-이름-인쇄---직접-스크립트"></a>
+#### 1. 캐릭터 이름 인쇄 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 인수가 없으면 self가 사용됩니다.
+- 결과는 이름 텍스트이며 직접 표시될 수 있습니다.
+
+```csharp
+var name = UO.GetName();
+UO.Print(name);
+```
+
+<a name="uo-getname-2-프로세스-알-수-없는-대상-이름---스크립트-기능"></a>
+#### 2. 프로세스 알 수 없는 대상 이름 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- lasttarget — 객체 별칭. GetName는 새 대상을 열지 않습니다.
+- 빈 이름은 객체가 없다는 것을 증명하지 않습니다. 이름이 없는 serial에 대한 정보가 먼저 나타날 수 있습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var name = UO.GetName("lasttarget");
+    if (Truth(name == ""))
+    {
+        UO.Print("Name is not available");
+    }
+    else
+    {
+        UO.Print("Target: " + name);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getname-3-이름-대소문자-구분-비교---스크립트-클래스"></a>
+#### 3. 이름 대소문자 구분 비교 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- ToLowerInvariant는 비교를 위해 문자열을 소문자로 변환합니다.
+- 이름은 서버에 의해 설정되며 현지화될 수 있습니다. 그래픽 유형별로 필터링하려면 FindType/GetGraphic를 사용하세요.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = UO.GetName("lastobject");
+        if (Truth(Convert.ToString(name) == "gold"))
+        {
+            UO.Print("Known name matches");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getquantity"></a>
+## UO.GetQuantity
+
+[Українська](UO-Topic-items#uo-getquantity) · [Русский](RU-UO-Topic-items#uo-getquantity) · [English](EN-UO-Topic-items#uo-getquantity) · [Deutsch](DE-UO-Topic-items#uo-getquantity) · [Français](FR-UO-Topic-items#uo-getquantity) · [Italiano](IT-UO-Topic-items#uo-getquantity) · [Español](ES-UO-Topic-items#uo-getquantity) · [繁體中文](ZH-TW-UO-Topic-items#uo-getquantity) · [日本語](JA-UO-Topic-items#uo-getquantity) · [한국어](KO-UO-Topic-items#uo-getquantity)
+
+<a name="uo-getquantity-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.GetQuantity(object? arg0);
+```
+
+하나의 항목 스택에 있는 단위 수를 읽습니다.
+
+<a name="uo-getquantity-매개변수"></a>
+### 매개변수
+
+- `id`는 graphic/type가 아니라 객체의 Serial/ID입니다. 숫자, 16진수 문자열, 표준 이름 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse 또는 이름 AddObject. 별칭을 설정해야 합니다. 존재 여부는 Exists로 확인합니다. 인수가 없는 등록 양식은 self을 사용합니다. 이 명령에는 ID가 필요합니다.
+- `ObjID`는 graphic/type가 아니라 객체의 Serial/ID입니다. 숫자, 16진수 문자열, 표준 이름 self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse 또는 이름 AddObject. 별칭을 설정해야 합니다. 존재 여부는 Exists로 확인합니다. 인수가 없는 등록 양식은 self을 사용합니다. 이 명령에는 ID가 필요합니다.
+
+<a name="uo-getquantity-반환값"></a>
+### 반환값
+
+int — 특정 항목의 금액 필드입니다. 1000 단위 스택은 일반적으로 1000를 반환합니다. 단품 - 1. 알 수 없는 serial 및 문자의 경우 0가 반환됩니다. 이는 상자의 하위 아이템 개수도 아니고 MassMove 명령의 아이템 제한도 아닙니다.
+
+<a name="uo-getquantity-동작"></a>
+### 동작
+
+- 클라이언트에 이미 알려진 최신 데이터를 읽습니다. 업데이트 요청이 서버로 전송되지 않습니다.
+- 알 수 없는 개체와 아직 검색되지 않은 속성은 null/빈 값을 가질 수 있습니다. Exists와 특정 동작의 조건을 확인하세요.
+
+<a name="uo-getquantity-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getquantity-1-발견된-스택의-크기-보기---직접-스크립트"></a>
+#### 1. 발견된 스택의 크기 보기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- FindType는 배낭에서 어떤 색깔의 금색 type을 찾고 있습니다.
+- 금에는 하나의 serial이 포함되어 있으므로 금액은 발견된 하나의 스택에만 적용됩니다.
+
+```csharp
+var gold = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(gold != ""))
+{
+    var amount = UO.GetQuantity(gold);
+    UO.Print("Units in this stack: " + Convert.ToString(amount));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquantity-2-최소-수량-확인---스크립트-기능"></a>
+#### 2. 최소 수량 확인 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- id=sample - 마지막으로 사용한 항목입니다.
+- 50는 주어진 스택에 있는 것을 의미합니다. 50 개별 품목은 여기에 포함되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var sample = UO.GetSerial("lastobject");
+    if (Truth(UO.Exists(sample)))
+    {
+        if (Truth(UO.GetQuantity(sample) >= 50))
+        {
+            UO.Print("At least 50 units in this item");
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquantity-3-스택-수와-스택-수-구별---시나리오-클래스"></a>
+#### 3. 스택 수와 스택 수 구별 - 시나리오 클래스
+
+**매개변수와 실행 흐름:**
+
+- FindCount는 마지막 검색 결과를 나타냅니다. GetQuantity - 하나의 serial로.
+- 숫자는 크게 다를 수 있습니다. MassMove 수량은 스택을 포함한 전체 항목을 제한합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        var stacks = UO.FindCount();
+        if (Truth(item != ""))
+        {
+            var units = UO.GetQuantity(item);
+            UO.Print("Matching items: " + Convert.ToString(stacks));
+            UO.Print("Units in selected item: " + Convert.ToString(units));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getserial"></a>
+## UO.GetSerial
+
+[Українська](UO-Topic-items#uo-getserial) · [Русский](RU-UO-Topic-items#uo-getserial) · [English](EN-UO-Topic-items#uo-getserial) · [Deutsch](DE-UO-Topic-items#uo-getserial) · [Français](FR-UO-Topic-items#uo-getserial) · [Italiano](IT-UO-Topic-items#uo-getserial) · [Español](ES-UO-Topic-items#uo-getserial) · [繁體中文](ZH-TW-UO-Topic-items#uo-getserial) · [日本語](JA-UO-Topic-items#uo-getserial) · [한국어](KO-UO-Topic-items#uo-getserial)
+
+<a name="uo-getserial-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+string UO.GetSerial();
+string UO.GetSerial(object? arg0);
+```
+
+개체 이름을 serial로 확인하고 serial 형식을 16진수 문자열로 지정합니다.
+
+<a name="uo-getserial-매개변수"></a>
+### 매개변수
+
+- `id` - 선택적 문자열: 표준 별칭, 이름 AddObject 또는 숫자 텍스트(10진수/16진수). 인수가 없으면 현재 문자의 serial가 사용됩니다.
+
+<a name="uo-getserial-반환값"></a>
+### 반환값
+
+"0x40001234" 형식의 string는 고유한 serial/ID 개체로, 0x 뒤에 8자리 16진수가 붙습니다. 해결되지 않은 이름은 "0x00000000"입니다. 이것은 type가 아닙니다. 해당 객체가 로드되지 않은 경우에도 숫자 텍스트의 형식이 지정됩니다. GetSerial 자체는 Exists를 확인하지 않습니다.
+
+<a name="uo-getserial-동작"></a>
+### 동작
+
+- 별칭 이름은 현재 스크립트/클라이언트 상태에서 읽습니다. 별칭이 이후에 다른 객체를 가리키는 경우 저장된 문자열 serial은 자동으로 변경되지 않습니다.
+
+<a name="uo-getserial-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getserial-1-캐릭터의-id-얻기---직접-스크립트"></a>
+#### 1. 캐릭터의 ID 얻기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 매개변수가 없으며 self가 선택되었습니다.
+- serial — 16진수 문자열. 0x00000000 값은 serial 문자가 없음을 의미합니다.
+
+```csharp
+var serial = UO.GetSerial();
+UO.Print(serial);
+```
+
+<a name="uo-getserial-2-선택한-성을-안전하게-사용---스크립트-기능"></a>
+#### 2. 선택한 성을 안전하게 사용 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- id="lasttarget"는 serial 마지막 대상으로 확인됩니다.
+- Exists는 객체의 존재를 확인하고, GetName는 클라이언트에 알려진 이름을 읽습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var serial = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(serial)))
+    {
+        UO.Print(UO.GetName(serial));
+    }
+    else
+    {
+        UO.Print("Target is not loaded");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getserial-3-숫자-표현-비교---스크립트-클래스"></a>
+#### 3. 숫자 표현 비교 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- id는 10진수 serial 1073746484을 포함하는 문자열입니다.
+- 결과 0x40001234에는 서식이 표시됩니다. 이것은 숫자의 예이며 객체를 생성하지 않으며 객체의 존재를 보장하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var serial = UO.GetSerial("1073746484");
+        UO.Print(serial);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-gettooltip"></a>
+## UO.GetTooltip
+
+[Українська](UO-Topic-items#uo-gettooltip) · [Русский](RU-UO-Topic-items#uo-gettooltip) · [English](EN-UO-Topic-items#uo-gettooltip) · [Deutsch](DE-UO-Topic-items#uo-gettooltip) · [Français](FR-UO-Topic-items#uo-gettooltip) · [Italiano](IT-UO-Topic-items#uo-gettooltip) · [Español](ES-UO-Topic-items#uo-gettooltip) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettooltip) · [日本語](JA-UO-Topic-items#uo-gettooltip) · [한국어](KO-UO-Topic-items#uo-gettooltip)
+
+<a name="uo-gettooltip-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetTooltip(object? arg0);
+```
+
+OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetCliloc는 동의어입니다.
+
+<a name="uo-gettooltip-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 필수 serial/ID 객체. type도 아니고 cliloc도 아닙니다. int, 10진수/16진수 문자열, self, backpack, lasttarget, finditem 또는 이름 AddObject를 허용합니다. 0는 개체가 없음을 의미합니다.
+
+<a name="uo-gettooltip-반환값"></a>
+### 반환값
+
+string — 속성의 이름과 텍스트를 줄 바꿈으로 구분하거나 비어 있지 않은 부분만 구분합니다. ObjID=0이거나 속성이 수신되지 않은 경우 빈 문자열입니다. 이것은 이미 만들어진 텍스트입니다. 숫자 ID cliloc 및 매개변수는 GetTooltipRec에 의해 반환됩니다.
+
+<a name="uo-gettooltip-동작"></a>
+### 동작
+
+- 항목이 OPL에 이미 존재하는 경우 해당 텍스트가 즉시 반환됩니다. 항목이 없으면 속성 요청이 전송되고 10ms마다 확인하여 최대 200ms까지 응답이 예상됩니다. 일시 중지가 응답을 보장하지는 않습니다.
+- 접근 가능한 객체와 서버의 속성 지원이 필요합니다. 빈 결과는 객체가 없다는 증거가 아닙니다. Exists만 사용하세요.
+- 텍스트에는 서버 마크업이 포함될 수 있습니다. 숫자 속성을 줄 위치로 구문 분석하지 마세요. 이를 위해 GetTooltipRec를 사용하세요.
+
+<a name="uo-gettooltip-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gettooltip-1-배낭에-있는-아이템의-속성---직접-스크립트"></a>
+#### 1. 배낭에 있는 아이템의 속성 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- FindType: 골드 0x0EED, 모든 hue=-1, 직접 콘텐츠 backpack. ObjID=항목 - serial을 찾았습니다.
+- getter 결과는 금의 양이 아니라 텍스트입니다. 수량은 FindCount(항목)을 사용하세요.
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    UO.Print(UO.GetTooltip(item));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltip-2-응답-없음-처리---스크립트-기능"></a>
+#### 2. 응답 없음 처리 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ObjID=lasttarget는 원하는 개체를 가리켜야 합니다.
+- 빈 문자열은 별도로 처리됩니다. 무한 루프에서 요청을 자동으로 반복할 필요가 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.GetTooltip("lasttarget");
+    if (Truth(text == ""))
+    {
+        UO.Print("No properties received");
+    }
+    else
+    {
+        UO.Print(text);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltip-3-다음-작업까지-텍스트-저장---스크립트-클래스"></a>
+#### 3. 다음 작업까지 텍스트 저장 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- id와 save는 별도의 변수입니다. 즉, 개체의 고유한 ID와 해당 텍스트의 스냅샷입니다.
+- 나중에 서버의 속성이 변경되더라도 저장된 내용은 자동으로 변경되지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        var saved = UO.GetTooltip(id);
+        UO.Print("Object: 0x" + Hex(id));
+        UO.Print(saved);
+        return null;
+    }
+
+    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+}
+```
+
+---
+
+<a name="uo-gettooltiprec"></a>
+## UO.GetTooltipRec
+
+[Українська](UO-Topic-items#uo-gettooltiprec) · [Русский](RU-UO-Topic-items#uo-gettooltiprec) · [English](EN-UO-Topic-items#uo-gettooltiprec) · [Deutsch](DE-UO-Topic-items#uo-gettooltiprec) · [Français](FR-UO-Topic-items#uo-gettooltiprec) · [Italiano](IT-UO-Topic-items#uo-gettooltiprec) · [Español](ES-UO-Topic-items#uo-gettooltiprec) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettooltiprec) · [日本語](JA-UO-Topic-items#uo-gettooltiprec) · [한국어](KO-UO-Topic-items#uo-gettooltiprec)
+
+<a name="uo-gettooltiprec-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetTooltipRec(object? arg0);
+```
+
+구조화된 속성을 읽습니다: cliloc ID 및 각 항목의 매개변수 OPL.
+
+<a name="uo-gettooltiprec-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 필수 serial/ID 객체. type도 아니고 cliloc도 아닙니다. int, 10진수/16진수 문자열, self, backpack, lasttarget, finditem 또는 이름 AddObject를 허용합니다. 0는 개체가 없음을 의미합니다.
+
+<a name="uo-gettooltiprec-반환값"></a>
+### 반환값
+
+Array<Array>는 속성 행의 단일 스냅샷입니다. 각 줄은 [clilocID:int, 매개변수:Array<string>]과 같습니다. rows[i][0]는 현지화된 메시지의 수이고,rows[i][1]는 매개변수의 배열입니다. ArrayLength(행) — 속성 수; ArrayLength(parameters) — 하나의 속성에 대한 매개변수 수입니다. ObjID=0이거나 수신된 레코드가 없는 경우 빈 배열입니다. 이것은 ID 항목 목록이나 완성된 텍스트가 아닙니다.
+
+<a name="uo-gettooltiprec-동작"></a>
+### 동작
+
+- 캐시 항목이 즉시 반환됩니다. OPL가 누락된 경우 최대 120ms 동안 대기하면서 속성이 쿼리됩니다. 프로시저를 취소하면 대기가 중단됩니다. 알려진 빈 OPL는 기대를 유발하지 않습니다.
+- ClilocLoader와 같이 초기 서비스 탭을 건너뜁니다. 빈 내부 매개변수는 위치를 저장합니다. #번호는 이후 현지화를 위해 문자열로 저장됩니다. 알 수 없는 매개변수는 빈 배열을 생성합니다.
+- 반환된 배열을 변경해도 클라이언트의 캐시는 변경되지 않습니다. 텍스트 사용의 경우 GetTooltip/GetCliloc; 한 줄을 번역하려면 - GetClilocByID(clilocID, 매개변수).
+
+<a name="uo-gettooltiprec-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gettooltiprec-1-모든-부동산-번호-보기---직접-스크립트"></a>
+#### 1. 모든 부동산 번호 보기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- ObjID=lasttarget — 개체. 행에는 속성이 포함되어 있으며 i는 0의 인덱스입니다. row[0]는 serial이 아니라 cliloc입니다.
+- 빈 배열에서 루프가 실패합니다. 각 레코드는 한 번 처리됩니다.
+
+```csharp
+var rows = UO.GetTooltipRec("lasttarget");
+var i = 0;
+while (Truth(i < ArrayLength(rows)))
+{
+    var row = rows[i];
+    UO.Print("Cliloc: " + Convert.ToString(row[0]));
+    i = i + 1;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltiprec-2-매개변수를-사용하여-각-레코드-번역---스크립트-기능"></a>
+#### 2. 매개변수를 사용하여 각 레코드 번역 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- GetClilocByID는 clilocID=행[0] 및 대체 배열=행[1]을 받습니다.
+- 매개변수는 순서대로 유지됩니다. 매개변수 배열 대신 전체 행을 전달하지 마세요.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var rows = UO.GetTooltipRec("lasttarget");
+    var i = 0;
+    while (Truth(i < ArrayLength(rows)))
+    {
+        var row = rows[i];
+        var text = UO.GetClilocByID(row[0], row[1]);
+        UO.Print(text);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltiprec-3-알려진-속성의-숫자-매개변수-가져오기---스크립트-클래스"></a>
+#### 3. 알려진 속성의 숫자 매개변수 가져오기 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 원함 - ID 속성의 예; 원하는 cliloc으로 교체하세요. args[0]는 첫 번째 매개변수이며 처음에는 string입니다.
+- Val 이전에 매개변수 개수와 숫자 형식을 확인합니다. 매개변수는 텍스트 또는 #cliloc 링크일 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var rows = UO.GetTooltipRec("lasttarget");
+        var wanted = 1060401;
+        var i = 0;
+        while (Truth(i < ArrayLength(rows)))
+        {
+            var row = rows[i];
+            var args = row[1];
+            if (Truth(row[0] == wanted) && Truth(ArrayLength(args) > 0))
+            {
+                if (Truth(IsNumeric(args[0])))
+                {
+                    UO.Print("Value: " + Convert.ToString(Val(args[0])));
+                }
+            }
+
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+}
+```
+
+---
+
+<a name="uo-gettype"></a>
+## UO.GetType
+
+[Українська](UO-Topic-items#uo-gettype) · [Русский](RU-UO-Topic-items#uo-gettype) · [English](EN-UO-Topic-items#uo-gettype) · [Deutsch](DE-UO-Topic-items#uo-gettype) · [Français](FR-UO-Topic-items#uo-gettype) · [Italiano](IT-UO-Topic-items#uo-gettype) · [Español](ES-UO-Topic-items#uo-gettype) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettype) · [日本語](JA-UO-Topic-items#uo-gettype) · [한국어](KO-UO-Topic-items#uo-gettype)
+
+<a name="uo-gettype-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetType(object? arg0);
+```
+
+항목의 숫자 graphic 또는 문자의 body를 읽습니다.
+
+<a name="uo-gettype-매개변수"></a>
+### 매개변수
+
+<a name="uo-gettype-반환값"></a>
+### 반환값
+
+int - 아이템의 graphic/type 또는 캐릭터의 body(예: 골드의 경우 0x0EED (3821)). 객체를 찾을 수 없으면 0 값이 반환됩니다. GetType는 serial 또는 "0x..." 텍스트를 반환하지 않습니다. 문자열 형식은 GetGraphic로 제공됩니다.
+
+<a name="uo-gettype-동작"></a>
+### 동작
+
+- 이 명령은 클라이언트의 로컬 데이터를 읽습니다. 대상을 보내지 않으며 서버의 개체를 변경하지 않습니다.
+- 숫자 0는 유효한 데이터 값일 수 있습니다. 해당 속성 값뿐만 아니라 Exists(serial)를 통해 객체가 없는지 확인합니다.
+
+<a name="uo-gettype-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-gettype-1-숫자-type를-상수와-비교---직접-스크립트"></a>
+#### 1. 숫자 type를 상수와 비교 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- ObjID="lastobject" - 특정 개체의 별칭입니다.
+- 0x0EED는 graphic의 수입니다. 비교에서는 serial과 같은 개체를 찾지 않습니다.
+
+```csharp
+var graphic = UO.GetType("lastobject");
+if (Truth(graphic == 0x0EED))
+{
+    UO.Print("Gold graphic");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettype-2-type-나만의-백팩-받기---스크립트-기능"></a>
+#### 2. type 나만의 백팩 받기 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ObjID="backpack" - 현재 배낭.
+- Convert.ToString는 출력을 위해 반환된 숫자의 형식을 지정합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var graphic = UO.GetType("backpack");
+    UO.Print("Backpack type: " + Convert.ToString(graphic));
+    return null;
+}
+```
+
+<a name="uo-gettype-3-읽기-전에-객체-존재를-확인하세요-type---스크립트-클래스"></a>
+#### 3. 읽기 전에 객체 존재를 확인하세요 type - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 빈 문자열 FindType은 Exists 이전에 확인됩니다.
+- Exists는 부울 1/0를 반환합니다. GetType는 숫자 graphic를 반환합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        if (Truth(item != ""))
+        {
+            if (Truth(UO.Exists(item)))
+            {
+                UO.Print("Type: " + Convert.ToString(UO.GetType(item)));
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-grab"></a>
+## UO.Grab
+
+[Українська](UO-Topic-items#uo-grab) · [Русский](RU-UO-Topic-items#uo-grab) · [English](EN-UO-Topic-items#uo-grab) · [Deutsch](DE-UO-Topic-items#uo-grab) · [Français](FR-UO-Topic-items#uo-grab) · [Italiano](IT-UO-Topic-items#uo-grab) · [Español](ES-UO-Topic-items#uo-grab) · [繁體中文](ZH-TW-UO-Topic-items#uo-grab) · [日本語](JA-UO-Topic-items#uo-grab) · [한국어](KO-UO-Topic-items#uo-grab)
+
+<a name="uo-grab-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.Grab();
+int UO.Grab(object? arg0);
+int UO.Grab(object? arg0, object? arg1);
+int UO.Grab(object? arg0, object? arg1, object? arg2);
+int UO.Grab(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+지정된/수신 컨테이너로 항목을 전송하거나 항목 선택을 엽니다.
+
+<a name="uo-grab-매개변수"></a>
+### 매개변수
+
+- `id` — 항목의 일련번호/별칭입니다. 인수가 없으면 대화형 선택이 시작됩니다. 정확히 하나의 인수로 1 이 항목의 단위가 사용됩니다.
+- `item` — 항목의 일련번호/별칭입니다. 인수가 없으면 대화형 선택이 시작됩니다. 정확히 하나의 인수로 1 이 항목의 단위가 사용됩니다.
+- `ObjID` — 항목의 일련번호/별칭입니다. 인수가 없으면 대화형 선택이 시작됩니다. 정확히 하나의 인수로 1 이 항목의 단위가 사용됩니다.
+- `amount` - 양식 2..4 - 첫 번째 인수로 수량, 그다음 항목. 0는 MoveItem 규칙에 따른 전체 스택을 의미합니다. Grab(item) 형식으로 순서를 변경하지 마세요.
+- `Count` - 양식 2..4 - 첫 번째 인수로 수량, 그다음 항목. 0는 MoveItem 규칙에 따른 전체 스택을 의미합니다. Grab(item) 형식으로 순서를 변경하지 마세요.
+- `container` - 양식 3/4에만 해당: 명시적 할당. 그것이 없으면 상태.ReceivingContainer, >0이면, 그렇지 않으면 backpack입니다. 목적지의 self/my/backpack 선은 배낭을 의미합니다. ground - 지상.
+- `timeout` - 4 형식만, 밀리초입니다. 확인을 기다리는 동안 CompactMoveItem로 전송되었습니다. 좌표 ground는 self, 컨테이너 - 0xFFFF/0xFFFF/0에서 가져옵니다.
+
+<a name="uo-grab-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1 — 대화형 선택이 허용되거나 선택한 양식에 따라 전송이 허용/확인됩니다. 0 - 실패/적합한 항목 없음. 인수가 없다는 결과가 항목이 이미 전송되었음을 의미하지는 않습니다.
+
+<a name="uo-grab-동작"></a>
+### 동작
+
+- CompactGrab는 Grab(항목)=1 단위의 역사적 형태를 유지합니다. 시간 초과가 없는 양식은 확인 대기를 강제하지 않고 CompactMoveItem를 사용합니다. 시간 초과가 있는 양식은 UO.Wait=true를 지정합니다.
+- 직렬 0은 즉시 0를 제공합니다. 해결되지 않은/부적절한 개체는 MoveItem를 통해 추가로 확인됩니다. 서버 규칙, 스택 양 및 현재 컨테이너가 결과에 영향을 미칩니다. 3/4개의 인수는 놓기 좌표가 아닙니다.
+- amount<=0는 전체 스택을 요청합니다. 시간 초과가 있는 형식에서는 부정적인 일시 중지가 0가 되지만 최소한 하나의 로컬 확인이 수행됩니다. 수표 사이 UO.Wait(10). 부분 이전은 초기 수량 감소로 확정되며, 완전 이전은 과제 및 ground X/Y/Z에 대해 확정됩니다. 이는 ID 요청의 새로운 프로토콜 응답이 아니라 세계 상태를 관찰한 것입니다. 이미 적합한 상태는 즉시 1를 제공할 수 있습니다. 요청이 이미 전송되었더라도 시간 초과로 인해 0가 발생합니다.
+
+<a name="uo-grab-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-grab-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 지정된/수신 컨테이너로 항목을 전송하거나 항목 선택을 엽니다.
+
+```csharp
+var accepted = UO.Grab();
+UO.Print(accepted);
+```
+
+<a name="uo-grab-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- CompactGrab는 Grab(항목)=1 단위의 역사적 형태를 유지합니다. 시간 초과가 없는 양식은 확인 대기를 강제하지 않고 CompactMoveItem를 사용합니다. 시간 초과가 있는 양식은 UO.Wait=true를 지정합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("lastobject")))
+    {
+        UO.Print(UO.Grab("lastobject"));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-grab-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 직렬 0은 즉시 0를 제공합니다. 해결되지 않은/부적절한 개체는 MoveItem를 통해 추가로 확인됩니다. 서버 규칙, 스택 양 및 현재 컨테이너가 결과에 영향을 미칩니다. 3/4개의 인수는 놓기 좌표가 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Exists("lastobject")))
+        {
+            UO.Print(UO.Grab(0, "lastobject", "backpack", 2000));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ismovable"></a>
+## UO.IsMovable
+
+[Українська](UO-Topic-items#uo-ismovable) · [Русский](RU-UO-Topic-items#uo-ismovable) · [English](EN-UO-Topic-items#uo-ismovable) · [Deutsch](DE-UO-Topic-items#uo-ismovable) · [Français](FR-UO-Topic-items#uo-ismovable) · [Italiano](IT-UO-Topic-items#uo-ismovable) · [Español](ES-UO-Topic-items#uo-ismovable) · [繁體中文](ZH-TW-UO-Topic-items#uo-ismovable) · [日本語](JA-UO-Topic-items#uo-ismovable) · [한국어](KO-UO-Topic-items#uo-ismovable)
+
+<a name="uo-ismovable-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.IsMovable(object? arg0);
+```
+
+클래식 UO 선택 규칙을 사용하여 알려진 항목의 이식성의 로컬 징후를 확인합니다.
+
+<a name="uo-ismovable-매개변수"></a>
+### 매개변수
+
+- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다.
+
+<a name="uo-ismovable-반환값"></a>
+### 반환값
+
+int 1 - 아이템이 제거되지 않고, 멀티가 되지 않으며, 지상에 있는 아이템에 대한 로컬 무게/이동 규칙에 의해 차단되지 않습니다. int 0 - mobile, 지상에 있는 다중, 알 수 없는/제거된 물체 또는 막힌 물체. 1는 성공적인 Drag/MoveItem을 보장하지 않습니다. 범위, 액세스, 커서 상태 및 최종 서버 결정은 별도로 확인됩니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-ismovable-동작"></a>
+### 동작
+
+- 로컬 클라이언트 모델을 읽습니다. 서버에 대한 요청도 없고 기다리거나 이동할 필요도 없습니다.
+- 결과는 읽는 순간을 가리킨다. UO.Wait 또는 다른 작업 후에 개체와 해당 플래그가 변경될 수 있습니다.
+- 지상에서는 타일 데이터 항목의 가중치가 90보다 크고 이동 가능한 서버 플래그가 누락된 경우 항목이 잠긴 것으로 간주됩니다. 가중치 90 이하에는 이 플래그가 필요하지 않습니다.
+- 컨테이너 내부에서는 바닥에 있는 물건을 막는 규칙이 적용되지 않습니다. 여기서 타일데이터의 가중치는 서비스 속성으로, GetQuantity도 아니고 현재 캐릭터의 가중치도 아닙니다.
+- 다른 고객 문서에는 무게 설명이 다를 수 있습니다. 이는 이 클라이언트의 실제 규칙 GameActions.PickUp을 설명합니다.
+
+<a name="uo-ismovable-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ismovable-1-이동하지-않고-마지막-항목-확인---직접-스크립트"></a>
+#### 1. 이동하지 않고 마지막 항목 확인 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- item — 마지막으로 사용한 아이템의 serial. 움직일 수 있는 수는 그 수량이 아닙니다.
+- 이 예제에서는 아무것도 선택하지 않으며 서버에 아무것도 보내지 않습니다.
+
+```csharp
+var item = UO.GetSerial("lastobject");
+var movable = UO.IsMovable(item);
+UO.Print("Locally movable 1/0: " + Convert.ToString(movable));
+```
+
+<a name="uo-ismovable-2-부호와-거리를-별도로-추정---스크립트-기능"></a>
+#### 2. 부호와 거리를 별도로 추정 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 지상에 있는 아이템의 경우 GetDistance는 클라이언트의 알려진 범위를 표시합니다.
+- moveable=1을 사용해도 항목이 너무 멀리 떨어져 있을 수 있습니다. 긍정적인 결과는 서버의 전송 권한을 의미하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(item)))
+    {
+        var movable = UO.IsMovable(item);
+        var distance = UO.GetDistance(item);
+        UO.Print("Movable: " + Convert.ToString(movable));
+        UO.Print("Distance: " + Convert.ToString(distance));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ismovable-3-발견된-전체-스택-확인---스크립트-클래스"></a>
+#### 3. 발견된 전체 스택 확인 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- FindType는 배낭에서 원하는 색상의 금색 serial 하나를 선택합니다.
+- IsMovable 전체 항목을 확인합니다. GetQuantity는 단위 수를 별도로 읽습니다. 결과 IsMovable는 이 카운터를 대체하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        if (Truth(item != ""))
+        {
+            if (Truth(UO.IsMovable(item)))
+            {
+                var units = UO.GetQuantity(item);
+                UO.Print("Selected stack units: " + Convert.ToString(units));
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-isobjectexists"></a>
+## UO.IsObjectExists
+
+[Українська](UO-Topic-items#uo-isobjectexists) · [Русский](RU-UO-Topic-items#uo-isobjectexists) · [English](EN-UO-Topic-items#uo-isobjectexists) · [Deutsch](DE-UO-Topic-items#uo-isobjectexists) · [Français](FR-UO-Topic-items#uo-isobjectexists) · [Italiano](IT-UO-Topic-items#uo-isobjectexists) · [Español](ES-UO-Topic-items#uo-isobjectexists) · [繁體中文](ZH-TW-UO-Topic-items#uo-isobjectexists) · [日本語](JA-UO-Topic-items#uo-isobjectexists) · [한국어](KO-UO-Topic-items#uo-isobjectexists)
+
+<a name="uo-isobjectexists-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.IsObjectExists(object? arg0);
+```
+
+클라이언트의 로컬 세계에 삭제되지 않은 개체가 있는지 확인합니다.
+
+<a name="uo-isobjectexists-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다.
+- `ObjID` — 특정 개체의 필수 serial/ID: int, 16진수 문자열 또는 별칭 self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse 또는 이름 AddObject. 이것은 graphic/type이 아닙니다. 지정되지 않은 이름은 0로 해석됩니다. 이 명령은 새 대상을 열지 않습니다.
+
+<a name="uo-isobjectexists-반환값"></a>
+### 반환값
+
+int 1 - serial는 이제 로드된 항목 또는 mobile로 확인됩니다. int 0 - 개체가 클라이언트에 알려지지 않았거나 삭제되었거나 별칭이 설정되지 않았습니다. 이는 객체의 존재에 대한 서버 응답이 아닙니다. 가시 영역 외부의 항목이 서버에 존재할 수 있으며 여기에 0가 표시됩니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-isobjectexists-동작"></a>
+### 동작
+
+- 로컬 클라이언트 모델을 읽습니다. 서버에 대한 요청도 없고 기다리거나 이동할 필요도 없습니다.
+- 결과는 읽는 순간을 가리킨다. UO.Wait 또는 다른 작업 후에 개체와 해당 플래그가 변경될 수 있습니다.
+
+<a name="uo-isobjectexists-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-isobjectexists-1-배낭이-사용-가능한지-확인---직접-스크립트"></a>
+#### 1. 배낭이 사용 가능한지 확인 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 인수 backpack는 자신의 캐릭터 배낭의 별칭 serial입니다.
+- 1는 백팩의 내용물이 이미 완전히 수령되었거나 개봉되었다는 의미가 아닙니다.
+
+```csharp
+var present = UO.IsObjectExists("backpack");
+if (Truth(present))
+{
+    UO.Print("Backpack is loaded");
+}
+else
+{
+    UO.Print("Backpack is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isobjectexists-2-저장된-serial-다시-확인---스크립트-기능"></a>
+#### 2. 저장된 serial 다시 확인 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- target은 특정 serial를 저장합니다. 새로운 값 lasttarget은 이를 대체하지 않습니다.
+- 일시정지 500ms 이후에는 객체가 표시되지 않을 수 있으므로 검사가 다시 수행됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    await Delay(500);
+    if (Truth(UO.IsObjectExists(target)))
+    {
+        UO.Print(UO.GetName(target));
+    }
+    else
+    {
+        UO.Print("Saved target is no longer loaded");
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isobjectexists-3-id-형식과-객체-존재-구별---스크립트-클래스"></a>
+#### 3. ID 형식과 객체 존재 구별 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- GetSerial는 개체가 없더라도 숫자 1073746484를 0x40001234로 형식화합니다.
+- 다음 확인에서만 현재 로컬 세계에 이 serial가 있음을 보고합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var serial = UO.GetSerial("1073746484");
+        UO.Print("Serial: " + serial);
+        var present = UO.IsObjectExists(serial);
+        UO.Print("Present 1/0: " + Convert.ToString(present));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-lastobject"></a>
+## UO.LastObject
+
+[Українська](UO-Topic-items#uo-lastobject) · [Русский](RU-UO-Topic-items#uo-lastobject) · [English](EN-UO-Topic-items#uo-lastobject) · [Deutsch](DE-UO-Topic-items#uo-lastobject) · [Français](FR-UO-Topic-items#uo-lastobject) · [Italiano](IT-UO-Topic-items#uo-lastobject) · [Español](ES-UO-Topic-items#uo-lastobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-lastobject) · [日本語](JA-UO-Topic-items#uo-lastobject) · [한국어](KO-UO-Topic-items#uo-lastobject)
+
+<a name="uo-lastobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.LastObject();
+```
+
+마지막으로 사용한 객체의 serial를 읽습니다.
+
+<a name="uo-lastobject-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-lastobject-반환값"></a>
+### 반환값
+
+int — 저장됨 serial; 0은 serial이 설치되지 않았음을 의미합니다. bool도 아니고 graphic/type도 아닙니다. 0이 아닌 ID는 세상에 더 이상 존재하지 않을 수 있습니다.
+
+<a name="uo-lastobject-동작"></a>
+### 동작
+
+- 필드 소스: _world.LastObject. 이 명령은 개체를 선택하거나 사용하거나 공격하지 않습니다.
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+<a name="uo-lastobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-lastobject-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 마지막으로 사용한 객체의 serial를 읽습니다.
+
+```csharp
+var id = UO.LastObject();
+UO.Print(Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-lastobject-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 필드 소스: _world.LastObject. 이 명령은 개체를 선택하거나 사용하거나 공격하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastObject();
+    if (Truth(id != 0) && Truth(UO.Exists(id)))
+    {
+        UO.Print(UO.GetName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-lastobject-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.LastObject();
+        UO.Wait(500);
+        var after = UO.LastObject();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-makefakeitem"></a>
+## UO.MakeFakeItem
+
+[Українська](UO-Topic-items#uo-makefakeitem) · [Русский](RU-UO-Topic-items#uo-makefakeitem) · [English](EN-UO-Topic-items#uo-makefakeitem) · [Deutsch](DE-UO-Topic-items#uo-makefakeitem) · [Français](FR-UO-Topic-items#uo-makefakeitem) · [Italiano](IT-UO-Topic-items#uo-makefakeitem) · [Español](ES-UO-Topic-items#uo-makefakeitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-makefakeitem) · [日本語](JA-UO-Topic-items#uo-makefakeitem) · [한국어](KO-UO-Topic-items#uo-makefakeitem)
+
+<a name="uo-makefakeitem-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.MakeFakeItem(object? arg0);
+void UO.MakeFakeItem(object? arg0, object? arg1);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+로컬 클라이언트 항목만 생성하거나 수정합니다.
+
+<a name="uo-makefakeitem-매개변수"></a>
+### 매개변수
+
+- `type` - 필수 graphic 1..65535; 이름이 지정되지 않은 type부터 ResolveType까지: 이 레거시 브랜치는 Arg/int를 사용합니다.
+- `serial` - 선택사항 serial 항목입니다. 0(기본값)은 0x7FFEFFFF 주변의 로컬 범위에서 무료 ID를 할당합니다. 명시적 항목 serial는 이미 로드된 항목과 일치하고 로컬 모델을 변경할 수 있습니다.
+- `count` - 선택 수량, 기본값 1. 양성이 아닌 것은 1가 됩니다. 최대 65535.
+- `color` - 선택 사항 hue, 기본값 0; 0..65535로 제한됩니다.
+- `x` — 선택적 세계 좌표, 기본값 self; 부정적인 것들은 self를 사용한 다음 0..65535로 제한합니다. Z는 항상 현재 플레이어입니다.Z.
+- `y` — 선택적 세계 좌표, 기본값 self; 부정적인 것들은 self를 사용한 다음 0..65535로 제한합니다. Z는 항상 현재 플레이어입니다.Z.
+
+<a name="uo-makefakeitem-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-makefakeitem-동작"></a>
+### 동작
+
+- CreateFakeItem에는 플레이어가 필요하며 유효한 graphic/item serial이 필요합니다. GetOrCreateItem은 로컬 모델을 반환합니다. 컨테이너에 있으면 연결을 삭제합니다. ground 컨테이너 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true 할당, IsDamageable=false 및 IsMulti=false.
+- Legacy 명령은 반환된 serial를 삭제합니다. 0가 오류 메시지를 표시하는 경우. 서버는 아이템을 생성하지 않습니다. 액션은 실제 아이템, 전리품 또는 양도 권한을 제공하지 않습니다. 예를 들어 serial=0를 그대로 둡니다.
+
+<a name="uo-makefakeitem-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-makefakeitem-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 로컬 클라이언트 항목만 생성하거나 수정합니다.
+
+```csharp
+UO.MakeFakeItem(0x0E21);
+```
+
+<a name="uo-makefakeitem-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- CreateFakeItem에는 플레이어가 필요하며 유효한 graphic/item serial이 필요합니다. GetOrCreateItem은 로컬 모델을 반환합니다. 컨테이너에 있으면 연결을 삭제합니다. ground 컨테이너 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true 할당, IsDamageable=false 및 IsMulti=false.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MakeFakeItem(0x0E21, 0, 5, 0);
+    return null;
+}
+```
+
+<a name="uo-makefakeitem-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Legacy 명령은 반환된 serial를 삭제합니다. 0가 오류 메시지를 표시하는 경우. 서버는 아이템을 생성하지 않습니다. 액션은 실제 아이템, 전리품 또는 양도 권한을 제공하지 않습니다. 예를 들어 serial=0를 그대로 둡니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.MakeFakeItem(0x0E21, 0, 1, 0, UO.GetX(), UO.GetY());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-massmove"></a>
+## UO.MassMove
+
+[Українська](UO-Topic-items#uo-massmove) · [Русский](RU-UO-Topic-items#uo-massmove) · [English](EN-UO-Topic-items#uo-massmove) · [Deutsch](DE-UO-Topic-items#uo-massmove) · [Français](FR-UO-Topic-items#uo-massmove) · [Italiano](IT-UO-Topic-items#uo-massmove) · [Español](ES-UO-Topic-items#uo-massmove) · [繁體中文](ZH-TW-UO-Topic-items#uo-massmove) · [日本語](JA-UO-Topic-items#uo-massmove) · [한국어](KO-UO-Topic-items#uo-massmove)
+
+<a name="uo-massmove-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.MassMove();
+void UO.MassMove(object? arg0);
+void UO.MassMove(object? arg0, object? arg1);
+void UO.MassMove(object? arg0, object? arg1, object? arg2);
+void UO.MassMove(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.MassMove(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+```
+
+선택한 유형의 항목을 일회성으로 대량 전송할 수 있습니다. MassMove를 활성화한 후 마우스로 적절한 항목 하나를 드래그하면 소스 컨테이너가 결정됩니다. 동일한 소스에서 이 유형의 다른 항목이 자동으로 이어집니다. 세 번째 매개변수는 항목의 ID가 아닌 TYPE/Graphic입니다. 모든 양식에는 첫 번째 수동 전송을 기다리는 것이 포함됩니다. 명시적인 목적지는 어디로 갈지 지정합니다.
+
+<a name="uo-massmove-매개변수"></a>
+### 매개변수
+
+- `delay` — 첫 번째 매개변수는 전송 요청 간 지연 시간(밀리초)으로, 0부터 2147483647까지의 정수입니다. 350는 0,35초를 의미합니다. 0를 사용하면 게임 프레임당 다음 캐리가 하나만 전송됩니다. GrabDelay에는 지연이 추가되지 않습니다. 음수 값은 모드를 비활성화하고 대기열을 지웁니다. 끄려면 명확한 UO.MassMove() 표기가 선호됩니다.
+- `quantity` - 두 번째 매개변수는 첫 번째 수동 전송을 포함한 개별 항목(항목)의 총 한도입니다. 하나의 스택/스택은 내부 수량에 관계없이 하나의 품목으로 간주됩니다. 50는 최대 50 전체 스택 또는 50 단일 항목을 의미합니다. 스택은 이 제한으로 분할되지 않습니다. 0 또는 매개변수 없음 - 모든 적합한 항목. 음수 값은 허용되지 않습니다.
+- `type` - 세 번째 매개변수는 아이템 유형 코드(그래픽/유형), 정수 0..65535(예: 0x0EED 또는 금의 경우 "0x0EED" 문자열)입니다. 이것은 serial/ID도 아니고 이름 AddObject도 아닙니다. 0 유무에 따라 첫 번째 수동 전송으로 유형이 결정됩니다. 명시적 유형을 사용하면 다른 유형을 드래그해도 대기열이 활성화되지 않습니다. 모드는 적합한 항목을 계속해서 기다립니다.
+- `destination` — 네 번째 매개변수가 목적입니다. 가슴 일련번호(숫자/16진수 문자열) 또는 저장된 이름 AddObject은 컨테이너를 선택합니다. X/Y는 창 안쪽에 있는 공간입니다. backpack, self 및 my 현재 캐릭터의 배낭을 선택하고 배낭 내부의 좌표도 선택합니다. ground 또는 0 토지 선택: X/Y/Z - 지도의 절대 위치, 세 가지 매개변수가 모두 필요합니다. lastcontainer — 마지막으로 열린 컨테이너; lastobject, lasttarget, lastcorpse, finditem, laststatus는 사용 가능한 컨테이너를 가리키는 경우 유효합니다. receiving 및 catchbag는 설치된 SetCatchBag 컨테이너를 선택하고, 설치되지 않은 경우 백팩을 선택합니다. self/my 여기서는 배낭을 의미하지만 GetX(self)는 캐릭터의 위치를 ​​읽습니다. 이름은 대소문자를 구분하지 않고 비교됩니다. 알 수 없거나 아직 설정되지 않은 이름은 항목을 땅에 떨어뜨리는 대신 오류를 발생시킵니다. 대상이 없으면 첫 번째 수동 재설정부터 위치가 기억됩니다. 샘플을 컨테이너 내부에 놓거나 바닥에 놓을 수 있습니다. 지구에게는 첫 번째 초기화의 세계 X/Y/Z가 기억됩니다.
+- `x` — 다섯 번째 매개변수. 컨테이너의 경우 컨테이너 내부의 좌표입니다. -1 또는 65535는 자동 배치를 의미합니다. 토지의 경우 0부터 65535까지의 절대 지도 좌표입니다. X/Y/Z가 없는 양식의 경우 -1가 명시적 컨테이너에 사용됩니다.
+- `y` — 여섯 번째 매개변수. 컨테이너의 경우 - 컨테이너 내부 좌표, 자동 배치의 경우 -1/65535; 지상의 경우 - 절대 지도 좌표 0..65535. 명시적 컨테이너에 좌표가 없는 양식의 경우 -1를 사용하세요.
+- `z` — 일곱 번째 매개변수는 대상 높이, 정수 -128..127입니다. 컨테이너에는 일반적으로 0가 포함됩니다. 지상에 실제 높이를 나타냅니다. 짧은 형식에서는 높이와 X/Y가 수동 전송에서 가져옵니다.
+
+<a name="uo-massmove-반환값"></a>
+### 반환값
+
+void: 값이 없습니다. MassMove 활성화는 수동 환승 대기를 활성화한다는 의미입니다. 총계 행은 첫 번째 항목을 포함하여 요청이 전송된 개별 항목의 수를 보고합니다. 스택은 하나의 항목으로 간주됩니다. 결과는 서버의 각 요청 수락을 확인하지 않습니다.
+
+<a name="uo-massmove-동작"></a>
+### 동작
+
+- 0, 1, 2, 3, 4 및 7 인수가 포함된 양식이 등록됩니다. X/Y/Z는 함께만 지정됩니다. 5, 6 또는 8 인수가 포함된 양식은 지원되지 않습니다. 주문: 지연, 수량, type, 목적지, x, y, z.
+- BEFORE 마우스 캡처 모드를 활성화하십시오. 첫 번째 수동 전송은 하나의 항목으로 간주됩니다. 1000의 스택이 완전히 전송되고 한도 50에서 한 공간만 소비합니다. 활성화된 모드는 분할 대화 상자 없이 전체 스택을 사용합니다. 포함하기 전에 스택의 일부를 가져온 경우 전송이 거부됩니다. 해당 부분을 다시 넣고 다시 시작하십시오.
+- 활성화 1회는 수동 전송 1회를 의미합니다. 샘플을 선택한 후 선택 모드가 꺼집니다. 나머지 대기열은 자동으로 처리됩니다. 다른 스크립트에서 MoveItem에 대한 일반적인 호출은 수동 샘플 선택으로 간주되지 않습니다.
+- 그래픽 유형이 비교됩니다. 이 명령에서는 색상이 필터링되지 않습니다. 소스 컨테이너의 직접 콘텐츠만 처리됩니다. 동봉된 가방은 열리지 않습니다. 대기열이 생성된 후에 나타나는 새 항목은 대기열에 추가되지 않습니다. 샘플이 바닥에 놓여 있는 경우 캡처 반경 내에서 동일한 유형의 로드된 물체가 고려됩니다.
+- 수량은 요청의 상한선입니다. 이 명령은 서버에서 거부한 전송을 자동으로 재시도하지 않습니다. 서버 장애, 목적지 이용 불가, 캐릭터 사망, 다음 아이템 획득 불가 등의 경우 작업이 종료됩니다. 커서가 사용 중이면 대기열은 사용 가능해질 때까지 최대 5초까지 기다립니다.
+- UO.MassMove() 모드를 끄고 남은 대기열을 취소합니다. UO.TerminateAll() 및 캐릭터 탈퇴도 취소됩니다. 이미 전송된 요청은 취소로 인해 롤백되지 않습니다. 큐는 명령이 반환된 후 클라이언트에 의해 실행됩니다. 스크립트의 다음 줄은 서버가 이미 전송을 완료했음을 의미하지 않습니다.
+- 다양한 유형의 콘텐츠를 완전히 이전하려면 EmptyContainer를 사용하세요. 특정 품목 하나를 운반하려면 - MoveItem. 8개의 인수 source, type, color, Destination, x, y, z, Delay는 MassMove가 아니라 MoveItems를 참조합니다.
+- 모드가 첫 번째 마우스 드래그를 기다리는 동안 동일한 명령을 올바르게 반복적으로 호출하면 대기가 꺼집니다. 비활성화 MassMove/MassPriceMove가 게임 창에 직접 나타납니다. 다음 호출은 모드를 다시 켭니다. 첫 번째 전송 후 인수 없는 형식을 사용하여 나머지 대기열을 중지합니다. 이미 전송된 요청은 롤백되지 않습니다.
+
+<a name="uo-massmove-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-massmove-1-수-제한-없이-마우스-전송-활성화---직접-스크립트"></a>
+#### 1. 수 제한 없이 마우스 전송 활성화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 지연=350: 다음 요청은 최소 350 ms만큼 분리됩니다. 수량=0: 상한 사용자 제한이 없습니다.
+- type, 목적지 및 X/Y/Z는 전송되지 않습니다. MassMove를 활성화한 후 샘플을 가방에서 상자로 드래그하세요. 유형과 소스는 샘플에서 가져오고 대상은 드롭 위치에서 가져옵니다.
+- 샘플이 금인 경우 동일한 원래 용기에 로드된 금 더미가 이동됩니다. 다른 유형의 항목은 그대로 유지됩니다. Print는 후속 직접 조치만 설명합니다.
+
+```csharp
+UO.MassMove(350, 0);
+UO.Print("Drag one sample item to the destination container");
+```
+
+<a name="uo-massmove-2-100에서-50-전체-스택-전송---스크립트-기능"></a>
+#### 2. 100에서 50 전체 스택 전송 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 지연은 350 ms로 설정됩니다. 총계는 두 번째 수량 매개변수로 전달되고 전체 연산 50을 개별 항목으로 제한합니다.
+- 소스에 동일한 유형의 100 스택이 포함된 경우 50 전체 스택이 전송됩니다(첫 번째 수동 스택과 다른 스택 49). 각 스택에는 서로 다른 양이 포함될 수 있습니다. 카운터에는 영향을 미치지 않습니다. 단품인 경우 50 단품으로 이전됩니다.
+- 다른 옵션은 없습니다. 첫 번째 캡처 및 할당은 호출 후 마우스로 선택됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var delay = 350;
+    var total = 50;
+    UO.MassMove(delay, total);
+    return null;
+}
+```
+
+<a name="uo-massmove-3-금-종류-선택-및-상자-미리-세팅---시나리오-수업"></a>
+#### 3. 금 종류 선택 및 상자 미리 세팅 - 시나리오 수업
+
+**매개변수와 실행 흐름:**
+
+- goldType - TYPE 골드, ID 별도의 스택이 아닙니다. AddObject는 가슴의 serial를 가슴에 저장합니다. 0x40005678를 ID로 바꾸세요.
+- 지연=350 ms, 수량=50 개별 품목, type=0x0EED, 목적지=가슴. 한도에는 첫 번째 더미가 포함되며 49 이하입니다. 모든 것.
+- x=-1 및 y=-1는 가슴에 자동 배치를 설정합니다(z=0). 이는 모두 7개의 매개변수입니다.
+- 금을 수동으로 드래그하면 대기열이 시작됩니다. 그의 원래 가방이 소스가 될 것입니다. 명시적인 상자가 마우스 재설정 위치를 대체합니다. 다른 유형의 항목은 대기열을 시작하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var goldType = "0x0EED";
+        UO.AddObject("chest", "0x40005678");
+        UO.MassMove(350, 50, goldType, "chest", -1, -1, 0);
+        UO.Print("Now drag one gold stack from the source bag");
+        return null;
+    }
+}
+```
+
+<a name="uo-massmove-4-마우스로-샘플을-선택하되-사전에-기반을-설정---직접-스크립트"></a>
+#### 4. 마우스로 샘플을 선택하되 사전에 기반을 설정 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 지연=350 ms, 수량=0 — 모든 적합한 항목. type=0는 향후 수동 전송에서 유형을 가져옵니다.
+- 목적지=0는 토지를 의미하므로 전체 삼중 x,y,z가 제공됩니다. GetX/GetY/GetZ 여기서는 캐릭터의 현재 위치를 반환합니다.
+- 호출 후 마우스로 샘플을 집어서 떨어뜨립니다. 이 명령은 마우스가 컨테이너 위에 있더라도 해당 항목과 일치하는 다른 항목을 지정된 좌표로 보냅니다. 서버는 토지의 가용성을 확인합니다.
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var z = UO.GetZ();
+UO.MassMove(350, 0, 0, 0, x, y, z);
+```
+
+<a name="uo-massmove-5-알려진-유형의-항목을-최대-10개까지-배낭으로-이동---스크립트-기능"></a>
+#### 5. 알려진 유형의 항목을 최대 10개까지 배낭으로 이동 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Delay=500 — 0.5초; 수량=10 - 전체 작업에 대한 10개의 개별 항목/스택.
+- type=0x0F7A — 항목의 그래픽 유형. 귀하의 유형을 표시해 주십시오. 0x40001234 형식의 일련번호는 여기에 허용되지 않습니다.
+- 목적지=backpack — 캐릭터의 배낭. 좌표는 전송되지 않으므로 그 내부에는 x=-1, y=-1, z=0가 사용됩니다.
+- 소스는 먼저 적절한 항목을 수동으로 전송하여 선택됩니다. 소스가 이미 배낭인 경우 유용하게 휴대할 수 있는 다른 소스 가방을 선택하세요.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MassMove(500, 10, "0x0F7A", "backpack");
+    UO.Print("Drag one matching item from the source chest");
+    return null;
+}
+```
+
+<a name="uo-massmove-6-이미-놓여-있는-아이템을-기준으로-상자-안의-장소를-선택하세요---시나리오-클래스"></a>
+#### 6. 이미 놓여 있는 아이템을 기준으로 상자 안의 장소를 선택하세요 - 시나리오 클래스
+
+**매개변수와 실행 흐름:**
+
+- 먼저, 가슴의 원하는 위치에 항목을 수동으로 배치합니다. 첫 번째 AddObject는 가슴 자체를 선택하고 이를 가슴에 ID 저장합니다. 두 번째는 그 안에 있는 항목을 선택하고 position_sample에 ID를 저장합니다.
+- 컨테이너 내부 항목의 GetX/GetY는 해당 컨테이너 내부의 좌표를 반환합니다. 가슴 창이 화면에서 어디에 위치하는지에 따라 달라지지 않습니다.
+- 지연=350 ms, 수량=50 정수 항목, type=0 소스에서 향후 수동 전송에 의해 결정됨, 대상=chest.
+- x와 y는 가슴 내부의 선택된 위치를 정의하며, 마지막 z=0입니다. position_sample 객체는 좌표를 읽는 역할만 합니다. 마이그레이션되는 소스와 유형은 후속 수동 마이그레이션에 의해 결정됩니다.
+- 배낭의 경우 가슴을 backpack 또는 self로 바꾸세요. 육지의 경우 캐릭터의 현재 위치에 대한 인수 없이 ground 및 UO.GetX(), UO.GetY(), UO.GetZ()와 같은 지도 좌표를 사용합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Print("Select the destination chest");
+        UO.AddObject("chest");
+        UO.Print("Select an item already at the desired position inside that chest");
+        UO.AddObject("position_sample");
+        var x = UO.GetX("position_sample");
+        var y = UO.GetY("position_sample");
+        UO.MassMove(350, 50, 0, "chest", x, y, 0);
+        UO.Print("Drag one source item to start the transfer");
+        return null;
+    }
+}
+```
+
+<a name="uo-massmove-7-가슴에서-땅바닥까지-마우스로-장소-선택---직접-스크립트"></a>
+#### 7. 가슴에서 땅바닥까지: 마우스로 장소 선택 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 지연=350 — 후속 요청 사이에 최소 350ms가 걸립니다. 수량=50 - 샘플을 포함하여 최대 50 개별 항목/전체 스택; 이는 동일한 스택의 50 장치가 아닙니다.
+- MassMove를 활성화한 후 열린 상자에서 아이템을 집어 마우스로 바닥에 놓습니다. 그 유형과 원래 가슴은 패턴에 따라 결정됩니다. 세계 X/Y/Z 목적지는 이 재설정 위치에 기억됩니다.
+- 이 상자에서 로드된 동일한 유형의 나머지 아이템은 지상의 동일한 지점으로 보내집니다. 중첩된 가방 및 기타 유형의 내용물은 영향을 받지 않습니다. 일치하는 모든 항목에 대해 50를 0로 바꿉니다.
+- MassMove에는 반환 값이 없습니다. 모드가 활성화된 후 절차가 종료되고 대기열은 클라이언트에서 계속 작동합니다. 최종 메시지에는 서버 확인이 아닌 전송된 요청이 포함됩니다. 남은 대기열을 취소하려면 UO.MassMove()를 호출하세요.
+
+```csharp
+UO.MassMove(350, 50);
+UO.Print("Drag one item from the chest onto the ground");
+```
+
+---
+
+<a name="uo-moveitem"></a>
+## UO.MoveItem
+
+[Українська](UO-Topic-items#uo-moveitem) · [Русский](RU-UO-Topic-items#uo-moveitem) · [English](EN-UO-Topic-items#uo-moveitem) · [Deutsch](DE-UO-Topic-items#uo-moveitem) · [Français](FR-UO-Topic-items#uo-moveitem) · [Italiano](IT-UO-Topic-items#uo-moveitem) · [Español](ES-UO-Topic-items#uo-moveitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-moveitem) · [日本語](JA-UO-Topic-items#uo-moveitem) · [한국어](KO-UO-Topic-items#uo-moveitem)
+
+<a name="uo-moveitem-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.MoveItem(object? arg0);
+int UO.MoveItem(object? arg0, object? arg1);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+```
+
+serial로 하나의 특정 아이템/스택을 운반합니다. 포획하여 컨테이너나 땅에 떨어뜨립니다.
+
+<a name="uo-moveitem-매개변수"></a>
+### 매개변수
+
+- `id` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+- `item` — 특정 항목/문자의 일련번호: 숫자, 16진수/10진수 문자열, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus 또는 저장된 이름 AddObject. 이것은 type이 아닙니다. 개체를 로드해야 합니다. 작업 전에 Exists를 확인하세요.
+- `amount` — 한 스택 안에 있는 단위 수입니다. 0 또는 음수 값은 전체 스택을 의미합니다. 긍정적인 것은 사용 가능한 수량에 의해 제한됩니다. MassMove를 제한하는 것은 스택 수가 아닙니다. 기본값은 0입니다.
+- `targetContainer` — 컨테이너의 일련번호 또는 세트 이름 AddObject; backpack/self/my 배낭을 선택하고, receiving/catchbag - SetCatchBag를 선택하고, 배낭이 없으면 배낭을 선택합니다. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus는 올바른 컨테이너로 확인되면 유효합니다. ground 또는 0는 토지를 명시적으로 선택합니다. -1—동일한 배낭 선택기. 알 수 없거나 지정되지 않은 이름으로 인해 항목이 캡처되기 전에 오류가 발생합니다. 목적지 인수가 없으면 배낭이 사용됩니다.
+- `container` — 컨테이너의 일련번호 또는 세트 이름 AddObject; backpack/self/my 배낭을 선택하고, receiving/catchbag - SetCatchBag를 선택하고, 배낭이 없으면 배낭을 선택합니다. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus는 올바른 컨테이너로 확인되면 유효합니다. ground 또는 0는 토지를 명시적으로 선택합니다. -1—동일한 배낭 선택기. 알 수 없거나 지정되지 않은 이름으로 인해 항목이 캡처되기 전에 오류가 발생합니다. 목적지 인수가 없으면 배낭이 사용됩니다.
+- `x` — 컨테이너 포함 — 검프에 X, 기본값 65535(자동). 지상에 있을 때 - 월드 X, 기본 캐릭터 X.
+- `y` - Y 검프 또는 세계 Y; 기본값은 컨테이너의 경우 65535, 랜드의 경우 Y 문자입니다.
+- `z` — 기본적으로 컨테이너의 높이는 0 또는 지면에 있는 캐릭터의 Z입니다.
+- `timeout` — 일곱 번째 인수: 최대 대기 시간(ms), 기본값 1000; 음수 값은 0와 같습니다. 여덟 번째 waitConfirmation=true에만 사용됩니다.
+- `waitConfirmation` — 여덟 번째 인수: true/1에는 관찰된 세계 변화에 대한 기대가 포함됩니다. false/0(기본값)은 요청 전송 결과를 반환합니다.
+
+<a name="uo-moveitem-반환값"></a>
+### 반환값
+
+int 1 — 클라이언트가 캡처 및 재설정 요청을 수락했습니다. 0—요청을 완료할 수 없습니다. waitConfirmation=true 경우 컨테이너/좌표의 관찰 가능한 변경 또는 원래 스택의 감소가 추가로 필요합니다. 이는 새로운 스택의 serial도 아니고 전송된 아이템의 개수도 아닙니다. 서버 운영을 거부할 수 있습니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-moveitem-동작"></a>
+### 동작
+
+- 1부터 8까지의 모든 인수 길이가 지원됩니다. x가 주어지면 y/z를 생략할 수 있습니다. 설명된 기본값이 사용됩니다.
+- 알려진 대상 이름은 캡처 전에 확인됩니다. 접지의 경우 명시적으로 ground/0를 사용하세요. 이름에 오타가 있어도 해당 항목을 바닥에 던져서는 안 됩니다.
+- 아이템은 상자, 가방 또는 배낭에 있을 수 있습니다. ground는 원래 컨테이너에 관계없이 지상에 목적지를 설정합니다. 첫 번째 인수는 가슴이나 type가 아닌 항목 자체의 serial을 지정합니다. 팀은 태클 자체를 수행합니다. 먼저 마우스로 항목을 잡을 필요가 없습니다.
+- DropCheckCoord가 켜지면 2셀을 넘어 땅에 투기가 거부됩니다. 서버는 추가로 공간 가용성을 확인합니다. X/Y - 검프 픽셀이 아닌 셀을 매핑합니다. Z—네거티브를 포함한 선택한 표면의 높이. 컨테이너의 경우 X/Y는 여전히 용기 내부의 장소를 의미합니다.
+- 확인을 기다리는 것은 클라이언트 세계의 상태를 사용합니다. 부분 스택의 경우 수량 감소, 전체의 경우 컨테이너, 지상의 경우 또 다른 X/Y/Z. 컨테이너 내부에서 검프의 정확한 위치는 이러한 예상으로 확인되지 않습니다. 스택이 사라지거나 병합되면 확인이 복잡해질 수 있습니다.
+- 이는 별도의 거래 ID 확인이 아닙니다. 항목이 이미 동일한 컨테이너에 있는 경우 컨테이너를 일치한다고 해서 Gump 내에서 새로운 이동이 증명되지는 않습니다.
+
+<a name="uo-moveitem-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-moveitem-1-배낭-속-아이템-전체가-다이렉트-스크립트입니다"></a>
+#### 1. 배낭 속 아이템 전체가 다이렉트 스크립트입니다
+
+**매개변수와 실행 흐름:**
+
+- 전리품 - 이름 AddObject; 금액이 누락되었으며 0과 같습니다. 목적지는 배낭입니다.
+- 특정 유형의 모든 항목이 아닌 하나의 항목/스택이 전송됩니다.
+
+```csharp
+var ok = UO.MoveItem("loot");
+UO.Print("Move request: " + Convert.ToString(ok));
+```
+
+<a name="uo-moveitem-2-특정-가슴-위치에-대한-스택의-일부---스크립트-기능"></a>
+#### 2. 특정 가슴 위치에 대한 스택의 일부 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- amount=10 한 스택의 단위, chest는 컨테이너의 이름, x/y=60/70, 검프 내부, z=0.
+- 수량에 MassMove에서 채택한 "10스택" 값이 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.MoveItem("loot", 10, "chest", 60, 70, 0);
+    return null;
+}
+```
+
+<a name="uo-moveitem-3-캐릭터-아래-토지는-시나리오-클래스입니다"></a>
+#### 3. 캐릭터 아래 토지는 시나리오 클래스입니다.
+
+**매개변수와 실행 흐름:**
+
+- ground는 토지를 명시적으로 선택합니다. 누락된 X/Y/Z는 캐릭터에서 가져옵니다.
+- 다른 지점의 경우 범위와 DropCheckCoord를 고려하여 세계 좌표를 전달합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ok = UO.MoveItem("loot", 0, "ground");
+        return null;
+    }
+}
+```
+
+<a name="uo-moveitem-4-가슴부터-캐릭터-옆-땅바닥까지---직접-대본"></a>
+#### 4. 가슴부터 캐릭터 옆 땅바닥까지 - 직접 대본
+
+**매개변수와 실행 흐름:**
+
+- ground_item - 선택한 아이템을 열린 상자에 serial 저장합니다. 원래 상자는 별도의 매개변수로 전달되지 않습니다. amount=0는 전체 스택을 가져옵니다. 예를 들어, 10는 이 스택의 최대 10개 단위를 차지합니다.
+- ground는 토지를 명확하게 선택합니다. x/y — 문자로부터 X를 따라 한 셀에 있는 셀의 절대 좌표입니다. z는 문자에서 따온 것이며 인접한 표면의 높이가 같은 경우에 적합합니다. 계단, 테이블, 기타 바닥에 원하는 표면의 실제 Z를 설정하세요.
+- sent=1는 클라이언트가 요청을 보내는 것을 의미합니다. 여덟 번째 매개변수가 없으면 서버 확인이 예상되지 않습니다. 0 값은 요청이 실패했음을 의미합니다. 이것은 숫자 플래그입니다 int 1/0: check sent != 0 또는 sent == 0; bool와의 비교는 유효하지 않습니다.
+- 발에서 직접 재설정하려면 UO.MoveItem('ground_item', 0, 'ground')이면 충분합니다. 세 좌표는 모두 캐릭터에서 가져옵니다. 상자 안에 배치하려면 ground 대신 serial/상자 이름과 검프 좌표를 지정하세요.
+
+```csharp
+UO.AddObject("ground_item");
+var x = UO.GetX() + 1;
+var y = UO.GetY();
+var z = UO.GetZ();
+var sent = UO.MoveItem("ground_item", 0, "ground", x, y, z);
+if (Truth(sent == 1))
+{
+    UO.Print("Ground move request sent");
+}
+else
+{
+    UO.Print("Ground move request was not sent");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-moveitem-5-관찰-가능한-확인-요청---스크립트-기능"></a>
+#### 5. 관찰 가능한 확인 요청 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- waitConfirmation=true이므로 timeout=1500ms가 사용됩니다. x/y=-1 — 자동 배치.
+- 0는 이미 전송된 요청에 대한 시간 초과를 나타낼 수 있습니다. 맹목적으로 전송을 반복하지 마십시오. 먼저 상품의 현재 상태를 확인해주세요.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.MoveItem("loot", 0, "backpack", -1, -1, 0, 1500, true);
+    if (Truth(ok == 0))
+    {
+        UO.Print("Move was rejected or not confirmed");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+---
+
+<a name="uo-moveitems"></a>
+## UO.MoveItems
+
+[Українська](UO-Topic-items#uo-moveitems) · [Русский](RU-UO-Topic-items#uo-moveitems) · [English](EN-UO-Topic-items#uo-moveitems) · [Deutsch](DE-UO-Topic-items#uo-moveitems) · [Français](FR-UO-Topic-items#uo-moveitems) · [Italiano](IT-UO-Topic-items#uo-moveitems) · [Español](ES-UO-Topic-items#uo-moveitems) · [繁體中文](ZH-TW-UO-Topic-items#uo-moveitems) · [日本語](JA-UO-Topic-items#uo-moveitems) · [한국어](KO-UO-Topic-items#uo-moveitems)
+
+<a name="uo-moveitems-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.MoveItems(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+```
+
+모든 적합한 품목을 한 컨테이너에서 다른 컨테이너로 또는 지상으로 직접 옮깁니다. 항목은 graphic 및 hue에 의해 선택됩니다. 각 스택은 완전히 전송됩니다. 이것은 물건을 옮기는 것이지 캐릭터 걷기나 MassMove의 대화형 활성화가 아닙니다.
+
+<a name="uo-moveitems-매개변수"></a>
+### 매개변수
+
+- `Container` — backpack, "backpack", 이름 AddObject 또는 hex-ID와 같은 소스 컨테이너의 일련 번호입니다. 콘텐츠가 이미 다운로드되어 있어야 합니다. 0은 유효한 출처가 아닙니다. ground는 캐릭터 주변의 사물을 선택하지 않습니다. 배낭의 경우 self 대신 backpack를 사용하세요.
+- `ItemsType` - 그래픽 항목(예: 0x0EED) - 금. ID 사물도 아니고 mobile 몸도 아닙니다. 음수 또는 0xFFFF - 모든 유형. 배열/유형 마스크는 허용되지 않습니다.
+- `ItemsColor` — Hue 것들. -1(또는 기타 음수) 및 0xFFFF - 모두; 0 - hue 0에만 해당됩니다. serial도 아니고 악명도 아닙니다.
+- `MoveIntoID` — 대상 컨테이너 또는 개체 별칭의 일련 번호입니다. 배낭용 - backpack. 토지의 경우 - 숫자 0 (또한 ground/"ground"/UO.Ground()). 소스와 대상이 달라야 합니다. - 이 명령에서 1는 backpack의 약자가 아닙니다. Self - serial mobile 배낭을 자동으로 교체하는 대신.
+- `X` — 0이 아닌 컨테이너의 경우 검프 내부의 위치입니다. -1,-1 배치는 서버에 맡기세요. 지상 - 세계 좌표 0..65535, 둘 다 필수이며 음수가 아닙니다. 게임 세계의 화면 픽셀도 아니고 경로의 끝점도 아닙니다.
+- `Y` — 0이 아닌 컨테이너의 경우 검프 내부의 위치입니다. -1,-1 배치는 서버에 맡기세요. 지상 - 세계 좌표 0..65535, 둘 다 필수이며 음수가 아닙니다. 게임 세계의 화면 픽셀도 아니고 경로의 끝점도 아닙니다.
+- `Z` — 지상에 배치했을 때 세계의 높이. 사이트의 실제 고도를 사용합니다(프로토콜 범위 -128..127). 컨테이너 예시에서는 0를 표시하세요. 이것은 장비 레이어 인덱스가 아닙니다.
+- `DelayMS` — 승인된 요청 간의 지연 시간(밀리초)입니다. 실제로는 max(GrabDelay, max(0, DelayMS)); 마지막 전송이 전송된 후에도 대기 시간이 있습니다. 350는 350 항목을 의미하지 않으며 350ms 안에 확인을 보장하지 않습니다.
+
+<a name="uo-moveitems-반환값"></a>
+### 반환값
+
+등록 object? 하나 이상의 전송 요청이 승인되면 실제로는 int 1/true를 반환하고, 그렇지 않으면 0/false를 반환합니다. 이는 항목 수나 모든 경기가 이월된다는 보장이 아닙니다. 서버가 응답한 후 내용을 확인하세요. 긴급 취소는 절차를 중단하며 false를 반환할 필요가 없습니다.
+
+<a name="uo-moveitems-동작"></a>
+### 동작
+
+- 8개의 인수가 모두 필요합니다. 원래 컨테이너의 직계 하위 목록은 한 번 생성됩니다. 재귀 순회가 없습니다. 가방이 목록에 포함되면 포장을 풀지 않고 내용물과 함께 하나의 항목으로 이동됩니다.
+- 각 경기의 현재 스택 전체를 가져옵니다. 항목 또는 단위 수에 대한 제한은 이 명령으로 설정되지 않습니다. 이러한 시나리오는 [UO.MassMove](KO-UO-Topic-items#uo-massmove)를 참조하세요. Ignore는 이 샘플의 추가 필터로 사용되지 않습니다.
+- 각 작업 전에 항목이 여전히 원래 컨테이너에 있는지 다시 확인합니다. 컨테이너 자체/하위 항목을 중첩하는 것을 금지하고 항목을 사용할 수 없으면 건너뛰게 될 수 있습니다. 대기열은 트랜잭션이 아닙니다. 이미 제출된 작업은 롤백되지 않습니다.
+- 소스=0인 경우 동일한 소스/대상 또는 음수 X/Y 접지는 0를 반환하고 오류를 보고합니다. 서버는 해상도, 범위, 용량 및 최종 결과를 결정합니다. 들어 올려진 물건과 동시에 다른 작업을 수행하지 마십시오.
+
+<a name="uo-moveitems-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-moveitems-1-선택한-상자에서-배낭으로-금을-모으십시오---직접-스크립트"></a>
+#### 1. 선택한 상자에서 배낭으로 금을 모으십시오 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 0x0EED - type 골드; -1 ~ ItemsColor - 모든 hue. -1,-1 이후 backpack는 지면이 아닌 검프에서의 자동 위치입니다. 350 ms - GrabDelay을 고려한 최소 원하는 지연입니다. 모든 직선 더미의 금은 전체로 간주됩니다.
+
+```csharp
+var source = Asc(UO.GetSerial("lasttarget"), 0);
+if (Truth(source == 0) || Truth(source == UO.Backpack()) || !(Truth(UO.Exists(source))))
+{
+    return null;
+}
+var sent = UO.MoveItems(source, 0x0EED, -1, "backpack", -1, -1, 0, 350);
+if (Truth(Truth(sent) == false))
+{
+    UO.Print("No gold transfer request was accepted");
+}
+
+int Asc(object? value, int fallback = 0) { string text = Convert.ToString(value) ?? ""; if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase)) return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback; return int.TryParse(text, out int number) ? number : fallback; }
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-moveitems-2-가슴-검프의-지정된-위치에-붕대를-놓습니다---스크립트-기능"></a>
+#### 2. 가슴 검프의 지정된 위치에 붕대를 놓습니다 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 0x0E21 - 인체가 아닌 붕대. backpack는 소스이고, 대상은 가슴의 serial입니다. 모든 경기는 한 점으로 진행됩니다 30,40; 서버는 스택을 병합하거나 위치를 조정할 수 있습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var destination = Asc(UO.GetSerial("lasttarget"), 0);
+    if (Truth(destination == 0) || Truth(destination == UO.Backpack()) || !(Truth(UO.Exists(destination))))
+    {
+        return null;
+    }
+
+    var sent = UO.MoveItems("backpack", 0x0E21, -1, destination, 30, 40, 0, 350);
+    if (Truth(sent != 0))
+    {
+        UO.Print("Transfer requested; verify the destination contents");
+    }
+
+    return null;
+}
+
+int Asc(object? value, int fallback = 0)
+{
+    string text = Convert.ToString(value) ?? "";
+    if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
+        return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
+    return int.TryParse(text, out int number) ? number : fallback;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-moveitems-3-선택한-type의-모든-직선-스택을-바닥에-나란히-놓습니다---시나리오-클래스"></a>
+#### 3. 선택한 type의 모든 직선 스택을 바닥에 나란히 놓습니다. - 시나리오 클래스
+
+**매개변수와 실행 흐름:**
+
+- itemType는 수량이 아닌 유형을 지정합니다. 모든 직선 스택은 배낭에 들어 있습니다. X+1/Y/Z는 동일한 높이에 있는 인접 지점의 예입니다. 경사면/벽의 경우 올바른 좌표를 선택하세요. 0 월드 모드에는 할당이 필요합니다. true는 수락된 요청에 대해서만 말하고, 출시된 배낭에 대해서는 말하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (!(Truth(DropTypeBesideMe(0x0EED))))
+        {
+            UO.Print("No ground drop request was accepted");
+        }
+
+        return null;
+    }
+
+    dynamic DropTypeBesideMe(dynamic itemType)
+    {
+        if (!(Truth(UO.Connected())) || Truth(UO.Dead()))
+        {
+            return false;
+        }
+
+        var x = UO.GetX() + 1;
+        var y = UO.GetY();
+        var z = UO.GetZ();
+        return UO.MoveItems("backpack", itemType, -1, 0, x, y, z, 350);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-name"></a>
+## UO.Name
+
+[Українська](UO-Topic-items#uo-name) · [Русский](RU-UO-Topic-items#uo-name) · [English](EN-UO-Topic-items#uo-name) · [Deutsch](DE-UO-Topic-items#uo-name) · [Français](FR-UO-Topic-items#uo-name) · [Italiano](IT-UO-Topic-items#uo-name) · [Español](ES-UO-Topic-items#uo-name) · [繁體中文](ZH-TW-UO-Topic-items#uo-name) · [日本語](JA-UO-Topic-items#uo-name) · [한국어](KO-UO-Topic-items#uo-name)
+
+<a name="uo-name-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+string UO.Name();
+```
+
+캐릭터의 이름을 읽습니다.
+
+<a name="uo-name-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-name-반환값"></a>
+### 반환값
+
+string은 클라이언트에게 알려진 이름입니다. 빈 문자열은 비어 있거나 알 수 없는 값 또는 객체가 없음을 의미합니다. serial 또는 프로필 경로가 아닙니다. 게임 이름/제목은 언어 IDE로 번역되지 않습니다.
+
+<a name="uo-name-동작"></a>
+### 동작
+
+- 이미 수신된 로컬 데이터를 읽습니다. 요청은 공개 상태가 아니며 서버가 업데이트를 보내도록 강제하지 않습니다. 사망, 맵 전환 또는 객체 삭제 후 두 호출 사이에 값이 변경될 수 있습니다.
+- 이는 읽기 기능입니다. 결과를 변수에 할당하면 스냅샷이 저장됩니다. 캐릭터의 특성은 바뀌지 않습니다. 이름은 대소문자를 구분하지 않습니다. 필요한 수의 인수와 함께 표시된 형식을 정확하게 사용하십시오.
+
+<a name="uo-name-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-name-1-로그인-후-텍스트-표시---직접-스크립트"></a>
+#### 1. 로그인 후 텍스트 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 매개변수 없음: self를 읽습니다.
+- 빈 문자열은 명시적으로 처리됩니다. 이것은 "0" 텍스트가 아닙니다.
+
+```csharp
+var text = UO.Name();
+if (Truth(text != ""))
+{
+    UO.Print(text);
+}
+else
+{
+    UO.Print("Text is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-name-2-로그-메시지에-텍스트-추가---스크립트-기능"></a>
+#### 2. 로그 메시지에 텍스트 추가 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 당신의 캐릭터가 읽혀지고, 그 값은 라인으로 저장됩니다.
+- + 연산자는 문자열을 결합합니다. 이 결과에는 Convert.ToString가 필요하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.Name();
+    UO.Print("Player имя: " + text);
+    return null;
+}
+```
+
+<a name="uo-name-3-두-스냅샷-비교---시나리오-클래스"></a>
+#### 3. 두 스냅샷 비교 - 시나리오 클래스
+
+**매개변수와 실행 흐름:**
+
+- 두 호출 모두 self를 참조합니다. UO.Wait는 일시 정지 1000ms를 설정합니다.
+- 그 차이는 데이터를 업데이트하거나 세상을 떠나는 것을 의미할 수 있습니다. 이 예에서는 이름이나 제목을 변경하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.Name();
+        await Delay(1000);
+        var current = UO.Name();
+        if (Truth(previous != current))
+        {
+            UO.Print("Updated text: " + current);
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-picking"></a>
+## UO.Picking
+
+[Українська](UO-Topic-items#uo-picking) · [Русский](RU-UO-Topic-items#uo-picking) · [English](EN-UO-Topic-items#uo-picking) · [Deutsch](DE-UO-Topic-items#uo-picking) · [Français](FR-UO-Topic-items#uo-picking) · [Italiano](IT-UO-Topic-items#uo-picking) · [Español](ES-UO-Topic-items#uo-picking) · [繁體中文](ZH-TW-UO-Topic-items#uo-picking) · [日本語](JA-UO-Topic-items#uo-picking) · [한국어](KO-UO-Topic-items#uo-picking)
+
+<a name="uo-picking-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.Picking();
+```
+
+클라이언트의 커서가 주운 아이템에 의해 점유되어 있는지 확인합니다.
+
+<a name="uo-picking-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-picking-반환값"></a>
+### 반환값
+
+int 1 - ItemHold.활성화된 세트; 0 - 설치되지 않았습니다. 이는 ID이나 서버 전달 확인이 아닌 클라이언트 상태입니다. 마우스나 다른 스크립트로 선택한 개체가 고려됩니다.
+
+명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
+
+<a name="uo-picking-동작"></a>
+### 동작
+
+- 독서는 물건을 집거나 떨어뜨리는 것이 아닙니다.
+- 직접 전송하려면 Drag/DragItem 결과도 확인하세요. 다른 사람의 바쁜 커서가 원하는 항목을 성공적으로 가져왔다는 의미는 아닙니다.
+
+<a name="uo-picking-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-picking-1-상태-표시---직접-스크립트"></a>
+#### 1. 상태 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 논쟁이 없습니다.
+- 1 또는 0이 표시됩니다.
+
+```csharp
+UO.Print(Convert.ToString(UO.Picking()));
+```
+
+<a name="uo-picking-2-그립-전-사용-중인-손-확인---스크립트-기능"></a>
+#### 2. 그립 전 사용 중인 손 확인 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 하나의 인수 Drag는 전체 스택을 의미하며 시간 초과=0입니다.
+- Picking 클라이언트의 공유 커서를 확인합니다. 동시에 두 개의 독립적인 마이그레이션을 실행하지 마십시오.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Picking() == 0))
+    {
+        if (Truth(UO.Drag("loot")))
+        {
+            var dropped = UO.DropItem("backpack", -1, -1, 0);
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-picking-3-제한이-있는-자유-커서를-기다립니다---스크립트-클래스"></a>
+#### 3. 제한이 있는 자유 커서를 기다립니다 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 확인은 50 ms의 일시 중지를 통해 최대 20회 반복됩니다.
+- 이 명령은 커서를 해제하거나 다른 사람의 이동을 취소하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tries = 0;
+        while (Truth(UO.Picking()) && Truth(tries < 20))
+        {
+            await Delay(50);
+            tries = tries + 1;
+        }
+
+        if (Truth(UO.Picking()))
+        {
+            UO.Print("Cursor is still occupied");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-receiveobjectname"></a>
+## UO.ReceiveObjectName
+
+[Українська](UO-Topic-items#uo-receiveobjectname) · [Русский](RU-UO-Topic-items#uo-receiveobjectname) · [English](EN-UO-Topic-items#uo-receiveobjectname) · [Deutsch](DE-UO-Topic-items#uo-receiveobjectname) · [Français](FR-UO-Topic-items#uo-receiveobjectname) · [Italiano](IT-UO-Topic-items#uo-receiveobjectname) · [Español](ES-UO-Topic-items#uo-receiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items#uo-receiveobjectname) · [日本語](JA-UO-Topic-items#uo-receiveobjectname) · [한국어](KO-UO-Topic-items#uo-receiveobjectname)
+
+<a name="uo-receiveobjectname-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.ReceiveObjectName(object? arg0);
+void UO.ReceiveObjectName(object? arg0, object? arg1);
+```
+
+원클릭 요청으로 객체의 이름을 요청합니다.
+
+<a name="uo-receiveobjectname-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `timeout` — 선택 사항 int, 밀리초; 기본값은 0입니다. 음수 값은 기대감을 추가하지 않습니다.
+
+<a name="uo-receiveobjectname-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-receiveobjectname-동작"></a>
+### 동작
+
+- Bridge.ReceiveObjectName는 Click(id)를 호출한 다음 GetName(id)가 비어 있을 때까지 max(0,timeout)까지 기다립니다. 25ms 이상 일시 중지하지 마세요. 이미 잘 알려진 이름이 있으면 대기가 즉시 종료됩니다.
+- 타임아웃이 없으면 Click만 실행됩니다. 반환 이름이 없습니다. GetName를 별도로 읽으세요. 대기가 끝나면 시간 초과가 발생할 수 있습니다.
+
+<a name="uo-receiveobjectname-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-receiveobjectname-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 원클릭 요청으로 객체의 이름을 요청합니다.
+
+```csharp
+UO.ReceiveObjectName("lasttarget");
+```
+
+<a name="uo-receiveobjectname-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Bridge.ReceiveObjectName는 Click(id)를 호출한 다음 GetName(id)가 비어 있을 때까지 max(0,timeout)까지 기다립니다. 25ms 이상 일시 중지하지 마세요. 이미 잘 알려진 이름이 있으면 대기가 즉시 종료됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        UO.ReceiveObjectName("lasttarget", 1000);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-receiveobjectname-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 타임아웃이 없으면 Click만 실행됩니다. 반환 이름이 없습니다. GetName를 별도로 읽으세요. 대기가 끝나면 시간 초과가 발생할 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.ReceiveObjectName(id, 1000);
+            UO.Print(UO.GetName(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ticksuse"></a>
+## UO.TicksUse
+
+[Українська](UO-Topic-items#uo-ticksuse) · [Русский](RU-UO-Topic-items#uo-ticksuse) · [English](EN-UO-Topic-items#uo-ticksuse) · [Deutsch](DE-UO-Topic-items#uo-ticksuse) · [Français](FR-UO-Topic-items#uo-ticksuse) · [Italiano](IT-UO-Topic-items#uo-ticksuse) · [Español](ES-UO-Topic-items#uo-ticksuse) · [繁體中文](ZH-TW-UO-Topic-items#uo-ticksuse) · [日本語](JA-UO-Topic-items#uo-ticksuse) · [한국어](KO-UO-Topic-items#uo-ticksuse)
+
+<a name="uo-ticksuse-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.TicksUse();
+```
+
+저장된 마크 TicksUse를 읽습니다.
+
+<a name="uo-ticksuse-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-ticksuse-반환값"></a>
+### 반환값
+
+int — 런타임 시작부터 10분의 1초 안에 UO.Timer를 표시합니다. 0 - 마크가 아직 설정되지 않았거나 처음 10분의 1초에 이벤트가 발생했습니다. 밀리초나 달력 시간이 아닙니다.
+
+<a name="uo-ticksuse-동작"></a>
+### 동작
+
+- ticksUse 필드를 반환합니다. UseObject에 의해 업데이트됩니다. 모든 수동/서버 활동을 자동으로 관찰하는 것은 아닙니다. 명령 자체는 표시를 변경하지 않습니다.
+- UO.Timer() - 이 표시는 10분의 1초 단위로 나이를 계산합니다. 마크는 서로 다른 런타임 간에 비교되지 않습니다.
+
+<a name="uo-ticksuse-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-ticksuse-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 저장된 마크 TicksUse를 읽습니다.
+
+```csharp
+var stamp = UO.TicksUse();
+UO.Print(stamp);
+```
+
+<a name="uo-ticksuse-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ticksUse 필드를 반환합니다. UseObject에 의해 업데이트됩니다. 모든 수동/서버 활동을 자동으로 관찰하는 것은 아닙니다. 명령 자체는 표시를 변경하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var stamp = UO.TicksUse();
+    var ageTenths = UO.Timer() - stamp;
+    UO.Print(ageTenths);
+    return null;
+}
+```
+
+<a name="uo-ticksuse-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- UO.Timer() - 이 표시는 10분의 1초 단위로 나이를 계산합니다. 마크는 서로 다른 런타임 간에 비교되지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.TicksUse();
+        UO.Wait(250);
+        var after = UO.TicksUse();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-updateobject"></a>
+## UO.UpdateObject
+
+[Українська](UO-Topic-items#uo-updateobject) · [Русский](RU-UO-Topic-items#uo-updateobject) · [English](EN-UO-Topic-items#uo-updateobject) · [Deutsch](DE-UO-Topic-items#uo-updateobject) · [Français](FR-UO-Topic-items#uo-updateobject) · [Italiano](IT-UO-Topic-items#uo-updateobject) · [Español](ES-UO-Topic-items#uo-updateobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-updateobject) · [日本語](JA-UO-Topic-items#uo-updateobject) · [한국어](KO-UO-Topic-items#uo-updateobject)
+
+<a name="uo-updateobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.UpdateObject(object? arg0);
+```
+
+이미 로드된 개체에 대한 업데이트를 요청합니다.
+
+<a name="uo-updateobject-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-updateobject-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-updateobject-동작"></a>
+### 동작
+
+- 모바일의 경우 항목 - SingleClick에 대해 RequestMobileStatus(..., true)가 호출됩니다. serial가 두 로컬 테이블 모두에 없으면 아무 작업도 수행되지 않습니다. 알 수 없는 개체를 다운로드하거나 업데이트를 확인하는 것이 아닙니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-updateobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-updateobject-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 이미 로드된 개체에 대한 업데이트를 요청합니다.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.UpdateObject(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-updateobject-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 모바일의 경우 항목 - SingleClick에 대해 RequestMobileStatus(..., true)가 호출됩니다. serial가 두 로컬 테이블 모두에 없으면 아무 작업도 수행되지 않습니다. 알 수 없는 개체를 다운로드하거나 업데이트를 확인하는 것이 아닙니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.UpdateObject(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-updateobject-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.UpdateObject(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-usefromground"></a>
+## UO.UseFromGround
+
+[Українська](UO-Topic-items#uo-usefromground) · [Русский](RU-UO-Topic-items#uo-usefromground) · [English](EN-UO-Topic-items#uo-usefromground) · [Deutsch](DE-UO-Topic-items#uo-usefromground) · [Français](FR-UO-Topic-items#uo-usefromground) · [Italiano](IT-UO-Topic-items#uo-usefromground) · [Español](ES-UO-Topic-items#uo-usefromground) · [繁體中文](ZH-TW-UO-Topic-items#uo-usefromground) · [日本語](JA-UO-Topic-items#uo-usefromground) · [한국어](KO-UO-Topic-items#uo-usefromground)
+
+<a name="uo-usefromground-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.UseFromGround(object? arg0);
+int UO.UseFromGround(object? arg0, object? arg1);
+```
+
+지상/세계에서 주어진 graphic의 객체를 검색하고 즉시 해당 애플리케이션을 호출합니다. 일반적으로 배낭을 여는 등 가까운 물체에 사용됩니다. 이 런타임의 중요한 기능: 검색은 FindType를 기반으로 하며 동일한 body로 mobile도 찾을 수 있습니다. 이는 엄밀히 말하면 항목만 선택하는 것이 아닙니다. 명시적인 반경과 가장 가까운 선택 항목이 있는 항목의 경우 UseType(..., ground, ...)를 사용하세요.
+
+<a name="uo-usefromground-매개변수"></a>
+### 매개변수
+
+- `type` - 필수 graphic. 예를 들어 0x0E75는 배낭입니다. 숫자 또는 숫자 16진수 문자열. 음수/0xFFFF — 모든 graphic. 0x0190(남성) 및 0x0191(여성)과 같은 신체 값은 mobile를 선택할 수 있습니다. type 항목을 대체하지 마세요. 이 양식에서는 두 가지 유형이 동시에 전송되지 않습니다.
+- `color` - 선택 사항 hue, 기본값 - 1(모든 것). 음수/0xFFFF - 모두, 0 - hue 0만. 다른 매개변수는 없습니다. 컨테이너, 거리, 가장 가까운 및 maxZ는 이 명령에 추가되지 않습니다.
+
+<a name="uo-usefromground-반환값"></a>
+### 반환값
+
+int - 발견된 첫 번째 개체의 serial는 UseObject 또는 0에 전달됩니다. 이것은 graphic도 아니고 true/false도 아닌 개체의 개수가 아닙니다. 개체를 찾을 수 있지만 서버에서 해당 개체의 사용을 허용하지 않을 수 있습니다. id != 0 와 예상되는 게임 효과를 별도로 확인하세요.
+
+<a name="uo-usefromground-동작"></a>
+### 동작
+
+- 현재 FindDistance 및 FindVertical를 사용하고 Ignore를 고려합니다. 검색 컨테이너는 ground로 고정되고 중첩된 콘텐츠는 탐색되지 않습니다. 모바일은 self를 제외합니다. 생명/가시성/악명에 대한 별도의 제한은 없습니다.
+- FindItem/FindCount/GetFoundItems를 모든 검색 일치 항목으로 업데이트하지만 첫 번째 결과만 적용합니다. 가장 가까운 것이 보장되지는 않습니다. 월드 객체는 모바일보다 먼저 확인됩니다.
+- 배낭에 있는 아이템을 집거나, 캐릭터를 움직이지 않으며, 서버 응답이나 대상의 종료를 기다리지 않습니다. 일치하는 항목이 없으면 메시지를 인쇄합니다. 아무런 조치 없이 검색하려면 [UO.FindType](KO-UO-Topic-search#uo-findtype)를 사용하세요.
+
+<a name="uo-usefromground-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-usefromground-1-표준-유형의-누워있는-배낭-열기---직접-스크립트"></a>
+#### 1. 표준 유형의 누워있는 배낭 열기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- type만 해당; 모든 hue. 현재 FindDistance/FindVertical가 사용됩니다. bag - 첫 번째 결과의 ID, 반드시 가장 가까운 결과일 필요는 없습니다. 콘텐츠는 서버에서 허용하는 경우에만 열립니다.
+
+```csharp
+var bag = UO.UseFromGround(0x0E75);
+if (Truth(bag != 0))
+{
+    UO.AddObject("ground_bag", bag);
+}
+else
+{
+    UO.Print("No loaded ground backpack matches the search settings");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-usefromground-2-같은-높이-근처에-원하는-색상의-백팩을-적용---스크립트-기능"></a>
+#### 2. 같은 높이 근처에 원하는 색상의 백팩을 적용 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 검색은 두 개의 셀로 제한되며 동일한 Z입니다. 색상 0x0044는 예시로 제공됩니다. 해당 색상을 아이템의 hue로 바꾸세요. 오류가 있어도 설정이 복원됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var oldDistance = UO.FindDistance();
+    var oldZ = UO.FindVertical();
+    try
+    {
+        UO.FindDistance(2);
+        UO.FindVertical(0);
+        var bag = UO.UseFromGround(0x0E75, 0x0044);
+        if (Truth(bag != 0))
+        {
+            UO.AddObject("colored_ground_bag", bag);
+        }
+    }
+    finally
+    {
+        UO.FindDistance(oldDistance);
+        UO.FindVertical(oldZ);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-usefromground-3-명시적-검색-반경을-포함한-전체-기능---스크립트-클래스"></a>
+#### 3. 명시적 검색 반경을 포함한 전체 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 반경은 세 번째 인수 UseFromGround 대신 FindDistance를 지정합니다. 3000 ms — 열기 확인이 아닌 예제를 보는 시간입니다. 창 유형 3 - 컨테이너. 이 검색 결과는 찾기*에 남아 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var selected = OpenGroundBagWithin(2);
+        if (Truth(selected != 0))
+        {
+            await Delay(3000);
+            UO.CloseClientUIWindow(3, selected);
+        }
+
+        return null;
+    }
+
+    dynamic OpenGroundBagWithin(dynamic radius)
+    {
+        var previous = UO.FindDistance();
+        try
+        {
+            UO.FindDistance(radius);
+            return UO.UseFromGround(0x0E75, -1);
+        }
+        finally
+        {
+            UO.FindDistance(previous);
+        }
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useitemonmobile"></a>
+## UO.UseItemOnMobile
+
+[Українська](UO-Topic-items#uo-useitemonmobile) · [Русский](RU-UO-Topic-items#uo-useitemonmobile) · [English](EN-UO-Topic-items#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items#uo-useitemonmobile) · [Français](FR-UO-Topic-items#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items#uo-useitemonmobile) · [Español](ES-UO-Topic-items#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [日本語](JA-UO-Topic-items#uo-useitemonmobile) · [한국어](KO-UO-Topic-items#uo-useitemonmobile)
+
+<a name="uo-useitemonmobile-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.UseItemOnMobile(object? arg0, object? arg1);
+```
+
+캐릭터의 타겟을 준비하고 아이템을 사용합니다.
+
+<a name="uo-useitemonmobile-매개변수"></a>
+### 매개변수
+
+- `ItemSerial` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `TargetSerial` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-useitemonmobile-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-useitemonmobile-동작"></a>
+### 동작
+
+- ExecuteClientApiCompatibility 먼저 브리지WaitTargetObject(TargetSerial)를 호출한 다음 브리지UseObject(ItemSerial)를 호출합니다. 인수는 교환되지 않습니다. 이러한 직접 브리지 호출은 TicksTarget/TicksUse 런타임을 업데이트하지 않습니다.
+- 대상/항목 유형을 확인하지 않으며 커서를 기다리지 않습니다. 사용하기 전에 대상을 준비하면 빠르게 도착하는 대상이 누락되는 것을 방지할 수 있지만 서버는 여전히 해당 작업이 유효한지 여부를 판단합니다.
+
+<a name="uo-useitemonmobile-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-useitemonmobile-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 캐릭터의 타겟을 준비하고 아이템을 사용합니다.
+
+```csharp
+UO.UseItemOnMobile("0x40001234", "self");
+```
+
+<a name="uo-useitemonmobile-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ExecuteClientApiCompatibility 먼저 브리지WaitTargetObject(TargetSerial)를 호출한 다음 브리지UseObject(ItemSerial)를 호출합니다. 인수는 교환되지 않습니다. 이러한 직접 브리지 호출은 TicksTarget/TicksUse 런타임을 업데이트하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.GetSerial("lastobject");
+    var mobile = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
+    {
+        UO.UseItemOnMobile(item, mobile);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useitemonmobile-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 대상/항목 유형을 확인하지 않으며 커서를 기다리지 않습니다. 사용하기 전에 대상을 준비하면 빠르게 도착하는 대상이 누락되는 것을 방지할 수 있지만 서버는 여전히 해당 작업이 유효한지 여부를 판단합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.GetSerial("lastobject");
+        if (Truth(UO.Exists(item)))
+        {
+            UO.UseItemOnMobile(item, "self");
+            UO.Print(UO.Waiting());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useobject"></a>
+## UO.UseObject
+
+[Українська](UO-Topic-items#uo-useobject) · [Русский](RU-UO-Topic-items#uo-useobject) · [English](EN-UO-Topic-items#uo-useobject) · [Deutsch](DE-UO-Topic-items#uo-useobject) · [Français](FR-UO-Topic-items#uo-useobject) · [Italiano](IT-UO-Topic-items#uo-useobject) · [Español](ES-UO-Topic-items#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-useobject) · [日本語](JA-UO-Topic-items#uo-useobject) · [한국어](KO-UO-Topic-items#uo-useobject)
+
+<a name="uo-useobject-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.UseObject(object? arg0);
+```
+
+serial로 객체의 사용을 요청합니다. 브리지 통화 GameActions.DoubleClick; type 항목이 검색되지 않습니다.
+
+<a name="uo-useobject-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-useobject-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-useobject-동작"></a>
+### 동작
+
+- GetObject는 별칭을 허용합니다. 알 수 없는 이름은 -1를 제공합니다. 호출 후 런타임은 TicksUse를 UO.Timer 값으로 업데이트합니다. 서버의 확인이 아닌 요청의 순간입니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-useobject-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-useobject-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- serial로 객체의 사용을 요청합니다. 브리지 통화 GameActions.DoubleClick; type 항목이 검색되지 않습니다.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.UseObject(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- GetObject는 별칭을 허용합니다. 알 수 없는 이름은 -1를 제공합니다. 호출 후 런타임은 TicksUse를 UO.Timer 값으로 업데이트합니다. 서버의 확인이 아닌 요청의 순간입니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.UseObject(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.UseObject(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

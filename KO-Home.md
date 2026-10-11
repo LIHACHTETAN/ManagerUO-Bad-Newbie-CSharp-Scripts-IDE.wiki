@@ -17,10 +17,13 @@
 
 - [Bad Newbie](KO-Bad-Newbie-Features)
 - [프로필 및 설정](KO-Settings-and-Profiles)
-- [Age of Power](KO-Age-of-Power)
 - [카탈로그 및 디렉토리](KO-Reference-Catalogs)
 - [다국어 게임 가이드](KO-Languages)
 
 ## 완전한 디자인 참고서
 
 [C#](KO-CSharp-Complete-Reference) 구성에 대한 전체 참조 - 별도의 완전한 예가 포함된 키워드, 연산자 및 지시어.
+
+## Age of Power
+
+- [샤드 안내](KO-Age-of-Power)

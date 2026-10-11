@@ -7,14 +7,14 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](RU-API-UO-Mount)
+### [UO.Mount](RU-UO-Topic-character-Part-3#uo-mount)
 
 [Персонаж](RU-UO-Topic-character)
 
 Предлагает сесть на лошадь, указав "седло", сделаное командой Dismount.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](RU-API-UO-Sell)
+### [UO.Sell](RU-UO-Topic-shops-vendors#uo-sell)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 

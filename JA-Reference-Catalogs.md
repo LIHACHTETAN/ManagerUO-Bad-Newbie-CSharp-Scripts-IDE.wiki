@@ -17,11 +17,11 @@
 
 ## 理解できない状況がよくある
 
-- **自分を隠したい:** [UseSkill("隠す")](JA-API-UO-UseSkill)。そのためには、self、距離、または知名度を追加しないでください。
-- **スキルをキャラクターに指示したい:** [UseSkill](JA-API-UO-UseSkill) は 1 つの名前を受け取ります。ターゲットはWaitTargetObjectを別途用意します。
-- **移動呪文を使いたいのですが、** [Cast](JA-API-UO-Cast) から名前を取ります [スペルカタログ](JA-Spell-Catalog);ルーンの場合は個別に設定 [ターゲット](JA-API-UO-WaitTargetObject).
-- **フライトを確認したい:** [Flying](JA-API-UO-Flying) はステータスを読み取ります。 [ToggleFly](JA-API-UO-ToggleFly)は切り替えを要求します。
-- **同時に複数の悪名が欲しいです:** [FindNotoriety](JA-API-UO-FindNotoriety) はマスク 5|6 について説明しています。 Cast はそのようなフィルターを受け入れません。
+- **自分を隠したい:** [UseSkill("隠す")](JA-UO-Topic-skills#uo-useskill)。そのためには、self、距離、または知名度を追加しないでください。
+- **スキルをキャラクターに指示したい:** [UseSkill](JA-UO-Topic-skills#uo-useskill) は 1 つの名前を受け取ります。ターゲットはWaitTargetObjectを別途用意します。
+- **移動呪文を使いたいのですが、** [Cast](JA-UO-Topic-magic#uo-cast) から名前を取ります [スペルカタログ](JA-Spell-Catalog);ルーンの場合は個別に設定 [ターゲット](JA-UO-Topic-targeting#uo-waittargetobject).
+- **フライトを確認したい:** [Flying](JA-UO-Topic-character#uo-flying) はステータスを読み取ります。 [ToggleFly](JA-UO-Topic-character-Part-4#uo-togglefly)は切り替えを要求します。
+- **同時に複数の悪名が欲しいです:** [FindNotoriety](JA-UO-Topic-search#uo-findnotoriety) はマスク 5|6 について説明しています。 Cast はそのようなフィルターを受け入れません。
 
 
 [ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)

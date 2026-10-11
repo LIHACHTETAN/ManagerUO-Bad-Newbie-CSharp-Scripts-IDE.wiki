@@ -7,21 +7,21 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](ES-API-UO-PartySay)
+### [UO.PartySay](ES-UO-Topic-party#uo-partysay)
 
 [Grupo](ES-UO-Topic-party)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-say"></a>
-### [UO.Say](ES-API-UO-Say)
+### [UO.Say](ES-UO-Topic-speech-chat#uo-say)
 
 [Voz y chat](ES-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](ES-API-UO-UOSay)
+### [UO.UOSay](ES-UO-Topic-speech-chat#uo-uosay)
 
 [Voz y chat](ES-UO-Topic-speech-chat)
 

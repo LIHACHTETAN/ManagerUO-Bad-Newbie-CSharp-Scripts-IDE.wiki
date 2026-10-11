@@ -4,14 +4,14 @@
 
 [Home](EN-Home) · [Catalogues](EN-Reference-Catalogs) · [API by task](EN-UO-API-by-Topic)
 
-[UO.Buy](EN-API-UO-Buy) · [UO.Sell](EN-API-UO-Sell) · [UO.AutoBuy](EN-API-UO-AutoBuy) · [UO.AutoBuyEx](EN-API-UO-AutoBuyEx) · [UO.AutoSell](EN-API-UO-AutoSell) · [UO.ClearShopList](EN-API-UO-ClearShopList) · [UO.GetShopList](EN-API-UO-GetShopList) · [UO.SendShopReply](EN-API-UO-SendShopReply)
+[UO.Buy](EN-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](EN-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](EN-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](EN-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](EN-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](EN-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](EN-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](EN-UO-Topic-shops-vendors#uo-sendshopreply)
 
 ## What exactly is a list?
 
 - **Named Bad Newbie Lists** are your sets of buy/sell rules in your profile settings. In the buy or sell section, create a list, set a name, add items, and enable the lists you want. The name of the set is chosen by the user; There is no general catalog of titles for everyone.
 - **Rules Buy/AutoBuy and Sell/AutoSell** - changes to the main list (Default). The name argument of Buy/AutoBuyEx is a filter for the product name, NOT the list name. These arguments cannot select an arbitrary named set. New rules are enabled and saved in the profile.
 - **GetShopList** - lines of the already open NPC-seller window, and not a list of your saved rules. If there is no window, the array is empty. ShopBuyRestock/Rstk is the 26 layer of the seller, NOT a purchase rule and not a store opening function.
-- **AllPrice/MassPriceMove** — setting the price for the goods of a personal seller. This is a different scenario; see [UO.AllPrice](EN-API-UO-AllPrice) and [UO.MassPriceMove](EN-API-UO-MassPriceMove).
+- **AllPrice/MassPriceMove** — setting the price for the goods of a personal seller. This is a different scenario; see [UO.AllPrice](EN-UO-Topic-shops-vendors#uo-allprice) and [UO.MassPriceMove](EN-UO-Topic-shops-vendors#uo-masspricemove).
 
 ## Procedure
 

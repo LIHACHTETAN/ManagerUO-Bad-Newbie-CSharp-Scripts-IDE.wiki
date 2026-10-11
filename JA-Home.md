@@ -17,10 +17,13 @@
 
 - [Bad Newbie](JA-Bad-Newbie-Features)
 - [プロフィールと設定](JA-Settings-and-Profiles)
-- [Age of Power](JA-Age-of-Power)
 - [カタログとディレクトリ](JA-Reference-Catalogs)
 - [多言語ゲームガイド](JA-Languages)
 
 ## デザインの完全なリファレンスブック
 
 [C#](JA-CSharp-Complete-Reference) 構成要素 - キーワード、演算子、ディレクティブと個別の完全な例。
+
+## Age of Power
+
+- [シャードガイド](JA-Age-of-Power)

@@ -7,21 +7,21 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](EN-API-UO-AddObject)
+### [UO.AddObject](EN-UO-Topic-items#uo-addobject)
 
 [Items](EN-UO-Topic-items)
 
 The list of objects is located in the Objects tab.
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](EN-API-UO-EasyObject)
+### [UO.EasyObject](EN-UO-Topic-items#uo-easyobject)
 
 [Items](EN-UO-Topic-items)
 
 Outputs the serial of the object in EasyUO format.
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](EN-API-UO-UserObject)
+### [UO.UserObject](EN-UO-Topic-items-Part-2#uo-userobject)
 
 [Items](EN-UO-Topic-items)
 

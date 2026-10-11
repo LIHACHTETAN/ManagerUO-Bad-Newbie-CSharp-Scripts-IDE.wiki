@@ -7,301 +7,301 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-addtojournal"></a>
-### [UO.AddToJournal](IT-API-UO-AddToJournal)
+### [UO.AddToJournal](IT-UO-Topic-journal#uo-addtojournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Stampa il testo trasmesso tramite il bridge SystemMessage/client. In ClassicUO, i comandi elencati utilizzano un registro client.
 
 <a id="api-uo-addtosystemjournal"></a>
-### [UO.AddToSystemJournal](IT-API-UO-AddToSystemJournal)
+### [UO.AddToSystemJournal](IT-UO-Topic-journal#uo-addtosystemjournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Stampa il testo trasmesso tramite il bridge SystemMessage/client. In ClassicUO, i comandi elencati utilizzano un registro client.
 
 <a id="api-uo-addtosystemjournalex"></a>
-### [UO.AddToSystemJournalEx](IT-API-UO-AddToSystemJournalEx)
+### [UO.AddToSystemJournalEx](IT-UO-Topic-journal#uo-addtosystemjournalex)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-changejournallength"></a>
-### [UO.ChangeJournalLength](IT-API-UO-ChangeJournalLength)
+### [UO.ChangeJournalLength](IT-UO-Topic-journal#uo-changejournallength)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-clearjournal"></a>
-### [UO.ClearJournal](IT-API-UO-ClearJournal)
+### [UO.ClearJournal](IT-UO-Topic-journal#uo-clearjournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-clearsystemjournal"></a>
-### [UO.ClearSystemJournal](IT-API-UO-ClearSystemJournal)
+### [UO.ClearSystemJournal](IT-UO-Topic-journal#uo-clearsystemjournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-clientprint"></a>
-### [UO.ClientPrint](IT-API-UO-ClientPrint)
+### [UO.ClientPrint](IT-UO-Topic-client-ui#uo-clientprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Stampa il testo trasmesso tramite il bridge SystemMessage/client. In ClassicUO, i comandi elencati utilizzano un registro client.
 
 <a id="api-uo-colorprint"></a>
-### [UO.ColorPrint](IT-API-UO-ColorPrint)
+### [UO.ColorPrint](IT-UO-Topic-client-ui#uo-colorprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-consoleprint"></a>
-### [UO.ConsolePrint](IT-API-UO-ConsolePrint)
+### [UO.ConsolePrint](IT-UO-Topic-client-ui#uo-consoleprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-deletejournal"></a>
-### [UO.DeleteJournal](IT-API-UO-DeleteJournal)
+### [UO.DeleteJournal](IT-UO-Topic-journal#uo-deletejournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-getgumptextlines"></a>
-### [UO.GetGumpTextLines](IT-API-UO-GetGumpTextLines)
+### [UO.GetGumpTextLines](IT-UO-Topic-gumps#uo-getgumptextlines)
 
 [Finestre Gump](IT-UO-Topic-gumps)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-getjournal"></a>
-### [UO.GetJournal](IT-API-UO-GetJournal)
+### [UO.GetJournal](IT-UO-Topic-journal#uo-getjournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Restituisce il testo della riga di registro salvata. Indice 0 - la riga più recente, quindi al passato. Se l'indice non è disponibile, restituisce una stringa vuota.
 
 <a id="api-uo-getjournalcolor"></a>
-### [UO.GetJournalColor](IT-API-UO-GetJournalColor)
+### [UO.GetJournalColor](IT-UO-Topic-journal#uo-getjournalcolor)
 
 [Journal](IT-UO-Topic-journal)
 
 Restituisce il colore della riga di registro salvata per indice; 0 è la linea più recente. Utilizzare con GetJournal e GetJournalSerial.
 
 <a id="api-uo-getjournalserial"></a>
-### [UO.GetJournalSerial](IT-API-UO-GetJournalSerial)
+### [UO.GetJournalSerial](IT-UO-Topic-journal#uo-getjournalserial)
 
 [Journal](IT-UO-Topic-journal)
 
 Restituisce serial sorgente della riga di registro per indice; 0 è la linea più recente. Questo è il serial del mittente, non l'indice del messaggio.
 
 <a id="api-uo-globalchatactivechannel"></a>
-### [UO.GlobalChatActiveChannel](IT-API-UO-GlobalChatActiveChannel)
+### [UO.GlobalChatActiveChannel](IT-UO-Topic-speech-chat#uo-globalchatactivechannel)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-globalchatchannelslist"></a>
-### [UO.GlobalChatChannelsList](IT-API-UO-GlobalChatChannelsList)
+### [UO.GlobalChatChannelsList](IT-UO-Topic-speech-chat#uo-globalchatchannelslist)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-globalchatjoinchannel"></a>
-### [UO.GlobalChatJoinChannel](IT-API-UO-GlobalChatJoinChannel)
+### [UO.GlobalChatJoinChannel](IT-UO-Topic-speech-chat#uo-globalchatjoinchannel)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-globalchatleavechannel"></a>
-### [UO.GlobalChatLeaveChannel](IT-API-UO-GlobalChatLeaveChannel)
+### [UO.GlobalChatLeaveChannel](IT-UO-Topic-speech-chat#uo-globalchatleavechannel)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-globalchatsendmsg"></a>
-### [UO.GlobalChatSendMsg](IT-API-UO-GlobalChatSendMsg)
+### [UO.GlobalChatSendMsg](IT-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-highjournal"></a>
-### [UO.HighJournal](IT-API-UO-HighJournal)
+### [UO.HighJournal](IT-UO-Topic-journal#uo-highjournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-injournal"></a>
-### [UO.InJournal](IT-API-UO-InJournal)
+### [UO.InJournal](IT-UO-Topic-journal#uo-injournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Cerca nel journal di iniezione corrente dalle righe più recenti a quelle conservate più vecchie, rispettando il cursore del journal impostato dal runtime. Per impostazione predefinita, la corrispondenza delle sottostringhe è **sensibile alle maiuscole**. In caso di successo, il runtime memorizza la riga del journal corrispondente e l'alternativa corrispondente in base zero ID per gli accessori `GetFoundedText*`, `FoundedParamId` e `Line*`.
 
 <a id="api-uo-injournalbetweentimes"></a>
-### [UO.InJournalBetweenTimes](IT-API-UO-InJournalBetweenTimes)
+### [UO.InJournalBetweenTimes](IT-UO-Topic-journal#uo-injournalbetweentimes)
 
 [Journal](IT-UO-Topic-journal)
 
 Converts the absolute `Now()` timestamps to the current journal time window and searches only entries in that interval. The order of `startTime` and `endTime` is normalized by the bridge. On success the matched line and matched pipe-alternative index are stored for `GetFoundedText*`, `FoundedParamId` and `Line*`.
 
 <a id="api-uo-journal"></a>
-### [UO.Journal](IT-API-UO-Journal)
+### [UO.Journal](IT-UO-Topic-journal#uo-journal)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-journalcolor"></a>
-### [UO.JournalColor](IT-API-UO-JournalColor)
+### [UO.JournalColor](IT-UO-Topic-journal#uo-journalcolor)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-journalserial"></a>
-### [UO.JournalSerial](IT-API-UO-JournalSerial)
+### [UO.JournalSerial](IT-UO-Topic-journal#uo-journalserial)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-journaltimer"></a>
-### [UO.JournalTimer](IT-API-UO-JournalTimer)
+### [UO.JournalTimer](IT-UO-Topic-journal#uo-journaltimer)
 
 [Journal](IT-UO-Topic-journal)
 
 Returns the timestamp captured for the journal entry, converted to the same millisecond epoch used by global `Now()`. It does **not** return the age of the message.
 
 <a id="api-uo-lastjournalmessage"></a>
-### [UO.LastJournalMessage](IT-API-UO-LastJournalMessage)
+### [UO.LastJournalMessage](IT-UO-Topic-journal#uo-lastjournalmessage)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-lastmessage"></a>
-### [UO.LastMessage](IT-API-UO-LastMessage)
+### [UO.LastMessage](IT-UO-Topic-journal#uo-lastmessage)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-linetextcolor"></a>
-### [UO.LineTextColor](IT-API-UO-LineTextColor)
+### [UO.LineTextColor](IT-UO-Topic-journal#uo-linetextcolor)
 
 [Journal](IT-UO-Topic-journal)
 
 Restituisce il colore del testo (ombreggiatura) dell'ultima voce di registro trovata.
 
 <a id="api-uo-linetextfont"></a>
-### [UO.LineTextFont](IT-API-UO-LineTextFont)
+### [UO.LineTextFont](IT-UO-Topic-journal#uo-linetextfont)
 
 [Journal](IT-UO-Topic-journal)
 
 Restituisce il carattere ID dell'ultima voce di registro trovata.
 
 <a id="api-uo-lowjournal"></a>
-### [UO.LowJournal](IT-API-UO-LowJournal)
+### [UO.LowJournal](IT-UO-Topic-journal#uo-lowjournal)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-partyprivatemessageto"></a>
-### [UO.PartyPrivateMessageTo](IT-API-UO-PartyPrivateMessageTo)
+### [UO.PartyPrivateMessageTo](IT-UO-Topic-party#uo-partyprivatemessageto)
 
 [Gruppo](IT-UO-Topic-party)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-print"></a>
-### [UO.Print](IT-API-UO-Print)
+### [UO.Print](IT-UO-Topic-client-ui#uo-print)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-sayu"></a>
-### [UO.SayU](IT-API-UO-SayU)
+### [UO.SayU](IT-UO-Topic-speech-chat#uo-sayu)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-serverprint"></a>
-### [UO.ServerPrint](IT-API-UO-ServerPrint)
+### [UO.ServerPrint](IT-UO-Topic-client-ui#uo-serverprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-setjournalline"></a>
-### [UO.SetJournalLine](IT-API-UO-SetJournalLine)
+### [UO.SetJournalLine](IT-UO-Topic-journal#uo-setjournalline)
 
 [Journal](IT-UO-Topic-journal)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-showjournal"></a>
-### [UO.ShowJournal](IT-API-UO-ShowJournal)
+### [UO.ShowJournal](IT-UO-Topic-client-ui#uo-showjournal)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-textprint"></a>
-### [UO.TextPrint](IT-API-UO-TextPrint)
+### [UO.TextPrint](IT-UO-Topic-client-ui#uo-textprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-uoamessage"></a>
-### [UO.UOAMessage](IT-API-UO-UOAMessage)
+### [UO.UOAMessage](IT-UO-Topic-speech-chat#uo-uoamessage)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-uosaycolor"></a>
-### [UO.UOSayColor](IT-API-UO-UOSayColor)
+### [UO.UOSayColor](IT-UO-Topic-speech-chat#uo-uosaycolor)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
 Reads, filters or emits speech/journal data through the registered ClassicUO runtime route.
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](IT-API-UO-WaitingForJournalText)
+### [UO.WaitingForJournalText](IT-UO-Topic-journal#uo-waitingforjournaltext)
 
 [Journal](IT-UO-Topic-journal)
 
 Scans retained journal entries whose `JournalTimer(index)` timestamp is at or after `startTime`, newest first, and waits up to `maxDelay` for a match. Pipe-separated alternatives are checked in order. A successful match stores both the journal line index and the zero-based alternative ID used by `GetFoundedText*`/`FoundedParamId`.
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](IT-API-UO-WaitJournalLine)
+### [UO.WaitJournalLine](IT-UO-Topic-journal#uo-waitjournalline)
 
 [Journal](IT-UO-Topic-journal)
 
 Attende una corrispondenza nel registro finché non si verifica il timeout. Il limite di tempo iniziale è fisso durante la chiamata e non cambia durante lo scrutinio. Il modulo di sistema filtra inoltre i record di sistema. Per approfondimenti utilizzare il risultato della stringa trovata e verificare che l'attesa termini con una corrispondenza.
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](IT-API-UO-WaitJournalLineSystem)
+### [UO.WaitJournalLineSystem](IT-UO-Topic-journal#uo-waitjournallinesystem)
 
 [Journal](IT-UO-Topic-journal)
 

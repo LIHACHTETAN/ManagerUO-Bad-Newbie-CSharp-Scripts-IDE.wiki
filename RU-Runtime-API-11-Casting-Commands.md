@@ -7,35 +7,35 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](RU-API-UO-Cast)
+### [UO.Cast](RU-UO-Topic-magic#uo-cast)
 
 [Магия](RU-UO-Topic-magic)
 
 Отправляет запрос на применение заклинания/навыка. Строковая форма с одним аргументом возвращает 1 при принятии запроса клиентом и 0 при неизвестном имени или отказе. Это не подтверждение успешного эффекта на сервере. Форма с target сначала ставит цель в очередь, затем отправляет действие. Компактные формы с target=0/-1 ищут персонажа по фильтрам; явный serial используется напрямую. Последний флаг UO.Wait/waitTarget включает ожидание расходования очереди target до 1000 мс; при тайм-ауте возвращается 0 и очередь очищается. Флаг не является длительностью в миллисекундах.
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](RU-API-UO-CastAbility)
+### [UO.CastAbility](RU-UO-Topic-magic#uo-castability)
 
 [Магия](RU-UO-Topic-magic)
 
 Активирует способность оружия по её имени или числовому ID. CastAbility является алиасом UseAbility. Возвращает 0 при неверном ID/отсутствии персонажа; принятие запроса не гарантирует успешный удар на сервере.
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](RU-API-UO-CastToObject)
+### [UO.CastToObject](RU-UO-Topic-magic#uo-casttoobject)
 
 [Магия](RU-UO-Topic-magic)
 
 Queues/sets the object target and submits the spell through the ClassicUO cast bridge. The target UO.Wait is cancelled when the cast request itself is rejected so a failed `CastToObject` does not leave a stale target trap behind.
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](RU-API-UO-IsActiveSpellAbility)
+### [UO.IsActiveSpellAbility](RU-UO-Topic-magic#uo-isactivespellability)
 
 [Магия](RU-UO-Topic-magic)
 
 Возвращает true , если указанное заклинание или способность в данный момент активны на персонаже, иначе false .
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](RU-API-UO-TicksSpell)
+### [UO.TicksSpell](RU-UO-Topic-magic#uo-ticksspell)
 
 [Магия](RU-UO-Topic-magic)
 

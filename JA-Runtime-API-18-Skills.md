@@ -7,63 +7,63 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](JA-API-UO-GetSkillCap)
+### [UO.GetSkillCap](JA-UO-Topic-skills#uo-getskillcap)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](JA-API-UO-GetSkillCurrentValue)
+### [UO.GetSkillCurrentValue](JA-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](JA-API-UO-GetSkillLockState)
+### [UO.GetSkillLockState](JA-UO-Topic-skills#uo-getskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](JA-API-UO-GetSkillValue)
+### [UO.GetSkillValue](JA-UO-Topic-skills#uo-getskillvalue)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](JA-API-UO-SetSkillLockState)
+### [UO.SetSkillLockState](JA-UO-Topic-skills#uo-setskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](JA-API-UO-SkillLockState)
+### [UO.SkillLockState](JA-UO-Topic-skills#uo-skilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](JA-API-UO-SkillVal)
+### [UO.SkillVal](JA-UO-Topic-skills#uo-skillval)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](JA-API-UO-TicksSkill)
+### [UO.TicksSkill](JA-UO-Topic-skills#uo-ticksskill)
 
 [スキル](JA-UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](JA-API-UO-UseSkill)
+### [UO.UseSkill](JA-UO-Topic-skills#uo-useskill)
 
 [スキル](JA-UO-Topic-skills)
 

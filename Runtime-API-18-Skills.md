@@ -7,63 +7,63 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](API-UO-GetSkillCap)
+### [UO.GetSkillCap](UO-Topic-skills#uo-getskillcap)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue)
+### [UO.GetSkillCurrentValue](UO-Topic-skills#uo-getskillcurrentvalue)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](API-UO-GetSkillLockState)
+### [UO.GetSkillLockState](UO-Topic-skills#uo-getskilllockstate)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](API-UO-GetSkillValue)
+### [UO.GetSkillValue](UO-Topic-skills#uo-getskillvalue)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](API-UO-SetSkillLockState)
+### [UO.SetSkillLockState](UO-Topic-skills#uo-setskilllockstate)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](API-UO-SkillLockState)
+### [UO.SkillLockState](UO-Topic-skills#uo-skilllockstate)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](API-UO-SkillVal)
+### [UO.SkillVal](UO-Topic-skills#uo-skillval)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](API-UO-TicksSkill)
+### [UO.TicksSkill](UO-Topic-skills#uo-ticksskill)
 
 [Навички](UO-Topic-skills)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](API-UO-UseSkill)
+### [UO.UseSkill](UO-Topic-skills#uo-useskill)
 
 [Навички](UO-Topic-skills)
 

@@ -10,17 +10,17 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| QuestRequest | [UO.QuestRequest](KO-API-UO-QuestRequest) |
-| Quest Arrow | [UO.GetQuestArrow](KO-API-UO-GetQuestArrow) |
-| Virtues Gump | [UO.ReqVirtuesGump](KO-API-UO-ReqVirtuesGump) |
-| UseVirtue | [UO.UseVirtue](KO-API-UO-UseVirtue) |
+| QuestRequest | [UO.QuestRequest](KO-UO-Topic-quests-virtues#uo-questrequest) |
+| Quest Arrow | [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uo-getquestarrow) |
+| Virtues Gump | [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump) |
+| UseVirtue | [UO.UseVirtue](KO-UO-Topic-quests-virtues#uo-usevirtue) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 퀘스트/미덕
 
-[UO.QuestRequest](KO-API-UO-QuestRequest) · [UO.GetQuestArrow](KO-API-UO-GetQuestArrow) · [UO.ReqVirtuesGump](KO-API-UO-ReqVirtuesGump) · [UO.UseVirtue](KO-API-UO-UseVirtue)
+[UO.QuestRequest](KO-UO-Topic-quests-virtues#uo-questrequest) · [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uo-getquestarrow) · [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [UO.UseVirtue](KO-UO-Topic-quests-virtues#uo-usevirtue)
 
 ## 주제에 대한 예
 
@@ -28,7 +28,7 @@
 
 ### UO.GetQuestArrow
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-GetQuestArrow)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-quests-virtues#uo-getquestarrow)
 
 ```csharp
 var arrow = UO.GetQuestArrow();
@@ -42,8 +42,454 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.UseVirtue
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-UseVirtue)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-quests-virtues#uo-usevirtue)
 
 ```csharp
 UO.Print(UO.UseVirtue("Honor"));
+```
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-getquestarrow"></a>
+## UO.GetQuestArrow
+
+[Українська](UO-Topic-quests-virtues#uo-getquestarrow) · [Русский](RU-UO-Topic-quests-virtues#uo-getquestarrow) · [English](EN-UO-Topic-quests-virtues#uo-getquestarrow) · [Deutsch](DE-UO-Topic-quests-virtues#uo-getquestarrow) · [Français](FR-UO-Topic-quests-virtues#uo-getquestarrow) · [Italiano](IT-UO-Topic-quests-virtues#uo-getquestarrow) · [Español](ES-UO-Topic-quests-virtues#uo-getquestarrow) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-getquestarrow) · [日本語](JA-UO-Topic-quests-virtues#uo-getquestarrow) · [한국어](KO-UO-Topic-quests-virtues#uo-getquestarrow)
+
+<a name="uo-getquestarrow-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetQuestArrow();
+dynamic UO.GetQuestArrow(object? arg0);
+```
+
+서버 작업 화살표의 위치를 ​​읽습니다. 서버에서 수신한 화살표가 가리키는 위치를 스크립트가 알 수 있도록 합니다. Track 명령을 읽지 않습니다.
+
+<a name="uo-getquestarrow-매개변수"></a>
+### 매개변수
+
+- `point` - 더 이상 사용되지 않는 선택적 자리 표시자입니다. UO.GetQuestArrow(point) 형식은 호환성을 위해 유지됩니다. 인수는 읽혀지거나 수정되지 않습니다. UO.GetQuestArrow() 및 해당 반환 배열을 사용하세요.
+
+<a name="uo-getquestarrow-반환값"></a>
+### 반환값
+
+배열 [존재함, x, y], 정확히 3개의 정수. [0] - 1 (true), 서버 화살표가 있는 경우, 그렇지 않은 경우 0 (false); [1] - X, [2] - Y. 화살표 없음 [0, 0, 0]. [0] 필드만 부울 속성입니다. 전체 배열이 bool가 아닙니다. 화살표가 여러 개인 경우 먼저 저장된 화살표를 읽으며 ID 선택은 없습니다.
+
+<a name="uo-getquestarrow-동작"></a>
+### 동작
+
+- 서버 및 로컬 화살표는 별도로 저장됩니다. Track(0)은 서버 화살표를 제거하지 않습니다. 그래픽이 없으면 마커가 저장되고 창이 열릴 때 나타납니다. 게임 창을 닫아도 마커는 제거되지 않습니다. 연결을 끊으면 연결이 지워집니다. 서버는 화살표를 이동하거나 제거할 수 있습니다. 좌표는 목표가 달성 가능하다는 것을 증명하지 않습니다.
+- 창 픽셀이 아닌 현재 지도의 셀 좌표입니다. Z 및 카드번호는 허용되지 않습니다. 지도에서 기존 지점을 선택합니다. 팀은 지형을 확인하거나 경로를 계획하거나 움직이는 표적을 따르지 않습니다.
+- 더 이상 사용되지 않는 선택적 자리 표시자입니다. UO.GetQuestArrow(point) 형식은 호환성을 위해 유지됩니다. 인수는 읽혀지거나 수정되지 않습니다. UO.GetQuestArrow() 및 해당 반환 배열을 사용하세요.
+
+<a name="uo-getquestarrow-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getquestarrow-1-직접-신청---직접-스크립트"></a>
+#### 1. 직접 신청 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 먼저 [0]를 선택합니다. 그러면 [1]/[2]는 X/Y로 읽을 수 있습니다. 전체 배열을 serial 또는 bool로 전달하지 마세요.
+
+```csharp
+var arrow = UO.GetQuestArrow();
+if (Truth(Truth(arrow[0]) == true))
+{
+    UO.Print(Convert.ToString(arrow[1]) + ", " + Convert.ToString(arrow[2]));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquestarrow-2-게임-조건---시나리오-기능"></a>
+#### 2. 게임 조건 - 시나리오 기능
+
+**매개변수와 실행 흐름:**
+
+- 서버 화살표의 좌표를 로컬 마커 Track에 복사합니다. 이것은 운동이 아닙니다. 나중에 서버가 화살표를 이동하면 로컬 화살표는 같은 지점에 유지됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var arrow = UO.GetQuestArrow();
+    if (Truth(arrow[0] == 1))
+    {
+        UO.Track(1, arrow[1], arrow[2]);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquestarrow-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- ArrowDistance는 서버 지점까지의 거리 UO.GetDistance(x,y)를 반환하고, 화살표가 없으면 −1를 반환합니다. 최대 2개의 셀 거리에서는 로컬 Track만 제거되고 서버 화살표는 남습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var distance = ArrowDistance();
+        if (Truth(distance >= 0) && Truth(distance <= 2))
+        {
+            UO.Track(0);
+        }
+
+        return null;
+    }
+
+    dynamic ArrowDistance()
+    {
+        var arrow = UO.GetQuestArrow();
+        if (Truth(arrow[0] == 0))
+        {
+            return -1;
+        }
+
+        return UO.GetDistance(arrow[1], arrow[2]);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-questrequest"></a>
+## UO.QuestRequest
+
+[Українська](UO-Topic-quests-virtues#uo-questrequest) · [Русский](RU-UO-Topic-quests-virtues#uo-questrequest) · [English](EN-UO-Topic-quests-virtues#uo-questrequest) · [Deutsch](DE-UO-Topic-quests-virtues#uo-questrequest) · [Français](FR-UO-Topic-quests-virtues#uo-questrequest) · [Italiano](IT-UO-Topic-quests-virtues#uo-questrequest) · [Español](ES-UO-Topic-quests-virtues#uo-questrequest) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-questrequest) · [日本語](JA-UO-Topic-quests-virtues#uo-questrequest) · [한국어](KO-UO-Topic-quests-virtues#uo-questrequest)
+
+<a name="uo-questrequest-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.QuestRequest();
+```
+
+서버작업 메뉴를 요청합니다.
+
+<a name="uo-questrequest-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-questrequest-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-questrequest-동작"></a>
+### 동작
+
+- QuestRequest는 GameActions.RequestQuestMenu(_world)를 게임 스트림에 전달합니다. 팀은 작업을 읽거나 생성하지 않습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+<a name="uo-questrequest-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-questrequest-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 서버작업 메뉴를 요청합니다.
+
+```csharp
+UO.QuestRequest();
+```
+
+<a name="uo-questrequest-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- QuestRequest는 GameActions.RequestQuestMenu(_world)를 게임 스트림에 전달합니다. 팀은 작업을 읽거나 생성하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsOnline()))
+    {
+        UO.QuestRequest();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-questrequest-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.QuestRequest();
+        UO.Wait(500);
+        UO.Print(UO.GetGumpsCount());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-reqvirtuesgump"></a>
+## UO.ReqVirtuesGump
+
+[Українська](UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Русский](RU-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [English](EN-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Deutsch](DE-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Français](FR-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Italiano](IT-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Español](ES-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [日本語](JA-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [한국어](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump)
+
+<a name="uo-reqvirtuesgump-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.ReqVirtuesGump();
+```
+
+캐릭터의 미덕 창을 요청합니다.
+
+<a name="uo-reqvirtuesgump-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-reqvirtuesgump-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-reqvirtuesgump-동작"></a>
+### 동작
+
+- RequestVirtuesGump, 플레이어가 있으면 gumpID=0x1CD, 버튼=1 및 serial 문자로 ReplyGump을 호출합니다. 플레이어가 없으면 요청이 없습니다.
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+<a name="uo-reqvirtuesgump-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-reqvirtuesgump-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 캐릭터의 미덕 창을 요청합니다.
+
+```csharp
+UO.ReqVirtuesGump();
+```
+
+<a name="uo-reqvirtuesgump-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- RequestVirtuesGump, 플레이어가 있으면 gumpID=0x1CD, 버튼=1 및 serial 문자로 ReplyGump을 호출합니다. 플레이어가 없으면 요청이 없습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Self() != 0))
+    {
+        UO.ReqVirtuesGump();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-reqvirtuesgump-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ReqVirtuesGump();
+        UO.Wait(500);
+        UO.Print(UO.GetGumpsCount());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-usevirtue"></a>
+## UO.UseVirtue
+
+[Українська](UO-Topic-quests-virtues#uo-usevirtue) · [Русский](RU-UO-Topic-quests-virtues#uo-usevirtue) · [English](EN-UO-Topic-quests-virtues#uo-usevirtue) · [Deutsch](DE-UO-Topic-quests-virtues#uo-usevirtue) · [Français](FR-UO-Topic-quests-virtues#uo-usevirtue) · [Italiano](IT-UO-Topic-quests-virtues#uo-usevirtue) · [Español](ES-UO-Topic-quests-virtues#uo-usevirtue) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-usevirtue) · [日本語](JA-UO-Topic-quests-virtues#uo-usevirtue) · [한국어](KO-UO-Topic-quests-virtues#uo-usevirtue)
+
+<a name="uo-usevirtue-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.UseVirtue(object? arg0);
+```
+
+미덕의 적용을 요청합니다.
+
+<a name="uo-usevirtue-매개변수"></a>
+### 매개변수
+
+- `VirtueName` — 명예/희생/용맹/연민/정직/겸손/정의/영성을 대소문자 구분 없이, 공백을 제거하고, 또는 double-text ID 1..8로 이름을 지정하세요.
+
+<a name="uo-usevirtue-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1 - 유효한 ID 1..8가 Send_InvokeVirtueRequest를 통해 전송되었습니다. 0 - 알 수 없는 이름/잘못된 ID. 이는 서버 효과를 확인하는 것이 아닙니다.
+
+<a name="uo-usevirtue-동작"></a>
+### 동작
+
+- 이름은 ID에 해당합니다: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. 이 함수의 숫자 구문 분석에서는 0x 변환이 아닌 int.TryParse를 사용합니다.
+- 팀 자체에서는 후속 목표를 설정하거나 미덕 포인트/가용성을 확인하지 않습니다. 이는 서버에 의해 결정됩니다.
+
+<a name="uo-usevirtue-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-usevirtue-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 미덕의 적용을 요청합니다.
+
+```csharp
+UO.Print(UO.UseVirtue("Honor"));
+```
+
+<a name="uo-usevirtue-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 이름은 ID에 해당합니다: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. 이 함수의 숫자 구문 분석에서는 0x 변환이 아닌 int.TryParse를 사용합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.UseVirtue("1"));
+    return null;
+}
+```
+
+<a name="uo-usevirtue-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 팀 자체에서는 후속 목표를 설정하거나 미덕 포인트/가용성을 확인하지 않습니다. 이는 서버에 의해 결정됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var accepted = UO.UseVirtue("Honor");
+        if (Truth(accepted))
+        {
+            UO.Print("Virtue request sent");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

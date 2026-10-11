@@ -7,14 +7,14 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](FR-API-UO-GetNotoriety)
+### [UO.GetNotoriety](FR-UO-Topic-mobiles#uo-getnotoriety)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 
 Renvoie la valeur du notaire mobile avec ObjID (voir.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](FR-API-UO-Notoriety)
+### [UO.Notoriety](FR-UO-Topic-mobiles#uo-notoriety)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 

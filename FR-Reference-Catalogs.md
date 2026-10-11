@@ -17,11 +17,11 @@ Choisissez ce que vous voulez faire. Le catalogue contient de vrais noms et sign
 
 ## Des situations souvent incompréhensibles
 
-- **Je veux me cacher :** [UseSkill("Masquage")](FR-API-UO-UseSkill). Pour ce faire, n'ajoutez pas self, distance ou notoriété.
-- **Je souhaite diriger la compétence vers un personnage :** [UseSkill](FR-API-UO-UseSkill) prend un nom ; la cible prépare WaitTargetObject séparément.
-- **Je souhaite utiliser un sort de mouvement :** [Cast](FR-API-UO-Cast) prend le nom de [catalogue de sorts](FR-Spell-Catalog); Pour la rune, définissez [target](FR-API-UO-WaitTargetObject) séparément.
-- **Je veux vérifier le vol :** [Flying](FR-API-UO-Flying) lit le statut ; [ToggleFly](FR-API-UO-ToggleFly) demande la commutation.
-- **Je veux plusieurs notoriétés en même temps :** [FindNotoriety](FR-API-UO-FindNotoriety) explique le masque 5|6; Cast n'accepte pas de tels filtres.
+- **Je veux me cacher :** [UseSkill("Masquage")](FR-UO-Topic-skills#uo-useskill). Pour ce faire, n'ajoutez pas self, distance ou notoriété.
+- **Je souhaite diriger la compétence vers un personnage :** [UseSkill](FR-UO-Topic-skills#uo-useskill) prend un nom ; la cible prépare WaitTargetObject séparément.
+- **Je souhaite utiliser un sort de mouvement :** [Cast](FR-UO-Topic-magic#uo-cast) prend le nom de [catalogue de sorts](FR-Spell-Catalog); Pour la rune, définissez [target](FR-UO-Topic-targeting#uo-waittargetobject) séparément.
+- **Je veux vérifier le vol :** [Flying](FR-UO-Topic-character#uo-flying) lit le statut ; [ToggleFly](FR-UO-Topic-character-Part-4#uo-togglefly) demande la commutation.
+- **Je veux plusieurs notoriétés en même temps :** [FindNotoriety](FR-UO-Topic-search#uo-findnotoriety) explique le masque 5|6; Cast n'accepte pas de tels filtres.
 
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

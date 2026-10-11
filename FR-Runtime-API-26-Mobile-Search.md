@@ -7,14 +7,14 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](FR-API-UO-FindByNotoriety)
+### [UO.FindByNotoriety](FR-UO-Topic-search#uo-findbynotoriety)
 
 [Rechercher](FR-UO-Topic-search)
 
 Recherche un personnage chargé par distance et masque de notoriété. Renvoie serial ou 0. Accepte les arguments 2 à 32 : distance et jusqu'à 31 valeurs de notoriété. Le masque peut également être transmis sous forme de chaîne ou de tableau ; Des filtres de recherche généraux sont appliqués.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](FR-API-UO-FindMobile)
+### [UO.FindMobile](FR-UO-Topic-search#uo-findmobile)
 
 Recherche le personnage/créature chargé le plus proche à l'aide de filtres de chaîne communs. Le joueur lui-même est exclu.
 

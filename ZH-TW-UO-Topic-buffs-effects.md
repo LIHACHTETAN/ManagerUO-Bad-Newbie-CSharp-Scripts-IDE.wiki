@@ -10,19 +10,19 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Buff Bar | [UO.GetBuffBarInfo](ZH-TW-API-UO-GetBuffBarInfo) |
-| Poison | [UO.Poisoned](ZH-TW-API-UO-Poisoned) |
-| Paralyze | [UO.Paralyzed](ZH-TW-API-UO-Paralyzed) |
-| Frozen | [UO.Frozen](ZH-TW-API-UO-Frozen) |
-| Flying | [UO.Flying](ZH-TW-API-UO-Flying) |
-| 阻力 | [UO.GetResist](ZH-TW-API-UO-GetResist) · [UO.GetPhysicalResist](ZH-TW-API-UO-GetPhysicalResist) · [UO.GetFireResist](ZH-TW-API-UO-GetFireResist) · [UO.GetColdResist](ZH-TW-API-UO-GetColdResist) · [UO.GetPoisonResist](ZH-TW-API-UO-GetPoisonResist) · [UO.GetEnergyResist](ZH-TW-API-UO-GetEnergyResist) |
+| Buff Bar | [UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
+| Poison | [UO.Poisoned](ZH-TW-UO-Topic-character-Part-3#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed) |
+| Frozen | [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) |
+| Flying | [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) |
+| 阻力 | [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 增益條
 
-[UO.GetBuffBarInfo](ZH-TW-API-UO-GetBuffBarInfo)
+[UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ## 關於該主題的範例
 
@@ -30,7 +30,7 @@
 
 ### UO.GetBuffBarInfo
 
-[參數、結果及所有場景](ZH-TW-API-UO-GetBuffBarInfo)
+[參數、結果及所有場景](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[參數、結果及所有場景](ZH-TW-API-UO-Paralyzed)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-3#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -58,4 +58,117 @@ else
 }
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## 完整指令說明
+
+---
+
+<a name="uo-getbuffbarinfo"></a>
+## UO.GetBuffBarInfo
+
+[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+
+<a name="uo-getbuffbarinfo-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.GetBuffBarInfo();
+```
+
+傳回目前角色的增益圖示的快照。
+
+<a name="uo-getbuffbarinfo-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-getbuffbarinfo-傳回值"></a>
+### 傳回值
+
+格式為 type|graphic|remainingMilliseconds|文字的行數組。 remainingMilliseconds=-1 對於 Timer=uint.MaxValue；否則 max(0,Timer-Time.Ticks)。沒有字元/圖示 - 空數組。
+
+<a name="uo-getbuffbarinfo-行為"></a>
+### 行為
+
+- 資料取自Player.BuffIcons.Values，無需向伺服器要求。值remainingMilliseconds指的是客戶端定時器，可能已經過時； -1表示無限期定時器，而不是錯誤。文字可以包含 |字符，因此預計不會只有四個簡單的單字。
+
+<a name="uo-getbuffbarinfo-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getbuffbarinfo-1顯示增益條的快照---直接腳本"></a>
+#### 1。顯示增益條的快照 - 直接腳本
+
+**參數與執行流程：**
+
+- 每行包含type、graphic、定時器餘數和文字。
+
+```csharp
+var buffs = UO.GetBuffBarInfo();
+for (int i = (int)(0); i <= ArrayLength(buffs)-1; i += (int)(1))
+{
+    UO.Print(buffs[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-2已知增益的數量---腳本函數"></a>
+#### 2。已知增益的數量 - 腳本函數
+
+**參數與執行流程：**
+
+- 大小反映了目前客戶端圖示。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var buffs = UO.GetBuffBarInfo();
+    UO.Print(Convert.ToString(ArrayLength(buffs)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-3休息後的新鏡頭劇本課"></a>
+#### 3。休息後的新鏡頭－劇本課
+
+**參數與執行流程：**
+
+- 新的呼叫重新讀取目前集合；舊陣列仍然是快照。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetBuffBarInfo();
+        await Delay(1000);
+        var after = UO.GetBuffBarInfo();
+        UO.Print(Convert.ToString(ArrayLength(before)) + " " + Convert.ToString(ArrayLength(after)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
 ```

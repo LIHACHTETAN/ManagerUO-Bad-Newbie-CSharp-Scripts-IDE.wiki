@@ -7,21 +7,21 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](ZH-TW-API-UO-AddObject)
+### [UO.AddObject](ZH-TW-UO-Topic-items#uo-addobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
 物件清單位於「物件」標籤中。
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](ZH-TW-API-UO-EasyObject)
+### [UO.EasyObject](ZH-TW-UO-Topic-items#uo-easyobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
 以 EasyUO 格式輸出物件的序號。
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](ZH-TW-API-UO-UserObject)
+### [UO.UserObject](ZH-TW-UO-Topic-items-Part-2#uo-userobject)
 
 [物品](ZH-TW-UO-Topic-items)
 

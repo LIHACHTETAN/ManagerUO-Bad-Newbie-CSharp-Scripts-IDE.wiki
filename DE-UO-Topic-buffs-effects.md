@@ -10,19 +10,19 @@ Bedienfeld für Effekte und Statusprüfung. Eine negative Statusprüfung bedeute
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| Buff Bar | [UO.GetBuffBarInfo](DE-API-UO-GetBuffBarInfo) |
-| Poison | [UO.Poisoned](DE-API-UO-Poisoned) |
-| Paralyze | [UO.Paralyzed](DE-API-UO-Paralyzed) |
-| Frozen | [UO.Frozen](DE-API-UO-Frozen) |
-| Flying | [UO.Flying](DE-API-UO-Flying) |
-| Widerstand | [UO.GetResist](DE-API-UO-GetResist) · [UO.GetPhysicalResist](DE-API-UO-GetPhysicalResist) · [UO.GetFireResist](DE-API-UO-GetFireResist) · [UO.GetColdResist](DE-API-UO-GetColdResist) · [UO.GetPoisonResist](DE-API-UO-GetPoisonResist) · [UO.GetEnergyResist](DE-API-UO-GetEnergyResist) |
+| Buff Bar | [UO.GetBuffBarInfo](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
+| Poison | [UO.Poisoned](DE-UO-Topic-character-Part-3#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](DE-UO-Topic-character-Part-3#uo-paralyzed) |
+| Frozen | [UO.Frozen](DE-UO-Topic-character#uo-frozen) |
+| Flying | [UO.Flying](DE-UO-Topic-character#uo-flying) |
+| Widerstand | [UO.GetResist](DE-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](DE-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](DE-UO-Topic-character#uo-getfireresist) · [UO.GetColdResist](DE-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](DE-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](DE-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Buff-Bar
 
-[UO.GetBuffBarInfo](DE-API-UO-GetBuffBarInfo)
+[UO.GetBuffBarInfo](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ## Beispiele zum Thema
 
@@ -30,7 +30,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.GetBuffBarInfo
 
-[Parameter, Ergebnis und alle Szenarien](DE-API-UO-GetBuffBarInfo)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[Parameter, Ergebnis und alle Szenarien](DE-API-UO-Paralyzed)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-character-Part-3#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -58,4 +58,117 @@ else
 }
 
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## Vollständige Befehlsreferenz
+
+---
+
+<a name="uo-getbuffbarinfo"></a>
+## UO.GetBuffBarInfo
+
+[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+
+<a name="uo-getbuffbarinfo-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+dynamic UO.GetBuffBarInfo();
+```
+
+Gibt einen Schnappschuss der Buff-Symbole des aktuellen Charakters zurück.
+
+<a name="uo-getbuffbarinfo-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-getbuffbarinfo-rückgabewert"></a>
+### Rückgabewert
+
+Array von Zeilen im Format type|graphic|remainingMilliseconds|text. remainingMilliseconds=-1 für Timer=uint.MaxValue; sonst max(0,Timer-Time.Ticks). Keine Zeichen/Symbole – leeres Array.
+
+<a name="uo-getbuffbarinfo-verhalten"></a>
+### Verhalten
+
+- Die Daten werden von Player.BuffIcons.Values ​​übernommen, ohne dass eine Anfrage an den Server gestellt wird. Der Wert remainingMilliseconds bezieht sich auf den Client-Timer und ist möglicherweise veraltet; -1 bezeichnet einen unbegrenzten Timer, keinen Fehler. Text kann | enthalten Es wird also nicht erwartet, dass es genau vier einfache Wörter enthält.
+
+<a name="uo-getbuffbarinfo-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-getbuffbarinfo-1-zeigen-sie-einen-schnappschuss-der-buff-leiste-an--direktes-skript"></a>
+#### 1. Zeigen Sie einen Schnappschuss der Buff-Leiste an – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Jede Zeile enthält type, graphic, Timer-Rest und Text.
+
+```csharp
+var buffs = UO.GetBuffBarInfo();
+for (int i = (int)(0); i <= ArrayLength(buffs)-1; i += (int)(1))
+{
+    UO.Print(buffs[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-2-anzahl-bekannter-buffs--skriptfunktion"></a>
+#### 2. Anzahl bekannter Buffs – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Die Größe spiegelt die aktuellen Client-Symbole wider.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var buffs = UO.GetBuffBarInfo();
+    UO.Print(Convert.ToString(ArrayLength(buffs)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getbuffbarinfo-3-frischer-schuss-nach-einer-pause--drehbuchunterricht"></a>
+#### 3. Frischer Schuss nach einer Pause – Drehbuchunterricht
+
+**Parameter und Ablauf:**
+
+- Der neue Aufruf liest den aktuellen Satz erneut; Das alte Array bleibt eine Momentaufnahme.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetBuffBarInfo();
+        await Delay(1000);
+        var after = UO.GetBuffBarInfo();
+        UO.Print(Convert.ToString(ArrayLength(before)) + " " + Convert.ToString(ArrayLength(after)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+}
 ```

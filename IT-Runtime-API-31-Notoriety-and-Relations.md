@@ -7,14 +7,14 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](IT-API-UO-GetNotoriety)
+### [UO.GetNotoriety](IT-UO-Topic-mobiles#uo-getnotoriety)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
 Restituisce il valore notarile mobile con ObjID (vedi.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](IT-API-UO-Notoriety)
+### [UO.Notoriety](IT-UO-Topic-mobiles#uo-notoriety)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 

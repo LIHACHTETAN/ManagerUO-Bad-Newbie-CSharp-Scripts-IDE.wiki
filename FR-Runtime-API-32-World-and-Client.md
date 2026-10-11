@@ -7,56 +7,56 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](FR-API-UO-ActivateHandle)
+### [UO.ActivateHandle](FR-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](FR-UO-Topic-client-ui)
 
 Demande à Windows/SDL d'amener la fenêtre client actuelle au premier plan. Il n’y a ni arguments ni résultats. Il s'agit d'une commande de fenêtre, et non d'un élément, d'une compétence ou d'une application cible ; la mise au point réelle dépend du système de fenêtres.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](FR-API-UO-GetMultiAllParts)
+### [UO.GetMultiAllParts](FR-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [Multis & Maisons](FR-UO-Topic-multis-houses)
 
 Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](FR-API-UO-GetMultiPartsAtPosition)
+### [UO.GetMultiPartsAtPosition](FR-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multis & Maisons](FR-UO-Topic-multis-houses)
 
 Recherche tous les ClassicUO house/multi actuellement chargés et renvoie les composants situés sur la tuile world demandée. Chaque composant utilise la même disposition que `GetMultiAllParts` :
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](FR-API-UO-GetMultis)
+### [UO.GetMultis](FR-UO-Topic-multis-houses#uo-getmultis)
 
 [Multis & Maisons](FR-UO-Topic-multis-houses)
 
 Renvoie un tableau serial d'objets du monde chargés pour lesquels le client définit IsHouse. Il s'agit d'un tableau d'identifiants numériques, pas d'entrées Pascal TMultiItem. Pour des multi-composants spécifiques, utilisez GetMultiAllParts.
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](FR-API-UO-GetWorldCell)
+### [UO.GetWorldCell](FR-UO-Topic-world-geometry#uo-getworldcell)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Renvoie un tableau d'enregistrements d'éléments du monde terrestres, statiques et chargés dans la cellule x, y. Sans carte, la carte actuelle est utilisée. Chaque entrée décrit le type de calque, les propriétés serial, graphic, les coordonnées, la couleur et les données de tuile ; c'est un tableau d'enregistrements, pas une chaîne serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](FR-API-UO-GetWorldItems)
+### [UO.GetWorldItems](FR-UO-Topic-search#uo-getworlditems)
 
 [Rechercher](FR-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](FR-API-UO-IsWorldCellPassable)
+### [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry#uo-isworldcellpassable)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](FR-API-UO-UseWorldObject)
+### [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Objets](FR-UO-Topic-items)
 

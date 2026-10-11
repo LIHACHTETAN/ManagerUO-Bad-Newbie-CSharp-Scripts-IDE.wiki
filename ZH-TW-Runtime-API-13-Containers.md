@@ -7,56 +7,56 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](ZH-TW-API-UO-ContainerOf)
+### [UO.ContainerOf](ZH-TW-UO-Topic-containers#uo-containerof)
 
 [容器](ZH-TW-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](ZH-TW-API-UO-ContainerOff)
+### [UO.ContainerOff](ZH-TW-UO-Topic-containers#uo-containeroff)
 
 [容器](ZH-TW-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](ZH-TW-API-UO-EmptyContainer)
+### [UO.EmptyContainer](ZH-TW-UO-Topic-items#uo-emptycontainer)
 
 [物品](ZH-TW-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](ZH-TW-API-UO-IsContainer)
+### [UO.IsContainer](ZH-TW-UO-Topic-containers#uo-iscontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](ZH-TW-API-UO-LastContainer)
+### [UO.LastContainer](ZH-TW-UO-Topic-containers#uo-lastcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](ZH-TW-API-UO-OpenContainer)
+### [UO.OpenContainer](ZH-TW-UO-Topic-containers#uo-opencontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](ZH-TW-API-UO-SetReceivingContainer)
+### [UO.SetReceivingContainer](ZH-TW-UO-Topic-containers#uo-setreceivingcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](ZH-TW-API-UO-UnsetReceivingContainer)
+### [UO.UnsetReceivingContainer](ZH-TW-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 

@@ -6,7 +6,7 @@
 
 Полный встроенный список: **182 записей, 8 школ**. Это справочник значений параметра заклинания, а не новые команды.
 
-[UO.Cast](RU-API-UO-Cast) · [UO.WaitForTarget](RU-API-UO-WaitForTarget) · [UO.CancelWaitTarget](RU-API-UO-CancelWaitTarget)
+[UO.Cast](RU-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](RU-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](RU-UO-Topic-targeting#uo-cancelwaittarget)
 
 ## Как выбрать и вызвать
 
@@ -14,7 +14,7 @@
 
 Клиент также распознаёт слова заклинания из таблицы; регистр, пробелы и знаки препинания не учитываются при поиске по книгам. Если слова совпадают, берётся первая школа в порядке таблиц: используйте точное название для однозначности. Дополнительные имена перечислены ниже.
 
-Второго аргумента у Cast нет. Цель выбирайте отдельно: мышкой либо заранее через [UO.WaitTargetObject](RU-API-UO-WaitTargetObject). Для земли подготовьте [UO.WaitTargetTile](RU-API-UO-WaitTargetTile), затем Cast с одним названием. Для заклинания без прицела target не нужен.
+Второго аргумента у Cast нет. Цель выбирайте отдельно: мышкой либо заранее через [UO.WaitTargetObject](RU-UO-Topic-targeting#uo-waittargetobject). Для земли подготовьте [UO.WaitTargetTile](RU-UO-Topic-targeting#uo-waittargettile), затем Cast с одним названием. Для заклинания без прицела target не нужен.
 
 1/TRUE означает принятие запроса, а не успешный эффект. Сервер определяет доступность, ресурсы и ограничения. Mastery содержит и пассивные способности: присутствие имени не делает такую способность отдельно кастуемой. Cast не ждёт прицел или расходование очереди.
 
@@ -287,6 +287,6 @@
 
 
 
-Здесь используется имя Bushido из таблицы. Способность требует поддержки сервера и подходящих условий; 1 не подтверждает полученный эффект. Заклинания перемещения также вызываются по имени через [UO.Cast](RU-API-UO-Cast); цель задаётся отдельно через [UO.WaitTargetObject](RU-API-UO-WaitTargetObject).
+Здесь используется имя Bushido из таблицы. Способность требует поддержки сервера и подходящих условий; 1 не подтверждает полученный эффект. Заклинания перемещения также вызываются по имени через [UO.Cast](RU-UO-Topic-magic#uo-cast); цель задаётся отдельно через [UO.WaitTargetObject](RU-UO-Topic-targeting#uo-waittargetobject).
 
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [API](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes)

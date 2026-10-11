@@ -6,7 +6,7 @@
 
 Повний вбудований список: **182 записів, 8 шкіл**. Це довідник значень параметра заклинання, а чи не нові команди.
 
-[UO.Cast](API-UO-Cast) · [UO.WaitForTarget](API-UO-WaitForTarget) · [UO.CancelWaitTarget](API-UO-CancelWaitTarget)
+[UO.Cast](UO-Topic-magic#uo-cast) · [UO.WaitForTarget](UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](UO-Topic-targeting#uo-cancelwaittarget)
 
 ## Як вибрати та викликати
 
@@ -14,7 +14,7 @@
 
 Клієнт також розпізнає слова заклинання з таблиці; регістр, пробіли та розділові знаки не враховуються при пошуку по книгах. Якщо слова збігаються, то перша школа береться в порядку таблиць: використовуйте точну назву для однозначності. Додаткові імена наведені нижче.
 
-Другого аргументу Cast не має. Ціль вибирайте окремо: мишкою або заздалегідь через [UO.WaitTargetObject](API-UO-WaitTargetObject). Для землі підготуйте [UO.WaitTargetTile](API-UO-WaitTargetTile), потім Cast з однією назвою. Для заклинання без прицілу target не потрібний.
+Другого аргументу Cast не має. Ціль вибирайте окремо: мишкою або заздалегідь через [UO.WaitTargetObject](UO-Topic-targeting#uo-waittargetobject). Для землі підготуйте [UO.WaitTargetTile](UO-Topic-targeting#uo-waittargettile), потім Cast з однією назвою. Для заклинання без прицілу target не потрібний.
 
 1/TRUE означає прийняття запиту, а не успішний ефект. Сервер визначає доступність, ресурси та обмеження. Mastery містить і пасивні здібності: присутність імені не робить таку здатність окремо кастується. Cast не чекає на приціл або витрачання черги.
 
@@ -287,6 +287,6 @@
 
 
 
-Тут використовується ім'я Bushido з таблиці. Здатність вимагає підтримки сервера та відповідних умов; 1 не підтверджує отриманий ефект. Заклинання переміщення також викликаються на ім'я через [UO.Cast](API-UO-Cast); ціль задається окремо через [UO.WaitTargetObject](API-UO-WaitTargetObject).
+Тут використовується ім'я Bushido з таблиці. Здатність вимагає підтримки сервера та відповідних умов; 1 не підтверджує отриманий ефект. Заклинання переміщення також викликаються на ім'я через [UO.Cast](UO-Topic-magic#uo-cast); ціль задається окремо через [UO.WaitTargetObject](UO-Topic-targeting#uo-waittargetobject).
 
 [Home](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [API](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes)

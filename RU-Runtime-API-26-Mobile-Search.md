@@ -7,14 +7,14 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](RU-API-UO-FindByNotoriety)
+### [UO.FindByNotoriety](RU-UO-Topic-search#uo-findbynotoriety)
 
 [Поиск](RU-UO-Topic-search)
 
 Ищет загруженного персонажа по расстоянию и маске notoriety. Возвращает serial или 0. Принимает от 2 до 32 аргументов: distance и до 31 значения notoriety. Маска может передаваться также строкой или массивом; применяются общие фильтры поиска.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](RU-API-UO-FindMobile)
+### [UO.FindMobile](RU-UO-Topic-search#uo-findmobile)
 
 Находит одного ближайшего загруженного персонажа/существо по совместным строковым фильтрам. Самого игрока исключает.
 

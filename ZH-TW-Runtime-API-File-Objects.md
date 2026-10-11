@@ -4,5 +4,5 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
 
-- [UO.HTTP_Get](ZH-TW-API-UO-HTTP_Get)
-- [UO.Print](ZH-TW-API-UO-Print)
+- [UO.HTTP_Get](ZH-TW-UO-Topic-http#uo-http_get)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print)

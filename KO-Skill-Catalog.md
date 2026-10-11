@@ -4,7 +4,7 @@
 
 [홈](KO-Home) · [카탈로그](KO-Reference-Catalogs) · [API 작업별](KO-UO-API-by-Topic)
 
-[UO.UseSkill](KO-API-UO-UseSkill) · [UO.SkillVal](KO-API-UO-SkillVal) · [UO.GetSkillValue](KO-API-UO-GetSkillValue) · [UO.GetSkillCurrentValue](KO-API-UO-GetSkillCurrentValue) · [UO.SetSkillLockState](KO-API-UO-SetSkillLockState)
+[UO.UseSkill](KO-UO-Topic-skills#uo-useskill) · [UO.SkillVal](KO-UO-Topic-skills#uo-skillval) · [UO.GetSkillValue](KO-UO-Topic-skills#uo-getskillvalue) · [UO.GetSkillCurrentValue](KO-UO-Topic-skills#uo-getskillcurrentvalue) · [UO.SetSkillLockState](KO-UO-Topic-skills#uo-setskilllockstate)
 
 ALL 52 아래에는 내장 사전 UseSkill/SkillVal의 이름이 있습니다. 이는 임의의 서버가 클라이언트에 보낼 수 있는 모든 기술의 목록이 아닙니다. GetSkillValue/GetSkillCurrentValue/GetSkillCap는 로드된 스킬 이름으로 검색됩니다.Name 또는 처음부터 색인: 추가 스킬이 있을 수 있습니다. 특히, Cast 카탈로그에 Bushido/신비주의 학파가 존재하더라도 UseSkill 사전에 동일한 이름의 줄이 추가되지 않습니다.
 

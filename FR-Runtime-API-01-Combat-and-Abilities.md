@@ -7,49 +7,49 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](FR-API-UO-Attack)
+### [UO.Attack](FR-UO-Topic-combat#uo-attack)
 
 [Combat](FR-UO-Topic-combat)
 
 Attaque un téléphone mobile avec l'ObjID spécifié.
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](FR-API-UO-AttackNearest)
+### [UO.AttackNearest](FR-UO-Topic-combat#uo-attacknearest)
 
 [Combat](FR-UO-Topic-combat)
 
 Sélectionne un personnage par notoriété et filtres supplémentaires distance, body, maxZ, le plus proche, couleur, classMask, aliveOnly, visibleOnly, puis envoie une demande d'attaque. classMask sélectionne les règles personnalisées pour les équipements équipés et leur priorité ; les règles sont créées via UO.SetClassMask. Valeur de retour non nulle - sélectionné serial ; 0 - aucune cible appropriée. Prend en charge les arguments 1–9.
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](FR-API-UO-IsWarMode)
+### [UO.IsWarMode](FR-UO-Topic-combat#uo-iswarmode)
 
 [Combat](FR-UO-Topic-combat)
 
 true, si le personnage ou la créature sélectionné est en mode combat ; sinon false.
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](FR-API-UO-LastAttack)
+### [UO.LastAttack](FR-UO-Topic-combat#uo-lastattack)
 
 [Combat](FR-UO-Topic-combat)
 
 Renvoie le numéro de série (ID) du dernier mobile attaqué par le personnage.
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](FR-API-UO-SetWarMode)
+### [UO.SetWarMode](FR-UO-Topic-combat#uo-setwarmode)
 
 [Combat](FR-UO-Topic-combat)
 
 Active ou désactive le mode guerre du personnage (position de combat).
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](FR-API-UO-WarMode)
+### [UO.WarMode](FR-UO-Topic-combat#uo-warmode)
 
 [Combat](FR-UO-Topic-combat)
 
 Active 1, désactive 0 ou active le mode de combat inversé.
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](FR-API-UO-WarTargetID)
+### [UO.WarTargetID](FR-UO-Topic-combat#uo-wartargetid)
 
 [Combat](FR-UO-Topic-combat)
 

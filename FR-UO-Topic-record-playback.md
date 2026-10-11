@@ -10,15 +10,15 @@ Enregistrez et répétez les actions prises en charge. La composition des restri
 
 | Sujet | Commandes et explications |
 | --- | --- |
-| SetRec | [UO.SetRec](FR-API-UO-SetRec) |
-| UseRec | [UO.UseRec](FR-API-UO-UseRec) |
+| SetRec | [UO.SetRec](FR-UO-Topic-record-playback#uo-setrec) |
+| UseRec | [UO.UseRec](FR-UO-Topic-record-playback#uo-userec) |
 
 <a id="все-команды-темы"></a>
 ## Toutes les commandes du thème
 
 ### Enregistrement
 
-[UO.SetRec](FR-API-UO-SetRec) · [UO.UseRec](FR-API-UO-UseRec)
+[UO.SetRec](FR-UO-Topic-record-playback#uo-setrec) · [UO.UseRec](FR-UO-Topic-record-playback#uo-userec)
 
 ## Exemples sur le sujet
 
@@ -26,7 +26,7 @@ Chaque carte de commande possède plusieurs scénarios indépendants : code dire
 
 ### UO.SetRec
 
-[Paramètres, résultat et tous les scénarios](FR-API-UO-SetRec)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-record-playback#uo-setrec)
 
 ```csharp
 UO.SetRec();
@@ -35,10 +35,228 @@ UO.Light(15);
 
 ### UO.UseRec
 
-[Paramètres, résultat et tous les scénarios](FR-API-UO-UseRec)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-record-playback#uo-userec)
 
 ```csharp
 UO.SetRec();
 UO.Light(15);
 UO.UseRec();
+```
+
+## Référence complète des commandes
+
+---
+
+<a name="uo-setrec"></a>
+## UO.SetRec
+
+[Українська](UO-Topic-record-playback#uo-setrec) · [Русский](RU-UO-Topic-record-playback#uo-setrec) · [English](EN-UO-Topic-record-playback#uo-setrec) · [Deutsch](DE-UO-Topic-record-playback#uo-setrec) · [Français](FR-UO-Topic-record-playback#uo-setrec) · [Italiano](IT-UO-Topic-record-playback#uo-setrec) · [Español](ES-UO-Topic-record-playback#uo-setrec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-setrec) · [日本語](JA-UO-Topic-record-playback#uo-setrec) · [한국어](KO-UO-Topic-record-playback#uo-setrec)
+
+<a name="uo-setrec-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.SetRec();
+```
+
+Prépare l'enregistrement de la prochaine commande héritée UO.
+
+<a name="uo-setrec-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-setrec-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-setrec-comportement"></a>
+### Comportement
+
+- ExecuteLegacyManualAlias efface l'état. RecordedAction et définit recordNextLegacyAction=true. L'appel suivant au même répartiteur hérité, à l'exception de SetRec/UseRec, sérialise le nom et les arguments avant d'exécuter la commande, puis efface l'indicateur.
+- Cela n'enregistre pas toutes les actions de la souris, les getters UO ou les événements du serveur. Répète une seule commande à partir d’un répartiteur hérité pris en charge. L'ancienne sauvegarde est immédiatement effacée.
+- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- L'entrée conserve les types d'arguments int, double, string, récursive Array et void. Les autres objets sont écrits sous forme de texte ToString ; l'objet/poignée actif n'est pas restauré lors de la répétition.
+- RecordedAction est l'état général du profil, et recordNextLegacyAction/replayingLegacyAction sont les champs privés de ce InjectionApiUO. Seule cette instance enregistre son prochain appel hérité. Un autre script peut effacer ou refaire une écriture partagée, mais n'utilise pas l'indicateur d'attente d'écriture de cette instance.
+- Seul SetRec() est enregistré, strictement sans arguments. Il efface RecordedAction immédiatement, donc stay() renvoie 0 avant qu'une action héritée ultérieure ne soit écrite par cette instance ; L'activation de l'attente d'écriture ne crée pas elle-même une action enregistrée. stay() lit uniquement et ne consomme pas l'indicateur d'attente.
+
+<a name="uo-setrec-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-setrec-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Prépare l'enregistrement de la prochaine commande héritée UO.
+
+```csharp
+UO.SetRec();
+UO.Light(15);
+```
+
+<a name="uo-setrec-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- ExecuteLegacyManualAlias efface l'état. RecordedAction et définit recordNextLegacyAction=true. L'appel suivant au même répartiteur hérité, à l'exception de SetRec/UseRec, sérialise le nom et les arguments avant d'exécuter la commande, puis efface l'indicateur.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetRec();
+    UO.Sound(0x0040);
+    UO.UseRec();
+    return null;
+}
+```
+
+<a name="uo-setrec-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Cela n'enregistre pas toutes les actions de la souris, les getters UO ou les événements du serveur. Répète une seule commande à partir d’un répartiteur hérité pris en charge. L'ancienne sauvegarde est immédiatement effacée.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetRec();
+        UO.TextPrint("This is not a legacy recording route");
+        UO.Light(15);
+        UO.UseRec();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-userec"></a>
+## UO.UseRec
+
+[Українська](UO-Topic-record-playback#uo-userec) · [Русский](RU-UO-Topic-record-playback#uo-userec) · [English](EN-UO-Topic-record-playback#uo-userec) · [Deutsch](DE-UO-Topic-record-playback#uo-userec) · [Français](FR-UO-Topic-record-playback#uo-userec) · [Italiano](IT-UO-Topic-record-playback#uo-userec) · [Español](ES-UO-Topic-record-playback#uo-userec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-userec) · [日本語](JA-UO-Topic-record-playback#uo-userec) · [한국어](KO-UO-Topic-record-playback#uo-userec)
+
+<a name="uo-userec-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.UseRec();
+```
+
+Répète la commande héritée enregistrée UO.
+
+<a name="uo-userec-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-userec-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confirme pas l'action du serveur.
+
+<a name="uo-userec-comportement"></a>
+### Comportement
+
+- TryDeserializeRecordedLegacyAction vérifie le préfixe YOKOREC1 et les arguments saisis. Entrée non/invalide - message local, aucune action. Une entrée valide appelle ExecuteLegacyManualAlias avec le nom et les arguments enregistrés.
+- L'indicateur replayingLegacyAction protège la relecture de l'écriture elle-même et est effacé `finally`, même en cas d'erreur. L'entrée n'est pas supprimée après répétition : UseRec peut être rappelé. Les noms/serial sont résolus en fonction des types enregistrés et du monde actuel.
+- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- L'entrée conserve les types d'arguments int, double, string, récursive Array et void. Les autres objets sont écrits sous forme de texte ToString ; l'objet/poignée actif n'est pas restauré lors de la répétition.
+- RecordedAction est l'état général du profil, et recordNextLegacyAction/replayingLegacyAction sont les champs privés de ce InjectionApiUO. Seule cette instance enregistre son prochain appel hérité. Un autre script peut effacer ou refaire une écriture partagée, mais n'utilise pas l'indicateur d'attente d'écriture de cette instance.
+
+<a name="uo-userec-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-userec-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Répète la commande héritée enregistrée UO.
+
+```csharp
+UO.SetRec();
+UO.Light(15);
+UO.UseRec();
+```
+
+<a name="uo-userec-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- TryDeserializeRecordedLegacyAction vérifie le préfixe YOKOREC1 et les arguments saisis. Entrée non/invalide - message local, aucune action. Une entrée valide appelle ExecuteLegacyManualAlias avec le nom et les arguments enregistrés.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetRec();
+    UO.Sound(0x0040);
+    UO.Wait(250);
+    UO.UseRec();
+    return null;
+}
+```
+
+<a name="uo-userec-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- L'indicateur replayingLegacyAction protège la relecture de l'écriture elle-même et est effacé `finally`, même en cas d'erreur. L'entrée n'est pas supprimée après répétition : UseRec peut être rappelé. Les noms/serial sont résolus en fonction des types enregistrés et du monde actuel.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetRec();
+        UO.Light(15);
+        UO.UseRec();
+        UO.Wait(250);
+        UO.UseRec();
+        return null;
+    }
+}
 ```

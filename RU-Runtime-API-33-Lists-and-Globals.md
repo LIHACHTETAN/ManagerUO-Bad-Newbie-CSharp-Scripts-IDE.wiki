@@ -7,77 +7,77 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](RU-API-UO-ClearBadLocationList)
+### [UO.ClearBadLocationList](RU-UO-Topic-search#uo-clearbadlocationlist)
 
 [Поиск](RU-UO-Topic-search)
 
 Очищает список непроходимых точек, используемый pathfinder’ом.
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](RU-API-UO-ClearBadObjectList)
+### [UO.ClearBadObjectList](RU-UO-Topic-search#uo-clearbadobjectlist)
 
 [Поиск](RU-UO-Topic-search)
 
 Очищает список непроходимых объектов, используемый pathfinder’ом.
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](RU-API-UO-GetGlobal)
+### [UO.GetGlobal](RU-UO-Topic-profiles-configuration#uo-getglobal)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Возвращает значение глобальной переменной VarName из указанного GlobalRegion .
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](RU-API-UO-GListClear)
+### [UO.GListClear](RU-UO-Topic-profiles-configuration#uo-glistclear)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Очищает локальный список пар имя/значение данного runtime. Не очищает игровые контейнеры или глобальные переменные других процессов.
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](RU-API-UO-GListGet)
+### [UO.GListGet](RU-UO-Topic-profiles-configuration#uo-glistget)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Возвращает значение по имени из локального GList, сравнивая имена без учёта регистра. Если имени нет, возвращает 0.
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](RU-API-UO-GListPosName)
+### [UO.GListPosName](RU-UO-Topic-profiles-configuration#uo-glistposname)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Возвращает имя элемента GList по индексу от 0. Недоступный индекс возвращает пустую строку.
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](RU-API-UO-GListPosValue)
+### [UO.GListPosValue](RU-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Возвращает значение элемента GList по индексу от 0. Недоступный индекс возвращает 0.
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](RU-API-UO-GListSet)
+### [UO.GListSet](RU-UO-Topic-profiles-configuration#uo-glistset)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Добавляет пару имя/значение в локальный GList или заменяет значение уже существующего имени. Сравнение имён регистронезависимое.
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](RU-API-UO-GListSize)
+### [UO.GListSize](RU-UO-Topic-profiles-configuration#uo-glistsize)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Возвращает количество пар имя/значение в локальном GList.
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](RU-API-UO-PartyMembersList)
+### [UO.PartyMembersList](RU-UO-Topic-party#uo-partymemberslist)
 
 [Группа](RU-UO-Topic-party)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](RU-API-UO-SetGlobal)
+### [UO.SetGlobal](RU-UO-Topic-profiles-configuration#uo-setglobal)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 

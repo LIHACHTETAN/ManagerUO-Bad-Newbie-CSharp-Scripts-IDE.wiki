@@ -7,105 +7,105 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-addchatuserignore"></a>
-### [UO.AddChatUserIgnore](RU-API-UO-AddChatUserIgnore)
+### [UO.AddChatUserIgnore](RU-UO-Topic-speech-chat#uo-addchatuserignore)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
 Добавляет имя мобайла в список игнорируемых в чате.
 
 <a id="api-uo-addgumpignorebyid"></a>
-### [UO.AddGumpIgnoreByID](RU-API-UO-AddGumpIgnoreByID)
+### [UO.AddGumpIgnoreByID](RU-UO-Topic-gumps#uo-addgumpignorebyid)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
 Добавляет ID гампа в список игнорируемых.
 
 <a id="api-uo-addgumpignorebyserial"></a>
-### [UO.AddGumpIgnoreBySerial](RU-API-UO-AddGumpIgnoreBySerial)
+### [UO.AddGumpIgnoreBySerial](RU-UO-Topic-gumps#uo-addgumpignorebyserial)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
 Добавляет серийный номер гампа в список игнорируемых.
 
 <a id="api-uo-addignorelist"></a>
-### [UO.AddIgnoreList](RU-API-UO-AddIgnoreList)
+### [UO.AddIgnoreList](RU-UO-Topic-search#uo-addignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
 Добавляет свойства предмета для поиска в указанный список.
 
 <a id="api-uo-addjournalignore"></a>
-### [UO.AddJournalIgnore](RU-API-UO-AddJournalIgnore)
+### [UO.AddJournalIgnore](RU-UO-Topic-journal#uo-addjournalignore)
 
 [Journal](RU-UO-Topic-journal)
 
 Добавляет регистронезависимый текстовый фильтр в JournalManager самого ClassicUO.
 
 <a id="api-uo-clearchatuserignore"></a>
-### [UO.ClearChatUserIgnore](RU-API-UO-ClearChatUserIgnore)
+### [UO.ClearChatUserIgnore](RU-UO-Topic-speech-chat#uo-clearchatuserignore)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
 Очищает список игнорируемых имён пользователей для входящих сообщений чата (список, заполненный через AddChatUserIgnore ).
 
 <a id="api-uo-cleargumpsignore"></a>
-### [UO.ClearGumpsIgnore](RU-API-UO-ClearGumpsIgnore)
+### [UO.ClearGumpsIgnore](RU-UO-Topic-gumps#uo-cleargumpsignore)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
 Очищает список игнорируемых гампов, удаляя все записи, добавленные через AddGumpIgnoreByID и AddGumpIgnoreBySerial .
 
 <a id="api-uo-clearignorelist"></a>
-### [UO.ClearIgnoreList](RU-API-UO-ClearIgnoreList)
+### [UO.ClearIgnoreList](RU-UO-Topic-search#uo-clearignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
 Очищает указанный набор игнорирования для поиска.
 
 <a id="api-uo-clearjournalignore"></a>
-### [UO.ClearJournalIgnore](RU-API-UO-ClearJournalIgnore)
+### [UO.ClearJournalIgnore](RU-UO-Topic-journal#uo-clearjournalignore)
 
 [Journal](RU-UO-Topic-journal)
 
 Очищает список игнорируемых сообщений журнала, заполненный через AddJournalIgnore .
 
 <a id="api-uo-deleteignorelist"></a>
-### [UO.DeleteIgnoreList](RU-API-UO-DeleteIgnoreList)
+### [UO.DeleteIgnoreList](RU-UO-Topic-search#uo-deleteignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
 Удаляет указанные свойства из указанного набора игнорирования для поиска.
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](RU-API-UO-GetIgnoreList)
+### [UO.GetIgnoreList](RU-UO-Topic-search#uo-getignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
 Возвращает текущий список игнорирования (заполняется через Ignore , очищается через IgnoreReset ).
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](RU-API-UO-Ignore)
+### [UO.Ignore](RU-UO-Topic-search#uo-ignore)
 
 [Поиск](RU-UO-Topic-search)
 
 Добавляет указанный объект в список игнорирования.
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](RU-API-UO-IgnoreOff)
+### [UO.IgnoreOff](RU-UO-Topic-search#uo-ignoreoff)
 
 [Поиск](RU-UO-Topic-search)
 
 Удаляет указанный объект из списка игнорирования, делая его снова видимым для операций поиска.
 
 <a id="api-uo-ignorereset"></a>
-### [UO.IgnoreReset](RU-API-UO-IgnoreReset)
+### [UO.IgnoreReset](RU-UO-Topic-search-Part-2#uo-ignorereset)
 
 [Поиск](RU-UO-Topic-search)
 
 Очищает весь список игнорирования, делая все ранее игнорируемые объекты снова видимыми для операций поиска.
 
 <a id="api-uo-selectignorelist"></a>
-### [UO.SelectIgnoreList](RU-API-UO-SelectIgnoreList)
+### [UO.SelectIgnoreList](RU-UO-Topic-search-Part-2#uo-selectignorelist)
 
 [Поиск](RU-UO-Topic-search)
 

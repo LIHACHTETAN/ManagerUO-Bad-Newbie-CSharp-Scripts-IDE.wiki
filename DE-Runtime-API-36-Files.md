@@ -7,70 +7,70 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](DE-API-UO-ChangeProfile)
+### [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uo-changeprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Schaltet die **getrennte** C#/ClassicUO-Profilauswahl auf ein anderes vorhandenes Charakterprofil auf dem aktuellen Server um. Mit dem Profil gespeicherte Zeichenmetadaten werden zum Konfigurieren der nächsten Anmeldung/Wiederverbindung verwendet. Das aktuelle Profil wird gespeichert und entladen, bevor die neue Auswahl übernommen wird.
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](DE-API-UO-ExtChangeProfile)
+### [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Extended profile selection for a disconnected client. The command validates that the target profile exists beneath the selected server-name folder, saves/unloads the current profile, stores the selected shard in ClassicUO settings and supplies the target character to the real login character-selection flow.
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](DE-API-UO-GetProfile)
+### [UO.GetProfile](DE-UO-Topic-profiles-configuration#uo-getprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](DE-API-UO-LoadHotkeys)
+### [UO.LoadHotkeys](DE-UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Reloads the macro/hotkey definitions for the **current profile** from `macros.xml`. Because profile storage is server-scoped, the file is read from the active server-name profile folder for the current character.
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](DE-API-UO-ProfileName)
+### [UO.ProfileName](DE-UO-Topic-profiles-configuration#uo-profilename)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](DE-API-UO-ProfileShardName)
+### [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uo-profileshardname)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](DE-API-UO-ReqProfile)
+### [UO.ReqProfile](DE-UO-Topic-profiles-configuration#uo-reqprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](DE-API-UO-ResetProfile)
+### [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uo-resetprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Resets the **currently loaded ClassicUO/C# character profile** to `default.json` (or built-in defaults when no default file exists). The profile identity is preserved: account/user name, connected server name and character name are copied back into the reset profile. The result is saved to the current server-specific `profile.json`.
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](DE-API-UO-SaveConfig)
+### [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uo-saveconfig)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
 Speichert die aktuelle Konfiguration.
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](DE-API-UO-SaveHotkeys)
+### [UO.SaveHotkeys](DE-UO-Topic-profiles-configuration#uo-savehotkeys)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 

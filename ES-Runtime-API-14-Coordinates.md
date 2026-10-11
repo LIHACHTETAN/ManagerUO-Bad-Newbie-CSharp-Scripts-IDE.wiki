@@ -7,49 +7,49 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](ES-API-UO-GetX)
+### [UO.GetX](ES-UO-Topic-world-geometry#uo-getx)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Devuelve la coordenada X de un objeto o móvil con el ObjID especificado.
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](ES-API-UO-GetY)
+### [UO.GetY](ES-UO-Topic-world-geometry#uo-gety)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Devuelve la coordenada Y de un objeto o móvil con el ObjID especificado.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](ES-API-UO-GetYellowBar)
+### [UO.GetYellowBar](ES-UO-Topic-character-Part-2#uo-getyellowbar)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve 1 si el personaje cargado tiene una bandera amarilla en la barra de salud configurada (IsYellowHits), 0 en caso contrario. Esta es una señal del cliente y no una prueba independiente de la invulnerabilidad del servidor.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](ES-API-UO-GetZ)
+### [UO.GetZ](ES-UO-Topic-world-geometry#uo-getz)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Devuelve la coordenada Z (altura) de un objeto o móvil con el ObjID especificado.
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](ES-API-UO-LastTargetX)
+### [UO.LastTargetX](ES-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](ES-UO-Topic-targeting)
 
 Devuelve la coordenada X del juego del objeto cargado LastTarget.
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](ES-API-UO-LastTargetY)
+### [UO.LastTargetY](ES-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](ES-UO-Topic-targeting)
 
 Devuelve la coordenada Y del juego del objeto cargado LastTarget.
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](ES-API-UO-WaitTargetXYZ)
+### [UO.WaitTargetXYZ](ES-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](ES-UO-Topic-targeting)
 

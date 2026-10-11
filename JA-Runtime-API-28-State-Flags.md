@@ -7,98 +7,98 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](JA-API-UO-Alive)
+### [UO.Alive](JA-UO-Topic-character#uo-alive)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](JA-API-UO-Dead)
+### [UO.Dead](JA-UO-Topic-character#uo-dead)
 
 [キャラクター](JA-UO-Topic-character)
 
 キャラクターが死亡した場合は true を返し、それ以外の場合は false を返します。
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](JA-API-UO-GetAlive)
+### [UO.GetAlive](JA-UO-Topic-character#uo-getalive)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](JA-API-UO-GetDead)
+### [UO.GetDead](JA-UO-Topic-character#uo-getdead)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](JA-API-UO-GetHidden)
+### [UO.GetHidden](JA-UO-Topic-character#uo-gethidden)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](JA-API-UO-GetPoisoned)
+### [UO.GetPoisoned](JA-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](JA-API-UO-Hidden)
+### [UO.Hidden](JA-UO-Topic-character-Part-2#uo-hidden)
 
 [キャラクター](JA-UO-Topic-character)
 
 携帯電話は非表示になっています。 IsHidden を使用してください。
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](JA-API-UO-IsAlive)
+### [UO.IsAlive](JA-UO-Topic-character-Part-2#uo-isalive)
 
 [キャラクター](JA-UO-Topic-character)
 
 現在のキャラクター/クライアントの状態またはランタイムの登録値を読み取ります。タイプは署名で指定されます。書き込むには、適切な Set メソッドが登録されている場合はそれを使用します。
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](JA-API-UO-IsDead)
+### [UO.IsDead](JA-UO-Topic-character-Part-2#uo-isdead)
 
 [キャラクター](JA-UO-Topic-character)
 
 携帯電話は停止しています。そうでない場合は false です。
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](JA-API-UO-IsHidden)
+### [UO.IsHidden](JA-UO-Topic-character-Part-3#uo-ishidden)
 
 [キャラクター](JA-UO-Topic-character)
 
 モバイルは非表示 (非表示)、それ以外の場合は false です。
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](JA-API-UO-IsPoisoned)
+### [UO.IsPoisoned](JA-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [キャラクター](JA-UO-Topic-character)
 
 携帯電話は汚染されています。そうでない場合は、false です。
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](JA-API-UO-Poison)
+### [UO.Poison](JA-UO-Topic-character-Part-3#uo-poison)
 
 [キャラクター](JA-UO-Topic-character)
 
 毒瓶とオブジェクトにスキル毒を適用します。
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](JA-API-UO-Poisoned)
+### [UO.Poisoned](JA-UO-Topic-character-Part-3#uo-poisoned)
 
 [キャラクター](JA-UO-Topic-character)
 
 自分のキャラクターが現在毒されている場合は true を返し、それ以外の場合は false を返します。
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](JA-API-UO-TicksDead)
+### [UO.TicksDead](JA-UO-Topic-character-Part-4#uo-ticksdead)
 
 [キャラクター](JA-UO-Topic-character)
 

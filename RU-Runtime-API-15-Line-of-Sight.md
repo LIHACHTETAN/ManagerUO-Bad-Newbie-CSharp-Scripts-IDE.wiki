@@ -7,14 +7,14 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](RU-API-UO-CloseClientUIWindow)
+### [UO.CloseClientUIWindow](RU-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 [Client UI](RU-UO-Topic-client-ui)
 
 Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](RU-API-UO-CloseHandle)
+### [UO.CloseHandle](RU-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](RU-UO-Topic-client-ui)
 

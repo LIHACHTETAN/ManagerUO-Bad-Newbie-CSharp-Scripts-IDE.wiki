@@ -7,77 +7,77 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](FR-API-UO-ClearBadLocationList)
+### [UO.ClearBadLocationList](FR-UO-Topic-search#uo-clearbadlocationlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Efface la liste des points infranchissables utilisés par Pathfinder.
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](FR-API-UO-ClearBadObjectList)
+### [UO.ClearBadObjectList](FR-UO-Topic-search#uo-clearbadobjectlist)
 
 [Rechercher](FR-UO-Topic-search)
 
 Efface la liste des objets infranchissables utilisés par Pathfinder.
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](FR-API-UO-GetGlobal)
+### [UO.GetGlobal](FR-UO-Topic-profiles-configuration#uo-getglobal)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Renvoie la valeur de la variable globale VarName à partir du GlobalRegion spécifié.
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](FR-API-UO-GListClear)
+### [UO.GListClear](FR-UO-Topic-profiles-configuration#uo-glistclear)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Efface la liste locale des paires nom/valeur pour le runtime donné. N'efface pas les conteneurs de jeu ou les variables globales d'autres processus.
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](FR-API-UO-GListGet)
+### [UO.GListGet](FR-UO-Topic-profiles-configuration#uo-glistget)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Renvoie une valeur par nom à partir de la GList locale, en comparant les noms sans tenir compte de la casse. S'il n'y a pas de nom, renvoie 0.
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](FR-API-UO-GListPosName)
+### [UO.GListPosName](FR-UO-Topic-profiles-configuration#uo-glistposname)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Renvoie le nom de l'élément GList à l'index de 0. Un index inaccessible renvoie une chaîne vide.
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](FR-API-UO-GListPosValue)
+### [UO.GListPosValue](FR-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Renvoie la valeur de l'élément GList à l'index de 0. Un index inaccessible renvoie 0.
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](FR-API-UO-GListSet)
+### [UO.GListSet](FR-UO-Topic-profiles-configuration#uo-glistset)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Ajoute une paire nom/valeur à la GList locale ou remplace la valeur d'un nom existant. La comparaison de noms ne respecte pas la casse.
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](FR-API-UO-GListSize)
+### [UO.GListSize](FR-UO-Topic-profiles-configuration#uo-glistsize)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Renvoie le nombre de paires nom/valeur dans la GList locale.
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](FR-API-UO-PartyMembersList)
+### [UO.PartyMembersList](FR-UO-Topic-party#uo-partymemberslist)
 
 [Groupe](FR-UO-Topic-party)
 
 Reads the currently loaded ClassicUO map/tile/art asset data using the active client asset loaders.
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](FR-API-UO-SetGlobal)
+### [UO.SetGlobal](FR-UO-Topic-profiles-configuration#uo-setglobal)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 

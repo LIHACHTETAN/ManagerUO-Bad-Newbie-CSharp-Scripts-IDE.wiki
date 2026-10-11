@@ -4,7 +4,7 @@
 
 [Home](DE-Home) · [Verzeichnisse](DE-Reference-Catalogs)
 
-[Alle Zaubersprüche / Alle Zaubersprüche](DE-Spell-Catalog) · [UO.Cast](DE-API-UO-Cast)
+[Alle Zaubersprüche / Alle Zaubersprüche](DE-Spell-Catalog) · [UO.Cast](DE-UO-Topic-magic#uo-cast)
 
 Vollständige Regeln für die Auswahl von Namen, ID, Ziel und Spaltenbedeutungen: [Zauberkatalog](DE-Spell-Catalog).
 

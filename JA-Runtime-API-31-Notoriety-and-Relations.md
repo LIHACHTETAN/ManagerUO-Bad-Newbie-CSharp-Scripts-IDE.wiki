@@ -7,14 +7,14 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](JA-API-UO-GetNotoriety)
+### [UO.GetNotoriety](JA-UO-Topic-mobiles#uo-getnotoriety)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
 ObjID を含むモバイル公証人の値を返します (「.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](JA-API-UO-Notoriety)
+### [UO.Notoriety](JA-UO-Topic-mobiles#uo-notoriety)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 

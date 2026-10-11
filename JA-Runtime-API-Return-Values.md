@@ -4,7 +4,7 @@
 
 [ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)
 
-- [UO.GetX](JA-API-UO-GetX)
-- [UO.GetY](JA-API-UO-GetY)
-- [UO.NewMoveXY](JA-API-UO-NewMoveXY)
-- [UO.Print](JA-API-UO-Print)
+- [UO.GetX](JA-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](JA-UO-Topic-world-geometry#uo-gety)
+- [UO.NewMoveXY](JA-UO-Topic-movement#uo-newmovexy)
+- [UO.Print](JA-UO-Topic-client-ui#uo-print)

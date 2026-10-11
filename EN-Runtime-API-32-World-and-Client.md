@@ -7,56 +7,56 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](EN-API-UO-ActivateHandle)
+### [UO.ActivateHandle](EN-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](EN-UO-Topic-client-ui)
 
 Requests Windows/SDL to bring the current client window to the front. There are no arguments or results. This is a window command, not an item, skill, or target application; actual focus depends on the window system.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](EN-API-UO-GetMultiAllParts)
+### [UO.GetMultiAllParts](EN-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
 Reads the actual loaded ClassicUO multi/house component collection. Each returned component is a C# array with this layout:
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](EN-API-UO-GetMultiPartsAtPosition)
+### [UO.GetMultiPartsAtPosition](EN-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
 Searches every currently loaded ClassicUO house/multi and returns components located at the requested world tile. Each component uses the same layout as `GetMultiAllParts`:
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](EN-API-UO-GetMultis)
+### [UO.GetMultis](EN-UO-Topic-multis-houses#uo-getmultis)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
 Returns a serial array of loaded world objects for which the client defines IsHouse. This is an array of numeric identifiers, not Pascal TMultiItem entries. For specific multi components, use GetMultiAllParts.
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](EN-API-UO-GetWorldCell)
+### [UO.GetWorldCell](EN-UO-Topic-world-geometry#uo-getworldcell)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Returns an array of records of land, static, and loaded world items at cell x,y. Without map, the current map is used. Each entry describes the layer type, serial, graphic, coordinates, color, and tiledata properties; This is an array of records, not a string serial.
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](EN-API-UO-GetWorldItems)
+### [UO.GetWorldItems](EN-UO-Topic-search#uo-getworlditems)
 
 [Search](EN-UO-Topic-search)
 
 Enumerates world/container Item objects and applies type/hue/distance/container/Z plus optional nearest ordering.
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](EN-API-UO-IsWorldCellPassable)
+### [UO.IsWorldCellPassable](EN-UO-Topic-world-geometry#uo-isworldcellpassable)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
 Evaluates passability against the currently loaded world/map data and uses the destination Z input in the passability result/fallback semantics.
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](EN-API-UO-UseWorldObject)
+### [UO.UseWorldObject](EN-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Items](EN-UO-Topic-items)
 

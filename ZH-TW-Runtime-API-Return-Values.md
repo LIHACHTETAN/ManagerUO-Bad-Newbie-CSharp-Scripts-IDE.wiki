@@ -4,7 +4,7 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
 
-- [UO.GetX](ZH-TW-API-UO-GetX)
-- [UO.GetY](ZH-TW-API-UO-GetY)
-- [UO.NewMoveXY](ZH-TW-API-UO-NewMoveXY)
-- [UO.Print](ZH-TW-API-UO-Print)
+- [UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety)
+- [UO.NewMoveXY](ZH-TW-UO-Topic-movement#uo-newmovexy)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print)

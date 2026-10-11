@@ -7,14 +7,14 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](KO-API-UO-Mount)
+### [UO.Mount](KO-UO-Topic-character-Part-3#uo-mount)
 
 [캐릭터](KO-UO-Topic-character)
 
 Dismount 팀이 만든 "안장"을 지정하여 말을 탈 것을 제안합니다.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](KO-API-UO-Sell)
+### [UO.Sell](KO-UO-Topic-shops-vendors#uo-sell)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 

@@ -4,7 +4,7 @@
 
 [Home](Home) · [Каталоги](Reference-Catalogs) · [API за завданням](UO-API-by-Topic)
 
-[UO.UseSkill](API-UO-UseSkill) · [UO.SkillVal](API-UO-SkillVal) · [UO.GetSkillValue](API-UO-GetSkillValue) · [UO.GetSkillCurrentValue](API-UO-GetSkillCurrentValue) · [UO.SetSkillLockState](API-UO-SetSkillLockState)
+[UO.UseSkill](UO-Topic-skills#uo-useskill) · [UO.SkillVal](UO-Topic-skills#uo-skillval) · [UO.GetSkillValue](UO-Topic-skills#uo-getskillvalue) · [UO.GetSkillCurrentValue](UO-Topic-skills#uo-getskillcurrentvalue) · [UO.SetSkillLockState](UO-Topic-skills#uo-setskilllockstate)
 
 Нижче ВСІ 52 імені вбудованого словника UseSkill/SkillVal. Це не список всіх навичок, які довільний сервер може надіслати клієнту. GetSkillValue/GetSkillCurrentValue/GetSkillCap шукають по завантаженому імені Skill.Name або індексу з нуля: там можуть бути і додаткові навички. Зокрема, наявність школи Bushido/Mysticism у каталозі Cast не додає однойменного рядка до словника UseSkill.
 

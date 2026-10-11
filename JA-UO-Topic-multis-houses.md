@@ -10,17 +10,17 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| GetMultis | [UO.GetMultis](JA-API-UO-GetMultis) |
-| Multi Parts | [UO.GetMultiAllParts](JA-API-UO-GetMultiAllParts) |
-| Parts at Position | [UO.GetMultiPartsAtPosition](JA-API-UO-GetMultiPartsAtPosition) |
-| IsHouse | [UO.IsHouse](JA-API-UO-IsHouse) |
+| GetMultis | [UO.GetMultis](JA-UO-Topic-multis-houses#uo-getmultis) |
+| Multi Parts | [UO.GetMultiAllParts](JA-UO-Topic-multis-houses#uo-getmultiallparts) |
+| Parts at Position | [UO.GetMultiPartsAtPosition](JA-UO-Topic-multis-houses#uo-getmultipartsatposition) |
+| IsHouse | [UO.IsHouse](JA-UO-Topic-multis-houses#uo-ishouse) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### マルチ/ハウス
 
-[UO.GetMultis](JA-API-UO-GetMultis) · [UO.GetMultiAllParts](JA-API-UO-GetMultiAllParts) · [UO.GetMultiPartsAtPosition](JA-API-UO-GetMultiPartsAtPosition) · [UO.IsHouse](JA-API-UO-IsHouse)
+[UO.GetMultis](JA-UO-Topic-multis-houses#uo-getmultis) · [UO.GetMultiAllParts](JA-UO-Topic-multis-houses#uo-getmultiallparts) · [UO.GetMultiPartsAtPosition](JA-UO-Topic-multis-houses#uo-getmultipartsatposition) · [UO.IsHouse](JA-UO-Topic-multis-houses#uo-ishouse)
 
 ## このトピックに関する例
 
@@ -28,7 +28,7 @@
 
 ### UO.GetMultis
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-GetMultis)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-multis-houses#uo-getmultis)
 
 ```csharp
 var items = UO.GetMultis();
@@ -39,7 +39,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.GetMultiAllParts
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-GetMultiAllParts)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-multis-houses#uo-getmultiallparts)
 
 ```csharp
 var houses = UO.GetMultis();
@@ -52,4 +52,538 @@ UO.Print(Convert.ToString(ArrayLength(parts)));
 
 int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+## コマンドの完全なリファレンス
+
+---
+
+<a name="uo-getmultiallparts"></a>
+## UO.GetMultiAllParts
+
+[Українська](UO-Topic-multis-houses#uo-getmultiallparts) · [Русский](RU-UO-Topic-multis-houses#uo-getmultiallparts) · [English](EN-UO-Topic-multis-houses#uo-getmultiallparts) · [Deutsch](DE-UO-Topic-multis-houses#uo-getmultiallparts) · [Français](FR-UO-Topic-multis-houses#uo-getmultiallparts) · [Italiano](IT-UO-Topic-multis-houses#uo-getmultiallparts) · [Español](ES-UO-Topic-multis-houses#uo-getmultiallparts) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-getmultiallparts) · [日本語](JA-UO-Topic-multis-houses#uo-getmultiallparts) · [한국어](KO-UO-Topic-multis-houses#uo-getmultiallparts)
+
+<a name="uo-getmultiallparts-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetMultiAllParts(object? arg0);
+```
+
+ある家のコンポーネントの記録を読み取ります。
+
+<a name="uo-getmultiallparts-引数"></a>
+### 引数
+
+- `MultiID` — 特定のオブジェクトのシリアル/ID: int、10 進数/16 進数の文字列、またはセットエイリアス self、backpack、lasttarget、lastobject または名前 AddObject。これはgraphic/typeではありません。自宅のHouseManagerにはIDがロードされているはずです。
+
+<a name="uo-getmultiallparts-戻り値"></a>
+### 戻り値
+
+配列<配列<int>>。各行には 9 フィールドが含まれます: [0] graphic/type コンポーネント、[1] hue、[2] ワールド X、[3] ワールド Y、 [4] ワールド Z、[5] multiOffsetX - マルチからのオフセット X、[6] multiOffsetY - オフセット Y、[7] multiOffsetZ - オフセットZ、[8] multiSerial - serial 自宅にて。コンポーネントなし - 空の配列。グラフィックはIDではありません。ここでは、個々の静的コンポーネントには独自の serial がありません。
+
+<a name="uo-getmultiallparts-動作"></a>
+### 動作
+
+- クライアントによって既にダウンロードされているデータが読み込まれます。このコマンドは、コンテナを開いたり、アイテムを移動したり、サーバー全体からオブジェクトをダウンロードしたりしません。
+- 配列 - 0 から始まるインデックスを持つ配列。 varに保存し、アクセスする前にArrayLengthを確認してください。スナップショットを作成した後、要素がワールドから消える可能性があります。アクションを実行する前に、Exists(serial) を確認してください。
+- 既知の削除されていないコンポーネント HouseManager が返されます。個別の静的マップと土地はこのリストには含まれません。行はスナップショットです。固定順序または Z ソートは保証されません。
+
+<a name="uo-getmultiallparts-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getmultiallparts-1コンポーネントのカウント---直接スクリプト"></a>
+#### 1。コンポーネントのカウント - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- まず、ロードされたハウスが選択されます。
+- 長さはコンポーネントの数であり、高さやハウスの数ではありません。
+
+```csharp
+var houses = UO.GetMultis();
+if (Truth(ArrayLength(houses) == 0))
+{
+    return null;
+}
+var parts = UO.GetMultiAllParts(houses[0]);
+UO.Print(Convert.ToString(ArrayLength(parts)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmultiallparts-2-graphic-と最初のコンポーネントの位置を読み取る---スクリプト関数"></a>
+#### 2。 graphic と最初のコンポーネントの位置を読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- Parts[0] は配列の最初の行です。彼女の [0] - type、[2]/[3]/[4] - 世界 X/Y/Z。
+- インデックス [5]/[6]/[7] には、代わりに相対オフセットが含まれます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var houses = UO.GetMultis();
+    if (Truth(ArrayLength(houses) == 0))
+    {
+        return null;
+    }
+
+    var parts = UO.GetMultiAllParts(houses[0]);
+    if (Truth(ArrayLength(parts) > 0))
+    {
+        var part = parts[0];
+        UO.Print("Type: 0x" + Hex(part[0]));
+        UO.Print(Convert.ToString(part[2]) + "," + Convert.ToString(part[3]) + "," + Convert.ToString(part[4]));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmultiallparts-3コンポーネントと出力オーナーのトラバース---スクリプト-クラス"></a>
+#### 3。コンポーネントと出力オーナーのトラバース - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- [8] は自宅の serial、[7] は Z コンポーネントのオフセットです。
+- ホームで serial を期待するコマンドに part[0] を渡さないでください。それは別のコンポーネントの graphic です。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var houses = UO.GetMultis();
+        if (Truth(ArrayLength(houses) == 0))
+        {
+            return null;
+        }
+
+        var parts = UO.GetMultiAllParts(houses[0]);
+        var i = 0;
+        while (Truth(i < ArrayLength(parts)))
+        {
+            var part = parts[i];
+            UO.Print("Multi: 0x" + Hex(part[8]) + ", offset Z: " + Convert.ToString(part[7]));
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getmultipartsatposition"></a>
+## UO.GetMultiPartsAtPosition
+
+[Українська](UO-Topic-multis-houses#uo-getmultipartsatposition) · [Русский](RU-UO-Topic-multis-houses#uo-getmultipartsatposition) · [English](EN-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Deutsch](DE-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Français](FR-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Italiano](IT-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Español](ES-UO-Topic-multis-houses#uo-getmultipartsatposition) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-getmultipartsatposition) · [日本語](JA-UO-Topic-multis-houses#uo-getmultipartsatposition) · [한국어](KO-UO-Topic-multis-houses#uo-getmultipartsatposition)
+
+<a name="uo-getmultipartsatposition-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetMultiPartsAtPosition(object? arg0, object? arg1);
+```
+
+指定されたワールド セル内の家のコンポーネントを読み取ります。
+
+<a name="uo-getmultipartsatposition-引数"></a>
+### 引数
+
+- `X` — 家の内部のオフセットではなく、現在のマップ セルのワールド X 座標。
+- `Y` — セルの世界座標 Y。このセル内のロードされたすべての家のコンポーネントが、すべての Z 高さで返されます。
+
+<a name="uo-getmultipartsatposition-戻り値"></a>
+### 戻り値
+
+配列<配列<int>>。各行には 9 フィールドが含まれます: [0] graphic/type コンポーネント、[1] hue、[2] ワールド X、[3] ワールド Y、 [4] ワールド Z、[5] multiOffsetX - マルチからのオフセット X、[6] multiOffsetY - オフセット Y、[7] multiOffsetZ - オフセットZ、[8] multiSerial - serial 自宅にて。コンポーネントなし - 空の配列。グラフィックはIDではありません。ここでは、個々の静的コンポーネントには独自の serial がありません。
+
+<a name="uo-getmultipartsatposition-動作"></a>
+### 動作
+
+- クライアントによって既にダウンロードされているデータが読み込まれます。このコマンドは、コンテナを開いたり、アイテムを移動したり、サーバー全体からオブジェクトをダウンロードしたりしません。
+- 配列 - 0 から始まるインデックスを持つ配列。 varに保存し、アクセスする前にArrayLengthを確認してください。スナップショットを作成した後、要素がワールドから消える可能性があります。アクションを実行する前に、Exists(serial) を確認してください。
+- 既知の削除されていないコンポーネント HouseManager が返されます。個別の静的マップと土地はこのリストには含まれません。行はスナップショットです。固定順序または Z ソートは保証されません。
+
+<a name="uo-getmultipartsatposition-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getmultipartsatposition-1コンポーネントのカウント---直接スクリプト"></a>
+#### 1。コンポーネントのカウント - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- X/Y - キャラクターの現在位置。
+- 長さはコンポーネントの数であり、高さやハウスの数ではありません。
+
+```csharp
+var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+UO.Print(Convert.ToString(ArrayLength(parts)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getmultipartsatposition-2-graphic-と最初のコンポーネントの位置を読み取る---スクリプト関数"></a>
+#### 2。 graphic と最初のコンポーネントの位置を読み取る - スクリプト関数
+
+**引数と実行の流れ：**
+
+- Parts[0] は配列の最初の行です。彼女の [0] - type、[2]/[3]/[4] - 世界 X/Y/Z。
+- インデックス [5]/[6]/[7] には、代わりに相対オフセットが含まれます。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+    if (Truth(ArrayLength(parts) > 0))
+    {
+        var part = parts[0];
+        UO.Print("Type: 0x" + Hex(part[0]));
+        UO.Print(Convert.ToString(part[2]) + "," + Convert.ToString(part[3]) + "," + Convert.ToString(part[4]));
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmultipartsatposition-3コンポーネントと出力オーナーのトラバース---スクリプト-クラス"></a>
+#### 3。コンポーネントと出力オーナーのトラバース - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- [8] は自宅の serial、[7] は Z コンポーネントのオフセットです。
+- ホームで serial を期待するコマンドに part[0] を渡さないでください。それは別のコンポーネントの graphic です。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var parts = UO.GetMultiPartsAtPosition(UO.GetX(), UO.GetY());
+        var i = 0;
+        while (Truth(i < ArrayLength(parts)))
+        {
+            var part = parts[i];
+            UO.Print("Multi: 0x" + Hex(part[8]) + ", offset Z: " + Convert.ToString(part[7]));
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getmultis"></a>
+## UO.GetMultis
+
+[Українська](UO-Topic-multis-houses#uo-getmultis) · [Русский](RU-UO-Topic-multis-houses#uo-getmultis) · [English](EN-UO-Topic-multis-houses#uo-getmultis) · [Deutsch](DE-UO-Topic-multis-houses#uo-getmultis) · [Français](FR-UO-Topic-multis-houses#uo-getmultis) · [Italiano](IT-UO-Topic-multis-houses#uo-getmultis) · [Español](ES-UO-Topic-multis-houses#uo-getmultis) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-getmultis) · [日本語](JA-UO-Topic-multis-houses#uo-getmultis) · [한국어](KO-UO-Topic-multis-houses#uo-getmultis)
+
+<a name="uo-getmultis-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.GetMultis();
+```
+
+クライアントによってホーム/マルチとして認識されるロードされたオブジェクトのリスト。
+
+<a name="uo-getmultis-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-getmultis-戻り値"></a>
+### 戻り値
+
+配列<int>は、IsHouseが1を返すワールドアイテムのserialです。そのようなオブジェクトがない場合は空の配列。これは ID の家であり、グラフィックス コンポーネントのリストでも、座標でも、サーバー上のすべての家のリストでもありません。
+
+<a name="uo-getmultis-動作"></a>
+### 動作
+
+- クライアントによって既にダウンロードされているデータが読み込まれます。このコマンドは、コンテナを開いたり、アイテムを移動したり、サーバー全体からオブジェクトをダウンロードしたりしません。
+- 配列 - 0 から始まるインデックスを持つ配列。 varに保存し、アクセスする前にArrayLengthを確認してください。スナップショットを作成した後、要素がワールドから消える可能性があります。アクションを実行する前に、Exists(serial) を確認してください。
+- データはロードされたワールド アイテムから読み取られます。 1 つの家のコンポーネントには、GetMultiAllParts(serial) ​​を使用します。
+
+<a name="uo-getmultis-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-getmultis-1リスト-サイズの取得---直接スクリプト"></a>
+#### 1。リスト サイズの取得 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- パラメータはありません。ロードされたハウス/マルチアイテムが選択されています。
+- 長さ - レコード数/ID。これはスタック内の Amount の量ではありません。空のリストは 0 を与えます。
+
+```csharp
+var items = UO.GetMultis();
+UO.Print(Convert.ToString(ArrayLength(items)));
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getmultis-2見つかったすべてのidをトラバース---スクリプト関数"></a>
+#### 2。見つかったすべてのIDをトラバース - スクリプト関数
+
+**引数と実行の流れ：**
+
+- パラメータはありません。ロードされたハウス/マルチアイテムが選択されています。
+- items[i] — 数値 serial。 16 進数は出力のみに使用されます。ループは最後のインデックスにはアクセスしません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetMultis();
+    var i = 0;
+    while (Truth(i < ArrayLength(items)))
+    {
+        UO.Print("0x" + Hex(items[i]));
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmultis-3読み取る前に最初のレコードを確認する---スクリプト-クラス"></a>
+#### 3。読み取る前に最初のレコードを確認する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- パラメータはありません。ロードされたハウス/マルチアイテムが選択されています。
+- スナップショット内のレコードと現在のオブジェクトの存在という 2 つの異なることがチェックされます。明示的な並べ替えのない順序は、近いことを意味しません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetMultis();
+        if (Truth(ArrayLength(items) > 0))
+        {
+            var first = items[0];
+            if (Truth(UO.Exists(first)))
+            {
+                UO.Print(UO.GetName(first));
+            }
+        }
+        else
+        {
+            UO.Print("Empty list");
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ishouse"></a>
+## UO.IsHouse
+
+[Українська](UO-Topic-multis-houses#uo-ishouse) · [Русский](RU-UO-Topic-multis-houses#uo-ishouse) · [English](EN-UO-Topic-multis-houses#uo-ishouse) · [Deutsch](DE-UO-Topic-multis-houses#uo-ishouse) · [Français](FR-UO-Topic-multis-houses#uo-ishouse) · [Italiano](IT-UO-Topic-multis-houses#uo-ishouse) · [Español](ES-UO-Topic-multis-houses#uo-ishouse) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-ishouse) · [日本語](JA-UO-Topic-multis-houses#uo-ishouse) · [한국어](KO-UO-Topic-multis-houses#uo-ishouse)
+
+<a name="uo-ishouse-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+int UO.IsHouse(object? arg0);
+```
+
+ロードされたオブジェクト (家、船、または別のマルチタイル構造物) のマルチ フラグを確認します。
+
+<a name="uo-ishouse-引数"></a>
+### 引数
+
+- `ObjID` — 特定のオブジェクトの必須 serial/ID: int、16 進文字列またはエイリアス self、backpack、lasttarget、lastobject、lastcontainer、laststatus、finditem、lastcorpse または name AddObject。これはgraphic/typeではありません。指定されていない名前は 0 に解決されます。このコマンドは新しいターゲットを開きません。
+
+<a name="uo-ishouse-戻り値"></a>
+### 戻り値
+
+int 1 - IsMulti 属性を持つアイテム。 int 0 - 通常のオブジェクト、mobile、未知または遠隔オブジェクト。名前は結果を家に限定しません。船も 1 を与える可能性があります。チームは家の所有者、地域、エリアを返しません。
+
+コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
+
+<a name="uo-ishouse-動作"></a>
+### 動作
+
+- ローカル クライアント モデルが読み取られます。サーバーへのリクエストはなく、待機や移動もありません。
+- 結果は読書の瞬間を指します。 UO.Wait またはその他のアクションの後、オブジェクトとそのフラグが変更される場合があります。
+
+<a name="uo-ishouse-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-ishouse-1選択したデザインを確認する---直接スクリプト"></a>
+#### 1。選択したデザインを確認する - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- ターゲットには、個々の壁の graphic ではなく、マルチオブジェクトの serial が含まれている必要があります。
+- 1 はクラスマルチを意味します。これは、その構造物が住宅用建物であることを証明するものではありません。
+
+```csharp
+var target = UO.GetSerial("lasttarget");
+if (Truth(UO.IsHouse(target)))
+{
+    UO.Print("Loaded multi structure");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ishouse-2マルチを通常のアイテムから分離する---スクリプト関数"></a>
+#### 2。マルチを通常のアイテムから分離する - スクリプト関数
+
+**引数と実行の流れ：**
+
+- まず存在がチェックされ、次に mobile が削除されます。
+- Exists のないゼロは、通常のオブジェクトではなく、オブジェクトが存在しないことを意味する可能性があります。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(target)))
+    {
+        if (Truth(UO.IsNPC(target) == 0))
+        {
+            if (Truth(UO.IsHouse(target)))
+            {
+                UO.Print("Multi");
+            }
+            else
+            {
+                UO.Print("Ordinary item");
+            }
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ishouse-3キャラクターの位置と家のオブジェクトを混同しないでください---シナリオクラス"></a>
+#### 3。キャラクターの位置と家のオブジェクトを混同しないでください - シナリオクラス
+
+**引数と実行の流れ：**
+
+- selfはmobileなので、家の中でも最初の結果は0です。
+- 構造をテストするには、それ自体の serial を渡します。チームはキャラクターの周りに家を探しているわけではありません。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var selfIsMulti = UO.IsHouse("self");
+        var selectedIsMulti = UO.IsHouse("lasttarget");
+        UO.Print("Self: " + Convert.ToString(selfIsMulti));
+        UO.Print("Selected object: " + Convert.ToString(selectedIsMulti));
+        return null;
+    }
+}
 ```

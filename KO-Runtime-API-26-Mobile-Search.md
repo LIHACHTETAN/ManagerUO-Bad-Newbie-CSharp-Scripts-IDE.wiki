@@ -7,14 +7,14 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](KO-API-UO-FindByNotoriety)
+### [UO.FindByNotoriety](KO-UO-Topic-search#uo-findbynotoriety)
 
 [검색](KO-UO-Topic-search)
 
 거리와 악명 마스크를 기준으로 로드된 캐릭터를 검색합니다. serial 또는 0를 반환합니다. 2 ~ 32 인수(거리 및 최대 31 악명 값)를 허용합니다. 마스크는 문자열이나 배열로 전달될 수도 있습니다. 일반 검색 필터가 적용됩니다.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](KO-API-UO-FindMobile)
+### [UO.FindMobile](KO-UO-Topic-search#uo-findmobile)
 
 결합 문자열 필터를 사용하여 가장 가까운 로드된 캐릭터/생물을 찾습니다. 플레이어 자신은 제외됩니다.
 

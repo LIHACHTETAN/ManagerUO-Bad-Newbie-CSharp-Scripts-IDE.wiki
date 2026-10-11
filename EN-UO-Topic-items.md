@@ -10,41 +10,41 @@ Properties, use and transfer of objects. Serial selects a specific item; type/gr
 
 | Topic | Commands and explanations |
 | --- | --- |
-| Item Properties | [UO.GetSerial](EN-API-UO-GetSerial) · [UO.GetType](EN-API-UO-GetType) · [UO.GetGraphic](EN-API-UO-GetGraphic) · [UO.GetColor](EN-API-UO-GetColor) · [UO.GetQuantity](EN-API-UO-GetQuantity) · [UO.GetName](EN-API-UO-GetName) · [UO.GetTooltip](EN-API-UO-GetTooltip) · [UO.ContainerOf](EN-API-UO-ContainerOf) · [UO.GetParent](EN-API-UO-GetParent) · [UO.GetLayer](EN-API-UO-GetLayer) · [UO.IsMovable](EN-API-UO-IsMovable) · [UO.GetX](EN-API-UO-GetX) · [UO.GetY](EN-API-UO-GetY) · [UO.GetZ](EN-API-UO-GetZ) |
-| Finding Items | [UO.FindType](EN-API-UO-FindType) · [UO.FindTypeEx](EN-API-UO-FindTypeEx) · [UO.FindTypesArrayEx](EN-API-UO-FindTypesArrayEx) · [UO.FindItem](EN-API-UO-FindItem) · [UO.FindAnyType](EN-API-UO-FindAnyType) · [UO.FindAtCoord](EN-API-UO-FindAtCoord) · [UO.FindList](EN-API-UO-FindList) · [UO.FindDistance](EN-API-UO-FindDistance) · [UO.FindVertical](EN-API-UO-FindVertical) |
-| Using Items | [UO.UseObject](EN-API-UO-UseObject) · [UO.UseType](EN-API-UO-UseType) · [UO.UseFromGround](EN-API-UO-UseFromGround) · [UO.UseWorldObject](EN-API-UO-UseWorldObject) · [UO.UseItemOnMobile](EN-API-UO-UseItemOnMobile) |
-| Moving Items | [UO.Grab](EN-API-UO-Grab) · [UO.Drag](EN-API-UO-Drag) · [UO.Drop](EN-API-UO-Drop) · [UO.MoveItem](EN-API-UO-MoveItem) · [UO.MoveItems](EN-API-UO-MoveItems) · [UO.MassMove](EN-API-UO-MassMove) · [UO.EmptyContainer](EN-API-UO-EmptyContainer) |
-| Ground Items | [UO.GetWorldItems](EN-API-UO-GetWorldItems) · [UO.FindType](EN-API-UO-FindType) · [UO.CountGround](EN-API-UO-CountGround) · [UO.MoveItem](EN-API-UO-MoveItem) |
-| Container Items | [UO.GetContent](EN-API-UO-GetContent) · [UO.FindTypeEx](EN-API-UO-FindTypeEx) · [UO.OpenContainer](EN-API-UO-OpenContainer) |
-| Fake / Client Items | [UO.MakeFakeItem](EN-API-UO-MakeFakeItem) · [UO.DeleteObject](EN-API-UO-DeleteObject) |
-| Dye | [UO.Dye](EN-API-UO-Dye) |
+| Item Properties | [UO.GetSerial](EN-UO-Topic-items#uo-getserial) · [UO.GetType](EN-UO-Topic-items#uo-gettype) · [UO.GetGraphic](EN-UO-Topic-items#uo-getgraphic) · [UO.GetColor](EN-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](EN-UO-Topic-items#uo-getquantity) · [UO.GetName](EN-UO-Topic-items#uo-getname) · [UO.GetTooltip](EN-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](EN-UO-Topic-containers#uo-containerof) · [UO.GetParent](EN-UO-Topic-containers#uo-getparent) · [UO.GetLayer](EN-UO-Topic-items#uo-getlayer) · [UO.IsMovable](EN-UO-Topic-items#uo-ismovable) · [UO.GetX](EN-UO-Topic-world-geometry#uo-getx) · [UO.GetY](EN-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](EN-UO-Topic-world-geometry#uo-getz) |
+| Finding Items | [UO.FindType](EN-UO-Topic-search#uo-findtype) · [UO.FindTypeEx](EN-UO-Topic-search#uo-findtypeex) · [UO.FindTypesArrayEx](EN-UO-Topic-search#uo-findtypesarrayex) · [UO.FindItem](EN-UO-Topic-search#uo-finditem) · [UO.FindAnyType](EN-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](EN-UO-Topic-search#uo-findatcoord) · [UO.FindList](EN-UO-Topic-search#uo-findlist) · [UO.FindDistance](EN-UO-Topic-search#uo-finddistance) · [UO.FindVertical](EN-UO-Topic-search#uo-findvertical) |
+| Using Items | [UO.UseObject](EN-UO-Topic-items#uo-useobject) · [UO.UseType](EN-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](EN-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](EN-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](EN-UO-Topic-items#uo-useitemonmobile) |
+| Moving Items | [UO.Grab](EN-UO-Topic-items#uo-grab) · [UO.Drag](EN-UO-Topic-items#uo-drag) · [UO.Drop](EN-UO-Topic-items#uo-drop) · [UO.MoveItem](EN-UO-Topic-items#uo-moveitem) · [UO.MoveItems](EN-UO-Topic-items#uo-moveitems) · [UO.MassMove](EN-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](EN-UO-Topic-items#uo-emptycontainer) |
+| Ground Items | [UO.GetWorldItems](EN-UO-Topic-search#uo-getworlditems) · [UO.FindType](EN-UO-Topic-search#uo-findtype) · [UO.CountGround](EN-UO-Topic-search#uo-countground) · [UO.MoveItem](EN-UO-Topic-items#uo-moveitem) |
+| Container Items | [UO.GetContent](EN-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](EN-UO-Topic-search#uo-findtypeex) · [UO.OpenContainer](EN-UO-Topic-containers#uo-opencontainer) |
+| Fake / Client Items | [UO.MakeFakeItem](EN-UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](EN-UO-Topic-items#uo-deleteobject) |
+| Dye | [UO.Dye](EN-UO-Topic-items#uo-dye) |
 
 <a id="все-команды-темы"></a>
 ## All theme commands
 
 ### Item Properties
 
-[UO.Exists](EN-API-UO-Exists) · [UO.IsObjectExists](EN-API-UO-IsObjectExists) · [UO.GetSerial](EN-API-UO-GetSerial) · [UO.GetType](EN-API-UO-GetType) · [UO.GetGraphic](EN-API-UO-GetGraphic) · [UO.GetColor](EN-API-UO-GetColor) · [UO.GetQuantity](EN-API-UO-GetQuantity) · [UO.Name](EN-API-UO-Name) · [UO.GetName](EN-API-UO-GetName) · [UO.GetAltName](EN-API-UO-GetAltName) · [UO.GetTooltip](EN-API-UO-GetTooltip) · [UO.GetTooltipRec](EN-API-UO-GetTooltipRec) · [UO.GetLayer](EN-API-UO-GetLayer) · [UO.GetLocked](EN-API-UO-GetLocked) · [UO.IsMovable](EN-API-UO-IsMovable) · [UO.GetFlags](EN-API-UO-GetFlags) · [UO.ReceiveObjectName](EN-API-UO-ReceiveObjectName) · [UO.UpdateObject](EN-API-UO-UpdateObject)
+[UO.Exists](EN-UO-Topic-items#uo-exists) · [UO.IsObjectExists](EN-UO-Topic-items#uo-isobjectexists) · [UO.GetSerial](EN-UO-Topic-items#uo-getserial) · [UO.GetType](EN-UO-Topic-items#uo-gettype) · [UO.GetGraphic](EN-UO-Topic-items#uo-getgraphic) · [UO.GetColor](EN-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](EN-UO-Topic-items#uo-getquantity) · [UO.Name](EN-UO-Topic-items#uo-name) · [UO.GetName](EN-UO-Topic-items#uo-getname) · [UO.GetAltName](EN-UO-Topic-items#uo-getaltname) · [UO.GetTooltip](EN-UO-Topic-items#uo-gettooltip) · [UO.GetTooltipRec](EN-UO-Topic-items#uo-gettooltiprec) · [UO.GetLayer](EN-UO-Topic-items#uo-getlayer) · [UO.GetLocked](EN-UO-Topic-items#uo-getlocked) · [UO.IsMovable](EN-UO-Topic-items#uo-ismovable) · [UO.GetFlags](EN-UO-Topic-items#uo-getflags) · [UO.ReceiveObjectName](EN-UO-Topic-items#uo-receiveobjectname) · [UO.UpdateObject](EN-UO-Topic-items#uo-updateobject)
 
 ### Using Items
 
-[UO.UseObject](EN-API-UO-UseObject) · [UO.UseType](EN-API-UO-UseType) · [UO.UseFromGround](EN-API-UO-UseFromGround) · [UO.UseWorldObject](EN-API-UO-UseWorldObject) · [UO.UseItemOnMobile](EN-API-UO-UseItemOnMobile) · [UO.ClickOnObject](EN-API-UO-ClickOnObject) · [UO.TicksUse](EN-API-UO-TicksUse)
+[UO.UseObject](EN-UO-Topic-items#uo-useobject) · [UO.UseType](EN-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](EN-UO-Topic-items#uo-usefromground) · [UO.UseWorldObject](EN-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](EN-UO-Topic-items#uo-useitemonmobile) · [UO.ClickOnObject](EN-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](EN-UO-Topic-items#uo-ticksuse)
 
 ### Moving Items
 
-[UO.Grab](EN-API-UO-Grab) · [UO.Drag](EN-API-UO-Drag) · [UO.DragItem](EN-API-UO-DragItem) · [UO.Drop](EN-API-UO-Drop) · [UO.DropHere](EN-API-UO-DropHere) · [UO.DropItem](EN-API-UO-DropItem) · [UO.MoveItem](EN-API-UO-MoveItem) · [UO.MoveItems](EN-API-UO-MoveItems) · [UO.MassMove](EN-API-UO-MassMove) · [UO.EmptyContainer](EN-API-UO-EmptyContainer) · [UO.DropDelay](EN-API-UO-DropDelay) · [UO.DropCheckCoord](EN-API-UO-DropCheckCoord) · [UO.Picking](EN-API-UO-Picking)
+[UO.Grab](EN-UO-Topic-items#uo-grab) · [UO.Drag](EN-UO-Topic-items#uo-drag) · [UO.DragItem](EN-UO-Topic-items#uo-dragitem) · [UO.Drop](EN-UO-Topic-items#uo-drop) · [UO.DropHere](EN-UO-Topic-items#uo-drophere) · [UO.DropItem](EN-UO-Topic-items#uo-dropitem) · [UO.MoveItem](EN-UO-Topic-items#uo-moveitem) · [UO.MoveItems](EN-UO-Topic-items#uo-moveitems) · [UO.MassMove](EN-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](EN-UO-Topic-items#uo-emptycontainer) · [UO.DropDelay](EN-UO-Topic-items#uo-dropdelay) · [UO.DropCheckCoord](EN-UO-Topic-items#uo-dropcheckcoord) · [UO.Picking](EN-UO-Topic-items#uo-picking)
 
 ### Fake / Client Items
 
-[UO.MakeFakeItem](EN-API-UO-MakeFakeItem) · [UO.DeleteObject](EN-API-UO-DeleteObject)
+[UO.MakeFakeItem](EN-UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](EN-UO-Topic-items#uo-deleteobject)
 
 ### Dye
 
-[UO.Dye](EN-API-UO-Dye)
+[UO.Dye](EN-UO-Topic-items#uo-dye)
 
 ### Stored Objects
 
-[UO.AddObject](EN-API-UO-AddObject) · [UO.AddType](EN-API-UO-AddType) · [UO.EasyObject](EN-API-UO-EasyObject) · [UO.UserObject](EN-API-UO-UserObject) · [UO.LastObject](EN-API-UO-LastObject) · [UO.Forget](EN-API-UO-Forget)
+[UO.AddObject](EN-UO-Topic-items#uo-addobject) · [UO.AddType](EN-UO-Topic-items#uo-addtype) · [UO.EasyObject](EN-UO-Topic-items#uo-easyobject) · [UO.UserObject](EN-UO-Topic-items-Part-2#uo-userobject) · [UO.LastObject](EN-UO-Topic-items#uo-lastobject) · [UO.Forget](EN-UO-Topic-items#uo-forget)
 
 ## Examples on the topic
 
@@ -52,7 +52,7 @@ Each command card has several independent scenarios: direct code, functions and 
 
 ### UO.MoveItem
 
-[Parameters, result and all scenarios](EN-API-UO-MoveItem)
+[Parameters, result and all scenarios](EN-UO-Topic-items#uo-moveitem)
 
 ```csharp
 var ok = UO.MoveItem("loot");
@@ -61,9 +61,5496 @@ UO.Print("Move request: " + Convert.ToString(ok));
 
 ### UO.MassMove
 
-[Parameters, result and all scenarios](EN-API-UO-MassMove)
+[Parameters, result and all scenarios](EN-UO-Topic-items#uo-massmove)
 
 ```csharp
 UO.MassMove(350, 0);
 UO.Print("Drag one sample item to the destination container");
+```
+
+## Reference parts
+
+[1](EN-UO-Topic-items) · [2](EN-UO-Topic-items-Part-2)
+
+## Complete command reference
+
+---
+
+<a name="uo-addobject"></a>
+## UO.AddObject
+
+[Українська](UO-Topic-items#uo-addobject) · [Русский](RU-UO-Topic-items#uo-addobject) · [English](EN-UO-Topic-items#uo-addobject) · [Deutsch](DE-UO-Topic-items#uo-addobject) · [Français](FR-UO-Topic-items#uo-addobject) · [Italiano](IT-UO-Topic-items#uo-addobject) · [Español](ES-UO-Topic-items#uo-addobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-addobject) · [日本語](JA-UO-Topic-items#uo-addobject) · [한국어](KO-UO-Topic-items#uo-addobject)
+
+<a name="uo-addobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.AddObject(object? arg0);
+void UO.AddObject(object? arg0, object? arg1);
+```
+
+Stores a named serial object for later use by scripts. The two-argument form specifies the object immediately; one-argument triggers the selection of an object by the cursor.
+
+<a name="uo-addobject-parameters"></a>
+### Parameters
+
+- `name` is a non-empty name by which the object will be available at runtime.
+- `objectRawId` — serial or already saved object name. The one-argument overload does not accept this parameter, but instead requests the selection of an object.
+
+<a name="uo-addobject-return-value"></a>
+### Return value
+
+`void`. Check the saved binding by reading the object by name; the call does not return serial.
+
+<a name="uo-addobject-behavior"></a>
+### Behavior
+
+- Given two arguments, runtime resolves `objectRawId` and stores serial under `name`. With one argument, the client requests the selection of an object: the item or mobile is selected, but not the map cell. Before selecting, the previous binding with the same name is deleted; canceling/losing the cursor does not restore it.
+
+<a name="uo-addobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addobject-1-save-the-serial-of-a-known-item-under-a-convenient-name---direct-script"></a>
+#### 1. Save the serial of a known item under a convenient name. - direct script
+
+**Parameters and execution flow:**
+
+- Save the serial of a known item under a convenient name.
+
+```csharp
+UO.AddObject("supplyBox", "0x40012345");
+```
+
+<a name="uo-addobject-2-request-the-selection-of-an-item-or-mobile-with-the-cursor-and-name-it-target---script-function"></a>
+#### 2. Request the selection of an item or mobile with the cursor and name it target. - script function
+
+**Parameters and execution flow:**
+
+- Request the selection of an item or mobile with the cursor and name it target.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddObject("target");
+    return null;
+}
+```
+
+<a name="uo-addobject-3-saving-the-name-again-replaces-the-binding-with-a-new-serial---script-class"></a>
+#### 3. Saving the name again replaces the binding with a new serial. - script class
+
+**Parameters and execution flow:**
+
+- Saving the name again replaces the binding with a new serial.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var selectedSerial = "0x40012345";
+        UO.AddObject("supplyBox", selectedSerial);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-addtype"></a>
+## UO.AddType
+
+[Українська](UO-Topic-items#uo-addtype) · [Русский](RU-UO-Topic-items#uo-addtype) · [English](EN-UO-Topic-items#uo-addtype) · [Deutsch](DE-UO-Topic-items#uo-addtype) · [Français](FR-UO-Topic-items#uo-addtype) · [Italiano](IT-UO-Topic-items#uo-addtype) · [Español](ES-UO-Topic-items#uo-addtype) · [繁體中文](ZH-TW-UO-Topic-items#uo-addtype) · [日本語](JA-UO-Topic-items#uo-addtype) · [한국어](KO-UO-Topic-items#uo-addtype)
+
+<a name="uo-addtype-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.AddType(object? arg0);
+void UO.AddType(object? arg0, object? arg1);
+```
+
+Stores a friendly name for the item or body graphic type mobile. For example, after UO.AddType("bandage", 0x0E21) you can search for or use bandages through the name "bandage" without repeating the numeric type on each line. This is setting up a name → Graphic mapping, not creating an item or remembering one specific ID.
+
+<a name="uo-addtype-parameters"></a>
+### Parameters
+
+- `name` - Required string in quotes - your type name. Edge spaces are removed, case is not important: "Bandage" and "bandage" are one entry. Empty string, numeric name, word any, character | and control characters are prohibited. This is the parameter value, not a new variable or UO command: subsequent calls also require quotes.
+- `type` - Optional int 0..65535: Graphic/type, such as 0x0E21 or 3617. A string with a decimal/hexadecimal number or the name of an already saved type is acceptable; the latter copies its current number, does not create a connection between names. ID of the form 0x40001001, negative number, fraction and unknown name are not accepted. If there is no argument, a selection cursor appears: click on the loaded item, including inside the container, or mobile. The Graphic of the selected object is saved; ground surface and static tile are not suitable.
+
+<a name="uo-addtype-return-value"></a>
+### Return value
+
+void - no return value. Write on a separate line, without var result = and without comparison with true/1. The command does not return the selected type, serial, or success flag. When canceling with the mouse, the old entry is retained; if there was no name before, it remains undefined. The next line of script runs after a normal cancel, so don't automatically trigger the action assuming the user has definitely selected a new item.
+
+<a name="uo-addtype-behavior"></a>
+### Behavior
+
+- The form AddType(name, type) stores the number immediately, without a cursor and without a network action. A repeat with the same name replaces its type. An erroneous value does not destroy the previous entry. The form AddType(name) is waiting for selection; Esc, replacing the cursor with another action, or an inappropriate target leaves the entry unchanged. Forcibly stopping the script interrupts the wait and frees only the cursor that belongs to it.
+- Type names are kept separate from AddObject: the same word can denote type in FindType and serial in UseObject. AddType("supply", 0x0E21) does not by itself make UseObject("supply") valid. For a specific item, use AddObject/GetSerial; for a family of items - AddType and the type parameter.
+- Names are resolved in the type parameters FindType (all forms), FindTypeEx, FindTypesArrayEx, FindList, FindNotoriety, GetWorldItems, UseType, UseFromGround, Count, CountGround, CountEx, EquipT, WaitTargetType, WaitTargetGround and WaitTargetObjectType. In masks of types GetMobiles/FindAnyType/WaitTarget you can combine names via | or array; the rules of notoriety remain separate. The words human/near and other FindMobile filters are not overridden.
+- Only Graphic is saved, no color, quantity, container, item name, layer or properties. Two items of the same type of different colors require a separate color in the search. The entry does not confirm that the item currently exists, is available, or that the server will allow the action.
+
+<a name="uo-addtype-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-addtype-1-raise-one-found-stack-of-gold---direct-script"></a>
+#### 1. Raise one found stack of gold - direct script
+
+**Parameters and execution flow:**
+
+- gold_stack - name; 0x0EED – Graphic gold. FindType: -1 - any color, ground - earth, 2 - search radius. The string serial or an empty string is returned.
+- MoveItem receives the found serial, 0 for the entire stack and backpack as the destination. This is one stack, not all the stacks in the radius. Transfer availability and actual results depend on the server; the type definition itself does not carry anything.
+
+```csharp
+UO.AddType("gold_stack", 0x0EED);
+var item = UO.FindType("gold_stack", -1, "ground", 2);
+if (Truth(item == ""))
+{
+    UO.Print("No loaded gold stack within 2 tiles");
+    return null;
+}
+var moved = UO.MoveItem(item, 0, "backpack");
+if (Truth(moved == 0))
+{
+    UO.Print("Move request failed");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-addtype-2-use-bandage-only-when-low-on-health---script-function"></a>
+#### 2. Use bandage only when low on health - script function
+
+**Parameters and execution flow:**
+
+- The string number 0x0E21 is stored as an int Graphic. Life/MaxHP compares the character's HP. FindType searches for any color recursively in the knapsack; -1 in distance uses standard search behavior.
+- self is the purpose of application, bandage after FindType is a variable with serial. The target's queue is prepared before using the item. The script sends the usage and does not assert that the treatment has already completed; The timer/treatment rules depend on the server.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddType("bandage", "0x0E21");
+    if (Truth(UO.Life() >= UO.MaxHP()))
+    {
+        return null;
+    }
+
+    var bandage = UO.FindType("bandage", -1, "backpack", -1, true);
+    if (Truth(bandage == ""))
+    {
+        UO.Print("No loaded bandages in backpack");
+        return null;
+    }
+
+    UO.WaitTargetObject("self");
+    UO.UseObject(bandage);
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-addtype-3-assign-your-tool-to-the-mouse-apply-it-as-a-separate-procedure---script-class"></a>
+#### 3. Assign your tool to the mouse, apply it as a separate procedure - script class
+
+**Parameters and execution flow:**
+
+- Main contains only name, so the cursor opens. The tool type is saved, not its ID and not its color. UseSavedTool is a normal standalone procedure C#, not a built-in command.
+- UseType searches for an instance of a saved type of any color in the backpack and uses it; returns int serial or 0 if absent. If the name was never defined, it is an argument error, not the result of 0. After unassignment, Main does not call UseSavedTool.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AddType("my_tool");
+        return null;
+    }
+
+    void UseSavedTool()
+    {
+        var used = UO.UseType("my_tool", -1, "backpack");
+        if (Truth(used == 0))
+        {
+            UO.Print("No matching loaded tool in backpack");
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-clickonobject"></a>
+## UO.ClickOnObject
+
+[Українська](UO-Topic-items#uo-clickonobject) · [Русский](RU-UO-Topic-items#uo-clickonobject) · [English](EN-UO-Topic-items#uo-clickonobject) · [Deutsch](DE-UO-Topic-items#uo-clickonobject) · [Français](FR-UO-Topic-items#uo-clickonobject) · [Italiano](IT-UO-Topic-items#uo-clickonobject) · [Español](ES-UO-Topic-items#uo-clickonobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-clickonobject) · [日本語](JA-UO-Topic-items#uo-clickonobject) · [한국어](KO-UO-Topic-items#uo-clickonobject)
+
+<a name="uo-clickonobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.ClickOnObject(object? arg0);
+```
+
+Sends a single click on an object via GameActions.SingleClick.
+
+<a name="uo-clickonobject-parameters"></a>
+### Parameters
+
+- `ObjID` — Serial of the object or supported name of self/backpack/lasttarget/saved object; numeric strings and 0x strings are resolved by runtime.
+
+<a name="uo-clickonobject-return-value"></a>
+### Return value
+
+void - no return value.
+
+<a name="uo-clickonobject-behavior"></a>
+### Behavior
+
+- Click resolves the link via ObjectChecked. ClickOnObject first uses Arg for serial and calls Click(int). This is a request for the item's signature/information, not DoubleClick or use of the item. The server response comes asynchronously.
+
+<a name="uo-clickonobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-clickonobject-1-click-on-character---direct-script"></a>
+#### 1. Click on character - direct script
+
+**Parameters and execution flow:**
+
+- A single click is sent to self.
+
+```csharp
+UO.ClickOnObject("self");
+```
+
+<a name="uo-clickonobject-2-click-last-target---script-function"></a>
+#### 2. Click last target - script function
+
+**Parameters and execution flow:**
+
+- Before sending, the local existence of the target is checked.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.LastTarget();
+    if (Truth(UO.Exists(target)))
+    {
+        UO.ClickOnObject(target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-clickonobject-3-they-will-click-on-the-backpack---script-class"></a>
+#### 3. They will click on the backpack - script class
+
+**Parameters and execution flow:**
+
+- Single clicking on a backpack does not open it like double clicking it.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = UO.Backpack();
+        if (Truth(bag != 0))
+        {
+            UO.ClickOnObject(bag);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-deleteobject"></a>
+## UO.DeleteObject
+
+[Українська](UO-Topic-items#uo-deleteobject) · [Русский](RU-UO-Topic-items#uo-deleteobject) · [English](EN-UO-Topic-items#uo-deleteobject) · [Deutsch](DE-UO-Topic-items#uo-deleteobject) · [Français](FR-UO-Topic-items#uo-deleteobject) · [Italiano](IT-UO-Topic-items#uo-deleteobject) · [Español](ES-UO-Topic-items#uo-deleteobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-deleteobject) · [日本語](JA-UO-Topic-items#uo-deleteobject) · [한국어](KO-UO-Topic-items#uo-deleteobject)
+
+<a name="uo-deleteobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.DeleteObject(object? arg0);
+```
+
+Removes the stored object name from the runtime table.
+
+<a name="uo-deleteobject-parameters"></a>
+### Parameters
+
+- `name` — string name in the Objects table; Only this entry is deleted.
+
+<a name="uo-deleteobject-return-value"></a>
+### Return value
+
+void - no return value.
+
+<a name="uo-deleteobject-behavior"></a>
+### Behavior
+
+- When a name is found, deletes the entry and prints a confirmation; If there is no name, it prints the message not found. The server object and its contents are not deleted.
+
+<a name="uo-deleteobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-deleteobject-1-delete-created-name---direct-script"></a>
+#### 1. Delete created name - direct script
+
+**Parameters and execution flow:**
+
+- Only the temporary connection with the serial character is removed.
+
+```csharp
+UO.AddObject("temporary",UO.Self());
+UO.DeleteObject("temporary");
+```
+
+<a name="uo-deleteobject-2-missing-name---script-function"></a>
+#### 2. Missing Name - Script Function
+
+**Parameters and execution flow:**
+
+- A missing name causes a diagnostic message.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.DeleteObject("missing-example-name");
+    return null;
+}
+```
+
+<a name="uo-deleteobject-3-store-name-in-variable---script-class"></a>
+#### 3. Store name in variable - script class
+
+**Parameters and execution flow:**
+
+- The string variable specifies the exact entry to be deleted.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = "temporary";
+        UO.AddObject(name, UO.Self());
+        UO.DeleteObject(name);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-drag"></a>
+## UO.Drag
+
+[Українська](UO-Topic-items#uo-drag) · [Русский](RU-UO-Topic-items#uo-drag) · [English](EN-UO-Topic-items#uo-drag) · [Deutsch](DE-UO-Topic-items#uo-drag) · [Français](FR-UO-Topic-items#uo-drag) · [Italiano](IT-UO-Topic-items#uo-drag) · [Español](ES-UO-Topic-items#uo-drag) · [繁體中文](ZH-TW-UO-Topic-items#uo-drag) · [日本語](JA-UO-Topic-items#uo-drag) · [한국어](KO-UO-Topic-items#uo-drag)
+
+<a name="uo-drag-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.Drag(object? arg0);
+int UO.Drag(object? arg0, object? arg1);
+int UO.Drag(object? arg0, object? arg1, object? arg2);
+void UO.Drag(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+Raises a specific item to the cursor; a separate four-argument form drags the mouse in a Windows window.
+
+<a name="uo-drag-parameters"></a>
+### Parameters
+
+- `id` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+- `amount` — Number of units inside one stack. 0 or a negative value means the entire stack; the positive is limited by the quantity available. It is NOT the number of stacks that limits MassMove. If absent, equals 0.
+- `timeout` - Optional third argument: wait for the observed Picking until the specified number of milliseconds; default is 0. A negative value is equivalent to 0.
+- `fromX` — Four int form only: the initial X of the mouse in client window pixels.
+- `fromY` — Initial mouse Y in client window pixels.
+- `toX` — The ending X of the mouse in pixels.
+- `toY` — The ending Y of the mouse in pixels.
+
+<a name="uo-drag-return-value"></a>
+### Return value
+
+With 1..3 int arguments: 1 — the lift request was accepted by the client (with timeout>0 a busy cursor was also observed); 0 — lift rejected or timeout expired. If four arguments are null: there is no return value. This is not a ID item.
+
+<a name="uo-drag-behavior"></a>
+### Behavior
+
+- For game transfer, the preferred form is id[,amount[,timeout]] followed by DropItem or a single MoveItem.
+- The fromX/fromY/toX/toY form uses Windows mouse events: move, press, move, release. It has no server confirmation and depends on the actual content/focus of the window.
+- A busy cursor does not equal a successful transfer to the destination. Capture and release are separate actions.
+
+<a name="uo-drag-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-drag-1-pick-up-the-entire-stack-and-put-it-in-your-backpack---direct-script"></a>
+#### 1. Pick up the entire stack and put it in your backpack - direct script
+
+**Parameters and execution flow:**
+
+- loot - serial via AddObject. amount=0 means the entire stack; -1/-1 sets the automatic place in the gump.
+- DropItem finishes capturing the same runtime. One means the request was sent, not the server's confirmation.
+
+```csharp
+if (Truth(UO.Drag("loot", 0)))
+{
+    var dropped = UO.DropItem("backpack", -1, -1, 0);
+    UO.Print("Drop request: " + Convert.ToString(dropped));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-drag-2-take-part-of-stack-with-limited-wait---script-function"></a>
+#### 2. Take part of stack with limited wait - script function
+
+**Parameters and execution flow:**
+
+- amount=10 — up to ten units of one stack; timeout=500 ms.
+- 44/55 - coordinates inside the backpack, not the map. If the item cannot be taken, DropItem is not called.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Drag("loot", 10, 500)))
+    {
+        var dropped = UO.DropItem("backpack", 44, 55, 0);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-drag-3-check-busy-hands-before-grip---script-class"></a>
+#### 3. Check busy hands before grip - script class
+
+**Parameters and execution flow:**
+
+- One Drag argument means the entire stack and timeout=0.
+- Picking checks the client's shared cursor. Do not run two independent migrations at the same time.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Picking() == 0))
+        {
+            if (Truth(UO.Drag("loot")))
+            {
+                var dropped = UO.DropItem("backpack", -1, -1, 0);
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+<a name="uo-drag-4-four-mouse-coordinates---direct-script"></a>
+#### 4. Four mouse coordinates - direct script
+
+**Parameters and execution flow:**
+
+- These are the window pixels: start (100,120), end (260,180). There is no serial, amount or timeout here.
+- Use only when the desired elements are in these places; For items, serial addressing is more reliable.
+
+```csharp
+UO.Drag(100, 120, 260, 180);
+```
+
+---
+
+<a name="uo-dragitem"></a>
+## UO.DragItem
+
+[Українська](UO-Topic-items#uo-dragitem) · [Русский](RU-UO-Topic-items#uo-dragitem) · [English](EN-UO-Topic-items#uo-dragitem) · [Deutsch](DE-UO-Topic-items#uo-dragitem) · [Français](FR-UO-Topic-items#uo-dragitem) · [Italiano](IT-UO-Topic-items#uo-dragitem) · [Español](ES-UO-Topic-items#uo-dragitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-dragitem) · [日本語](JA-UO-Topic-items#uo-dragitem) · [한국어](KO-UO-Topic-items#uo-dragitem)
+
+<a name="uo-dragitem-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.DragItem(object? arg0, object? arg1);
+```
+
+Picks up a specific item and remembers it for DropItem this runtime.
+
+<a name="uo-dragitem-parameters"></a>
+### Parameters
+
+- `ObjID` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+- `Count` — Number of units inside one stack. 0 or a negative value means the entire stack; the positive is limited by the quantity available. It is NOT the number of stacks that limits MassMove.
+
+<a name="uo-dragitem-return-value"></a>
+### Return value
+
+int 1 — the client accepted the rise; 0 - item not found or PickUp refused. Compatibility metadata object? does not mean an arbitrary result type. This is not serial.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-dragitem-behavior"></a>
+### Behavior
+
+- Both arguments are required. There is no built-in waiting for confirmation; the Drag(id,amount,timeout) form adds a wait for local Picking.
+- After a successful capture, complete action DropItem. An item manually picked up by the mouse does not set the DragItem memory of this runtime.
+
+<a name="uo-dragitem-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-dragitem-1-raise-the-entire-stack---direct-script"></a>
+#### 1. Raise the entire stack - direct script
+
+**Parameters and execution flow:**
+
+- ObjID=loot via AddObject, Count=0 is the entire stack.
+- The second team drops the same picked up item.
+
+```csharp
+if (Truth(UO.DragItem("loot", 0)))
+{
+    var ok = UO.DropItem("backpack", -1, -1, 0);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dragitem-2-raise-five-units---script-function"></a>
+#### 2. Raise five units - script function
+
+**Parameters and execution flow:**
+
+- Replace ObjID with your serial. Count=5 refers to the units of one stack.
+- The location 44/55 is inside the backpack gump.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.DragItem(0x40001234, 5)))
+    {
+        var ok = UO.DropItem("backpack", 44, 55, 0);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dragitem-3-show-failed-capture---script-class"></a>
+#### 3. Show Failed Capture - Script Class
+
+**Parameters and execution flow:**
+
+- picked — int 1/0.
+- Don't call DropItem after a failed capture: the cursor may belong to another activity.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var picked = UO.DragItem("loot", 0);
+        if (Truth(picked == 0))
+        {
+            UO.Print("Item was not picked up");
+        }
+        else
+        {
+            var ok = UO.DropItem("backpack", -1, -1, 0);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-drop"></a>
+## UO.Drop
+
+[Українська](UO-Topic-items#uo-drop) · [Русский](RU-UO-Topic-items#uo-drop) · [English](EN-UO-Topic-items#uo-drop) · [Deutsch](DE-UO-Topic-items#uo-drop) · [Français](FR-UO-Topic-items#uo-drop) · [Italiano](IT-UO-Topic-items#uo-drop) · [Español](ES-UO-Topic-items#uo-drop) · [繁體中文](ZH-TW-UO-Topic-items#uo-drop) · [日本語](JA-UO-Topic-items#uo-drop) · [한국어](KO-UO-Topic-items#uo-drop)
+
+<a name="uo-drop-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.Drop(object? arg0);
+int UO.Drop(object? arg0, object? arg1);
+int UO.Drop(object? arg0, object? arg1, object? arg2);
+dynamic UO.Drop(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
+
+Performs a complete transfer of the specified item, by default to the ground under the character.
+
+<a name="uo-drop-parameters"></a>
+### Parameters
+
+- `object` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+- `ObjID` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+- `count` — Number of units inside one stack. 0 or a negative value means the entire stack; the positive is limited by the quantity available. It is NOT the number of stacks that limits MassMove. In short form without count is 0.
+- `Count` — Number of units inside one stack. 0 or a negative value means the entire stack; the positive is limited by the quantity available. It is NOT the number of stacks that limits MassMove. In short form without count is 0.
+- `destination` - Only in the form with three arguments: Serial of the container or set name AddObject; backpack/self/my choose a backpack, receiving/catchbag - SetCatchBag, and without it a backpack. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus are valid when resolved to the correct container. ground or 0 explicitly selects land; -1—the same backpack selector. An unknown or unspecified name causes an error before the item is captured. Without a destination argument, the backpack is used.
+- `X` - Only in five-argument form: world X destination on earth.
+- `Y` — World Y for five-argument form.
+- `Z` — World height for five-argument form.
+
+<a name="uo-drop-return-value"></a>
+### Return value
+
+int 1 — the full transfer request was accepted by the client; 0 - failed. The five-argument compatible form has a metadata object?, but actually also returns an int 1/0. This is not a reset of the previously taken DragItem: use DropItem for it.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-drop-behavior"></a>
+### Behavior
+
+- Forms with 1, 2, 3 and 5 arguments are registered. There is no form with four arguments.
+- Drop(item) transfers the entire stack to the ground below it; Drop(item,count) specifies units; Drop(item,count,destination) allows the container.
+- Drop(item,count,X,Y,Z) always means land. For a container with gump coordinates, use MoveItem.
+- Lifting, DropCheckCoord and server check restrictions apply. The team does not wait for separate confirmation of delivery.
+
+<a name="uo-drop-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-drop-1-the-whole-stack-is-under-your-feet---a-direct-script"></a>
+#### 1. The whole stack is under your feet - a direct script
+
+**Parameters and execution flow:**
+
+- object=loot via AddObject, count=0 by default.
+- Destination - the character's current point on the ground.
+
+```csharp
+var ok = UO.Drop("loot");
+```
+
+<a name="uo-drop-2-five-units-in-a-backpack---script-function"></a>
+#### 2. Five units in a backpack - script function
+
+**Parameters and execution flow:**
+
+- count=5 units of one stack; destination=backpack.
+- The third argument here is a container, not X.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.Drop("loot", 5, "backpack");
+    return null;
+}
+```
+
+<a name="uo-drop-3-explicit-point-on-the-ground---scenario-class"></a>
+#### 3. Explicit point on the ground - scenario class
+
+**Parameters and execution flow:**
+
+- Replace ObjID with your serial; Count=0 entire stack; X/Y/Z=1445/1690/0.
+- For this shape, the third value is X. No pre-Drag is needed.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ok = UO.Drop(0x40001234, 0, 1445, 1690, 0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-dropcheckcoord"></a>
+## UO.DropCheckCoord
+
+[Українська](UO-Topic-items#uo-dropcheckcoord) · [Русский](RU-UO-Topic-items#uo-dropcheckcoord) · [English](EN-UO-Topic-items#uo-dropcheckcoord) · [Deutsch](DE-UO-Topic-items#uo-dropcheckcoord) · [Français](FR-UO-Topic-items#uo-dropcheckcoord) · [Italiano](IT-UO-Topic-items#uo-dropcheckcoord) · [Español](ES-UO-Topic-items#uo-dropcheckcoord) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropcheckcoord) · [日本語](JA-UO-Topic-items#uo-dropcheckcoord) · [한국어](KO-UO-Topic-items#uo-dropcheckcoord)
+
+<a name="uo-dropcheckcoord-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.DropCheckCoord();
+dynamic UO.DropCheckCoord(object? arg0);
+```
+
+Reads or changes the coordinate range check when dropping items on the ground.
+
+<a name="uo-dropcheckcoord-parameters"></a>
+### Parameters
+
+- `value` — Optional value: 0 disables, nonzero int enables. Without an argument, the state is only read.
+
+<a name="uo-dropcheckcoord-return-value"></a>
+### Return value
+
+int 0/1 — current state after possible recording; both forms return a number.
+
+<a name="uo-dropcheckcoord-behavior"></a>
+### Behavior
+
+- MoveItemChecked when assigned to a ground and the flag is turned on, rejects the Chebyshev X/Y distance greater than 2 cells from the character. The check does not change the coordinates and does not check the server permission to transfer. Container assignments are not limited to this flag.
+
+<a name="uo-dropcheckcoord-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-dropcheckcoord-1-read-flag---direct-script"></a>
+#### 1. Read flag - direct script
+
+**Parameters and execution flow:**
+
+- Read returns the current normalized setting.
+
+```csharp
+var enabled = UO.DropCheckCoord();
+UO.Print(Convert.ToString(enabled));
+```
+
+<a name="uo-dropcheckcoord-2-enable-range-protection---script-function"></a>
+#### 2. Enable range protection - script function
+
+**Parameters and execution flow:**
+
+- Ground transfers through MoveItemChecked are now limited to two squares.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var enabled = UO.DropCheckCoord(1);
+    UO.Print(Convert.ToString(enabled));
+    return null;
+}
+```
+
+<a name="uo-dropcheckcoord-3-restore-setting---script-class"></a>
+#### 3. Restore Setting - Script Class
+
+**Parameters and execution flow:**
+
+- The original value is saved and restored explicitly.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var old = UO.DropCheckCoord();
+        var temporary = UO.DropCheckCoord(0);
+        var restored = UO.DropCheckCoord(old);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-dropdelay"></a>
+## UO.DropDelay
+
+[Українська](UO-Topic-items#uo-dropdelay) · [Русский](RU-UO-Topic-items#uo-dropdelay) · [English](EN-UO-Topic-items#uo-dropdelay) · [Deutsch](DE-UO-Topic-items#uo-dropdelay) · [Français](FR-UO-Topic-items#uo-dropdelay) · [Italiano](IT-UO-Topic-items#uo-dropdelay) · [Español](ES-UO-Topic-items#uo-dropdelay) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropdelay) · [日本語](JA-UO-Topic-items#uo-dropdelay) · [한국어](KO-UO-Topic-items#uo-dropdelay)
+
+<a name="uo-dropdelay-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.DropDelay();
+dynamic UO.DropDelay(object? arg0);
+```
+
+Reads or changes the GrabDelay runtime delay used by item transfers.
+
+<a name="uo-dropdelay-parameters"></a>
+### Parameters
+
+- `value` — Optional delay in milliseconds; bridge limits to 50..10000.
+
+<a name="uo-dropdelay-return-value"></a>
+### Return value
+
+Without int argument with current GrabDelay. The entry form returns null even though both forms' metadata contains object?.
+
+<a name="uo-dropdelay-behavior"></a>
+### Behavior
+
+- SetDropDelay and GetDropDelay use State. GrabDelay. The setting specifies the client delay of transfers, rather than confirmation of their completion by the server.
+
+<a name="uo-dropdelay-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-dropdelay-1-read-delay---direct-script"></a>
+#### 1. Read delay - direct script
+
+**Parameters and execution flow:**
+
+- Read returns milliseconds.
+
+```csharp
+var ms = UO.DropDelay();
+UO.Print(Convert.ToString(ms));
+```
+
+<a name="uo-dropdelay-2-set-delay---script-function"></a>
+#### 2. Set Delay - Script Function
+
+**Parameters and execution flow:**
+
+- The entry sets 250 ms.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.DropDelay(250);
+    return null;
+}
+```
+
+<a name="uo-dropdelay-3-border-bottom---script-class"></a>
+#### 3. Border Bottom - Script Class
+
+**Parameters and execution flow:**
+
+- Zero is limited to 50 ms, after which it is restored to its previous value.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.DropDelay();
+        UO.DropDelay(0);
+        UO.Print(Convert.ToString(UO.DropDelay()));
+        UO.DropDelay(previous);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-drophere"></a>
+## UO.DropHere
+
+[Українська](UO-Topic-items#uo-drophere) · [Русский](RU-UO-Topic-items#uo-drophere) · [English](EN-UO-Topic-items#uo-drophere) · [Deutsch](DE-UO-Topic-items#uo-drophere) · [Français](FR-UO-Topic-items#uo-drophere) · [Italiano](IT-UO-Topic-items#uo-drophere) · [Español](ES-UO-Topic-items#uo-drophere) · [繁體中文](ZH-TW-UO-Topic-items#uo-drophere) · [日本語](JA-UO-Topic-items#uo-drophere) · [한국어](KO-UO-Topic-items#uo-drophere)
+
+<a name="uo-drophere-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.DropHere(object? arg0);
+```
+
+Transfers the entire specified item/stack to the ground at the character's current point.
+
+<a name="uo-drophere-parameters"></a>
+### Parameters
+
+- `object` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+
+<a name="uo-drophere-return-value"></a>
+### Return value
+
+int 1 — transfer request accepted by the client; 0 - not completed. This is not serial or server confirmation.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-drophere-behavior"></a>
+### Behavior
+
+- A form has been registered with exactly one argument. For part of the stack, use Drop(item,count) or MoveItem.
+- X/Y/Z are taken from the character during the call. No prior DragItem is required.
+
+<a name="uo-drophere-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-drophere-1-throw-a-known-item---direct-script"></a>
+#### 1. Throw a known item - direct script
+
+**Parameters and execution flow:**
+
+- object - serial, replace with real.
+- The entire stack is transferred to the character.
+
+```csharp
+var ok = UO.DropHere(0x40001234);
+```
+
+<a name="uo-drophere-2-use-saved-name---script-function"></a>
+#### 2. Use Saved Name - Script Function
+
+**Parameters and execution flow:**
+
+- loot is specified via AddObject.
+- Exists checks availability, not the server's permission to migrate.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("loot")))
+    {
+        var ok = UO.DropHere("loot");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-drophere-3-handle-client-failure---script-class"></a>
+#### 3. Handle Client Failure - Script Class
+
+**Parameters and execution flow:**
+
+- ok — int 1/0.
+- To confirm the server result, check the position and container of the item separately.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ok = UO.DropHere("loot");
+        if (Truth(ok == 0))
+        {
+            UO.Print("Drop request was not accepted");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-dropitem"></a>
+## UO.DropItem
+
+[Українська](UO-Topic-items#uo-dropitem) · [Русский](RU-UO-Topic-items#uo-dropitem) · [English](EN-UO-Topic-items#uo-dropitem) · [Deutsch](DE-UO-Topic-items#uo-dropitem) · [Français](FR-UO-Topic-items#uo-dropitem) · [Italiano](IT-UO-Topic-items#uo-dropitem) · [Español](ES-UO-Topic-items#uo-dropitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropitem) · [日本語](JA-UO-Topic-items#uo-dropitem) · [한국어](KO-UO-Topic-items#uo-dropitem)
+
+<a name="uo-dropitem-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.DropItem(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+Resets an item previously successfully picked up by Drag/DragItem in the same runtime.
+
+<a name="uo-dropitem-parameters"></a>
+### Parameters
+
+- `MoveIntoID` — Serial destination, backpack or set name AddObject. The number 0 means earth. Use backpack rather than self: This low-level argument resolves self to the character's serial.
+- `X` — For a container — place inside the gump (-1/65535 automatically); for the earth - world X.
+- `Y` — For a container — place inside the gump (-1/65535 automatically); for the earth - world Y.
+- `Z` — Reset height; in the container usually 0, on the ground the actual Z point.
+
+<a name="uo-dropitem-return-value"></a>
+### Return value
+
+int 1 - the reset has been sent and the cursor is marked Dropped; 0 - There was no successful DragItem, the cursor has changed/not accessible or the assignment is invalid. Metadata object? compatibility does not change this result. This is not a quantity or serial.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-dropitem-behavior"></a>
+### Behavior
+
+- All four arguments are required. This option does not retake the item; Drop and MoveItem perform a complete transfer over serial.
+- It is checked that it is the item memorized by this runtime that is being held. An item taken by someone else or taken by hand should not be dropped accidentally.
+- After sending, the capture memory is cleared. Setting GrabDelay adds a pause to the script flow. Server failure is possible after return.
+
+<a name="uo-dropitem-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-dropitem-1-automatic-backpack-space---direct-script"></a>
+#### 1. Automatic backpack space - direct script
+
+**Parameters and execution flow:**
+
+- MoveIntoID=backpack, X/Y=-1, Z=0.
+- Successful capture is verified before release.
+
+```csharp
+if (Truth(UO.DragItem("loot", 0)))
+{
+    var ok = UO.DropItem("backpack", -1, -1, 0);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dropitem-2-space-inside-the-chest---script-function"></a>
+#### 2. Space inside the chest - script function
+
+**Parameters and execution flow:**
+
+- chest is specified via AddObject. X=60/Y=70 — coordinates in his gump.
+- amount=10 refers to Drag, DropItem does not have its own amount.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Drag("loot", 10)))
+    {
+        var ok = UO.DropItem("chest", 60, 70, 0);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dropitem-3-place-on-the-ground-under-the-character---scenario-class"></a>
+#### 3. Place on the ground under the character - scenario class
+
+**Parameters and execution flow:**
+
+- MoveIntoID=0 clearly selects land.
+- X/Y/Z is the world point, not the coordinates of the container.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var x = UO.GetX();
+        var y = UO.GetY();
+        var z = UO.GetZ();
+        if (Truth(UO.DragItem("loot", 0)))
+        {
+            var ok = UO.DropItem(0, x, y, z);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-dye"></a>
+## UO.Dye
+
+[Українська](UO-Topic-items#uo-dye) · [Русский](RU-UO-Topic-items#uo-dye) · [English](EN-UO-Topic-items#uo-dye) · [Deutsch](DE-UO-Topic-items#uo-dye) · [Français](FR-UO-Topic-items#uo-dye) · [Italiano](IT-UO-Topic-items#uo-dye) · [Español](ES-UO-Topic-items#uo-dye) · [繁體中文](ZH-TW-UO-Topic-items#uo-dye) · [日本語](JA-UO-Topic-items#uo-dye) · [한국어](KO-UO-Topic-items#uo-dye)
+
+<a name="uo-dye-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.Dye(object? arg0);
+void UO.Dye(object? arg0, object? arg1);
+```
+
+Uses the transferred coloring item; the second argument presets the object UO.Wait-target.
+
+<a name="uo-dye-parameters"></a>
+### Parameters
+
+- `dyeObject` — Serial of the object or supported name of self/backpack/lasttarget/saved object; numeric strings and 0x strings are resolved by runtime.
+- `target` — Optional object/serial of the next target. Without the second argument, a new goal is not set.
+
+<a name="uo-dye-return-value"></a>
+### Return value
+
+void - no return value.
+
+<a name="uo-dye-behavior"></a>
+### Behavior
+
+- The two-argument form first calls WaitTargetObject(target), then UseObject(dyeObject). The one-argument form only uses the subject. This is sending actions; color, coloring right and total are determined by the server.
+
+<a name="uo-dye-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-dye-1-use-dye-item---direct-script"></a>
+#### 1. Use Dye Item - Direct Script
+
+**Parameters and execution flow:**
+
+- A one-argument call does not specify a target.
+
+```csharp
+var dye = UO.LastObject();
+if (Truth(UO.Exists(dye)))
+{
+    UO.Dye(dye);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dye-2-color-selected-target---script-function"></a>
+#### 2. Color selected target - script function
+
+**Parameters and execution flow:**
+
+- Target is placed before double clicking on dye.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var dye = UO.LastObject();
+    var target = UO.LastTarget();
+    if (Truth(UO.Exists(dye)) && Truth(UO.Exists(target)))
+    {
+        UO.Dye(dye, target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-dye-3-saved-names---script-class"></a>
+#### 3. Saved Names - Script Class
+
+**Parameters and execution flow:**
+
+- The example uses the previously saved names dye and cloth.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Exists("dye")) && Truth(UO.Exists("cloth")))
+        {
+            UO.Dye("dye", "cloth");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-easyobject"></a>
+## UO.EasyObject
+
+[Українська](UO-Topic-items#uo-easyobject) · [Русский](RU-UO-Topic-items#uo-easyobject) · [English](EN-UO-Topic-items#uo-easyobject) · [Deutsch](DE-UO-Topic-items#uo-easyobject) · [Français](FR-UO-Topic-items#uo-easyobject) · [Italiano](IT-UO-Topic-items#uo-easyobject) · [Español](ES-UO-Topic-items#uo-easyobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-easyobject) · [日本語](JA-UO-Topic-items#uo-easyobject) · [한국어](KO-UO-Topic-items#uo-easyobject)
+
+<a name="uo-easyobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.EasyObject(object? arg0);
+void UO.EasyObject(object? arg0, object? arg1);
+```
+
+Stores the object name without an interactive target query.
+
+<a name="uo-easyobject-parameters"></a>
+### Parameters
+
+- `name` — The name of the runtime Objects entry, converted to string.
+- `object` — Optional serial/link. Without it, GetLastObject is preserved.
+
+<a name="uo-easyobject-return-value"></a>
+### Return value
+
+void - no return value.
+
+<a name="uo-easyobject-behavior"></a>
+### Behavior
+
+- State.Objects.Set replaces the name entry. The one-argument form uses the last object used rather than LastTarget. The presence of an object in the world is not separately checked by this branch.
+
+<a name="uo-easyobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-easyobject-1-save-last-object---direct-script"></a>
+#### 1. Save last object - direct script
+
+**Parameters and execution flow:**
+
+- The name is given to the current LastObject.
+
+```csharp
+UO.EasyObject("last-used");
+```
+
+<a name="uo-easyobject-2-save-yourself---script-function"></a>
+#### 2. Save yourself - script function
+
+**Parameters and execution flow:**
+
+- The two-argument form saves the passed serial.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.EasyObject("me", UO.Self());
+    return null;
+}
+```
+
+<a name="uo-easyobject-3-delete-temporary-entry---script-class"></a>
+#### 3. Delete Temporary Entry - Script Class
+
+**Parameters and execution flow:**
+
+- Forget deletes only the stored name association.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.EasyObject("temporary", UO.Self());
+        UO.Forget("temporary");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-emptycontainer"></a>
+## UO.EmptyContainer
+
+[Українська](UO-Topic-items#uo-emptycontainer) · [Русский](RU-UO-Topic-items#uo-emptycontainer) · [English](EN-UO-Topic-items#uo-emptycontainer) · [Deutsch](DE-UO-Topic-items#uo-emptycontainer) · [Français](FR-UO-Topic-items#uo-emptycontainer) · [Italiano](IT-UO-Topic-items#uo-emptycontainer) · [Español](ES-UO-Topic-items#uo-emptycontainer) · [繁體中文](ZH-TW-UO-Topic-items#uo-emptycontainer) · [日本語](JA-UO-Topic-items#uo-emptycontainer) · [한국어](KO-UO-Topic-items#uo-emptycontainer)
+
+<a name="uo-emptycontainer-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.EmptyContainer(object? arg0);
+int UO.EmptyContainer(object? arg0, object? arg1);
+int UO.EmptyContainer(object? arg0, object? arg1, object? arg2);
+```
+
+Transfers all direct contents of a chest, bag, or corpse to the specified container. The first parameter is always the delay in milliseconds. If no source is specified, a local target cursor appears: select the source container. The default destination is the current character's backpack.
+
+<a name="uo-emptycontainer-parameters"></a>
+### Parameters
+
+- `delay` — First required parameter: delay between transfers, in milliseconds. For example 350 - 0,35 seconds. Integer values ​​are used; negative ones are reduced to 0. GrabDelay is not added separately to this delay. The last pause is saved so that the next line does not overtake the last request.
+- `source` — Second optional parameter: serial of the source container, a numeric/hex string or saved object name. lastobject, lastcontainer, lasttarget, lastcorpse, backpack/my are supported. If the parameter is missing or equal to 0, a crosshair appears. Select a container item or a corpse; Esc cancels the action.
+- `destination` - The third optional parameter is serial or the saved name of the destination container. backpack/self/my select the character's backpack. receiving/catchbag select the installed SetCatchBag container (or backpack if not installed). lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus are valid if they resolve to an accessible container. An unknown or unset alias gives an error. If the parameter is not specified, the backpack is used; the receiving container setting does not change this choice. Destination must exist and be different from source. Ground/0 is not a valid destination container here.
+
+<a name="uo-emptycontainer-return-value"></a>
+### Return value
+
+int: 1 if the source was non-empty and a transfer request could be sent for each selected direct item; 0 when source is empty, target cursor cancelled, destination is incorrect, download timeout or partial/complete send failure. This is the result of client requests, not a guarantee of server-confirmed emptying.
+
+<a name="uo-emptycontainer-behavior"></a>
+### Behavior
+
+- Exact forms: EmptyContainer(delay), EmptyContainer(delay, source), EmptyContainer(delay, source, destination). In game chat with the standard prefix: ,emptycontainer 350; from the script: UO.EmptyContainer(350).
+- When aiming, the command waits for selection, cancellation, or emergency stop. The client continues to update the image and network. Esc does not send any carries, does not use the old object, and returns 0. If another sight replaces this selection, the action is also canceled.
+- If the content has not yet been downloaded, the client opens the source and waits until 3000 ms for the server to respond. Content that is hidden from the client cannot be transferred without obtaining the server data. An inaccessible/too far away chest or a server ban will result in failure rather than selecting another container.
+- After receiving the data, a list of direct items is created. Each stack is migrated in its entirety, with one capture and reset request at a time. The enclosed bag is carried entirely; its contents are not searched separately. New items added later are not included in the current list.
+- Before each request, it is re-checked that the item is still in the original container. You cannot nest a container within itself or its own child. If the cursor is occupied by another item, the command does not reset it on your behalf.
+- A missing destination container is not replaced by a backpack. A result of 1 does not mean that the server has accepted all actions: if necessary, check the contents after updating the server. An emergency stop interrupts the wait; Actions already sent are not rolled back.
+- An unknown stored name or invalid argument format causes a API error rather than a 0 return. Distinguish this from a valid serial missing object: for this the operation returns 0.
+
+<a name="uo-emptycontainer-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-emptycontainer-1-select-a-chest-or-corpse-with-a-sight-and-transfer-it-to-the-backpack---direct-script"></a>
+#### 1. Select a chest or corpse with a sight and transfer it to the backpack - direct script
+
+**Parameters and execution flow:**
+
+- The only parameter delay=350 specifies the interval 350 ms. source is missing, so the crosshair appears.
+- destination is also missing: the contents go to the character’s backpack. Choose the container/corpse itself, not just one item inside it.
+- sent receives 1 or 0. The meaning of 0 combines cancellation, emptiness and failure; See also the magazine for details.
+
+```csharp
+UO.Print("Select a chest or corpse");
+var sent = UO.EmptyContainer(350);
+if (Truth(sent == 0))
+{
+    UO.Print("Cancelled, empty, unavailable, or a transfer failed");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-emptycontainer-2-from-a-famous-chest-to-a-backpack-without-a-target-cursor---script-function"></a>
+#### 2. From a famous chest to a backpack without a target cursor - script function
+
+**Parameters and execution flow:**
+
+- delay=350; source - the real serial of the chest, replace the approximate ID with yours. The sight does not appear.
+- The third parameter is not specified, so destination=backpack. All types of direct items and full stacks are included in the carryover.
+- Print prints the client's send result, not the number of items or the server's confirmation.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var source = "0x40001234";
+    var sent = UO.EmptyContainer(350, source);
+    UO.Print("Client request result: " + Convert.ToString(sent));
+    return null;
+}
+```
+
+<a name="uo-emptycontainer-3-between-two-selected-containers---script-class"></a>
+#### 3. Between two selected containers - script class
+
+**Parameters and execution flow:**
+
+- AddObject with one parameter prompts you to select an object and saves its name. The two selections are made sequentially.
+- U EmptyContainer delay=350; source=source_bag; destination=destination_bag. The third parameter specifies a specific bag instead of a backpack.
+- The names must refer to different containers. The canceled AddObject removes the previous meaning of its name, so the old bag is not accidentally used.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Print("Select source");
+        UO.AddObject("source_bag");
+        UO.Print("Select destination");
+        UO.AddObject("destination_bag");
+        var sent = UO.EmptyContainer(350, "source_bag", "destination_bag");
+        UO.Print("Client request result: " + Convert.ToString(sent));
+        return null;
+    }
+}
+```
+
+<a name="uo-emptycontainer-4-from-the-last-opened-container-to-a-given-chest---direct-script"></a>
+#### 4. From the last opened container to a given chest - direct script
+
+**Parameters and execution flow:**
+
+- delay=500 — half-second interval. source=lastcontainer - the last container opened by the server in this client.
+- destination - explicit ID of your chest; replace example. lastcontainer and lastobject have different meanings: the last container opened and the last object used.
+- Before starting, make sure that the last source you opened was the one you need. The carry does not open its nested bags recursively.
+
+```csharp
+var destination = "0x40005678";
+UO.EmptyContainer(500, "lastcontainer", destination);
+```
+
+<a name="uo-emptycontainer-5-select-a-source-by-sight-specify-the-destination-in-advance---script-function"></a>
+#### 5. Select a source by sight, specify the destination in advance - script function
+
+**Parameters and execution flow:**
+
+- delay=350; source=0 specifically calls the target cursor, while retaining the ability to pass a third parameter.
+- destination=storage points to a previously saved chest. Once you select a source, the content is transferred there.
+- Esc returns sent=0 without wrapping. If storage is unknown or does not exist, another container is not automatically selected.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddObject("storage", "0x40005678");
+    var sent = UO.EmptyContainer(350, 0, "storage");
+    return null;
+}
+```
+
+---
+
+<a name="uo-exists"></a>
+## UO.Exists
+
+[Українська](UO-Topic-items#uo-exists) · [Русский](RU-UO-Topic-items#uo-exists) · [English](EN-UO-Topic-items#uo-exists) · [Deutsch](DE-UO-Topic-items#uo-exists) · [Français](FR-UO-Topic-items#uo-exists) · [Italiano](IT-UO-Topic-items#uo-exists) · [Español](ES-UO-Topic-items#uo-exists) · [繁體中文](ZH-TW-UO-Topic-items#uo-exists) · [日本語](JA-UO-Topic-items#uo-exists) · [한국어](KO-UO-Topic-items#uo-exists)
+
+<a name="uo-exists-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.Exists(object? arg0);
+```
+
+Checks the presence of a non-deleted object in the client's local world.
+
+<a name="uo-exists-parameters"></a>
+### Parameters
+
+- `id` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target.
+- `ObjID` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target.
+
+<a name="uo-exists-return-value"></a>
+### Return value
+
+int 1 - serial is now resolved into the loaded item or mobile. int 0 — the object is unknown to the client, deleted or the alias is not set. This is not a server response about the existence of an object: an item outside the visible area may exist on the server and give 0 here.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-exists-behavior"></a>
+### Behavior
+
+- The local client model is read; There are no requests to the server, no waiting or moving.
+- The result refers to the moment of reading. After UO.Wait or other action, the object and its flags may change.
+
+<a name="uo-exists-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-exists-1-check-if-backpack-is-available---direct-script"></a>
+#### 1. Check if backpack is available - direct script
+
+**Parameters and execution flow:**
+
+- Argument backpack is an alias serial of your own character’s backpack.
+- 1 does not mean that the contents of the backpack have already been fully received or that it has been opened.
+
+```csharp
+var present = UO.Exists("backpack");
+if (Truth(present))
+{
+    UO.Print("Backpack is loaded");
+}
+else
+{
+    UO.Print("Backpack is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-exists-2-recheck-saved-serial---script-function"></a>
+#### 2. Recheck saved serial - script function
+
+**Parameters and execution flow:**
+
+- target saves a specific serial. The new lasttarget value will not replace it.
+- After the pause 500 ms, the object could have gone out of visibility, so the check is performed again.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    await Delay(500);
+    if (Truth(UO.Exists(target)))
+    {
+        UO.Print(UO.GetName(target));
+    }
+    else
+    {
+        UO.Print("Saved target is no longer loaded");
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-exists-3-distinguish-id-formatting-from-object-presence---script-class"></a>
+#### 3. Distinguish ID formatting from object presence - script class
+
+**Parameters and execution flow:**
+
+- GetSerial formats the number 1073746484 as 0x40001234 even if there is no object.
+- Only the next check reports the presence of this serial in the current local world.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var serial = UO.GetSerial("1073746484");
+        UO.Print("Serial: " + serial);
+        var present = UO.Exists(serial);
+        UO.Print("Present 1/0: " + Convert.ToString(present));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-forget"></a>
+## UO.Forget
+
+[Українська](UO-Topic-items#uo-forget) · [Русский](RU-UO-Topic-items#uo-forget) · [English](EN-UO-Topic-items#uo-forget) · [Deutsch](DE-UO-Topic-items#uo-forget) · [Français](FR-UO-Topic-items#uo-forget) · [Italiano](IT-UO-Topic-items#uo-forget) · [Español](ES-UO-Topic-items#uo-forget) · [繁體中文](ZH-TW-UO-Topic-items#uo-forget) · [日本語](JA-UO-Topic-items#uo-forget) · [한국어](KO-UO-Topic-items#uo-forget)
+
+<a name="uo-forget-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.Forget(object? arg0);
+```
+
+Without a message, removes the stored name from runtime Objects.
+
+<a name="uo-forget-parameters"></a>
+### Parameters
+
+- `name` — Record name, converted to string.
+
+<a name="uo-forget-return-value"></a>
+### Return value
+
+void - no return value.
+
+<a name="uo-forget-behavior"></a>
+### Behavior
+
+- The branch calls state.Objects.Remove. Unlike DeleteObject, this form does not print a confirmation or report a missing name. The game world object is not deleted.
+
+<a name="uo-forget-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-forget-1-delete-temporary-name---direct-script"></a>
+#### 1. Delete temporary name - direct script
+
+**Parameters and execution flow:**
+
+- Only the connection between the name and serial is removed.
+
+```csharp
+UO.EasyObject("temporary",UO.Self());
+UO.Forget("temporary");
+```
+
+<a name="uo-forget-2-missing-name---script-function"></a>
+#### 2. Missing Name - Script Function
+
+**Parameters and execution flow:**
+
+- A missing name is allowed without a message.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Forget("missing-example-name");
+    return null;
+}
+```
+
+<a name="uo-forget-3-name-from-variable---script-class"></a>
+#### 3. Name from variable - script class
+
+**Parameters and execution flow:**
+
+- The deletion refers to the exact name string.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = "temporary";
+        UO.EasyObject(name, UO.Self());
+        UO.Forget(name);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getaltname"></a>
+## UO.GetAltName
+
+[Українська](UO-Topic-items#uo-getaltname) · [Русский](RU-UO-Topic-items#uo-getaltname) · [English](EN-UO-Topic-items#uo-getaltname) · [Deutsch](DE-UO-Topic-items#uo-getaltname) · [Français](FR-UO-Topic-items#uo-getaltname) · [Italiano](IT-UO-Topic-items#uo-getaltname) · [Español](ES-UO-Topic-items#uo-getaltname) · [繁體中文](ZH-TW-UO-Topic-items#uo-getaltname) · [日本語](JA-UO-Topic-items#uo-getaltname) · [한국어](KO-UO-Topic-items#uo-getaltname)
+
+<a name="uo-getaltname-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.GetAltName(object? arg0);
+```
+
+Reads the character's title known to the client: for example, profession or signature after the name.
+
+<a name="uo-getaltname-parameters"></a>
+### Parameters
+
+- `ObjID` — Required serial/ID object, not type and not cliloc. Allows int, decimal/hex string, self, backpack, lasttarget, finditem or name AddObject. 0 means no object.
+
+<a name="uo-getaltname-return-value"></a>
+### Return value
+
+string — text of the Title field for Mobile. Empty string if title is unknown, the object is not a character, or ID is missing. It is not serial, a full name, or an array of properties. GetAltName uses the same field as GetTitle.
+
+<a name="uo-getaltname-behavior"></a>
+### Behavior
+
+- The call itself reads local data, does not wait for the server and does not send a single click. To request a name/title, use ClickOnObject alone; the response comes asynchronously.
+- An empty string is also acceptable for an existing character. The Exists check answers another question: whether the object is loaded.
+- In this implementation, the alternate name is mapped to the character's Title field.
+
+<a name="uo-getaltname-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getaltname-1-title-of-your-character---direct-script"></a>
+#### 1. Title of your character - direct script
+
+**Parameters and execution flow:**
+
+- ObjID=self — character of the current client.
+- title contains only the title; an empty field does not mean a script error.
+
+```csharp
+var title = UO.GetAltName("self");
+UO.Print(title);
+```
+
+<a name="uo-getaltname-2-check-selected-character---script-function"></a>
+#### 2. Check selected character - script function
+
+**Parameters and execution flow:**
+
+- ObjID=id — serial of the last target. GetName and title are read separately.
+- The item target does not have a Title field and will give an empty string.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(id)))
+    {
+        var title = UO.GetAltName(id);
+        if (Truth(title != ""))
+        {
+            UO.Print(UO.GetName(id) + " " + title);
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getaltname-3-prompt-for-name-before-reading---script-class"></a>
+#### 3. Prompt for name before reading - script class
+
+**Parameters and execution flow:**
+
+- 350 — example of a pause in milliseconds after a single click; this is not a getter parameter.
+- The server may respond later or may not transfer the title. Preserve handling of empty string.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.ClickOnObject(id);
+            UO.Wait(350);
+            UO.Print(UO.GetAltName(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getcolor"></a>
+## UO.GetColor
+
+[Українська](UO-Topic-items#uo-getcolor) · [Русский](RU-UO-Topic-items#uo-getcolor) · [English](EN-UO-Topic-items#uo-getcolor) · [Deutsch](DE-UO-Topic-items#uo-getcolor) · [Français](FR-UO-Topic-items#uo-getcolor) · [Italiano](IT-UO-Topic-items#uo-getcolor) · [Español](ES-UO-Topic-items#uo-getcolor) · [繁體中文](ZH-TW-UO-Topic-items#uo-getcolor) · [日本語](JA-UO-Topic-items#uo-getcolor) · [한국어](KO-UO-Topic-items#uo-getcolor)
+
+<a name="uo-getcolor-c-signatures"></a>
+### C# signatures
+
+```csharp
+string UO.GetColor();
+string UO.GetColor(object? arg0);
+```
+
+Reads the hue of an object and formats it as a hexadecimal string.
+
+<a name="uo-getcolor-parameters"></a>
+### Parameters
+
+- `id` — Serial/ID of the object, not the graphic/type. A number, a hex string, the standard name self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse, or the name AddObject. The alias must be set; existence is checked by Exists. The registered form without arguments uses self.
+
+<a name="uo-getcolor-return-value"></a>
+### Return value
+
+string of the form "0x0481" - hue/color code, four hex digits after 0x. For a missing object, "0x0000" is returned; the same code occurs for an unpainted item. Color is not graphic/type or unique serial.
+
+<a name="uo-getcolor-behavior"></a>
+### Behavior
+
+- The latest data already known to the client is read; the update request is not sent to the server.
+- An unknown object and a property that has not yet been retrieved can have a null/empty value. Check Exists and conditions for a specific action.
+
+<a name="uo-getcolor-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getcolor-1-find-out-the-color-of-the-last-item---direct-script"></a>
+#### 1. Find out the color of the last item - direct script
+
+**Parameters and execution flow:**
+
+- id=lastobject - last used object.
+- The result is already a hex string and does not require Int2Hex.
+
+```csharp
+var hue = UO.GetColor("lastobject");
+UO.Print(hue);
+```
+
+<a name="uo-getcolor-2-search-for-an-object-of-the-same-color---script-function"></a>
+#### 2. Search for an object of the same color - script function
+
+**Parameters and execution flow:**
+
+- type and hue are different characteristics of the sample; FindType accepts both hex representations.
+- match — found serial or empty string. Color does not replace type.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var sample = UO.GetSerial("lastobject");
+    if (Truth(UO.Exists(sample)))
+    {
+        var type = UO.GetGraphic(sample);
+        var hue = UO.GetColor(sample);
+        var match = UO.FindType(type, hue, "backpack");
+        UO.Print(match);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getcolor-3-convert-hue-to-integer-for-comparison---script-class"></a>
+#### 3. Convert hue to integer for comparison - script class
+
+**Parameters and execution flow:**
+
+- GetColor reads self; Hex2Int converts hex text to int.
+- A null hue by itself does not indicate whether a character is present in the world.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var hue = UO.Hex2Int(UO.GetColor("self"));
+        if (Truth(hue == 0))
+        {
+            UO.Print("Hue is zero");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getflags"></a>
+## UO.GetFlags
+
+[Українська](UO-Topic-items#uo-getflags) · [Русский](RU-UO-Topic-items#uo-getflags) · [English](EN-UO-Topic-items#uo-getflags) · [Deutsch](DE-UO-Topic-items#uo-getflags) · [Français](FR-UO-Topic-items#uo-getflags) · [Italiano](IT-UO-Topic-items#uo-getflags) · [Español](ES-UO-Topic-items#uo-getflags) · [繁體中文](ZH-TW-UO-Topic-items#uo-getflags) · [日本語](JA-UO-Topic-items#uo-getflags) · [한국어](KO-UO-Topic-items#uo-getflags)
+
+<a name="uo-getflags-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.GetFlags(object? arg0);
+```
+
+Reads the Entity.Flags bitmask from a local known object.
+
+<a name="uo-getflags-parameters"></a>
+### Parameters
+
+- `id` — Serial of the object or supported name of self/backpack/lasttarget/saved object; numeric strings and 0x strings are resolved by runtime.
+
+<a name="uo-getflags-return-value"></a>
+### Return value
+
+int - original Entity.Flags. Unknown/missing Entity returns 0; it is a mask, not a logical result.
+
+<a name="uo-getflags-behavior"></a>
+### Behavior
+
+- GetObject resolves the link, then bridge.World.Get reads Entity.Flags on the game stream. A null value could mean an object with no flags or no model; Exists separates these cases. The command does not request a status update.
+
+<a name="uo-getflags-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getflags-1-flags-yourself---direct-script"></a>
+#### 1. Flags yourself - direct script
+
+**Parameters and execution flow:**
+
+- The mask of the current character is displayed.
+
+```csharp
+var flags = UO.GetFlags("self");
+UO.Print(Convert.ToString(flags));
+```
+
+<a name="uo-getflags-2-known-target-flags---script-feature"></a>
+#### 2. Known Target Flags - Script Feature
+
+**Parameters and execution flow:**
+
+- The Exists check distinguishes a missing model.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastTarget();
+    if (Truth(UO.Exists(id)))
+    {
+        var flags = UO.GetFlags(id);
+        UO.Print(Convert.ToString(flags));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getflags-3-missing-serial---script-class"></a>
+#### 3. Missing serial - script class
+
+**Parameters and execution flow:**
+
+- A null serial usually does not match an Entity and returns 0.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var flags = UO.GetFlags(0);
+        UO.Print(Convert.ToString(flags));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getgraphic"></a>
+## UO.GetGraphic
+
+[Українська](UO-Topic-items#uo-getgraphic) · [Русский](RU-UO-Topic-items#uo-getgraphic) · [English](EN-UO-Topic-items#uo-getgraphic) · [Deutsch](DE-UO-Topic-items#uo-getgraphic) · [Français](FR-UO-Topic-items#uo-getgraphic) · [Italiano](IT-UO-Topic-items#uo-getgraphic) · [Español](ES-UO-Topic-items#uo-getgraphic) · [繁體中文](ZH-TW-UO-Topic-items#uo-getgraphic) · [日本語](JA-UO-Topic-items#uo-getgraphic) · [한국어](KO-UO-Topic-items#uo-getgraphic)
+
+<a name="uo-getgraphic-c-signatures"></a>
+### C# signatures
+
+```csharp
+string UO.GetGraphic();
+string UO.GetGraphic(object? arg0);
+```
+
+Reads the graphic of an item or body of a character and returns it in hexadecimal text.
+
+<a name="uo-getgraphic-parameters"></a>
+### Parameters
+
+- `id` — Serial of a specific object or a resolvable alias, such as "self", "backpack", "lasttarget" or the name stored by AddObject. Graphic/type is not passed here. The no-argument form uses self.
+
+<a name="uo-getgraphic-return-value"></a>
+### Return value
+
+string of the form "0x0EED" - graphical type/body of the object. This is not a unique ID/serial. For an unknown object, bridge returns the graphic 0, which is formatted as "0x0000". The command does not return true/false.
+
+<a name="uo-getgraphic-behavior"></a>
+### Behavior
+
+- The command reads the client's local data. It does not send target and does not change the object on the server.
+- The number 0 may be a valid data value. Check for the absence of an object by Exists(serial), and not just by the value of its property.
+
+<a name="uo-getgraphic-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getgraphic-1-check-the-type-of-found-item---direct-script"></a>
+#### 1. Check the type of found item - direct script
+
+**Parameters and execution flow:**
+
+- FindType gets the gold type and returns serial.
+- GetGraphic(serial) returns the text "0x0EED"; the item and graphic variables have different meanings.
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    var graphic = UO.GetGraphic(item);
+    UO.Print("Graphic: " + graphic);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getgraphic-2-read-your-characters-body---script-function"></a>
+#### 2. Read your character's body - script function
+
+**Parameters and execution flow:**
+
+- The no-argument form uses self.
+- body is the character's appearance code, not its serial.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var body = UO.GetGraphic();
+    UO.Print("Body graphic: " + body);
+    return null;
+}
+```
+
+<a name="uo-getgraphic-3-pass-read-graphic-to-new-search---script-class"></a>
+#### 3. Pass read graphic to new search - script class
+
+**Parameters and execution flow:**
+
+- lastobject - sample; graphic is a hex string that FindType accepts as type.
+- -1 allows any color, backpack specifies the search area. sameType is again serial.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var graphic = UO.GetGraphic("lastobject");
+        var sameType = UO.FindType(graphic, -1, "backpack");
+        if (Truth(sameType != ""))
+        {
+            UO.Print("Matching serial: " + sameType);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlayer"></a>
+## UO.GetLayer
+
+[Українська](UO-Topic-items#uo-getlayer) · [Русский](RU-UO-Topic-items#uo-getlayer) · [English](EN-UO-Topic-items#uo-getlayer) · [Deutsch](DE-UO-Topic-items#uo-getlayer) · [Français](FR-UO-Topic-items#uo-getlayer) · [Italiano](IT-UO-Topic-items#uo-getlayer) · [Español](ES-UO-Topic-items#uo-getlayer) · [繁體中文](ZH-TW-UO-Topic-items#uo-getlayer) · [日本語](JA-UO-Topic-items#uo-getlayer) · [한국어](KO-UO-Topic-items#uo-getlayer)
+
+<a name="uo-getlayer-c-signatures"></a>
+### C# signatures
+
+```csharp
+string UO.GetLayer();
+string UO.GetLayer(object? arg0);
+```
+
+<a name="uo-getlayer-parameters"></a>
+### Parameters
+
+- `id` — Serial of a specific object or a resolvable alias, such as "self", "backpack", "lasttarget" or the name stored by AddObject. Graphic/type is not passed here. The no-argument form uses self.
+
+<a name="uo-getlayer-return-value"></a>
+### Return value
+
+string is the name of the layer, such as "Rhand", "Lhand", "Hat", "Bpack" or "Mount". The first canonical name for the layer number is returned, so Helmet is output as "Hat" and Backpack as "Bpack". Zero layer, unknown item or self give "Invalid". An unknown non-zero number is formatted as "0xNN". It's not serial, not graphic, and not Z height.
+
+<a name="uo-getlayer-behavior"></a>
+### Behavior
+
+- The command reads the client's local data. It does not send target and does not change the object on the server.
+- The number 0 may be a valid data value. Check for the absence of an object by Exists(serial), and not just by the value of its property.
+
+<a name="uo-getlayer-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getlayer-1-determine-the-layer-of-an-object-in-the-right-hand---direct-script"></a>
+#### 1. Determine the layer of an object in the right hand - direct script
+
+**Parameters and execution flow:**
+
+- ObjAtLayer("Rhand") selects an item on the right hand; 0 means empty slot.
+- GetLayer gets the serial of the found item and returns the string "Rhand".
+
+```csharp
+object? item = UO.ObjAtLayer("Rhand");
+if (item is string serial)
+{
+    var layer = UO.GetLayer(serial);
+    UO.Print(layer);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlayer-2-check-backpack-layer-name---script-function"></a>
+#### 2. Check Backpack Layer Name - Script Function
+
+**Parameters and execution flow:**
+
+- id="backpack" — serial of the current character’s backpack.
+- The canonical name Bpack is checked, not the alias Backpack.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var layer = UO.GetLayer("backpack");
+    if (Truth(layer == "Bpack"))
+    {
+        UO.Print("Player backpack layer");
+    }
+    else
+    {
+        UO.Print("Layer: " + layer);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlayer-3-handle-lack-of-equipment---script-class"></a>
+#### 3. Handle Lack of Equipment - Script Class
+
+**Parameters and execution flow:**
+
+- lastobject must be an actual alias of the item.
+- Invalid means layer zero. This in itself does not prove the item is missing: the item in the bag is also not equipped.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var layer = UO.GetLayer("lastobject");
+        if (Truth(layer == "Invalid"))
+        {
+            UO.Print("No equipment layer");
+        }
+        else
+        {
+            UO.Print("Equipment layer: " + layer);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getlocked"></a>
+## UO.GetLocked
+
+[Українська](UO-Topic-items#uo-getlocked) · [Русский](RU-UO-Topic-items#uo-getlocked) · [English](EN-UO-Topic-items#uo-getlocked) · [Deutsch](DE-UO-Topic-items#uo-getlocked) · [Français](FR-UO-Topic-items#uo-getlocked) · [Italiano](IT-UO-Topic-items#uo-getlocked) · [Español](ES-UO-Topic-items#uo-getlocked) · [繁體中文](ZH-TW-UO-Topic-items#uo-getlocked) · [日本語](JA-UO-Topic-items#uo-getlocked) · [한국어](KO-UO-Topic-items#uo-getlocked)
+
+<a name="uo-getlocked-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.GetLocked(object? arg0);
+```
+
+Checks mobile paralysis.
+
+<a name="uo-getlocked-parameters"></a>
+### Parameters
+
+- `id` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target. The argument is required; for yourself, pass self.
+- `ObjID` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target. The argument is required; for yourself, pass self.
+- `MobID` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target. The argument is required; for yourself, pass self.
+
+<a name="uo-getlocked-return-value"></a>
+### Return value
+
+int 1 — the loaded mobile has the attribute IsParalyzed. int 0 - the attribute is missing, the object is not mobile, unknown or deleted. Despite the name Locked, it is not a chest lock, an item being secured, or any reason for being unable to move. The same flag is read as Paralyzed.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-getlocked-behavior"></a>
+### Behavior
+
+- The local client model is read; There are no requests to the server, no waiting or moving.
+- The result refers to the moment of reading. After UO.Wait or other action, the object and its flags may change.
+- Despite the name Locked, it is not a chest lock, an item being secured, or any reason for being unable to move. The same flag is read as Paralyzed.
+
+<a name="uo-getlocked-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getlocked-1-check-your-own-state---direct-script"></a>
+#### 1. Check your own state - direct script
+
+**Parameters and execution flow:**
+
+- The self argument explicitly selects its character. state - 1/0 only.
+- Despite the name Locked, it is not a chest lock, an item being secured, or any reason for being unable to move. The same flag is read as Paralyzed.
+
+```csharp
+var state = UO.GetLocked("self");
+var paralyzed = UO.Paralyzed();
+UO.Print("GetLocked: " + Convert.ToString(state));
+UO.Print("Paralyzed: " + Convert.ToString(paralyzed));
+```
+
+<a name="uo-getlocked-2-check-selected-mobile---script-function"></a>
+#### 2. Check selected mobile - script function
+
+**Parameters and execution flow:**
+
+- IsNpc excludes subject and unknown object. target stores one serial, not a live link to a changing lasttarget.
+- The result refers to the field IsParalyzed. The data is updated only after the client receives the appropriate state.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    if (Truth(UO.IsNPC(target)))
+    {
+        var state = UO.GetLocked(target);
+        UO.Print("Selected mobile state 1/0: " + Convert.ToString(state));
+    }
+    else
+    {
+        UO.Print("No loaded mobile selected");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlocked-3-compare-state-before-and-after-pause---script-class"></a>
+#### 3. Compare state before and after pause - script class
+
+**Parameters and execution flow:**
+
+- UO.Wait(500) — pause in milliseconds. After it, it is separately checked that mobile still exists.
+- Two photographs are compared. Intermediate changes may be missed, and this is not a continuous subscription to server events.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var target = UO.GetSerial("lasttarget");
+        if (Truth(UO.IsNPC(target)))
+        {
+            var before = UO.GetLocked(target);
+            await Delay(500);
+            if (Truth(UO.IsNPC(target)))
+            {
+                var after = UO.GetLocked(target);
+                if (Truth(before != after))
+                {
+                    UO.Print("Flag changed: " + Convert.ToString(before) + " -> " + Convert.ToString(after));
+                }
+            }
+            else
+            {
+                UO.Print("Mobile left the local world");
+            }
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getname"></a>
+## UO.GetName
+
+[Українська](UO-Topic-items#uo-getname) · [Русский](RU-UO-Topic-items#uo-getname) · [English](EN-UO-Topic-items#uo-getname) · [Deutsch](DE-UO-Topic-items#uo-getname) · [Français](FR-UO-Topic-items#uo-getname) · [Italiano](IT-UO-Topic-items#uo-getname) · [Español](ES-UO-Topic-items#uo-getname) · [繁體中文](ZH-TW-UO-Topic-items#uo-getname) · [日本語](JA-UO-Topic-items#uo-getname) · [한국어](KO-UO-Topic-items#uo-getname)
+
+<a name="uo-getname-c-signatures"></a>
+### C# signatures
+
+```csharp
+string UO.GetName();
+string UO.GetName(object? arg0);
+```
+
+Reads the name of an item or character known to the client.
+
+<a name="uo-getname-parameters"></a>
+### Parameters
+
+- `id` — Serial/ID of the object, not the graphic/type. A number, a hex string, the standard name self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse, or the name AddObject. The alias must be set; existence is checked by Exists. The registered form without arguments uses self.
+- `ObjID` — Serial/ID of the object, not the graphic/type. A number, a hex string, the standard name self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse, or the name AddObject. The alias must be set; existence is checked by Exists. The registered form without arguments uses self.
+
+<a name="uo-getname-return-value"></a>
+### Return value
+
+string — object name. An unknown object or a name that has not yet been obtained results in the empty string "". This is not serial, not type, or the complete list of properties from the tooltip.
+
+<a name="uo-getname-behavior"></a>
+### Behavior
+
+- The latest data already known to the client is read; the update request is not sent to the server.
+- An unknown object and a property that has not yet been retrieved can have a null/empty value. Check Exists and conditions for a specific action.
+
+<a name="uo-getname-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getname-1-print-character-name---direct-script"></a>
+#### 1. Print character name - direct script
+
+**Parameters and execution flow:**
+
+- Without an argument, self is used.
+- The result is the text of the name, it can be displayed directly.
+
+```csharp
+var name = UO.GetName();
+UO.Print(name);
+```
+
+<a name="uo-getname-2-process-unknown-target-name---script-function"></a>
+#### 2. Process unknown target name - script function
+
+**Parameters and execution flow:**
+
+- lasttarget — object alias. GetName does not open a new target.
+- An empty name does not prove the absence of an object: first, information about serial could have come without a name.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var name = UO.GetName("lasttarget");
+    if (Truth(name == ""))
+    {
+        UO.Print("Name is not available");
+    }
+    else
+    {
+        UO.Print("Target: " + name);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getname-3-compare-name-case-insensitive---script-class"></a>
+#### 3. Compare name case insensitive - script class
+
+**Parameters and execution flow:**
+
+- ToLowerInvariant converts the string to lowercase for comparison.
+- The name is set by the server and can be localized. To filter by graphic type, use FindType/GetGraphic.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var name = UO.GetName("lastobject");
+        if (Truth(Convert.ToString(name) == "gold"))
+        {
+            UO.Print("Known name matches");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getquantity"></a>
+## UO.GetQuantity
+
+[Українська](UO-Topic-items#uo-getquantity) · [Русский](RU-UO-Topic-items#uo-getquantity) · [English](EN-UO-Topic-items#uo-getquantity) · [Deutsch](DE-UO-Topic-items#uo-getquantity) · [Français](FR-UO-Topic-items#uo-getquantity) · [Italiano](IT-UO-Topic-items#uo-getquantity) · [Español](ES-UO-Topic-items#uo-getquantity) · [繁體中文](ZH-TW-UO-Topic-items#uo-getquantity) · [日本語](JA-UO-Topic-items#uo-getquantity) · [한국어](KO-UO-Topic-items#uo-getquantity)
+
+<a name="uo-getquantity-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.GetQuantity(object? arg0);
+```
+
+Reads the number of units in one item stack.
+
+<a name="uo-getquantity-parameters"></a>
+### Parameters
+
+- `id` — Serial/ID of the object, not the graphic/type. A number, a hex string, the standard name self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse, or the name AddObject. The alias must be set; existence is checked by Exists. The registered form without arguments uses self. For this command, id is required.
+- `ObjID` — Serial/ID of the object, not the graphic/type. A number, a hex string, the standard name self/backpack/lasttarget/lastobject/lastcontainer/laststatus/finditem/lastcorpse, or the name AddObject. The alias must be set; existence is checked by Exists. The registered form without arguments uses self. For this command, id is required.
+
+<a name="uo-getquantity-return-value"></a>
+### Return value
+
+int — Amount field of a specific item. A stack of 1000 units typically returns 1000; single item - 1. For unknown serial and for character, 0 is returned. This is not the number of child items of the chest and not the items limit of the MassMove command.
+
+<a name="uo-getquantity-behavior"></a>
+### Behavior
+
+- The latest data already known to the client is read; the update request is not sent to the server.
+- An unknown object and a property that has not yet been retrieved can have a null/empty value. Check Exists and conditions for a specific action.
+
+<a name="uo-getquantity-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getquantity-1-view-the-size-of-the-found-stack---direct-script"></a>
+#### 1. View the size of the found stack - direct script
+
+**Parameters and execution flow:**
+
+- FindType searches for a type of gold of any color in a backpack.
+- gold contains one serial, so amount only applies to one stack found.
+
+```csharp
+var gold = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(gold != ""))
+{
+    var amount = UO.GetQuantity(gold);
+    UO.Print("Units in this stack: " + Convert.ToString(amount));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquantity-2-check-minimum-quantity---script-function"></a>
+#### 2. Check minimum quantity - script function
+
+**Parameters and execution flow:**
+
+- id=sample - last used item.
+- 50 means the ones in the given stack. 50 individual items are not counted here.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var sample = UO.GetSerial("lastobject");
+    if (Truth(UO.Exists(sample)))
+    {
+        if (Truth(UO.GetQuantity(sample) >= 50))
+        {
+            UO.Print("At least 50 units in this item");
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquantity-3-distinguish-number-of-stacks-from-ones---scenario-class"></a>
+#### 3. Distinguish number of stacks from ones - scenario class
+
+**Parameters and execution flow:**
+
+- FindCount refers to the last search results; GetQuantity - to one serial.
+- Numbers can vary greatly. MassMove quantity limits entire items, including stacks.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        var stacks = UO.FindCount();
+        if (Truth(item != ""))
+        {
+            var units = UO.GetQuantity(item);
+            UO.Print("Matching items: " + Convert.ToString(stacks));
+            UO.Print("Units in selected item: " + Convert.ToString(units));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getserial"></a>
+## UO.GetSerial
+
+[Українська](UO-Topic-items#uo-getserial) · [Русский](RU-UO-Topic-items#uo-getserial) · [English](EN-UO-Topic-items#uo-getserial) · [Deutsch](DE-UO-Topic-items#uo-getserial) · [Français](FR-UO-Topic-items#uo-getserial) · [Italiano](IT-UO-Topic-items#uo-getserial) · [Español](ES-UO-Topic-items#uo-getserial) · [繁體中文](ZH-TW-UO-Topic-items#uo-getserial) · [日本語](JA-UO-Topic-items#uo-getserial) · [한국어](KO-UO-Topic-items#uo-getserial)
+
+<a name="uo-getserial-c-signatures"></a>
+### C# signatures
+
+```csharp
+string UO.GetSerial();
+string UO.GetSerial(object? arg0);
+```
+
+Resolves the object's name to its serial and formats serial as a hex string.
+
+<a name="uo-getserial-parameters"></a>
+### Parameters
+
+- `id` - Optional string: standard alias, name AddObject or numeric text (decimal/hex). Without an argument, the serial of the current character is used.
+
+<a name="uo-getserial-return-value"></a>
+### Return value
+
+string of the form "0x40001234" - a unique serial/ID object, eight hex digits after 0x. The unresolved name is given by "0x00000000". This is not type. Numeric text is formatted even if no such object is loaded; GetSerial does not check Exists by itself.
+
+<a name="uo-getserial-behavior"></a>
+### Behavior
+
+- Alias ​​names are read from the current script/client state. The stored string serial does not change automatically if the alias subsequently points to another object.
+
+<a name="uo-getserial-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getserial-1-get-id-of-your-character---direct-script"></a>
+#### 1. Get ID of your character - direct script
+
+**Parameters and execution flow:**
+
+- There are no parameters, self is selected.
+- serial — hex string. The value 0x00000000 means no serial character.
+
+```csharp
+var serial = UO.GetSerial();
+UO.Print(serial);
+```
+
+<a name="uo-getserial-2-safely-use-last-name-selected---script-function"></a>
+#### 2. Safely Use Last Name Selected - Script Function
+
+**Parameters and execution flow:**
+
+- id="lasttarget" resolves to serial of the last target.
+- Exists checks for the existence of an object, GetName reads its name known to the client.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var serial = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(serial)))
+    {
+        UO.Print(UO.GetName(serial));
+    }
+    else
+    {
+        UO.Print("Target is not loaded");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getserial-3-compare-numeric-representations---script-class"></a>
+#### 3. Compare Numeric Representations - Script Class
+
+**Parameters and execution flow:**
+
+- id is a string with decimal serial 1073746484.
+- The result 0x40001234 shows the formatting. This is an example of a number, it does not create an object and does not guarantee its existence.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var serial = UO.GetSerial("1073746484");
+        UO.Print(serial);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-gettooltip"></a>
+## UO.GetTooltip
+
+[Українська](UO-Topic-items#uo-gettooltip) · [Русский](RU-UO-Topic-items#uo-gettooltip) · [English](EN-UO-Topic-items#uo-gettooltip) · [Deutsch](DE-UO-Topic-items#uo-gettooltip) · [Français](FR-UO-Topic-items#uo-gettooltip) · [Italiano](IT-UO-Topic-items#uo-gettooltip) · [Español](ES-UO-Topic-items#uo-gettooltip) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettooltip) · [日本語](JA-UO-Topic-items#uo-gettooltip) · [한국어](KO-UO-Topic-items#uo-gettooltip)
+
+<a name="uo-gettooltip-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.GetTooltip(object? arg0);
+```
+
+Reads the finished object properties text from OPL. GetTooltip and GetCliloc are synonyms.
+
+<a name="uo-gettooltip-parameters"></a>
+### Parameters
+
+- `ObjID` — Required serial/ID object, not type and not cliloc. Allows int, decimal/hex string, self, backpack, lasttarget, finditem or name AddObject. 0 means no object.
+
+<a name="uo-gettooltip-return-value"></a>
+### Return value
+
+string — name and text of properties, separated by line feed, or only the non-empty part. Empty string if ObjID=0 or if properties are not received. This is a ready-made text; numeric ID cliloc and parameters are returned by GetTooltipRec.
+
+<a name="uo-gettooltip-behavior"></a>
+### Behavior
+
+- If the entry already exists in OPL, its text is returned immediately. If there is no entry, a property request is sent and a response is expected up to 200 ms with a check every 10 ms. A pause does not guarantee a response.
+- We need an accessible object and support for properties by the server. An empty result is not proof that the object does not exist: use Exists separately.
+- The text may contain server markup. Don't parse numeric properties by line position; use GetTooltipRec for this.
+
+<a name="uo-gettooltip-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-gettooltip-1-properties-of-an-item-in-a-backpack---direct-script"></a>
+#### 1. Properties of an item in a backpack - direct script
+
+**Parameters and execution flow:**
+
+- FindType: gold 0x0EED, any hue=-1, direct contents of the backpack. ObjID=item — found serial.
+- The getter result is text, not the amount of gold. For quantity use FindCount(item).
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    UO.Print(UO.GetTooltip(item));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltip-2-handle-no-response---script-function"></a>
+#### 2. Handle No Response - Script Function
+
+**Parameters and execution flow:**
+
+- ObjID=lasttarget must point to the desired object.
+- An empty string is processed separately; There is no need to automatically repeat the request in an endless loop.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.GetTooltip("lasttarget");
+    if (Truth(text == ""))
+    {
+        UO.Print("No properties received");
+    }
+    else
+    {
+        UO.Print(text);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltip-3-save-text-until-next-action---script-class"></a>
+#### 3. Save text until next action - script class
+
+**Parameters and execution flow:**
+
+- id and saved are separate variables: the unique ID of the object and a snapshot of its text.
+- saved will not change automatically if the properties on the server later change.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        var saved = UO.GetTooltip(id);
+        UO.Print("Object: 0x" + Hex(id));
+        UO.Print(saved);
+        return null;
+    }
+
+    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+}
+```
+
+---
+
+<a name="uo-gettooltiprec"></a>
+## UO.GetTooltipRec
+
+[Українська](UO-Topic-items#uo-gettooltiprec) · [Русский](RU-UO-Topic-items#uo-gettooltiprec) · [English](EN-UO-Topic-items#uo-gettooltiprec) · [Deutsch](DE-UO-Topic-items#uo-gettooltiprec) · [Français](FR-UO-Topic-items#uo-gettooltiprec) · [Italiano](IT-UO-Topic-items#uo-gettooltiprec) · [Español](ES-UO-Topic-items#uo-gettooltiprec) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettooltiprec) · [日本語](JA-UO-Topic-items#uo-gettooltiprec) · [한국어](KO-UO-Topic-items#uo-gettooltiprec)
+
+<a name="uo-gettooltiprec-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.GetTooltipRec(object? arg0);
+```
+
+Reads structured properties: cliloc ID and parameters of each entry OPL.
+
+<a name="uo-gettooltiprec-parameters"></a>
+### Parameters
+
+- `ObjID` — Required serial/ID object, not type and not cliloc. Allows int, decimal/hex string, self, backpack, lasttarget, finditem or name AddObject. 0 means no object.
+
+<a name="uo-gettooltiprec-return-value"></a>
+### Return value
+
+Array<Array> is a single snapshot of property rows. Each line is equal to [clilocID:int, parameters:Array<string>]. rows[i][0] is the number of the localized message, rows[i][1] is an array of parameters. ArrayLength(rows) — number of properties; ArrayLength(parameters) — the number of parameters for one property. An empty array if ObjID=0 or no records received. This is not a list of ID items or a finished text.
+
+<a name="uo-gettooltiprec-behavior"></a>
+### Behavior
+
+- The cache entry is returned immediately. If OPL is missing, properties are queried with a wait of up to 120 ms; canceling the procedure interrupts the wait. The known empty OPL does not cause anticipation.
+- Initial service tabs are skipped as in ClilocLoader. Empty internal parameters save positions; #The number is saved as a string for subsequent localization. Unknown parameters produce an empty array.
+- Changing the returned array does not change the client's cache. For text use GetTooltip/GetCliloc; to translate one line - GetClilocByID(clilocID, parameters).
+
+<a name="uo-gettooltiprec-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-gettooltiprec-1-view-all-property-numbers---direct-script"></a>
+#### 1. View all property numbers - direct script
+
+**Parameters and execution flow:**
+
+- ObjID=lasttarget - object. rows contains properties, i is the index from 0. row[0] is cliloc, not serial.
+- The loop does not run for an empty array. Each entry is processed once.
+
+```csharp
+var rows = UO.GetTooltipRec("lasttarget");
+var i = 0;
+while (Truth(i < ArrayLength(rows)))
+{
+    var row = rows[i];
+    UO.Print("Cliloc: " + Convert.ToString(row[0]));
+    i = i + 1;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltiprec-2-translate-each-record-with-its-parameters---script-function"></a>
+#### 2. Translate each record with its parameters - script function
+
+**Parameters and execution flow:**
+
+- GetClilocByID receives clilocID=row[0] and substitution array=row[1].
+- The parameters are kept in order. Don't pass the entire row instead of an array of parameters.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var rows = UO.GetTooltipRec("lasttarget");
+    var i = 0;
+    while (Truth(i < ArrayLength(rows)))
+    {
+        var row = rows[i];
+        var text = UO.GetClilocByID(row[0], row[1]);
+        UO.Print(text);
+        i = i + 1;
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettooltiprec-3-get-the-numeric-parameter-of-a-known-property---script-class"></a>
+#### 3. Get the numeric parameter of a known property - script class
+
+**Parameters and execution flow:**
+
+- wanted - example of ID properties; replace with the desired cliloc. args[0] is the first parameter, initially a string.
+- The number of parameters and the number format are checked before Val. The parameter can be text or a #cliloc link.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var rows = UO.GetTooltipRec("lasttarget");
+        var wanted = 1060401;
+        var i = 0;
+        while (Truth(i < ArrayLength(rows)))
+        {
+            var row = rows[i];
+            var args = row[1];
+            if (Truth(row[0] == wanted) && Truth(ArrayLength(args) > 0))
+            {
+                if (Truth(IsNumeric(args[0])))
+                {
+                    UO.Print("Value: " + Convert.ToString(Val(args[0])));
+                }
+            }
+
+            i = i + 1;
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool IsNumeric(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out _);
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+    double Val(object? value) => double.TryParse(Convert.ToString(value), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out var number) ? number : 0;
+}
+```
+
+---
+
+<a name="uo-gettype"></a>
+## UO.GetType
+
+[Українська](UO-Topic-items#uo-gettype) · [Русский](RU-UO-Topic-items#uo-gettype) · [English](EN-UO-Topic-items#uo-gettype) · [Deutsch](DE-UO-Topic-items#uo-gettype) · [Français](FR-UO-Topic-items#uo-gettype) · [Italiano](IT-UO-Topic-items#uo-gettype) · [Español](ES-UO-Topic-items#uo-gettype) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettype) · [日本語](JA-UO-Topic-items#uo-gettype) · [한국어](KO-UO-Topic-items#uo-gettype)
+
+<a name="uo-gettype-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.GetType(object? arg0);
+```
+
+Reads the numeric graphic of an item or character's body.
+
+<a name="uo-gettype-parameters"></a>
+### Parameters
+
+<a name="uo-gettype-return-value"></a>
+### Return value
+
+int — graphic/type of an item or character's body, for example 0x0EED (3821) for gold. The value 0 is returned if the object is not found. GetType does not return serial or the text "0x..."; the string form is given by GetGraphic.
+
+<a name="uo-gettype-behavior"></a>
+### Behavior
+
+- The command reads the client's local data. It does not send target and does not change the object on the server.
+- The number 0 may be a valid data value. Check for the absence of an object by Exists(serial), and not just by the value of its property.
+
+<a name="uo-gettype-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-gettype-1-compare-numeric-type-with-constant---direct-script"></a>
+#### 1. Compare numeric type with constant - direct script
+
+**Parameters and execution flow:**
+
+- ObjID="lastobject" - alias of a specific object.
+- 0x0EED is the number graphic; The comparison does not look for an object with this serial.
+
+```csharp
+var graphic = UO.GetType("lastobject");
+if (Truth(graphic == 0x0EED))
+{
+    UO.Print("Gold graphic");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-gettype-2-get-the-type-of-your-own-backpack---script-function"></a>
+#### 2. Get the type of your own backpack - script function
+
+**Parameters and execution flow:**
+
+- ObjID="backpack" - current backpack.
+- Convert.ToString formats the returned number for output.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var graphic = UO.GetType("backpack");
+    UO.Print("Backpack type: " + Convert.ToString(graphic));
+    return null;
+}
+```
+
+<a name="uo-gettype-3-check-the-existence-of-an-object-before-reading-type---script-class"></a>
+#### 3. Check the existence of an object before reading type - script class
+
+**Parameters and execution flow:**
+
+- The empty string FindType is checked before Exists.
+- Exists returns the boolean 1/0; GetType returns the number of the graphic.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        if (Truth(item != ""))
+        {
+            if (Truth(UO.Exists(item)))
+            {
+                UO.Print("Type: " + Convert.ToString(UO.GetType(item)));
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-grab"></a>
+## UO.Grab
+
+[Українська](UO-Topic-items#uo-grab) · [Русский](RU-UO-Topic-items#uo-grab) · [English](EN-UO-Topic-items#uo-grab) · [Deutsch](DE-UO-Topic-items#uo-grab) · [Français](FR-UO-Topic-items#uo-grab) · [Italiano](IT-UO-Topic-items#uo-grab) · [Español](ES-UO-Topic-items#uo-grab) · [繁體中文](ZH-TW-UO-Topic-items#uo-grab) · [日本語](JA-UO-Topic-items#uo-grab) · [한국어](KO-UO-Topic-items#uo-grab)
+
+<a name="uo-grab-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.Grab();
+int UO.Grab(object? arg0);
+int UO.Grab(object? arg0, object? arg1);
+int UO.Grab(object? arg0, object? arg1, object? arg2);
+int UO.Grab(object? arg0, object? arg1, object? arg2, object? arg3);
+```
+
+Transfers an item to the specified/receiving container, or opens the item selection.
+
+<a name="uo-grab-parameters"></a>
+### Parameters
+
+- `id` — Serial/alias of the item. Without arguments, interactive selection begins; with one argument exactly 1 the unit of this item is taken.
+- `item` — Serial/alias of the item. Without arguments, interactive selection begins; with one argument exactly 1 the unit of this item is taken.
+- `ObjID` — Serial/alias of the item. Without arguments, interactive selection begins; with one argument exactly 1 the unit of this item is taken.
+- `amount` - In forms 2..4 - quantity as the first argument, then item. 0 means the entire stack according to the rules MoveItem; do not change the order with the Grab(item) form.
+- `Count` - In forms 2..4 - quantity as the first argument, then item. 0 means the entire stack according to the rules MoveItem; do not change the order with the Grab(item) form.
+- `container` - Forms 3/4 only: Explicit assignment. Without it - state.ReceivingContainer, if >0, otherwise backpack. The lines self/my/backpack in the destination mean backpack; ground - ground.
+- `timeout` — 4 form only, milliseconds. Sent to CompactMoveItem awaiting confirmation; The ground coordinates are taken from self, the container - 0xFFFF/0xFFFF/0.
+
+<a name="uo-grab-return-value"></a>
+### Return value
+
+Numeric flag int: 1 — interactive selection accepted, or transfer accepted/confirmed according to the selected form; 0 - failure/no suitable item. A no-argument result does not mean that the item has already been transferred.
+
+<a name="uo-grab-behavior"></a>
+### Behavior
+
+- CompactGrab retains the historical form Grab(item)=1 unit. Forms without timeout use CompactMoveItem without forcing a confirmation wait; the form with timeout specifies UO.Wait=true.
+- Serial 0 immediately gives 0. Unresolved/inappropriate objects are checked further by MoveItem. Server rules, stack amount and current container affect the result. Three/four arguments are not drop coordinates.
+- amount<=0 requests the entire stack. In a form with timeout, a negative pause becomes 0, but at least one local check is performed; between checks UO.Wait(10). Partial transfer is confirmed by a decrease in the initial quantity, complete transfer is confirmed by the assignment and for ground X/Y/Z. This is an observation of the state of the world, not a fresh protocol response from the ID request; an already suitable state can give 1 immediately. Timeout gives 0 even though the request may have already been sent.
+
+<a name="uo-grab-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-grab-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Transfers an item to the specified/receiving container, or opens the item selection.
+
+```csharp
+var accepted = UO.Grab();
+UO.Print(accepted);
+```
+
+<a name="uo-grab-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- CompactGrab retains the historical form Grab(item)=1 unit. Forms without timeout use CompactMoveItem without forcing a confirmation wait; the form with timeout specifies UO.Wait=true.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("lastobject")))
+    {
+        UO.Print(UO.Grab("lastobject"));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-grab-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- Serial 0 immediately gives 0. Unresolved/inappropriate objects are checked further by MoveItem. Server rules, stack amount and current container affect the result. Three/four arguments are not drop coordinates.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(UO.Exists("lastobject")))
+        {
+            UO.Print(UO.Grab(0, "lastobject", "backpack", 2000));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ismovable"></a>
+## UO.IsMovable
+
+[Українська](UO-Topic-items#uo-ismovable) · [Русский](RU-UO-Topic-items#uo-ismovable) · [English](EN-UO-Topic-items#uo-ismovable) · [Deutsch](DE-UO-Topic-items#uo-ismovable) · [Français](FR-UO-Topic-items#uo-ismovable) · [Italiano](IT-UO-Topic-items#uo-ismovable) · [Español](ES-UO-Topic-items#uo-ismovable) · [繁體中文](ZH-TW-UO-Topic-items#uo-ismovable) · [日本語](JA-UO-Topic-items#uo-ismovable) · [한국어](KO-UO-Topic-items#uo-ismovable)
+
+<a name="uo-ismovable-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.IsMovable(object? arg0);
+```
+
+Checks local signs of portability of a known item using the Classic UO selection rules.
+
+<a name="uo-ismovable-parameters"></a>
+### Parameters
+
+- `ObjID` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target.
+
+<a name="uo-ismovable-return-value"></a>
+### Return value
+
+int 1 - the item is not removed, not multi, and not blocked by the local weight/Movable rule for items on the ground. int 0 — mobile, multi, unknown/removed item or blocked item on the ground. 1 does not guarantee a successful Drag/MoveItem: range, access, cursor state and final server decision are checked separately.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-ismovable-behavior"></a>
+### Behavior
+
+- The local client model is read; There are no requests to the server, no waiting or moving.
+- The result refers to the moment of reading. After UO.Wait or other action, the object and its flags may change.
+- On the ground, an item is considered locked when the weight of its tiledata entry is greater than 90 and the Movable server flag is missing. Weights 90 and smaller do not require this flag.
+- Inside a container, the rule of blocking an item on the ground does not apply. The weight of tiledata here is a service attribute, not GetQuantity and not the current weight of the character.
+- Other customer documentation may have different weight descriptions. This describes the actual rule GameActions.PickUp of this client.
+
+<a name="uo-ismovable-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-ismovable-1-check-the-last-item-without-moving---direct-script"></a>
+#### 1. Check the last item without moving - direct script
+
+**Parameters and execution flow:**
+
+- item - serial of the last used item. The number of movable is not its quantity.
+- The example does not pick up anything and does not send anything to the server.
+
+```csharp
+var item = UO.GetSerial("lastobject");
+var movable = UO.IsMovable(item);
+UO.Print("Locally movable 1/0: " + Convert.ToString(movable));
+```
+
+<a name="uo-ismovable-2-separately-estimate-the-sign-and-distance---script-function"></a>
+#### 2. Separately estimate the sign and distance - script function
+
+**Parameters and execution flow:**
+
+- For an item on the ground, GetDistance shows the client's known range.
+- Even with movable=1 the item may be too far away. A positive result does not indicate permission from the server to transfer.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(item)))
+    {
+        var movable = UO.IsMovable(item);
+        var distance = UO.GetDistance(item);
+        UO.Print("Movable: " + Convert.ToString(movable));
+        UO.Print("Distance: " + Convert.ToString(distance));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-ismovable-3-check-entire-found-stack---script-class"></a>
+#### 3. Check entire found stack - script class
+
+**Parameters and execution flow:**
+
+- FindType selects one gold serial of any color in the backpack.
+- IsMovable checks the entire item. GetQuantity reads the number of units separately; the result IsMovable does not replace this counter.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        if (Truth(item != ""))
+        {
+            if (Truth(UO.IsMovable(item)))
+            {
+                var units = UO.GetQuantity(item);
+                UO.Print("Selected stack units: " + Convert.ToString(units));
+            }
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-isobjectexists"></a>
+## UO.IsObjectExists
+
+[Українська](UO-Topic-items#uo-isobjectexists) · [Русский](RU-UO-Topic-items#uo-isobjectexists) · [English](EN-UO-Topic-items#uo-isobjectexists) · [Deutsch](DE-UO-Topic-items#uo-isobjectexists) · [Français](FR-UO-Topic-items#uo-isobjectexists) · [Italiano](IT-UO-Topic-items#uo-isobjectexists) · [Español](ES-UO-Topic-items#uo-isobjectexists) · [繁體中文](ZH-TW-UO-Topic-items#uo-isobjectexists) · [日本語](JA-UO-Topic-items#uo-isobjectexists) · [한국어](KO-UO-Topic-items#uo-isobjectexists)
+
+<a name="uo-isobjectexists-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.IsObjectExists(object? arg0);
+```
+
+Checks the presence of a non-deleted object in the client's local world.
+
+<a name="uo-isobjectexists-parameters"></a>
+### Parameters
+
+- `id` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target.
+- `ObjID` — Mandatory serial/ID of a specific object: int, hex-string or alias self, backpack, lasttarget, lastobject, lastcontainer, laststatus, finditem, lastcorpse or name AddObject. This is not a graphic/type. Unspecified name resolves to 0; the command does not open any new target.
+
+<a name="uo-isobjectexists-return-value"></a>
+### Return value
+
+int 1 - serial is now resolved into the loaded item or mobile. int 0 — the object is unknown to the client, deleted or the alias is not set. This is not a server response about the existence of an object: an item outside the visible area may exist on the server and give 0 here.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-isobjectexists-behavior"></a>
+### Behavior
+
+- The local client model is read; There are no requests to the server, no waiting or moving.
+- The result refers to the moment of reading. After UO.Wait or other action, the object and its flags may change.
+
+<a name="uo-isobjectexists-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-isobjectexists-1-check-if-backpack-is-available---direct-script"></a>
+#### 1. Check if backpack is available - direct script
+
+**Parameters and execution flow:**
+
+- Argument backpack is an alias serial of your own character’s backpack.
+- 1 does not mean that the contents of the backpack have already been fully received or that it has been opened.
+
+```csharp
+var present = UO.IsObjectExists("backpack");
+if (Truth(present))
+{
+    UO.Print("Backpack is loaded");
+}
+else
+{
+    UO.Print("Backpack is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isobjectexists-2-recheck-saved-serial---script-function"></a>
+#### 2. Recheck saved serial - script function
+
+**Parameters and execution flow:**
+
+- target saves a specific serial. The new lasttarget value will not replace it.
+- After the pause 500 ms, the object could have gone out of visibility, so the check is performed again.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.GetSerial("lasttarget");
+    await Delay(500);
+    if (Truth(UO.IsObjectExists(target)))
+    {
+        UO.Print(UO.GetName(target));
+    }
+    else
+    {
+        UO.Print("Saved target is no longer loaded");
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isobjectexists-3-distinguish-id-formatting-from-object-presence---script-class"></a>
+#### 3. Distinguish ID formatting from object presence - script class
+
+**Parameters and execution flow:**
+
+- GetSerial formats the number 1073746484 as 0x40001234 even if there is no object.
+- Only the next check reports the presence of this serial in the current local world.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var serial = UO.GetSerial("1073746484");
+        UO.Print("Serial: " + serial);
+        var present = UO.IsObjectExists(serial);
+        UO.Print("Present 1/0: " + Convert.ToString(present));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-lastobject"></a>
+## UO.LastObject
+
+[Українська](UO-Topic-items#uo-lastobject) · [Русский](RU-UO-Topic-items#uo-lastobject) · [English](EN-UO-Topic-items#uo-lastobject) · [Deutsch](DE-UO-Topic-items#uo-lastobject) · [Français](FR-UO-Topic-items#uo-lastobject) · [Italiano](IT-UO-Topic-items#uo-lastobject) · [Español](ES-UO-Topic-items#uo-lastobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-lastobject) · [日本語](JA-UO-Topic-items#uo-lastobject) · [한국어](KO-UO-Topic-items#uo-lastobject)
+
+<a name="uo-lastobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.LastObject();
+```
+
+Reads the serial of the last used object.
+
+<a name="uo-lastobject-parameters"></a>
+### Parameters
+
+There are no parameters.
+
+<a name="uo-lastobject-return-value"></a>
+### Return value
+
+int — saved serial; 0 means serial is not installed. It's not a bool or a graphic/type; a nonzero ID may no longer exist in the world.
+
+<a name="uo-lastobject-behavior"></a>
+### Behavior
+
+- Field source: _world.LastObject. The command does not select, use, or attack the object.
+- Reads the current local state. There is no package, target or automatic update; individual reads may see different states.
+
+<a name="uo-lastobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-lastobject-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Reads the serial of the last used object.
+
+```csharp
+var id = UO.LastObject();
+UO.Print(Hex(id));
+
+string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+```
+
+<a name="uo-lastobject-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- Field source: _world.LastObject. The command does not select, use, or attack the object.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.LastObject();
+    if (Truth(id != 0) && Truth(UO.Exists(id)))
+    {
+        UO.Print(UO.GetName(id));
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-lastobject-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- Reads the current local state. There is no package, target or automatic update; individual reads may see different states.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.LastObject();
+        UO.Wait(500);
+        var after = UO.LastObject();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-makefakeitem"></a>
+## UO.MakeFakeItem
+
+[Українська](UO-Topic-items#uo-makefakeitem) · [Русский](RU-UO-Topic-items#uo-makefakeitem) · [English](EN-UO-Topic-items#uo-makefakeitem) · [Deutsch](DE-UO-Topic-items#uo-makefakeitem) · [Français](FR-UO-Topic-items#uo-makefakeitem) · [Italiano](IT-UO-Topic-items#uo-makefakeitem) · [Español](ES-UO-Topic-items#uo-makefakeitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-makefakeitem) · [日本語](JA-UO-Topic-items#uo-makefakeitem) · [한국어](KO-UO-Topic-items#uo-makefakeitem)
+
+<a name="uo-makefakeitem-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.MakeFakeItem(object? arg0);
+void UO.MakeFakeItem(object? arg0, object? arg1);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+void UO.MakeFakeItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+Creates or modifies only a local client item.
+
+<a name="uo-makefakeitem-parameters"></a>
+### Parameters
+
+- `type` — Mandatory graphic 1..65535; not a named type resolved through ResolveType: this legacy branch uses Arg/int.
+- `serial` — Optional item serial. 0 (default) allocates a free ID from the local range around 0x7FFEFFFF; an explicit item serial can match an already loaded item and change its local model.
+- `count` - Optional quantity, default 1. The non-positive becomes 1; maximum 65535.
+- `color` — Optional hue, default 0; limited to 0..65535.
+- `x` - Optional world coordinates, defaults to self; negative ones use self, then limit themselves to 0..65535. Z is always the current Player.Z.
+- `y` - Optional world coordinates, defaults to self; negative ones use self, then limit themselves to 0..65535. Z is always the current Player.Z.
+
+<a name="uo-makefakeitem-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-makefakeitem-behavior"></a>
+### Behavior
+
+- CreateFakeItem requires Player and a valid graphic/item serial. GetOrCreateItem returns the local model; if it is in a container, deletes the connection. Assigns ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false and IsMulti=false.
+- The Legacy command discards the returned serial. When 0 displays an error message. The server does not create the item: the action does not provide a real item, loot, or transfer rights. For example, leave serial=0.
+
+<a name="uo-makefakeitem-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-makefakeitem-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Creates or modifies only a local client item.
+
+```csharp
+UO.MakeFakeItem(0x0E21);
+```
+
+<a name="uo-makefakeitem-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- CreateFakeItem requires Player and a valid graphic/item serial. GetOrCreateItem returns the local model; if it is in a container, deletes the connection. Assigns ground container 0xFFFFFFFF, graphic/amount/hue/X/Y/Z, Layer.Invalid, AllowedToDraw=true, IsDamageable=false and IsMulti=false.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MakeFakeItem(0x0E21, 0, 5, 0);
+    return null;
+}
+```
+
+<a name="uo-makefakeitem-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- The Legacy command discards the returned serial. When 0 displays an error message. The server does not create the item: the action does not provide a real item, loot, or transfer rights. For example, leave serial=0.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.MakeFakeItem(0x0E21, 0, 1, 0, UO.GetX(), UO.GetY());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-massmove"></a>
+## UO.MassMove
+
+[Українська](UO-Topic-items#uo-massmove) · [Русский](RU-UO-Topic-items#uo-massmove) · [English](EN-UO-Topic-items#uo-massmove) · [Deutsch](DE-UO-Topic-items#uo-massmove) · [Français](FR-UO-Topic-items#uo-massmove) · [Italiano](IT-UO-Topic-items#uo-massmove) · [Español](ES-UO-Topic-items#uo-massmove) · [繁體中文](ZH-TW-UO-Topic-items#uo-massmove) · [日本語](JA-UO-Topic-items#uo-massmove) · [한국어](KO-UO-Topic-items#uo-massmove)
+
+<a name="uo-massmove-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.MassMove();
+void UO.MassMove(object? arg0);
+void UO.MassMove(object? arg0, object? arg1);
+void UO.MassMove(object? arg0, object? arg1, object? arg2);
+void UO.MassMove(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.MassMove(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+```
+
+Enables a one-time mass transfer of items of the selected type. After Activate MassMove, drag one suitable item with the mouse: the source container is determined from it. Other items of this type from the same source follow automatically. The third parameter is TYPE/Graphic, not the item's ID. All forms include waiting for the first manual transfer; the explicit destination specifies where it will go.
+
+<a name="uo-massmove-parameters"></a>
+### Parameters
+
+- `delay` — The first parameter is the delay between transfer requests in milliseconds, an integer from 0 to 2147483647. 350 means 0,35 seconds. With 0 no more than one next carry is sent per game frame. No delay is added to GrabDelay. A negative value disables the mode and clears the queue; for switching off, a clear UO.MassMove() notation is preferred.
+- `quantity` - The second parameter is the TOTAL limit of individual items (items), including the first manual transfer. One stack/stack is considered one item, regardless of the quantity inside. 50 means up to 50 whole stacks or 50 single items. The stack is NOT split at this limit. 0 or no parameter - all suitable items. Negative values ​​are not allowed.
+- `type` - The third parameter is the item type code (Graphic/Type), the integer 0..65535, for example 0x0EED or the string "0x0EED" for gold. This is NOT serial/ID and NOT the name AddObject. 0 or absence determines the type by the first manual transfer. With an explicit type, dragging another type does not activate the queue; The mode continues to wait for a suitable item.
+- `destination` — The fourth parameter is the purpose. Serial of the chest (number/hex-string) or stored name AddObject selects the container; X/Y is a place inside its window. backpack, self and my select the current character's backpack, also with coordinates inside the backpack. ground or 0 selects land: X/Y/Z - absolute position on the map, all three parameters are required. lastcontainer — last opened container; lastobject, lasttarget, lastcorpse, finditem, laststatus are valid if they point to an available container. receiving and catchbag select the installed SetCatchBag container, and if it is not installed, the backpack. self/my here means the backpack, although GetX(self) reads the character's position. Names are compared in a case-insensitive manner; an unknown or not yet set name gives an error rather than dropping the item to the ground. Without destination, the location is remembered from the first manual reset: you can put the sample either inside the container or on the ground. For the earth, the world X/Y/Z of the first reset is remembered.
+- `x` — Fifth parameter. For a container, the coordinate inside the container; -1 or 65535 means automatic placement. For land, the absolute map coordinate, from 0 to 65535. For a form without X/Y/Z, -1 is used in an explicit container.
+- `y` — Sixth parameter. For a container - the coordinate inside the container, -1/65535 for automatic placement; for the ground - the absolute map coordinate 0..65535. For a form without coordinates in an explicit container, use -1.
+- `z` — The seventh parameter is the destination height, integer -128..127. The container usually contains 0; on the ground indicate the actual height. In the short form, the height and X/Y are taken from the manual transfer.
+
+<a name="uo-massmove-return-value"></a>
+### Return value
+
+void: no value. Activate MassMove means to enable manual transfer waiting. The total line reports the number of individual items for which requests were sent, including the first one. A stack is considered one item; the result does not confirm the acceptance of each request by the server.
+
+<a name="uo-massmove-behavior"></a>
+### Behavior
+
+- Forms with 0, 1, 2, 3, 4 and 7 arguments are registered. X/Y/Z are specified only together. Forms with 5, 6 or 8 arguments are not supported. Order: delay, quantity, type, destination, x, y, z.
+- Activate the BEFORE mouse capture mode. The first manual transfer is considered one item: the stack from 1000 is transferred entirely and consumes only one space from the limit 50. The enabled mode takes full stacks without a split dialog. If part of the stack was taken before inclusion, the transfer is rejected: put the part back and start again.
+- One activation refers to one manual transfer. After selecting a sample, the selection mode turns off; the remaining queue is processed automatically. A normal call to MoveItem from another script does not count as manual sample selection.
+- The Graphic type is compared. Color is not filtered in this command. Only the direct contents of the source container are processed; The enclosed bags do not open. New items that appear after the queue is created are not added to it. If the sample was lying on the ground, loaded objects of the same type within the capture radius are taken into account.
+- Quantity is the upper limit of requests. The command does not automatically retry transfers rejected by the server. If the server fails, the destination is unavailable, the character dies, or the inability to take the next item, the operation is terminated. When the cursor is busy, the queue waits up to 5 seconds to become free.
+- UO.MassMove() turns off the mode and cancels the remaining queue. UO.TerminateAll() and leaving the character also cancel it. A request that has already been sent is not rolled back by cancellation. The queue is executed by the client after the command returns; the next line of the script does not mean that the server has already completed the transfer.
+- To completely migrate different types of content, use EmptyContainer. To carry one specific item - MoveItem. The eight arguments source, type, color, destination, x, y, z, delay refer to MoveItems, not MassMove.
+- Repeatedly calling the same command correctly, while the mode is still waiting for the first mouse drag, turns off the waiting: Deactivate MassMove/MassPriceMove appears directly in the game window. The next call turns the mode back on. After the first transfer, use the no-argument form to stop the remaining queue. Requests that have already been sent are not rolled back.
+
+<a name="uo-massmove-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-massmove-1-enable-mouse-transfer-without-limiting-the-number---direct-script"></a>
+#### 1. Enable mouse transfer without limiting the number - direct script
+
+**Parameters and execution flow:**
+
+- delay=350: The next requests are separated by at least 350 ms. quantity=0: There is no upper user limit.
+- type, destination and X/Y/Z are not transmitted. After Activate MassMove, drag the sample from the bag to the chest: the type and source are taken from it, the destination is from the drop location.
+- If the sample is gold, the loaded gold stacks of the same original container are moved. Items of other types remain. Print only explains the subsequent manual action.
+
+```csharp
+UO.MassMove(350, 0);
+UO.Print("Drag one sample item to the destination container");
+```
+
+<a name="uo-massmove-2-transfer-50-whole-stacks-from-100---script-function"></a>
+#### 2. Transfer 50 whole stacks from 100 - script function
+
+**Parameters and execution flow:**
+
+- delay sets 350 ms. total is passed to the second quantity parameter and limits the ENTIRE operation 50 to individual items.
+- If the source contains 100 stacks of the same type, 50 entire stacks will be transferred: the first manual one and another 49. Each stack may contain a different amount; it does not affect the counter. If these are single items, 50 single items are transferred.
+- There are no other options: the first capture and assignment are selected by the mouse after calling.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var delay = 350;
+    var total = 50;
+    UO.MassMove(delay, total);
+    return null;
+}
+```
+
+<a name="uo-massmove-3-select-the-type-of-gold-and-set-the-chest-in-advance---scenario-class"></a>
+#### 3. Select the type of gold and set the chest in advance - scenario class
+
+**Parameters and execution flow:**
+
+- goldType - TYPE gold, not ID a separate stack. AddObject saves the serial of the chest in the chest; replace 0x40005678 with your ID.
+- delay=350 ms, quantity=50 individual items, type=0x0EED, destination=chest. The limit includes the first pile and no more than 49; the whole thing.
+- x=-1 and y=-1 set automatic placement in the chest, z=0. These are all seven parameters.
+- The queue will begin after manually dragging the gold. His original bag will become the source. An explicit chest replaces the mouse reset location; an item of another type does not start the queue.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var goldType = "0x0EED";
+        UO.AddObject("chest", "0x40005678");
+        UO.MassMove(350, 50, goldType, "chest", -1, -1, 0);
+        UO.Print("Now drag one gold stack from the source bag");
+        return null;
+    }
+}
+```
+
+<a name="uo-massmove-4-select-a-sample-with-the-mouse-but-set-the-ground-in-advance---direct-script"></a>
+#### 4. Select a sample with the mouse, but set the ground in advance - direct script
+
+**Parameters and execution flow:**
+
+- delay=350 ms, quantity=0 — all suitable items. type=0 takes the type from the future manual transfer.
+- destination=0 means land, so the full triple x,y,z is given. GetX/GetY/GetZ here returns the character's current position.
+- After calling, pick up and drop the sample with the mouse. The command will send it and other matching items to the specified coordinates, even if the mouse was over the container. The server checks the availability of land.
+
+```csharp
+var x = UO.GetX();
+var y = UO.GetY();
+var z = UO.GetZ();
+UO.MassMove(350, 0, 0, 0, x, y, z);
+```
+
+<a name="uo-massmove-5-move-up-to-ten-items-of-a-known-type-into-a-backpack---script-function"></a>
+#### 5. Move up to ten items of a known type into a backpack - script function
+
+**Parameters and execution flow:**
+
+- delay=500 — half a second; quantity=10 - ten individual items/stacks for the entire operation.
+- type=0x0F7A – graphic type of the item. Please indicate your type; serial number of the form 0x40001234 is not allowed here.
+- destination=backpack — character’s backpack. The coordinates are not transmitted, so x=-1, y=-1, z=0 are used inside it.
+- The source is selected by first manually transferring a suitable item. If the source is already a backpack, choose a different source bag for useful carry.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MassMove(500, 10, "0x0F7A", "backpack");
+    UO.Print("Drag one matching item from the source chest");
+    return null;
+}
+```
+
+<a name="uo-massmove-6-select-a-place-inside-a-chest-based-on-an-item-already-lying---scenario-class"></a>
+#### 6. Select a place inside a chest based on an item already lying - scenario class
+
+**Parameters and execution flow:**
+
+- First, manually place the item in the desired location in the chest. The first AddObject selects the chest itself and stores it ID in the chest. The second one selects the item inside it and stores ID in position_sample.
+- GetX/GetY for an item inside a container returns its coordinates inside that container. They do not depend on where the chest window is located on the screen.
+- delay=350 ms, quantity=50 integer items, type=0 determined by future manual transfer from the source, destination=chest.
+- x and y define the selected location inside the chest, the last z=0. The position_sample object only serves to read coordinates; the source and type being migrated are determined by subsequent manual migration.
+- For a backpack, replace chest with backpack or self. For land, use ground and map coordinates such as UO.GetX(), UO.GetY(), UO.GetZ() without arguments for the character's current position.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Print("Select the destination chest");
+        UO.AddObject("chest");
+        UO.Print("Select an item already at the desired position inside that chest");
+        UO.AddObject("position_sample");
+        var x = UO.GetX("position_sample");
+        var y = UO.GetY("position_sample");
+        UO.MassMove(350, 50, 0, "chest", x, y, 0);
+        UO.Print("Drag one source item to start the transfer");
+        return null;
+    }
+}
+```
+
+<a name="uo-massmove-7-from-the-chest-to-the-ground-select-a-place-with-the-mouse---direct-script"></a>
+#### 7. From the chest to the ground: select a place with the mouse - direct script
+
+**Parameters and execution flow:**
+
+- delay=350 — at least 350 ms between subsequent requests. quantity=50 - up to 50 individual items/entire stacks, including a sample; these are not 50 units from the same stack.
+- After Activate MassMove, pick up the item in the open chest and place it on the ground with your mouse. Its type and original chest are determined by the pattern; world X/Y/Z destinations are remembered at the location of this reset.
+- The remaining loaded items of the same type from this chest are sent to the same point on the ground. The contents of nested bags and other types are not affected. For all matching items, replace 50 with 0.
+- MassMove has no return value. The procedure ends after the mode is enabled, the queue continues to work in the client. The final message counts requests sent, not server confirmations. To cancel the remaining queue, call UO.MassMove().
+
+```csharp
+UO.MassMove(350, 50);
+UO.Print("Drag one item from the chest onto the ground");
+```
+
+---
+
+<a name="uo-moveitem"></a>
+## UO.MoveItem
+
+[Українська](UO-Topic-items#uo-moveitem) · [Русский](RU-UO-Topic-items#uo-moveitem) · [English](EN-UO-Topic-items#uo-moveitem) · [Deutsch](DE-UO-Topic-items#uo-moveitem) · [Français](FR-UO-Topic-items#uo-moveitem) · [Italiano](IT-UO-Topic-items#uo-moveitem) · [Español](ES-UO-Topic-items#uo-moveitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-moveitem) · [日本語](JA-UO-Topic-items#uo-moveitem) · [한국어](KO-UO-Topic-items#uo-moveitem)
+
+<a name="uo-moveitem-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.MoveItem(object? arg0);
+int UO.MoveItem(object? arg0, object? arg1);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6);
+int UO.MoveItem(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+```
+
+Transfers one specific item/stack via serial: capture and drop into a container or onto the ground.
+
+<a name="uo-moveitem-parameters"></a>
+### Parameters
+
+- `id` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+- `item` — Serial of a specific item/character: number, hex/decimal string, self/backpack/lasttarget/lastobject/lastcontainer/lastcorpse/finditem/laststatus or saved name AddObject. This is not type. The object must be loaded; check Exists before taking action.
+- `amount` — Number of units inside one stack. 0 or a negative value means the entire stack; the positive is limited by the quantity available. It is NOT the number of stacks that limits MassMove. Default is 0.
+- `targetContainer` — Serial of the container or set name AddObject; backpack/self/my choose a backpack, receiving/catchbag - SetCatchBag, and without it a backpack. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus are valid when resolved to the correct container. ground or 0 explicitly selects land; -1—the same backpack selector. An unknown or unspecified name causes an error before the item is captured. Without a destination argument, the backpack is used.
+- `container` — Serial of the container or set name AddObject; backpack/self/my choose a backpack, receiving/catchbag - SetCatchBag, and without it a backpack. lastcontainer/lastobject/lasttarget/lastcorpse/finditem/laststatus are valid when resolved to the correct container. ground or 0 explicitly selects land; -1—the same backpack selector. An unknown or unspecified name causes an error before the item is captured. Without a destination argument, the backpack is used.
+- `x` — With a container — X in the gump, default 65535 (automatic). When on the ground - world X, default character X.
+- `y` — Y in the gump or world Y; defaults to 65535 for container or Y character for land.
+- `z` — Height, by default 0 in a container or Z of a character on the ground.
+- `timeout` — Seventh argument: maximum wait in ms, default 1000; a negative value is equivalent to 0. Only used with the eighth waitConfirmation=true.
+- `waitConfirmation` — Eighth argument: true/1 includes the expectation of an observed change in the world; false/0 (default) returns the result of sending the request.
+
+<a name="uo-moveitem-return-value"></a>
+### Return value
+
+int 1 — the client accepted the capture and reset request; 0—request failed. When waitConfirmation=true, one additionally requires an observable change in container/coordinates or a decrease in the original stack. This is not the serial of the new stack or the number of transferred items. The server may refuse to operate.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-moveitem-behavior"></a>
+### Behavior
+
+- All argument lengths from 1 to 8 are supported. Given x, you can omit y/z: the default values ​​described are used for them.
+- The known destination name is resolved before capture. For ground, use ground/0 explicitly; a typo in the name should not throw the item onto the floor.
+- The item can be in a chest, bag, or backpack: ground sets the destination on the ground, regardless of the original container. The first argument specifies the serial of the item itself, not the chest or type. The team performs the tackle itself; There is no need to first grab the item with the mouse.
+- When DropCheckCoord is turned on, dumping to the ground beyond two cells is rejected. The server additionally checks the availability of space. X/Y are map cells, not gump pixels; Z—height of the selected surface, including negative. For a container, X/Y still means the location inside its gump.
+- Waiting for confirmation uses the state of the client's world: for a partial stack - a decrease in quantity, for a whole - a container, for the ground another X/Y/Z. Inside the container, the exact location of the gump is not confirmed by this expectation; disappearing/merging stacks can complicate verification.
+- This is not a confirmation of a separate transaction ID. If the item was already in the same container, matching the container does not prove a new move within the gump.
+
+<a name="uo-moveitem-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-moveitem-1-the-entire-item-in-the-backpack-is-a-direct-script"></a>
+#### 1. The entire item in the backpack is a direct script
+
+**Parameters and execution flow:**
+
+- loot - name AddObject; amount is missing and equal to 0, destination is backpack.
+- One item/stack is transferred, not all items of a given type.
+
+```csharp
+var ok = UO.MoveItem("loot");
+UO.Print("Move request: " + Convert.ToString(ok));
+```
+
+<a name="uo-moveitem-2-part-of-the-stack-to-a-specific-chest-location---script-function"></a>
+#### 2. Part of the stack to a specific chest location - script function
+
+**Parameters and execution flow:**
+
+- amount=10 units of one stack, chest is the name of the container, x/y=60/70 inside the gump, z=0.
+- The quantity does not have the "ten stacks" value adopted by MassMove.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.MoveItem("loot", 10, "chest", 60, 70, 0);
+    return null;
+}
+```
+
+<a name="uo-moveitem-3-the-land-under-the-character-is-a-scenario-class"></a>
+#### 3. The land under the character is a scenario class
+
+**Parameters and execution flow:**
+
+- ground explicitly selects land; missing X/Y/Z are taken from the character.
+- For another point, pass its world coordinates, taking into account the range and DropCheckCoord.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var ok = UO.MoveItem("loot", 0, "ground");
+        return null;
+    }
+}
+```
+
+<a name="uo-moveitem-4-from-the-chest-to-the-ground-next-to-the-character---direct-script"></a>
+#### 4. From the chest to the ground next to the character - direct script
+
+**Parameters and execution flow:**
+
+- ground_item — saved serial of the selected item in an open chest. The original chest is not passed as a separate parameter. amount=0 takes the entire stack; for example, 10 will take up to ten units of this stack.
+- ground clearly selects land. x/y — absolute coordinates of the cell one cell along X from the character; z is taken from the character and is suitable if the adjacent surface is at the same height. On a staircase, table, or other floor, set the actual Z of the desired surface.
+- sent=1 means sending a request by the client; without the eighth parameter, server confirmation is not expected. The value 0 means the request failed. This is the numeric flag int 1/0: check sent != 0 or sent == 0; comparison with bool is not valid.
+- To reset directly at your feet, UO.MoveItem('ground_item', 0, 'ground') is enough: all three coordinates will be taken from the character. To place it inside a chest, instead of ground, specify the serial/name of the chest and the coordinates of its gump.
+
+```csharp
+UO.AddObject("ground_item");
+var x = UO.GetX() + 1;
+var y = UO.GetY();
+var z = UO.GetZ();
+var sent = UO.MoveItem("ground_item", 0, "ground", x, y, z);
+if (Truth(sent == 1))
+{
+    UO.Print("Ground move request sent");
+}
+else
+{
+    UO.Print("Ground move request was not sent");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-moveitem-5-request-observable-confirmation---script-function"></a>
+#### 5. Request Observable Confirmation - Script Function
+
+**Parameters and execution flow:**
+
+- timeout=1500 ms is used because waitConfirmation=true. x/y=-1 — automatic place.
+- 0 may indicate a timeout for a request that has already been sent. Don't repeat the transfer blindly; Please check the current condition of the item first.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var ok = UO.MoveItem("loot", 0, "backpack", -1, -1, 0, 1500, true);
+    if (Truth(ok == 0))
+    {
+        UO.Print("Move was rejected or not confirmed");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+---
+
+<a name="uo-moveitems"></a>
+## UO.MoveItems
+
+[Українська](UO-Topic-items#uo-moveitems) · [Русский](RU-UO-Topic-items#uo-moveitems) · [English](EN-UO-Topic-items#uo-moveitems) · [Deutsch](DE-UO-Topic-items#uo-moveitems) · [Français](FR-UO-Topic-items#uo-moveitems) · [Italiano](IT-UO-Topic-items#uo-moveitems) · [Español](ES-UO-Topic-items#uo-moveitems) · [繁體中文](ZH-TW-UO-Topic-items#uo-moveitems) · [日本語](JA-UO-Topic-items#uo-moveitems) · [한국어](KO-UO-Topic-items#uo-moveitems)
+
+<a name="uo-moveitems-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.MoveItems(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5, object? arg6, object? arg7);
+```
+
+Transfers all suitable items directly from one container to another or to the ground. Items are selected by graphic and hue; each stack is transferred entirely. This is carrying things, not character walking or interactive activation of MassMove.
+
+<a name="uo-moveitems-parameters"></a>
+### Parameters
+
+- `Container` — Serial of the source container, such as backpack, "backpack", name AddObject, or hex-ID. The content must already be downloaded. 0 is not a valid source; ground does not select things around the character. For a backpack, use backpack rather than self.
+- `ItemsType` - Graphic item, for example 0x0EED - gold. Not ID things and not the mobile body. Negative number or 0xFFFF - all types. Array/type mask is not accepted.
+- `ItemsColor` — Hue things. -1 (or other negative number) and 0xFFFF - any; 0 - only hue 0. Not serial and not notoriety.
+- `MoveIntoID` — Serial of the destination container or object alias. For your backpack - backpack. For land - the number 0 (also ground/"ground"/UO.Ground()). The source and destination must be different. -1 is not short for backpack in this command. Self - serial mobile rather than automatically replacing his backpack.
+- `X` — For a non-zero container, the position INSIDE its gump; -1,-1 leave the placement to the server. On the ground - world coordinates 0..65535, both are required and non-negative. Not the screen pixels of the game world and not the end point of the route.
+- `Y` — For a non-zero container, the position INSIDE its gump; -1,-1 leave the placement to the server. On the ground - world coordinates 0..65535, both are required and non-negative. Not the screen pixels of the game world and not the end point of the route.
+- `Z` — Height of the world when laid out on the ground; use the actual altitude of the site (protocol range -128..127). In the container example, indicate 0. This is not an equipment layer index.
+- `DelayMS` — Delay between accepted requests in milliseconds. In reality, max(GrabDelay, max(0, DelayMS)); there is also a wait after the last transfer sent. 350 does not mean 350 items and does not guarantee confirmation in 350 ms.
+
+<a name="uo-moveitems-return-value"></a>
+### Return value
+
+Registration object? actually returns int 1/true if at least one transfer request is accepted, otherwise 0/false. This is not a number of items or a guarantee that ALL matches will be carried over. Check the content after the server responds. An emergency cancellation aborts the procedure and is not required to return false.
+
+<a name="uo-moveitems-behavior"></a>
+### Behavior
+
+- All eight arguments are required. A list of direct children of the original container is created once; There is no recursive traversal. Once a bag is included in the list, it is moved as one item along with its contents, rather than being unpacked.
+- Takes the entire current stack of each match. The limit on the number of items or units is not set by this command; for such scenarios see [UO.MassMove](EN-UO-Topic-items#uo-massmove). Ignore is not used as an additional filter for this sample.
+- Before each action, it re-checks that the item is still in its original container. Prohibition of nesting a container in itself/descendant and unavailability of the item may result in a skip. A queue is not a transaction: actions already submitted are not rolled back.
+- If source=0, identical source/destination or ground with negative X/Y, returns 0 and reports an error. The server determines the resolution, range, capacity and final result. Do not perform other operations with lifted items at the same time.
+
+<a name="uo-moveitems-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-moveitems-1-collect-gold-from-a-selected-chest-into-a-backpack---direct-script"></a>
+#### 1. Collect gold from a selected chest into a backpack - direct script
+
+**Parameters and execution flow:**
+
+- 0x0EED - type of gold; -1 to ItemsColor — any hue. -1,-1 after backpack - automatic position in the gump, not the ground. 350 ms - the minimum desired delay, taking into account GrabDelay. All straight stacks of gold are taken whole.
+
+```csharp
+var source = Asc(UO.GetSerial("lasttarget"), 0);
+if (Truth(source == 0) || Truth(source == UO.Backpack()) || !(Truth(UO.Exists(source))))
+{
+    return null;
+}
+var sent = UO.MoveItems(source, 0x0EED, -1, "backpack", -1, -1, 0, 350);
+if (Truth(Truth(sent) == false))
+{
+    UO.Print("No gold transfer request was accepted");
+}
+
+int Asc(object? value, int fallback = 0) { string text = Convert.ToString(value) ?? ""; if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase)) return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback; return int.TryParse(text, out int number) ? number : fallback; }
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-moveitems-2-place-bandages-in-the-specified-location-of-the-chest-gump---script-function"></a>
+#### 2. Place bandages in the specified location of the chest gump - script function
+
+**Parameters and execution flow:**
+
+- 0x0E21 - bandages, not a human body. backpack - source, destination - serial of the chest. All matches are directed to one point 30,40; the server can merge the stacks or adjust the position.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var destination = Asc(UO.GetSerial("lasttarget"), 0);
+    if (Truth(destination == 0) || Truth(destination == UO.Backpack()) || !(Truth(UO.Exists(destination))))
+    {
+        return null;
+    }
+
+    var sent = UO.MoveItems("backpack", 0x0E21, -1, destination, 30, 40, 0, 350);
+    if (Truth(sent != 0))
+    {
+        UO.Print("Transfer requested; verify the destination contents");
+    }
+
+    return null;
+}
+
+int Asc(object? value, int fallback = 0)
+{
+    string text = Convert.ToString(value) ?? "";
+    if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
+        return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
+    return int.TryParse(text, out int number) ? number : fallback;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-moveitems-3-place-all-straight-stacks-of-the-selected-type-side-by-side-on-the-ground---scenario-class"></a>
+#### 3. Place all straight stacks of the selected type side by side on the ground - scenario class
+
+**Parameters and execution flow:**
+
+- itemType specifies the type, not the quantity; all of its straight stacks are carried in a backpack. X+1/Y/Z is an example of an adjacent point at the same height: for a slope/wall, select the correct coordinate. 0 assignment is required for world mode. true only indicates an accepted request, not a freed backpack.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (!(Truth(DropTypeBesideMe(0x0EED))))
+        {
+            UO.Print("No ground drop request was accepted");
+        }
+
+        return null;
+    }
+
+    dynamic DropTypeBesideMe(dynamic itemType)
+    {
+        if (!(Truth(UO.Connected())) || Truth(UO.Dead()))
+        {
+            return false;
+        }
+
+        var x = UO.GetX() + 1;
+        var y = UO.GetY();
+        var z = UO.GetZ();
+        return UO.MoveItems("backpack", itemType, -1, 0, x, y, z, 350);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-name"></a>
+## UO.Name
+
+[Українська](UO-Topic-items#uo-name) · [Русский](RU-UO-Topic-items#uo-name) · [English](EN-UO-Topic-items#uo-name) · [Deutsch](DE-UO-Topic-items#uo-name) · [Français](FR-UO-Topic-items#uo-name) · [Italiano](IT-UO-Topic-items#uo-name) · [Español](ES-UO-Topic-items#uo-name) · [繁體中文](ZH-TW-UO-Topic-items#uo-name) · [日本語](JA-UO-Topic-items#uo-name) · [한국어](KO-UO-Topic-items#uo-name)
+
+<a name="uo-name-c-signatures"></a>
+### C# signatures
+
+```csharp
+string UO.Name();
+```
+
+Reads the character's name.
+
+<a name="uo-name-parameters"></a>
+### Parameters
+
+There are no parameters.
+
+<a name="uo-name-return-value"></a>
+### Return value
+
+string is a name known to the client. An empty string means an empty/unknown value or no object. This is not serial or a profile path. The game name/title is not translated by language IDE.
+
+<a name="uo-name-behavior"></a>
+### Behavior
+
+- Already received local data is read. The request does not open status and does not force the server to send an update. After death, map transition, or object deletion, the values ​​may change between two calls.
+- These are read functions: assigning the result to a variable saves the snapshot. It does not change the character's characteristics. Names are case insensitive; use exactly the form shown with the required number of arguments.
+
+<a name="uo-name-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-name-1-show-text-after-login---direct-script"></a>
+#### 1. Show text after login - direct script
+
+**Parameters and execution flow:**
+
+- There are no parameters: self is read.
+- The empty string is handled explicitly; this is not the text "0".
+
+```csharp
+var text = UO.Name();
+if (Truth(text != ""))
+{
+    UO.Print(text);
+}
+else
+{
+    UO.Print("Text is unavailable");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-name-2-add-text-to-log-message---script-function"></a>
+#### 2. Add text to log message - script function
+
+**Parameters and execution flow:**
+
+- Your character is read, the value is stored as a line.
+- The + operator joins strings; Convert.ToString is not needed for this result.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.Name();
+    UO.Print("Player имя: " + text);
+    return null;
+}
+```
+
+<a name="uo-name-3-compare-two-snapshots---scenario-class"></a>
+#### 3. Compare two snapshots - scenario class
+
+**Parameters and execution flow:**
+
+- Both calls refer to self; UO.Wait sets the pause 1000 ms.
+- The difference may mean updating data or leaving the world. The example does not change the name or title.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.Name();
+        await Delay(1000);
+        var current = UO.Name();
+        if (Truth(previous != current))
+        {
+            UO.Print("Updated text: " + current);
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-picking"></a>
+## UO.Picking
+
+[Українська](UO-Topic-items#uo-picking) · [Русский](RU-UO-Topic-items#uo-picking) · [English](EN-UO-Topic-items#uo-picking) · [Deutsch](DE-UO-Topic-items#uo-picking) · [Français](FR-UO-Topic-items#uo-picking) · [Italiano](IT-UO-Topic-items#uo-picking) · [Español](ES-UO-Topic-items#uo-picking) · [繁體中文](ZH-TW-UO-Topic-items#uo-picking) · [日本語](JA-UO-Topic-items#uo-picking) · [한국어](KO-UO-Topic-items#uo-picking)
+
+<a name="uo-picking-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.Picking();
+```
+
+Checks whether the client's cursor is occupied by a picked up item.
+
+<a name="uo-picking-parameters"></a>
+### Parameters
+
+There are no parameters.
+
+<a name="uo-picking-return-value"></a>
+### Return value
+
+int 1 - ItemHold.Enabled set; 0 - not installed. This is a client state, not ID or server delivery confirmation. An object picked up by a mouse or other script is taken into account.
+
+The result of the command is a numeric flag: 1 means a fulfilled condition, 0 means an unfulfilled one. After var result = command(...) check if (result != 0) or if (result == 0). Save the result of one call: a repeated call can perform the action again or read the state that has already changed.
+
+<a name="uo-picking-behavior"></a>
+### Behavior
+
+- Reading does not pick up or drop an object.
+- For your own transfer, also check the result of Drag/DragItem; someone else's busy cursor does not mean that the desired item was successfully taken.
+
+<a name="uo-picking-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-picking-1-show-status---direct-script"></a>
+#### 1. Show status - direct script
+
+**Parameters and execution flow:**
+
+- There are no arguments.
+- 1 or 0 is displayed.
+
+```csharp
+UO.Print(Convert.ToString(UO.Picking()));
+```
+
+<a name="uo-picking-2-check-occupied-hands-before-grip---script-function"></a>
+#### 2. Check occupied hands before grip - script function
+
+**Parameters and execution flow:**
+
+- One Drag argument means the entire stack and timeout=0.
+- Picking checks the client's shared cursor. Do not run two independent migrations at the same time.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Picking() == 0))
+    {
+        if (Truth(UO.Drag("loot")))
+        {
+            var dropped = UO.DropItem("backpack", -1, -1, 0);
+        }
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-picking-3-wait-for-free-cursor-with-limit---script-class"></a>
+#### 3. Wait for free cursor with limit - script class
+
+**Parameters and execution flow:**
+
+- The check is repeated up to twenty times with pauses of 50 ms.
+- The command does not release the cursor or cancel someone else's move.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var tries = 0;
+        while (Truth(UO.Picking()) && Truth(tries < 20))
+        {
+            await Delay(50);
+            tries = tries + 1;
+        }
+
+        if (Truth(UO.Picking()))
+        {
+            UO.Print("Cursor is still occupied");
+        }
+
+        return null;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-receiveobjectname"></a>
+## UO.ReceiveObjectName
+
+[Українська](UO-Topic-items#uo-receiveobjectname) · [Русский](RU-UO-Topic-items#uo-receiveobjectname) · [English](EN-UO-Topic-items#uo-receiveobjectname) · [Deutsch](DE-UO-Topic-items#uo-receiveobjectname) · [Français](FR-UO-Topic-items#uo-receiveobjectname) · [Italiano](IT-UO-Topic-items#uo-receiveobjectname) · [Español](ES-UO-Topic-items#uo-receiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items#uo-receiveobjectname) · [日本語](JA-UO-Topic-items#uo-receiveobjectname) · [한국어](KO-UO-Topic-items#uo-receiveobjectname)
+
+<a name="uo-receiveobjectname-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.ReceiveObjectName(object? arg0);
+void UO.ReceiveObjectName(object? arg0, object? arg1);
+```
+
+Requests the name of an object with a single-click request.
+
+<a name="uo-receiveobjectname-parameters"></a>
+### Parameters
+
+- `id` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+- `timeout` — Optional int, milliseconds; default is 0. A negative value does not add anticipation.
+
+<a name="uo-receiveobjectname-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-receiveobjectname-behavior"></a>
+### Behavior
+
+- Bridge.ReceiveObjectName calls Click(id), then waits until max(0,timeout) until GetName(id) is empty; pause no more than 25 ms. An already well-known name ends the wait immediately.
+- Without timeout, only Click is executed. There is no return name: read GetName separately; the end of the wait can mean timeout.
+
+<a name="uo-receiveobjectname-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-receiveobjectname-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Requests the name of an object with a single-click request.
+
+```csharp
+UO.ReceiveObjectName("lasttarget");
+```
+
+<a name="uo-receiveobjectname-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- Bridge.ReceiveObjectName calls Click(id), then waits until max(0,timeout) until GetName(id) is empty; pause no more than 25 ms. An already well-known name ends the wait immediately.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Exists("lasttarget")))
+    {
+        UO.ReceiveObjectName("lasttarget", 1000);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-receiveobjectname-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- Without timeout, only Click is executed. There is no return name: read GetName separately; the end of the wait can mean timeout.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        if (Truth(UO.Exists(id)))
+        {
+            UO.ReceiveObjectName(id, 1000);
+            UO.Print(UO.GetName(id));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ticksuse"></a>
+## UO.TicksUse
+
+[Українська](UO-Topic-items#uo-ticksuse) · [Русский](RU-UO-Topic-items#uo-ticksuse) · [English](EN-UO-Topic-items#uo-ticksuse) · [Deutsch](DE-UO-Topic-items#uo-ticksuse) · [Français](FR-UO-Topic-items#uo-ticksuse) · [Italiano](IT-UO-Topic-items#uo-ticksuse) · [Español](ES-UO-Topic-items#uo-ticksuse) · [繁體中文](ZH-TW-UO-Topic-items#uo-ticksuse) · [日本語](JA-UO-Topic-items#uo-ticksuse) · [한국어](KO-UO-Topic-items#uo-ticksuse)
+
+<a name="uo-ticksuse-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.TicksUse();
+```
+
+Reads the saved mark TicksUse.
+
+<a name="uo-ticksuse-parameters"></a>
+### Parameters
+
+There are no parameters.
+
+<a name="uo-ticksuse-return-value"></a>
+### Return value
+
+int — mark UO.Timer in tenths of a second from the start of runtime. 0 - the mark has not yet been set or the event occurred in the first tenth of a second; it is not milliseconds or calendar time.
+
+<a name="uo-ticksuse-behavior"></a>
+### Behavior
+
+- Returns the field ticksUse. It is updated by UseObject; it is not automatic observation of all manual/server activities. The command itself does not change the mark.
+- UO.Timer() - the mark calculates the age in tenths of a second. Marks are not compared between different runtimes.
+
+<a name="uo-ticksuse-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-ticksuse-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Reads the saved mark TicksUse.
+
+```csharp
+var stamp = UO.TicksUse();
+UO.Print(stamp);
+```
+
+<a name="uo-ticksuse-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- Returns the field ticksUse. It is updated by UseObject; it is not automatic observation of all manual/server activities. The command itself does not change the mark.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var stamp = UO.TicksUse();
+    var ageTenths = UO.Timer() - stamp;
+    UO.Print(ageTenths);
+    return null;
+}
+```
+
+<a name="uo-ticksuse-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- UO.Timer() - the mark calculates the age in tenths of a second. Marks are not compared between different runtimes.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.TicksUse();
+        UO.Wait(250);
+        var after = UO.TicksUse();
+        UO.Print(before = after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-updateobject"></a>
+## UO.UpdateObject
+
+[Українська](UO-Topic-items#uo-updateobject) · [Русский](RU-UO-Topic-items#uo-updateobject) · [English](EN-UO-Topic-items#uo-updateobject) · [Deutsch](DE-UO-Topic-items#uo-updateobject) · [Français](FR-UO-Topic-items#uo-updateobject) · [Italiano](IT-UO-Topic-items#uo-updateobject) · [Español](ES-UO-Topic-items#uo-updateobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-updateobject) · [日本語](JA-UO-Topic-items#uo-updateobject) · [한국어](KO-UO-Topic-items#uo-updateobject)
+
+<a name="uo-updateobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.UpdateObject(object? arg0);
+```
+
+Requests an update to an already loaded object.
+
+<a name="uo-updateobject-parameters"></a>
+### Parameters
+
+- `id` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+- `ObjID` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+- `serialOrName` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+
+<a name="uo-updateobject-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-updateobject-behavior"></a>
+### Behavior
+
+- For Mobile it is called RequestMobileStatus(..., true), for Item - SingleClick. If serial is not present in both local tables, there is no action. This is not downloading an unknown object or confirming an update.
+- Bridge sends the request on the game stream. Server rules apply; There is no built-in waiting for confirmation.
+
+<a name="uo-updateobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-updateobject-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Requests an update to an already loaded object.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.UpdateObject(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-updateobject-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- For Mobile it is called RequestMobileStatus(..., true), for Item - SingleClick. If serial is not present in both local tables, there is no action. This is not downloading an unknown object or confirming an update.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.UpdateObject(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-updateobject-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- Bridge sends the request on the game stream. Server rules apply; There is no built-in waiting for confirmation.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.UpdateObject(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-usefromground"></a>
+## UO.UseFromGround
+
+[Українська](UO-Topic-items#uo-usefromground) · [Русский](RU-UO-Topic-items#uo-usefromground) · [English](EN-UO-Topic-items#uo-usefromground) · [Deutsch](DE-UO-Topic-items#uo-usefromground) · [Français](FR-UO-Topic-items#uo-usefromground) · [Italiano](IT-UO-Topic-items#uo-usefromground) · [Español](ES-UO-Topic-items#uo-usefromground) · [繁體中文](ZH-TW-UO-Topic-items#uo-usefromground) · [日本語](JA-UO-Topic-items#uo-usefromground) · [한국어](KO-UO-Topic-items#uo-usefromground)
+
+<a name="uo-usefromground-c-signatures"></a>
+### C# signatures
+
+```csharp
+int UO.UseFromGround(object? arg0);
+int UO.UseFromGround(object? arg0, object? arg1);
+```
+
+Searches for an object of the given graphic on the ground/in the world and immediately calls its application. Typically used for nearby objects, such as opening a backpack. An important feature of this runtime: the search is based on FindType and can also find mobile with the same body; This is not strictly an item-only selection. For items with an explicit radius and closest selection, use UseType(..., ground, ...).
+
+<a name="uo-usefromground-parameters"></a>
+### Parameters
+
+- `type` — Mandatory graphic. For example, 0x0E75 is a backpack. Number or numeric hex string; negative number/0xFFFF — any graphic. Body values ​​such as 0x0190 (male) and 0x0191 (female) can select mobile; do not substitute them for the type of the item. Two types are not transmitted at the same time by this form.
+- `color` - Optional hue, default - 1 (any). Negative number/0xFFFF - any, 0 - only hue 0. There are no other parameters: container, distance, nearest and maxZ are not added to this command.
+
+<a name="uo-usefromground-return-value"></a>
+### Return value
+
+int - serial of the first object found, passed to UseObject, or 0. This is not the number of objects, not graphic and not true/false. The object may be found, but the server may not allow it to be used. Check id != 0 and the expected game effect separately.
+
+<a name="uo-usefromground-behavior"></a>
+### Behavior
+
+- Uses the current FindDistance and FindVertical, takes into account Ignore. The search container is fixed to ground, nested content is not traversed. Mobiles exclude self; there is no separate restriction on life/visibility/notoriety.
+- Updates FindItem/FindCount/GetFoundItems with all search matches, but only applies the first result. The closest one is not guaranteed; world objects are checked before mobiles.
+- Does not pick up an item in the backpack, does not move the character, does not wait for a server response or the end of the target. If there is no match, prints a message. To search without an action, use [UO.FindType](EN-UO-Topic-search#uo-findtype).
+
+<a name="uo-usefromground-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-usefromground-1-open-a-lying-backpack-of-a-standard-type---direct-script"></a>
+#### 1. Open a lying backpack of a standard type - direct script
+
+**Parameters and execution flow:**
+
+- type only; any hue. The current FindDistance/FindVertical are used. bag - ID of the first result, not necessarily the closest one. The content will only open if the server allows it.
+
+```csharp
+var bag = UO.UseFromGround(0x0E75);
+if (Truth(bag != 0))
+{
+    UO.AddObject("ground_bag", bag);
+}
+else
+{
+    UO.Print("No loaded ground backpack matches the search settings");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-usefromground-2-apply-a-backpack-of-the-desired-color-nearby-at-the-same-height---script-function"></a>
+#### 2. Apply a backpack of the desired color nearby at the same height - script function
+
+**Parameters and execution flow:**
+
+- The search is limited to two cells and the same Z. The color 0x0044 is given as an example: replace it with the hue of your item. Settings are restored even if there is an error.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var oldDistance = UO.FindDistance();
+    var oldZ = UO.FindVertical();
+    try
+    {
+        UO.FindDistance(2);
+        UO.FindVertical(0);
+        var bag = UO.UseFromGround(0x0E75, 0x0044);
+        if (Truth(bag != 0))
+        {
+            UO.AddObject("colored_ground_bag", bag);
+        }
+    }
+    finally
+    {
+        UO.FindDistance(oldDistance);
+        UO.FindVertical(oldZ);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-usefromground-3-full-function-with-explicit-search-radius---script-class"></a>
+#### 3. Full Function with Explicit Search Radius - Script Class
+
+**Parameters and execution flow:**
+
+- radius specifies FindDistance rather than the third argument UseFromGround. 3000 ms — time for viewing the example, not confirmation of opening; window type 3 - container. The results of this search remain in Find*.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var selected = OpenGroundBagWithin(2);
+        if (Truth(selected != 0))
+        {
+            await Delay(3000);
+            UO.CloseClientUIWindow(3, selected);
+        }
+
+        return null;
+    }
+
+    dynamic OpenGroundBagWithin(dynamic radius)
+    {
+        var previous = UO.FindDistance();
+        try
+        {
+            UO.FindDistance(radius);
+            return UO.UseFromGround(0x0E75, -1);
+        }
+        finally
+        {
+            UO.FindDistance(previous);
+        }
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useitemonmobile"></a>
+## UO.UseItemOnMobile
+
+[Українська](UO-Topic-items#uo-useitemonmobile) · [Русский](RU-UO-Topic-items#uo-useitemonmobile) · [English](EN-UO-Topic-items#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items#uo-useitemonmobile) · [Français](FR-UO-Topic-items#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items#uo-useitemonmobile) · [Español](ES-UO-Topic-items#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items#uo-useitemonmobile) · [日本語](JA-UO-Topic-items#uo-useitemonmobile) · [한국어](KO-UO-Topic-items#uo-useitemonmobile)
+
+<a name="uo-useitemonmobile-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.UseItemOnMobile(object? arg0, object? arg1);
+```
+
+Prepares the character's target and uses the item.
+
+<a name="uo-useitemonmobile-parameters"></a>
+### Parameters
+
+- `ItemSerial` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+- `TargetSerial` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+
+<a name="uo-useitemonmobile-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-useitemonmobile-behavior"></a>
+### Behavior
+
+- ExecuteClientApiCompatibility first calls bridge.WaitTargetObject(TargetSerial), then bridge.UseObject(ItemSerial). Arguments are not swapped. These direct bridge calls do not update the TicksTarget/TicksUse runtime.
+- Does not check target/item type and does not wait for cursor. Preparing the target before use prevents a quickly arriving target from being missed, but the server still determines whether the action is valid.
+
+<a name="uo-useitemonmobile-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-useitemonmobile-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Prepares the character's target and uses the item.
+
+```csharp
+UO.UseItemOnMobile("0x40001234", "self");
+```
+
+<a name="uo-useitemonmobile-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- ExecuteClientApiCompatibility first calls bridge.WaitTargetObject(TargetSerial), then bridge.UseObject(ItemSerial). Arguments are not swapped. These direct bridge calls do not update the TicksTarget/TicksUse runtime.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var item = UO.GetSerial("lastobject");
+    var mobile = UO.GetSerial("lasttarget");
+    if (Truth(UO.Exists(item)) && Truth(UO.Exists(mobile)))
+    {
+        UO.UseItemOnMobile(item, mobile);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useitemonmobile-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- Does not check target/item type and does not wait for cursor. Preparing the target before use prevents a quickly arriving target from being missed, but the server still determines whether the action is valid.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.GetSerial("lastobject");
+        if (Truth(UO.Exists(item)))
+        {
+            UO.UseItemOnMobile(item, "self");
+            UO.Print(UO.Waiting());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useobject"></a>
+## UO.UseObject
+
+[Українська](UO-Topic-items#uo-useobject) · [Русский](RU-UO-Topic-items#uo-useobject) · [English](EN-UO-Topic-items#uo-useobject) · [Deutsch](DE-UO-Topic-items#uo-useobject) · [Français](FR-UO-Topic-items#uo-useobject) · [Italiano](IT-UO-Topic-items#uo-useobject) · [Español](ES-UO-Topic-items#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-useobject) · [日本語](JA-UO-Topic-items#uo-useobject) · [한국어](KO-UO-Topic-items#uo-useobject)
+
+<a name="uo-useobject-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.UseObject(object? arg0);
+```
+
+Requests the use of an object by serial. Bridge calls GameActions.DoubleClick; The item is not searched by type.
+
+<a name="uo-useobject-parameters"></a>
+### Parameters
+
+- `id` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+- `ObjID` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+- `serialOrName` — Serial/ID object: int, numeric/hex string or set alias, for example "lasttarget". This is not a graphic/type. Check the loaded object before taking action.
+
+<a name="uo-useobject-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-useobject-behavior"></a>
+### Behavior
+
+- GetObject allows alias; unknown name gives -1. After the call, runtime updates TicksUse with the value of UO.Timer; This is the moment of the request, not the server's confirmation.
+- Bridge sends the request on the game stream. Server rules apply; There is no built-in waiting for confirmation.
+
+<a name="uo-useobject-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-useobject-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Requests the use of an object by serial. Bridge calls GameActions.DoubleClick; The item is not searched by type.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.UseObject(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- GetObject allows alias; unknown name gives -1. After the call, runtime updates TicksUse with the value of UO.Timer; This is the moment of the request, not the server's confirmation.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.UseObject(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useobject-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- Bridge sends the request on the game stream. Server rules apply; There is no built-in waiting for confirmation.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.UseObject(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

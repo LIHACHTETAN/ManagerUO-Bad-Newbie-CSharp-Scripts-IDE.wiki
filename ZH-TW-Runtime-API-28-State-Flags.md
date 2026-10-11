@@ -7,98 +7,98 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](ZH-TW-API-UO-Alive)
+### [UO.Alive](ZH-TW-UO-Topic-character#uo-alive)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](ZH-TW-API-UO-Dead)
+### [UO.Dead](ZH-TW-UO-Topic-character#uo-dead)
 
 [人物](ZH-TW-UO-Topic-character)
 
 若角色死亡則回傳true，否則回傳false。
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](ZH-TW-API-UO-GetAlive)
+### [UO.GetAlive](ZH-TW-UO-Topic-character#uo-getalive)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](ZH-TW-API-UO-GetDead)
+### [UO.GetDead](ZH-TW-UO-Topic-character#uo-getdead)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](ZH-TW-API-UO-GetHidden)
+### [UO.GetHidden](ZH-TW-UO-Topic-character#uo-gethidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](ZH-TW-API-UO-GetPoisoned)
+### [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](ZH-TW-API-UO-Hidden)
+### [UO.Hidden](ZH-TW-UO-Topic-character-Part-2#uo-hidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
 手機被隱藏，使用IsHidden。
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](ZH-TW-API-UO-IsAlive)
+### [UO.IsAlive](ZH-TW-UO-Topic-character-Part-2#uo-isalive)
 
 [人物](ZH-TW-UO-Topic-character)
 
 讀取目前角色/客戶端狀態或執行階段的註冊值。類型在簽名中指定；要編寫，請使用適當的 Set 方法（如果已註冊）。
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](ZH-TW-API-UO-IsDead)
+### [UO.IsDead](ZH-TW-UO-Topic-character-Part-2#uo-isdead)
 
 [人物](ZH-TW-UO-Topic-character)
 
 手機沒電了，否則false。
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](ZH-TW-API-UO-IsHidden)
+### [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uo-ishidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
 行動裝置被隱藏（不可見），否則false。
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](ZH-TW-API-UO-IsPoisoned)
+### [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 
 手機中毒，否則false。
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](ZH-TW-API-UO-Poison)
+### [UO.Poison](ZH-TW-UO-Topic-character-Part-3#uo-poison)
 
 [人物](ZH-TW-UO-Topic-character)
 
 對毒瓶和物品施加技能中毒。
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](ZH-TW-API-UO-Poisoned)
+### [UO.Poisoned](ZH-TW-UO-Topic-character-Part-3#uo-poisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 
 如果自己的角色目前中毒，則回傳 true ，否則回傳 false 。
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](ZH-TW-API-UO-TicksDead)
+### [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead)
 
 [人物](ZH-TW-UO-Topic-character)
 

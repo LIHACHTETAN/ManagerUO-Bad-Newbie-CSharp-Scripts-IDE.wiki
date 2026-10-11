@@ -1,35 +1,35 @@
 [Українська](UO-Topic-sound-visual-environment) · [Русский](RU-UO-Topic-sound-visual-environment) · [English](EN-UO-Topic-sound-visual-environment) · [Deutsch](DE-UO-Topic-sound-visual-environment) · [Français](FR-UO-Topic-sound-visual-environment) · [Italiano](IT-UO-Topic-sound-visual-environment) · [Español](ES-UO-Topic-sound-visual-environment) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment) · [日本語](JA-UO-Topic-sound-visual-environment) · [한국어](KO-UO-Topic-sound-visual-environment)
 
-# Sound та візуальне середовище
+# Звук, освітлення та погода
 
-[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
+[Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
-Звуки, освітлення, сезон та погодні ефекти клієнта.
+Звуки клієнта, відтворення звукових файлів, освітлення, сезон і погодні ефекти.
 
 ## Розділи
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Sound | [UO.Sound](API-UO-Sound) |
-| PlayWav | [UO.PlayWav](API-UO-PlayWav) |
-| Light | [UO.Light](API-UO-Light) |
-| Season | [UO.SetSeason](API-UO-SetSeason) |
-| Weather Filter | [UO.FilterWeather](API-UO-FilterWeather) |
+| Звук | [UO.Sound](UO-Topic-sound-visual-environment#uo-sound) |
+| Відтворення звукового файлу | [UO.PlayWav](UO-Topic-sound-visual-environment#uo-playwav) |
+| Освітлення | [UO.Light](UO-Topic-sound-visual-environment#uo-light) |
+| Сезон | [UO.SetSeason](UO-Topic-sound-visual-environment#uo-setseason) |
+| Фільтр погоди | [UO.FilterWeather](UO-Topic-sound-visual-environment#uo-filterweather) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Навколишнє середовище
 
-[UO.Sound](API-UO-Sound) · [UO.PlayWav](API-UO-PlayWav) · [UO.Alarm](API-UO-Alarm) · [UO.Light](API-UO-Light) · [UO.SetSeason](API-UO-SetSeason) · [UO.FilterWeather](API-UO-FilterWeather) · [UO.TicksAnim](API-UO-TicksAnim)
+[UO.Sound](UO-Topic-sound-visual-environment#uo-sound) · [UO.PlayWav](UO-Topic-sound-visual-environment#uo-playwav) · [UO.Alarm](UO-Topic-sound-visual-environment#uo-alarm) · [UO.Light](UO-Topic-sound-visual-environment#uo-light) · [UO.SetSeason](UO-Topic-sound-visual-environment#uo-setseason) · [UO.FilterWeather](UO-Topic-sound-visual-environment#uo-filterweather) · [UO.TicksAnim](UO-Topic-sound-visual-environment#uo-ticksanim)
 
 ## Приклади на тему
 
-У кожній картці команди є кілька самостійних сценаріїв: прямий код, функції та класи. Нижче наведено окремі короткі сценарії; обмеження та повний розбір перебувають у картках.
+Нижче наведено короткі приклади. У повному описі кожної команди є параметри, результат, обмеження та кілька самостійних скриптів: прямий код, варіант із функцією та варіант із класом.
 
 ### UO.PlayWav
 
-[Параметри, результат та всі сценарії](API-UO-PlayWav)
+[Параметри, результат та всі сценарії](UO-Topic-sound-visual-environment#uo-playwav)
 
 ```csharp
 UO.Print(UO.PlayWav("alert.wav"));
@@ -37,8 +37,729 @@ UO.Print(UO.PlayWav("alert.wav"));
 
 ### UO.Light
 
-[Параметри, результат та всі сценарії](API-UO-Light)
+[Параметри, результат та всі сценарії](UO-Topic-sound-visual-environment#uo-light)
 
 ```csharp
 UO.Light();
+```
+
+## Повний опис команд
+
+---
+
+<a name="uo-alarm"></a>
+## UO.Alarm
+
+[Українська](UO-Topic-sound-visual-environment#uo-alarm) · [Русский](RU-UO-Topic-sound-visual-environment#uo-alarm) · [English](EN-UO-Topic-sound-visual-environment#uo-alarm) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-alarm) · [Français](FR-UO-Topic-sound-visual-environment#uo-alarm) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-alarm) · [Español](ES-UO-Topic-sound-visual-environment#uo-alarm) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-alarm) · [日本語](JA-UO-Topic-sound-visual-environment#uo-alarm) · [한국어](KO-UO-Topic-sound-visual-environment#uo-alarm)
+
+<a name="uo-alarm-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.Alarm();
+```
+
+Друкує слово Alarm у локальний системний журнал ClassicUO. Використовуйте як замітку про умову в скрипті.
+
+<a name="uo-alarm-параметри"></a>
+### Параметри
+
+Параметрів немає.
+
+<a name="uo-alarm-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Виконуйте окремим рядком. Це не bool та не підтвердження, що користувач побачив повідомлення.
+
+<a name="uo-alarm-поведінка"></a>
+### Поведінка
+
+- Зареєстровано лише форму UO.Alarm() без параметрів. Для власного тексту використовуйте UO.Print(text).
+- Команда не відтворює звук, не блимає значком і не активує вікно. Повідомлення залишається локальним: воно не надсилається до ігрового чату.
+
+<a name="uo-alarm-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-alarm-1-поставити-позначку-в-журналі--прямий-скрипт"></a>
+#### 1. Поставити позначку в журналі – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Параметрів немає; у системному журналі з'являється слово Alarm.
+
+```csharp
+UO.Alarm();
+```
+
+<a name="uo-alarm-2-попередити-за-низького-здоровя--функція-сценарію"></a>
+#### 2. Попередити за низького здоров'я — функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Alarm не має параметра тексту. Life повертає число HP; Print додає зрозумілий опис причини.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Life() < 30))
+    {
+        UO.Alarm();
+        UO.Print("Health is below 30");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-alarm-3-відзначити-результат-пошуку---клас-сценарію"></a>
+#### 3. Відзначити результат пошуку - клас сценарію
+
+**Параметри та порядок виконання:**
+
+- 0x0EED - тип золота, - 1 - будь-який колір, backpack - рюкзак. Alarm викликається тільки за знайденому serial; не ставте такий виклик у цикл без затримки.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var item = UO.FindType(0x0EED, -1, "backpack");
+        if (Truth(item != ""))
+        {
+            UO.Alarm();
+            UO.Print("Gold stack found: " + Convert.ToString(item));
+        }
+        else
+        {
+            UO.Print("No gold stack in the loaded backpack");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-filterweather"></a>
+## UO.FilterWeather
+
+[Українська](UO-Topic-sound-visual-environment#uo-filterweather) · [Русский](RU-UO-Topic-sound-visual-environment#uo-filterweather) · [English](EN-UO-Topic-sound-visual-environment#uo-filterweather) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-filterweather) · [Français](FR-UO-Topic-sound-visual-environment#uo-filterweather) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-filterweather) · [Español](ES-UO-Topic-sound-visual-environment#uo-filterweather) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-filterweather) · [日本語](JA-UO-Topic-sound-visual-environment#uo-filterweather) · [한국어](KO-UO-Topic-sound-visual-environment#uo-filterweather)
+
+<a name="uo-filterweather-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.FilterWeather();
+void UO.FilterWeather(object? arg0);
+```
+
+Вмикає або вимикає клієнтський погодний фільтр.
+
+<a name="uo-filterweather-параметри"></a>
+### Параметри
+
+- `enabled` — Необов'язкове значення: без аргументу фільтр вмикається; 0 вимикає, ненульове int включає.
+
+<a name="uo-filterweather-повернене-значення"></a>
+### Повернене значення
+
+void - значення, що повертається немає.
+
+<a name="uo-filterweather-поведінка"></a>
+### Поведінка
+
+- Записує нормалізований прапор у runtime state та передає його менеджеру. Фільтр впливає обробку клієнтом; серверні події та інші налаштування журналу залишаються окремими.
+
+<a name="uo-filterweather-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-filterweather-1-включити-без-аргументу--прямий-скрипт"></a>
+#### 1. Включити без аргументу – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Нульова кількість аргументів означає включення, а чи не читання.
+
+```csharp
+UO.FilterWeather();
+```
+
+<a name="uo-filterweather-2-вимкнути--функція-сценарію"></a>
+#### 2. Вимкнути – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Явний 0 вимикає клієнтський фільтр.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.FilterWeather(0);
+    return null;
+}
+```
+
+<a name="uo-filterweather-3-увімкнути-і-потім-вимкнути-клас-сценарію"></a>
+#### 3. Увімкнути і потім вимкнути клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Фільтр вмикається і явно повертається у вимкнений стан.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.FilterWeather(1);
+        UO.FilterWeather(0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-light"></a>
+## UO.Light
+
+[Українська](UO-Topic-sound-visual-environment#uo-light) · [Русский](RU-UO-Topic-sound-visual-environment#uo-light) · [English](EN-UO-Topic-sound-visual-environment#uo-light) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-light) · [Français](FR-UO-Topic-sound-visual-environment#uo-light) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-light) · [Español](ES-UO-Topic-sound-visual-environment#uo-light) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-light) · [日本語](JA-UO-Topic-sound-visual-environment#uo-light) · [한국어](KO-UO-Topic-sound-visual-environment#uo-light)
+
+<a name="uo-light-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.Light();
+void UO.Light(object? arg0);
+```
+
+Локально задає загальну освітленість клієнта.
+
+<a name="uo-light-параметри"></a>
+### Параметри
+
+- `value` — Необов'язкове ціле: 0..30, обмежується до цього діапазону. Форма без аргументів використовує 0; це запис, не читання.
+
+<a name="uo-light-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
+
+<a name="uo-light-поведінка"></a>
+### Поведінка
+
+- ExecuteLegacyManualAlias передає Arg(0), де відсутній аргумент дорівнює 0. SetLight присвоює Light.Overall та Light.RealOverall обмежене значення byte.
+- Не змінює освітленість в інших гравців і не вимагає її у сервера. Наступний серверний пакет освітлення може змінити значення.
+
+<a name="uo-light-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-light-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Локально задає загальну освітленість клієнта.
+
+```csharp
+UO.Light();
+```
+
+<a name="uo-light-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- ExecuteLegacyManualAlias передає Arg(0), де відсутній аргумент дорівнює 0. SetLight присвоює Light.Overall та Light.RealOverall обмежене значення byte.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Light(15);
+    return null;
+}
+```
+
+<a name="uo-light-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Не змінює освітленість в інших гравців і не вимагає її у сервера. Наступний серверний пакет освітлення може змінити значення.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Light(99);
+        UO.Print("Light clamped to 30");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-playwav"></a>
+## UO.PlayWav
+
+[Українська](UO-Topic-sound-visual-environment#uo-playwav) · [Русский](RU-UO-Topic-sound-visual-environment#uo-playwav) · [English](EN-UO-Topic-sound-visual-environment#uo-playwav) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-playwav) · [Français](FR-UO-Topic-sound-visual-environment#uo-playwav) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-playwav) · [Español](ES-UO-Topic-sound-visual-environment#uo-playwav) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-playwav) · [日本語](JA-UO-Topic-sound-visual-environment#uo-playwav) · [한국어](KO-UO-Topic-sound-visual-environment#uo-playwav)
+
+<a name="uo-playwav-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+int UO.PlayWav(object? arg0);
+```
+
+Відтворює локальний звуковий файл.
+
+<a name="uo-playwav-параметри"></a>
+### Параметри
+
+- `file` - Шлях до аудіофайлу. Абсолютний шлях зберігається, відносний дозволяється від CUOEnviroment. ExecutablePath. Розширення саме не перевіряється: файл читає SoundEffect.FromStream.
+- `FileName` - Шлях до аудіофайлу. Абсолютний шлях зберігається, відносний дозволяється від CUOEnviroment. ExecutablePath. Розширення саме не перевіряється: файл читає SoundEffect.FromStream.
+
+<a name="uo-playwav-повернене-значення"></a>
+### Повернене значення
+
+Числовий прапор int: 1 — sound.Play() прийнятий, 0 — немає файлу, відмова відтворення або спіймана помилка. Це не завершення відтворення.
+
+<a name="uo-playwav-поведінка"></a>
+### Поведінка
+
+- Bridge відкриває файл для читання, декодує SoundEffect.FromStream, зберігає прийняті звуки в обмеженому списку _sounds і видаляє/Dispose старі при досягненні ліміту.
+- У разі неіснуючого файлу/помилки виводиться повідомлення, результат 0. Команда не чекає на закінчення звучання і не передає файл серверу.
+
+<a name="uo-playwav-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-playwav-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Відтворює локальний звуковий файл.
+
+```csharp
+UO.Print(UO.PlayWav("alert.wav"));
+```
+
+<a name="uo-playwav-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Bridge відкриває файл для читання, декодує SoundEffect.FromStream, зберігає прийняті звуки в обмеженому списку _sounds і видаляє/Dispose старі при досягненні ліміту.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.PlayWav("C:\\UO Sounds\\alert.wav"));
+    return null;
+}
+```
+
+<a name="uo-playwav-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- У разі неіснуючого файлу/помилки виводиться повідомлення, результат 0. Команда не чекає на закінчення звучання і не передає файл серверу.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var accepted = UO.PlayWav("alert.wav");
+        if (Truth(accepted == 0))
+        {
+            UO.Print("Audio file could not be played");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setseason"></a>
+## UO.SetSeason
+
+[Українська](UO-Topic-sound-visual-environment#uo-setseason) · [Русский](RU-UO-Topic-sound-visual-environment#uo-setseason) · [English](EN-UO-Topic-sound-visual-environment#uo-setseason) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-setseason) · [Français](FR-UO-Topic-sound-visual-environment#uo-setseason) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-setseason) · [Español](ES-UO-Topic-sound-visual-environment#uo-setseason) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-setseason) · [日本語](JA-UO-Topic-sound-visual-environment#uo-setseason) · [한국어](KO-UO-Topic-sound-visual-environment#uo-setseason)
+
+<a name="uo-setseason-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.SetSeason(object? arg0);
+```
+
+Локально змінює сезон, що відображається.
+
+<a name="uo-setseason-параметри"></a>
+### Параметри
+
+- `season` — int: 0..4; значення нижче 0/вище 4 обмежуються найближчим кордоном. Номер відповідає enum Season клієнта.
+
+<a name="uo-setseason-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
+
+<a name="uo-setseason-поведінка"></a>
+### Поведінка
+
+- Bridge.SetSeason викликає _world.ChangeSeason((Season)clamp(season,0,4), -1). Це відображення світу клієнта, а не запит зміни серверної пори року.
+- Дані сервера можуть пізніше змінити сезон знову. Команда не змінює карту, погоду сервера або календарну дату.
+
+<a name="uo-setseason-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-setseason-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Локально змінює сезон, що відображається.
+
+```csharp
+UO.SetSeason(0);
+```
+
+<a name="uo-setseason-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Bridge.SetSeason викликає _world.ChangeSeason((Season)clamp(season,0,4), -1). Це відображення світу клієнта, а не запит зміни серверної пори року.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.SetSeason(4);
+    return null;
+}
+```
+
+<a name="uo-setseason-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Дані сервера можуть пізніше змінити сезон знову. Команда не змінює карту, погоду сервера або календарну дату.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetSeason(99);
+        UO.Print("Season clamped to 4");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-sound"></a>
+## UO.Sound
+
+[Українська](UO-Topic-sound-visual-environment#uo-sound) · [Русский](RU-UO-Topic-sound-visual-environment#uo-sound) · [English](EN-UO-Topic-sound-visual-environment#uo-sound) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-sound) · [Français](FR-UO-Topic-sound-visual-environment#uo-sound) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-sound) · [Español](ES-UO-Topic-sound-visual-environment#uo-sound) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-sound) · [日本語](JA-UO-Topic-sound-visual-environment#uo-sound) · [한국어](KO-UO-Topic-sound-visual-environment#uo-sound)
+
+<a name="uo-sound-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+void UO.Sound(object? arg0);
+```
+
+Відтворює звук по ID із ресурсів клієнта.
+
+<a name="uo-sound-параметри"></a>
+### Параметри
+
+- `soundId` — int ID звуку ресурсів UO; не шлях до WAV та не duration.
+
+<a name="uo-sound-повернене-значення"></a>
+### Повернене значення
+
+void - значення немає. Викликайте окремим рядком; завершення не підтверджує дію сервера.
+
+<a name="uo-sound-поведінка"></a>
+### Поведінка
+
+- ExecuteLegacyManualAlias викликає bridge.PlaySound, де RequireGameView("PlaySound").Audio.PlaySound(sound) виконується на ігровому потоці.
+- Потрібне відчинене графічне вікно з audio. Помилка відсутності GUI може перервати виклик; результат відтворення ця void-команда не повертає. Для локального файлу використовуйте PlayWav.
+
+<a name="uo-sound-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-sound-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Відтворює звук по ID із ресурсів клієнта.
+
+```csharp
+UO.Sound(0x0040);
+```
+
+<a name="uo-sound-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- ExecuteLegacyManualAlias викликає bridge.PlaySound, де RequireGameView("PlaySound").Audio.PlaySound(sound) виконується на ігровому потоці.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var soundId = 0x0040;
+    UO.Sound(soundId);
+    return null;
+}
+```
+
+<a name="uo-sound-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Потрібне відчинене графічне вікно з audio. Помилка відсутності GUI може перервати виклик; результат відтворення ця Unit-команда не повертає. Для локального файлу використовуйте PlayWav.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Sound(0x0040);
+        UO.Wait(250);
+        UO.Print("Sound request made");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-ticksanim"></a>
+## UO.TicksAnim
+
+[Українська](UO-Topic-sound-visual-environment#uo-ticksanim) · [Русский](RU-UO-Topic-sound-visual-environment#uo-ticksanim) · [English](EN-UO-Topic-sound-visual-environment#uo-ticksanim) · [Deutsch](DE-UO-Topic-sound-visual-environment#uo-ticksanim) · [Français](FR-UO-Topic-sound-visual-environment#uo-ticksanim) · [Italiano](IT-UO-Topic-sound-visual-environment#uo-ticksanim) · [Español](ES-UO-Topic-sound-visual-environment#uo-ticksanim) · [繁體中文](ZH-TW-UO-Topic-sound-visual-environment#uo-ticksanim) · [日本語](JA-UO-Topic-sound-visual-environment#uo-ticksanim) · [한국어](KO-UO-Topic-sound-visual-environment#uo-ticksanim)
+
+<a name="uo-ticksanim-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+int UO.TicksAnim();
+```
+
+Читає збережену позначку TicksAnim.
+
+<a name="uo-ticksanim-параметри"></a>
+### Параметри
+
+Параметрів немає.
+
+<a name="uo-ticksanim-повернене-значення"></a>
+### Повернене значення
+
+int - позначка UO.Timer в десятих частках секунди від старту runtime. 0 - позначка ще не встановлена ​​або подія була в першу десяту секунди; це не мілісекунди та не календарний час.
+
+<a name="uo-ticksanim-поведінка"></a>
+### Поведінка
+
+- Повертає поле ticksAnim. Його оновлює Morph або ненульовий результат Move; це не автоматичне відстеження всіх ручних/серверних дій. Сама команда позначку не змінює.
+- UO.Timer() - позначка обчислює вік десятих секунди. Між різними runtime позначки не порівнюються.
+
+<a name="uo-ticksanim-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-ticksanim-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Читає збережену позначку TicksAnim.
+
+```csharp
+var stamp = UO.TicksAnim();
+UO.Print(stamp);
+```
+
+<a name="uo-ticksanim-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Повертає поле ticksAnim. Його оновлює Morph або ненульовий результат Move; це не автоматичне відстеження всіх ручних/серверних дій. Сама команда позначку не змінює.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var stamp = UO.TicksAnim();
+    var ageTenths = UO.Timer() - stamp;
+    UO.Print(ageTenths);
+    return null;
+}
+```
+
+<a name="uo-ticksanim-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- UO.Timer() - позначка обчислює вік десятих секунди. Між різними runtime позначки не порівнюються.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.TicksAnim();
+        UO.Wait(250);
+        var after = UO.TicksAnim();
+        UO.Print(before = after);
+        return null;
+    }
+}
 ```

@@ -7,14 +7,14 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](ES-API-UO-GetNotoriety)
+### [UO.GetNotoriety](ES-UO-Topic-mobiles#uo-getnotoriety)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Devuelve el valor del notario móvil con ObjID (ver.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](ES-API-UO-Notoriety)
+### [UO.Notoriety](ES-UO-Topic-mobiles#uo-notoriety)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 

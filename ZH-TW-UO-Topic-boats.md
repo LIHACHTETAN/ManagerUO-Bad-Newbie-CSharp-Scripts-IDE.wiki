@@ -10,15 +10,15 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| MoveBoat | [UO.MoveBoat](ZH-TW-API-UO-MoveBoat) |
-| StopBoat | [UO.StopBoat](ZH-TW-API-UO-StopBoat) |
+| MoveBoat | [UO.MoveBoat](ZH-TW-UO-Topic-boats#uo-moveboat) |
+| StopBoat | [UO.StopBoat](ZH-TW-UO-Topic-boats#uo-stopboat) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 船舶管制
 
-[UO.MoveBoat](ZH-TW-API-UO-MoveBoat) · [UO.StopBoat](ZH-TW-API-UO-StopBoat)
+[UO.MoveBoat](ZH-TW-UO-Topic-boats#uo-moveboat) · [UO.StopBoat](ZH-TW-UO-Topic-boats#uo-stopboat)
 
 ## 關於該主題的範例
 
@@ -26,7 +26,7 @@
 
 ### UO.MoveBoat
 
-[參數、結果及所有場景](ZH-TW-API-UO-MoveBoat)
+[參數、結果及所有場景](ZH-TW-UO-Topic-boats#uo-moveboat)
 
 ```csharp
 UO.MoveBoat(0, 1);
@@ -34,8 +34,215 @@ UO.MoveBoat(0, 1);
 
 ### UO.StopBoat
 
-[參數、結果及所有場景](ZH-TW-API-UO-StopBoat)
+[參數、結果及所有場景](ZH-TW-UO-Topic-boats#uo-stopboat)
 
 ```csharp
 UO.StopBoat();
+```
+
+## 完整指令說明
+
+---
+
+<a name="uo-moveboat"></a>
+## UO.MoveBoat
+
+[Українська](UO-Topic-boats#uo-moveboat) · [Русский](RU-UO-Topic-boats#uo-moveboat) · [English](EN-UO-Topic-boats#uo-moveboat) · [Deutsch](DE-UO-Topic-boats#uo-moveboat) · [Français](FR-UO-Topic-boats#uo-moveboat) · [Italiano](IT-UO-Topic-boats#uo-moveboat) · [Español](ES-UO-Topic-boats#uo-moveboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-moveboat) · [日本語](JA-UO-Topic-boats#uo-moveboat) · [한국어](KO-UO-Topic-boats#uo-moveboat)
+
+<a name="uo-moveboat-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.MoveBoat(object? arg0, object? arg1);
+```
+
+詢問船的方向和速度。
+
+<a name="uo-moveboat-參數"></a>
+### 參數
+
+- `Direction` —int，初級 3 位元設定方向 0..7: N,NE,E,SE,S,SW,W,NW.
+- `Speed` - int，僅限於0..255並減少為byte； 0——停止請求。協定代碼，而不是單元/秒的速度。
+
+<a name="uo-moveboat-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-moveboat-行為"></a>
+### 行為
+
+- 橋接。 MoveBoat呼叫BoatMovingManager。 MoveRequest((Direction)(方向&7),钳位(速度,0,255))。目前的船隻和控制權由客戶端/伺服器決定。
+- 不透過探路者移動角色，不等待步驟，也不回到船座標。伺服器可能會拒絕該請求。
+
+<a name="uo-moveboat-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-moveboat-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 詢問船的方向和速度。
+
+```csharp
+UO.MoveBoat(0, 1);
+```
+
+<a name="uo-moveboat-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- 橋接。 MoveBoat呼叫BoatMovingManager。 MoveRequest((Direction)(方向&7),钳位(速度,0,255))。目前的船隻和控制權由客戶端/伺服器決定。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.MoveBoat(2, 1);
+    UO.Wait(500);
+    UO.StopBoat();
+    return null;
+}
+```
+
+<a name="uo-moveboat-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 不透過探路者移動角色，不等待步驟，也不回到船座標。伺服器可能會拒絕該請求。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.MoveBoat(0, 0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-stopboat"></a>
+## UO.StopBoat
+
+[Українська](UO-Topic-boats#uo-stopboat) · [Русский](RU-UO-Topic-boats#uo-stopboat) · [English](EN-UO-Topic-boats#uo-stopboat) · [Deutsch](DE-UO-Topic-boats#uo-stopboat) · [Français](FR-UO-Topic-boats#uo-stopboat) · [Italiano](IT-UO-Topic-boats#uo-stopboat) · [Español](ES-UO-Topic-boats#uo-stopboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-stopboat) · [日本語](JA-UO-Topic-boats#uo-stopboat) · [한국어](KO-UO-Topic-boats#uo-stopboat)
+
+<a name="uo-stopboat-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.StopBoat();
+```
+
+要求船停止行駛。
+
+<a name="uo-stopboat-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-stopboat-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-stopboat-行為"></a>
+### 行為
+
+- StopBoat 使用 Player.Direction（或沒有玩家的北向）呼叫 BoatMovingManager.MoveRequest，速度=0。該請求不會返回船隻的伺服器位置。
+- 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
+
+<a name="uo-stopboat-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-stopboat-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 要求船停止行駛。
+
+```csharp
+UO.StopBoat();
+```
+
+<a name="uo-stopboat-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- StopBoat 使用 Player.Direction（或沒有玩家的北向）呼叫 BoatMovingManager.MoveRequest，速度=0。該請求不會返回船隻的伺服器位置。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsOnline()))
+    {
+        UO.StopBoat();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-stopboat-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.StopBoat();
+        UO.Wait(250);
+        UO.Print(UO.GetX());
+        return null;
+    }
+}
 ```

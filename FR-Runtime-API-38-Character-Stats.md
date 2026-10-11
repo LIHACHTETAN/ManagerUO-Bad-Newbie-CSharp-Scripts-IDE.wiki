@@ -7,322 +7,322 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-armor"></a>
-### [UO.Armor](FR-API-UO-Armor)
+### [UO.Armor](FR-UO-Topic-character#uo-armor)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-charprint"></a>
-### [UO.CharPrint](FR-API-UO-CharPrint)
+### [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint)
 
 [Client UI](FR-UO-Topic-client-ui)
 
 Reads or updates the current client UI/Gump state through the registered C#/ClassicUO UI route.
 
 <a id="api-uo-clientmarkchar"></a>
-### [UO.ClientMarkChar](FR-API-UO-ClientMarkChar)
+### [UO.ClientMarkChar](FR-UO-Topic-client-ui#uo-clientmarkchar)
 
 [Client UI](FR-UO-Topic-client-ui)
 
 Cible enregistrée par le client des mises à jour : actionIndex=1 - LastTarget, 2 - LastAttack, 3 - les deux. D'autres valeurs signalent une erreur. La mise à jour de l'étiquette elle-même n'attaque ni ne répond à la cible du serveur.
 
 <a id="api-uo-dex"></a>
-### [UO.Dex](FR-API-UO-Dex)
+### [UO.Dex](FR-UO-Topic-character#uo-dex)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-dexterity"></a>
-### [UO.Dexterity](FR-API-UO-Dexterity)
+### [UO.Dexterity](FR-UO-Topic-character#uo-dexterity)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getarmor"></a>
-### [UO.GetArmor](FR-API-UO-GetArmor)
+### [UO.GetArmor](FR-UO-Topic-character#uo-getarmor)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getarstatus"></a>
-### [UO.GetARStatus](FR-API-UO-GetARStatus)
+### [UO.GetARStatus](FR-UO-Topic-character#uo-getarstatus)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie l'état de reconnexion automatique pour le caractère actuel : true - activé, false - désactivé.
 
 <a id="api-uo-getcharslistforshard"></a>
-### [UO.GetCharsListForShard](FR-API-UO-GetCharsListForShard)
+### [UO.GetCharsListForShard](FR-UO-Topic-client-connection#uo-getcharslistforshard)
 
 [Client et connexion](FR-UO-Topic-client-connection)
 
 Returns the **actual character names received from the server's character-selection packet** for the current account/shard. ClassicUO caches that list in memory so the API can still return it after entering the world. If no cached list exists, the active `LoginScene.Characters` list is used; while already in game, the current player's name is the final fallback.
 
 <a id="api-uo-getdexterity"></a>
-### [UO.GetDexterity](FR-API-UO-GetDexterity)
+### [UO.GetDexterity](FR-UO-Topic-character#uo-getdexterity)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](FR-API-UO-GetHP)
+### [UO.GetHP](FR-UO-Topic-character#uo-gethp)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getintelligence"></a>
-### [UO.GetIntelligence](FR-API-UO-GetIntelligence)
+### [UO.GetIntelligence](FR-UO-Topic-character-Part-2#uo-getintelligence)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getlife"></a>
-### [UO.GetLife](FR-API-UO-GetLife)
+### [UO.GetLife](FR-UO-Topic-character-Part-2#uo-getlife)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getluck"></a>
-### [UO.GetLuck](FR-API-UO-GetLuck)
+### [UO.GetLuck](FR-UO-Topic-character-Part-2#uo-getluck)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getmana"></a>
-### [UO.GetMana](FR-API-UO-GetMana)
+### [UO.GetMana](FR-UO-Topic-character-Part-2#uo-getmana)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getmaxhp"></a>
-### [UO.GetMaxHP](FR-API-UO-GetMaxHP)
+### [UO.GetMaxHP](FR-UO-Topic-character-Part-2#uo-getmaxhp)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getmaxlife"></a>
-### [UO.GetMaxLife](FR-API-UO-GetMaxLife)
+### [UO.GetMaxLife](FR-UO-Topic-character-Part-2#uo-getmaxlife)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getmaxmana"></a>
-### [UO.GetMaxMana](FR-API-UO-GetMaxMana)
+### [UO.GetMaxMana](FR-UO-Topic-character-Part-2#uo-getmaxmana)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getmaxstam"></a>
-### [UO.GetMaxStam](FR-API-UO-GetMaxStam)
+### [UO.GetMaxStam](FR-UO-Topic-character-Part-2#uo-getmaxstam)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getmaxstamina"></a>
-### [UO.GetMaxStamina](FR-API-UO-GetMaxStamina)
+### [UO.GetMaxStamina](FR-UO-Topic-character-Part-2#uo-getmaxstamina)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getmaxweight"></a>
-### [UO.GetMaxWeight](FR-API-UO-GetMaxWeight)
+### [UO.GetMaxWeight](FR-UO-Topic-character-Part-2#uo-getmaxweight)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
-### [UO.GetPauseScriptOnDisconnectStatus](FR-API-UO-GetPauseScriptOnDisconnectStatus)
+### [UO.GetPauseScriptOnDisconnectStatus](FR-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](FR-API-UO-GetStam)
+### [UO.GetStam](FR-UO-Topic-character-Part-2#uo-getstam)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](FR-API-UO-GetStamina)
+### [UO.GetStamina](FR-UO-Topic-character-Part-2#uo-getstamina)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](FR-API-UO-GetStatus)
+### [UO.GetStatus](FR-UO-Topic-character-Part-2#uo-getstatus)
 
 [Personnage](FR-UO-Topic-character)
 
 p>Envoie une requête sur l'état de la créature.
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](FR-API-UO-GetStrength)
+### [UO.GetStrength](FR-UO-Topic-character-Part-2#uo-getstrength)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](FR-API-UO-GetWeight)
+### [UO.GetWeight](FR-UO-Topic-character-Part-2#uo-getweight)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-hp"></a>
-### [UO.HP](FR-API-UO-HP)
+### [UO.HP](FR-UO-Topic-character-Part-2#uo-hp)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](FR-API-UO-Intelligence)
+### [UO.Intelligence](FR-UO-Topic-character-Part-2#uo-intelligence)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-isnpc"></a>
-### [UO.IsNpc](FR-API-UO-IsNpc)
+### [UO.IsNpc](FR-UO-Topic-mobiles#uo-isnpc)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 
 Renvoie true si l'objet spécifié est un mobile (NPC ou un personnage joueur), false sinon.
 
 <a id="api-uo-laststatusx"></a>
-### [UO.LastStatusX](FR-API-UO-LastStatusX)
+### [UO.LastStatusX](FR-UO-Topic-character-Part-3#uo-laststatusx)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie la coordonnée X du jeu de l'objet stocké sous LastStatus. Ce n'est pas la coordonnée de la fenêtre d'état sur l'écran.
 
 <a id="api-uo-laststatusy"></a>
-### [UO.LastStatusY](FR-API-UO-LastStatusY)
+### [UO.LastStatusY](FR-UO-Topic-character-Part-3#uo-laststatusy)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie la coordonnée Y du jeu de l'objet LastStatus ; pas la position de la fenêtre d'état.
 
 <a id="api-uo-life"></a>
-### [UO.Life](FR-API-UO-Life)
+### [UO.Life](FR-UO-Topic-character-Part-3#uo-life)
 
 [Personnage](FR-UO-Topic-character)
 
 Il s'agit en fait d'un appel à GetHP avec le paramètre Self.
 
 <a id="api-uo-luck"></a>
-### [UO.Luck](FR-API-UO-Luck)
+### [UO.Luck](FR-UO-Topic-character-Part-3#uo-luck)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie la valeur de chance actuelle du personnage (Luck) (à partir des informations d'état étendues).
 
 <a id="api-uo-mana"></a>
-### [UO.Mana](FR-API-UO-Mana)
+### [UO.Mana](FR-UO-Topic-character-Part-3#uo-mana)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxhp"></a>
-### [UO.MaxHP](FR-API-UO-MaxHP)
+### [UO.MaxHP](FR-UO-Topic-character-Part-3#uo-maxhp)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxlife"></a>
-### [UO.MaxLife](FR-API-UO-MaxLife)
+### [UO.MaxLife](FR-UO-Topic-character-Part-3#uo-maxlife)
 
 [Personnage](FR-UO-Topic-character)
 
 mobiles, utilisez GetMaxHP .
 
 <a id="api-uo-maxmana"></a>
-### [UO.MaxMana](FR-API-UO-MaxMana)
+### [UO.MaxMana](FR-UO-Topic-character-Part-3#uo-maxmana)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxstam"></a>
-### [UO.MaxStam](FR-API-UO-MaxStam)
+### [UO.MaxStam](FR-UO-Topic-character-Part-3#uo-maxstam)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](FR-API-UO-MaxStamina)
+### [UO.MaxStamina](FR-UO-Topic-character-Part-3#uo-maxstamina)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](FR-API-UO-MaxWeight)
+### [UO.MaxWeight](FR-UO-Topic-character-Part-3#uo-maxweight)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](FR-API-UO-SetARStatus)
+### [UO.SetARStatus](FR-UO-Topic-character-Part-3#uo-setarstatus)
 
 [Personnage](FR-UO-Topic-character)
 
 Active ou désactive la reconnexion automatique pour le personnage actuel.
 
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
-### [UO.SetPauseScriptOnDisconnectStatus](FR-API-UO-SetPauseScriptOnDisconnectStatus)
+### [UO.SetPauseScriptOnDisconnectStatus](FR-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-stam"></a>
-### [UO.Stam](FR-API-UO-Stam)
+### [UO.Stam](FR-UO-Topic-character-Part-4#uo-stam)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-stamina"></a>
-### [UO.Stamina](FR-API-UO-Stamina)
+### [UO.Stamina](FR-UO-Topic-character-Part-4#uo-stamina)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-strength"></a>
-### [UO.Strength](FR-API-UO-Strength)
+### [UO.Strength](FR-UO-Topic-character-Part-4#uo-strength)
 
 [Personnage](FR-UO-Topic-character)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](FR-API-UO-Weight)
+### [UO.Weight](FR-UO-Topic-character-Part-4#uo-weight)
 
 [Personnage](FR-UO-Topic-character)
 

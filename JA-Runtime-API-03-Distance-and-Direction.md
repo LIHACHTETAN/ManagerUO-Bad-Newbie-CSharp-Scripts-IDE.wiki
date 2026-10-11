@@ -7,21 +7,21 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](JA-API-UO-CalcDir)
+### [UO.CalcDir](JA-UO-Topic-movement#uo-calcdir)
 
 [移動](JA-UO-Topic-movement)
 
 点 (Xfrom, Yfrom) から点 (Xto, Yto) までのステップの方向を計算します。
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](JA-API-UO-FindDistance)
+### [UO.FindDistance](JA-UO-Topic-search#uo-finddistance)
 
 [検索](JA-UO-Topic-search)
 
 FindType 、 FindTypeEx 、 FindTypesArrayEx および関連メソッドを使用して地上で検索するための水平検索半径 (タイル単位) を設定します。
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](JA-API-UO-GetDistance)
+### [UO.GetDistance](JA-UO-Topic-world-geometry#uo-getdistance)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

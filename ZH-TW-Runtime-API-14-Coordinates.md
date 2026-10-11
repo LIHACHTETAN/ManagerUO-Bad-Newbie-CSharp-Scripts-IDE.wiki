@@ -7,49 +7,49 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](ZH-TW-API-UO-GetX)
+### [UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 傳回具有指定 ObjID 的物件或行動裝置的 X 座標。
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](ZH-TW-API-UO-GetY)
+### [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 傳回具有指定 ObjID 的物件或行動裝置的 Y 座標。
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](ZH-TW-API-UO-GetYellowBar)
+### [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-2#uo-getyellowbar)
 
 [人物](ZH-TW-UO-Topic-character)
 
 如果載入的角色設定了黃色生命條標誌（IsYellowHits），則回傳1，否則回傳0。這是一個客戶端標誌，而不是伺服器無懈可擊的獨立證明。
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](ZH-TW-API-UO-GetZ)
+### [UO.GetZ](ZH-TW-UO-Topic-world-geometry#uo-getz)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
 傳回具有指定 ObjID 的物件或行動裝置的 Z 座標（高度）。
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](ZH-TW-API-UO-LastTargetX)
+### [UO.LastTargetX](ZH-TW-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
 傳回載入物件LastTarget的遊戲座標X。
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](ZH-TW-API-UO-LastTargetY)
+### [UO.LastTargetY](ZH-TW-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
 傳回載入物件LastTarget的遊戲座標Y。
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](ZH-TW-API-UO-WaitTargetXYZ)
+### [UO.WaitTargetXYZ](ZH-TW-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 

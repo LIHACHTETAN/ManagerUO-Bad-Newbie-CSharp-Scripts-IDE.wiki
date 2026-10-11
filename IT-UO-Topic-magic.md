@@ -14,22 +14,22 @@ Incantesimi, abilità e movimento con la magia. Per un'azione mirata, fissare in
 
 | Argomento | Comandi e spiegazioni |
 | --- | --- |
-| Cast | [UO.Cast](IT-API-UO-Cast) |
-| CastToObject | [UO.CastToObject](IT-API-UO-CastToObject) |
-| CastAbility | [UO.CastAbility](IT-API-UO-CastAbility) |
-| Active Spell Ability | [UO.IsActiveSpellAbility](IT-API-UO-IsActiveSpellAbility) |
-| Spell Timers | [UO.TicksSpell](IT-API-UO-TicksSpell) |
+| Cast | [UO.Cast](IT-UO-Topic-magic#uo-cast) |
+| CastToObject | [UO.CastToObject](IT-UO-Topic-magic#uo-casttoobject) |
+| CastAbility | [UO.CastAbility](IT-UO-Topic-magic#uo-castability) |
+| Active Spell Ability | [UO.IsActiveSpellAbility](IT-UO-Topic-magic#uo-isactivespellability) |
+| Spell Timers | [UO.TicksSpell](IT-UO-Topic-magic#uo-ticksspell) |
 
 <a id="все-команды-темы"></a>
 ## Tutti i comandi del tema
 
 ### Colata
 
-[UO.Cast](IT-API-UO-Cast) · [UO.CastToObject](IT-API-UO-CastToObject) · [UO.CastAbility](IT-API-UO-CastAbility) · [UO.IsActiveSpellAbility](IT-API-UO-IsActiveSpellAbility) · [UO.TicksSpell](IT-API-UO-TicksSpell)
+[UO.Cast](IT-UO-Topic-magic#uo-cast) · [UO.CastToObject](IT-UO-Topic-magic#uo-casttoobject) · [UO.CastAbility](IT-UO-Topic-magic#uo-castability) · [UO.IsActiveSpellAbility](IT-UO-Topic-magic#uo-isactivespellability) · [UO.TicksSpell](IT-UO-Topic-magic#uo-ticksspell)
 
 ### Viaggio
 
-[UO.AddRecall](IT-API-UO-AddRecall) · [UO.AddGate](IT-API-UO-AddGate)
+[UO.AddRecall](IT-UO-Topic-magic#uo-addrecall) · [UO.AddGate](IT-UO-Topic-magic#uo-addgate)
 
 ## Esempi sull'argomento
 
@@ -37,7 +37,7 @@ Ogni carta comando ha diversi scenari indipendenti: codice diretto, funzioni e c
 
 ### UO.Cast
 
-[Parametri, risultato e tutti gli scenari](IT-API-UO-Cast)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-magic#uo-cast)
 
 ```csharp
 UO.CancelWaitTarget();
@@ -55,9 +55,859 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.CastToObject
 
-[Parametri, risultato e tutti gli scenari](IT-API-UO-CastToObject)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-magic#uo-casttoobject)
 
 ```csharp
 var accepted = UO.CastToObject("Heal", "self");
 UO.Print(Convert.ToString(accepted));
+```
+
+## Riferimento completo dei comandi
+
+---
+
+<a name="uo-addgate"></a>
+## UO.AddGate
+
+[Українська](UO-Topic-magic#uo-addgate) · [Русский](RU-UO-Topic-magic#uo-addgate) · [English](EN-UO-Topic-magic#uo-addgate) · [Deutsch](DE-UO-Topic-magic#uo-addgate) · [Français](FR-UO-Topic-magic#uo-addgate) · [Italiano](IT-UO-Topic-magic#uo-addgate) · [Español](ES-UO-Topic-magic#uo-addgate) · [繁體中文](ZH-TW-UO-Topic-magic#uo-addgate) · [日本語](JA-UO-Topic-magic#uo-addgate) · [한국어](KO-UO-Topic-magic#uo-addgate)
+
+<a name="uo-addgate-firme-c"></a>
+### Firme C#
+
+```csharp
+void UO.AddGate(object? arg0);
+```
+
+<a name="uo-addgate-parametri"></a>
+### Parametri
+
+- `bookSerial` è un valore identificativo che lo script compatibile salva come voce dell'elenco legacy. Al momento dell'esecuzione corrente, il valore viene serializzato in una stringa; Il comando non verifica l'esistenza di un oggetto nel mondo.
+
+<a name="uo-addgate-valore-restituito"></a>
+### Valore restituito
+
+`void`. Il team non conferma la disponibilità del libro o la creazione del portale di gioco.
+
+<a name="uo-addgate-comportamento"></a>
+### Comportamento
+
+- Il valore viene aggiunto all'elenco `AddGate` dello stato di runtime corrente. In ClassicUO, questo elenco di compatibilità non attiva un'azione di gioco e non dispone di un getter pubblico documentato da leggere.
+
+<a name="uo-addgate-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-addgate-1-salva-lid-come-dati-legacy-senza-aprire-il-cancello---sceneggiatura-diretta"></a>
+#### 1. Salva l'ID come dati legacy senza aprire il cancello. - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Salva l'ID come dati legacy senza aprire il cancello.
+
+```csharp
+UO.AddGate("0x40012345");
+```
+
+<a name="uo-addgate-2-utilizza-il-valore-della-stringa-passata-a-uno-script-compatibile---funzione-di-script"></a>
+#### 2. Utilizza il valore della stringa passata a uno script compatibile. - funzione di script
+
+**Parametri e flusso di esecuzione:**
+
+- Utilizza il valore della stringa passata a uno script compatibile.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var bookSerial = "0x40012345";
+    UO.AddGate(bookSerial);
+    return null;
+}
+```
+
+<a name="uo-addgate-3-scrivere-il-valore-nellelenco-di-runtime-addgate---lezione-di-sceneggiatura"></a>
+#### 3. Scrivere il valore nell'elenco di runtime AddGate. - lezione di sceneggiatura
+
+**Parametri e flusso di esecuzione:**
+
+- Scrivere il valore nell'elenco di runtime AddGate.
+- La chiamata memorizza i dati di compatibilità; non usa il libro al mondo.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        RememberGateBook("0x40012345");
+        return null;
+    }
+
+    void RememberGateBook(dynamic bookSerial)
+    {
+        UO.AddGate(bookSerial);
+    }
+}
+```
+
+---
+
+<a name="uo-addrecall"></a>
+## UO.AddRecall
+
+[Українська](UO-Topic-magic#uo-addrecall) · [Русский](RU-UO-Topic-magic#uo-addrecall) · [English](EN-UO-Topic-magic#uo-addrecall) · [Deutsch](DE-UO-Topic-magic#uo-addrecall) · [Français](FR-UO-Topic-magic#uo-addrecall) · [Italiano](IT-UO-Topic-magic#uo-addrecall) · [Español](ES-UO-Topic-magic#uo-addrecall) · [繁體中文](ZH-TW-UO-Topic-magic#uo-addrecall) · [日本語](JA-UO-Topic-magic#uo-addrecall) · [한국어](KO-UO-Topic-magic#uo-addrecall)
+
+<a name="uo-addrecall-firme-c"></a>
+### Firme C#
+
+```csharp
+void UO.AddRecall(object? arg0);
+```
+
+<a name="uo-addrecall-parametri"></a>
+### Parametri
+
+- `bookSerial` è un valore identificativo che lo script compatibile salva come voce dell'elenco legacy. Il runtime serializza il valore passato in una stringa.
+
+<a name="uo-addrecall-valore-restituito"></a>
+### Valore restituito
+
+`void`. La chiamata non restituisce esito e non conferma la presenza del libro.
+
+<a name="uo-addrecall-comportamento"></a>
+### Comportamento
+
+- Il valore viene aggiunto all'elenco `AddRecall` dello stato di runtime corrente. In ClassicUO, questo stesso elenco di compatibilità non invia comandi di gioco e non dispone di un getter pubblico documentato da leggere.
+
+<a name="uo-addrecall-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-addrecall-1-salvare-il-valore-come-dati-di-compatibilità-non-eseguire-recall---sceneggiatura-diretta"></a>
+#### 1. Salvare il valore come dati di compatibilità, non eseguire Recall. - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Salvare il valore come dati di compatibilità, non eseguire Recall.
+
+```csharp
+UO.AddRecall("0x40012345");
+```
+
+<a name="uo-addrecall-2-passa-lidentificatore-tramite-una-variabile-stringa---funzione-di-script"></a>
+#### 2. Passa l'identificatore tramite una variabile stringa. - funzione di script
+
+**Parametri e flusso di esecuzione:**
+
+- Passa l'identificatore tramite una variabile stringa.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var bookSerial = "0x40012345";
+    UO.AddRecall(bookSerial);
+    return null;
+}
+```
+
+<a name="uo-addrecall-3-ogni-chiamata-aggiunge-una-voce-separata-a-addrecall-del-runtime-corrente---lezione-di-sceneggiatura"></a>
+#### 3. Ogni chiamata aggiunge una voce separata a AddRecall del runtime corrente. - lezione di sceneggiatura
+
+**Parametri e flusso di esecuzione:**
+
+- Ogni chiamata aggiunge una voce separata a AddRecall del runtime corrente.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AddRecall("0x40012345");
+        UO.AddRecall("0x40012346");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-cast"></a>
+## UO.Cast
+
+[Українська](UO-Topic-magic#uo-cast) · [Русский](RU-UO-Topic-magic#uo-cast) · [English](EN-UO-Topic-magic#uo-cast) · [Deutsch](DE-UO-Topic-magic#uo-cast) · [Français](FR-UO-Topic-magic#uo-cast) · [Italiano](IT-UO-Topic-magic#uo-cast) · [Español](ES-UO-Topic-magic#uo-cast) · [繁體中文](ZH-TW-UO-Topic-magic#uo-cast) · [日本語](JA-UO-Topic-magic#uo-cast) · [한국어](KO-UO-Topic-magic#uo-cast)
+
+<a name="uo-cast-firme-c"></a>
+### Firme C#
+
+```csharp
+int UO.Cast(object? arg0);
+```
+
+Richiede l'uso di un incantesimo per nome. Esattamente un parametro: spellName, ad esempio UO.Cast("Heal"). Il bersaglio viene selezionato separatamente: con il mouse utilizzando il mirino visualizzato o tramite WaitTargetObject prima di Cast. Accettare una richiesta non conferma un effetto positivo.
+
+<a name="uo-cast-parametri"></a>
+### Parametri
+
+- `spellName` - Riga richiesta - il nome inglese dell'incantesimo tra virgolette: "Heal", "Cure", "Greater Heal". I nomi non vengono tradotti insieme all'interfaccia. Il dizionario riconosce anche gli alias incorporati e le parole ortografiche. Il numero ID, inclusa la stringa "29", target, distanza, notorietà, maxZ e attesa non sono parametri di Cast. [Tutti i nomi e le scuole](IT-Spell-Catalog).
+
+<a name="uo-cast-valore-restituito"></a>
+### Valore restituito
+
+int: 1/true—il cliente ha accettato la richiesta; 0/false - il nome non viene riconosciuto oppure la richiesta viene rifiutata localmente. Puoi scrivere se UO.Cast("Heal") { ... } o confrontare con 1/true. Questi non sono incantesimi ID o prove di guarigione/danno. Un argomento mancante o aggiuntivo causa un errore. Il comando non prevede la mira e il completamento dell'incantesimo.
+
+<a name="uo-cast-comportamento"></a>
+### Comportamento
+
+- Forma unica: UO.Cast(spellName). Non ci sono argomenti secondi o successivi. La ricerca di un bersaglio, la preparazione di una risposta, l'attesa e la cancellazione vengono eseguite da comandi separati.
+- Per selezionare manualmente, cancella la coda precedente CancelWaitTarget, chiama Cast e fai clic sull'oggetto desiderato con il mirino. Il Cast stesso non cancella la coda: la sceneggiatura avrebbe potuto prepararla in anticipo.
+- Per un target automatico, chiama prima WaitTargetObject(serial/alias), poi Cast(name). Questo ordine ti consente di rispondere alla mira rapida del server. Per gli incantesimi senza scopo, non preparare una risposta.
+- Il server determina la disponibilità, le risorse, il bersaglio valido, la portata e l'effetto dell'incantesimo. Un esito positivo non fa altro che confermare l'accettazione locale della richiesta.
+- La coda preparata potrebbe rimanere incustodita in caso di guasto del server. Rimuovilo CancelWaitTarget dopo un'attesa limitata o un errore locale. Non eseguire altri script in parallelo con target.
+- Una richiesta accettata viene aggiornata TicksSpell. Cast non aspetta che HP venga animato, guarito o modificato. Il catalogo ID spiega il protocollo interno, ma non sostituisce il nome nell'argomento.
+
+<a name="uo-cast-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-cast-1-cura-seleziona-il-bersaglio-con-il-mouse---script-diretto"></a>
+#### 1. Cura: seleziona il bersaglio con il mouse - script diretto
+
+**Parametri e flusso di esecuzione:**
+
+- La cura è l'unico argomento a favore di Cast. Dopo il lancio, seleziona il personaggio utilizzando il mirino del gioco. Controlla il guasto del server e il risultato del gioco.
+
+```csharp
+UO.CancelWaitTarget();
+if (Truth(UO.Cast("Cure")))
+{
+    UO.Print("Choose the character with the spell cursor");
+}
+else
+{
+    UO.Print("Cure request rejected");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-cast-2-guarigione-obiettivo-separato-per-te-stesso---funzione-script"></a>
+#### 2. Guarigione: obiettivo separato per te stesso - funzione script
+
+**Parametri e flusso di esecuzione:**
+
+- self — argomento WaitTargetObject; La guarigione è l'unico argomento di Cast. 3000 - tre secondi per mirare in questo esempio, non è una garanzia di completamento della guarigione. Infine elimina la risposta rimanente e in caso di fallimento.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.CancelWaitTarget();
+    try
+    {
+        UO.WaitTargetObject("self");
+        if (Truth(UO.Cast("Heal")))
+        {
+            await Delay(3000);
+        }
+    }
+    finally
+    {
+        UO.CancelWaitTarget();
+    }
+
+    return null;
+}
+
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-cast-3-funzionalità-completa-per-lalleato-selezionato-classe-dello-scenario"></a>
+#### 3. Funzionalità completa per l'alleato selezionato: classe dello scenario
+
+**Parametri e flusso di esecuzione:**
+
+- spellName, target, cleanupDelayMs - parametri della tua funzione CastAtObject, non sovraccarico UO.Cast. Internamente, Cast accetta solo spellName. ASC converte la stringa ID in un numero; 4000 — ritardo nello svuotamento della coda. true significa accettazione della richiesta, non buon esito del trattamento.
+
+<a name="uo-cast-incantesimiincantesimi"></a>
+### Incantesimi/Incantesimi
+
+[Incantesimi/Incantesimi](IT-Spell-Catalog)
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var target = Asc(UO.GetSerial("lasttarget"), 0);
+        if (Truth(await CastAtObject("Greater Heal", target, 4000)))
+        {
+            UO.Print("Request sent; verify healing in the game");
+        }
+
+        return null;
+    }
+
+    async Task<dynamic> CastAtObject(dynamic spellName, dynamic target, dynamic cleanupDelayMs)
+    {
+        if (!(Truth(UO.Connected())) || Truth(UO.Dead()) || Truth(target <= 0) || !(Truth(UO.Exists(target))))
+        {
+            return false;
+        }
+
+        dynamic accepted = false;
+        UO.CancelWaitTarget();
+        try
+        {
+            UO.WaitTargetObject(target);
+            accepted = UO.Cast(spellName);
+            if (Truth(accepted))
+            {
+                await Delay(cleanupDelayMs);
+            }
+        }
+        finally
+        {
+            UO.CancelWaitTarget();
+        }
+
+        return accepted;
+    }
+
+    int Asc(object? value, int fallback = 0)
+    {
+        string text = Convert.ToString(value) ?? "";
+        if (text.StartsWith("0x", StringComparison.OrdinalIgnoreCase))
+            return int.TryParse(text[2..], System.Globalization.NumberStyles.HexNumber, System.Globalization.CultureInfo.InvariantCulture, out int hex) ? hex : fallback;
+        return int.TryParse(text, out int number) ? number : fallback;
+    }
+
+    Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-castability"></a>
+## UO.CastAbility
+
+[Українська](UO-Topic-magic#uo-castability) · [Русский](RU-UO-Topic-magic#uo-castability) · [English](EN-UO-Topic-magic#uo-castability) · [Deutsch](DE-UO-Topic-magic#uo-castability) · [Français](FR-UO-Topic-magic#uo-castability) · [Italiano](IT-UO-Topic-magic#uo-castability) · [Español](ES-UO-Topic-magic#uo-castability) · [繁體中文](ZH-TW-UO-Topic-magic#uo-castability) · [日本語](JA-UO-Topic-magic#uo-castability) · [한국어](KO-UO-Topic-magic#uo-castability)
+
+<a name="uo-castability-firme-c"></a>
+### Firme C#
+
+```csharp
+int UO.CastAbility(object? arg0);
+```
+
+Attiva/disattiva l'abilità attualmente selezionata dell'arma attuale tramite UseAbility: richiamare nuovamente un'abilità già selezionata la deseleziona.
+
+<a name="uo-castability-parametri"></a>
+### Parametri
+
+- `abilityName` — Nome dell'abilità o stringa numerica risolta da ResolveClassicUOAbilityId; il valore sconosciuto dà 0.
+- `abilityId` - int da 1 alla lunghezza della directory AbilityData.Abilities; l'abilità deve corrispondere a quella primaria o secondaria del personaggio corrente.
+
+<a name="uo-castability-valore-restituito"></a>
+### Valore restituito
+
+int 1 — il client ha chiamato l'attuale abilità primaria/secondaria; 0 - nessun personaggio, sconosciuto ID o l'abilità non corrisponde all'arma attuale.
+
+<a name="uo-castability-comportamento"></a>
+### Comportamento
+
+- 1 descrive l'accettazione di una richiesta del client, piuttosto che un successo o la cancellazione di risorse da parte del server. ID, che non è l'abilità primaria/secondaria corrente, restituisce 0 anche se è nella directory.
+- GameActions.UsePrimaryAbility/UseSecondaryAbility controlla il bit 0x80. Quando il bit è spento, deseleziona l'altra opzione e invia l'abilità selezionata; quando già abilitato, inviare ID 0 per disabilitare. Quindi il bit viene cambiato. Il ritorno a 1 conferma la chiamata a questo ramo cliente, compreso lo spegnimento.
+
+<a name="uo-castability-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-castability-1-risolvi-il-nome-dellabilità-script-diretto"></a>
+#### 1. Risolvi il nome dell'abilità: script diretto
+
+**Parametri e flusso di esecuzione:**
+
+- La disponibilità nel catalogo è separata dall'abbinamento delle armi.
+
+```csharp
+var id = UO.GetAbilityID("Armor Ignore");
+if (Truth(id > 0))
+{
+    var accepted = UO.CastAbility(id);
+    UO.Print(Convert.ToString(accepted));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-castability-2-chiama-per-nome---funzione-script"></a>
+#### 2. Chiama per nome - funzione script
+
+**Parametri e flusso di esecuzione:**
+
+- Il nome si risolve in ID e viene confrontato con l'arma corrente.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var accepted = UO.CastAbility("Armor Ignore");
+    UO.Print(Convert.ToString(accepted));
+    return null;
+}
+```
+
+<a name="uo-castability-3-id-non-valido-classe-di-script"></a>
+#### 3. ID non valido: classe di script
+
+**Parametri e flusso di esecuzione:**
+
+- Zero è fuori dalla directory e restituisce 0 senza attivazione.
+
+<a name="uo-castability-incantesimiincantesimi"></a>
+### Incantesimi/Incantesimi
+
+[Incantesimi/Incantesimi](IT-Spell-Catalog)
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var accepted = UO.CastAbility(0);
+        UO.Print(Convert.ToString(accepted));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-casttoobject"></a>
+## UO.CastToObject
+
+[Українська](UO-Topic-magic#uo-casttoobject) · [Русский](RU-UO-Topic-magic#uo-casttoobject) · [English](EN-UO-Topic-magic#uo-casttoobject) · [Deutsch](DE-UO-Topic-magic#uo-casttoobject) · [Français](FR-UO-Topic-magic#uo-casttoobject) · [Italiano](IT-UO-Topic-magic#uo-casttoobject) · [Español](ES-UO-Topic-magic#uo-casttoobject) · [繁體中文](ZH-TW-UO-Topic-magic#uo-casttoobject) · [日本語](JA-UO-Topic-magic#uo-casttoobject) · [한국어](KO-UO-Topic-magic#uo-casttoobject)
+
+<a name="uo-casttoobject-firme-c"></a>
+### Firme C#
+
+```csharp
+dynamic UO.CastToObject(object? arg0, object? arg1);
+```
+
+Posiziona un oggetto bersaglio in attesa e invia un incantesimo per nome o numerico ID.
+
+<a name="uo-casttoobject-parametri"></a>
+### Parametri
+
+- `SpellName` - string con il nome dell'incantesimo, incluso il carattere di sottolineatura al posto dello spazio, o un numero ID per bridge.Cast.
+- `ObjID` — Numero seriale dell'oggetto o nome supportato di self/backpack/lasttarget/oggetto salvato; le stringhe numeriche e le stringhe 0x vengono risolte dal runtime.
+
+<a name="uo-casttoobject-valore-restituito"></a>
+### Valore restituito
+
+risultato int/booleano 1 — il client ha accettato la richiesta Cast; 0: richiesta respinta. Il successo dell'incantesimo non è confermato dal server.
+
+<a name="uo-casttoobject-comportamento"></a>
+### Comportamento
+
+- La forma della stringa passa attraverso CastAtTarget; la forma numerica mette WaitTargetObject, quindi bridge.Cast. Se Cast fallisce, il target in sospeso viene annullato. Dopo l'accettazione, ticksSpell viene aggiornato.
+- Il bridge rifiuta spellId non positivo, nessuna connessione e carattere morto. Il timer segna l'invio, non la fine del cast; il risultato dell'impatto sull'oggetto dipende dal server.
+
+<a name="uo-casttoobject-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-casttoobject-1-regalati-te-stesso-sceneggiatura-diretta"></a>
+#### 1. Regalati te stesso: sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Heal rende self la destinazione del successivo cursore del server.
+
+```csharp
+var accepted = UO.CastToObject("Heal", "self");
+UO.Print(Convert.ToString(accepted));
+```
+
+<a name="uo-casttoobject-2-numerico-id---funzione-dello-script"></a>
+#### 2. Numerico ID - funzione dello script
+
+**Parametri e flusso di esecuzione:**
+
+- La forma numerica passa ID 4 al client; 1 significa inviare una richiesta.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var accepted = UO.CastToObject(4, UO.Self());
+    UO.Print(Convert.ToString(accepted));
+    return null;
+}
+```
+
+<a name="uo-casttoobject-3-controlla-oggetto-selezionato---classe-script"></a>
+#### 3. Controlla Oggetto selezionato - Classe script
+
+**Parametri e flusso di esecuzione:**
+
+- Il controllo dell'esistenza locale aiuta a evitare l'utilizzo di un lasttarget mancante.
+
+<a name="uo-casttoobject-incantesimiincantesimi"></a>
+### Incantesimi/Incantesimi
+
+[Incantesimi/Incantesimi](IT-Spell-Catalog)
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var target = UO.LastTarget();
+        if (Truth(UO.Exists(target)))
+        {
+            var accepted = UO.CastToObject("Greater Heal", target);
+            UO.Print(Convert.ToString(accepted));
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-isactivespellability"></a>
+## UO.IsActiveSpellAbility
+
+[Українська](UO-Topic-magic#uo-isactivespellability) · [Русский](RU-UO-Topic-magic#uo-isactivespellability) · [English](EN-UO-Topic-magic#uo-isactivespellability) · [Deutsch](DE-UO-Topic-magic#uo-isactivespellability) · [Français](FR-UO-Topic-magic#uo-isactivespellability) · [Italiano](IT-UO-Topic-magic#uo-isactivespellability) · [Español](ES-UO-Topic-magic#uo-isactivespellability) · [繁體中文](ZH-TW-UO-Topic-magic#uo-isactivespellability) · [日本語](JA-UO-Topic-magic#uo-isactivespellability) · [한국어](KO-UO-Topic-magic#uo-isactivespellability)
+
+<a name="uo-isactivespellability-firme-c"></a>
+### Firme C#
+
+```csharp
+dynamic UO.IsActiveSpellAbility(object? arg0);
+```
+
+Controlla se il server ha segnalato lo stato attivo dell'abilità/incantesimo selezionato. Utile prima di riattivare un'abilità canalizzata. Non accende nulla, non lancia né seleziona un bersaglio.
+
+<a name="uo-isactivespellability-parametri"></a>
+### Parametri
+
+- `SpellName` - Unico parametro richiesto: un nome inglese dal catalogo degli incantesimi o l'intero ID. Ad esempio, "Fiducia" e 402 rappresentano lo stesso incantesimo Bushido. Il caso non è importante; i caratteri di sottolineatura nel nome vengono sostituiti con spazi. Viene riconosciuta anche la linea numerica. Non superare il carattere ID, l'oggetto type o il numero di abilità.
+
+<a name="uo-isactivespellability-valore-restituito"></a>
+### Valore restituito
+
+int: 1 - il server ha segnalato lo stato attivo di questo ID; 0 - al momento non esiste uno stato attivo del genere. In C# controlla il risultato numerico: if (UO.IsActiveSpellAbility(402) != 0) { ... }. Questo è un segno logico, non il numero, il tempo o il risultato dell'ultimo lancio. Nome sconosciuto, ID fuori 1…65535 e nessuno stato risultante fornisce anche 0.
+
+<a name="uo-isactivespellability-comportamento"></a>
+### Comportamento
+
+- L'elenco aggiorna il pacchetto server 0xBF/0x25: abilitandolo aggiunge ID, disabilitandolo lo rimuove. Funziona senza finestra grafica e senza pulsante di incantesimo sullo schermo. La chiusura di una finestra salva lo stato; interrompere la connessione lo cancella. Rispondere 0 non prova che il personaggio non sia in grado di lanciare l'incantesimo. Il server dovrebbe inviare questo stato; Questo non è un controllo universale per tutti i buff. Per Guarigione/Richiamo istantaneo, un esempio del genere non conferma un lancio riuscito. La durata dell'incantesimo, il mana rimanente, la disponibilità e il successo non sono determinati da questo comando.
+
+<a name="uo-isactivespellability-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-isactivespellability-1-controllo-dello-stato-utilizzando-id---script-diretto"></a>
+#### 1. Controllo dello stato utilizzando ID - script diretto
+
+**Parametri e flusso di esecuzione:**
+
+- 402 - ID Fiducia. La variabile attiva contiene 1 o 0; true è equivalente a 1 qui. Il messaggio descrive lo stato ricevuto, non il risultato del tentativo di cast.
+
+```csharp
+var active = UO.IsActiveSpellAbility(402);
+if (Truth(Truth(active) == true))
+{
+    UO.Print("Confidence is active");
+}
+else
+{
+    UO.Print("No active Confidence state received");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isactivespellability-2-non-ripetere-labilità-attiva---funzione-script"></a>
+#### 2. Non ripetere l'abilità attiva - Funzione script
+
+**Parametri e flusso di esecuzione:**
+
+- "Fiducia" - lo stesso ID 402. Cast accetta solo il nome. La richiesta viene inviata una volta se non è presente uno stato attivo; non garantisce il successo sul server. Non eseguire questo frammento in un ciclo veloce; la risposta del server potrebbe subire ritardi.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsActiveSpellAbility("Confidence") == 0))
+    {
+        UO.Cast("Confidence");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-isactivespellability-3-in-attesa-di-riconoscimento-con-limite---classe-script"></a>
+#### 3. In attesa di riconoscimento con limite - Classe script
+
+**Parametri e flusso di esecuzione:**
+
+- spell - nome o ID; previsto — true per accendere, false per spegnere; timeoutMs: limite di attesa in millisecondi. Main attende fino a 500 ms con controlli ogni 25 ms e non lancia nulla. La funzione restituisce true se c'è una corrispondenza, altrimenti false. Questa è un'aspettativa limitata di uno stato locale, non una prova del motivo del suo cambiamento; il tempo effettivo può aumentare se lo script è in pausa o sotto carico.
+
+<a name="uo-isactivespellability-incantesimiincantesimi"></a>
+### Incantesimi/Incantesimi
+
+[Incantesimi/Incantesimi](IT-Spell-Catalog)
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        if (Truth(WaitAbilityState("Confidence", true, 500)))
+        {
+            UO.Print("Active state received");
+        }
+        else
+        {
+            UO.Print("No active state before timeout");
+        }
+
+        return null;
+    }
+
+    dynamic WaitAbilityState(dynamic spell, dynamic expected, dynamic timeoutMs)
+    {
+        var elapsed = 0;
+        while (Truth(elapsed < timeoutMs))
+        {
+            if (Truth((UO.IsActiveSpellAbility(spell) == 1) == expected))
+            {
+                return true;
+            }
+
+            UO.Wait(25);
+            elapsed = elapsed + 25;
+        }
+
+        return Truth((UO.IsActiveSpellAbility(spell) == 1) == expected);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-ticksspell"></a>
+## UO.TicksSpell
+
+[Українська](UO-Topic-magic#uo-ticksspell) · [Русский](RU-UO-Topic-magic#uo-ticksspell) · [English](EN-UO-Topic-magic#uo-ticksspell) · [Deutsch](DE-UO-Topic-magic#uo-ticksspell) · [Français](FR-UO-Topic-magic#uo-ticksspell) · [Italiano](IT-UO-Topic-magic#uo-ticksspell) · [Español](ES-UO-Topic-magic#uo-ticksspell) · [繁體中文](ZH-TW-UO-Topic-magic#uo-ticksspell) · [日本語](JA-UO-Topic-magic#uo-ticksspell) · [한국어](KO-UO-Topic-magic#uo-ticksspell)
+
+<a name="uo-ticksspell-firme-c"></a>
+### Firme C#
+
+```csharp
+int UO.TicksSpell();
+```
+
+Legge il contrassegno salvato TicksSpell.
+
+<a name="uo-ticksspell-parametri"></a>
+### Parametri
+
+Non ci sono parametri.
+
+<a name="uo-ticksspell-valore-restituito"></a>
+### Valore restituito
+
+int: indica UO.Timer in decimi di secondo dall'inizio del runtime. 0 - la boa non è stata ancora posizionata oppure l'evento è avvenuto nel primo decimo di secondo; non sono i millisecondi o l'ora del calendario.
+
+<a name="uo-ticksspell-comportamento"></a>
+### Comportamento
+
+- Restituisce il campo ticksSpell. Viene aggiornato dal Cast/CastAtTarget accettato con successo; non si tratta di un'osservazione automatica di tutte le attività manuali/server. Il comando in sé non modifica il segno.
+- UO.Timer() - il voto calcola l'età in decimi di secondo. I voti non vengono confrontati tra tempi di esecuzione diversi.
+
+<a name="uo-ticksspell-script-c-autonomi"></a>
+### Script C# autonomi
+
+Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+
+<a name="uo-ticksspell-1-chiamata-diretta---sceneggiatura-diretta"></a>
+#### 1. Chiamata diretta - sceneggiatura diretta
+
+**Parametri e flusso di esecuzione:**
+
+- Legge il contrassegno salvato TicksSpell.
+
+```csharp
+var stamp = UO.TicksSpell();
+UO.Print(stamp);
+```
+
+<a name="uo-ticksspell-2-opzione-esplicita-funzione-dello-script"></a>
+#### 2. Opzione esplicita: funzione dello script
+
+**Parametri e flusso di esecuzione:**
+
+- Restituisce il campo ticksSpell. Viene aggiornato dal Cast/CastAtTarget accettato con successo; non si tratta di un'osservazione automatica di tutte le attività manuali/server. Il comando in sé non modifica il segno.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var stamp = UO.TicksSpell();
+    var ageTenths = UO.Timer() - stamp;
+    UO.Print(ageTenths);
+    return null;
+}
+```
+
+<a name="uo-ticksspell-3-funzione-di-supporto-completa-classe-di-script"></a>
+#### 3. Funzione di supporto completa: classe di script
+
+**Parametri e flusso di esecuzione:**
+
+- UO.Timer() - il voto calcola l'età in decimi di secondo. I voti non vengono confrontati tra tempi di esecuzione diversi.
+
+<a name="uo-ticksspell-incantesimiincantesimi"></a>
+### Incantesimi/Incantesimi
+
+[Incantesimi/Incantesimi](IT-Spell-Catalog)
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.TicksSpell();
+        UO.Wait(250);
+        var after = UO.TicksSpell();
+        UO.Print(before = after);
+        return null;
+    }
+}
 ```

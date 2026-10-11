@@ -10,17 +10,17 @@ General client requests for quests and virtues. Age of Power server missions are
 
 | Topic | Commands and explanations |
 | --- | --- |
-| QuestRequest | [UO.QuestRequest](EN-API-UO-QuestRequest) |
-| Quest Arrow | [UO.GetQuestArrow](EN-API-UO-GetQuestArrow) |
-| Virtues Gump | [UO.ReqVirtuesGump](EN-API-UO-ReqVirtuesGump) |
-| UseVirtue | [UO.UseVirtue](EN-API-UO-UseVirtue) |
+| QuestRequest | [UO.QuestRequest](EN-UO-Topic-quests-virtues#uo-questrequest) |
+| Quest Arrow | [UO.GetQuestArrow](EN-UO-Topic-quests-virtues#uo-getquestarrow) |
+| Virtues Gump | [UO.ReqVirtuesGump](EN-UO-Topic-quests-virtues#uo-reqvirtuesgump) |
+| UseVirtue | [UO.UseVirtue](EN-UO-Topic-quests-virtues#uo-usevirtue) |
 
 <a id="все-команды-темы"></a>
 ## All theme commands
 
 ### Quests / Virtues
 
-[UO.QuestRequest](EN-API-UO-QuestRequest) · [UO.GetQuestArrow](EN-API-UO-GetQuestArrow) · [UO.ReqVirtuesGump](EN-API-UO-ReqVirtuesGump) · [UO.UseVirtue](EN-API-UO-UseVirtue)
+[UO.QuestRequest](EN-UO-Topic-quests-virtues#uo-questrequest) · [UO.GetQuestArrow](EN-UO-Topic-quests-virtues#uo-getquestarrow) · [UO.ReqVirtuesGump](EN-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [UO.UseVirtue](EN-UO-Topic-quests-virtues#uo-usevirtue)
 
 ## Examples on the topic
 
@@ -28,7 +28,7 @@ Each command card has several independent scenarios: direct code, functions and 
 
 ### UO.GetQuestArrow
 
-[Parameters, result and all scenarios](EN-API-UO-GetQuestArrow)
+[Parameters, result and all scenarios](EN-UO-Topic-quests-virtues#uo-getquestarrow)
 
 ```csharp
 var arrow = UO.GetQuestArrow();
@@ -42,8 +42,454 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.UseVirtue
 
-[Parameters, result and all scenarios](EN-API-UO-UseVirtue)
+[Parameters, result and all scenarios](EN-UO-Topic-quests-virtues#uo-usevirtue)
 
 ```csharp
 UO.Print(UO.UseVirtue("Honor"));
+```
+
+## Complete command reference
+
+---
+
+<a name="uo-getquestarrow"></a>
+## UO.GetQuestArrow
+
+[Українська](UO-Topic-quests-virtues#uo-getquestarrow) · [Русский](RU-UO-Topic-quests-virtues#uo-getquestarrow) · [English](EN-UO-Topic-quests-virtues#uo-getquestarrow) · [Deutsch](DE-UO-Topic-quests-virtues#uo-getquestarrow) · [Français](FR-UO-Topic-quests-virtues#uo-getquestarrow) · [Italiano](IT-UO-Topic-quests-virtues#uo-getquestarrow) · [Español](ES-UO-Topic-quests-virtues#uo-getquestarrow) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-getquestarrow) · [日本語](JA-UO-Topic-quests-virtues#uo-getquestarrow) · [한국어](KO-UO-Topic-quests-virtues#uo-getquestarrow)
+
+<a name="uo-getquestarrow-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.GetQuestArrow();
+dynamic UO.GetQuestArrow(object? arg0);
+```
+
+Reads the position of the server task arrow. Allows the script to know where the arrow received from the server is pointing; She doesn't read the Track command.
+
+<a name="uo-getquestarrow-parameters"></a>
+### Parameters
+
+- `point` - Deprecated optional placeholder. The UO.GetQuestArrow(point) form is retained for compatibility; the argument is not read or modified. Use UO.GetQuestArrow() and its return array.
+
+<a name="uo-getquestarrow-return-value"></a>
+### Return value
+
+Array [exists, x, y], exactly three integers. [0] - 1 (true), if there is a server arrow, otherwise 0 (false); [1] - X, [2] - Y. Without arrow [0, 0, 0]. Only the [0] field is a logical attribute; the entire array is not bool. If there are several arrows, the first saved one is read, there is no choice by ID.
+
+<a name="uo-getquestarrow-behavior"></a>
+### Behavior
+
+- Server and local arrows are stored separately. Track(0) does not remove the server arrow. Without graphics, the marker is saved and appears when the window is opened. Closing the game window does not remove markers; breaking the connection clears them. The server can move or remove its arrow. Coordinates do not prove that the goal is achievable.
+- Cell coordinates on the current map, not window pixels. Z and map number are not accepted. Select an existing point on your map; the team does not check terrain, plot a route, or follow a moving target.
+- Deprecated optional placeholder. The UO.GetQuestArrow(point) form is retained for compatibility; the argument is not read or modified. Use UO.GetQuestArrow() and its return array.
+
+<a name="uo-getquestarrow-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-getquestarrow-1-direct-application---direct-script"></a>
+#### 1. Direct application - direct script
+
+**Parameters and execution flow:**
+
+- First, [0] is checked; then [1]/[2] can be read as X/Y. Don't pass the entire array as serial or bool.
+
+```csharp
+var arrow = UO.GetQuestArrow();
+if (Truth(Truth(arrow[0]) == true))
+{
+    UO.Print(Convert.ToString(arrow[1]) + ", " + Convert.ToString(arrow[2]));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquestarrow-2-game-condition---scenario-function"></a>
+#### 2. Game condition - scenario function
+
+**Parameters and execution flow:**
+
+- Copies the coordinates of the server arrow to the local Track marker. This is not a movement. If the server later moves the arrow, the local one will remain at the same point.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var arrow = UO.GetQuestArrow();
+    if (Truth(arrow[0] == 1))
+    {
+        UO.Track(1, arrow[1], arrow[2]);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getquestarrow-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- ArrowDistance returns the distance UO.GetDistance(x,y) to the server point or −1 if there is no arrow. At a distance of up to two cells, only the local Track is removed, the server arrow remains.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var distance = ArrowDistance();
+        if (Truth(distance >= 0) && Truth(distance <= 2))
+        {
+            UO.Track(0);
+        }
+
+        return null;
+    }
+
+    dynamic ArrowDistance()
+    {
+        var arrow = UO.GetQuestArrow();
+        if (Truth(arrow[0] == 0))
+        {
+            return -1;
+        }
+
+        return UO.GetDistance(arrow[1], arrow[2]);
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-questrequest"></a>
+## UO.QuestRequest
+
+[Українська](UO-Topic-quests-virtues#uo-questrequest) · [Русский](RU-UO-Topic-quests-virtues#uo-questrequest) · [English](EN-UO-Topic-quests-virtues#uo-questrequest) · [Deutsch](DE-UO-Topic-quests-virtues#uo-questrequest) · [Français](FR-UO-Topic-quests-virtues#uo-questrequest) · [Italiano](IT-UO-Topic-quests-virtues#uo-questrequest) · [Español](ES-UO-Topic-quests-virtues#uo-questrequest) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-questrequest) · [日本語](JA-UO-Topic-quests-virtues#uo-questrequest) · [한국어](KO-UO-Topic-quests-virtues#uo-questrequest)
+
+<a name="uo-questrequest-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.QuestRequest();
+```
+
+Requests the server task menu.
+
+<a name="uo-questrequest-parameters"></a>
+### Parameters
+
+There are no parameters.
+
+<a name="uo-questrequest-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-questrequest-behavior"></a>
+### Behavior
+
+- QuestRequest passes GameActions.RequestQuestMenu(_world) to the game stream. The team does not read or create tasks.
+- In the examples, UO.Wait specifies only a script pause; the end of the pause does not prove that the server has completed the request.
+
+<a name="uo-questrequest-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-questrequest-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Requests the server task menu.
+
+```csharp
+UO.QuestRequest();
+```
+
+<a name="uo-questrequest-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- QuestRequest passes GameActions.RequestQuestMenu(_world) to the game stream. The team does not read or create tasks.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsOnline()))
+    {
+        UO.QuestRequest();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-questrequest-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- In the examples, UO.Wait specifies only a script pause; the end of the pause does not prove that the server has completed the request.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.QuestRequest();
+        UO.Wait(500);
+        UO.Print(UO.GetGumpsCount());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-reqvirtuesgump"></a>
+## UO.ReqVirtuesGump
+
+[Українська](UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Русский](RU-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [English](EN-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Deutsch](DE-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Français](FR-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Italiano](IT-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Español](ES-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [日本語](JA-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [한국어](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump)
+
+<a name="uo-reqvirtuesgump-c-signatures"></a>
+### C# signatures
+
+```csharp
+void UO.ReqVirtuesGump();
+```
+
+Requests a character's virtues window.
+
+<a name="uo-reqvirtuesgump-parameters"></a>
+### Parameters
+
+There are no parameters.
+
+<a name="uo-reqvirtuesgump-return-value"></a>
+### Return value
+
+void - no value. Call on a separate line; completion does not confirm the server's action.
+
+<a name="uo-reqvirtuesgump-behavior"></a>
+### Behavior
+
+- RequestVirtuesGump, if there is a Player, calls ReplyGump with gumpID=0x1CD, button=1 and serial character. Without Player there is no request.
+- In the examples, UO.Wait specifies only a script pause; the end of the pause does not prove that the server has completed the request.
+
+<a name="uo-reqvirtuesgump-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-reqvirtuesgump-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Requests a character's virtues window.
+
+```csharp
+UO.ReqVirtuesGump();
+```
+
+<a name="uo-reqvirtuesgump-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- RequestVirtuesGump, if there is a Player, calls ReplyGump with gumpID=0x1CD, button=1 and serial character. Without Player there is no request.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Self() != 0))
+    {
+        UO.ReqVirtuesGump();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-reqvirtuesgump-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- In the examples, UO.Wait specifies only a script pause; the end of the pause does not prove that the server has completed the request.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ReqVirtuesGump();
+        UO.Wait(500);
+        UO.Print(UO.GetGumpsCount());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-usevirtue"></a>
+## UO.UseVirtue
+
+[Українська](UO-Topic-quests-virtues#uo-usevirtue) · [Русский](RU-UO-Topic-quests-virtues#uo-usevirtue) · [English](EN-UO-Topic-quests-virtues#uo-usevirtue) · [Deutsch](DE-UO-Topic-quests-virtues#uo-usevirtue) · [Français](FR-UO-Topic-quests-virtues#uo-usevirtue) · [Italiano](IT-UO-Topic-quests-virtues#uo-usevirtue) · [Español](ES-UO-Topic-quests-virtues#uo-usevirtue) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-usevirtue) · [日本語](JA-UO-Topic-quests-virtues#uo-usevirtue) · [한국어](KO-UO-Topic-quests-virtues#uo-usevirtue)
+
+<a name="uo-usevirtue-c-signatures"></a>
+### C# signatures
+
+```csharp
+dynamic UO.UseVirtue(object? arg0);
+```
+
+Requests the application of virtue.
+
+<a name="uo-usevirtue-parameters"></a>
+### Parameters
+
+- `VirtueName` — The name honor/sacrifice/valor/compassion/honesty/humility/justice/spirituality is case insensitive, with outer spaces removed, or double text ID 1..8.
+
+<a name="uo-usevirtue-return-value"></a>
+### Return value
+
+Numeric flag int: 1 - valid ID 1..8 sent via Send_InvokeVirtueRequest; 0 - unknown name/invalid ID. This is not confirmation of the server effect.
+
+<a name="uo-usevirtue-behavior"></a>
+### Behavior
+
+- The names correspond to ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing of this function uses int.TryParse, not 0x conversion.
+- The team itself does not set a follow-up goal or check virtue points/availability; this is determined by the server.
+
+<a name="uo-usevirtue-standalone-c-scripts"></a>
+### Standalone C# scripts
+
+Each example can be saved as a separate file `.csx` and run in IDE. The `UO` object and wait functions provide the host of the current game session. Replace demo serial names, coordinates and addresses with your own.
+
+<a name="uo-usevirtue-1-direct-call---direct-script"></a>
+#### 1. Direct call - direct script
+
+**Parameters and execution flow:**
+
+- Requests the application of virtue.
+
+```csharp
+UO.Print(UO.UseVirtue("Honor"));
+```
+
+<a name="uo-usevirtue-2-explicit-option---script-function"></a>
+#### 2. Explicit option - script function
+
+**Parameters and execution flow:**
+
+- The names correspond to ID: Honor=1, Sacrifice=2, Valor=3, Compassion=4, Honesty=5, Humility=6, Justice=7, Spirituality=8. Numeric parsing of this function uses int.TryParse, not 0x conversion.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.UseVirtue("1"));
+    return null;
+}
+```
+
+<a name="uo-usevirtue-3-full-helper-function---script-class"></a>
+#### 3. Full Helper Function - Script Class
+
+**Parameters and execution flow:**
+
+- The team itself does not set a follow-up goal or check virtue points/availability; this is determined by the server.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var accepted = UO.UseVirtue("Honor");
+        if (Truth(accepted))
+        {
+            UO.Print("Virtue request sent");
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

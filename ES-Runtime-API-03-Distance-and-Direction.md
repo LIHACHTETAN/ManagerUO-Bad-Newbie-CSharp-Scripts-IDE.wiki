@@ -7,21 +7,21 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](ES-API-UO-CalcDir)
+### [UO.CalcDir](ES-UO-Topic-movement#uo-calcdir)
 
 [Movimiento](ES-UO-Topic-movement)
 
 Calcula la dirección de un paso desde el punto (Xfrom, Yfrom) al punto (Xto, Yto).
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](ES-API-UO-FindDistance)
+### [UO.FindDistance](ES-UO-Topic-search#uo-finddistance)
 
 [Buscar](ES-UO-Topic-search)
 
 Establece el radio de búsqueda horizontal (en mosaicos) para buscar en el suelo usando FindType, FindTypeEx, FindTypesArrayEx y métodos relacionados.
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](ES-API-UO-GetDistance)
+### [UO.GetDistance](ES-UO-Topic-world-geometry#uo-getdistance)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

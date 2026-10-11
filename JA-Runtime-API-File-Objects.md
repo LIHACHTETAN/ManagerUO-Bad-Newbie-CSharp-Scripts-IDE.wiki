@@ -4,5 +4,5 @@
 
 [ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)
 
-- [UO.HTTP_Get](JA-API-UO-HTTP_Get)
-- [UO.Print](JA-API-UO-Print)
+- [UO.HTTP_Get](JA-UO-Topic-http#uo-http_get)
+- [UO.Print](JA-UO-Topic-client-ui#uo-print)

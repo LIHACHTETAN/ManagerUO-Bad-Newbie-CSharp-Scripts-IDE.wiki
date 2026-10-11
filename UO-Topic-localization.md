@@ -1,33 +1,33 @@
 [Українська](UO-Topic-localization) · [Русский](RU-UO-Topic-localization) · [English](EN-UO-Topic-localization) · [Deutsch](DE-UO-Topic-localization) · [Français](FR-UO-Topic-localization) · [Italiano](IT-UO-Topic-localization) · [Español](ES-UO-Topic-localization) · [繁體中文](ZH-TW-UO-Topic-localization) · [日本語](JA-UO-Topic-localization) · [한국어](KO-UO-Topic-localization)
 
-# Локалізація
+# Локалізація тексту
 
-[додому](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [UO API](UO-API-by-Topic) · [A–Z](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Languages](Languages)
+[Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
-Отримання локалізованого тексту cliloc та відомостей про кодування. Імена команд API при зміні мови не перекладаються.
+Отримання ігрового тексту за номером cliloc — запису в каталозі локалізованих повідомлень — і перевірка кодування. Назви методів UO та C# залишаються однаковими незалежно від мови довідника.
 
 ## Розділи
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Cliloc | [UO.GetCliloc](API-UO-GetCliloc) |
-| Cliloc by ID | [UO.GetClilocByID](API-UO-GetClilocByID) |
-| Codepage | [UO.GetUserCodepage](API-UO-GetUserCodepage) |
+| Локалізовані ігрові повідомлення | [UO.GetCliloc](UO-Topic-localization#uo-getcliloc) |
+| Текст за номером повідомлення | [UO.GetClilocByID](UO-Topic-localization#uo-getclilocbyid) |
+| Кодування | [UO.GetUserCodepage](UO-Topic-localization#uo-getusercodepage) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Локалізація
 
-[UO.GetCliloc](API-UO-GetCliloc) · [UO.GetClilocByID](API-UO-GetClilocByID) · [UO.GetUserCodepage](API-UO-GetUserCodepage)
+[UO.GetCliloc](UO-Topic-localization#uo-getcliloc) · [UO.GetClilocByID](UO-Topic-localization#uo-getclilocbyid) · [UO.GetUserCodepage](UO-Topic-localization#uo-getusercodepage)
 
 ## Приклади на тему
 
-У кожній картці команди є кілька самостійних сценаріїв: прямий код, функції та класи. Нижче наведено окремі короткі сценарії; обмеження та повний розбір перебувають у картках.
+Нижче наведено короткі приклади. У повному описі кожної команди є параметри, результат, обмеження та кілька самостійних скриптів: прямий код, варіант із функцією та варіант із класом.
 
 ### UO.GetCliloc
 
-[Параметри, результат та всі сценарії](API-UO-GetCliloc)
+[Параметри, результат та всі сценарії](UO-Topic-localization#uo-getcliloc)
 
 ```csharp
 var item = UO.FindType(0x0EED, -1, "backpack");
@@ -41,9 +41,355 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetClilocByID
 
-[Параметри, результат та всі сценарії](API-UO-GetClilocByID)
+[Параметри, результат та всі сценарії](UO-Topic-localization#uo-getclilocbyid)
 
 ```csharp
 var text = UO.GetClilocByID(1042971, "");
 UO.Print(text);
+```
+
+## Повний опис команд
+
+---
+
+<a name="uo-getcliloc"></a>
+## UO.GetCliloc
+
+[Українська](UO-Topic-localization#uo-getcliloc) · [Русский](RU-UO-Topic-localization#uo-getcliloc) · [English](EN-UO-Topic-localization#uo-getcliloc) · [Deutsch](DE-UO-Topic-localization#uo-getcliloc) · [Français](FR-UO-Topic-localization#uo-getcliloc) · [Italiano](IT-UO-Topic-localization#uo-getcliloc) · [Español](ES-UO-Topic-localization#uo-getcliloc) · [繁體中文](ZH-TW-UO-Topic-localization#uo-getcliloc) · [日本語](JA-UO-Topic-localization#uo-getcliloc) · [한국어](KO-UO-Topic-localization#uo-getcliloc)
+
+<a name="uo-getcliloc-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+dynamic UO.GetCliloc(object? arg0);
+```
+
+Читає готовий текст властивостей об'єкта з OPL. GetTooltip та GetCliloc є синонімами.
+
+<a name="uo-getcliloc-параметри"></a>
+### Параметри
+
+- `ObjID` — Обов'язковий serial/ID об'єкта, не type і не cliloc. Допускається int, десятковий/hex-рядок, self, backpack, lasttarget, finditem або ім'я AddObject. 0 означає відсутність об'єкта.
+
+<a name="uo-getcliloc-повернене-значення"></a>
+### Повернене значення
+
+string - ім'я та текст властивостей, розділені перекладом рядка, або лише непуста частина. Порожній рядок при ObjID=0 або якщо властивості не отримані. Це готовий текст; числові ID cliloc та параметри повертає GetTooltipRec.
+
+<a name="uo-getcliloc-поведінка"></a>
+### Поведінка
+
+- Якщо запис вже є в OPL, його текст повертається відразу. За відсутності запису надсилається запит властивостей і очікується відповідь до 200 мс з перевіркою кожні 10 мс. Пауза означає гарантоване отримання відповіді.
+- Потрібний доступний об'єкт та підтримка властивостей сервером. Порожній результат не є доказом відсутності об'єкта: використовуйте окремо Exists.
+- Текст може містити розмітку сервера. Чи не розбирайте числові властивості по позиції рядка; для цього використовуйте GetTooltipRec.
+
+<a name="uo-getcliloc-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-getcliloc-1-властивості-предмета-в-рюкзаку--прямий-скрипт"></a>
+#### 1. Властивості предмета в рюкзаку – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- FindType: золото 0x0EED, будь-який hue=-1, прямий вміст backpack. ObjID=item - знайдений serial.
+- Результат getter – текст, а не кількість золота. Для кількості використовуйте FindCount(item).
+
+```csharp
+var item = UO.FindType(0x0EED, -1, "backpack");
+if (Truth(item != ""))
+{
+    UO.Print(UO.GetCliloc(item));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getcliloc-2-обробити-відсутність-відповіді--функція-сценарію"></a>
+#### 2. Обробити відсутність відповіді – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- ObjID=lasttarget має вказувати на потрібний об'єкт.
+- Порожній рядок обробляється окремо; автоматично повторювати запит у нескінченному циклі не потрібно.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var text = UO.GetCliloc("lasttarget");
+    if (Truth(text == ""))
+    {
+        UO.Print("No properties received");
+    }
+    else
+    {
+        UO.Print(text);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getcliloc-3-зберегти-текст-до-наступної-дії--клас-сценарію"></a>
+#### 3. Зберегти текст до наступної дії – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- id та saved — окремі змінні: унікальний ID об'єкта та знімок його тексту.
+- saved не зміниться автоматично, якщо властивості на сервері пізніше зміняться.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var id = UO.GetSerial("lasttarget");
+        var saved = UO.GetCliloc(id);
+        UO.Print("Object: 0x" + Hex(id));
+        UO.Print(saved);
+        return null;
+    }
+
+    string Hex(object? value) => Convert.ToInt64(value).ToString("X");
+}
+```
+
+---
+
+<a name="uo-getclilocbyid"></a>
+## UO.GetClilocByID
+
+[Українська](UO-Topic-localization#uo-getclilocbyid) · [Русский](RU-UO-Topic-localization#uo-getclilocbyid) · [English](EN-UO-Topic-localization#uo-getclilocbyid) · [Deutsch](DE-UO-Topic-localization#uo-getclilocbyid) · [Français](FR-UO-Topic-localization#uo-getclilocbyid) · [Italiano](IT-UO-Topic-localization#uo-getclilocbyid) · [Español](ES-UO-Topic-localization#uo-getclilocbyid) · [繁體中文](ZH-TW-UO-Topic-localization#uo-getclilocbyid) · [日本語](JA-UO-Topic-localization#uo-getclilocbyid) · [한국어](KO-UO-Topic-localization#uo-getclilocbyid)
+
+<a name="uo-getclilocbyid-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+dynamic UO.GetClilocByID(object? arg0, object? arg1);
+```
+
+Перекладає шаблон cliloc з ігрових файлів та підставляє передані параметри.
+
+<a name="uo-getclilocbyid-параметри"></a>
+### Параметри
+
+- `ClilocID` - Обов'язковий int - ID локалізованого повідомлення, не serial об'єкта і не graphic. Наприклад, номер із row[0] результату GetTooltipRec.
+- `Params` — Обов'язковий Array<string> підстановок у порядку ~1_...~, ~2_...~. Допускається одне скалярне значення: воно перетворюється на масив із одного рядка. Для шаблону без параметрів можна передати порожній рядок. Елемент #число посилається на інший cliloc. Елементи перетворюються на рядки; краще передавати рядки явно.
+
+<a name="uo-getclilocbyid-повернене-значення"></a>
+### Повернене значення
+
+string — переведений шаблон із підстановками з Params. За відсутності завантажувача cliloc повертається порожній рядок. При невідомому ID завантажений ClilocLoader повертає діагностичний текст MegaCliloc: missing із цим номером та підставленими параметрами. Не повертає cliloc ID чи ознака успіху.
+
+<a name="uo-getclilocbyid-поведінка"></a>
+### Поведінка
+
+- Для властивостей об'єкта спочатку GetTooltipRec(ObjID): номер повідомлення та об'єкт — різні ID. Для готового тексту всіх властивостей використовуйте GetTooltip(ObjID).
+
+<a name="uo-getclilocbyid-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-getclilocbyid-1-шаблон-без-символів-підстановки---прямий-скрипт"></a>
+#### 1. Шаблон без символів підстановки - прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- ClilocID=1042971 - приклад номера; замініть потрібним. Params — порожній рядок, який передається як єдине порожнє значення.
+- Для шаблону без маркерів встановлення порожній параметр не змінює текст. Якщо шаблон чекає на дані, передайте масив як у наступному прикладі.
+
+```csharp
+var text = UO.GetClilocByID(1042971, "");
+UO.Print(text);
+```
+
+<a name="uo-getclilocbyid-2-передати-два-значення--функція-сценарію"></a>
+#### 2. Передати два значення – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- ClilocID=1042971 є прикладом шаблону. args[0] і args[1] займають позиції першого та другого параметрів.
+- Індекс оголошення змінної [1] створює два елементи: від 0 до 1. Використовуйте ID шаблону, який очікує на відповідні параметри.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    dynamic[] args = new dynamic[checked((int)(1) + 1)];
+    args[0] = "iron";
+    args[1] = "ingot";
+    UO.Print(UO.GetClilocByID(1042971, args));
+    return null;
+}
+```
+
+<a name="uo-getclilocbyid-3-перекласти-першу-реальну-властивість--клас-сценарію"></a>
+#### 3. Перекласти першу реальну властивість — клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Перший аргумент - clilocID властивості; другий - його готовий масив Params.
+- Перевіряється наявність хоча б одного запису. Усі параметри отримані від сервера і передаються разом з ID.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var rows = UO.GetTooltipRec("lasttarget");
+        if (Truth(ArrayLength(rows) > 0))
+        {
+            var row = rows[0];
+            UO.Print(UO.GetClilocByID(row[0], row[1]));
+        }
+
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-getusercodepage"></a>
+## UO.GetUserCodepage
+
+[Українська](UO-Topic-localization#uo-getusercodepage) · [Русский](RU-UO-Topic-localization#uo-getusercodepage) · [English](EN-UO-Topic-localization#uo-getusercodepage) · [Deutsch](DE-UO-Topic-localization#uo-getusercodepage) · [Français](FR-UO-Topic-localization#uo-getusercodepage) · [Italiano](IT-UO-Topic-localization#uo-getusercodepage) · [Español](ES-UO-Topic-localization#uo-getusercodepage) · [繁體中文](ZH-TW-UO-Topic-localization#uo-getusercodepage) · [日本語](JA-UO-Topic-localization#uo-getusercodepage) · [한국어](KO-UO-Topic-localization#uo-getusercodepage)
+
+<a name="uo-getusercodepage-c-сигнатури"></a>
+### C#-сигнатури
+
+```csharp
+int UO.GetUserCodepage();
+```
+
+Повертає Encoding.Default.CodePage без читання налаштувань профілю.
+
+<a name="uo-getusercodepage-параметри"></a>
+### Параметри
+
+Параметрів немає.
+
+<a name="uo-getusercodepage-повернене-значення"></a>
+### Повернене значення
+
+int — Encoding.Default.CodePage поточного процесу. Це кодування .NET, а не вибране кодування мови UO.
+
+<a name="uo-getusercodepage-поведінка"></a>
+### Поведінка
+
+- Повертає Encoding.Default.CodePage без читання налаштувань профілю. Значення залежить від середовища .NET; його не можна вважати гарантовано Windows ANSI.
+- Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
+
+<a name="uo-getusercodepage-самостійні-c-скрипти"></a>
+### Самостійні C#-скрипти
+
+Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
+
+<a name="uo-getusercodepage-1-прямий-виклик--прямий-скрипт"></a>
+#### 1. Прямий виклик – прямий скрипт
+
+**Параметри та порядок виконання:**
+
+- Повертає Encoding.Default.CodePage без читання налаштувань профілю.
+
+```csharp
+UO.Print(UO.GetUserCodepage());
+```
+
+<a name="uo-getusercodepage-2-явний-варіант--функція-сценарію"></a>
+#### 2. Явний варіант – функція сценарію
+
+**Параметри та порядок виконання:**
+
+- Повертає Encoding.Default.CodePage без читання налаштувань профілю. Значення залежить від середовища .NET; його не можна вважати гарантовано Windows ANSI.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var codepage = UO.GetUserCodepage();
+    if (Truth(codepage == 65001))
+    {
+        UO.Print("UTF-8");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getusercodepage-3-повна-допоміжна-функція--клас-сценарію"></a>
+#### 3. Повна допоміжна функція – клас сценарію
+
+**Параметри та порядок виконання:**
+
+- Читає поточний локальний стан. Пакету, target та автоматичного оновлення немає; окремі читання можуть бачити різні стани.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GetUserCodepage();
+        UO.Wait(500);
+        var after = UO.GetUserCodepage();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
 ```

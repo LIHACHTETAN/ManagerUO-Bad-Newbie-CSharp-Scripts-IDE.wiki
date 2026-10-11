@@ -7,21 +7,21 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](IT-API-UO-AddObject)
+### [UO.AddObject](IT-UO-Topic-items#uo-addobject)
 
 [Oggetti](IT-UO-Topic-items)
 
 L'elenco degli oggetti si trova nella scheda Oggetti.
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](IT-API-UO-EasyObject)
+### [UO.EasyObject](IT-UO-Topic-items#uo-easyobject)
 
 [Oggetti](IT-UO-Topic-items)
 
 Emette il seriale dell'oggetto in formato EasyUO.
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](IT-API-UO-UserObject)
+### [UO.UserObject](IT-UO-Topic-items-Part-2#uo-userobject)
 
 [Oggetti](IT-UO-Topic-items)
 

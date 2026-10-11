@@ -4,14 +4,14 @@
 
 [Главная](RU-Home) · [Каталоги](RU-Reference-Catalogs) · [API по задачам](RU-UO-API-by-Topic)
 
-[UO.Buy](RU-API-UO-Buy) · [UO.Sell](RU-API-UO-Sell) · [UO.AutoBuy](RU-API-UO-AutoBuy) · [UO.AutoBuyEx](RU-API-UO-AutoBuyEx) · [UO.AutoSell](RU-API-UO-AutoSell) · [UO.ClearShopList](RU-API-UO-ClearShopList) · [UO.GetShopList](RU-API-UO-GetShopList) · [UO.SendShopReply](RU-API-UO-SendShopReply)
+[UO.Buy](RU-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](RU-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](RU-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](RU-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](RU-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](RU-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](RU-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](RU-UO-Topic-shops-vendors#uo-sendshopreply)
 
 ## Что именно называют списком
 
 - **Именованные списки Bad Newbie** — ваши наборы правил покупки/продажи в настройках профиля. В разделе покупки либо продажи создайте список, задайте имя, добавьте предметы и включите нужные списки. Название набора выбирает пользователь; общего каталога названий для всех нет.
 - **Правила Buy/AutoBuy и Sell/AutoSell** — изменения основного списка (Default). Аргумент name у Buy/AutoBuyEx — фильтр имени товара, НЕ имя списка. Через эти аргументы нельзя выбрать произвольный именованный набор. Новые правила включаются и сохраняются в профиле.
 - **GetShopList** — строки уже открытого окна NPC-продавца, а не список ваших сохранённых правил. Если окна нет, массив пуст. ShopBuyRestock/Rstk — слой 26 продавца, НЕ правило покупки и не функция открытия магазина.
-- **AllPrice/MassPriceMove** — установка цены товарам личного продавца. Это другой сценарий; см. [UO.AllPrice](RU-API-UO-AllPrice) и [UO.MassPriceMove](RU-API-UO-MassPriceMove).
+- **AllPrice/MassPriceMove** — установка цены товарам личного продавца. Это другой сценарий; см. [UO.AllPrice](RU-UO-Topic-shops-vendors#uo-allprice) и [UO.MassPriceMove](RU-UO-Topic-shops-vendors#uo-masspricemove).
 
 ## Порядок действий
 

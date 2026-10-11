@@ -4,7 +4,7 @@
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)
 
-- [UO.GetX](DE-API-UO-GetX)
-- [UO.GetY](DE-API-UO-GetY)
-- [UO.NewMoveXY](DE-API-UO-NewMoveXY)
-- [UO.Print](DE-API-UO-Print)
+- [UO.GetX](DE-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](DE-UO-Topic-world-geometry#uo-gety)
+- [UO.NewMoveXY](DE-UO-Topic-movement#uo-newmovexy)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print)

@@ -10,29 +10,29 @@ Charaktersprache, Emotionen, Chatkanäle und Filter. Der lokale Nachrichtendruck
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| Say | [UO.Say](DE-API-UO-Say) |
-| SayU | [UO.SayU](DE-API-UO-SayU) |
-| UOSay | [UO.UOSay](DE-API-UO-UOSay) |
-| Emote | [UO.EmoteAction](DE-API-UO-EmoteAction) · [UO.Bow](DE-API-UO-Bow) · [UO.Salute](DE-API-UO-Salute) |
-| Speech Filters | [UO.FilterSpeech](DE-API-UO-FilterSpeech) |
-| Global Chat | [UO.GlobalChatSendMsg](DE-API-UO-GlobalChatSendMsg) · [UO.GlobalChatActiveChannel](DE-API-UO-GlobalChatActiveChannel) |
-| Channels | [UO.GlobalChatChannelsList](DE-API-UO-GlobalChatChannelsList) · [UO.GlobalChatJoinChannel](DE-API-UO-GlobalChatJoinChannel) · [UO.GlobalChatLeaveChannel](DE-API-UO-GlobalChatLeaveChannel) |
-| Ignore Users | [UO.AddChatUserIgnore](DE-API-UO-AddChatUserIgnore) · [UO.ClearChatUserIgnore](DE-API-UO-ClearChatUserIgnore) |
+| Say | [UO.Say](DE-UO-Topic-speech-chat#uo-say) |
+| SayU | [UO.SayU](DE-UO-Topic-speech-chat#uo-sayu) |
+| UOSay | [UO.UOSay](DE-UO-Topic-speech-chat#uo-uosay) |
+| Emote | [UO.EmoteAction](DE-UO-Topic-speech-chat#uo-emoteaction) · [UO.Bow](DE-UO-Topic-speech-chat#uo-bow) · [UO.Salute](DE-UO-Topic-speech-chat#uo-salute) |
+| Speech Filters | [UO.FilterSpeech](DE-UO-Topic-speech-chat#uo-filterspeech) |
+| Global Chat | [UO.GlobalChatSendMsg](DE-UO-Topic-speech-chat#uo-globalchatsendmsg) · [UO.GlobalChatActiveChannel](DE-UO-Topic-speech-chat#uo-globalchatactivechannel) |
+| Channels | [UO.GlobalChatChannelsList](DE-UO-Topic-speech-chat#uo-globalchatchannelslist) · [UO.GlobalChatJoinChannel](DE-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [UO.GlobalChatLeaveChannel](DE-UO-Topic-speech-chat#uo-globalchatleavechannel) |
+| Ignore Users | [UO.AddChatUserIgnore](DE-UO-Topic-speech-chat#uo-addchatuserignore) · [UO.ClearChatUserIgnore](DE-UO-Topic-speech-chat#uo-clearchatuserignore) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Rede
 
-[UO.Say](DE-API-UO-Say) · [UO.SayU](DE-API-UO-SayU) · [UO.UOSay](DE-API-UO-UOSay) · [UO.UOSayColor](DE-API-UO-UOSayColor) · [UO.Msg](DE-API-UO-Msg) · [UO.UOAMessage](DE-API-UO-UOAMessage) · [UO.FixTalk](DE-API-UO-FixTalk)
+[UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.SayU](DE-UO-Topic-speech-chat#uo-sayu) · [UO.UOSay](DE-UO-Topic-speech-chat#uo-uosay) · [UO.UOSayColor](DE-UO-Topic-speech-chat#uo-uosaycolor) · [UO.Msg](DE-UO-Topic-speech-chat#uo-msg) · [UO.UOAMessage](DE-UO-Topic-speech-chat#uo-uoamessage) · [UO.FixTalk](DE-UO-Topic-speech-chat#uo-fixtalk)
 
 ### Emote
 
-[UO.Bow](DE-API-UO-Bow) · [UO.Salute](DE-API-UO-Salute) · [UO.EmoteAction](DE-API-UO-EmoteAction)
+[UO.Bow](DE-UO-Topic-speech-chat#uo-bow) · [UO.Salute](DE-UO-Topic-speech-chat#uo-salute) · [UO.EmoteAction](DE-UO-Topic-speech-chat#uo-emoteaction)
 
 ### Filter / Kanäle
 
-[UO.FilterSpeech](DE-API-UO-FilterSpeech) · [UO.AddChatUserIgnore](DE-API-UO-AddChatUserIgnore) · [UO.ClearChatUserIgnore](DE-API-UO-ClearChatUserIgnore) · [UO.GlobalChatActiveChannel](DE-API-UO-GlobalChatActiveChannel) · [UO.GlobalChatChannelsList](DE-API-UO-GlobalChatChannelsList) · [UO.GlobalChatJoinChannel](DE-API-UO-GlobalChatJoinChannel) · [UO.GlobalChatLeaveChannel](DE-API-UO-GlobalChatLeaveChannel) · [UO.GlobalChatSendMsg](DE-API-UO-GlobalChatSendMsg)
+[UO.FilterSpeech](DE-UO-Topic-speech-chat#uo-filterspeech) · [UO.AddChatUserIgnore](DE-UO-Topic-speech-chat#uo-addchatuserignore) · [UO.ClearChatUserIgnore](DE-UO-Topic-speech-chat#uo-clearchatuserignore) · [UO.GlobalChatActiveChannel](DE-UO-Topic-speech-chat#uo-globalchatactivechannel) · [UO.GlobalChatChannelsList](DE-UO-Topic-speech-chat#uo-globalchatchannelslist) · [UO.GlobalChatJoinChannel](DE-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [UO.GlobalChatLeaveChannel](DE-UO-Topic-speech-chat#uo-globalchatleavechannel) · [UO.GlobalChatSendMsg](DE-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 ## Beispiele zum Thema
 
@@ -40,7 +40,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.Say
 
-[Parameter, Ergebnis und alle Szenarien](DE-API-UO-Say)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-speech-chat#uo-say)
 
 ```csharp
 if (Truth(UO.Connected()))
@@ -53,8 +53,2017 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GlobalChatSendMsg
 
-[Parameter, Ergebnis und alle Szenarien](DE-API-UO-GlobalChatSendMsg)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 ```csharp
 UO.GlobalChatSendMsg("Hello");
+```
+
+## Vollständige Befehlsreferenz
+
+---
+
+<a name="uo-addchatuserignore"></a>
+## UO.AddChatUserIgnore
+
+[Українська](UO-Topic-speech-chat#uo-addchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uo-addchatuserignore) · [English](EN-UO-Topic-speech-chat#uo-addchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uo-addchatuserignore) · [Français](FR-UO-Topic-speech-chat#uo-addchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uo-addchatuserignore) · [Español](ES-UO-Topic-speech-chat#uo-addchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-addchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uo-addchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uo-addchatuserignore)
+
+<a name="uo-addchatuserignore-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.AddChatUserIgnore(object? arg0);
+```
+
+Fügt den Namen des Absenders zur Filterliste für lokale Protokollnachrichten hinzu. Der Filter arbeitet auf diesem Client und sendet keine Anfrage an den Server.
+
+<a name="uo-addchatuserignore-parameter"></a>
+### Parameter
+
+- `UserName` ist der Name des Protokollabsenders. Ein Wert, der leer ist oder Leerzeichen enthält, wird ignoriert; Randräume werden entfernt.
+
+<a name="uo-addchatuserignore-rückgabewert"></a>
+### Rückgabewert
+
+`void`. Der Befehl gibt keine erfolgreiche Hinzufügung zurück.
+
+<a name="uo-addchatuserignore-verhalten"></a>
+### Verhalten
+
+- Beim Vergleich des Absendernamens wird die Groß-/Kleinschreibung nicht beachtet. Nachrichten von einem übereinstimmenden Namen werden von einem lokalen Protokollfilter ausgeblendet; Dadurch wird kein Spieler auf dem Server blockiert. `UO.ClearChatUserIgnore()` löscht die gesamte lokale Namensliste. Durch das Löschen des Filters werden Datensätze, die bereits von der Anzeige ausgeschlossen wurden, nicht wiederhergestellt.
+
+<a name="uo-addchatuserignore-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-addchatuserignore-1-neue-protokolleinträge-unter-diesem-namen-im-aktuellen-mandanten-ausblenden---direktes-drehbuch"></a>
+#### 1. Neue Protokolleinträge unter diesem Namen im aktuellen Mandanten ausblenden. - direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Neue Protokolleinträge unter diesem Namen im aktuellen Mandanten ausblenden.
+
+```csharp
+UO.AddChatUserIgnore("ExampleVendor");
+```
+
+<a name="uo-addchatuserignore-2-übergeben-sie-den-namen-über-eine-string-variable---skriptfunktion"></a>
+#### 2. Übergeben Sie den Namen über eine String-Variable. - Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Übergeben Sie den Namen über eine String-Variable.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var sender = "ExampleVendor";
+    UO.AddChatUserIgnore(sender);
+    return null;
+}
+```
+
+<a name="uo-addchatuserignore-3-fügen-sie-dem-lokalen-filter-zwei-namen-hinzu-der-anruf-blockiert-sie-nicht-auf-dem-server---skriptklasse"></a>
+#### 3. Fügen Sie dem lokalen Filter zwei Namen hinzu; Der Anruf blockiert sie nicht auf dem Server. - Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Fügen Sie dem lokalen Filter zwei Namen hinzu; Der Anruf blockiert sie nicht auf dem Server.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AddChatUserIgnore("ExampleVendor");
+        UO.AddChatUserIgnore("ExamplePlayer");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-bow"></a>
+## UO.Bow
+
+[Українська](UO-Topic-speech-chat#uo-bow) · [Русский](RU-UO-Topic-speech-chat#uo-bow) · [English](EN-UO-Topic-speech-chat#uo-bow) · [Deutsch](DE-UO-Topic-speech-chat#uo-bow) · [Français](FR-UO-Topic-speech-chat#uo-bow) · [Italiano](IT-UO-Topic-speech-chat#uo-bow) · [Español](ES-UO-Topic-speech-chat#uo-bow) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-bow) · [日本語](JA-UO-Topic-speech-chat#uo-bow) · [한국어](KO-UO-Topic-speech-chat#uo-bow)
+
+<a name="uo-bow-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.Bow();
+```
+
+Sendet die Aktion des Bogencharakters über GameActions.EmoteAction.
+
+<a name="uo-bow-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-bow-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Rückgabewert.
+
+<a name="uo-bow-verhalten"></a>
+### Verhalten
+
+- Dies ist die Animation/Aktion des Charakters. Der Befehl gibt keine Serverbestätigung zurück und wartet nicht auf den Abschluss der Animation.
+
+<a name="uo-bow-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-bow-1-bow--direktes-drehbuch"></a>
+#### 1. Bow – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Schicken Sie eine Verbeugung.
+
+```csharp
+UO.Bow();
+```
+
+<a name="uo-bow-2-verbeugen-sie-sich-beim-verbinden--skriptfunktion"></a>
+#### 2. Verbeugen Sie sich beim Verbinden – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Vor dem Absenden der Aktion wird die Verbindung überprüft.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.Connected()))
+    {
+        UO.Bow();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-bow-3-hallo-prozedur--skriptklasse"></a>
+#### 3. Hallo Prozedur – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Die vollständig deklarierte Prozedur löst dieselbe Aktion aus.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        Greet();
+        return null;
+    }
+
+    void Greet()
+    {
+        UO.Bow();
+    }
+}
+```
+
+---
+
+<a name="uo-clearchatuserignore"></a>
+## UO.ClearChatUserIgnore
+
+[Українська](UO-Topic-speech-chat#uo-clearchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uo-clearchatuserignore) · [English](EN-UO-Topic-speech-chat#uo-clearchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uo-clearchatuserignore) · [Français](FR-UO-Topic-speech-chat#uo-clearchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uo-clearchatuserignore) · [Español](ES-UO-Topic-speech-chat#uo-clearchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-clearchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uo-clearchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uo-clearchatuserignore)
+
+<a name="uo-clearchatuserignore-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.ClearChatUserIgnore();
+```
+
+Entfernt alle Filter für Absendernamen, bei denen die Groß-/Kleinschreibung nicht berücksichtigt wird JournalManager.
+
+<a name="uo-clearchatuserignore-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-clearchatuserignore-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Rückgabewert.
+
+<a name="uo-clearchatuserignore-verhalten"></a>
+### Verhalten
+
+- Durch das Entfernen von Filtern werden keine Verlaufseinträge gelöscht oder AddJournalIgnore-Textfilter aufgehoben.
+
+<a name="uo-clearchatuserignore-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-clearchatuserignore-1-status-löschen--direktes-skript"></a>
+#### 1. Status löschen – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Entfernt alle Filter für Absendernamen, bei denen die Groß-/Kleinschreibung nicht berücksichtigt wird JournalManager.
+
+```csharp
+UO.ClearChatUserIgnore();
+```
+
+<a name="uo-clearchatuserignore-2-nach-dem-setup-löschen--skriptfunktion"></a>
+#### 2. Nach dem Setup löschen – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Aktivieren Sie die Anzeige von Nachrichten im Namen des Anbieters erneut.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AddChatUserIgnore("Vendor");
+    UO.ClearChatUserIgnore();
+    return null;
+}
+```
+
+<a name="uo-clearchatuserignore-3-re-purge--skriptklasse"></a>
+#### 3. Re-Purge – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Das Löschen eines leeren Satzes ist akzeptabel und erstellt keine neue Einstellung.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ClearChatUserIgnore();
+        UO.ClearChatUserIgnore();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-emoteaction"></a>
+## UO.EmoteAction
+
+[Українська](UO-Topic-speech-chat#uo-emoteaction) · [Русский](RU-UO-Topic-speech-chat#uo-emoteaction) · [English](EN-UO-Topic-speech-chat#uo-emoteaction) · [Deutsch](DE-UO-Topic-speech-chat#uo-emoteaction) · [Français](FR-UO-Topic-speech-chat#uo-emoteaction) · [Italiano](IT-UO-Topic-speech-chat#uo-emoteaction) · [Español](ES-UO-Topic-speech-chat#uo-emoteaction) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-emoteaction) · [日本語](JA-UO-Topic-speech-chat#uo-emoteaction) · [한국어](KO-UO-Topic-speech-chat#uo-emoteaction)
+
+<a name="uo-emoteaction-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.EmoteAction(object? arg0);
+```
+
+Sendet den Namen der Zeichenaktion/Animationszeichenfolge an GameActions.EmoteAction.
+
+<a name="uo-emoteaction-parameter"></a>
+### Parameter
+
+- `action` – Aktionsname, z. B. Verbeugung oder Salut; umgewandelt in string. Die Aktionserkennung erfolgt durch GameActions.
+
+<a name="uo-emoteaction-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Rückgabewert.
+
+<a name="uo-emoteaction-verhalten"></a>
+### Verhalten
+
+- Dies ist eine Charakteraktion, nicht das Abdrucken einer Phrase in einer Zeitschrift. Der Befehl gibt keine Serverbestätigung zurück und wartet nicht auf eine Animation.
+
+<a name="uo-emoteaction-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-emoteaction-1-bow--direktes-drehbuch"></a>
+#### 1. Bow – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Der Aktionsname ist „bow“.
+
+```csharp
+UO.EmoteAction("bow");
+```
+
+<a name="uo-emoteaction-2-willkommen--skriptfunktion"></a>
+#### 2. Willkommen – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Der Aktionsname salute wird übergeben.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.EmoteAction("salute");
+    return null;
+}
+```
+
+<a name="uo-emoteaction-3-name-aus-variable--skriptklasse"></a>
+#### 3. Name aus Variable – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Die Aktionszeichenfolge wird ohne Zuweisung eines Objektziels übergeben.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var action = "bow";
+        UO.EmoteAction(action);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-filterspeech"></a>
+## UO.FilterSpeech
+
+[Українська](UO-Topic-speech-chat#uo-filterspeech) · [Русский](RU-UO-Topic-speech-chat#uo-filterspeech) · [English](EN-UO-Topic-speech-chat#uo-filterspeech) · [Deutsch](DE-UO-Topic-speech-chat#uo-filterspeech) · [Français](FR-UO-Topic-speech-chat#uo-filterspeech) · [Italiano](IT-UO-Topic-speech-chat#uo-filterspeech) · [Español](ES-UO-Topic-speech-chat#uo-filterspeech) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-filterspeech) · [日本語](JA-UO-Topic-speech-chat#uo-filterspeech) · [한국어](KO-UO-Topic-speech-chat#uo-filterspeech)
+
+<a name="uo-filterspeech-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.FilterSpeech();
+void UO.FilterSpeech(object? arg0);
+```
+
+Aktiviert oder deaktiviert den Client-Sprachfilter.
+
+<a name="uo-filterspeech-parameter"></a>
+### Parameter
+
+- `enabled` – Optionaler Wert: ohne Argument ist der Filter aktiviert; 0 schaltet sich aus, int ungleich Null schaltet ein.
+
+<a name="uo-filterspeech-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Rückgabewert.
+
+<a name="uo-filterspeech-verhalten"></a>
+### Verhalten
+
+- Schreibt das normalisierte Flag in den Laufzeitstatus und übergibt es an den Manager. Der Filter beeinflusst die Verarbeitung des Clients; Serverereignisse und andere Protokolleinstellungen bleiben getrennt.
+
+<a name="uo-filterspeech-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-filterspeech-1-ohne-argument-aktivieren--direktes-skript"></a>
+#### 1. Ohne Argument aktivieren – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Eine Anzahl von Argumenten von Null bedeutet „Einschließen“, nicht „Lesen“.
+
+```csharp
+UO.FilterSpeech();
+```
+
+<a name="uo-filterspeech-2-ausschalten--skriptfunktion"></a>
+#### 2. Ausschalten – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Ein explizites 0 schaltet den Client-Filter aus.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.FilterSpeech(0);
+    return null;
+}
+```
+
+<a name="uo-filterspeech-3-einschalten-und-dann-ausschalten--skriptklasse"></a>
+#### 3. Einschalten und dann ausschalten – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Der Filter schaltet sich ein und kehrt deutlich in den Aus-Zustand zurück.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.FilterSpeech(1);
+        UO.FilterSpeech(0);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-fixtalk"></a>
+## UO.FixTalk
+
+[Українська](UO-Topic-speech-chat#uo-fixtalk) · [Русский](RU-UO-Topic-speech-chat#uo-fixtalk) · [English](EN-UO-Topic-speech-chat#uo-fixtalk) · [Deutsch](DE-UO-Topic-speech-chat#uo-fixtalk) · [Français](FR-UO-Topic-speech-chat#uo-fixtalk) · [Italiano](IT-UO-Topic-speech-chat#uo-fixtalk) · [Español](ES-UO-Topic-speech-chat#uo-fixtalk) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-fixtalk) · [日本語](JA-UO-Topic-speech-chat#uo-fixtalk) · [한국어](KO-UO-Topic-speech-chat#uo-fixtalk)
+
+<a name="uo-fixtalk-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.FixTalk();
+```
+
+Gibt einen Hinweis aus, dass der ältere native Client-Patch FixTalk von ClassicUO nicht benötigt wird.
+
+<a name="uo-fixtalk-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-fixtalk-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Rückgabewert.
+
+<a name="uo-fixtalk-verhalten"></a>
+### Verhalten
+
+- Der Zweig ExecuteLegacyManualAlias ruft nur SystemMessage auf. Bewegung, Sprache, Container oder Netzwerkprotokoll werden nicht korrigiert.
+
+<a name="uo-fixtalk-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-fixtalk-1-kompatibilitätshinweis--direct-script"></a>
+#### 1. Kompatibilitätshinweis – Direct Script
+
+**Parameter und Ablauf:**
+
+- Die Meldung beschreibt, dass der alte Patch nicht benötigt wird.
+
+```csharp
+UO.FixTalk();
+```
+
+<a name="uo-fixtalk-2-prozedur-aufrufen--skriptfunktion"></a>
+#### 2. Prozedur aufrufen – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Das Kompatibilitätsverfahren verändert die Spielwelt nicht.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    CompatibilityNotice();
+    return null;
+}
+
+void CompatibilityNotice()
+{
+    UO.FixTalk();
+}
+```
+
+<a name="uo-fixtalk-3-skriptfortsetzung--skriptklasse"></a>
+#### 3. Skriptfortsetzung – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Nach der Diagnosemeldung wird die Ausführung fortgesetzt.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.FixTalk();
+        UO.Print("continued");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-globalchatactivechannel"></a>
+## UO.GlobalChatActiveChannel
+
+[Українська](UO-Topic-speech-chat#uo-globalchatactivechannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatactivechannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatactivechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatactivechannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatactivechannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatactivechannel)
+
+<a name="uo-globalchatactivechannel-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+dynamic UO.GlobalChatActiveChannel();
+```
+
+Liest ChatManager.CurrentChannelName.
+
+<a name="uo-globalchatactivechannel-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-globalchatactivechannel-rückgabewert"></a>
+### Rückgabewert
+
+string - CurrentChannelName oder eine leere Zeile, wenn der Kanal nicht ausgewählt ist.
+
+<a name="uo-globalchatactivechannel-verhalten"></a>
+### Verhalten
+
+- Liest ChatManager.CurrentChannelName. Leere Zeile – kein Name, kein Fehlercode; der Kanal selbst ist nicht eingetragen.
+- Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
+
+<a name="uo-globalchatactivechannel-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-globalchatactivechannel-1-direkter-aufruf--direktes-skript"></a>
+#### 1. Direkter Aufruf – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Liest ChatManager.CurrentChannelName.
+
+```csharp
+UO.Print(UO.GlobalChatActiveChannel());
+```
+
+<a name="uo-globalchatactivechannel-2-explizite-option--skriptfunktion"></a>
+#### 2. Explizite Option – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Liest ChatManager.CurrentChannelName. Leere Zeile – kein Name, kein Fehlercode; der Kanal selbst ist nicht eingetragen.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var channel = UO.GlobalChatActiveChannel();
+    if (Truth(Len(channel) > 0))
+    {
+        UO.Print(channel);
+    }
+
+    return null;
+}
+
+int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-globalchatactivechannel-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GlobalChatActiveChannel();
+        UO.Wait(500);
+        var after = UO.GlobalChatActiveChannel();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-globalchatchannelslist"></a>
+## UO.GlobalChatChannelsList
+
+[Українська](UO-Topic-speech-chat#uo-globalchatchannelslist) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatchannelslist) · [English](EN-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Français](FR-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Español](ES-UO-Topic-speech-chat#uo-globalchatchannelslist) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatchannelslist) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatchannelslist) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatchannelslist)
+
+<a name="uo-globalchatchannelslist-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+dynamic UO.GlobalChatChannelsList();
+```
+
+Bridge gibt ChatManager.Channels.Keys.OrderBy(name => name) zurück.
+
+<a name="uo-globalchatchannelslist-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-globalchatchannelslist-rückgabewert"></a>
+### Rückgabewert
+
+Array von Kanalnamenszeichenfolgen, sortiert nach Namen. Eine leere lokale Tabelle erzeugt ein leeres Array.
+
+<a name="uo-globalchatchannelslist-verhalten"></a>
+### Verhalten
+
+- Bridge gibt ChatManager.Channels.Keys.OrderBy(name => name) zurück. Die Liste ist dem Client bekannt und möglicherweise nicht vollständig, bis der Server aktualisiert wird.
+- Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
+
+<a name="uo-globalchatchannelslist-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-globalchatchannelslist-1-direkter-aufruf--direktes-skript"></a>
+#### 1. Direkter Aufruf – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Bridge gibt ChatManager.Channels.Keys.OrderBy(name => name) zurück.
+
+```csharp
+var channels = UO.GlobalChatChannelsList();
+UO.Print(UO.GetArrayLength(channels));
+```
+
+<a name="uo-globalchatchannelslist-2-explizite-option--skriptfunktion"></a>
+#### 2. Explizite Option – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Bridge gibt ChatManager.Channels.Keys.OrderBy(name => name) zurück. Die Liste ist dem Client bekannt und möglicherweise nicht vollständig, bis der Server aktualisiert wird.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var channels = UO.GlobalChatChannelsList();
+    if (Truth(UO.GetArrayLength(channels) > 0))
+    {
+        UO.Print(channels[0]);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-globalchatchannelslist-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Liest den aktuellen lokalen Status. Es gibt kein Paket, Ziel oder automatische Aktualisierung; Einzelne Lesevorgänge können unterschiedliche Zustände aufweisen.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.GlobalChatChannelsList();
+        UO.Wait(500);
+        var after = UO.GlobalChatChannelsList();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-globalchatjoinchannel"></a>
+## UO.GlobalChatJoinChannel
+
+[Українська](UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatjoinchannel)
+
+<a name="uo-globalchatjoinchannel-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.GlobalChatJoinChannel(object? arg0);
+```
+
+Fordert den Zugang zum globalen Chat-Kanal an.
+
+<a name="uo-globalchatjoinchannel-parameter"></a>
+### Parameter
+
+- `ChName` – Text bis ToString; als übermittelt gespeichert.
+
+<a name="uo-globalchatjoinchannel-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt nicht die Aktion des Servers.
+
+<a name="uo-globalchatjoinchannel-verhalten"></a>
+### Verhalten
+
+- Sendet einen Send_ChatJoinCommand mit dem angegebenen Kanalnamen. Das Vorhandensein eines Kanals und die Zugangsberechtigung werden vom Server bestimmt. Der Name des lokal aktiven Kanals wird separat gelesen.
+- Bridge sendet die Anfrage im Game-Stream. Es gelten die Serverregeln; Es gibt kein eingebautes Warten auf Bestätigung.
+
+<a name="uo-globalchatjoinchannel-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-globalchatjoinchannel-1-direkter-aufruf--direktes-skript"></a>
+#### 1. Direkter Aufruf – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Fordert den Zugang zum globalen Chat-Kanal an.
+
+```csharp
+UO.GlobalChatJoinChannel("General");
+```
+
+<a name="uo-globalchatjoinchannel-2-explizite-option--skriptfunktion"></a>
+#### 2. Explizite Option – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Sendet einen Send_ChatJoinCommand mit dem angegebenen Kanalnamen. Das Vorhandensein eines Kanals und die Zugangsberechtigung werden vom Server bestimmt. Der Name des lokal aktiven Kanals wird separat gelesen.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var message = "General";
+    if (Truth(UO.IsOnline()))
+    {
+        UO.GlobalChatJoinChannel(message);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-globalchatjoinchannel-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bridge sendet die Anfrage im Game-Stream. Es gelten die Serverregeln; Es gibt kein eingebautes Warten auf Bestätigung.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        SendText("General");
+        return null;
+    }
+
+    void SendText(dynamic message)
+    {
+        if (Truth(Len(message) > 0))
+        {
+            UO.GlobalChatJoinChannel(message);
+        }
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-globalchatleavechannel"></a>
+## UO.GlobalChatLeaveChannel
+
+[Українська](UO-Topic-speech-chat#uo-globalchatleavechannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatleavechannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatleavechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatleavechannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatleavechannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatleavechannel)
+
+<a name="uo-globalchatleavechannel-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.GlobalChatLeaveChannel();
+```
+
+Anfragen zum Verlassen des globalen Chat-Kanals.
+
+<a name="uo-globalchatleavechannel-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-globalchatleavechannel-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt nicht die Aktion des Servers.
+
+<a name="uo-globalchatleavechannel-verhalten"></a>
+### Verhalten
+
+- GlobalChatLeave sendet Send_ChatLeaveChannelCommand. Der Name des lokalen Kanals ändert sich, nachdem die Chat-Daten verarbeitet wurden.
+- In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
+
+<a name="uo-globalchatleavechannel-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-globalchatleavechannel-1-direkter-aufruf--direktes-skript"></a>
+#### 1. Direkter Aufruf – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Anfragen zum Verlassen des globalen Chat-Kanals.
+
+```csharp
+UO.GlobalChatLeaveChannel();
+```
+
+<a name="uo-globalchatleavechannel-2-explizite-option--skriptfunktion"></a>
+#### 2. Explizite Option – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- GlobalChatLeave sendet Send_ChatLeaveChannelCommand. Der Name des lokalen Kanals ändert sich, nachdem die Chat-Daten verarbeitet wurden.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.GlobalChatActiveChannel());
+    UO.GlobalChatLeaveChannel();
+    return null;
+}
+```
+
+<a name="uo-globalchatleavechannel-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.GlobalChatLeaveChannel();
+        UO.Wait(500);
+        UO.Print(UO.GlobalChatActiveChannel());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-globalchatsendmsg"></a>
+## UO.GlobalChatSendMsg
+
+[Українська](UO-Topic-speech-chat#uo-globalchatsendmsg) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatsendmsg) · [English](EN-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Français](FR-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Español](ES-UO-Topic-speech-chat#uo-globalchatsendmsg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatsendmsg) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatsendmsg) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatsendmsg)
+
+<a name="uo-globalchatsendmsg-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.GlobalChatSendMsg(object? arg0);
+```
+
+Sendet eine Nachricht an den globalen Chat.
+
+<a name="uo-globalchatsendmsg-parameter"></a>
+### Parameter
+
+- `MsgText` – Text bis ToString; als übermittelt gespeichert.
+
+<a name="uo-globalchatsendmsg-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt nicht die Aktion des Servers.
+
+<a name="uo-globalchatsendmsg-verhalten"></a>
+### Verhalten
+
+- Sendet einen Send_ChatMessageCommand mit dem übertragenen Text. Der Kanal verwendet den Client/Server-Chatstatus; Das Team wählt den Kanal nicht selbst aus.
+- Bridge sendet die Anfrage im Game-Stream. Es gelten die Serverregeln; Es gibt kein eingebautes Warten auf Bestätigung.
+
+<a name="uo-globalchatsendmsg-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-globalchatsendmsg-1-direkter-aufruf--direktes-skript"></a>
+#### 1. Direkter Aufruf – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Sendet eine Nachricht an den globalen Chat.
+
+```csharp
+UO.GlobalChatSendMsg("Hello");
+```
+
+<a name="uo-globalchatsendmsg-2-explizite-option--skriptfunktion"></a>
+#### 2. Explizite Option – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Sendet einen Send_ChatMessageCommand mit dem übertragenen Text. Der Kanal verwendet den Client/Server-Chatstatus; Das Team wählt den Kanal nicht selbst aus.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var message = "Hello";
+    if (Truth(UO.IsOnline()))
+    {
+        UO.GlobalChatSendMsg(message);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-globalchatsendmsg-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bridge sendet die Anfrage im Game-Stream. Es gelten die Serverregeln; Es gibt kein eingebautes Warten auf Bestätigung.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        SendText("Hello");
+        return null;
+    }
+
+    void SendText(dynamic message)
+    {
+        if (Truth(Len(message) > 0))
+        {
+            UO.GlobalChatSendMsg(message);
+        }
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-msg"></a>
+## UO.Msg
+
+[Українська](UO-Topic-speech-chat#uo-msg) · [Русский](RU-UO-Topic-speech-chat#uo-msg) · [English](EN-UO-Topic-speech-chat#uo-msg) · [Deutsch](DE-UO-Topic-speech-chat#uo-msg) · [Français](FR-UO-Topic-speech-chat#uo-msg) · [Italiano](IT-UO-Topic-speech-chat#uo-msg) · [Español](ES-UO-Topic-speech-chat#uo-msg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-msg) · [日本語](JA-UO-Topic-speech-chat#uo-msg) · [한국어](KO-UO-Topic-speech-chat#uo-msg)
+
+<a name="uo-msg-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.Msg(object? arg0);
+```
+
+Zeigt eine lokale Meldung über den Skriptfortschritt oder die Stoppbedingung an. Du siehst es, nicht andere Spieler.
+
+<a name="uo-msg-parameter"></a>
+### Parameter
+
+<a name="uo-msg-rückgabewert"></a>
+### Rückgabewert
+
+Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige Anweisung C# geschrieben; Das Ergebnis ist nicht zuordenbar oder überprüfbar. Das Ausfüllen der Abrechnung stellt keine Bestätigung des Spielservers dar.
+
+<a name="uo-msg-verhalten"></a>
+### Verhalten
+
+- Die Nachricht wird im unteren linken Bereich des Spielfensters und im lokalen Protokoll angezeigt. Eine Kopie ist im Ausgang IDE verfügbar. Aktivieren Sie im allgemeinen Protokoll des Managers den Skriptnachrichtenfilter: Der Eintrag ist ohne das Spielfenster verfügbar. Der Nachrichtenfilter des Serversystems wählt solche Datensätze nicht aus. Das Netzwerk-Sprachpaket wird nicht gesendet. Für die Inschrift über dem Kopf steht UO.CharPrint.
+- `UO.Print` fügt einen neuen Eintrag zum Spielnachrichtenprotokoll hinzu: Lesen oder speichern Sie zuerst die gewünschte Suchzeichenfolge/das gewünschte Suchergebnis und zeichnen Sie dann die Diagnosemeldung auf. Zeichnen Sie in einer schnellen Schleife Nachrichten auf, wenn Änderungen auftreten, und nicht bei jeder Iteration.
+- Ohne Farbe wird hue 0x03B2 verwendet. UO.Print(text, color) akzeptiert zuerst Text; UO.ColorPrint(color, text) – Farbe zuerst.
+- Trotz des Servernamens oder der Ähnlichkeit mit einer Netzwerknachricht gibt der Befehl nur lokalen Text aus. Um mit der Welt zu sprechen, verwenden Sie UO.Say.
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
+
+<a name="uo-msg-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-msg-1-kurzbericht--direktes-drehbuch"></a>
+#### 1. Kurzbericht – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- verarbeitet=12 — Demo-Anzahl der bereits verarbeiteten Elemente. Convert.ToString wandelt es in einen String um. In diesem Beispiel wird nur eine Zahl gemeldet. Die Objekte selbst werden nicht übertragen.
+
+```csharp
+var processed = 12;
+UO.Msg("Processed item entries: " + Convert.ToString(processed));
+```
+
+<a name="uo-msg-2-überlastungswarnung--skriptfunktion"></a>
+#### 2. Überlastungswarnung – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Das Gewicht und das Maximum des Zeichens werden gelesen. Ein Null-/unbekanntes Maximum gilt nicht als Überlastung. Wenn Gewicht >= Maximum, wird eine Zeile gedruckt und Main endet; Gegenstände werden nicht weggeworfen.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var weight = UO.Weight();
+    var maximum = UO.MaxWeight();
+    if (Truth(maximum > 0) && Truth(weight >= maximum))
+    {
+        UO.Msg("Too heavy: " + Convert.ToString(weight) + "/" + Convert.ToString(maximum));
+        return null;
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-msg-3-nur-gewichtungsänderungen-melden--skriptklasse"></a>
+#### 3. Nur Gewichtungsänderungen melden – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Main merkt sich das Gewicht, wartet 1000 Millisekunden und ruft das vollständig deklarierte ReportWeight auf. Der Assistent druckt nur, wenn sich das Gewicht geändert hat, und gibt das neue Gewicht für die nächste Überprüfung zurück. Es erzeugt selbst keine Endlosschleife.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var previous = UO.Weight();
+        UO.Wait(1000);
+        previous = ReportWeight(previous, UO.Weight());
+        return null;
+    }
+
+    dynamic ReportWeight(dynamic previous, dynamic current)
+    {
+        if (Truth(previous != current))
+        {
+            UO.Msg("Weight changed: " + Convert.ToString(current));
+        }
+
+        return current;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-salute"></a>
+## UO.Salute
+
+[Українська](UO-Topic-speech-chat#uo-salute) · [Русский](RU-UO-Topic-speech-chat#uo-salute) · [English](EN-UO-Topic-speech-chat#uo-salute) · [Deutsch](DE-UO-Topic-speech-chat#uo-salute) · [Français](FR-UO-Topic-speech-chat#uo-salute) · [Italiano](IT-UO-Topic-speech-chat#uo-salute) · [Español](ES-UO-Topic-speech-chat#uo-salute) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-salute) · [日本語](JA-UO-Topic-speech-chat#uo-salute) · [한국어](KO-UO-Topic-speech-chat#uo-salute)
+
+<a name="uo-salute-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.Salute();
+```
+
+Fordert eine Begrüßungsanimation an.
+
+<a name="uo-salute-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-salute-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt nicht die Aktion des Servers.
+
+<a name="uo-salute-verhalten"></a>
+### Verhalten
+
+- Salute ruft GameActions.EmoteAction("salute") über Invoke auf. Dies ist eine Zeichenaktion, kein UO.Say-Text.
+- In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
+
+<a name="uo-salute-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-salute-1-direkter-aufruf--direktes-skript"></a>
+#### 1. Direkter Aufruf – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Fordert eine Begrüßungsanimation an.
+
+```csharp
+UO.Salute();
+```
+
+<a name="uo-salute-2-explizite-option--skriptfunktion"></a>
+#### 2. Explizite Option – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Salute ruft GameActions.EmoteAction("salute") über Invoke auf. Dies ist eine Zeichenaktion, kein UO.Say-Text.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.IsOnline()))
+    {
+        UO.Salute();
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-salute-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Salute();
+        UO.Wait(1000);
+        UO.Print("Salute requested");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-say"></a>
+## UO.Say
+
+[Українська](UO-Topic-speech-chat#uo-say) · [Русский](RU-UO-Topic-speech-chat#uo-say) · [English](EN-UO-Topic-speech-chat#uo-say) · [Deutsch](DE-UO-Topic-speech-chat#uo-say) · [Français](FR-UO-Topic-speech-chat#uo-say) · [Italiano](IT-UO-Topic-speech-chat#uo-say) · [Español](ES-UO-Topic-speech-chat#uo-say) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-say) · [日本語](JA-UO-Topic-speech-chat#uo-say) · [한국어](KO-UO-Topic-speech-chat#uo-say)
+
+<a name="uo-say-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.Say(object? arg0);
+```
+
+Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
+
+<a name="uo-say-parameter"></a>
+### Parameter
+
+<a name="uo-say-rückgabewert"></a>
+### Rückgabewert
+
+Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige Anweisung C# geschrieben; Das Ergebnis ist nicht zuordenbar oder überprüfbar. Das Ausfüllen der Abrechnung stellt keine Bestätigung des Spielservers dar.
+
+<a name="uo-say-verhalten"></a>
+### Verhalten
+
+- Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne explizite Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
+
+<a name="uo-say-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-say-1-kontaktieren-sie-einen-bankier--direktes-drehbuch"></a>
+#### 1. Kontaktieren Sie einen Bankier – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Connected wird vor dem Versand geprüft. Bank ist eine Redewendung, nicht der Name API. Um eine Bank zu eröffnen, benötigen Sie in der Regel einen geeigneten NPC in der Nähe; Wenn der Server eine andere Phrase verwendet, ersetzen Sie diese.
+
+```csharp
+if (Truth(UO.Connected()))
+{
+    UO.Say("bank");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-say-2-befehl-an-ein-namentlich-ausgewähltes-haustier--skriptfunktion"></a>
+#### 2. Befehl an ein namentlich ausgewähltes Haustier – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var petName = "Shadow";
+    if (Truth(UO.Connected()))
+    {
+        UO.Say(petName + " follow me");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-say-3-fragen-sie-die-bank-nur-wenn-sie-überlastet-ist--skriptklasse"></a>
+#### 3. Fragen Sie die Bank nur, wenn sie überlastet ist – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequestBankIfHeavy();
+        return null;
+    }
+
+    dynamic RequestBankIfHeavy()
+    {
+        if (!(Truth(UO.Connected())))
+        {
+            return 0;
+        }
+
+        var maximum = UO.MaxWeight();
+        if (Truth(maximum <= 0) || Truth(UO.Weight() < maximum))
+        {
+            return 0;
+        }
+
+        UO.Say("bank");
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-sayu"></a>
+## UO.SayU
+
+[Українська](UO-Topic-speech-chat#uo-sayu) · [Русский](RU-UO-Topic-speech-chat#uo-sayu) · [English](EN-UO-Topic-speech-chat#uo-sayu) · [Deutsch](DE-UO-Topic-speech-chat#uo-sayu) · [Français](FR-UO-Topic-speech-chat#uo-sayu) · [Italiano](IT-UO-Topic-speech-chat#uo-sayu) · [Español](ES-UO-Topic-speech-chat#uo-sayu) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-sayu) · [日本語](JA-UO-Topic-speech-chat#uo-sayu) · [한국어](KO-UO-Topic-speech-chat#uo-sayu)
+
+<a name="uo-sayu-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.SayU(object? arg0);
+```
+
+Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
+
+<a name="uo-sayu-parameter"></a>
+### Parameter
+
+<a name="uo-sayu-rückgabewert"></a>
+### Rückgabewert
+
+Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige Anweisung C# geschrieben; Das Ergebnis ist nicht zuordenbar oder überprüfbar. Das Ausfüllen der Abrechnung stellt keine Bestätigung des Spielservers dar.
+
+<a name="uo-sayu-verhalten"></a>
+### Verhalten
+
+- Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne explizite Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
+
+<a name="uo-sayu-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-sayu-1-kontaktieren-sie-einen-bankier--direktes-drehbuch"></a>
+#### 1. Kontaktieren Sie einen Bankier – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Connected wird vor dem Versand geprüft. Bank ist eine Redewendung, nicht der Name API. Um eine Bank zu eröffnen, benötigen Sie in der Regel einen geeigneten NPC in der Nähe; Wenn der Server eine andere Phrase verwendet, ersetzen Sie diese.
+
+```csharp
+if (Truth(UO.Connected()))
+{
+    UO.SayU("bank");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-sayu-2-befehl-an-ein-namentlich-ausgewähltes-haustier--skriptfunktion"></a>
+#### 2. Befehl an ein namentlich ausgewähltes Haustier – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var petName = "Shadow";
+    if (Truth(UO.Connected()))
+    {
+        UO.SayU(petName + " follow me");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-sayu-3-fragen-sie-die-bank-nur-wenn-sie-überlastet-ist--skriptklasse"></a>
+#### 3. Fragen Sie die Bank nur, wenn sie überlastet ist – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequestBankIfHeavy();
+        return null;
+    }
+
+    dynamic RequestBankIfHeavy()
+    {
+        if (!(Truth(UO.Connected())))
+        {
+            return 0;
+        }
+
+        var maximum = UO.MaxWeight();
+        if (Truth(maximum <= 0) || Truth(UO.Weight() < maximum))
+        {
+            return 0;
+        }
+
+        UO.SayU("bank");
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-uoamessage"></a>
+## UO.UOAMessage
+
+[Українська](UO-Topic-speech-chat#uo-uoamessage) · [Русский](RU-UO-Topic-speech-chat#uo-uoamessage) · [English](EN-UO-Topic-speech-chat#uo-uoamessage) · [Deutsch](DE-UO-Topic-speech-chat#uo-uoamessage) · [Français](FR-UO-Topic-speech-chat#uo-uoamessage) · [Italiano](IT-UO-Topic-speech-chat#uo-uoamessage) · [Español](ES-UO-Topic-speech-chat#uo-uoamessage) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uoamessage) · [日本語](JA-UO-Topic-speech-chat#uo-uoamessage) · [한국어](KO-UO-Topic-speech-chat#uo-uoamessage)
+
+<a name="uo-uoamessage-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.UOAMessage(object? arg0);
+```
+
+Druckt eine lokale Nachricht bei ClassicUO, wobei hue auf UO.FontColor gesetzt ist. Geeignet für Skriptbenachrichtigungen über Inventar, Routenstatus oder Etappenabschluss.
+
+<a name="uo-uoamessage-parameter"></a>
+### Parameter
+
+<a name="uo-uoamessage-rückgabewert"></a>
+### Rückgabewert
+
+void: Gibt keinen Text, keinen Protokollindex oder true/false zurück. Der Aufruf führt eine lokale Ausgabe durch; Es wird keine Anzeigebestätigung zurückgegeben.
+
+<a name="uo-uoamessage-verhalten"></a>
+### Verhalten
+
+- Verwendet state.FontColor der aktuellen Laufzeit, ursprünglich 0x03B2. Die Aufzeichnung erfolgt über den unteren Nachrichtenbereich und das Client-Protokoll sowie die IDE-Ausgabe.
+- Sendet keine Sprache an den Server, verursacht kein Popup-Fenster und sendet keine Nachricht an einen anderen Spieler. Das reguläre UO.Print hat eine eigene Farbe.
+- Für die Farbe einer Nachricht ohne Statusänderung.FontColor können Sie UO.Print(text,color) verwenden.
+
+<a name="uo-uoamessage-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-uoamessage-1-markieren-sie-den-inventaralarm--direktes-skript"></a>
+#### 1. Markieren Sie den Inventaralarm – Direktes Skript
+
+**Parameter und Ablauf:**
+
+- 0x0021 – Index hue; Der endgültige Farbton hängt von den Farbtondateien des Kunden ab. Die Nachricht ist lokal sichtbar; es wird nicht von der Figur gesprochen.
+
+```csharp
+UO.FontColor(0x0021);
+var first = UO.FindList("0x0EED", "backpack");
+if (Truth(first == ""))
+{
+    UO.UOAMessage("No gold in the loaded backpack");
+}
+else
+{
+    UO.UOAMessage("Gold units: " + Convert.ToString(UO.FindFullQuantity()));
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-uoamessage-2-allgemeines-farbbenachrichtigungsverfahren--skriptfunktion"></a>
+#### 2. Allgemeines Farbbenachrichtigungsverfahren – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- Vollständige Mitteilung akzeptiert Text und hue. Der zuletzt installierte hue bleibt für den nächsten UOAMessage dieser Laufzeit erhalten. Es gibt hier kein eingebautes FontColor() zum Lesen.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    Notice("Supplies checked", 0x0044);
+    Notice("Restock needed", 0x0021);
+    return null;
+}
+
+void Notice(dynamic text, dynamic hue)
+{
+    UO.FontColor(hue);
+    UO.UOAMessage(text);
+}
+```
+
+<a name="uo-uoamessage-3-zurück-zur-bekannten-grundfarbe--skriptklasse"></a>
+#### 3. Zurück zur bekannten Grundfarbe – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- 0x03B2 – Anfangswert FontColor der neuen Laufzeit. Gibt bei normaler Abschluss-/Fehlerbehandlung schließlich genau die ausgewählte Basis zurück; Der unbekannte vorherige Wert wird nicht wiederhergestellt.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var baseHue = 0x03B2;
+        try
+        {
+            UO.FontColor(0x0021);
+            UO.UOAMessage("Check the route before moving");
+        }
+        finally
+        {
+            UO.FontColor(baseHue);
+        }
+
+        UO.UOAMessage("Ready");
+        UO.Print("Regular Print keeps its own color");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-uosay"></a>
+## UO.UOSay
+
+[Українська](UO-Topic-speech-chat#uo-uosay) · [Русский](RU-UO-Topic-speech-chat#uo-uosay) · [English](EN-UO-Topic-speech-chat#uo-uosay) · [Deutsch](DE-UO-Topic-speech-chat#uo-uosay) · [Français](FR-UO-Topic-speech-chat#uo-uosay) · [Italiano](IT-UO-Topic-speech-chat#uo-uosay) · [Español](ES-UO-Topic-speech-chat#uo-uosay) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uosay) · [日本語](JA-UO-Topic-speech-chat#uo-uosay) · [한국어](KO-UO-Topic-speech-chat#uo-uosay)
+
+<a name="uo-uosay-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.UOSay(object? arg0);
+```
+
+Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
+
+<a name="uo-uosay-parameter"></a>
+### Parameter
+
+<a name="uo-uosay-rückgabewert"></a>
+### Rückgabewert
+
+Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige Anweisung C# geschrieben; Das Ergebnis ist nicht zuordenbar oder überprüfbar. Das Ausfüllen der Abrechnung stellt keine Bestätigung des Spielservers dar.
+
+<a name="uo-uosay-verhalten"></a>
+### Verhalten
+
+- Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne explizite Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
+
+<a name="uo-uosay-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-uosay-1-kontaktieren-sie-einen-bankier--direktes-drehbuch"></a>
+#### 1. Kontaktieren Sie einen Bankier – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Connected wird vor dem Versand geprüft. Bank ist eine Redewendung, nicht der Name API. Um eine Bank zu eröffnen, benötigen Sie in der Regel einen geeigneten NPC in der Nähe; Wenn der Server eine andere Phrase verwendet, ersetzen Sie diese.
+
+```csharp
+if (Truth(UO.Connected()))
+{
+    UO.UOSay("bank");
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-uosay-2-befehl-an-ein-namentlich-ausgewähltes-haustier--skriptfunktion"></a>
+#### 2. Befehl an ein namentlich ausgewähltes Haustier – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var petName = "Shadow";
+    if (Truth(UO.Connected()))
+    {
+        UO.UOSay(petName + " follow me");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-uosay-3-fragen-sie-die-bank-nur-wenn-sie-überlastet-ist--skriptklasse"></a>
+#### 3. Fragen Sie die Bank nur, wenn sie überlastet ist – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequestBankIfHeavy();
+        return null;
+    }
+
+    dynamic RequestBankIfHeavy()
+    {
+        if (!(Truth(UO.Connected())))
+        {
+            return 0;
+        }
+
+        var maximum = UO.MaxWeight();
+        if (Truth(maximum <= 0) || Truth(UO.Weight() < maximum))
+        {
+            return 0;
+        }
+
+        UO.UOSay("bank");
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-uosaycolor"></a>
+## UO.UOSayColor
+
+[Українська](UO-Topic-speech-chat#uo-uosaycolor) · [Русский](RU-UO-Topic-speech-chat#uo-uosaycolor) · [English](EN-UO-Topic-speech-chat#uo-uosaycolor) · [Deutsch](DE-UO-Topic-speech-chat#uo-uosaycolor) · [Français](FR-UO-Topic-speech-chat#uo-uosaycolor) · [Italiano](IT-UO-Topic-speech-chat#uo-uosaycolor) · [Español](ES-UO-Topic-speech-chat#uo-uosaycolor) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uosaycolor) · [日本語](JA-UO-Topic-speech-chat#uo-uosaycolor) · [한국어](KO-UO-Topic-speech-chat#uo-uosaycolor)
+
+<a name="uo-uosaycolor-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.UOSayColor(object? arg0, object? arg1);
+```
+
+Sendet die normale Sprache des Charakters an den Server: zum Beispiel eine Adresse an einen Bankier oder einen Befehl an ein Haustier.
+
+<a name="uo-uosaycolor-parameter"></a>
+### Parameter
+
+- `Color` - UO hue, nicht RGB. Zahl oder Hexadezimalzeichenfolge; Die Brücke verwendet die niedrigen 16-Bits. Nicht zu verwechseln mit graphic/type. 0x0044 ist im Beispiel das ausgewählte hue. Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne eine offensichtliche Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
+
+<a name="uo-uosaycolor-rückgabewert"></a>
+### Rückgabewert
+
+Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige Anweisung C# geschrieben; Das Ergebnis ist nicht zuordenbar oder überprüfbar. Das Ausfüllen der Abrechnung stellt keine Bestätigung des Spielservers dar.
+
+<a name="uo-uosaycolor-verhalten"></a>
+### Verhalten
+
+- Für die Protokollversion 2.0.0 und höher sendet der Client Unicode-Sprache; für den Älteren - ASCII Rede. Der Name SayU zwingt das alte Protokoll nicht zu Unicode. Ohne explizite Farbe wird SpeechHue des Profils genommen; 0xFFFF in UO.UOSayColor wählt ebenfalls diese Farbe aus. Der Text wird an den Server gesendet, das Skript führt ihn jedoch nicht als Code aus.
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
+
+<a name="uo-uosaycolor-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-uosaycolor-1-kontaktieren-sie-einen-bankier--direktes-drehbuch"></a>
+#### 1. Kontaktieren Sie einen Bankier – direktes Drehbuch
+
+**Parameter und Ablauf:**
+
+- Connected wird vor dem Versand geprüft. Bank ist eine Redewendung, nicht der Name API. Um eine Bank zu eröffnen, benötigen Sie in der Regel einen geeigneten NPC in der Nähe; Wenn der Server eine andere Phrase verwendet, ersetzen Sie diese.
+
+```csharp
+if (Truth(UO.Connected()))
+{
+    UO.UOSayColor("bank", 0x0044);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-uosaycolor-2-befehl-an-ein-namentlich-ausgewähltes-haustier--skriptfunktion"></a>
+#### 2. Befehl an ein namentlich ausgewähltes Haustier – Skriptfunktion
+
+**Parameter und Ablauf:**
+
+- petName ist der Name deines Haustiers, hier Shadow. Es ergibt eine Zeile: Shadow folgt mir. Dies ist ein Befehl an Ihr Haustier, Ihnen zu folgen, und nicht UO.Follow, das Ihren Charakter bewegt.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var petName = "Shadow";
+    if (Truth(UO.Connected()))
+    {
+        UO.UOSayColor(petName + " follow me", 0x0044);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-uosaycolor-3-fragen-sie-die-bank-nur-wenn-sie-überlastet-ist--skriptklasse"></a>
+#### 3. Fragen Sie die Bank nur, wenn sie überlastet ist – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- RequestBankIfHeavy prüft die Verbindung und das zuverlässig positive Maximalgewicht. Nur wenn es überlastet ist, sendet es Bank und gibt 1 als Zeichen einer gesendeten Anfrage zurück. 0 – Anfrage nicht gesendet. Dieses Ergebnis gehört dem Assistenten, nicht dem Sprachbefehl.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequestBankIfHeavy();
+        return null;
+    }
+
+    dynamic RequestBankIfHeavy()
+    {
+        if (!(Truth(UO.Connected())))
+        {
+            return 0;
+        }
+
+        var maximum = UO.MaxWeight();
+        if (Truth(maximum <= 0) || Truth(UO.Weight() < maximum))
+        {
+            return 0;
+        }
+
+        UO.UOSayColor("bank", 0x0044);
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

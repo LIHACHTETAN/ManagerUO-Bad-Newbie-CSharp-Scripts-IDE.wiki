@@ -7,56 +7,56 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-click"></a>
-### [UO.Click](ES-API-UO-Click)
+### [UO.Click](ES-UO-Topic-mouse-keyboard#uo-click)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
 Hace un solo clic (que no debe confundirse con el uso de una mira) en un objeto, lo que generalmente muestra el nombre del objeto.
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](ES-API-UO-ClickOnObject)
+### [UO.ClickOnObject](ES-UO-Topic-items#uo-clickonobject)
 
 [Objetos](ES-UO-Topic-items)
 
 Envía un solo clic en un objeto con el ObjID especificado.
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](ES-API-UO-ClientHide)
+### [UO.ClientHide](ES-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](ES-UO-Topic-client-ui)
 
 Hace que el serial especificado se oculte localmente a través del puente del cliente. Devuelve 1 después de la llamada, por lo que este resultado no prueba que el objeto existiera o estuviera oculto. Para selección interactiva, use Hide().
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](ES-API-UO-Hide)
+### [UO.Hide](ES-UO-Topic-client-ui#uo-hide)
 
 [Client UI](ES-UO-Topic-client-ui)
 
 Sin argumento, habilita una mira para ocultar localmente un elemento o personaje. Hide(serial) oculta el objeto cargado especificado en el lado del cliente. No puedes esconderte. El objeto del servidor no se elimina, la habilidad Ocultar no se aplica; Las actualizaciones del servidor pueden hacer que el objeto vuelva a ser visible.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](ES-API-UO-LClick)
+### [UO.LClick](ES-UO-Topic-mouse-keyboard#uo-lclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
 Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](ES-API-UO-LDblClick)
+### [UO.LDblClick](ES-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
 Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](ES-API-UO-RClick)
+### [UO.RClick](ES-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 
 Mueve el puntero a x,y y emula un clic simple/doble izquierdo/derecho según el nombre del comando. Las coordenadas se refieren a la ventana del cliente, no a las celdas del mundo del juego.
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](ES-API-UO-RDblClick)
+### [UO.RDblClick](ES-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Ratón y teclado](ES-UO-Topic-mouse-keyboard)
 

@@ -10,29 +10,29 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| AutoMenu | [UO.AutoMenu](ZH-TW-API-UO-AutoMenu) |
-| WaitMenu | [UO.WaitMenu](ZH-TW-API-UO-WaitMenu) |
-| Menu Hooks | [UO.MenuHookPresent](ZH-TW-API-UO-MenuHookPresent) · [UO.CancelAllMenuHooks](ZH-TW-API-UO-CancelAllMenuHooks) |
-| 選單項目 | [UO.GetMenuItems](ZH-TW-API-UO-GetMenuItems) · [UO.GetMenuItemsEx](ZH-TW-API-UO-GetMenuItemsEx) · [UO.GetLastMenuItems](ZH-TW-API-UO-GetLastMenuItems) |
-| CancelMenu | [UO.CancelMenu](ZH-TW-API-UO-CancelMenu) |
-| Context Menu | [UO.GetContextMenu](ZH-TW-API-UO-GetContextMenu) · [UO.ClearContextMenu](ZH-TW-API-UO-ClearContextMenu) |
-| RequestContextMenu | [UO.RequestContextMenu](ZH-TW-API-UO-RequestContextMenu) |
-| Context Menu Hooks | [UO.SetContextMenuHook](ZH-TW-API-UO-SetContextMenuHook) |
+| AutoMenu | [UO.AutoMenu](ZH-TW-UO-Topic-menus-context-menus#uo-automenu) |
+| WaitMenu | [UO.WaitMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitmenu) |
+| Menu Hooks | [UO.MenuHookPresent](ZH-TW-UO-Topic-menus-context-menus#uo-menuhookpresent) · [UO.CancelAllMenuHooks](ZH-TW-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) |
+| 選單項目 | [UO.GetMenuItems](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitems) · [UO.GetMenuItemsEx](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [UO.GetLastMenuItems](ZH-TW-UO-Topic-menus-context-menus#uo-getlastmenuitems) |
+| CancelMenu | [UO.CancelMenu](ZH-TW-UO-Topic-menus-context-menus#uo-cancelmenu) |
+| Context Menu | [UO.GetContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-getcontextmenu) · [UO.ClearContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-clearcontextmenu) |
+| RequestContextMenu | [UO.RequestContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-requestcontextmenu) |
+| Context Menu Hooks | [UO.SetContextMenuHook](ZH-TW-UO-Topic-menus-context-menus#uo-setcontextmenuhook) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 選單
 
-[UO.AutoMenu](ZH-TW-API-UO-AutoMenu) · [UO.WaitMenu](ZH-TW-API-UO-WaitMenu) · [UO.GetMenuItems](ZH-TW-API-UO-GetMenuItems) · [UO.GetMenuItemsEx](ZH-TW-API-UO-GetMenuItemsEx) · [UO.GetLastMenuItems](ZH-TW-API-UO-GetLastMenuItems) · [UO.MenuHookPresent](ZH-TW-API-UO-MenuHookPresent) · [UO.MenuPresent](ZH-TW-API-UO-MenuPresent) · [UO.CancelAllMenuHooks](ZH-TW-API-UO-CancelAllMenuHooks) · [UO.CancelMenu](ZH-TW-API-UO-CancelMenu) · [UO.CloseMenu](ZH-TW-API-UO-CloseMenu) · [UO.WaitingForMenu](ZH-TW-API-UO-WaitingForMenu) · [UO.WaitingMenu](ZH-TW-API-UO-WaitingMenu)
+[UO.AutoMenu](ZH-TW-UO-Topic-menus-context-menus#uo-automenu) · [UO.WaitMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitmenu) · [UO.GetMenuItems](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitems) · [UO.GetMenuItemsEx](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [UO.GetLastMenuItems](ZH-TW-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [UO.MenuHookPresent](ZH-TW-UO-Topic-menus-context-menus#uo-menuhookpresent) · [UO.MenuPresent](ZH-TW-UO-Topic-menus-context-menus#uo-menupresent) · [UO.CancelAllMenuHooks](ZH-TW-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [UO.CancelMenu](ZH-TW-UO-Topic-menus-context-menus#uo-cancelmenu) · [UO.CloseMenu](ZH-TW-UO-Topic-menus-context-menus#uo-closemenu) · [UO.WaitingForMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitingformenu) · [UO.WaitingMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 ### 內容選單
 
-[UO.GetContextMenu](ZH-TW-API-UO-GetContextMenu) · [UO.RequestContextMenu](ZH-TW-API-UO-RequestContextMenu) · [UO.SetContextMenuHook](ZH-TW-API-UO-SetContextMenuHook) · [UO.ClearContextMenu](ZH-TW-API-UO-ClearContextMenu)
+[UO.GetContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-getcontextmenu) · [UO.RequestContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [UO.SetContextMenuHook](ZH-TW-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [UO.ClearContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 ### 文字輸入
 
-[UO.WaitTextEntry](ZH-TW-API-UO-WaitTextEntry) · [UO.ConsoleEntryReply](ZH-TW-API-UO-ConsoleEntryReply) · [UO.ConsoleEntryUnicodeReply](ZH-TW-API-UO-ConsoleEntryUnicodeReply)
+[UO.WaitTextEntry](ZH-TW-UO-Topic-menus-context-menus#uo-waittextentry) · [UO.ConsoleEntryReply](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryreply) · [UO.ConsoleEntryUnicodeReply](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
 
 ## 關於該主題的範例
 
@@ -40,7 +40,7 @@
 
 ### UO.RequestContextMenu
 
-[參數、結果及所有場景](ZH-TW-API-UO-RequestContextMenu)
+[參數、結果及所有場景](ZH-TW-UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 ```csharp
 var id = UO.GetSerial("lasttarget");
@@ -54,8 +54,2026 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitMenu
 
-[參數、結果及所有場景](ZH-TW-API-UO-WaitMenu)
+[參數、結果及所有場景](ZH-TW-UO-Topic-menus-context-menus#uo-waitmenu)
 
 ```csharp
 UO.WaitMenu("Craft", "Tools");
+```
+
+## 完整指令說明
+
+---
+
+<a name="uo-automenu"></a>
+## UO.AutoMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-automenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-automenu) · [English](EN-UO-Topic-menus-context-menus#uo-automenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-automenu) · [Français](FR-UO-Topic-menus-context-menus#uo-automenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-automenu) · [Español](ES-UO-Topic-menus-context-menus#uo-automenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-automenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-automenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-automenu)
+
+<a name="uo-automenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.AutoMenu(object? arg0, object? arg1);
+```
+
+註冊持久性選單掛鉤：當出現具有適當標題的伺服器選單時，用戶端選擇適當的項目。呼叫不開啟選單，也不同步等待。
+
+<a name="uo-automenu-參數"></a>
+### 參數
+
+- `prompt` — 伺服器選單標題的子字串。
+- `choice` — 選單項目簽署的子字串。
+
+<a name="uo-automenu-傳回值"></a>
+### 傳回值
+
+`void`。該呼叫僅註冊一個鉤子，不會報告是否找到選單或是否成功選擇該項目。
+
+<a name="uo-automenu-行為"></a>
+### 行為
+
+- 每次更新客戶端時，該鉤子都會尋找尚未關閉且標題包含`prompt`的伺服器選單。如果找到簽名包含`choice`的項目，則客戶端選擇它。該鉤子在選擇後仍保持註冊狀態，因此它將在後續匹配的選單中起作用。您可以使用`UO.CancelMenu()`刪除鉤子。
+
+<a name="uo-automenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-automenu-1等待標題為選擇材料的選單然後選擇帶有文字銅的項目---直接腳本"></a>
+#### 1。等待標題為“選擇材料”的選單，然後選擇帶有文字“銅”的項目。 - 直接腳本
+
+**參數與執行流程：**
+
+- 等待標題為“選擇材料”的選單，然後選擇帶有文字“銅”的項目。
+
+```csharp
+UO.AutoMenu("Choose material", "Copper");
+```
+
+<a name="uo-automenu-2子字串的比較不區分大小寫-hook-也會影響後續符合的選單---腳本功能"></a>
+#### 2。子字串的比較不區分大小寫； hook 也會影響後續符合的選單。 - 腳本功能
+
+**參數與執行流程：**
+
+- 子字串的比較不區分大小寫； hook 也會影響後續符合的選單。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var menuCaption = "choose color";
+    var itemCaption = "blue";
+    UO.AutoMenu(menuCaption, itemCaption);
+    return null;
+}
+```
+
+<a name="uo-automenu-3在此任務期間註冊一個掛鉤然後刪除該客戶端的所有掛鉤---腳本類"></a>
+#### 3。在此任務期間註冊一個掛鉤，然後刪除該客戶端的所有掛鉤。 - 腳本類
+
+**參數與執行流程：**
+
+- 在此任務期間註冊一個掛鉤，然後刪除該客戶端的所有掛鉤。
+- 在選單出現之前可以執行其他腳本操作。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AutoMenu("Choose material", "Iron");
+        UO.CancelMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-cancelallmenuhooks"></a>
+## UO.CancelAllMenuHooks
+
+[Українська](UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Русский](RU-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [English](EN-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Français](FR-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Italiano](IT-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Español](ES-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [日本語](JA-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [한국어](KO-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
+
+<a name="uo-cancelallmenuhooks-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.CancelAllMenuHooks();
+```
+
+從舊客戶端伺服器選單中刪除所有已註冊的自動掛鉤。
+
+<a name="uo-cancelallmenuhooks-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-cancelallmenuhooks-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。
+
+<a name="uo-cancelallmenuhooks-行為"></a>
+### 行為
+
+- 呼叫ClearMenuHooks經理。刪除了單一和持久選擇規則，包括AutoMenu和WaitMenu。此指令不會關閉已開啟的選單； CloseMenu 用於此目的。
+
+<a name="uo-cancelallmenuhooks-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-cancelallmenuhooks-1刪除所有鉤子---直接腳本"></a>
+#### 1。刪除所有鉤子 - 直接腳本
+
+**參數與執行流程：**
+
+- 刪除適用於整套客戶端選單掛鉤。
+
+```csharp
+UO.CancelAllMenuHooks();
+```
+
+<a name="uo-cancelallmenuhooks-2限制動作automenu---腳本函數"></a>
+#### 2。限制動作AutoMenu - 腳本函數
+
+**參數與執行流程：**
+
+- 立即將鉤子取下；不再自動選擇未來匹配的選單。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AutoMenu("Choose material", "Iron");
+    UO.CancelAllMenuHooks();
+    return null;
+}
+```
+
+<a name="uo-cancelallmenuhooks-3停止自動選擇並關閉選單-腳本類"></a>
+#### 3。停止自動選擇並關閉選單-腳本類
+
+**參數與執行流程：**
+
+- 第一個指令刪除鉤子；第二個單獨取消開啟舊選單。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.CancelAllMenuHooks();
+        UO.CloseMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-cancelmenu"></a>
+## UO.CancelMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-cancelmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-cancelmenu) · [English](EN-UO-Topic-menus-context-menus#uo-cancelmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-cancelmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-cancelmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-cancelmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-cancelmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-cancelmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-cancelmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-cancelmenu)
+
+<a name="uo-cancelmenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.CancelMenu();
+```
+
+從舊客戶端伺服器選單中刪除所有已註冊的自動掛鉤。
+
+<a name="uo-cancelmenu-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-cancelmenu-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。
+
+<a name="uo-cancelmenu-行為"></a>
+### 行為
+
+- 呼叫ClearMenuHooks經理。刪除了單一和持久選擇規則，包括AutoMenu和WaitMenu。此指令不會關閉已開啟的選單； CloseMenu 用於此目的。
+
+<a name="uo-cancelmenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-cancelmenu-1刪除所有鉤子---直接腳本"></a>
+#### 1。刪除所有鉤子 - 直接腳本
+
+**參數與執行流程：**
+
+- 刪除適用於整套客戶端選單掛鉤。
+
+```csharp
+UO.CancelMenu();
+```
+
+<a name="uo-cancelmenu-2限制動作automenu---腳本函數"></a>
+#### 2。限制動作AutoMenu - 腳本函數
+
+**參數與執行流程：**
+
+- 立即將鉤子取下；不再自動選擇未來匹配的選單。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AutoMenu("Choose material", "Iron");
+    UO.CancelMenu();
+    return null;
+}
+```
+
+<a name="uo-cancelmenu-3停止自動選擇並關閉選單-腳本類"></a>
+#### 3。停止自動選擇並關閉選單-腳本類
+
+**參數與執行流程：**
+
+- 第一個指令刪除鉤子；第二個單獨取消開啟舊選單。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.CancelMenu();
+        UO.CloseMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-clearcontextmenu"></a>
+## UO.ClearContextMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [English](EN-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-clearcontextmenu)
+
+<a name="uo-clearcontextmenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.ClearContextMenu();
+```
+
+刪除目前的本機上下文選單模型。
+
+<a name="uo-clearcontextmenu-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-clearcontextmenu-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。
+
+<a name="uo-clearcontextmenu-行為"></a>
+### 行為
+
+- 如果存在模型，則呼叫 ServerMenus.Context 上的 Dispose；下一個請求後可能會出現新的伺服器選單。這不是CloseMenu。
+
+<a name="uo-clearcontextmenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-clearcontextmenu-1清除狀態-直接腳本"></a>
+#### 1。清除狀態-直接腳本
+
+**參數與執行流程：**
+
+- 刪除目前的本機上下文選單模型。
+
+```csharp
+UO.ClearContextMenu();
+```
+
+<a name="uo-clearcontextmenu-2設定後清除-腳本功能"></a>
+#### 2。設定後清除-腳本功能
+
+**參數與執行流程：**
+
+- 讀取快照後刪除本機上下文選單。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var entries = UO.GetContextMenu();
+    UO.ClearContextMenu();
+    return null;
+}
+```
+
+<a name="uo-clearcontextmenu-3重新清除---腳本類"></a>
+#### 3。重新清除 - 腳本類
+
+**參數與執行流程：**
+
+- 清除空集是可以接受的，並且不會建立新設定。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ClearContextMenu();
+        UO.ClearContextMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-closemenu"></a>
+## UO.CloseMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-closemenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-closemenu) · [English](EN-UO-Topic-menus-context-menus#uo-closemenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-closemenu) · [Français](FR-UO-Topic-menus-context-menus#uo-closemenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-closemenu) · [Español](ES-UO-Topic-menus-context-menus#uo-closemenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-closemenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-closemenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-closemenu)
+
+<a name="uo-closemenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.CloseMenu();
+```
+
+透過CancelForYoko取消所有活動的舊伺服器選單。
+
+<a name="uo-closemenu-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-closemenu-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。
+
+<a name="uo-closemenu-行為"></a>
+### 行為
+
+- 迭代快照ServerMenus並丟棄每個模型。不刪除自動選單掛鉤，也不關閉任意指令/介面視窗。
+
+<a name="uo-closemenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-closemenu-1取消開啟選單-直接腳本"></a>
+#### 1。取消開啟選單-直接腳本
+
+**參數與執行流程：**
+
+- 取消適用於舊的MenuGump/伺服器選單。
+
+```csharp
+UO.CloseMenu();
+```
+
+<a name="uo-closemenu-2移除掛鉤並取消選單-腳本功能"></a>
+#### 2。移除掛鉤並取消選單-腳本功能
+
+**參數與執行流程：**
+
+- 自動選擇和開啟選單由單獨的命令處理。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.CancelAllMenuHooks();
+    UO.CloseMenu();
+    return null;
+}
+```
+
+<a name="uo-closemenu-3查看後取消---腳本類"></a>
+#### 3。查看後取消 - 腳本類
+
+**參數與執行流程：**
+
+- 即使取消選單後，清單的快照也會儲存在項目中。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetLastMenuItems();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        UO.CloseMenu();
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-consoleentryreply"></a>
+## UO.ConsoleEntryReply
+
+[Українська](UO-Topic-menus-context-menus#uo-consoleentryreply) · [Русский](RU-UO-Topic-menus-context-menus#uo-consoleentryreply) · [English](EN-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Français](FR-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Italiano](IT-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Español](ES-UO-Topic-menus-context-menus#uo-consoleentryreply) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryreply) · [日本語](JA-UO-Topic-menus-context-menus#uo-consoleentryreply) · [한국어](KO-UO-Topic-menus-context-menus#uo-consoleentryreply)
+
+<a name="uo-consoleentryreply-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.ConsoleEntryReply(object? arg0);
+```
+
+透過 MessageManager.SendServerPromptResponse 以文字回覆活動伺服器提示。
+
+<a name="uo-consoleentryreply-參數"></a>
+### 參數
+
+- `Text` — 要轉換為字串的值。空字串作為空響應發送。
+
+<a name="uo-consoleentryreply-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。
+
+<a name="uo-consoleentryreply-行為"></a>
+### 行為
+
+- 兩隊前往ReplyServerPrompt。根據已儲存的伺服器提示狀態選擇套件類型ASCII/Unicode；命令名稱不強制進行單獨的編碼。如果沒有活動提示，經理不會發送回應。
+
+<a name="uo-consoleentryreply-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-consoleentryreply-1回答提示---直接腳本"></a>
+#### 1。回答提示 - 直接腳本
+
+**參數與執行流程：**
+
+- 發送是指當前伺服器輸入的請求。
+
+```csharp
+UO.ConsoleEntryReply("reply");
+```
+
+<a name="uo-consoleentryreply-2空響應---腳本函數"></a>
+#### 2。空響應 - 腳本函數
+
+**參數與執行流程：**
+
+- 空文本將作為空響應發送給經理。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ConsoleEntryReply("");
+    return null;
+}
+```
+
+<a name="uo-consoleentryreply-3變數的回應---腳本類"></a>
+#### 3。變數的回應 - 腳本類
+
+**參數與執行流程：**
+
+- 變數名稱不會影響所選的伺服器提示格式。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var reply = "New item name";
+        UO.ConsoleEntryReply(reply);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-consoleentryunicodereply"></a>
+## UO.ConsoleEntryUnicodeReply
+
+[Українська](UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Русский](RU-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [English](EN-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Français](FR-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Italiano](IT-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Español](ES-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [日本語](JA-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [한국어](KO-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
+
+<a name="uo-consoleentryunicodereply-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.ConsoleEntryUnicodeReply(object? arg0);
+```
+
+透過 MessageManager.SendServerPromptResponse 以文字回覆活動伺服器提示。
+
+<a name="uo-consoleentryunicodereply-參數"></a>
+### 參數
+
+- `Text` — 要轉換為字串的值。空字串作為空響應發送。
+
+<a name="uo-consoleentryunicodereply-傳回值"></a>
+### 傳回值
+
+void - 無回傳值。
+
+<a name="uo-consoleentryunicodereply-行為"></a>
+### 行為
+
+- 兩隊前往ReplyServerPrompt。根據已儲存的伺服器提示狀態選擇套件類型ASCII/Unicode；命令名稱不強制進行單獨的編碼。如果沒有活動提示，經理不會發送回應。
+
+<a name="uo-consoleentryunicodereply-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-consoleentryunicodereply-1回答提示---直接腳本"></a>
+#### 1。回答提示 - 直接腳本
+
+**參數與執行流程：**
+
+- 發送是指當前伺服器輸入的請求。
+
+```csharp
+UO.ConsoleEntryUnicodeReply("reply");
+```
+
+<a name="uo-consoleentryunicodereply-2空響應---腳本函數"></a>
+#### 2。空響應 - 腳本函數
+
+**參數與執行流程：**
+
+- 空文本將作為空響應發送給經理。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ConsoleEntryUnicodeReply("");
+    return null;
+}
+```
+
+<a name="uo-consoleentryunicodereply-3變數的回應---腳本類"></a>
+#### 3。變數的回應 - 腳本類
+
+**參數與執行流程：**
+
+- 變數名稱不會影響所選的伺服器提示格式。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var reply = "New item name";
+        UO.ConsoleEntryUnicodeReply(reply);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getcontextmenu"></a>
+## UO.GetContextMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-getcontextmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-getcontextmenu) · [English](EN-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-getcontextmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getcontextmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-getcontextmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-getcontextmenu)
+
+<a name="uo-getcontextmenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.GetContextMenu();
+```
+
+讀取目前上下文選單模型的項目字串。
+
+<a name="uo-getcontextmenu-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-getcontextmenu-傳回值"></a>
+### 傳回值
+
+來自 ServerMenus.Context.GetYokoItems() 的字串陣列；如果沒有模型，則為空數組。
+
+<a name="uo-getcontextmenu-行為"></a>
+### 行為
+
+- 不發送RequestContextMenu，也不等待伺服器回應。要獲得新選單，請先單獨請求並等待模型出現。 ClearContextMenu 讀取後刪除模型。
+
+<a name="uo-getcontextmenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getcontextmenu-1讀取目前選單---直接腳本"></a>
+#### 1。讀取目前選單 - 直接腳本
+
+**參數與執行流程：**
+
+- 讀取現有模型。
+
+```csharp
+var entries = UO.GetContextMenu();
+for (int i = (int)(0); i <= ArrayLength(entries)-1; i += (int)(1))
+{
+    UO.Print(entries[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getcontextmenu-2請求並稍後閱讀---腳本函數"></a>
+#### 2。請求並稍後閱讀 - 腳本函數
+
+**參數與執行流程：**
+
+- 500 ms - 範例暫停，不保證伺服器回應；空數組是可以接受的。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.RequestContextMenu(UO.Self());
+    await Delay(500);
+    var entries = UO.GetContextMenu();
+    UO.Print(Convert.ToString(ArrayLength(entries)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-getcontextmenu-3清理前的快照---腳本類"></a>
+#### 3。清理前的快照 - 腳本類
+
+**參數與執行流程：**
+
+- 清除選單模型後儲存的陣列不會消失。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var entries = UO.GetContextMenu();
+        UO.ClearContextMenu();
+        UO.Print(Convert.ToString(ArrayLength(entries)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getlastmenuitems"></a>
+## UO.GetLastMenuItems
+
+[Українська](UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Русский](RU-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [English](EN-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Français](FR-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Español](ES-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [日本語](JA-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [한국어](KO-UO-Topic-menus-context-menus#uo-getlastmenuitems)
+
+<a name="uo-getlastmenuitems-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.GetLastMenuItems();
+```
+
+讀取已開啟的舊伺服器選單的項目。
+
+<a name="uo-getlastmenuitems-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-getlastmenuitems-傳回值"></a>
+### 傳回值
+
+字串數組。項目名稱/描述行GetYokoItems。缺少合适的菜单会导致空数组。
+
+<a name="uo-getlastmenuitems-行為"></a>
+### 行為
+
+- 選擇最後一張照片選單ServerMenus。該命令不會打開選單，不會放置掛鉤，也不會選擇項目。這不是上下文選單或常規伺服器命令。
+- 此順序對應於模型的點。此清單是一個快照；後續選單變更不會更新已儲存的陣列。
+
+<a name="uo-getlastmenuitems-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getlastmenuitems-1顯示所有項目---直接腳本"></a>
+#### 1。顯示所有項目 - 直接腳本
+
+**參數與執行流程：**
+
+- 空數組是循環安全的。
+
+```csharp
+var items = UO.GetLastMenuItems();
+for (int i = (int)(0); i <= ArrayLength(items)-1; i += (int)(1))
+{
+    UO.Print(items[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getlastmenuitems-2第一點是腳本函數"></a>
+#### 2。第一點是腳本函數
+
+**參數與執行流程：**
+
+- 索引0在檢查大小後只讀。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetLastMenuItems();
+    if (Truth(ArrayLength(items) > 0))
+    {
+        UO.Print(items[0]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlastmenuitems-3關閉前儲存快照---腳本類"></a>
+#### 3。關閉前儲存快照 - 腳本類
+
+**參數與執行流程：**
+
+- 取消伺服器選單後，陣列仍然可用。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetLastMenuItems();
+        UO.CloseMenu();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getmenuitems"></a>
+## UO.GetMenuItems
+
+[Українська](UO-Topic-menus-context-menus#uo-getmenuitems) · [Русский](RU-UO-Topic-menus-context-menus#uo-getmenuitems) · [English](EN-UO-Topic-menus-context-menus#uo-getmenuitems) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getmenuitems) · [Français](FR-UO-Topic-menus-context-menus#uo-getmenuitems) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getmenuitems) · [Español](ES-UO-Topic-menus-context-menus#uo-getmenuitems) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitems) · [日本語](JA-UO-Topic-menus-context-menus#uo-getmenuitems) · [한국어](KO-UO-Topic-menus-context-menus#uo-getmenuitems)
+
+<a name="uo-getmenuitems-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.GetMenuItems(object? arg0);
+```
+
+讀取已開啟的舊伺服器選單的項目。
+
+<a name="uo-getmenuitems-參數"></a>
+### 參數
+
+- `Caption` — 舊伺服器選單標題的子字串；搜尋OrdinalIgnoreCase。空白行匹配任何標題。
+
+<a name="uo-getmenuitems-傳回值"></a>
+### 傳回值
+
+字串數組。項目名稱/描述行GetYokoItems。缺少合适的菜单会导致空数组。
+
+<a name="uo-getmenuitems-行為"></a>
+### 行為
+
+- 選擇具有匹配標題子字串的最後一個非已配置選單。該命令不會打開選單，不會放置掛鉤，也不會選擇項目。這不是上下文選單或常規伺服器命令。
+- 此順序對應於模型的點。此清單是一個快照；後續選單變更不會更新已儲存的陣列。
+
+<a name="uo-getmenuitems-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getmenuitems-1顯示所有項目---直接腳本"></a>
+#### 1。顯示所有項目 - 直接腳本
+
+**參數與執行流程：**
+
+- 空數組是循環安全的。
+
+```csharp
+var items = UO.GetMenuItems("");
+for (int i = (int)(0); i <= ArrayLength(items)-1; i += (int)(1))
+{
+    UO.Print(items[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getmenuitems-2第一點是腳本函數"></a>
+#### 2。第一點是腳本函數
+
+**參數與執行流程：**
+
+- 索引0在檢查大小後只讀。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetMenuItems("");
+    if (Truth(ArrayLength(items) > 0))
+    {
+        UO.Print(items[0]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmenuitems-3關閉前儲存快照---腳本類"></a>
+#### 3。關閉前儲存快照 - 腳本類
+
+**參數與執行流程：**
+
+- 取消伺服器選單後，陣列仍然可用。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetMenuItems("");
+        UO.CloseMenu();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getmenuitemsex"></a>
+## UO.GetMenuItemsEx
+
+[Українська](UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Русский](RU-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [English](EN-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Français](FR-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Español](ES-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [日本語](JA-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [한국어](KO-UO-Topic-menus-context-menus#uo-getmenuitemsex)
+
+<a name="uo-getmenuitemsex-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.GetMenuItemsEx(object? arg0);
+```
+
+讀取已開啟的舊伺服器選單的項目。
+
+<a name="uo-getmenuitemsex-參數"></a>
+### 參數
+
+- `Caption` — 舊伺服器選單標題的子字串；搜尋OrdinalIgnoreCase。空白行匹配任何標題。
+
+<a name="uo-getmenuitemsex-傳回值"></a>
+### 傳回值
+
+字串數組。字串graphicHex|hueHex|索引|名稱，例如0x0001|0x0000|1|選擇。缺少合適的選單會導致空數組。
+
+<a name="uo-getmenuitemsex-行為"></a>
+### 行為
+
+- 選擇具有匹配標題子字串的最後一個非已配置選單。該命令不會打開選單，不會放置掛鉤，也不會選擇項目。這不是上下文選單或常規伺服器命令。
+- 此順序對應於模型的點。此清單是一個快照；後續選單變更不會更新已儲存的陣列。
+
+<a name="uo-getmenuitemsex-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-getmenuitemsex-1顯示所有項目---直接腳本"></a>
+#### 1。顯示所有項目 - 直接腳本
+
+**參數與執行流程：**
+
+- 空數組是循環安全的。
+
+```csharp
+var items = UO.GetMenuItemsEx("");
+for (int i = (int)(0); i <= ArrayLength(items)-1; i += (int)(1))
+{
+    UO.Print(items[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getmenuitemsex-2第一點是腳本函數"></a>
+#### 2。第一點是腳本函數
+
+**參數與執行流程：**
+
+- 索引0在檢查大小後只讀。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetMenuItemsEx("");
+    if (Truth(ArrayLength(items) > 0))
+    {
+        UO.Print(items[0]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmenuitemsex-3關閉前儲存快照---腳本類"></a>
+#### 3。關閉前儲存快照 - 腳本類
+
+**參數與執行流程：**
+
+- 取消伺服器選單後，陣列仍然可用。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetMenuItemsEx("");
+        UO.CloseMenu();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-menuhookpresent"></a>
+## UO.MenuHookPresent
+
+[Українська](UO-Topic-menus-context-menus#uo-menuhookpresent) · [Русский](RU-UO-Topic-menus-context-menus#uo-menuhookpresent) · [English](EN-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Français](FR-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Italiano](IT-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Español](ES-UO-Topic-menus-context-menus#uo-menuhookpresent) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-menuhookpresent) · [日本語](JA-UO-Topic-menus-context-menus#uo-menuhookpresent) · [한국어](KO-UO-Topic-menus-context-menus#uo-menuhookpresent)
+
+<a name="uo-menuhookpresent-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.MenuHookPresent();
+```
+
+讀取已註冊的選單掛鉤的存在。
+
+<a name="uo-menuhookpresent-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-menuhookpresent-傳回值"></a>
+### 傳回值
+
+數字標誌 int：1 - _manager。 HasMenuHooks、0 - 無鉤子。菜單本身可能仍然丟失。
+
+<a name="uo-menuhookpresent-行為"></a>
+### 行為
+
+- 讀取已註冊的選單掛鉤的存在。不等待選單，不檢查伺服器口令，也不消耗鉤子。
+- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
+
+<a name="uo-menuhookpresent-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-menuhookpresent-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 讀取已註冊的選單掛鉤的存在。
+
+```csharp
+UO.Print(UO.MenuHookPresent());
+```
+
+<a name="uo-menuhookpresent-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- 讀取已註冊的選單掛鉤的存在。不等待選單，不檢查伺服器口令，也不消耗鉤子。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WaitMenu("Craft", "Tools");
+    UO.Print(UO.MenuHookPresent());
+    return null;
+}
+```
+
+<a name="uo-menuhookpresent-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.MenuHookPresent();
+        UO.Wait(500);
+        var after = UO.MenuHookPresent();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-menupresent"></a>
+## UO.MenuPresent
+
+[Українська](UO-Topic-menus-context-menus#uo-menupresent) · [Русский](RU-UO-Topic-menus-context-menus#uo-menupresent) · [English](EN-UO-Topic-menus-context-menus#uo-menupresent) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-menupresent) · [Français](FR-UO-Topic-menus-context-menus#uo-menupresent) · [Italiano](IT-UO-Topic-menus-context-menus#uo-menupresent) · [Español](ES-UO-Topic-menus-context-menus#uo-menupresent) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-menupresent) · [日本語](JA-UO-Topic-menus-context-menus#uo-menupresent) · [한국어](KO-UO-Topic-menus-context-menus#uo-menupresent)
+
+<a name="uo-menupresent-c-簽章"></a>
+### C# 簽章
+
+```csharp
+dynamic UO.MenuPresent();
+```
+
+MenuPresent直接呼叫WaitingMenu。
+
+<a name="uo-menupresent-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-menupresent-傳回值"></a>
+### 傳回值
+
+數字標誌int：1 - 有伺服器選單，0 - 沒有。
+
+<a name="uo-menupresent-行為"></a>
+### 行為
+
+- MenuPresent直接呼叫WaitingMenu。不檢查 GetGumpsCount、上下文選單或註冊的掛鉤。
+- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
+
+<a name="uo-menupresent-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-menupresent-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- MenuPresent直接呼叫WaitingMenu。
+
+```csharp
+UO.Print(UO.MenuPresent());
+```
+
+<a name="uo-menupresent-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- MenuPresent直接呼叫WaitingMenu。不檢查 GetGumpsCount、上下文選單或註冊的掛鉤。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.MenuPresent()))
+    {
+        UO.Print(UO.GetLastMenuItems());
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-menupresent-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.MenuPresent();
+        UO.Wait(500);
+        var after = UO.MenuPresent();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-requestcontextmenu"></a>
+## UO.RequestContextMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [English](EN-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-requestcontextmenu)
+
+<a name="uo-requestcontextmenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.RequestContextMenu(object? arg0);
+```
+
+請求物件的上下文選單。
+
+<a name="uo-requestcontextmenu-參數"></a>
+### 參數
+
+- `id` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `ObjID` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+- `serialOrName` — 序列/ID 物件：int，數字/十六進位字串或已建立的別名，例如「lasttarget」。這不是graphic/type。在採取行動之前檢查裝載的物體。
+
+<a name="uo-requestcontextmenu-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-requestcontextmenu-行為"></a>
+### 行為
+
+- 網橋呼叫GameActions.OpenPopupMenu。答案單獨保存，閱讀GetContextMenu；此指令不選擇選單列。
+- Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
+
+<a name="uo-requestcontextmenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-requestcontextmenu-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 請求物件的上下文選單。
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.RequestContextMenu(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-requestcontextmenu-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- 網橋呼叫GameActions.OpenPopupMenu。答案單獨保存，閱讀GetContextMenu；此指令不選擇選單列。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.RequestContextMenu(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-requestcontextmenu-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- Bridge 在遊戲串流上發送請求。伺服器規則適用；沒有內建的等待確認。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.RequestContextMenu(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setcontextmenuhook"></a>
+## UO.SetContextMenuHook
+
+[Українська](UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Русский](RU-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [English](EN-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Français](FR-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Italiano](IT-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Español](ES-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [日本語](JA-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [한국어](KO-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
+
+<a name="uo-setcontextmenuhook-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.SetContextMenuHook(object? arg0, object? arg1);
+```
+
+註冊上下文選單項目的一次性選擇。
+
+<a name="uo-setcontextmenuhook-參數"></a>
+### 參數
+
+- `MenuID` — 選單物件的序列，簡化為uint； 0 適合任何 serial。這不是伺服器阿甘ID。
+- `EntryNumber`－零點索引；負值將停用掛起的上下文掛鉤。 0..GetArrayLength(UO.GetContextMenu())-1。
+
+<a name="uo-setcontextmenuhook-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-setcontextmenuhook-行為"></a>
+### 行為
+
+- Bridge將資料傳遞到_manager.SetContextMenuHook，其中儲存_contextMenuSerial/_contextMenuEntry。 ProcessMenuHooks 處理程序等待現有的符合上下文選單。
+- 如果SelectYokoItem成功，則字段被清除為0/-1。此設定器不需要選單：單獨使用RequestContextMenu。呼叫本身不會阻止或確認伺服器操作。
+
+<a name="uo-setcontextmenuhook-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-setcontextmenuhook-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 註冊上下文選單項目的一次性選擇。
+
+```csharp
+UO.SetContextMenuHook(0, 0);
+```
+
+<a name="uo-setcontextmenuhook-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- Bridge將資料傳遞到_manager.SetContextMenuHook，其中儲存_contextMenuSerial/_contextMenuEntry。 ProcessMenuHooks 處理程序等待現有的符合上下文選單。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("lasttarget");
+    UO.SetContextMenuHook(UO.Hex2Int(id), 0);
+    UO.RequestContextMenu(id);
+    return null;
+}
+```
+
+<a name="uo-setcontextmenuhook-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 如果SelectYokoItem成功，則字段被清除為0/-1。此設定器不需要選單：單獨使用RequestContextMenu。呼叫本身不會阻止或確認伺服器操作。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetContextMenuHook(0, -1);
+        UO.Print(UO.GetContextMenu());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-waitmenu"></a>
+## UO.WaitMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-waitmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-waitmenu) · [English](EN-UO-Topic-menus-context-menus#uo-waitmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waitmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-waitmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waitmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-waitmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waitmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-waitmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-waitmenu)
+
+<a name="uo-waitmenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.WaitMenu(object? arg0, object? arg1);
+void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+最多註冊三個一次性菜單掛鉤。
+
+<a name="uo-waitmenu-參數"></a>
+### 參數
+
+- `prompt` — 伺服器選單標題範本字串。對在訂單頭、元素中傳遞。
+- `MenuCaption` — 伺服器選單標題範本字串。對在訂單頭、元素中傳遞。
+- `prompt1` — 伺服器選單標題範本字串。對在訂單頭、元素中傳遞。
+- `prompt2` — 伺服器選單標題範本字串。對在訂單頭、元素中傳遞。
+- `prompt3` — 伺服器選單標題範本字串。對在訂單頭、元素中傳遞。
+- `choice` — 用於為對應標題選擇元素的行。不是 ID 常規阿甘按鈕。
+- `ElementCaption` — 用於為對應標題選擇元素的行。不是 ID 常規阿甘按鈕。
+- `choice1` — 用於為對應標題選擇元素的行。不是 ID 常規阿甘按鈕。
+- `choice2` — 用於為對應標題選擇元素的行。不是 ID 常規阿甘按鈕。
+- `choice3` — 用於為對應標題選擇元素的行。不是 ID 常規阿甘按鈕。
+
+<a name="uo-waitmenu-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-waitmenu-行為"></a>
+### 行為
+
+- 每對都傳遞給 _manager.AddMenuHook（提示，選擇，false）。註冊形式為2/4/6參數。 false表示一次性掛鉤；AutoMenu/雙參數VendorMenu 使用常數鉤子。
+- 在選單出現之前不會阻止腳本。當選單合適時，Hook被管理者消費；伺服器執行的結果不回傳。對於選單使用 WaitingMenu，對於掛鉤 - MenuHookPresent。
+- 對於選單/選擇形式，管理者選擇第一個標題包含提示的選單，不區分大小寫； SessionMenu 選擇名稱中包含 choice 的第一個項目，也不區分大小寫。空白文字適合任何人；數位文字是名稱的片段，而不是索引。成功選擇會發送回應並關閉本地選單。一次性鉤子選擇成功後才會刪除；留下永久的鉤子。
+
+<a name="uo-waitmenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitmenu-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 最多註冊三個一次性菜單掛鉤。
+
+```csharp
+UO.WaitMenu("Craft", "Tools");
+```
+
+<a name="uo-waitmenu-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- 每對都傳遞給 _manager.AddMenuHook（提示，選擇，false）。註冊形式為2/4/6參數。 false表示一次性掛鉤；AutoMenu/雙參數VendorMenu 使用常數鉤子。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WaitMenu("Craft", "Tools", "Tools", "Shovel");
+    return null;
+}
+```
+
+<a name="uo-waitmenu-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 在選單出現之前不會阻止腳本。當選單合適時，Hook被管理者消費；伺服器執行的結果不回傳。對於選單使用 WaitingMenu，對於掛鉤 - MenuHookPresent。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One");
+        UO.Print(UO.MenuHookPresent());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-waittextentry"></a>
+## UO.WaitTextEntry
+
+[Українська](UO-Topic-menus-context-menus#uo-waittextentry) · [Русский](RU-UO-Topic-menus-context-menus#uo-waittextentry) · [English](EN-UO-Topic-menus-context-menus#uo-waittextentry) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waittextentry) · [Français](FR-UO-Topic-menus-context-menus#uo-waittextentry) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waittextentry) · [Español](ES-UO-Topic-menus-context-menus#uo-waittextentry) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waittextentry) · [日本語](JA-UO-Topic-menus-context-menus#uo-waittextentry) · [한국어](KO-UO-Topic-menus-context-menus#uo-waittextentry)
+
+<a name="uo-waittextentry-c-簽章"></a>
+### C# 簽章
+
+```csharp
+void UO.WaitTextEntry(object? arg0);
+```
+
+嘗試將文字寫入目前命令的文字條目。
+
+<a name="uo-waittextentry-參數"></a>
+### 參數
+
+- `Value` — 透過 ToString 發送文字；儲存為已傳送。
+
+<a name="uo-waittextentry-傳回值"></a>
+### 傳回值
+
+void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服器的操作。
+
+<a name="uo-waittextentry-行為"></a>
+### 行為
+
+- ExecuteClientApiCompatibility 呼叫 SetGumpValue(-1, "textentry", -1, Text(0))。 key=-1 不是普通的空索引：只有在現有欄位對應到 Gump 實作中的這類 ID 時才可以寫入。
+- 不等待未來的 Gump，不打開提示，也不註冊鉤子。如果沒有符合字段，SetGumpValue 將顯示一則訊息。對於已知字段，將 SetGump 與顯式 ID/索引結合使用。
+
+<a name="uo-waittextentry-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waittextentry-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 嘗試將文字寫入目前命令的文字條目。
+
+```csharp
+UO.WaitTextEntry("Example");
+```
+
+<a name="uo-waittextentry-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- ExecuteClientApiCompatibility 呼叫 SetGumpValue(-1, "textentry", -1, Text(0))。 key=-1 不是普通的空索引：只有在現有欄位對應到 Gump 實作中的這類 ID 時才可以寫入。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.GetGumpsCount() > 0))
+    {
+        UO.WaitTextEntry("Example");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-waittextentry-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 不等待未來的 Gump，不打開提示，也不註冊鉤子。如果沒有符合字段，SetGumpValue 將顯示一則訊息。對於已知字段，將 SetGump 與顯式 ID/索引結合使用。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.WaitTextEntry("Example");
+        UO.Print("Check the target field in the current gump");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-waitingformenu"></a>
+## UO.WaitingForMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-waitingformenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-waitingformenu) · [English](EN-UO-Topic-menus-context-menus#uo-waitingformenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waitingformenu) · [Français](FR-UO-Topic-menus-context-menus#uo-waitingformenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waitingformenu) · [Español](ES-UO-Topic-menus-context-menus#uo-waitingformenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waitingformenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-waitingformenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-waitingformenu)
+
+<a name="uo-waitingformenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+int UO.WaitingForMenu(object? arg0);
+int UO.WaitingForMenu(object? arg0, object? arg1);
+int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2);
+int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
+
+所需的伺服器選單出現次數是有限的。
+
+<a name="uo-waitingformenu-參數"></a>
+### 參數
+
+- `delay` — int 超時（以毫秒為單位），負數變為 0。即使使用0，也會執行一項檢查。
+- `delayValue` — int 超時（以毫秒為單位），負數變為 0。即使使用0，也會執行一項檢查。
+- `menuCount` — 可選出現次數，最少1；預設為1。這不是菜單項目的數量。
+- `menuCountValue` — 可選出現次數，最少1；預設為1。這不是菜單項目的數量。
+- `blockMenu` — 可選的非零數字，當滿足條件時關閉選單； 0離開了他。
+- `blockMenuValue` — 可選的非零數字，當滿足條件時關閉選單； 0離開了他。
+- `menuName` - 可選的精確標題，區分大小寫；空允許任何人。
+- `menuNameValue` - 可選的精確標題，區分大小寫；空允許任何人。
+- `skillOrSerial` - 可選的最後一個參數：TriggerWaitAction可以先使用名為serial的技能或物件。預設情況下，0 不執行任何操作。
+
+<a name="uo-waitingformenu-傳回值"></a>
+### 傳回值
+
+數字標誌int：1 - 至少注意到menuCount不同的出現，並且最後一個具有所需的標題； 0 - 超時。現有的菜單可以立即統計。
+
+<a name="uo-waitingformenu-行為"></a>
+### 行為
+
+- TriggerWaitAction讀取GetLastMenuIdentity後；新身分增加了計數器。空標識會重置前一個選單的內存，因此在關閉/重新開啟後可以再次計數相同的選單。
+- 僅使用新身分檢查計數邊界。如果 和 匹配，blockMenu 關閉選單。檢查之間 UO.Wait 到 25 ms；標頭由序數而不是子字串檢查。
+
+<a name="uo-waitingformenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitingformenu-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 所需的伺服器選單出現次數是有限的。
+
+```csharp
+UO.Print(UO.WaitingForMenu(3000));
+```
+
+<a name="uo-waitingformenu-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- TriggerWaitAction讀取GetLastMenuIdentity後；新身分增加了計數器。空標識會重置前一個選單的內存，因此在關閉/重新開啟後可以再次計數相同的選單。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.WaitingForMenu(3000, 1, 1, "Craft"));
+    return null;
+}
+```
+
+<a name="uo-waitingformenu-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 僅使用新身分檢查計數邊界。如果 和 匹配，blockMenu 關閉選單。檢查之間 UO.Wait 到 25 ms；標頭由序數而不是子字串檢查。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var found = UO.WaitingForMenu(3000, 1, 0, "Craft", "lasttarget");
+        if (Truth(found))
+        {
+            UO.Print(UO.GetLastMenuItems());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-waitingmenu"></a>
+## UO.WaitingMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-waitingmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-waitingmenu) · [English](EN-UO-Topic-menus-context-menus#uo-waitingmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waitingmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-waitingmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waitingmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-waitingmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waitingmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-waitingmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-waitingmenu)
+
+<a name="uo-waitingmenu-c-簽章"></a>
+### C# 簽章
+
+```csharp
+int UO.WaitingMenu();
+```
+
+讀取 _world.ServerMenus.Snapshot().Length != 0。
+
+<a name="uo-waitingmenu-參數"></a>
+### 參數
+
+沒有參數。
+
+<a name="uo-waitingmenu-傳回值"></a>
+### 傳回值
+
+數字標誌int：1 - ServerMenus 至少有一個選單，0 - 沒有。這是有一個選單，而不是等待腳本。
+
+<a name="uo-waitingmenu-行為"></a>
+### 行為
+
+- 讀取 _world.ServerMenus.Snapshot().Length != 0。舊版伺服器選單與常規伺服器命令和上下文選單是分開的。
+- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
+
+<a name="uo-waitingmenu-獨立的-c-腳本"></a>
+### 獨立的 C# 腳本
+
+每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+
+<a name="uo-waitingmenu-1直接呼叫-直接腳本"></a>
+#### 1。直接呼叫-直接腳本
+
+**參數與執行流程：**
+
+- 讀取 _world.ServerMenus.Snapshot().Length != 0。
+
+```csharp
+UO.Print(UO.WaitingMenu());
+```
+
+<a name="uo-waitingmenu-2明確選項---腳本函數"></a>
+#### 2。明確選項 - 腳本函數
+
+**參數與執行流程：**
+
+- 讀取 _world.ServerMenus.Snapshot().Length != 0。舊版伺服器選單與常規伺服器命令和上下文選單是分開的。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.WaitingMenu()))
+    {
+        UO.Print(UO.GetLastMenuItems());
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-waitingmenu-3完整的輔助函數---腳本類"></a>
+#### 3。完整的輔助函數 - 腳本類
+
+**參數與執行流程：**
+
+- 讀取目前本地狀態。沒有軟體包、目標或自動更新；個別讀取可能會看到不同的狀態。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.WaitingMenu();
+        UO.Wait(500);
+        var after = UO.WaitingMenu();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
 ```

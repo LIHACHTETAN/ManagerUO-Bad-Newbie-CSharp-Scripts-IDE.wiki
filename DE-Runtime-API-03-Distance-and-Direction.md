@@ -7,21 +7,21 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](DE-API-UO-CalcDir)
+### [UO.CalcDir](DE-UO-Topic-movement#uo-calcdir)
 
 [Bewegung](DE-UO-Topic-movement)
 
 Berechnet die Richtung für einen Schritt vom Punkt (Xfrom, Yfrom) zum Punkt (Xto, Yto).
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](DE-API-UO-FindDistance)
+### [UO.FindDistance](DE-UO-Topic-search#uo-finddistance)
 
 [Suchen](DE-UO-Topic-search)
 
 Legt den horizontalen Suchradius (in Kacheln) für die Suche am Boden mit den Methoden FindType, FindTypeEx, FindTypesArrayEx und verwandten Methoden fest.
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](DE-API-UO-GetDistance)
+### [UO.GetDistance](DE-UO-Topic-world-geometry#uo-getdistance)
 
 [Welt & Geometrie](DE-UO-Topic-world-geometry)
 

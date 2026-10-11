@@ -4,14 +4,14 @@
 
 [Inicio](ES-Home) · [Catálogos](ES-Reference-Catalogs) · [API por tarea](ES-UO-API-by-Topic)
 
-[UO.Buy](ES-API-UO-Buy) · [UO.Sell](ES-API-UO-Sell) · [UO.AutoBuy](ES-API-UO-AutoBuy) · [UO.AutoBuyEx](ES-API-UO-AutoBuyEx) · [UO.AutoSell](ES-API-UO-AutoSell) · [UO.ClearShopList](ES-API-UO-ClearShopList) · [UO.GetShopList](ES-API-UO-GetShopList) · [UO.SendShopReply](ES-API-UO-SendShopReply)
+[UO.Buy](ES-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](ES-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](ES-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](ES-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](ES-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](ES-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](ES-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](ES-UO-Topic-shops-vendors#uo-sendshopreply)
 
 ## ¿Qué es exactamente una lista?
 
 - **Listas nombradas Bad Newbie**: sus conjuntos de reglas de compra/venta en la configuración de su perfil. En la sección de compra o venta, cree una lista, establezca un nombre, agregue artículos y habilite las listas que desee. El nombre del conjunto lo elige el usuario; No existe un catálogo general de títulos para todos.
 - **Reglas Buy/AutoBuy y Sell/AutoSell**: cambios en la lista principal (predeterminada). El argumento de nombre de Buy/AutoBuyEx es un filtro para el nombre del producto, NO el nombre de la lista. Estos argumentos no pueden seleccionar un conjunto con nombre arbitrario. Las nuevas reglas se habilitan y guardan en el perfil.
 - **GetShopList**: líneas de la ventana del vendedor NPC ya abierta, y no una lista de sus reglas guardadas. Si no hay ventana, la matriz está vacía. ShopBuyRestock/Rstk es la capa 26 del vendedor, NO una regla de compra ni una función de apertura de tienda.
-- **AllPrice/MassPriceMove** — establecer el precio de los productos de un vendedor personal. Este es un escenario diferente; consulte [UO.AllPrice](ES-API-UO-AllPrice) y [UO.MassPriceMove](ES-API-UO-MassPriceMove).
+- **AllPrice/MassPriceMove** — establecer el precio de los productos de un vendedor personal. Este es un escenario diferente; consulte [UO.AllPrice](ES-UO-Topic-shops-vendors#uo-allprice) y [UO.MassPriceMove](ES-UO-Topic-shops-vendors#uo-masspricemove).
 
 ## Procedimiento
 

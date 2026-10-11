@@ -10,9 +10,9 @@ Convertit les nombres, serial et les formats de script hérités. Un nom compati
 
 | Sujet | Commandes et explications |
 | --- | --- |
-| Hex / int | [UO.Hex2Int](FR-API-UO-Hex2Int) · [UO.Int2Hex](FR-API-UO-Int2Hex) |
-| EUO ↔ Injection | [UO.EUO2ID](FR-API-UO-EUO2ID) · [UO.EUO2Type](FR-API-UO-EUO2Type) · [UO.EUO2Inj](FR-API-UO-EUO2Inj) · [UO.Inj2EUO](FR-API-UO-Inj2EUO) |
-| EasyUO | [UO.GetEasyUO](FR-API-UO-GetEasyUO) · [UO.SetEasyUO](FR-API-UO-SetEasyUO) |
+| Hex / int | [UO.Hex2Int](FR-UO-Topic-conversion-compatibility#uo-hex2int) · [UO.Int2Hex](FR-UO-Topic-conversion-compatibility#uo-int2hex) |
+| EUO ↔ Injection | [UO.EUO2ID](FR-UO-Topic-conversion-compatibility#uo-euo2id) · [UO.EUO2Type](FR-UO-Topic-conversion-compatibility#uo-euo2type) · [UO.EUO2Inj](FR-UO-Topic-conversion-compatibility#uo-euo2inj) · [UO.Inj2EUO](FR-UO-Topic-conversion-compatibility#uo-inj2euo) |
+| EasyUO | [UO.GetEasyUO](FR-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](FR-UO-Topic-profiles-configuration#uo-seteasyuo) |
 | Conversion de types | [C# et bibliothèque standard](FR-CSharp-Language-Manual) [C# et bibliothèque standard](FR-CSharp-Language-Manual) [C# et bibliothèque standard](FR-CSharp-Language-Manual) [C# et bibliothèque standard](FR-CSharp-Language-Manual) [C# et bibliothèque standard](FR-CSharp-Language-Manual) · [C# et bibliothèque standard](FR-CSharp-Language-Manual) |
 
 <a id="все-команды-темы"></a>
@@ -20,11 +20,11 @@ Convertit les nombres, serial et les formats de script hérités. Un nom compati
 
 ### Conversion
 
-[UO.Hex2Int](FR-API-UO-Hex2Int) · [UO.Int2Hex](FR-API-UO-Int2Hex) · [UO.ScanInt](FR-API-UO-ScanInt) · [UO.EUO2ID](FR-API-UO-EUO2ID) · [UO.EUO2Inj](FR-API-UO-EUO2Inj) · [UO.EUO2Type](FR-API-UO-EUO2Type) · [UO.Inj2EUO](FR-API-UO-Inj2EUO)
+[UO.Hex2Int](FR-UO-Topic-conversion-compatibility#uo-hex2int) · [UO.Int2Hex](FR-UO-Topic-conversion-compatibility#uo-int2hex) · [UO.ScanInt](FR-UO-Topic-conversion-compatibility#uo-scanint) · [UO.EUO2ID](FR-UO-Topic-conversion-compatibility#uo-euo2id) · [UO.EUO2Inj](FR-UO-Topic-conversion-compatibility#uo-euo2inj) · [UO.EUO2Type](FR-UO-Topic-conversion-compatibility#uo-euo2type) · [UO.Inj2EUO](FR-UO-Topic-conversion-compatibility#uo-inj2euo)
 
 ### Limites de compatibilité
 
-[UO.BoxHack](FR-API-UO-BoxHack) · [UO.ShutdownWindows](FR-API-UO-ShutdownWindows)
+[UO.BoxHack](FR-UO-Topic-conversion-compatibility#uo-boxhack) · [UO.ShutdownWindows](FR-UO-Topic-conversion-compatibility#uo-shutdownwindows)
 
 ## Exemples sur le sujet
 
@@ -32,7 +32,7 @@ Chaque carte de commande possède plusieurs scénarios indépendants : code dire
 
 ### UO.Int2Hex
 
-[Paramètres, résultat et tous les scénarios](FR-API-UO-Int2Hex)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-conversion-compatibility#uo-int2hex)
 
 ```csharp
 UO.Print(UO.Int2Hex(1073746484));
@@ -40,9 +40,907 @@ UO.Print(UO.Int2Hex(1073746484));
 
 ### UO.EUO2ID
 
-[Paramètres, résultat et tous les scénarios](FR-API-UO-EUO2ID)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-conversion-compatibility#uo-euo2id)
 
 ```csharp
 var value = UO.EUO2ID("B");
 UO.Print(Convert.ToString(value));
+```
+
+## Référence complète des commandes
+
+---
+
+<a name="uo-boxhack"></a>
+## UO.BoxHack
+
+[Українська](UO-Topic-conversion-compatibility#uo-boxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uo-boxhack) · [English](EN-UO-Topic-conversion-compatibility#uo-boxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-boxhack) · [Français](FR-UO-Topic-conversion-compatibility#uo-boxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-boxhack) · [Español](ES-UO-Topic-conversion-compatibility#uo-boxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-boxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uo-boxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uo-boxhack)
+
+<a name="uo-boxhack-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.BoxHack();
+```
+
+Imprime un avis indiquant que le correctif client natif existant BoxHack n'est pas requis par ClassicUO.
+
+<a name="uo-boxhack-paramètres"></a>
+### Paramètres
+
+Il n'y a pas de paramètres.
+
+<a name="uo-boxhack-valeur-de-retour"></a>
+### Valeur de retour
+
+void - aucune valeur de retour.
+
+<a name="uo-boxhack-comportement"></a>
+### Comportement
+
+- La branche ExecuteLegacyManualAlias appelle uniquement SystemMessage. Il ne corrige pas le mouvement, la parole, les conteneurs ou le protocole réseau.
+
+<a name="uo-boxhack-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-boxhack-1-avis-de-compatibilité---script-direct"></a>
+#### 1. Avis de compatibilité - Script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le message décrit le manque de besoin de l'ancien correctif.
+
+```csharp
+UO.BoxHack();
+```
+
+<a name="uo-boxhack-2-procédure-dappel---fonction-script"></a>
+#### 2. Procédure d'appel - fonction script
+
+**Paramètres et déroulement de l’exécution :**
+
+- La procédure de compatibilité ne change pas le monde du jeu.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    CompatibilityNotice();
+    return null;
+}
+
+void CompatibilityNotice()
+{
+    UO.BoxHack();
+}
+```
+
+<a name="uo-boxhack-3-suite-du-script---classe-de-script"></a>
+#### 3. Suite du script - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Après le message de diagnostic, l'exécution continue.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.BoxHack();
+        UO.Print("continued");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-euo2id"></a>
+## UO.EUO2ID
+
+[Українська](UO-Topic-conversion-compatibility#uo-euo2id) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2id) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2id) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2id) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2id) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2id) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2id) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2id) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2id) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2id)
+
+<a name="uo-euo2id-signatures-c"></a>
+### Signatures C#
+
+```csharp
+dynamic UO.EUO2ID(object? arg0);
+```
+
+Décode la notation littérale EasyUO en base 26 avec A=0.
+
+<a name="uo-euo2id-paramètres"></a>
+### Paramètres
+
+- `EUO` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
+
+<a name="uo-euo2id-valeur-de-retour"></a>
+### Valeur de retour
+
+int — la valeur numérique 32-bit résultante ; ce n'est pas une chaîne hexadécimale.
+
+<a name="uo-euo2id-comportement"></a>
+### Comportement
+
+- Calcule séquentiellement valeur=valeur*26+(lettre-A). L'accumulateur uint fonctionne sans contrôle, donc le débordement s'enroule autour des bits 32. La chaîne vide et la chaîne sans lettres donnent 0. Ne cherche aucun objet dans le monde.
+
+<a name="uo-euo2id-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-euo2id-1-valeur-dune-seule-lettre---écriture-directe"></a>
+#### 1. Valeur d'une seule lettre - écriture directe
+
+**Paramètres et déroulement de l’exécution :**
+
+- B code le nombre 1.
+
+```csharp
+var value = UO.EUO2ID("B");
+UO.Print(Convert.ToString(value));
+```
+
+<a name="uo-euo2id-2-caractères-autres-que-des-lettres---fonction-de-script"></a>
+#### 2. Caractères autres que des lettres - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le cas n’est pas important ; Le trait d'union et le point d'exclamation sont ignorés.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.EUO2ID("b-!");
+    UO.Print(Convert.ToString(value));
+    return null;
+}
+```
+
+<a name="uo-euo2id-3-entrée-nulle---classe-de-script"></a>
+#### 3. Entrée nulle - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Un code zéro ; le résultat n'indique pas l'objet trouvé.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var value = UO.EUO2ID("A");
+        UO.Print(Convert.ToString(value));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-euo2inj"></a>
+## UO.EUO2Inj
+
+[Українська](UO-Topic-conversion-compatibility#uo-euo2inj) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2inj) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2inj) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2inj) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2inj) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2inj) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2inj) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2inj) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2inj) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2inj)
+
+<a name="uo-euo2inj-signatures-c"></a>
+### Signatures C#
+
+```csharp
+string UO.EUO2Inj(object? arg0);
+```
+
+Décode la notation littérale EasyUO en base 26 avec A=0.
+
+<a name="uo-euo2inj-paramètres"></a>
+### Paramètres
+
+- `easyValue` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
+
+<a name="uo-euo2inj-valeur-de-retour"></a>
+### Valeur de retour
+
+string est la chaîne hexadécimale de l'injection du serial résultant.
+
+<a name="uo-euo2inj-comportement"></a>
+### Comportement
+
+- Calcule séquentiellement valeur=valeur*26+(lettre-A). L'accumulateur uint fonctionne sans contrôle, donc le débordement s'enroule autour des bits 32. La chaîne vide et la chaîne sans lettres donnent 0. Ne cherche aucun objet dans le monde.
+
+<a name="uo-euo2inj-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-euo2inj-1-valeur-dune-seule-lettre---écriture-directe"></a>
+#### 1. Valeur d'une seule lettre - écriture directe
+
+**Paramètres et déroulement de l’exécution :**
+
+- B code le nombre 1.
+
+```csharp
+var value = UO.EUO2Inj("B");
+UO.Print(Convert.ToString(value));
+```
+
+<a name="uo-euo2inj-2-caractères-autres-que-des-lettres---fonction-de-script"></a>
+#### 2. Caractères autres que des lettres - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le cas n’est pas important ; Le trait d'union et le point d'exclamation sont ignorés.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.EUO2Inj("b-!");
+    UO.Print(Convert.ToString(value));
+    return null;
+}
+```
+
+<a name="uo-euo2inj-3-entrée-nulle---classe-de-script"></a>
+#### 3. Entrée nulle - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Un code zéro ; le résultat n'indique pas l'objet trouvé.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var value = UO.EUO2Inj("A");
+        UO.Print(Convert.ToString(value));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-euo2type"></a>
+## UO.EUO2Type
+
+[Українська](UO-Topic-conversion-compatibility#uo-euo2type) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2type) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2type) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2type) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2type) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2type) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2type) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2type) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2type) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2type)
+
+<a name="uo-euo2type-signatures-c"></a>
+### Signatures C#
+
+```csharp
+dynamic UO.EUO2Type(object? arg0);
+```
+
+Décode la notation littérale EasyUO en base 26 avec A=0.
+
+<a name="uo-euo2type-paramètres"></a>
+### Paramètres
+
+- `EUO` — Chaîne/valeur EasyUO. Les lettres sont converties en majuscules ; les caractères autres que des lettres sont ignorés.
+
+<a name="uo-euo2type-valeur-de-retour"></a>
+### Valeur de retour
+
+int — la valeur numérique 32-bit résultante ; ce n'est pas une chaîne hexadécimale.
+
+<a name="uo-euo2type-comportement"></a>
+### Comportement
+
+- Calcule séquentiellement valeur=valeur*26+(lettre-A). L'accumulateur uint fonctionne sans contrôle, donc le débordement s'enroule autour des bits 32. La chaîne vide et la chaîne sans lettres donnent 0. Ne cherche aucun objet dans le monde.
+
+<a name="uo-euo2type-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-euo2type-1-valeur-dune-seule-lettre---écriture-directe"></a>
+#### 1. Valeur d'une seule lettre - écriture directe
+
+**Paramètres et déroulement de l’exécution :**
+
+- B code le nombre 1.
+
+```csharp
+var value = UO.EUO2Type("B");
+UO.Print(Convert.ToString(value));
+```
+
+<a name="uo-euo2type-2-caractères-autres-que-des-lettres---fonction-de-script"></a>
+#### 2. Caractères autres que des lettres - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le cas n’est pas important ; Le trait d'union et le point d'exclamation sont ignorés.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var value = UO.EUO2Type("b-!");
+    UO.Print(Convert.ToString(value));
+    return null;
+}
+```
+
+<a name="uo-euo2type-3-entrée-nulle---classe-de-script"></a>
+#### 3. Entrée nulle - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Un code zéro ; le résultat n'indique pas l'objet trouvé.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var value = UO.EUO2Type("A");
+        UO.Print(Convert.ToString(value));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-hex2int"></a>
+## UO.Hex2Int
+
+[Українська](UO-Topic-conversion-compatibility#uo-hex2int) · [Русский](RU-UO-Topic-conversion-compatibility#uo-hex2int) · [English](EN-UO-Topic-conversion-compatibility#uo-hex2int) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-hex2int) · [Français](FR-UO-Topic-conversion-compatibility#uo-hex2int) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-hex2int) · [Español](ES-UO-Topic-conversion-compatibility#uo-hex2int) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-hex2int) · [日本語](JA-UO-Topic-conversion-compatibility#uo-hex2int) · [한국어](KO-UO-Topic-conversion-compatibility#uo-hex2int)
+
+<a name="uo-hex2int-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.Hex2Int(object? arg0);
+```
+
+Convertit une valeur numérique ou un texte numérique en int.
+
+<a name="uo-hex2int-paramètres"></a>
+### Paramètres
+
+- `value` — int, double, double-texte ou texte hexadécimal avec 0x. Les espaces sur les bords et le panneau sont autorisés. Les chaînes d'alias "self"/"lasttarget" ne sont pas autorisées ici.
+
+<a name="uo-hex2int-valeur-de-retour"></a>
+### Valeur de retour
+
+int avec les bits 32 ; l'hexagone 0xFFFFFFFF donne -1. double est tronqué à zéro avec une vérification de plage. Tableau et null dans NumberConversions.ToInt donnent 0.
+
+<a name="uo-hex2int-comportement"></a>
+### Comportement
+
+- Malgré le nom, le texte décimal est accepté. Un texte invalide donne FormatException, le type non pris en charge donne InvalidCastException ; double débordement : erreur de conversion.
+- Le formatage inversé est UO.Int2Hex. Une transformation ne prouve pas l'existence d'un objet.
+
+<a name="uo-hex2int-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-hex2int-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Convertit une valeur numérique ou un texte numérique en int.
+
+```csharp
+UO.Print(UO.Hex2Int("0x40001234"));
+```
+
+<a name="uo-hex2int-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Malgré le nom, le texte décimal est accepté. Un texte invalide donne FormatException, le type non pris en charge donne InvalidCastException ; double débordement : erreur de conversion.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.Hex2Int("255"));
+    UO.Print(UO.Hex2Int("0xFFFFFFFF"));
+    return null;
+}
+```
+
+<a name="uo-hex2int-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Le formatage inversé est UO.Int2Hex. Une transformation ne prouve pas l'existence d'un objet.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var number = UO.Hex2Int("0x000000FF");
+        UO.Print(UO.Int2Hex(number));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-inj2euo"></a>
+## UO.Inj2EUO
+
+[Українська](UO-Topic-conversion-compatibility#uo-inj2euo) · [Русский](RU-UO-Topic-conversion-compatibility#uo-inj2euo) · [English](EN-UO-Topic-conversion-compatibility#uo-inj2euo) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-inj2euo) · [Français](FR-UO-Topic-conversion-compatibility#uo-inj2euo) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-inj2euo) · [Español](ES-UO-Topic-conversion-compatibility#uo-inj2euo) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-inj2euo) · [日本語](JA-UO-Topic-conversion-compatibility#uo-inj2euo) · [한국어](KO-UO-Topic-conversion-compatibility#uo-inj2euo)
+
+<a name="uo-inj2euo-signatures-c"></a>
+### Signatures C#
+
+```csharp
+string UO.Inj2EUO(object? arg0);
+```
+
+Encode le numéro de bit 32 serial avec les lettres A..Z pour EasyUO.
+
+<a name="uo-inj2euo-paramètres"></a>
+### Paramètres
+
+- `serialValue` — Numéro jusqu'à NumberConversions.ToInt, puis uint non signé avec les bits conservés. Pour un alias, obtenez d'abord GetSerial/Hex2Int.
+
+<a name="uo-inj2euo-valeur-de-retour"></a>
+### Valeur de retour
+
+string sont les chiffres de base habituels 26 avec A=0..Z=25. Zéro donne "A". Ce n'est pas un hexadécimal ou un nom d'objet.
+
+<a name="uo-inj2euo-comportement"></a>
+### Comportement
+
+- L'algorithme insère la lettre A + valeur % 26 à gauche et divise uint par 26 à zéro. Il s'agit de la propre conversion du projet, et non du numéro de colonne Excel A1.
+- EUO2Inj effectue la conversion inverse en chaîne hexadécimale. L'encodage ne crée pas d'objet et ne le demande pas au client.
+
+<a name="uo-inj2euo-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-inj2euo-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Encode le numéro de bit 32 serial avec les lettres A..Z pour EasyUO.
+
+```csharp
+UO.Print(UO.Inj2EUO(0));
+```
+
+<a name="uo-inj2euo-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- L'algorithme insère la lettre A + valeur % 26 à gauche et divise uint par 26 à zéro. Il s'agit de la propre conversion du projet, et non du numéro de colonne Excel A1.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.Inj2EUO(26));
+    UO.Print(UO.Inj2EUO(25));
+    return null;
+}
+```
+
+<a name="uo-inj2euo-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- EUO2Inj effectue la conversion inverse en chaîne hexadécimale. L'encodage ne crée pas d'objet et ne le demande pas au client.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var value = UO.Hex2Int("0x40001234");
+        var encoded = UO.Inj2EUO(value);
+        UO.Print(encoded);
+        UO.Print(UO.EUO2Inj(encoded));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-int2hex"></a>
+## UO.Int2Hex
+
+[Українська](UO-Topic-conversion-compatibility#uo-int2hex) · [Русский](RU-UO-Topic-conversion-compatibility#uo-int2hex) · [English](EN-UO-Topic-conversion-compatibility#uo-int2hex) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-int2hex) · [Français](FR-UO-Topic-conversion-compatibility#uo-int2hex) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-int2hex) · [Español](ES-UO-Topic-conversion-compatibility#uo-int2hex) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-int2hex) · [日本語](JA-UO-Topic-conversion-compatibility#uo-int2hex) · [한국어](KO-UO-Topic-conversion-compatibility#uo-int2hex)
+
+<a name="uo-int2hex-signatures-c"></a>
+### Signatures C#
+
+```csharp
+string UO.Int2Hex(object? arg0);
+```
+
+Formate int sous forme de chaîne hexadécimale serial.
+
+<a name="uo-int2hex-paramètres"></a>
+### Paramètres
+
+- `value` - int ou texte numérique/hexadécimal ; double est tronqué à zéro avec un contrôle de débordement. L'alias de l'objet est introuvable.
+
+<a name="uo-int2hex-valeur-de-retour"></a>
+### Valeur de retour
+
+string "0xXXXXXXX" : huit chiffres hexadécimaux, tous 32 bits int. Une valeur négative est représentée en complément à deux.
+
+<a name="uo-int2hex-comportement"></a>
+### Comportement
+
+- NumberConversions.ToInt effectue la conversion, puis ToHex utilise le format X8. Par exemple -1 donne "0xFFFFFFFF". Un texte numérique non valide provoque une erreur ; ce n'est pas un test pour l'existence de serial.
+- Pour représenter un nombre, la conversion suffit ; la présence de l'objet est vérifiée par UO.Exists séparément.
+
+<a name="uo-int2hex-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-int2hex-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Formate int sous forme de chaîne hexadécimale serial.
+
+```csharp
+UO.Print(UO.Int2Hex(1073746484));
+```
+
+<a name="uo-int2hex-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- NumberConversions.ToInt effectue la conversion, puis ToHex utilise le format X8. Par exemple -1 donne "0xFFFFFFFF". Un texte numérique non valide provoque une erreur ; ce n'est pas un test pour l'existence de serial.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.Int2Hex(-1));
+    return null;
+}
+```
+
+<a name="uo-int2hex-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Pour représenter un nombre, la conversion suffit ; la présence de l'objet est vérifiée par UO.Exists séparément.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var encoded = UO.Int2Hex(255);
+        UO.Print(encoded);
+        UO.Print(UO.Hex2Int(encoded));
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-scanint"></a>
+## UO.ScanInt
+
+[Українська](UO-Topic-conversion-compatibility#uo-scanint) · [Русский](RU-UO-Topic-conversion-compatibility#uo-scanint) · [English](EN-UO-Topic-conversion-compatibility#uo-scanint) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-scanint) · [Français](FR-UO-Topic-conversion-compatibility#uo-scanint) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-scanint) · [Español](ES-UO-Topic-conversion-compatibility#uo-scanint) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-scanint) · [日本語](JA-UO-Topic-conversion-compatibility#uo-scanint) · [한국어](KO-UO-Topic-conversion-compatibility#uo-scanint)
+
+<a name="uo-scanint-signatures-c"></a>
+### Signatures C#
+
+```csharp
+int UO.ScanInt(object? arg0, object? arg1);
+```
+
+Recherche le premier nombre double/hex signé dans la chaîne, en commençant à la position.
+
+<a name="uo-scanint-paramètres"></a>
+### Paramètres
+
+- `textValue` — Texte via ToString. Recherche la première correspondance de l'expression régulière [-+]?(?:0[xX][0-9A-Fa-f]+|\d+).
+- `startValue` — int, position zéro UTF-16. Limité à 0..text.Length ; pas d'index de 1.
+
+<a name="uo-scanint-valeur-de-retour"></a>
+### Valeur de retour
+
+int est le premier nombre de bits 32 reconnu. Il n'y a pas de correspondance ou le numéro ne correspond pas - 0 ; un vrai zéro donne aussi 0.
+
+<a name="uo-scanint-comportement"></a>
+### Comportement
+
+- Regex.Match est appliqué à Substring (start). Si la première correspondance ne parvient pas à convertir TryStr2Int, les nombres suivants ne sont pas recherchés. La partie fractionnaire, telle que .5, n'est pas incluse dans le jeton numérique.
+- Un début négatif devient 0, un début au-delà de la fin de la ligne devient text.Length et le résultat est 0. La ligne originale ne change pas.
+
+<a name="uo-scanint-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-scanint-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Recherche le premier nombre double/hex signé dans la chaîne, en commençant à la position.
+
+```csharp
+UO.Print(UO.ScanInt("gold=123", 0));
+```
+
+<a name="uo-scanint-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Regex.Match est appliqué à Substring (start). Si la première correspondance ne parvient pas à convertir TryStr2Int, les nombres suivants ne sont pas recherchés. La partie fractionnaire, telle que .5, n'est pas incluse dans le jeton numérique.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.ScanInt("-7 0xFF", 3));
+    return null;
+}
+```
+
+<a name="uo-scanint-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Un début négatif devient 0, un début au-delà de la fin de la ligne devient text.Length et le résultat est 0. La ligne originale ne change pas.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var text = "count=0x20";
+        var amount = UO.ScanInt(text, 6);
+        UO.Print(amount);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-shutdownwindows"></a>
+## UO.ShutdownWindows
+
+[Українська](UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Русский](RU-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [English](EN-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Français](FR-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Español](ES-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [日本語](JA-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [한국어](KO-UO-Topic-conversion-compatibility#uo-shutdownwindows)
+
+<a name="uo-shutdownwindows-signatures-c"></a>
+### Signatures C#
+
+```csharp
+void UO.ShutdownWindows(object? arg0);
+```
+
+Rejette toujours une tentative d’arrêt de Windows à partir d’un script.
+
+<a name="uo-shutdownwindows-paramètres"></a>
+### Paramètres
+
+- `state` - L'argument hérité est stocké dans la signature, mais n'est pas utilisé : tout appel est bloqué.
+
+<a name="uo-shutdownwindows-valeur-de-retour"></a>
+### Valeur de retour
+
+Il n'y a pas de résultat normal : NativeSubrutineException avec le message "shutdownwindows est intentionnellement bloqué : les scripts ne peuvent pas arrêter Windows."
+
+<a name="uo-shutdownwindows-comportement"></a>
+### Comportement
+
+- ExecuteLegacyManualAlias lève immédiatement une exception. Aucun arrêt, redémarrage ou lancement d'un processus externe n'est effectué.
+- Les trois exemples montrent délibérément des appels interdits et échouent lors de leur exécution. Ils ne peuvent pas être utilisés comme condition d’un arrêt réussi.
+
+<a name="uo-shutdownwindows-scripts-c-autonomes"></a>
+### Scripts C# autonomes
+
+Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+
+<a name="uo-shutdownwindows-1-appel-direct---script-direct"></a>
+#### 1. Appel direct - script direct
+
+**Paramètres et déroulement de l’exécution :**
+
+- Rejette toujours une tentative d’arrêt de Windows à partir d’un script.
+
+```csharp
+UO.ShutdownWindows(0);
+```
+
+<a name="uo-shutdownwindows-2-option-explicite---fonction-de-script"></a>
+#### 2. Option explicite - fonction de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- ExecuteLegacyManualAlias lève immédiatement une exception. Aucun arrêt, redémarrage ou lancement d'un processus externe n'est effectué.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ShutdownWindows(1);
+    return null;
+}
+```
+
+<a name="uo-shutdownwindows-3-fonction-dassistance-complète---classe-de-script"></a>
+#### 3. Fonction d'assistance complète - Classe de script
+
+**Paramètres et déroulement de l’exécution :**
+
+- Les trois exemples montrent délibérément des appels interdits et échouent lors de leur exécution. Ils ne peuvent pas être utilisés comme condition d’un arrêt réussi.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Print("The next command is expected to fail");
+        UO.ShutdownWindows(0);
+        return null;
+    }
+}
 ```

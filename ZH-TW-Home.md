@@ -17,10 +17,13 @@
 
 - [Bad Newbie](ZH-TW-Bad-Newbie-Features)
 - [個人資料與設定](ZH-TW-Settings-and-Profiles)
-- [Age of Power](ZH-TW-Age-of-Power)
 - [目錄與目錄](ZH-TW-Reference-Catalogs)
 - [多國語言遊戲指南](ZH-TW-Languages)
 
 ## 完整的設計參考書
 
 [C#](ZH-TW-CSharp-Complete-Reference) 建構的完整參考 - 關鍵字、運算子和指令以及單獨的完整範例。
+
+## Age of Power
+
+- [遊戲伺服器指南](ZH-TW-Age-of-Power)

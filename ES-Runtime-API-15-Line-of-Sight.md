@@ -7,14 +7,14 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](ES-API-UO-CloseClientUIWindow)
+### [UO.CloseClientUIWindow](ES-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 [Client UI](ES-UO-Topic-client-ui)
 
 Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](ES-API-UO-CloseHandle)
+### [UO.CloseHandle](ES-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](ES-UO-Topic-client-ui)
 

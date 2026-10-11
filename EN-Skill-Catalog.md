@@ -4,7 +4,7 @@
 
 [Home](EN-Home) · [Catalogues](EN-Reference-Catalogs) · [API by task](EN-UO-API-by-Topic)
 
-[UO.UseSkill](EN-API-UO-UseSkill) · [UO.SkillVal](EN-API-UO-SkillVal) · [UO.GetSkillValue](EN-API-UO-GetSkillValue) · [UO.GetSkillCurrentValue](EN-API-UO-GetSkillCurrentValue) · [UO.SetSkillLockState](EN-API-UO-SetSkillLockState)
+[UO.UseSkill](EN-UO-Topic-skills#uo-useskill) · [UO.SkillVal](EN-UO-Topic-skills#uo-skillval) · [UO.GetSkillValue](EN-UO-Topic-skills#uo-getskillvalue) · [UO.GetSkillCurrentValue](EN-UO-Topic-skills#uo-getskillcurrentvalue) · [UO.SetSkillLockState](EN-UO-Topic-skills#uo-setskilllockstate)
 
 Below ALL 52 is the name of the built-in dictionary UseSkill/SkillVal. This is not a list of all skills that an arbitrary server can send to a client. GetSkillValue/GetSkillCurrentValue/GetSkillCap are searched by the loaded Skill.Name or index from scratch: there may be additional skills there. In particular, the presence of the Bushido/Mysticism school in the Cast catalog does not add the string of the same name to the UseSkill dictionary.
 

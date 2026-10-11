@@ -7,196 +7,196 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](RU-API-UO-Backpack)
+### [UO.Backpack](RU-UO-Topic-containers#uo-backpack)
 
 [Контейнеры](RU-UO-Topic-containers)
 
 Возвращает ID рюкзака текущего персонажа.
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](RU-API-UO-Connected)
+### [UO.Connected](RU-UO-Topic-client-connection#uo-connected)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](RU-API-UO-Dir)
+### [UO.Dir](RU-UO-Topic-movement#uo-dir)
 
 [Движение](RU-UO-Topic-movement)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](RU-API-UO-Direction)
+### [UO.Direction](RU-UO-Topic-movement#uo-direction)
 
 [Движение](RU-UO-Topic-movement)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](RU-API-UO-FindItem)
+### [UO.FindItem](RU-UO-Topic-search#uo-finditem)
 
 [Поиск](RU-UO-Topic-search)
 
 Возвращает ID последнего объекта, найденного через FindType , FindTypeEx или FindTypesArrayEx .
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](RU-API-UO-Followers)
+### [UO.Followers](RU-UO-Topic-mobiles#uo-followers)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](RU-API-UO-FollowersMax)
+### [UO.FollowersMax](RU-UO-Topic-mobiles#uo-followersmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](RU-API-UO-GetFollowers)
+### [UO.GetFollowers](RU-UO-Topic-mobiles#uo-getfollowers)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](RU-API-UO-GetFollowersMax)
+### [UO.GetFollowersMax](RU-UO-Topic-mobiles#uo-getfollowersmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](RU-API-UO-GetGold)
+### [UO.GetGold](RU-UO-Topic-character#uo-getgold)
 
 [Персонаж](RU-UO-Topic-character)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](RU-API-UO-GetPetsCurrent)
+### [UO.GetPetsCurrent](RU-UO-Topic-mobiles#uo-getpetscurrent)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](RU-API-UO-GetPetsMax)
+### [UO.GetPetsMax](RU-UO-Topic-mobiles#uo-getpetsmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](RU-API-UO-GetWorldNum)
+### [UO.GetWorldNum](RU-UO-Topic-world-geometry#uo-getworldnum)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](RU-API-UO-Gold)
+### [UO.Gold](RU-UO-Topic-character-Part-2#uo-gold)
 
 [Персонаж](RU-UO-Topic-character)
 
 Возвращает текущее количество золота персонажа (как отображается в окне статуса).
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](RU-API-UO-IsMoving)
+### [UO.IsMoving](RU-UO-Topic-movement#uo-ismoving)
 
 [Движение](RU-UO-Topic-movement)
 
 Читает состояние движения текущего персонажа: 1 — движется, 0 — не движется. Само чтение не запускает движение.
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](RU-API-UO-IsOnline)
+### [UO.IsOnline](RU-UO-Topic-client-connection#uo-isonline)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](RU-API-UO-LastStatus)
+### [UO.LastStatus](RU-UO-Topic-character-Part-3#uo-laststatus)
 
 [Персонаж](RU-UO-Topic-character)
 
 Возвращает серийный номер (ID) последнего мобайла или объекта, для которого был получен статус.
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](RU-API-UO-LastTarget)
+### [UO.LastTarget](RU-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](RU-UO-Topic-targeting)
 
 Возвращает серийный номер (ID) последнего объекта или мобайла, на который был применен таргет.
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](RU-API-UO-Moving)
+### [UO.Moving](RU-UO-Topic-movement#uo-moving)
 
 [Движение](RU-UO-Topic-movement)
 
 Читает состояние движения текущего персонажа: 1 — движется, 0 — не движется. Само чтение не запускает движение.
 
 <a id="api-uo-name"></a>
-### [UO.Name](RU-API-UO-Name)
+### [UO.Name](RU-UO-Topic-items#uo-name)
 
 [Предметы](RU-UO-Topic-items)
 
 Для задания имён списков покупки и продажи команд Buy, Sell, спиков вещей одеяния команд Dress, Arm, отдельных типов и обьектов, команд AddObject, AddType используются имена, которые придумывает пользователь.
 
 <a id="api-uo-online"></a>
-### [UO.Online](RU-API-UO-Online)
+### [UO.Online](RU-UO-Topic-client-connection#uo-online)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](RU-API-UO-PetsCurrent)
+### [UO.PetsCurrent](RU-UO-Topic-mobiles#uo-petscurrent)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Возвращает текущее количество петов/фолловеров персонажа.
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](RU-API-UO-PetsMax)
+### [UO.PetsMax](RU-UO-Topic-mobiles#uo-petsmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Возвращает максимальное количество петов/фолловеров, которых может иметь персонаж.
 
 <a id="api-uo-self"></a>
-### [UO.Self](RU-API-UO-Self)
+### [UO.Self](RU-UO-Topic-character-Part-3#uo-self)
 
 [Персонаж](RU-UO-Topic-character)
 
 Возвращает serial (ID) текущего персонажа (игрока).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](RU-API-UO-WorldNum)
+### [UO.WorldNum](RU-UO-Topic-world-geometry#uo-worldnum)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Возвращает номер текущего мира (фасета), в котором находится персонаж.
 
 <a id="api-uo-x"></a>
-### [UO.X](RU-API-UO-X)
+### [UO.X](RU-UO-Topic-world-geometry-Part-2#uo-x)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-y"></a>
-### [UO.Y](RU-API-UO-Y)
+### [UO.Y](RU-UO-Topic-world-geometry-Part-2#uo-y)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
 Читает зарегистрированное значение текущего состояния персонажа/клиента или runtime. Тип указан в сигнатуре; для записи используйте соответствующий Set-метод, если он зарегистрирован.
 
 <a id="api-uo-z"></a>
-### [UO.Z](RU-API-UO-Z)
+### [UO.Z](RU-UO-Topic-world-geometry-Part-2#uo-z)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

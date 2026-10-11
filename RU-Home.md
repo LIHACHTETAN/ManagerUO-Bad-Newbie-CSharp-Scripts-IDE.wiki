@@ -17,10 +17,13 @@
 
 - [Bad Newbie](RU-Bad-Newbie-Features)
 - [Профили и настройки](RU-Settings-and-Profiles)
-- [Age of Power](RU-Age-of-Power)
 - [Каталоги и справочники](RU-Reference-Catalogs)
 - [Многоязычные игровые руководства](RU-Languages)
 
 ## Полный справочник конструкций
 
 [Полный справочник конструкций C#](RU-CSharp-Complete-Reference) — ключевые слова, операторы и директивы с отдельными полными примерами.
+
+## Age of Power
+
+- [Руководство по шарду](RU-Age-of-Power)

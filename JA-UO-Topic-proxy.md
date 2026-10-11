@@ -10,17 +10,17 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| UseProxy | [UO.UseProxy](JA-API-UO-UseProxy) |
-| ProxyIP | [UO.ProxyIP](JA-API-UO-ProxyIP) |
-| ProxyPort | [UO.ProxyPort](JA-API-UO-ProxyPort) |
-| Authentication | [UO.UseProxy](JA-API-UO-UseProxy) |
+| UseProxy | [UO.UseProxy](JA-UO-Topic-proxy#uo-useproxy) |
+| ProxyIP | [UO.ProxyIP](JA-UO-Topic-proxy#uo-proxyip) |
+| ProxyPort | [UO.ProxyPort](JA-UO-Topic-proxy#uo-proxyport) |
+| Authentication | [UO.UseProxy](JA-UO-Topic-proxy#uo-useproxy) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### プロキシ構成
 
-[UO.UseProxy](JA-API-UO-UseProxy) · [UO.ProxyIP](JA-API-UO-ProxyIP) · [UO.ProxyPort](JA-API-UO-ProxyPort)
+[UO.UseProxy](JA-UO-Topic-proxy#uo-useproxy) · [UO.ProxyIP](JA-UO-Topic-proxy#uo-proxyip) · [UO.ProxyPort](JA-UO-Topic-proxy#uo-proxyport)
 
 ## このトピックに関する例
 
@@ -28,7 +28,7 @@
 
 ### UO.ProxyIP
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-ProxyIP)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-proxy#uo-proxyip)
 
 ```csharp
 return UO.ProxyIP();
@@ -36,8 +36,396 @@ return UO.ProxyIP();
 
 ### UO.ProxyPort
 
-[パラメータ、結果、およびすべてのシナリオ](JA-API-UO-ProxyPort)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-proxy#uo-proxyport)
 
 ```csharp
 return UO.ProxyPort();
+```
+
+## コマンドの完全なリファレンス
+
+---
+
+<a name="uo-proxyip"></a>
+## UO.ProxyIP
+
+[Українська](UO-Topic-proxy#uo-proxyip) · [Русский](RU-UO-Topic-proxy#uo-proxyip) · [English](EN-UO-Topic-proxy#uo-proxyip) · [Deutsch](DE-UO-Topic-proxy#uo-proxyip) · [Français](FR-UO-Topic-proxy#uo-proxyip) · [Italiano](IT-UO-Topic-proxy#uo-proxyip) · [Español](ES-UO-Topic-proxy#uo-proxyip) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyip) · [日本語](JA-UO-Topic-proxy#uo-proxyip) · [한국어](KO-UO-Topic-proxy#uo-proxyip)
+
+<a name="uo-proxyip-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ProxyIP();
+```
+
+現在のプロファイルのプロキシ アドレスを読み取り、接続する前に選択されたルートを確認します。
+
+<a name="uo-proxyip-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-proxyip-戻り値"></a>
+### 戻り値
+
+string: 指定された IP または DNS はプロキシ名です。直接結合の場合は空の文字列。ここでは、DNS-name は IP に変換されません。これはゲームサーバーのアドレスではありません。
+
+<a name="uo-proxyip-動作"></a>
+### 動作
+
+- パラメータはありません。接続なしの場合も含めて、このセッションの所有者の設定を読み取ります。プロキシを有効または無効にせず、プロキシにアクセスせず、再接続したり、パスワードを公開したりしません。マネージド プロキシを使用しない通常の Full は、直接接続値を返します。接続の変更を適用するには、プロファイルを変更し、セッションを再起動します。プロファイルはログインとゲーム接続の両方に使用されます。
+
+<a name="uo-proxyip-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-proxyip-1-uoproxyip---1---直接スクリプト"></a>
+#### 1。 UO.ProxyIP - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Main は現在の設定を返します。 proxy.example.invalid:1080 の場合、アドレスは「proxy.example.invalid」、ポート 1080、UseProxy == 1 です。直接接続の場合は、それぞれ「」、0、0。サンプル ドメインはスタブであり、動作するプロキシではありません。
+
+```csharp
+return UO.ProxyIP();
+```
+
+<a name="uo-proxyip-2-uoproxyip--2--スクリプト関数"></a>
+#### 2。 UO.ProxyIP — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- 配列には、完全に一致する 2 つの解決されたアドレスが含まれています。ループは、UseProxy == 1 の場合にのみ設定された名前を比較し、一致する場合は 1 を返し、一致しない場合は 0 を返します。名前を自分の名前に置き換えます。これは構成チェックであり、リモート プロキシの信頼性ではありません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    dynamic[] allowed = new dynamic[checked((int)(1) + 1)];
+    allowed[0] = "proxy.example.invalid";
+    allowed[1] = "127.0.0.1";
+    if (Truth(UO.UseProxy()))
+    {
+        var index = 0;
+        while (Truth(index < ArrayLength(allowed)))
+        {
+            if (Truth(UO.ProxyIP() == allowed[index]))
+            {
+                return 1;
+            }
+
+            index = index + 1;
+        }
+    }
+
+    return 0;
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-proxyip-3-uoproxyip---3---シナリオクラス"></a>
+#### 3。 UO.ProxyIP - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- RequireRoute はアドレス = "proxy.example.invalid"、ポート = 1080 を受け取ります。 UO.Connect までの 3 つの設定をすべて確認します。不一致がある場合、接続なしで 0 が与えられます。マッチは接続を要求し、1 を与えます。これはリクエストであり、ゲームへの参加を確認するものではありません。両方のプラグを交換します。 UO.Connected 別途ご確認ください。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-proxyport"></a>
+## UO.ProxyPort
+
+[Українська](UO-Topic-proxy#uo-proxyport) · [Русский](RU-UO-Topic-proxy#uo-proxyport) · [English](EN-UO-Topic-proxy#uo-proxyport) · [Deutsch](DE-UO-Topic-proxy#uo-proxyport) · [Français](FR-UO-Topic-proxy#uo-proxyport) · [Italiano](IT-UO-Topic-proxy#uo-proxyport) · [Español](ES-UO-Topic-proxy#uo-proxyport) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyport) · [日本語](JA-UO-Topic-proxy#uo-proxyport) · [한국어](KO-UO-Topic-proxy#uo-proxyport)
+
+<a name="uo-proxyport-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.ProxyPort();
+```
+
+現在のプロファイルのプロキシ ポートを読み取り、アドレスとポートのペアを確認します。
+
+<a name="uo-proxyport-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-proxyport-戻り値"></a>
+### 戻り値
+
+int: 1..65535 に設定されたプロキシ ポート。 0 直接接続用。これはゲームサーバーのポートではありません。
+
+<a name="uo-proxyport-動作"></a>
+### 動作
+
+- パラメータはありません。接続なしの場合も含めて、このセッションの所有者の設定を読み取ります。プロキシを有効または無効にせず、プロキシにアクセスせず、再接続したり、パスワードを公開したりしません。マネージド プロキシを使用しない通常の Full は、直接接続値を返します。接続の変更を適用するには、プロファイルを変更し、セッションを再起動します。プロファイルはログインとゲーム接続の両方に使用されます。
+
+<a name="uo-proxyport-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-proxyport-1-uoproxyport---1---直接スクリプト"></a>
+#### 1。 UO.ProxyPort - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Main は現在の設定を返します。 proxy.example.invalid:1080 の場合、アドレスは「proxy.example.invalid」、ポート 1080、UseProxy == 1 です。直接接続の場合は、それぞれ「」、0、0。サンプル ドメインはスタブであり、動作するプロキシではありません。
+
+```csharp
+return UO.ProxyPort();
+```
+
+<a name="uo-proxyport-2-uoproxyport--2--スクリプト関数"></a>
+#### 2。 UO.ProxyPort — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- RouteLabel は、設定されたルートの署名を構築します: アドレス:ポート、または直接接続の場合は「direct」。ログイン名とパスワードが読み取れません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    return RouteLabel();
+    return null;
+}
+
+dynamic RouteLabel()
+{
+    if (Truth(UO.UseProxy()))
+    {
+        return UO.ProxyIP() + ":" + Convert.ToString(UO.ProxyPort());
+    }
+
+    return "direct";
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-proxyport-3-uoproxyport---3---シナリオクラス"></a>
+#### 3。 UO.ProxyPort - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- RequireRoute はアドレス = "proxy.example.invalid"、ポート = 1080 を受け取ります。 UO.Connect までの 3 つの設定をすべて確認します。不一致がある場合、接続なしで 0 が与えられます。マッチは接続を要求し、1 を与えます。これはリクエストであり、ゲームへの参加を確認するものではありません。両方のプラグを交換します。 UO.Connected 別途ご確認ください。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-useproxy"></a>
+## UO.UseProxy
+
+[Українська](UO-Topic-proxy#uo-useproxy) · [Русский](RU-UO-Topic-proxy#uo-useproxy) · [English](EN-UO-Topic-proxy#uo-useproxy) · [Deutsch](DE-UO-Topic-proxy#uo-useproxy) · [Français](FR-UO-Topic-proxy#uo-useproxy) · [Italiano](IT-UO-Topic-proxy#uo-useproxy) · [Español](ES-UO-Topic-proxy#uo-useproxy) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-useproxy) · [日本語](JA-UO-Topic-proxy#uo-useproxy) · [한국어](KO-UO-Topic-proxy#uo-useproxy)
+
+<a name="uo-useproxy-c-のシグネチャ"></a>
+### C# のシグネチャ
+
+```csharp
+dynamic UO.UseProxy();
+```
+
+このセッションがプロキシ経由で接続するように構成されているかどうかを確認します。
+
+<a name="uo-useproxy-引数"></a>
+### 引数
+
+パラメータはありません。
+
+<a name="uo-useproxy-戻り値"></a>
+### 戻り値
+
+プロキシが設定されている場合は int 1 (true)、設定されていない場合は 0 (false)。 C# で、(result != 0) または (result == 1) をチェックします。 result のタイプは int であるため、if (result) および true との比較は許可されません。ユニットはプロキシの可用性や認証の成功を確認しません。
+
+<a name="uo-useproxy-動作"></a>
+### 動作
+
+- パラメータはありません。接続なしの場合も含めて、このセッションの所有者の設定を読み取ります。プロキシを有効または無効にせず、プロキシにアクセスせず、再接続したり、パスワードを公開したりしません。マネージド プロキシを使用しない通常の Full は、直接接続値を返します。接続の変更を適用するには、プロファイルを変更し、セッションを再起動します。プロファイルはログインとゲーム接続の両方に使用されます。
+
+<a name="uo-useproxy-単独で実行できる-c-スクリプト"></a>
+### 単独で実行できる C# スクリプト
+
+各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
+
+<a name="uo-useproxy-1-uouseproxy---1---直接スクリプト"></a>
+#### 1。 UO.UseProxy - 1 - 直接スクリプト
+
+**引数と実行の流れ：**
+
+- Main は現在の設定を返します。 proxy.example.invalid:1080 の場合、アドレスは「proxy.example.invalid」、ポート 1080、UseProxy == 1 です。直接接続の場合は、それぞれ「」、0、0。サンプル ドメインはスタブであり、動作するプロキシではありません。
+
+```csharp
+return UO.UseProxy();
+```
+
+<a name="uo-useproxy-2-uouseproxy--2--スクリプト関数"></a>
+#### 2。 UO.UseProxy — 2 — スクリプト関数
+
+**引数と実行の流れ：**
+
+- RouteLabel は、設定されたルートの署名を構築します: アドレス:ポート、または直接接続の場合は「direct」。ログイン名とパスワードが読み取れません。
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    return RouteLabel();
+    return null;
+}
+
+dynamic RouteLabel()
+{
+    if (Truth(UO.UseProxy()))
+    {
+        return UO.ProxyIP() + ":" + Convert.ToString(UO.ProxyPort());
+    }
+
+    return "direct";
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-useproxy-3-uouseproxy---3---シナリオクラス"></a>
+#### 3。 UO.UseProxy - 3 - シナリオクラス
+
+**引数と実行の流れ：**
+
+- RequireRoute はアドレス = "proxy.example.invalid"、ポート = 1080 を受け取ります。 UO.Connect までの 3 つの設定をすべて確認します。不一致がある場合、接続なしで 0 が与えられます。マッチは接続を要求し、1 を与えます。これはリクエストであり、ゲームへの参加を確認するものではありません。両方のプラグを交換します。 UO.Connected 別途ご確認ください。
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        return RequireRoute("proxy.example.invalid", 1080);
+        return null;
+    }
+
+    dynamic RequireRoute(dynamic address, dynamic port)
+    {
+        if (!(Truth(UO.UseProxy())))
+        {
+            return 0;
+        }
+
+        if (Truth(UO.ProxyIP() != address) || Truth(UO.ProxyPort() != port))
+        {
+            return 0;
+        }
+
+        UO.Connect();
+        return 1;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
 ```

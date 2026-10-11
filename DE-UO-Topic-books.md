@@ -10,18 +10,18 @@ Spielbücher lesen und bearbeiten: Titel, Seiten und Text. Die gültigen Seitenz
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| Read Page | [UO.BookGetPageText](DE-API-UO-BookGetPageText) |
-| Set Page | [UO.BookSetPageText](DE-API-UO-BookSetPageText) |
-| Set Header | [UO.BookSetHeader](DE-API-UO-BookSetHeader) |
-| Set Text | [UO.BookSetText](DE-API-UO-BookSetText) |
-| Clear Text | [UO.BookClearText](DE-API-UO-BookClearText) |
+| Read Page | [UO.BookGetPageText](DE-UO-Topic-books#uo-bookgetpagetext) |
+| Set Page | [UO.BookSetPageText](DE-UO-Topic-books#uo-booksetpagetext) |
+| Set Header | [UO.BookSetHeader](DE-UO-Topic-books#uo-booksetheader) |
+| Set Text | [UO.BookSetText](DE-UO-Topic-books#uo-booksettext) |
+| Clear Text | [UO.BookClearText](DE-UO-Topic-books#uo-bookcleartext) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Buchseiten
 
-[UO.BookGetPageText](DE-API-UO-BookGetPageText) · [UO.BookSetPageText](DE-API-UO-BookSetPageText) · [UO.BookSetHeader](DE-API-UO-BookSetHeader) · [UO.BookSetText](DE-API-UO-BookSetText) · [UO.BookClearText](DE-API-UO-BookClearText)
+[UO.BookGetPageText](DE-UO-Topic-books#uo-bookgetpagetext) · [UO.BookSetPageText](DE-UO-Topic-books#uo-booksetpagetext) · [UO.BookSetHeader](DE-UO-Topic-books#uo-booksetheader) · [UO.BookSetText](DE-UO-Topic-books#uo-booksettext) · [UO.BookClearText](DE-UO-Topic-books#uo-bookcleartext)
 
 ## Beispiele zum Thema
 
@@ -29,7 +29,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.BookGetPageText
 
-[Parameter, Ergebnis und alle Szenarien](DE-API-UO-BookGetPageText)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-books#uo-bookgetpagetext)
 
 ```csharp
 var text = UO.BookGetPageText(1);
@@ -43,8 +43,615 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.BookSetPageText
 
-[Parameter, Ergebnis und alle Szenarien](DE-API-UO-BookSetPageText)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-books#uo-booksetpagetext)
 
 ```csharp
 UO.BookSetPageText(2, "Camp A");
+```
+
+## Vollständige Befehlsreferenz
+
+---
+
+<a name="uo-bookcleartext"></a>
+## UO.BookClearText
+
+[Українська](UO-Topic-books#uo-bookcleartext) · [Русский](RU-UO-Topic-books#uo-bookcleartext) · [English](EN-UO-Topic-books#uo-bookcleartext) · [Deutsch](DE-UO-Topic-books#uo-bookcleartext) · [Français](FR-UO-Topic-books#uo-bookcleartext) · [Italiano](IT-UO-Topic-books#uo-bookcleartext) · [Español](ES-UO-Topic-books#uo-bookcleartext) · [繁體中文](ZH-TW-UO-Topic-books#uo-bookcleartext) · [日本語](JA-UO-Topic-books#uo-bookcleartext) · [한국어](KO-UO-Topic-books#uo-bookcleartext)
+
+<a name="uo-bookcleartext-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.BookClearText();
+```
+
+Entfernt Text von allen Seiten eines geöffneten, bearbeitbaren Buchs und behält dabei Titel und Autor bei.
+
+<a name="uo-bookcleartext-parameter"></a>
+### Parameter
+
+Es gibt keine Parameter.
+
+<a name="uo-bookcleartext-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Dies ist eine Schreibanforderung, nicht true/false oder eine Serverbestätigung. Der Server verbietet möglicherweise die Bearbeitung.
+
+<a name="uo-bookcleartext-verhalten"></a>
+### Verhalten
+
+- Öffnen Sie zunächst das gewünschte Buch mit einer Spielaktion. Die Befehle verwenden das zuletzt geöffnete Buch: ID Buch wird nicht akzeptiert. Wenn Sie mehrere Bücher haben, stellen Sie sicher, dass Sie das richtige auswählen. Get liest bereits geladene Seiten und fordert nicht selbst die fehlende Seite an.
+- Im Manager werden die Inhalte des Buches in der Sitzung gespeichert und stehen ohne Grafiken zur Verfügung. Durch das Schließen des Spielfensters werden das Buch und den Entwurf gespeichert, beim erneuten Öffnen werden sie wiederhergestellt. Durch das Schließen einer Arbeitsmappe wird diese aus den geöffneten Arbeitsmappen entfernt. Durch das Unterbrechen der Verbindung werden die Serverbücher zurückgesetzt.
+- Änderungen sind nur für das Buch verfügbar, das Sie bearbeiten. Ungültige Seiten oder zu lange Texte werden abgelehnt. BookSetText prüft alle Seiten vor der ersten Übermittlung: Eine fehlerhafte verspätete Seite führt nicht zu einem teilweisen Schreiben.
+- BookClearText sendet leeren Text für jede Seite. Dadurch wird der bisherige Text des Buches zerstört; Verwendung auf Ihrer bearbeiteten Kopie. Titel und Autor bleiben gleich.
+
+<a name="uo-bookcleartext-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-bookcleartext-1-direkte-bewerbung--direktes-skript"></a>
+#### 1. Direkte Bewerbung – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+UO.BookClearText();
+```
+
+<a name="uo-bookcleartext-2-übungsszenario--szenariofunktion"></a>
+#### 2. Übungsszenario – Szenariofunktion
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.BookClearText();
+    UO.BookSetHeader("New expedition", "Alice");
+    UO.BookSetPageText(1, "Bring bandages");
+    return null;
+}
+```
+
+<a name="uo-bookcleartext-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ResetNotebook("Supply list", "Alice", "Bandages" + Chr(10) + "Food");
+        return null;
+    }
+
+    void ResetNotebook(dynamic title, dynamic author, dynamic firstPage)
+    {
+        UO.BookClearText();
+        UO.BookSetHeader(title, author);
+        UO.BookSetPageText(1, firstPage);
+    }
+
+    string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
+}
+```
+
+---
+
+<a name="uo-bookgetpagetext"></a>
+## UO.BookGetPageText
+
+[Українська](UO-Topic-books#uo-bookgetpagetext) · [Русский](RU-UO-Topic-books#uo-bookgetpagetext) · [English](EN-UO-Topic-books#uo-bookgetpagetext) · [Deutsch](DE-UO-Topic-books#uo-bookgetpagetext) · [Français](FR-UO-Topic-books#uo-bookgetpagetext) · [Italiano](IT-UO-Topic-books#uo-bookgetpagetext) · [Español](ES-UO-Topic-books#uo-bookgetpagetext) · [繁體中文](ZH-TW-UO-Topic-books#uo-bookgetpagetext) · [日本語](JA-UO-Topic-books#uo-bookgetpagetext) · [한국어](KO-UO-Topic-books#uo-bookgetpagetext)
+
+<a name="uo-bookgetpagetext-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+dynamic UO.BookGetPageText(object? arg0);
+```
+
+Liest den Text einer Seite des zuletzt geöffneten Buches.
+
+<a name="uo-bookgetpagetext-parameter"></a>
+### Parameter
+
+- `Page` – Seitenzahl von 1, nicht serial Buch. Die Obergrenze ist die Anzahl der vom Server gemeldeten Seiten.
+
+<a name="uo-bookgetpagetext-rückgabewert"></a>
+### Rückgabewert
+
+string – Seitenzeilen, getrennt durch ein Zeilenumbruchzeichen, ohne Leerzeilen am Ende. Eine leere Zeichenfolge wird auch zurückgegeben, wenn die Arbeitsmappe nicht geöffnet ist, die Seite noch nicht empfangen wurde oder die Nummer falsch ist. Dies ist kein Hinweis darauf, dass die Seite existiert oder beschreibbar ist.
+
+<a name="uo-bookgetpagetext-verhalten"></a>
+### Verhalten
+
+- Öffnen Sie zunächst das gewünschte Buch mit einer Spielaktion. Die Befehle verwenden das zuletzt geöffnete Buch: ID Buch wird nicht akzeptiert. Wenn Sie mehrere Bücher haben, stellen Sie sicher, dass Sie das richtige auswählen. Get liest bereits geladene Seiten und fordert nicht selbst die fehlende Seite an.
+- Im Manager werden die Inhalte des Buches in der Sitzung gespeichert und stehen ohne Grafiken zur Verfügung. Durch das Schließen des Spielfensters werden das Buch und den Entwurf gespeichert, beim erneuten Öffnen werden sie wiederhergestellt. Durch das Schließen einer Arbeitsmappe wird diese aus den geöffneten Arbeitsmappen entfernt. Durch das Unterbrechen der Verbindung werden die Serverbücher zurückgesetzt.
+- Änderungen sind nur für das Buch verfügbar, das Sie bearbeiten. Ungültige Seiten oder zu lange Texte werden abgelehnt. BookSetText prüft alle Seiten vor der ersten Übermittlung: Eine fehlerhafte verspätete Seite führt nicht zu einem teilweisen Schreiben.
+
+<a name="uo-bookgetpagetext-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-bookgetpagetext-1-direkte-bewerbung--direktes-skript"></a>
+#### 1. Direkte Bewerbung – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+var text = UO.BookGetPageText(1);
+if (Truth(text != ""))
+{
+    UO.Print(text);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-bookgetpagetext-2-übungsszenario--szenariofunktion"></a>
+#### 2. Übungsszenario – Szenariofunktion
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var firstPage = UO.BookGetPageText(1);
+    if (Truth(firstPage != ""))
+    {
+        UO.BookSetPageText(3, firstPage);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-bookgetpagetext-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ReplaceCampNote(2);
+        return null;
+    }
+
+    void ReplaceCampNote(dynamic page)
+    {
+        var text = UO.BookGetPageText(page);
+        if (Truth(text == "Camp A"))
+        {
+            UO.BookSetPageText(page, "Camp B");
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-booksetheader"></a>
+## UO.BookSetHeader
+
+[Українська](UO-Topic-books#uo-booksetheader) · [Русский](RU-UO-Topic-books#uo-booksetheader) · [English](EN-UO-Topic-books#uo-booksetheader) · [Deutsch](DE-UO-Topic-books#uo-booksetheader) · [Français](FR-UO-Topic-books#uo-booksetheader) · [Italiano](IT-UO-Topic-books#uo-booksetheader) · [Español](ES-UO-Topic-books#uo-booksetheader) · [繁體中文](ZH-TW-UO-Topic-books#uo-booksetheader) · [日本語](JA-UO-Topic-books#uo-booksetheader) · [한국어](KO-UO-Topic-books#uo-booksetheader)
+
+<a name="uo-booksetheader-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.BookSetHeader(object? arg0, object? arg1);
+```
+
+Gibt den Titel und den Autor des geöffneten bearbeitbaren Buchs an.
+
+<a name="uo-booksetheader-parameter"></a>
+### Parameter
+
+- `Title` – Titel; Der Grafikeditor und der Befehl speichern die ersten 47-Zeichen.
+- `Author` – Autor; Die ersten 29-Zeichen werden gespeichert.
+
+<a name="uo-booksetheader-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Dies ist eine Schreibanforderung, nicht true/false oder eine Serverbestätigung. Der Server verbietet möglicherweise die Bearbeitung.
+
+<a name="uo-booksetheader-verhalten"></a>
+### Verhalten
+
+- Öffnen Sie zunächst das gewünschte Buch mit einer Spielaktion. Die Befehle verwenden das zuletzt geöffnete Buch: ID Buch wird nicht akzeptiert. Wenn Sie mehrere Bücher haben, stellen Sie sicher, dass Sie das richtige auswählen. Get liest bereits geladene Seiten und fordert nicht selbst die fehlende Seite an.
+- Im Manager werden die Inhalte des Buches in der Sitzung gespeichert und stehen ohne Grafiken zur Verfügung. Durch das Schließen des Spielfensters werden das Buch und den Entwurf gespeichert, beim erneuten Öffnen werden sie wiederhergestellt. Durch das Schließen einer Arbeitsmappe wird diese aus den geöffneten Arbeitsmappen entfernt. Durch das Unterbrechen der Verbindung werden die Serverbücher zurückgesetzt.
+- Änderungen sind nur für das Buch verfügbar, das Sie bearbeiten. Ungültige Seiten oder zu lange Texte werden abgelehnt. BookSetText prüft alle Seiten vor der ersten Übermittlung: Eine fehlerhafte verspätete Seite führt nicht zu einem teilweisen Schreiben.
+
+<a name="uo-booksetheader-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-booksetheader-1-direkte-bewerbung--direktes-skript"></a>
+#### 1. Direkte Bewerbung – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+UO.BookSetHeader("Mining route", "Alice");
+```
+
+<a name="uo-booksetheader-2-übungsszenario--szenariofunktion"></a>
+#### 2. Übungsszenario – Szenariofunktion
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var route = "Northern mine";
+    var author = "Alice";
+    UO.BookSetHeader("Route: " + route, author);
+    return null;
+}
+```
+
+<a name="uo-booksetheader-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+- Die Hilfsfunktion ist vollständig angegeben. Sein true bedeutet, dass nur eine lokale Prüfung und ein Anruf durchgeführt werden; Es erfolgt keine Bestätigung der Aufzeichnung durch den Server.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var requested = SetNotebookHeader("Supply list", "Alice");
+        return null;
+    }
+
+    dynamic SetNotebookHeader(dynamic title, dynamic author)
+    {
+        if (Truth(Len(title) > 47) || Truth(Len(author) > 29))
+        {
+            return false;
+        }
+
+        UO.BookSetHeader(title, author);
+        return true;
+    }
+
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-booksetpagetext"></a>
+## UO.BookSetPageText
+
+[Українська](UO-Topic-books#uo-booksetpagetext) · [Русский](RU-UO-Topic-books#uo-booksetpagetext) · [English](EN-UO-Topic-books#uo-booksetpagetext) · [Deutsch](DE-UO-Topic-books#uo-booksetpagetext) · [Français](FR-UO-Topic-books#uo-booksetpagetext) · [Italiano](IT-UO-Topic-books#uo-booksetpagetext) · [Español](ES-UO-Topic-books#uo-booksetpagetext) · [繁體中文](ZH-TW-UO-Topic-books#uo-booksetpagetext) · [日本語](JA-UO-Topic-books#uo-booksetpagetext) · [한국어](KO-UO-Topic-books#uo-booksetpagetext)
+
+<a name="uo-booksetpagetext-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.BookSetPageText(object? arg0, object? arg1);
+```
+
+Ersetzt den Text einer Seite eines geöffneten, bearbeitbaren Buchs.
+
+<a name="uo-booksetpagetext-parameter"></a>
+### Parameter
+
+- `Page` – Seitenzahl von 1, nicht serial Buch. Die Obergrenze ist die Anzahl der vom Server gemeldeten Seiten.
+- `Text` – Text. Die Zeilen werden durch Chr(10) getrennt; Chr(13) wird entfernt. Bis zu 10 Zeilen pro Seite und 53 Zeichen pro Zeile. Das Nullzeichen ist verboten.
+
+<a name="uo-booksetpagetext-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Dies ist eine Schreibanforderung, nicht true/false oder eine Serverbestätigung. Der Server verbietet möglicherweise die Bearbeitung.
+
+<a name="uo-booksetpagetext-verhalten"></a>
+### Verhalten
+
+- Öffnen Sie zunächst das gewünschte Buch mit einer Spielaktion. Die Befehle verwenden das zuletzt geöffnete Buch: ID Buch wird nicht akzeptiert. Wenn Sie mehrere Bücher haben, stellen Sie sicher, dass Sie das richtige auswählen. Get liest bereits geladene Seiten und fordert nicht selbst die fehlende Seite an.
+- Im Manager werden die Inhalte des Buches in der Sitzung gespeichert und stehen ohne Grafiken zur Verfügung. Durch das Schließen des Spielfensters werden das Buch und den Entwurf gespeichert, beim erneuten Öffnen werden sie wiederhergestellt. Durch das Schließen einer Arbeitsmappe wird diese aus den geöffneten Arbeitsmappen entfernt. Durch das Unterbrechen der Verbindung werden die Serverbücher zurückgesetzt.
+- Änderungen sind nur für das Buch verfügbar, das Sie bearbeiten. Ungültige Seiten oder zu lange Texte werden abgelehnt. BookSetText prüft alle Seiten vor der ersten Übermittlung: Eine fehlerhafte verspätete Seite führt nicht zu einem teilweisen Schreiben.
+
+<a name="uo-booksetpagetext-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-booksetpagetext-1-direkte-bewerbung--direktes-skript"></a>
+#### 1. Direkte Bewerbung – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+UO.BookSetPageText(2, "Camp A");
+```
+
+<a name="uo-booksetpagetext-2-übungsszenario--szenariofunktion"></a>
+#### 2. Übungsszenario – Szenariofunktion
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.BookSetPageText(1, "Supplies" + Chr(10) + "Bandages" + Chr(10) + "Food");
+    return null;
+}
+
+string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
+```
+
+<a name="uo-booksetpagetext-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+- Die Hilfsfunktion ist vollständig angegeben. Sein true bedeutet, dass nur eine lokale Prüfung und ein Anruf durchgeführt werden; Es erfolgt keine Bestätigung der Aufzeichnung durch den Server.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var requested = AppendNote(1, "Return before night");
+        return null;
+    }
+
+    dynamic AppendNote(dynamic page, dynamic line)
+    {
+        if (Truth(Len(line) > 53))
+        {
+            return false;
+        }
+
+        var previous = UO.BookGetPageText(page);
+        if (Truth(previous == ""))
+        {
+            UO.BookSetPageText(page, line);
+            return true;
+        }
+
+        var lineCount = 1;
+        for (int index = (int)(1); index <= Len(previous); index += (int)(1))
+        {
+            if (Truth(Mid(previous, index, 1) == Chr(10)))
+            {
+                lineCount = lineCount + 1;
+            }
+        }
+
+        if (Truth(lineCount >= 10))
+        {
+            return false;
+        }
+
+        UO.BookSetPageText(page, previous + Chr(10) + line);
+        return true;
+    }
+
+    string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
+    int Len(object? value) => Convert.ToString(value)?.Length ?? 0;
+    string Mid(object? value, int start, int length = int.MaxValue)
+    {
+        string text = Convert.ToString(value) ?? "";
+        int offset = Math.Clamp(start - 1, 0, text.Length);
+        return text.Substring(offset, Math.Min(Math.Max(0, length), text.Length - offset));
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-booksettext"></a>
+## UO.BookSetText
+
+[Українська](UO-Topic-books#uo-booksettext) · [Русский](RU-UO-Topic-books#uo-booksettext) · [English](EN-UO-Topic-books#uo-booksettext) · [Deutsch](DE-UO-Topic-books#uo-booksettext) · [Français](FR-UO-Topic-books#uo-booksettext) · [Italiano](IT-UO-Topic-books#uo-booksettext) · [Español](ES-UO-Topic-books#uo-booksettext) · [繁體中文](ZH-TW-UO-Topic-books#uo-booksettext) · [日本語](JA-UO-Topic-books#uo-booksettext) · [한국어](KO-UO-Topic-books#uo-booksettext)
+
+<a name="uo-booksettext-c-signaturen"></a>
+### C#-Signaturen
+
+```csharp
+void UO.BookSetText(object? arg0);
+```
+
+Schreibt Text von der ersten Seite eines geöffneten, bearbeitbaren Buches.
+
+<a name="uo-booksettext-parameter"></a>
+### Parameter
+
+- `Text` – Text. Die Zeilen werden durch Chr(10) getrennt; Chr(13) wird entfernt. Bis zu 10 Zeilen pro Seite und 53 Zeichen pro Zeile. Das Nullzeichen ist verboten.
+
+<a name="uo-booksettext-rückgabewert"></a>
+### Rückgabewert
+
+void – kein Wert. Dies ist eine Schreibanforderung, nicht true/false oder eine Serverbestätigung. Der Server verbietet möglicherweise die Bearbeitung.
+
+<a name="uo-booksettext-verhalten"></a>
+### Verhalten
+
+- Öffnen Sie zunächst das gewünschte Buch mit einer Spielaktion. Die Befehle verwenden das zuletzt geöffnete Buch: ID Buch wird nicht akzeptiert. Wenn Sie mehrere Bücher haben, stellen Sie sicher, dass Sie das richtige auswählen. Get liest bereits geladene Seiten und fordert nicht selbst die fehlende Seite an.
+- Im Manager werden die Inhalte des Buches in der Sitzung gespeichert und stehen ohne Grafiken zur Verfügung. Durch das Schließen des Spielfensters werden das Buch und den Entwurf gespeichert, beim erneuten Öffnen werden sie wiederhergestellt. Durch das Schließen einer Arbeitsmappe wird diese aus den geöffneten Arbeitsmappen entfernt. Durch das Unterbrechen der Verbindung werden die Serverbücher zurückgesetzt.
+- Änderungen sind nur für das Buch verfügbar, das Sie bearbeiten. Ungültige Seiten oder zu lange Texte werden abgelehnt. BookSetText prüft alle Seiten vor der ersten Übermittlung: Eine fehlerhafte verspätete Seite führt nicht zu einem teilweisen Schreiben.
+- BookSetText: Chr(12) trennt Seiten explizit. Wenn Chr(12) nicht vorhanden ist, bilden alle 10-Zeilen eine Seite. Die verbleibenden alten Seiten werden nicht gelöscht: Um sie vollständig zu ersetzen, rufen Sie zunächst BookClearText separat auf. Leerer Text ersetzt nur die erste Seite.
+
+<a name="uo-booksettext-eigenständige-c-skripte"></a>
+### Eigenständige C#-Skripte
+
+Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
+
+<a name="uo-booksettext-1-direkte-bewerbung--direktes-skript"></a>
+#### 1. Direkte Bewerbung – direktes Skript
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+UO.BookSetText("Mining route" + Chr(10) + "Start at camp");
+
+string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
+```
+
+<a name="uo-booksettext-2-übungsszenario--szenariofunktion"></a>
+#### 2. Übungsszenario – Szenariofunktion
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.BookSetText("Camp A" + Chr(12) + "Camp B" + Chr(12) + "Return home");
+    return null;
+}
+
+string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
+```
+
+<a name="uo-booksettext-3-vollständige-hilfsfunktion--skriptklasse"></a>
+#### 3. Vollständige Hilfsfunktion – Skriptklasse
+
+**Parameter und Ablauf:**
+
+- Bei allen Beispielen wird davon ausgegangen, dass das erforderliche Buch bereits geöffnet ist, die erforderlichen Seiten empfangen wurden und das Buch zur Aufnahme bearbeitet wird. Die Zahlen 1, 2 und 3 sind Seitenzahlen; Stellen Sie sicher, dass sie existieren. Texte/Namen dienen zu Demonstrationszwecken.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        WriteRoute("Northern mine", "Bring bandages");
+        return null;
+    }
+
+    void WriteRoute(dynamic destination, dynamic supplies)
+    {
+        var firstPage = "Destination" + Chr(10) + destination;
+        var secondPage = "Supplies" + Chr(10) + supplies;
+        UO.BookSetText(firstPage + Chr(12) + secondPage);
+    }
+
+    string Chr(object? value) => ((char)Convert.ToInt32(value)).ToString();
+}
 ```

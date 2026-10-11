@@ -7,56 +7,56 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](IT-API-UO-ContainerOf)
+### [UO.ContainerOf](IT-UO-Topic-containers#uo-containerof)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](IT-API-UO-ContainerOff)
+### [UO.ContainerOff](IT-UO-Topic-containers#uo-containeroff)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](IT-API-UO-EmptyContainer)
+### [UO.EmptyContainer](IT-UO-Topic-items#uo-emptycontainer)
 
 [Oggetti](IT-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](IT-API-UO-IsContainer)
+### [UO.IsContainer](IT-UO-Topic-containers#uo-iscontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](IT-API-UO-LastContainer)
+### [UO.LastContainer](IT-UO-Topic-containers#uo-lastcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](IT-API-UO-OpenContainer)
+### [UO.OpenContainer](IT-UO-Topic-containers#uo-opencontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](IT-API-UO-SetReceivingContainer)
+### [UO.SetReceivingContainer](IT-UO-Topic-containers#uo-setreceivingcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](IT-API-UO-UnsetReceivingContainer)
+### [UO.UnsetReceivingContainer](IT-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 

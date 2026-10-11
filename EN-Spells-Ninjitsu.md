@@ -4,7 +4,7 @@
 
 [Home](EN-Home) · [Directories](EN-Reference-Catalogs)
 
-[All spells / All spells](EN-Spell-Catalog) · [UO.Cast](EN-API-UO-Cast)
+[All spells / All spells](EN-Spell-Catalog) · [UO.Cast](EN-UO-Topic-magic#uo-cast)
 
 Full rules for choosing name, ID, target and column meanings: [spell catalog](EN-Spell-Catalog).
 

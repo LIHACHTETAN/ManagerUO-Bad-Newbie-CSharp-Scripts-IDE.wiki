@@ -7,21 +7,21 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](FR-API-UO-UseItemOnMobile)
+### [UO.UseItemOnMobile](FR-UO-Topic-items#uo-useitemonmobile)
 
 [Objets](FR-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](FR-API-UO-UseObject)
+### [UO.UseObject](FR-UO-Topic-items#uo-useobject)
 
 [Objets](FR-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](FR-API-UO-UseType)
+### [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype)
 
 [Objets](FR-UO-Topic-items)
 

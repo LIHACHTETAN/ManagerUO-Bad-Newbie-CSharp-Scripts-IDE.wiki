@@ -10,19 +10,19 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
-| Click | [UO.Click](RU-API-UO-Click) |
-| LClick | [UO.LClick](RU-API-UO-LClick) |
-| RClick | [UO.RClick](RU-API-UO-RClick) |
-| DoubleClick | [UO.LDblClick](RU-API-UO-LDblClick) · [UO.RDblClick](RU-API-UO-RDblClick) |
-| KeyPress | [UO.KeyPress](RU-API-UO-KeyPress) |
-| Press | [UO.Press](RU-API-UO-Press) |
+| Click | [UO.Click](RU-UO-Topic-mouse-keyboard#uo-click) |
+| LClick | [UO.LClick](RU-UO-Topic-mouse-keyboard#uo-lclick) |
+| RClick | [UO.RClick](RU-UO-Topic-mouse-keyboard#uo-rclick) |
+| DoubleClick | [UO.LDblClick](RU-UO-Topic-mouse-keyboard#uo-ldblclick) · [UO.RDblClick](RU-UO-Topic-mouse-keyboard#uo-rdblclick) |
+| KeyPress | [UO.KeyPress](RU-UO-Topic-mouse-keyboard#uo-keypress) |
+| Press | [UO.Press](RU-UO-Topic-mouse-keyboard#uo-press) |
 
 <a id="все-команды-темы"></a>
 ## Все команды темы
 
 ### Вход
 
-[UO.Click](RU-API-UO-Click) · [UO.LClick](RU-API-UO-LClick) · [UO.RClick](RU-API-UO-RClick) · [UO.LDblClick](RU-API-UO-LDblClick) · [UO.RDblClick](RU-API-UO-RDblClick) · [UO.KeyPress](RU-API-UO-KeyPress) · [UO.Press](RU-API-UO-Press)
+[UO.Click](RU-UO-Topic-mouse-keyboard#uo-click) · [UO.LClick](RU-UO-Topic-mouse-keyboard#uo-lclick) · [UO.RClick](RU-UO-Topic-mouse-keyboard#uo-rclick) · [UO.LDblClick](RU-UO-Topic-mouse-keyboard#uo-ldblclick) · [UO.RDblClick](RU-UO-Topic-mouse-keyboard#uo-rdblclick) · [UO.KeyPress](RU-UO-Topic-mouse-keyboard#uo-keypress) · [UO.Press](RU-UO-Topic-mouse-keyboard#uo-press)
 
 ## Примеры по теме
 
@@ -30,7 +30,7 @@
 
 ### UO.LClick
 
-[Параметры, результат и все сценарии](RU-API-UO-LClick)
+[Параметры, результат и все сценарии](RU-UO-Topic-mouse-keyboard#uo-lclick)
 
 ```csharp
 UO.LClick(100, 100);
@@ -38,8 +38,744 @@ UO.LClick(100, 100);
 
 ### UO.KeyPress
 
-[Параметры, результат и все сценарии](RU-API-UO-KeyPress)
+[Параметры, результат и все сценарии](RU-UO-Topic-mouse-keyboard#uo-keypress)
 
 ```csharp
 UO.KeyPress(0x70);
+```
+
+## Полное описание команд
+
+---
+
+<a name="uo-click"></a>
+## UO.Click
+
+[Українська](UO-Topic-mouse-keyboard#uo-click) · [Русский](RU-UO-Topic-mouse-keyboard#uo-click) · [English](EN-UO-Topic-mouse-keyboard#uo-click) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-click) · [Français](FR-UO-Topic-mouse-keyboard#uo-click) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-click) · [Español](ES-UO-Topic-mouse-keyboard#uo-click) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-click) · [日本語](JA-UO-Topic-mouse-keyboard#uo-click) · [한국어](KO-UO-Topic-mouse-keyboard#uo-click)
+
+<a name="uo-click-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.Click(object? arg0);
+```
+
+Отправляет одиночный щелчок по объекту через GameActions.SingleClick.
+
+<a name="uo-click-параметры"></a>
+### Параметры
+
+- `name` — Serial объекта или поддерживаемое имя self/backpack/lasttarget/сохранённого объекта; числовые строки и 0x-строки разрешаются runtime.
+
+<a name="uo-click-возвращает"></a>
+### Возвращает
+
+void — возвращаемого значения нет.
+
+<a name="uo-click-поведение"></a>
+### Поведение
+
+- Click разрешает ссылку через ObjectChecked. ClickOnObject сначала использует Arg для serial и вызывает Click(int). Это запрос подписи/информации объекта, а не DoubleClick и не использование предмета. Серверный ответ приходит асинхронно.
+
+<a name="uo-click-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-click-1-щёлкнуть-по-персонажу--прямой-скрипт"></a>
+#### 1. Щёлкнуть по персонажу — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Одиночный щелчок отправляется по self.
+
+```csharp
+UO.Click("self");
+```
+
+<a name="uo-click-2-щёлкнуть-по-последней-цели--функция-сценария"></a>
+#### 2. Щёлкнуть по последней цели — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Перед отправкой проверяется локальное существование цели.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var target = UO.LastTarget();
+    if (Truth(UO.Exists(target)))
+    {
+        UO.Click(target);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-click-3-щёлкнуть-по-рюкзаку--класс-сценария"></a>
+#### 3. Щёлкнуть по рюкзаку — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Одиночный щелчок по рюкзаку не открывает его как двойной щелчок.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var bag = UO.Backpack();
+        if (Truth(bag != 0))
+        {
+            UO.Click(bag);
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-keypress"></a>
+## UO.KeyPress
+
+[Українська](UO-Topic-mouse-keyboard#uo-keypress) · [Русский](RU-UO-Topic-mouse-keyboard#uo-keypress) · [English](EN-UO-Topic-mouse-keyboard#uo-keypress) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-keypress) · [Français](FR-UO-Topic-mouse-keyboard#uo-keypress) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-keypress) · [Español](ES-UO-Topic-mouse-keyboard#uo-keypress) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-keypress) · [日本語](JA-UO-Topic-mouse-keyboard#uo-keypress) · [한국어](KO-UO-Topic-mouse-keyboard#uo-keypress)
+
+<a name="uo-keypress-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.KeyPress(object? arg0);
+void UO.KeyPress(object? arg0, object? arg1);
+void UO.KeyPress(object? arg0, object? arg1, object? arg2);
+```
+
+Синтезирует одно или несколько нажатий virtual-key.
+
+<a name="uo-keypress-параметры"></a>
+### Параметры
+
+- `key` — int virtual-key Windows, приводится к byte. Это не строка символа и не ID target.
+- `count` — Необязательное число повторов, по умолчанию 1. 0/отрицательное — ни одного нажатия и ожидания.
+- `delay` — Необязательная пауза миллисекунд после каждого нажатия, включая последнее; по умолчанию 105. Передаётся bridge.Wait без дополнительного ограничения этой функцией.
+
+<a name="uo-keypress-возвращает"></a>
+### Возвращает
+
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+<a name="uo-keypress-поведение"></a>
+### Поведение
+
+- Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+- Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+<a name="uo-keypress-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-keypress-1-прямой-вызов--прямой-скрипт"></a>
+#### 1. Прямой вызов — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Синтезирует одно или несколько нажатий virtual-key.
+
+```csharp
+UO.KeyPress(0x70);
+```
+
+<a name="uo-keypress-2-явный-вариант--функция-сценария"></a>
+#### 2. Явный вариант — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.KeyPress(0x70, 2, 250);
+    return null;
+}
+```
+
+<a name="uo-keypress-3-полная-вспомогательная-функция--класс-сценария"></a>
+#### 3. Полная вспомогательная функция — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.KeyPress(0x70, 0);
+        UO.Print("Zero count sends no key");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-lclick"></a>
+## UO.LClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-lclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-lclick) · [English](EN-UO-Topic-mouse-keyboard#uo-lclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-lclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-lclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-lclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-lclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-lclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-lclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-lclick)
+
+<a name="uo-lclick-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.LClick(object? arg0, object? arg1);
+```
+
+Синтезирует одиночное нажатие мыши: левая кнопка.
+
+<a name="uo-lclick-параметры"></a>
+### Параметры
+
+- `x` — int X в пикселях окна ClassicUO, не мировая координата.
+- `y` — int Y в пикселях окна ClassicUO, не мировая координата.
+
+<a name="uo-lclick-возвращает"></a>
+### Возвращает
+
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+<a name="uo-lclick-поведение"></a>
+### Поведение
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем один раз MouseButton down/up. Пауза между двойными кликами не добавляется.
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+<a name="uo-lclick-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-lclick-1-прямой-вызов--прямой-скрипт"></a>
+#### 1. Прямой вызов — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Синтезирует одиночное нажатие мыши: левая кнопка.
+
+```csharp
+UO.LClick(100, 100);
+```
+
+<a name="uo-lclick-2-явный-вариант--функция-сценария"></a>
+#### 2. Явный вариант — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем один раз MouseButton down/up. Пауза между двойными кликами не добавляется.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.LClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-lclick-3-полная-вспомогательная-функция--класс-сценария"></a>
+#### 3. Полная вспомогательная функция — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.LClick(x, y);
+    }
+}
+```
+
+---
+
+<a name="uo-ldblclick"></a>
+## UO.LDblClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-ldblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-ldblclick) · [English](EN-UO-Topic-mouse-keyboard#uo-ldblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-ldblclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-ldblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-ldblclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-ldblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-ldblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-ldblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-ldblclick)
+
+<a name="uo-ldblclick-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.LDblClick(object? arg0, object? arg1);
+```
+
+Синтезирует двойное нажатие мыши: левая кнопка.
+
+<a name="uo-ldblclick-параметры"></a>
+### Параметры
+
+- `x` — int X в пикселях окна ClassicUO, не мировая координата.
+- `y` — int Y в пикселях окна ClassicUO, не мировая координата.
+
+<a name="uo-ldblclick-возвращает"></a>
+### Возвращает
+
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+<a name="uo-ldblclick-поведение"></a>
+### Поведение
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем два раза MouseButton down/up. Пауза между двойными кликами не добавляется.
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+<a name="uo-ldblclick-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-ldblclick-1-прямой-вызов--прямой-скрипт"></a>
+#### 1. Прямой вызов — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Синтезирует двойное нажатие мыши: левая кнопка.
+
+```csharp
+UO.LDblClick(100, 100);
+```
+
+<a name="uo-ldblclick-2-явный-вариант--функция-сценария"></a>
+#### 2. Явный вариант — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем два раза MouseButton down/up. Пауза между двойными кликами не добавляется.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.LDblClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-ldblclick-3-полная-вспомогательная-функция--класс-сценария"></a>
+#### 3. Полная вспомогательная функция — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.LDblClick(x, y);
+    }
+}
+```
+
+---
+
+<a name="uo-press"></a>
+## UO.Press
+
+[Українська](UO-Topic-mouse-keyboard#uo-press) · [Русский](RU-UO-Topic-mouse-keyboard#uo-press) · [English](EN-UO-Topic-mouse-keyboard#uo-press) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-press) · [Français](FR-UO-Topic-mouse-keyboard#uo-press) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-press) · [Español](ES-UO-Topic-mouse-keyboard#uo-press) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-press) · [日本語](JA-UO-Topic-mouse-keyboard#uo-press) · [한국어](KO-UO-Topic-mouse-keyboard#uo-press)
+
+<a name="uo-press-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.Press(object? arg0);
+void UO.Press(object? arg0, object? arg1);
+void UO.Press(object? arg0, object? arg1, object? arg2);
+```
+
+Синтезирует одно или несколько нажатий virtual-key.
+
+<a name="uo-press-параметры"></a>
+### Параметры
+
+- `key` — int virtual-key Windows, приводится к byte. Это не строка символа и не ID target.
+- `count` — Необязательное число повторов, по умолчанию 1. 0/отрицательное — ни одного нажатия и ожидания.
+- `delay` — Необязательная пауза миллисекунд после каждого нажатия, включая последнее; по умолчанию 105. Передаётся bridge.Wait без дополнительного ограничения этой функцией.
+
+<a name="uo-press-возвращает"></a>
+### Возвращает
+
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+<a name="uo-press-поведение"></a>
+### Поведение
+
+- Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+- Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+<a name="uo-press-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-press-1-прямой-вызов--прямой-скрипт"></a>
+#### 1. Прямой вызов — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Синтезирует одно или несколько нажатий virtual-key.
+
+```csharp
+UO.Press(0x70);
+```
+
+<a name="uo-press-2-явный-вариант--функция-сценария"></a>
+#### 2. Явный вариант — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Press пересылает все формы KeyPress. KeyPress выполняет цикл count>0: bridge.KeyPress(key), bridge.Wait(delay), count--. Bridge отправляет user32 keybd_event вниз/вверх.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Press(0x70, 2, 250);
+    return null;
+}
+```
+
+<a name="uo-press-3-полная-вспомогательная-функция--класс-сценария"></a>
+#### 3. Полная вспомогательная функция — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Требуется открытое графическое ClassicUO с фокусом ввода; иначе RequireGameInput бросает ошибку. Нажатие обрабатывает текущий интерфейс/макрос, результат серверной команды не возвращается.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.Press(0x70, 0);
+        UO.Print("Zero count sends no key");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-rclick"></a>
+## UO.RClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-rclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-rclick) · [English](EN-UO-Topic-mouse-keyboard#uo-rclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-rclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-rclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-rclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-rclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-rclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-rclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-rclick)
+
+<a name="uo-rclick-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.RClick(object? arg0, object? arg1);
+```
+
+Синтезирует одиночное нажатие мыши: правая кнопка.
+
+<a name="uo-rclick-параметры"></a>
+### Параметры
+
+- `x` — int X в пикселях окна ClassicUO, не мировая координата.
+- `y` — int Y в пикселях окна ClassicUO, не мировая координата.
+
+<a name="uo-rclick-возвращает"></a>
+### Возвращает
+
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+<a name="uo-rclick-поведение"></a>
+### Поведение
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем один раз MouseButton down/up. Пауза между двойными кликами не добавляется.
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+<a name="uo-rclick-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-rclick-1-прямой-вызов--прямой-скрипт"></a>
+#### 1. Прямой вызов — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Синтезирует одиночное нажатие мыши: правая кнопка.
+
+```csharp
+UO.RClick(100, 100);
+```
+
+<a name="uo-rclick-2-явный-вариант--функция-сценария"></a>
+#### 2. Явный вариант — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем один раз MouseButton down/up. Пауза между двойными кликами не добавляется.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.RClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-rclick-3-полная-вспомогательная-функция--класс-сценария"></a>
+#### 3. Полная вспомогательная функция — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.RClick(x, y);
+    }
+}
+```
+
+---
+
+<a name="uo-rdblclick"></a>
+## UO.RDblClick
+
+[Українська](UO-Topic-mouse-keyboard#uo-rdblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-rdblclick) · [English](EN-UO-Topic-mouse-keyboard#uo-rdblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-rdblclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-rdblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-rdblclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-rdblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-rdblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-rdblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-rdblclick)
+
+<a name="uo-rdblclick-c-сигнатуры"></a>
+### C#-сигнатуры
+
+```csharp
+void UO.RDblClick(object? arg0, object? arg1);
+```
+
+Синтезирует двойное нажатие мыши: правая кнопка.
+
+<a name="uo-rdblclick-параметры"></a>
+### Параметры
+
+- `x` — int X в пикселях окна ClassicUO, не мировая координата.
+- `y` — int Y в пикселях окна ClassicUO, не мировая координата.
+
+<a name="uo-rdblclick-возвращает"></a>
+### Возвращает
+
+void — значения нет. Вызывайте отдельной строкой; завершение не подтверждает действие сервера.
+
+<a name="uo-rdblclick-поведение"></a>
+### Поведение
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем два раза MouseButton down/up. Пауза между двойными кликами не добавляется.
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+<a name="uo-rdblclick-самостоятельные-c-скрипты"></a>
+### Самостоятельные C#-скрипты
+
+Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+
+<a name="uo-rdblclick-1-прямой-вызов--прямой-скрипт"></a>
+#### 1. Прямой вызов — прямой скрипт
+
+**Параметры и ход выполнения:**
+
+- Синтезирует двойное нажатие мыши: правая кнопка.
+
+```csharp
+UO.RDblClick(100, 100);
+```
+
+<a name="uo-rdblclick-2-явный-вариант--функция-сценария"></a>
+#### 2. Явный вариант — функция сценария
+
+**Параметры и ход выполнения:**
+
+- Bridge вызывает WarpMouse(x,y), обновляет Mouse.Position и SDL_WarpMouseInWindow, затем два раза MouseButton down/up. Пауза между двойными кликами не добавляется.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var x = 120;
+    var y = 140;
+    UO.RDblClick(x, y);
+    return null;
+}
+```
+
+<a name="uo-rdblclick-3-полная-вспомогательная-функция--класс-сценария"></a>
+#### 3. Полная вспомогательная функция — класс сценария
+
+**Параметры и ход выполнения:**
+
+- Требуется открытое графическое окно ClassicUO с фокусом ввода; иначе RequireGameInput бросает InvalidOperationException. user32 mouse_event доступен на Windows. Кнопка/объект под точкой зависит от текущего интерфейса.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ClickAt(100, 100);
+        return null;
+    }
+
+    void ClickAt(dynamic x, dynamic y)
+    {
+        UO.RDblClick(x, y);
+    }
+}
 ```

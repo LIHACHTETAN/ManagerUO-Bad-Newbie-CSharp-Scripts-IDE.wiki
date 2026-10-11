@@ -7,98 +7,98 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](FR-API-UO-Alive)
+### [UO.Alive](FR-UO-Topic-character#uo-alive)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](FR-API-UO-Dead)
+### [UO.Dead](FR-UO-Topic-character#uo-dead)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie true si le personnage est mort, false sinon.
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](FR-API-UO-GetAlive)
+### [UO.GetAlive](FR-UO-Topic-character#uo-getalive)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](FR-API-UO-GetDead)
+### [UO.GetDead](FR-UO-Topic-character#uo-getdead)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](FR-API-UO-GetHidden)
+### [UO.GetHidden](FR-UO-Topic-character#uo-gethidden)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](FR-API-UO-GetPoisoned)
+### [UO.GetPoisoned](FR-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](FR-API-UO-Hidden)
+### [UO.Hidden](FR-UO-Topic-character-Part-2#uo-hidden)
 
 [Personnage](FR-UO-Topic-character)
 
 le mobile est masqué, utilisez IsHidden .
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](FR-API-UO-IsAlive)
+### [UO.IsAlive](FR-UO-Topic-character-Part-2#uo-isalive)
 
 [Personnage](FR-UO-Topic-character)
 
 Lit la valeur enregistrée de l'état actuel du personnage/client ou du runtime. Le type est précisé dans la signature ; pour écrire, utilisez la méthode Set appropriée si elle est enregistrée.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](FR-API-UO-IsDead)
+### [UO.IsDead](FR-UO-Topic-character-Part-2#uo-isdead)
 
 [Personnage](FR-UO-Topic-character)
 
 le mobile est mort, false sinon.
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](FR-API-UO-IsHidden)
+### [UO.IsHidden](FR-UO-Topic-character-Part-3#uo-ishidden)
 
 [Personnage](FR-UO-Topic-character)
 
 le mobile est masqué (invisible), false sinon.
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](FR-API-UO-IsPoisoned)
+### [UO.IsPoisoned](FR-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [Personnage](FR-UO-Topic-character)
 
 le mobile est empoisonné, false sinon.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](FR-API-UO-Poison)
+### [UO.Poison](FR-UO-Topic-character-Part-3#uo-poison)
 
 [Personnage](FR-UO-Topic-character)
 
 Applique la compétence Empoisonnement à la bouteille de poison et à l'objet.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](FR-API-UO-Poisoned)
+### [UO.Poisoned](FR-UO-Topic-character-Part-3#uo-poisoned)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie true si son propre personnage est actuellement empoisonné, sinon false .
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](FR-API-UO-TicksDead)
+### [UO.TicksDead](FR-UO-Topic-character-Part-4#uo-ticksdead)
 
 [Personnage](FR-UO-Topic-character)
 

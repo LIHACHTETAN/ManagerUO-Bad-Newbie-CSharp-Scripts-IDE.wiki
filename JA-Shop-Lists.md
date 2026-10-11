@@ -4,14 +4,14 @@
 
 [ホーム](JA-Home) · [カタログ](JA-Reference-Catalogs) ​​· [タスク別API](JA-UO-API-by-Topic)
 
-[UO.Buy](JA-API-UO-Buy) · [UO.Sell](JA-API-UO-Sell) · [UO.AutoBuy](JA-API-UO-AutoBuy) · [UO.AutoBuyEx](JA-API-UO-AutoBuyEx) · [UO.AutoSell](JA-API-UO-AutoSell) · [UO.ClearShopList](JA-API-UO-ClearShopList) · [UO.GetShopList](JA-API-UO-GetShopList) · [UO.SendShopReply](JA-API-UO-SendShopReply)
+[UO.Buy](JA-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](JA-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](JA-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](JA-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](JA-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](JA-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](JA-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](JA-UO-Topic-shops-vendors#uo-sendshopreply)
 
 ## リストとは正確には何ですか?
 
 - **名前付きリスト Bad Newbie** - プロファイル設定の売買ルールのセット。購入または販売セクションで、リストを作成し、名前を設定し、項目を追加して、必要なリストを有効にします。セットの名前はユーザーが選択します。万人向けのタイトルの総合カタログはありません。
 - **ルール Buy/AutoBuy および Sell/AutoSell** - メイン リストに変更されます (デフォルト)。 Buy/AutoBuyEx の name 引数は、リスト名ではなく、製品名のフィルターです。これらの引数では、任意の名前付きセットを選択できません。新しいルールが有効になり、プロファイルに保存されます。
 - **GetShopList** - すでに開いているNPC-販売者ウィンドウの行であり、保存したルールのリストではありません。ウィンドウがない場合、配列は空です。 ShopBuyRestock/Rstk は販売者の 26 層であり、購入ルールやストア開設機能ではありません。
-- **AllPrice/MassPriceMove** — 個人販売者の商品の価格を設定します。これは別のシナリオです。 [UO.AllPrice](JA-API-UO-AllPrice) および [UO.MassPriceMove](JA-API-UO-MassPriceMove) ​​を参照してください。
+- **AllPrice/MassPriceMove** — 個人販売者の商品の価格を設定します。これは別のシナリオです。 [UO.AllPrice](JA-UO-Topic-shops-vendors#uo-allprice) および [UO.MassPriceMove](JA-UO-Topic-shops-vendors#uo-masspricemove) ​​を参照してください。
 
 ## 手順
 

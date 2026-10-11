@@ -7,21 +7,21 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](KO-API-UO-AddObject)
+### [UO.AddObject](KO-UO-Topic-items#uo-addobject)
 
 [아이템](KO-UO-Topic-items)
 
 개체 목록은 개체 탭에 있습니다.
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](KO-API-UO-EasyObject)
+### [UO.EasyObject](KO-UO-Topic-items#uo-easyobject)
 
 [아이템](KO-UO-Topic-items)
 
 객체의 시리얼을 EasyUO 형식으로 출력합니다.
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](KO-API-UO-UserObject)
+### [UO.UserObject](KO-UO-Topic-items-Part-2#uo-userobject)
 
 [아이템](KO-UO-Topic-items)
 

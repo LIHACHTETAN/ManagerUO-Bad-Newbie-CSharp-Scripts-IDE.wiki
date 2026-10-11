@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-updateobject"></a>
-### [UO.UpdateObject](KO-API-UO-UpdateObject)
+### [UO.UpdateObject](KO-UO-Topic-items#uo-updateobject)
 
 [아이템](KO-UO-Topic-items)
 

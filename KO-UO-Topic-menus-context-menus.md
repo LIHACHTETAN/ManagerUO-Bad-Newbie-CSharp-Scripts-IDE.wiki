@@ -10,29 +10,29 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| AutoMenu | [UO.AutoMenu](KO-API-UO-AutoMenu) |
-| WaitMenu | [UO.WaitMenu](KO-API-UO-WaitMenu) |
-| Menu Hooks | [UO.MenuHookPresent](KO-API-UO-MenuHookPresent) · [UO.CancelAllMenuHooks](KO-API-UO-CancelAllMenuHooks) |
-| 메뉴 항목 | [UO.GetMenuItems](KO-API-UO-GetMenuItems) · [UO.GetMenuItemsEx](KO-API-UO-GetMenuItemsEx) · [UO.GetLastMenuItems](KO-API-UO-GetLastMenuItems) |
-| CancelMenu | [UO.CancelMenu](KO-API-UO-CancelMenu) |
-| Context Menu | [UO.GetContextMenu](KO-API-UO-GetContextMenu) · [UO.ClearContextMenu](KO-API-UO-ClearContextMenu) |
-| RequestContextMenu | [UO.RequestContextMenu](KO-API-UO-RequestContextMenu) |
-| Context Menu Hooks | [UO.SetContextMenuHook](KO-API-UO-SetContextMenuHook) |
+| AutoMenu | [UO.AutoMenu](KO-UO-Topic-menus-context-menus#uo-automenu) |
+| WaitMenu | [UO.WaitMenu](KO-UO-Topic-menus-context-menus#uo-waitmenu) |
+| Menu Hooks | [UO.MenuHookPresent](KO-UO-Topic-menus-context-menus#uo-menuhookpresent) · [UO.CancelAllMenuHooks](KO-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) |
+| 메뉴 항목 | [UO.GetMenuItems](KO-UO-Topic-menus-context-menus#uo-getmenuitems) · [UO.GetMenuItemsEx](KO-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [UO.GetLastMenuItems](KO-UO-Topic-menus-context-menus#uo-getlastmenuitems) |
+| CancelMenu | [UO.CancelMenu](KO-UO-Topic-menus-context-menus#uo-cancelmenu) |
+| Context Menu | [UO.GetContextMenu](KO-UO-Topic-menus-context-menus#uo-getcontextmenu) · [UO.ClearContextMenu](KO-UO-Topic-menus-context-menus#uo-clearcontextmenu) |
+| RequestContextMenu | [UO.RequestContextMenu](KO-UO-Topic-menus-context-menus#uo-requestcontextmenu) |
+| Context Menu Hooks | [UO.SetContextMenuHook](KO-UO-Topic-menus-context-menus#uo-setcontextmenuhook) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 메뉴
 
-[UO.AutoMenu](KO-API-UO-AutoMenu) · [UO.WaitMenu](KO-API-UO-WaitMenu) · [UO.GetMenuItems](KO-API-UO-GetMenuItems) · [UO.GetMenuItemsEx](KO-API-UO-GetMenuItemsEx) · [UO.GetLastMenuItems](KO-API-UO-GetLastMenuItems) · [UO.MenuHookPresent](KO-API-UO-MenuHookPresent) · [UO.MenuPresent](KO-API-UO-MenuPresent) · [UO.CancelAllMenuHooks](KO-API-UO-CancelAllMenuHooks) · [UO.CancelMenu](KO-API-UO-CancelMenu) · [UO.CloseMenu](KO-API-UO-CloseMenu) · [UO.WaitingForMenu](KO-API-UO-WaitingForMenu) · [UO.WaitingMenu](KO-API-UO-WaitingMenu)
+[UO.AutoMenu](KO-UO-Topic-menus-context-menus#uo-automenu) · [UO.WaitMenu](KO-UO-Topic-menus-context-menus#uo-waitmenu) · [UO.GetMenuItems](KO-UO-Topic-menus-context-menus#uo-getmenuitems) · [UO.GetMenuItemsEx](KO-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [UO.GetLastMenuItems](KO-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [UO.MenuHookPresent](KO-UO-Topic-menus-context-menus#uo-menuhookpresent) · [UO.MenuPresent](KO-UO-Topic-menus-context-menus#uo-menupresent) · [UO.CancelAllMenuHooks](KO-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [UO.CancelMenu](KO-UO-Topic-menus-context-menus#uo-cancelmenu) · [UO.CloseMenu](KO-UO-Topic-menus-context-menus#uo-closemenu) · [UO.WaitingForMenu](KO-UO-Topic-menus-context-menus#uo-waitingformenu) · [UO.WaitingMenu](KO-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 ### 상황에 맞는 메뉴
 
-[UO.GetContextMenu](KO-API-UO-GetContextMenu) · [UO.RequestContextMenu](KO-API-UO-RequestContextMenu) · [UO.SetContextMenuHook](KO-API-UO-SetContextMenuHook) · [UO.ClearContextMenu](KO-API-UO-ClearContextMenu)
+[UO.GetContextMenu](KO-UO-Topic-menus-context-menus#uo-getcontextmenu) · [UO.RequestContextMenu](KO-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [UO.SetContextMenuHook](KO-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [UO.ClearContextMenu](KO-UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 ### 텍스트 입력
 
-[UO.WaitTextEntry](KO-API-UO-WaitTextEntry) · [UO.ConsoleEntryReply](KO-API-UO-ConsoleEntryReply) · [UO.ConsoleEntryUnicodeReply](KO-API-UO-ConsoleEntryUnicodeReply)
+[UO.WaitTextEntry](KO-UO-Topic-menus-context-menus#uo-waittextentry) · [UO.ConsoleEntryReply](KO-UO-Topic-menus-context-menus#uo-consoleentryreply) · [UO.ConsoleEntryUnicodeReply](KO-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
 
 ## 주제에 대한 예
 
@@ -40,7 +40,7 @@
 
 ### UO.RequestContextMenu
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-RequestContextMenu)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 ```csharp
 var id = UO.GetSerial("lasttarget");
@@ -54,8 +54,2026 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitMenu
 
-[매개변수, 결과 및 모든 시나리오](KO-API-UO-WaitMenu)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-menus-context-menus#uo-waitmenu)
 
 ```csharp
 UO.WaitMenu("Craft", "Tools");
+```
+
+## 전체 명령 참조
+
+---
+
+<a name="uo-automenu"></a>
+## UO.AutoMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-automenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-automenu) · [English](EN-UO-Topic-menus-context-menus#uo-automenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-automenu) · [Français](FR-UO-Topic-menus-context-menus#uo-automenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-automenu) · [Español](ES-UO-Topic-menus-context-menus#uo-automenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-automenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-automenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-automenu)
+
+<a name="uo-automenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.AutoMenu(object? arg0, object? arg1);
+```
+
+영구 메뉴 후크 등록: 적절한 캡션이 있는 서버 메뉴가 나타나면 클라이언트는 적절한 항목을 선택합니다. 호출은 메뉴를 열지 않으며 동기적으로 기다리지 않습니다.
+
+<a name="uo-automenu-매개변수"></a>
+### 매개변수
+
+- `prompt` — 서버 메뉴 제목의 하위 문자열입니다.
+- `choice` — 메뉴 항목 서명의 하위 문자열입니다.
+
+<a name="uo-automenu-반환값"></a>
+### 반환값
+
+`void`. 호출은 후크를 등록할 뿐이며 메뉴를 찾았는지 또는 항목이 성공적으로 선택되었는지 여부는 보고하지 않습니다.
+
+<a name="uo-automenu-동작"></a>
+### 동작
+
+- 클라이언트가 업데이트될 때마다 후크는 아직 닫히지 않았으며 제목에 `prompt`이 포함된 서버 메뉴를 찾습니다. 서명에 `choice`이 포함된 항목이 발견되면 클라이언트는 해당 항목을 선택합니다. 후크는 선택 후에도 등록된 상태로 유지되므로 후속 일치 메뉴에서 작동합니다. `UO.CancelMenu()`를 사용하여 후크를 제거할 수 있습니다.
+
+<a name="uo-automenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-automenu-1-재료-선택이라는-제목의-메뉴가-나타날-때까지-기다렸다가-구리라는-텍스트가-있는-항목을-선택합니다---직접-스크립트"></a>
+#### 1. "재료 선택"이라는 제목의 메뉴가 나타날 때까지 기다렸다가 "구리"라는 텍스트가 있는 항목을 선택합니다. - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- "재료 선택"이라는 제목의 메뉴가 나타날 때까지 기다렸다가 "구리"라는 텍스트가 있는 항목을 선택합니다.
+
+```csharp
+UO.AutoMenu("Choose material", "Copper");
+```
+
+<a name="uo-automenu-2-하위-문자열은-대소문자를-구분하지-않고-비교됩니다-후크는-후속-일치-메뉴에도-영향을-미칩니다---스크립트-기능"></a>
+#### 2. 하위 문자열은 대소문자를 구분하지 않고 비교됩니다. 후크는 후속 일치 메뉴에도 영향을 미칩니다. - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 하위 문자열은 대소문자를 구분하지 않고 비교됩니다. 후크는 후속 일치 메뉴에도 영향을 미칩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var menuCaption = "choose color";
+    var itemCaption = "blue";
+    UO.AutoMenu(menuCaption, itemCaption);
+    return null;
+}
+```
+
+<a name="uo-automenu-3-이-작업-기간-동안-후크를-등록한-다음-이-클라이언트에-대한-모든-후크를-삭제합니다---스크립트-클래스"></a>
+#### 3. 이 작업 기간 동안 후크를 등록한 다음 이 클라이언트에 대한 모든 후크를 삭제합니다. - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 이 작업 기간 동안 후크를 등록한 다음 이 클라이언트에 대한 모든 후크를 삭제합니다.
+- 메뉴가 나타나기 전에 다른 스크립트 작업을 수행할 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.AutoMenu("Choose material", "Iron");
+        UO.CancelMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-cancelallmenuhooks"></a>
+## UO.CancelAllMenuHooks
+
+[Українська](UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Русский](RU-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [English](EN-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Français](FR-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Italiano](IT-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [Español](ES-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [日本語](JA-UO-Topic-menus-context-menus#uo-cancelallmenuhooks) · [한국어](KO-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
+
+<a name="uo-cancelallmenuhooks-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.CancelAllMenuHooks();
+```
+
+이전 클라이언트 서버 메뉴에서 등록된 모든 자동 후크를 제거합니다.
+
+<a name="uo-cancelallmenuhooks-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-cancelallmenuhooks-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-cancelallmenuhooks-동작"></a>
+### 동작
+
+- ClearMenuHooks 관리자에게 전화를 겁니다. AutoMenu 및 WaitMenu를 포함한 단일 및 영구 선택 규칙이 제거됩니다. 이 명령은 이미 열려 있는 메뉴를 닫지 않습니다. CloseMenu가 이를 위해 사용됩니다.
+
+<a name="uo-cancelallmenuhooks-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-cancelallmenuhooks-1-모든-후크-제거---직접-스크립트"></a>
+#### 1. 모든 후크 제거 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 제거는 전체 클라이언트 메뉴 후크 세트에 적용됩니다.
+
+```csharp
+UO.CancelAllMenuHooks();
+```
+
+<a name="uo-cancelallmenuhooks-2-작업-제한-automenu---스크립트-기능"></a>
+#### 2. 작업 제한 AutoMenu - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 후크는 즉시 제거됩니다. 미래에 일치하는 메뉴는 더 이상 자동으로 선택되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AutoMenu("Choose material", "Iron");
+    UO.CancelAllMenuHooks();
+    return null;
+}
+```
+
+<a name="uo-cancelallmenuhooks-3-자동-선택을-중지하고-메뉴-닫기---스크립트-클래스"></a>
+#### 3. 자동 선택을 중지하고 메뉴 닫기 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 첫 번째 명령은 후크를 제거합니다. 두 번째는 열려 있는 이전 메뉴를 별도로 취소합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.CancelAllMenuHooks();
+        UO.CloseMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-cancelmenu"></a>
+## UO.CancelMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-cancelmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-cancelmenu) · [English](EN-UO-Topic-menus-context-menus#uo-cancelmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-cancelmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-cancelmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-cancelmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-cancelmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-cancelmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-cancelmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-cancelmenu)
+
+<a name="uo-cancelmenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.CancelMenu();
+```
+
+이전 클라이언트 서버 메뉴에서 등록된 모든 자동 후크를 제거합니다.
+
+<a name="uo-cancelmenu-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-cancelmenu-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-cancelmenu-동작"></a>
+### 동작
+
+- ClearMenuHooks 관리자에게 전화를 겁니다. AutoMenu 및 WaitMenu를 포함한 단일 및 영구 선택 규칙이 제거됩니다. 이 명령은 이미 열려 있는 메뉴를 닫지 않습니다. CloseMenu가 이를 위해 사용됩니다.
+
+<a name="uo-cancelmenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-cancelmenu-1-모든-후크-제거---직접-스크립트"></a>
+#### 1. 모든 후크 제거 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 제거는 전체 클라이언트 메뉴 후크 세트에 적용됩니다.
+
+```csharp
+UO.CancelMenu();
+```
+
+<a name="uo-cancelmenu-2-작업-제한-automenu---스크립트-기능"></a>
+#### 2. 작업 제한 AutoMenu - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 후크는 즉시 제거됩니다. 미래에 일치하는 메뉴는 더 이상 자동으로 선택되지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.AutoMenu("Choose material", "Iron");
+    UO.CancelMenu();
+    return null;
+}
+```
+
+<a name="uo-cancelmenu-3-자동-선택을-중지하고-메뉴-닫기---스크립트-클래스"></a>
+#### 3. 자동 선택을 중지하고 메뉴 닫기 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 첫 번째 명령은 후크를 제거합니다. 두 번째는 열려 있는 이전 메뉴를 별도로 취소합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.CancelMenu();
+        UO.CloseMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-clearcontextmenu"></a>
+## UO.ClearContextMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [English](EN-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-clearcontextmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-clearcontextmenu)
+
+<a name="uo-clearcontextmenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.ClearContextMenu();
+```
+
+현재 로컬 상황에 맞는 메뉴 모델을 제거합니다.
+
+<a name="uo-clearcontextmenu-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-clearcontextmenu-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-clearcontextmenu-동작"></a>
+### 동작
+
+- 모델이 있는 경우 ServerMenus.Context에서 Dispose를 호출합니다. 다음 요청 후에 새 서버 메뉴가 나타날 수 있습니다. 이것은 CloseMenu이 아닙니다.
+
+<a name="uo-clearcontextmenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-clearcontextmenu-1-상태-지우기---직접-스크립트"></a>
+#### 1. 상태 지우기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 현재 로컬 상황에 맞는 메뉴 모델을 제거합니다.
+
+```csharp
+UO.ClearContextMenu();
+```
+
+<a name="uo-clearcontextmenu-2-설정-후-지우기---스크립트-기능"></a>
+#### 2. 설정 후 지우기 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 스냅샷을 읽은 후 로컬 컨텍스트 메뉴를 제거합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var entries = UO.GetContextMenu();
+    UO.ClearContextMenu();
+    return null;
+}
+```
+
+<a name="uo-clearcontextmenu-3-재제거---스크립트-클래스"></a>
+#### 3. 재제거 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 빈 세트를 지우는 것은 허용되며 새 설정을 생성하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.ClearContextMenu();
+        UO.ClearContextMenu();
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-closemenu"></a>
+## UO.CloseMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-closemenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-closemenu) · [English](EN-UO-Topic-menus-context-menus#uo-closemenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-closemenu) · [Français](FR-UO-Topic-menus-context-menus#uo-closemenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-closemenu) · [Español](ES-UO-Topic-menus-context-menus#uo-closemenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-closemenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-closemenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-closemenu)
+
+<a name="uo-closemenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.CloseMenu();
+```
+
+CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니다.
+
+<a name="uo-closemenu-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-closemenu-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-closemenu-동작"></a>
+### 동작
+
+- 스냅샷 ServerMenus을 반복하고 각 모델을 삭제합니다. 자동 메뉴 후크를 제거하지 않으며 임의의 검프/인터페이스 창을 닫지 않습니다.
+
+<a name="uo-closemenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-closemenu-1-열려-있는-메뉴-취소---직접-스크립트"></a>
+#### 1. 열려 있는 메뉴 취소 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 취소는 기존 MenuGump/서버 메뉴에 적용됩니다.
+
+```csharp
+UO.CloseMenu();
+```
+
+<a name="uo-closemenu-2-후크-제거-및-메뉴-취소---스크립트-기능"></a>
+#### 2. 후크 제거 및 메뉴 취소 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 자동 선택과 메뉴 열기는 별도의 명령으로 처리됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.CancelAllMenuHooks();
+    UO.CloseMenu();
+    return null;
+}
+```
+
+<a name="uo-closemenu-3-보기-후-취소---스크립트-클래스"></a>
+#### 3. 보기 후 취소 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 메뉴를 취소한 후에도 목록의 스냅샷은 항목에 저장됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetLastMenuItems();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        UO.CloseMenu();
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-consoleentryreply"></a>
+## UO.ConsoleEntryReply
+
+[Українська](UO-Topic-menus-context-menus#uo-consoleentryreply) · [Русский](RU-UO-Topic-menus-context-menus#uo-consoleentryreply) · [English](EN-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Français](FR-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Italiano](IT-UO-Topic-menus-context-menus#uo-consoleentryreply) · [Español](ES-UO-Topic-menus-context-menus#uo-consoleentryreply) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryreply) · [日本語](JA-UO-Topic-menus-context-menus#uo-consoleentryreply) · [한국어](KO-UO-Topic-menus-context-menus#uo-consoleentryreply)
+
+<a name="uo-consoleentryreply-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.ConsoleEntryReply(object? arg0);
+```
+
+MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 텍스트로 응답합니다.
+
+<a name="uo-consoleentryreply-매개변수"></a>
+### 매개변수
+
+- `Text` — 문자열로 변환할 값입니다. 빈 문자열이 빈 응답으로 전송됩니다.
+
+<a name="uo-consoleentryreply-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-consoleentryreply-동작"></a>
+### 동작
+
+- 두 팀 모두 ReplyServerPrompt로 향합니다. 패키지 유형 ASCII/유니코드는 저장된 서버 프롬프트 상태에 따라 선택됩니다. 명령 이름은 별도의 인코딩을 강제하지 않습니다. 활성 프롬프트가 없으면 관리자는 응답을 보내지 않습니다.
+
+<a name="uo-consoleentryreply-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-consoleentryreply-1-프롬프트에-응답---직접-스크립트"></a>
+#### 1. 프롬프트에 응답 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 전송은 현재 서버 입력 요청을 나타냅니다.
+
+```csharp
+UO.ConsoleEntryReply("reply");
+```
+
+<a name="uo-consoleentryreply-2-빈-응답---스크립트-기능"></a>
+#### 2. 빈 응답 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 빈 텍스트는 빈 응답으로 관리자에게 전송됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ConsoleEntryReply("");
+    return null;
+}
+```
+
+<a name="uo-consoleentryreply-3-변수의-응답---스크립트-클래스"></a>
+#### 3. 변수의 응답 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 변수 이름은 선택한 서버 프롬프트 형식에 영향을 주지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var reply = "New item name";
+        UO.ConsoleEntryReply(reply);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-consoleentryunicodereply"></a>
+## UO.ConsoleEntryUnicodeReply
+
+[Українська](UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Русский](RU-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [English](EN-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Français](FR-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Italiano](IT-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [Español](ES-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [日本語](JA-UO-Topic-menus-context-menus#uo-consoleentryunicodereply) · [한국어](KO-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
+
+<a name="uo-consoleentryunicodereply-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.ConsoleEntryUnicodeReply(object? arg0);
+```
+
+MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 텍스트로 응답합니다.
+
+<a name="uo-consoleentryunicodereply-매개변수"></a>
+### 매개변수
+
+- `Text` — 문자열로 변환할 값입니다. 빈 문자열이 빈 응답으로 전송됩니다.
+
+<a name="uo-consoleentryunicodereply-반환값"></a>
+### 반환값
+
+void - 반환 값이 없습니다.
+
+<a name="uo-consoleentryunicodereply-동작"></a>
+### 동작
+
+- 두 팀 모두 ReplyServerPrompt로 향합니다. 패키지 유형 ASCII/유니코드는 저장된 서버 프롬프트 상태에 따라 선택됩니다. 명령 이름은 별도의 인코딩을 강제하지 않습니다. 활성 프롬프트가 없으면 관리자는 응답을 보내지 않습니다.
+
+<a name="uo-consoleentryunicodereply-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-consoleentryunicodereply-1-프롬프트에-응답---직접-스크립트"></a>
+#### 1. 프롬프트에 응답 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 전송은 현재 서버 입력 요청을 나타냅니다.
+
+```csharp
+UO.ConsoleEntryUnicodeReply("reply");
+```
+
+<a name="uo-consoleentryunicodereply-2-빈-응답---스크립트-기능"></a>
+#### 2. 빈 응답 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 빈 텍스트는 빈 응답으로 관리자에게 전송됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.ConsoleEntryUnicodeReply("");
+    return null;
+}
+```
+
+<a name="uo-consoleentryunicodereply-3-변수의-응답---스크립트-클래스"></a>
+#### 3. 변수의 응답 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 변수 이름은 선택한 서버 프롬프트 형식에 영향을 주지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var reply = "New item name";
+        UO.ConsoleEntryUnicodeReply(reply);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-getcontextmenu"></a>
+## UO.GetContextMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-getcontextmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-getcontextmenu) · [English](EN-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getcontextmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-getcontextmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getcontextmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-getcontextmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-getcontextmenu)
+
+<a name="uo-getcontextmenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetContextMenu();
+```
+
+현재 상황에 맞는 메뉴 모델의 항목 문자열을 읽습니다.
+
+<a name="uo-getcontextmenu-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-getcontextmenu-반환값"></a>
+### 반환값
+
+ServerMenus.Context.GetYokoItems()의 문자열 배열; 모델이 없으면 빈 배열입니다.
+
+<a name="uo-getcontextmenu-동작"></a>
+### 동작
+
+- RequestContextMenu를 보내지 않으며 서버 응답을 기다리지 않습니다. 새로운 메뉴를 얻으려면 먼저 별도로 요청한 후 해당 모델이 나타날 때까지 기다리세요. ClearContextMenu은 읽은 후 모델을 삭제합니다.
+
+<a name="uo-getcontextmenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getcontextmenu-1-현재-메뉴-읽기---직접-스크립트"></a>
+#### 1. 현재 메뉴 읽기 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 기존 모델을 읽습니다.
+
+```csharp
+var entries = UO.GetContextMenu();
+for (int i = (int)(0); i <= ArrayLength(entries)-1; i += (int)(1))
+{
+    UO.Print(entries[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getcontextmenu-2-요청하고-나중에-읽기---스크립트-기능"></a>
+#### 2. 요청하고 나중에 읽기 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 500 ms - 서버 응답을 보장하지 않는 일시중지 예시입니다. 빈 배열이 허용됩니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.RequestContextMenu(UO.Self());
+    await Delay(500);
+    var entries = UO.GetContextMenu();
+    UO.Print(Convert.ToString(ArrayLength(entries)));
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+Task Delay(object? milliseconds) => WaitAsync(checked((int)Convert.ToDouble(milliseconds)));
+```
+
+<a name="uo-getcontextmenu-3-정리-전-스냅샷---스크립트-클래스"></a>
+#### 3. 정리 전 스냅샷 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 메뉴 모델을 지워도 저장된 배열은 사라지지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var entries = UO.GetContextMenu();
+        UO.ClearContextMenu();
+        UO.Print(Convert.ToString(ArrayLength(entries)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getlastmenuitems"></a>
+## UO.GetLastMenuItems
+
+[Українська](UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Русский](RU-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [English](EN-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Français](FR-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [Español](ES-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [日本語](JA-UO-Topic-menus-context-menus#uo-getlastmenuitems) · [한국어](KO-UO-Topic-menus-context-menus#uo-getlastmenuitems)
+
+<a name="uo-getlastmenuitems-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetLastMenuItems();
+```
+
+이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
+
+<a name="uo-getlastmenuitems-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-getlastmenuitems-반환값"></a>
+### 반환값
+
+문자열 배열. 품목 이름/설명 줄 GetYokoItems. 적합한 메뉴가 없으면 빈 배열이 생성됩니다.
+
+<a name="uo-getlastmenuitems-동작"></a>
+### 동작
+
+- 마지막 사진 메뉴 ServerMenus가 선택되었습니다. 이 명령은 메뉴를 열지 않고, 후크를 배치하지 않으며, 항목을 선택하지 않습니다. 이것은 상황에 맞는 메뉴나 일반 서버 검프가 아닙니다.
+- 순서는 모델의 포인트에 해당합니다. 목록은 스냅샷입니다. 후속 메뉴 변경은 저장된 배열을 업데이트하지 않습니다.
+
+<a name="uo-getlastmenuitems-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getlastmenuitems-1-모든-항목-표시---직접-스크립트"></a>
+#### 1. 모든 항목 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 빈 배열은 루프로부터 안전합니다.
+
+```csharp
+var items = UO.GetLastMenuItems();
+for (int i = (int)(0); i <= ArrayLength(items)-1; i += (int)(1))
+{
+    UO.Print(items[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getlastmenuitems-2-첫-번째-포인트는-스크립트-기능입니다"></a>
+#### 2. 첫 번째 포인트는 스크립트 기능입니다.
+
+**매개변수와 실행 흐름:**
+
+- 인덱스 0는 크기를 확인한 후에만 읽습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetLastMenuItems();
+    if (Truth(ArrayLength(items) > 0))
+    {
+        UO.Print(items[0]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getlastmenuitems-3-닫기-전에-스냅샷-저장---스크립트-클래스"></a>
+#### 3. 닫기 전에 스냅샷 저장 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 서버 메뉴를 취소한 후에도 어레이는 계속 사용 가능합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetLastMenuItems();
+        UO.CloseMenu();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getmenuitems"></a>
+## UO.GetMenuItems
+
+[Українська](UO-Topic-menus-context-menus#uo-getmenuitems) · [Русский](RU-UO-Topic-menus-context-menus#uo-getmenuitems) · [English](EN-UO-Topic-menus-context-menus#uo-getmenuitems) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getmenuitems) · [Français](FR-UO-Topic-menus-context-menus#uo-getmenuitems) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getmenuitems) · [Español](ES-UO-Topic-menus-context-menus#uo-getmenuitems) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitems) · [日本語](JA-UO-Topic-menus-context-menus#uo-getmenuitems) · [한국어](KO-UO-Topic-menus-context-menus#uo-getmenuitems)
+
+<a name="uo-getmenuitems-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetMenuItems(object? arg0);
+```
+
+이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
+
+<a name="uo-getmenuitems-매개변수"></a>
+### 매개변수
+
+- `Caption` — 이전 서버 메뉴 제목의 하위 문자열입니다. OrdinalIgnoreCase을 검색하세요. 빈 줄은 모든 헤더와 일치합니다.
+
+<a name="uo-getmenuitems-반환값"></a>
+### 반환값
+
+문자열 배열. 품목 이름/설명 줄 GetYokoItems. 적합한 메뉴가 없으면 빈 배열이 생성됩니다.
+
+<a name="uo-getmenuitems-동작"></a>
+### 동작
+
+- 일치하는 제목 하위 문자열이 있는 마지막 비처리 메뉴가 선택됩니다. 이 명령은 메뉴를 열지 않고, 후크를 배치하지 않으며, 항목을 선택하지 않습니다. 이것은 상황에 맞는 메뉴나 일반 서버 검프가 아닙니다.
+- 순서는 모델의 포인트에 해당합니다. 목록은 스냅샷입니다. 후속 메뉴 변경은 저장된 배열을 업데이트하지 않습니다.
+
+<a name="uo-getmenuitems-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getmenuitems-1-모든-항목-표시---직접-스크립트"></a>
+#### 1. 모든 항목 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 빈 배열은 루프로부터 안전합니다.
+
+```csharp
+var items = UO.GetMenuItems("");
+for (int i = (int)(0); i <= ArrayLength(items)-1; i += (int)(1))
+{
+    UO.Print(items[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getmenuitems-2-첫-번째-포인트는-스크립트-기능입니다"></a>
+#### 2. 첫 번째 포인트는 스크립트 기능입니다.
+
+**매개변수와 실행 흐름:**
+
+- 인덱스 0는 크기를 확인한 후에만 읽습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetMenuItems("");
+    if (Truth(ArrayLength(items) > 0))
+    {
+        UO.Print(items[0]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmenuitems-3-닫기-전에-스냅샷-저장---스크립트-클래스"></a>
+#### 3. 닫기 전에 스냅샷 저장 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 서버 메뉴를 취소한 후에도 어레이는 계속 사용 가능합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetMenuItems("");
+        UO.CloseMenu();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-getmenuitemsex"></a>
+## UO.GetMenuItemsEx
+
+[Українська](UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Русский](RU-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [English](EN-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Français](FR-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Italiano](IT-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [Español](ES-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [日本語](JA-UO-Topic-menus-context-menus#uo-getmenuitemsex) · [한국어](KO-UO-Topic-menus-context-menus#uo-getmenuitemsex)
+
+<a name="uo-getmenuitemsex-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.GetMenuItemsEx(object? arg0);
+```
+
+이미 열려 있는 기존 서버 메뉴의 항목을 읽어옵니다.
+
+<a name="uo-getmenuitemsex-매개변수"></a>
+### 매개변수
+
+- `Caption` — 이전 서버 메뉴 제목의 하위 문자열입니다. OrdinalIgnoreCase을 검색하세요. 빈 줄은 모든 헤더와 일치합니다.
+
+<a name="uo-getmenuitemsex-반환값"></a>
+### 반환값
+
+문자열 배열. 문자열 graphicHex|hueHex|index|이름(예: 0x0001|0x0000|1|choice). 적합한 메뉴가 없으면 빈 배열이 생성됩니다.
+
+<a name="uo-getmenuitemsex-동작"></a>
+### 동작
+
+- 일치하는 제목 하위 문자열이 있는 마지막 비처리 메뉴가 선택됩니다. 이 명령은 메뉴를 열지 않고, 후크를 배치하지 않으며, 항목을 선택하지 않습니다. 이것은 상황에 맞는 메뉴나 일반 서버 검프가 아닙니다.
+- 순서는 모델의 포인트에 해당합니다. 목록은 스냅샷입니다. 후속 메뉴 변경은 저장된 배열을 업데이트하지 않습니다.
+
+<a name="uo-getmenuitemsex-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-getmenuitemsex-1-모든-항목-표시---직접-스크립트"></a>
+#### 1. 모든 항목 표시 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 빈 배열은 루프로부터 안전합니다.
+
+```csharp
+var items = UO.GetMenuItemsEx("");
+for (int i = (int)(0); i <= ArrayLength(items)-1; i += (int)(1))
+{
+    UO.Print(items[i]);
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+```
+
+<a name="uo-getmenuitemsex-2-첫-번째-포인트는-스크립트-기능입니다"></a>
+#### 2. 첫 번째 포인트는 스크립트 기능입니다.
+
+**매개변수와 실행 흐름:**
+
+- 인덱스 0는 크기를 확인한 후에만 읽습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var items = UO.GetMenuItemsEx("");
+    if (Truth(ArrayLength(items) > 0))
+    {
+        UO.Print(items[0]);
+    }
+
+    return null;
+}
+
+int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-getmenuitemsex-3-닫기-전에-스냅샷-저장---스크립트-클래스"></a>
+#### 3. 닫기 전에 스냅샷 저장 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 서버 메뉴를 취소한 후에도 어레이는 계속 사용 가능합니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var items = UO.GetMenuItemsEx("");
+        UO.CloseMenu();
+        UO.Print(Convert.ToString(ArrayLength(items)));
+        return null;
+    }
+
+    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
+}
+```
+
+---
+
+<a name="uo-menuhookpresent"></a>
+## UO.MenuHookPresent
+
+[Українська](UO-Topic-menus-context-menus#uo-menuhookpresent) · [Русский](RU-UO-Topic-menus-context-menus#uo-menuhookpresent) · [English](EN-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Français](FR-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Italiano](IT-UO-Topic-menus-context-menus#uo-menuhookpresent) · [Español](ES-UO-Topic-menus-context-menus#uo-menuhookpresent) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-menuhookpresent) · [日本語](JA-UO-Topic-menus-context-menus#uo-menuhookpresent) · [한국어](KO-UO-Topic-menus-context-menus#uo-menuhookpresent)
+
+<a name="uo-menuhookpresent-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.MenuHookPresent();
+```
+
+등록된 메뉴 후크의 존재를 읽습니다.
+
+<a name="uo-menuhookpresent-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-menuhookpresent-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1 - _manager.HasMenuHooks, 0 - 후크가 없습니다. 메뉴 자체가 여전히 누락되었을 수 있습니다.
+
+<a name="uo-menuhookpresent-동작"></a>
+### 동작
+
+- 등록된 메뉴 후크의 존재를 읽습니다. 메뉴를 기다리지 않고, 서버 검프를 확인하지 않으며, Hook을 소모하지 않습니다.
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+<a name="uo-menuhookpresent-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-menuhookpresent-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 등록된 메뉴 후크의 존재를 읽습니다.
+
+```csharp
+UO.Print(UO.MenuHookPresent());
+```
+
+<a name="uo-menuhookpresent-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 등록된 메뉴 후크의 존재를 읽습니다. 메뉴를 기다리지 않고, 서버 검프를 확인하지 않으며, Hook을 소모하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WaitMenu("Craft", "Tools");
+    UO.Print(UO.MenuHookPresent());
+    return null;
+}
+```
+
+<a name="uo-menuhookpresent-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.MenuHookPresent();
+        UO.Wait(500);
+        var after = UO.MenuHookPresent();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-menupresent"></a>
+## UO.MenuPresent
+
+[Українська](UO-Topic-menus-context-menus#uo-menupresent) · [Русский](RU-UO-Topic-menus-context-menus#uo-menupresent) · [English](EN-UO-Topic-menus-context-menus#uo-menupresent) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-menupresent) · [Français](FR-UO-Topic-menus-context-menus#uo-menupresent) · [Italiano](IT-UO-Topic-menus-context-menus#uo-menupresent) · [Español](ES-UO-Topic-menus-context-menus#uo-menupresent) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-menupresent) · [日本語](JA-UO-Topic-menus-context-menus#uo-menupresent) · [한국어](KO-UO-Topic-menus-context-menus#uo-menupresent)
+
+<a name="uo-menupresent-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+dynamic UO.MenuPresent();
+```
+
+MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
+
+<a name="uo-menupresent-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-menupresent-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1 - 서버 메뉴가 있습니다. 0 - 아니요.
+
+<a name="uo-menupresent-동작"></a>
+### 동작
+
+- MenuPresent가 WaitingMenu에게 직접 전화를 겁니다. GetGumpsCount, 컨텍스트 메뉴, 등록된 Hook을 확인하지 않습니다.
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+<a name="uo-menupresent-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-menupresent-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
+
+```csharp
+UO.Print(UO.MenuPresent());
+```
+
+<a name="uo-menupresent-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- MenuPresent가 WaitingMenu에게 직접 전화를 겁니다. GetGumpsCount, 컨텍스트 메뉴, 등록된 Hook을 확인하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.MenuPresent()))
+    {
+        UO.Print(UO.GetLastMenuItems());
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-menupresent-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.MenuPresent();
+        UO.Wait(500);
+        var after = UO.MenuPresent();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-requestcontextmenu"></a>
+## UO.RequestContextMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [English](EN-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-requestcontextmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-requestcontextmenu)
+
+<a name="uo-requestcontextmenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.RequestContextMenu(object? arg0);
+```
+
+개체의 상황에 맞는 메뉴를 요청합니다.
+
+<a name="uo-requestcontextmenu-매개변수"></a>
+### 매개변수
+
+- `id` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `ObjID` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+- `serialOrName` — 직렬/ID 개체: int, 숫자/16진수 문자열 또는 설정된 별칭(예: "lasttarget"). 이것은 graphic/type가 아닙니다. 조치를 취하기 전에 로드된 개체를 확인하십시오.
+
+<a name="uo-requestcontextmenu-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-requestcontextmenu-동작"></a>
+### 동작
+
+- 브리지 통화 GameActions.OpenPopupMenu. 답변은 별도로 저장되어 GetContextMenu로 읽혀집니다. 이 명령은 메뉴 표시줄을 선택하지 않습니다.
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+<a name="uo-requestcontextmenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-requestcontextmenu-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 개체의 상황에 맞는 메뉴를 요청합니다.
+
+```csharp
+var id = UO.GetSerial("lasttarget");
+if (Truth(UO.Exists(id)))
+{
+    UO.RequestContextMenu(id);
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-requestcontextmenu-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 브리지 통화 GameActions.OpenPopupMenu. 답변은 별도로 저장되어 GetContextMenu로 읽혀집니다. 이 명령은 메뉴 표시줄을 선택하지 않습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("self");
+    if (Truth(UO.Exists(id)))
+    {
+        UO.RequestContextMenu(id);
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-requestcontextmenu-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 게임 스트림에 대한 요청을 보냅니다. 서버 규칙이 적용됩니다. 확인을 기다리는 내장은 없습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        ApplyToLoaded(UO.GetSerial("lasttarget"));
+        return null;
+    }
+
+    void ApplyToLoaded(dynamic id)
+    {
+        if (Truth(UO.Exists(id)))
+        {
+            UO.RequestContextMenu(id);
+        }
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-setcontextmenuhook"></a>
+## UO.SetContextMenuHook
+
+[Українська](UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Русский](RU-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [English](EN-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Français](FR-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Italiano](IT-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [Español](ES-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [日本語](JA-UO-Topic-menus-context-menus#uo-setcontextmenuhook) · [한국어](KO-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
+
+<a name="uo-setcontextmenuhook-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.SetContextMenuHook(object? arg0, object? arg1);
+```
+
+상황에 맞는 메뉴 항목의 일회성 선택을 등록합니다.
+
+<a name="uo-setcontextmenuhook-매개변수"></a>
+### 매개변수
+
+- `MenuID` — 메뉴 개체의 일련 번호이며 uint로 축소되었습니다. 0는 어떤 serial에도 적합합니다. 이것은 서버 검프 ID가 아닙니다.
+- `EntryNumber` — 영점 인덱스; 음수 값은 보류 중인 컨텍스트 후크를 비활성화합니다. 0..GetArrayLength(UO.GetContextMenu())-1.
+
+<a name="uo-setcontextmenuhook-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-setcontextmenuhook-동작"></a>
+### 동작
+
+- Bridge는 데이터를 _manager.SetContextMenuHook로 전달하며, 여기에 _contextMenuSerial/_contextMenuEntry가 저장됩니다. ProcessMenuHooks 핸들러는 일치하는 기존 컨텍스트 메뉴를 기다립니다.
+- SelectYokoItem가 성공하면 필드가 0/-1로 지워집니다. 이 설정자는 메뉴를 요청하지 않습니다. RequestContextMenu만 사용하세요. 호출 자체는 서버 작업을 차단하거나 확인하지 않습니다.
+
+<a name="uo-setcontextmenuhook-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-setcontextmenuhook-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 상황에 맞는 메뉴 항목의 일회성 선택을 등록합니다.
+
+```csharp
+UO.SetContextMenuHook(0, 0);
+```
+
+<a name="uo-setcontextmenuhook-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- Bridge는 데이터를 _manager.SetContextMenuHook로 전달하며, 여기에 _contextMenuSerial/_contextMenuEntry가 저장됩니다. ProcessMenuHooks 핸들러는 일치하는 기존 컨텍스트 메뉴를 기다립니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    var id = UO.GetSerial("lasttarget");
+    UO.SetContextMenuHook(UO.Hex2Int(id), 0);
+    UO.RequestContextMenu(id);
+    return null;
+}
+```
+
+<a name="uo-setcontextmenuhook-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- SelectYokoItem가 성공하면 필드가 0/-1로 지워집니다. 이 설정자는 메뉴를 요청하지 않습니다. RequestContextMenu만 사용하세요. 호출 자체는 서버 작업을 차단하거나 확인하지 않습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.SetContextMenuHook(0, -1);
+        UO.Print(UO.GetContextMenu());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-waitmenu"></a>
+## UO.WaitMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-waitmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-waitmenu) · [English](EN-UO-Topic-menus-context-menus#uo-waitmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waitmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-waitmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waitmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-waitmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waitmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-waitmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-waitmenu)
+
+<a name="uo-waitmenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.WaitMenu(object? arg0, object? arg1);
+void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3);
+void UO.WaitMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4, object? arg5);
+```
+
+일회성 메뉴 후크를 최대 3개까지 등록합니다.
+
+<a name="uo-waitmenu-매개변수"></a>
+### 매개변수
+
+- `prompt` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `MenuCaption` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `prompt1` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `prompt2` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `prompt3` — 서버 메뉴 제목 템플릿 문자열. 쌍은 헤더, 요소 순서대로 전달됩니다.
+- `choice` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+- `ElementCaption` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+- `choice1` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+- `choice2` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+- `choice3` — 해당 헤더의 요소를 선택하는 라인입니다. ID 일반 검프 버튼이 아닙니다.
+
+<a name="uo-waitmenu-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-waitmenu-동작"></a>
+### 동작
+
+- 각 쌍은 _manager.AddMenuHook(프롬프트, 선택, false)로 전달됩니다. 등록된 양식은 2/4/6 인수입니다. false는 일회용 후크를 나타냅니다. AutoMenu/두 인수 VendorMenu 상수 후크를 사용합니다.
+- 메뉴가 나타날 때까지 스크립트를 차단하지 않습니다. 메뉴가 적합할 경우 관리자가 Hook을 소비합니다. 서버의 실행 결과는 반환되지 않습니다. 메뉴의 경우 WaitingMenu를 사용하고 후크의 경우 - MenuHookPresent를 사용하세요.
+- 메뉴/선택 양식의 경우 관리자는 제목에 대소문자를 구분하지 않는 프롬프트가 포함된 첫 번째 메뉴를 선택합니다. SessionMenu는 이름에 choice가 포함되어 있고 대소문자를 구분하지 않는 첫 번째 항목을 선택합니다. 빈 텍스트는 누구에게나 적합합니다. 숫자 텍스트는 색인이 아닌 이름의 일부입니다. 성공적으로 선택하면 응답이 전송되고 로컬 메뉴가 닫힙니다. 일회성 후크는 선택한 후에만 삭제됩니다. 영구 후크가 남아 있습니다.
+
+<a name="uo-waitmenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitmenu-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 일회성 메뉴 후크를 최대 3개까지 등록합니다.
+
+```csharp
+UO.WaitMenu("Craft", "Tools");
+```
+
+<a name="uo-waitmenu-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- 각 쌍은 _manager.AddMenuHook(프롬프트, 선택, false)로 전달됩니다. 등록된 양식은 2/4/6 인수입니다. false는 일회용 후크를 나타냅니다. AutoMenu/두 인수 VendorMenu 상수 후크를 사용합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.WaitMenu("Craft", "Tools", "Tools", "Shovel");
+    return null;
+}
+```
+
+<a name="uo-waitmenu-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 메뉴가 나타날 때까지 스크립트를 차단하지 않습니다. 메뉴가 적합할 경우 관리자가 Hook을 소비합니다. 서버의 실행 결과는 반환되지 않습니다. 메뉴의 경우 WaitingMenu를 사용하고 후크의 경우 - MenuHookPresent를 사용하세요.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.WaitMenu("Craft", "Tools", "Tools", "Shovel", "Amount", "One");
+        UO.Print(UO.MenuHookPresent());
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-waittextentry"></a>
+## UO.WaitTextEntry
+
+[Українська](UO-Topic-menus-context-menus#uo-waittextentry) · [Русский](RU-UO-Topic-menus-context-menus#uo-waittextentry) · [English](EN-UO-Topic-menus-context-menus#uo-waittextentry) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waittextentry) · [Français](FR-UO-Topic-menus-context-menus#uo-waittextentry) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waittextentry) · [Español](ES-UO-Topic-menus-context-menus#uo-waittextentry) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waittextentry) · [日本語](JA-UO-Topic-menus-context-menus#uo-waittextentry) · [한국어](KO-UO-Topic-menus-context-menus#uo-waittextentry)
+
+<a name="uo-waittextentry-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+void UO.WaitTextEntry(object? arg0);
+```
+
+현재 검프의 텍스트 항목에 텍스트를 쓰려고 합니다.
+
+<a name="uo-waittextentry-매개변수"></a>
+### 매개변수
+
+- `Value` — ToString을 통한 텍스트; 전송된 상태로 저장됩니다.
+
+<a name="uo-waittextentry-반환값"></a>
+### 반환값
+
+void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 서버의 작업을 확인하지 않습니다.
+
+<a name="uo-waittextentry-동작"></a>
+### 동작
+
+- ExecuteClientApiCompatibility는 SetGumpValue(-1, "textentry", -1, Text(0))를 호출합니다. key=-1는 일반적인 null 인덱스가 아닙니다. 검프 구현에서 기존 필드가 ID에 매핑되는 경우에만 쓰기가 가능합니다.
+- 향후 검프를 기다리지 않고 프롬프트를 열지 않으며 후크를 등록하지 않습니다. 일치하는 필드가 없으면 SetGumpValue 메시지가 표시됩니다. 알려진 필드의 경우 명시적인 ID/index와 함께 SetGump를 사용하세요.
+
+<a name="uo-waittextentry-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waittextentry-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 현재 검프의 텍스트 항목에 텍스트를 쓰려고 합니다.
+
+```csharp
+UO.WaitTextEntry("Example");
+```
+
+<a name="uo-waittextentry-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- ExecuteClientApiCompatibility는 SetGumpValue(-1, "textentry", -1, Text(0))를 호출합니다. key=-1는 일반적인 null 인덱스가 아닙니다. 검프 구현에서 기존 필드가 ID에 매핑되는 경우에만 쓰기가 가능합니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.GetGumpsCount() > 0))
+    {
+        UO.WaitTextEntry("Example");
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-waittextentry-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 향후 검프를 기다리지 않고 프롬프트를 열지 않으며 후크를 등록하지 않습니다. 일치하는 필드가 없으면 SetGumpValue 메시지가 표시됩니다. 알려진 필드의 경우 명시적인 ID/index와 함께 SetGump를 사용하세요.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        UO.WaitTextEntry("Example");
+        UO.Print("Check the target field in the current gump");
+        return null;
+    }
+}
+```
+
+---
+
+<a name="uo-waitingformenu"></a>
+## UO.WaitingForMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-waitingformenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-waitingformenu) · [English](EN-UO-Topic-menus-context-menus#uo-waitingformenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waitingformenu) · [Français](FR-UO-Topic-menus-context-menus#uo-waitingformenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waitingformenu) · [Español](ES-UO-Topic-menus-context-menus#uo-waitingformenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waitingformenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-waitingformenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-waitingformenu)
+
+<a name="uo-waitingformenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.WaitingForMenu(object? arg0);
+int UO.WaitingForMenu(object? arg0, object? arg1);
+int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2);
+int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3);
+int UO.WaitingForMenu(object? arg0, object? arg1, object? arg2, object? arg3, object? arg4);
+```
+
+필요한 서버 메뉴 표시 횟수는 제한되어 있습니다.
+
+<a name="uo-waitingformenu-매개변수"></a>
+### 매개변수
+
+- `delay` — int 시간 초과(밀리초), 음수는 0가 됩니다. 0를 사용해도 한 번의 검사가 수행됩니다.
+- `delayValue` — int 시간 초과(밀리초), 음수는 0가 됩니다. 0를 사용해도 한 번의 검사가 수행됩니다.
+- `menuCount` — 선택적인 등장 횟수, 최소 1; 기본값은 1입니다. 이것은 메뉴 항목의 개수가 아닙니다.
+- `menuCountValue` — 선택적인 등장 횟수, 최소 1; 기본값은 1입니다. 이것은 메뉴 항목의 개수가 아닙니다.
+- `blockMenu` — 0이 아닌 선택적 숫자는 조건이 충족되면 메뉴를 닫습니다. 0가 그를 떠난다.
+- `blockMenuValue` — 0이 아닌 선택적 숫자는 조건이 충족되면 메뉴를 닫습니다. 0가 그를 떠난다.
+- `menuName` - 정확한 제목(선택 사항), 대소문자 구분; 비어 있으면 누구나 허용됩니다.
+- `menuNameValue` - 정확한 제목(선택 사항), 대소문자 구분; 비어 있으면 누구나 허용됩니다.
+- `skillOrSerial` - 선택적 마지막 인수: TriggerWaitAction는 이름이 지정된 스킬이나 serial라는 개체를 먼저 사용할 수 있습니다. 기본적으로 0는 아무 작업도 수행하지 않습니다.
+
+<a name="uo-waitingformenu-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1 - 적어도 menuCount 다른 항목이 발견되고 마지막 항목에 원하는 제목이 있습니다. 0 - 시간 초과. 기존 메뉴는 바로 카운트가 가능합니다.
+
+<a name="uo-waitingformenu-동작"></a>
+### 동작
+
+- TriggerWaitAction가 GetLastMenuIdentity을 읽은 후; 새로운 신원은 카운터를 증가시킵니다. 빈 ID는 이전 ID의 메모리를 재설정하므로 닫거나 다시 연 후에 동일한 메뉴를 다시 계산할 수 있습니다.
+- 개수 경계는 새 ID로만 확인됩니다. 와 일치하면 blockMenu 메뉴를 닫습니다. 확인 사이 UO.Wait ~ 25 ms; 헤더는 하위 문자열이 아닌 서수로 확인됩니다.
+
+<a name="uo-waitingformenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitingformenu-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- 필요한 서버 메뉴 표시 횟수는 제한되어 있습니다.
+
+```csharp
+UO.Print(UO.WaitingForMenu(3000));
+```
+
+<a name="uo-waitingformenu-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- TriggerWaitAction가 GetLastMenuIdentity을 읽은 후; 새로운 신원은 카운터를 증가시킵니다. 빈 ID는 이전 ID의 메모리를 재설정하므로 닫거나 다시 연 후에 동일한 메뉴를 다시 계산할 수 있습니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    UO.Print(UO.WaitingForMenu(3000, 1, 1, "Craft"));
+    return null;
+}
+```
+
+<a name="uo-waitingformenu-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 개수 경계는 새 ID로만 확인됩니다. 와 일치하면 blockMenu 메뉴를 닫습니다. 확인 사이 UO.Wait ~ 25 ms; 헤더는 하위 문자열이 아닌 서수로 확인됩니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var found = UO.WaitingForMenu(3000, 1, 0, "Craft", "lasttarget");
+        if (Truth(found))
+        {
+            UO.Print(UO.GetLastMenuItems());
+        }
+
+        return null;
+    }
+
+    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+}
+```
+
+---
+
+<a name="uo-waitingmenu"></a>
+## UO.WaitingMenu
+
+[Українська](UO-Topic-menus-context-menus#uo-waitingmenu) · [Русский](RU-UO-Topic-menus-context-menus#uo-waitingmenu) · [English](EN-UO-Topic-menus-context-menus#uo-waitingmenu) · [Deutsch](DE-UO-Topic-menus-context-menus#uo-waitingmenu) · [Français](FR-UO-Topic-menus-context-menus#uo-waitingmenu) · [Italiano](IT-UO-Topic-menus-context-menus#uo-waitingmenu) · [Español](ES-UO-Topic-menus-context-menus#uo-waitingmenu) · [繁體中文](ZH-TW-UO-Topic-menus-context-menus#uo-waitingmenu) · [日本語](JA-UO-Topic-menus-context-menus#uo-waitingmenu) · [한국어](KO-UO-Topic-menus-context-menus#uo-waitingmenu)
+
+<a name="uo-waitingmenu-c-시그니처"></a>
+### C# 시그니처
+
+```csharp
+int UO.WaitingMenu();
+```
+
+_world.ServerMenus.Snapshot().Length != 0을 읽습니다.
+
+<a name="uo-waitingmenu-매개변수"></a>
+### 매개변수
+
+매개변수가 없습니다.
+
+<a name="uo-waitingmenu-반환값"></a>
+### 반환값
+
+숫자 플래그 int: 1 - ServerMenus에는 하나 이상의 메뉴가 있고, 0 -에는 없습니다. 이것은 스크립트를 기다리지 않고 메뉴를 갖는 것입니다.
+
+<a name="uo-waitingmenu-동작"></a>
+### 동작
+
+- _world.ServerMenus.Snapshot().Length != 0을 읽습니다. 레거시 서버 메뉴는 일반 서버 검프 및 상황에 맞는 메뉴와 별개입니다.
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+<a name="uo-waitingmenu-독립-실행-c-스크립트"></a>
+### 독립 실행 C# 스크립트
+
+각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.
+
+<a name="uo-waitingmenu-1-직접-통화---직접-스크립트"></a>
+#### 1. 직접 통화 - 직접 스크립트
+
+**매개변수와 실행 흐름:**
+
+- _world.ServerMenus.Snapshot().Length != 0을 읽습니다.
+
+```csharp
+UO.Print(UO.WaitingMenu());
+```
+
+<a name="uo-waitingmenu-2-명시적-옵션---스크립트-기능"></a>
+#### 2. 명시적 옵션 - 스크립트 기능
+
+**매개변수와 실행 흐름:**
+
+- _world.ServerMenus.Snapshot().Length != 0을 읽습니다. 레거시 서버 메뉴는 일반 서버 검프 및 상황에 맞는 메뉴와 별개입니다.
+
+```csharp
+return await RunScenarioAsync();
+async Task<object?> RunScenarioAsync()
+{
+    if (Truth(UO.WaitingMenu()))
+    {
+        UO.Print(UO.GetLastMenuItems());
+    }
+
+    return null;
+}
+
+bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+```
+
+<a name="uo-waitingmenu-3-전체-도우미-기능---스크립트-클래스"></a>
+#### 3. 전체 도우미 기능 - 스크립트 클래스
+
+**매개변수와 실행 흐름:**
+
+- 현재 로컬 상태를 읽습니다. 패키지, 대상 또는 자동 업데이트가 없습니다. 개별 읽기에서는 다른 상태가 나타날 수 있습니다.
+
+```csharp
+return await new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenarioAsync();
+class ScriptScenario
+{
+    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
+    private readonly Func<int, Task> WaitAsync;
+    private readonly string[] Args;
+    private readonly CancellationToken Cancellation;
+    private readonly Action Checkpoint;
+    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
+    {
+        UO = api;
+        WaitAsync = wait;
+        Args = args;
+        Cancellation = cancellation;
+        Checkpoint = checkpoint;
+    }
+
+    async public Task<object?> RunScenarioAsync()
+    {
+        var before = UO.WaitingMenu();
+        UO.Wait(500);
+        var after = UO.WaitingMenu();
+        UO.Print(before);
+        UO.Print(after);
+        return null;
+    }
+}
 ```

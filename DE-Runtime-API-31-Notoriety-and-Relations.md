@@ -7,14 +7,14 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](DE-API-UO-GetNotoriety)
+### [UO.GetNotoriety](DE-UO-Topic-mobiles#uo-getnotoriety)
 
 [Charaktere und Kreaturen](DE-UO-Topic-mobiles)
 
 Gibt den mobilen Notarwert mit ObjID zurück (siehe.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](DE-API-UO-Notoriety)
+### [UO.Notoriety](DE-UO-Topic-mobiles#uo-notoriety)
 
 [Charaktere und Kreaturen](DE-UO-Topic-mobiles)
 

@@ -7,98 +7,98 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](DE-API-UO-Alive)
+### [UO.Alive](DE-UO-Topic-character#uo-alive)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](DE-API-UO-Dead)
+### [UO.Dead](DE-UO-Topic-character#uo-dead)
 
 [Charakter](DE-UO-Topic-character)
 
 Gibt true zurück, wenn der Charakter tot ist, andernfalls false.
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](DE-API-UO-GetAlive)
+### [UO.GetAlive](DE-UO-Topic-character#uo-getalive)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](DE-API-UO-GetDead)
+### [UO.GetDead](DE-UO-Topic-character#uo-getdead)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](DE-API-UO-GetHidden)
+### [UO.GetHidden](DE-UO-Topic-character#uo-gethidden)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](DE-API-UO-GetPoisoned)
+### [UO.GetPoisoned](DE-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](DE-API-UO-Hidden)
+### [UO.Hidden](DE-UO-Topic-character-Part-2#uo-hidden)
 
 [Charakter](DE-UO-Topic-character)
 
 Wenn das Mobiltelefon ausgeblendet ist, verwenden Sie IsHidden .
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](DE-API-UO-IsAlive)
+### [UO.IsAlive](DE-UO-Topic-character-Part-2#uo-isalive)
 
 [Charakter](DE-UO-Topic-character)
 
 Liest den registrierten Wert des aktuellen Zeichen-/Clientstatus oder der aktuellen Laufzeit. Der Typ wird in der Signatur angegeben; Verwenden Sie zum Schreiben die entsprechende Set-Methode, sofern diese registriert ist.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](DE-API-UO-IsDead)
+### [UO.IsDead](DE-UO-Topic-character-Part-2#uo-isdead)
 
 [Charakter](DE-UO-Topic-character)
 
 Handy ist tot, false otherwise.
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](DE-API-UO-IsHidden)
+### [UO.IsHidden](DE-UO-Topic-character-Part-3#uo-ishidden)
 
 [Charakter](DE-UO-Topic-character)
 
 mobile ist versteckt (unsichtbar), false otherwise.
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](DE-API-UO-IsPoisoned)
+### [UO.IsPoisoned](DE-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [Charakter](DE-UO-Topic-character)
 
 Handy ist vergiftet, false otherwise.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](DE-API-UO-Poison)
+### [UO.Poison](DE-UO-Topic-character-Part-3#uo-poison)
 
 [Charakter](DE-UO-Topic-character)
 
 Fügt der Giftflasche und dem Giftgegenstand eine Fertigkeitsvergiftung zu.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](DE-API-UO-Poisoned)
+### [UO.Poisoned](DE-UO-Topic-character-Part-3#uo-poisoned)
 
 [Charakter](DE-UO-Topic-character)
 
 Gibt true zurück, wenn der eigene Charakter derzeit vergiftet ist, andernfalls false .
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](DE-API-UO-TicksDead)
+### [UO.TicksDead](DE-UO-Topic-character-Part-4#uo-ticksdead)
 
 [Charakter](DE-UO-Topic-character)
 

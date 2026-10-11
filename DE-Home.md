@@ -17,10 +17,13 @@
 
 - [Bad Newbie](DE-Bad-Newbie-Features)
 - [Profile und Einstellungen](DE-Settings-and-Profiles)
-- [Age of Power](DE-Age-of-Power)
 - [Kataloge und Verzeichnisse](DE-Reference-Catalogs)
 - [Mehrsprachige Spielanleitungen](DE-Languages)
 
 ## Vollständiges Nachschlagewerk für Designs
 
 [Vollständige Referenz von C#](DE-CSharp-Complete-Reference)-Konstrukten – Schlüsselwörter, Operatoren und Anweisungen mit separaten vollständigen Beispielen.
+
+## Age of Power
+
+- [Handbuch zum Shard](DE-Age-of-Power)

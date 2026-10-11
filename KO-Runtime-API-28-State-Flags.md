@@ -7,98 +7,98 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](KO-API-UO-Alive)
+### [UO.Alive](KO-UO-Topic-character#uo-alive)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](KO-API-UO-Dead)
+### [UO.Dead](KO-UO-Topic-character#uo-dead)
 
 [캐릭터](KO-UO-Topic-character)
 
 캐릭터가 죽었으면 true를 반환하고, 그렇지 않으면 false를 반환합니다.
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](KO-API-UO-GetAlive)
+### [UO.GetAlive](KO-UO-Topic-character#uo-getalive)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](KO-API-UO-GetDead)
+### [UO.GetDead](KO-UO-Topic-character#uo-getdead)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](KO-API-UO-GetHidden)
+### [UO.GetHidden](KO-UO-Topic-character#uo-gethidden)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](KO-API-UO-GetPoisoned)
+### [UO.GetPoisoned](KO-UO-Topic-character-Part-2#uo-getpoisoned)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](KO-API-UO-Hidden)
+### [UO.Hidden](KO-UO-Topic-character-Part-2#uo-hidden)
 
 [캐릭터](KO-UO-Topic-character)
 
 모바일이 숨겨져 있으면 IsHidden를 사용하세요.
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](KO-API-UO-IsAlive)
+### [UO.IsAlive](KO-UO-Topic-character-Part-2#uo-isalive)
 
 [캐릭터](KO-UO-Topic-character)
 
 현재 캐릭터/클라이언트 상태 또는 런타임의 등록된 값을 읽습니다. 유형은 서명에 지정됩니다. 쓰려면 등록된 경우 적절한 Set 메서드를 사용하세요.
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](KO-API-UO-IsDead)
+### [UO.IsDead](KO-UO-Topic-character-Part-2#uo-isdead)
 
 [캐릭터](KO-UO-Topic-character)
 
 모바일이 종료되었습니다. 그렇지 않으면 false.
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](KO-API-UO-IsHidden)
+### [UO.IsHidden](KO-UO-Topic-character-Part-3#uo-ishidden)
 
 [캐릭터](KO-UO-Topic-character)
 
 모바일은 숨겨져 있습니다(보이지 않음). 그렇지 않으면 false.
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](KO-API-UO-IsPoisoned)
+### [UO.IsPoisoned](KO-UO-Topic-character-Part-3#uo-ispoisoned)
 
 [캐릭터](KO-UO-Topic-character)
 
 모바일이 중독되었습니다. 그렇지 않으면 false.
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](KO-API-UO-Poison)
+### [UO.Poison](KO-UO-Topic-character-Part-3#uo-poison)
 
 [캐릭터](KO-UO-Topic-character)
 
 독병과 물체에 스킬 중독을 적용합니다.
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](KO-API-UO-Poisoned)
+### [UO.Poisoned](KO-UO-Topic-character-Part-3#uo-poisoned)
 
 [캐릭터](KO-UO-Topic-character)
 
 자신의 캐릭터가 현재 중독되어 있으면 true 를 반환하고, 그렇지 않으면 false 을 반환합니다.
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](KO-API-UO-TicksDead)
+### [UO.TicksDead](KO-UO-Topic-character-Part-4#uo-ticksdead)
 
 [캐릭터](KO-UO-Topic-character)
 

@@ -7,14 +7,14 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](EN-API-UO-GetNotoriety)
+### [UO.GetNotoriety](EN-UO-Topic-mobiles#uo-getnotoriety)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
 Returns the mobile notary value with ObjID (see.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](EN-API-UO-Notoriety)
+### [UO.Notoriety](EN-UO-Topic-mobiles#uo-notoriety)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 

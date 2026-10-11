@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-updateobject"></a>
-### [UO.UpdateObject](JA-API-UO-UpdateObject)
+### [UO.UpdateObject](JA-UO-Topic-items#uo-updateobject)
 
 [アイテム](JA-UO-Topic-items)
 

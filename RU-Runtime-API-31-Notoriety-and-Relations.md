@@ -7,14 +7,14 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](RU-API-UO-GetNotoriety)
+### [UO.GetNotoriety](RU-UO-Topic-mobiles#uo-getnotoriety)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
 Возвращает значение нотариетета мобайла с ObjID (см.
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](RU-API-UO-Notoriety)
+### [UO.Notoriety](RU-UO-Topic-mobiles#uo-notoriety)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 

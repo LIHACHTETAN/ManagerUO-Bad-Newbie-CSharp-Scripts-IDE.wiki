@@ -7,21 +7,21 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](RU-API-UO-AddObject)
+### [UO.AddObject](RU-UO-Topic-items#uo-addobject)
 
 [Предметы](RU-UO-Topic-items)
 
 Список обьектов находится в закладке Objects.
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](RU-API-UO-EasyObject)
+### [UO.EasyObject](RU-UO-Topic-items#uo-easyobject)
 
 [Предметы](RU-UO-Topic-items)
 
 Выводит сериал обьекта в формате EasyUO.
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](RU-API-UO-UserObject)
+### [UO.UserObject](RU-UO-Topic-items-Part-2#uo-userobject)
 
 [Предметы](RU-UO-Topic-items)
 

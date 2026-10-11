@@ -7,42 +7,42 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](ES-API-UO-Drop)
+### [UO.Drop](ES-UO-Topic-items#uo-drop)
 
 [Objetos](ES-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](ES-API-UO-DropCheckCoord)
+### [UO.DropCheckCoord](ES-UO-Topic-items#uo-dropcheckcoord)
 
 [Objetos](ES-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](ES-API-UO-DropDelay)
+### [UO.DropDelay](ES-UO-Topic-items#uo-dropdelay)
 
 [Objetos](ES-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](ES-API-UO-DropHere)
+### [UO.DropHere](ES-UO-Topic-items#uo-drophere)
 
 [Objetos](ES-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](ES-API-UO-DropItem)
+### [UO.DropItem](ES-UO-Topic-items#uo-dropitem)
 
 [Objetos](ES-UO-Topic-items)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](ES-API-UO-Grab)
+### [UO.Grab](ES-UO-Topic-items#uo-grab)
 
 [Objetos](ES-UO-Topic-items)
 

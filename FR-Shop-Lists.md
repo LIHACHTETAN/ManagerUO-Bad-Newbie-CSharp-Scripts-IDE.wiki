@@ -4,14 +4,14 @@
 
 [Accueil](FR-Home) · [Catalogues](FR-Reference-Catalogs) · [API par tâche](FR-UO-API-by-Topic)
 
-[UO.Buy](FR-API-UO-Buy) · [UO.Sell](FR-API-UO-Sell) · [UO.AutoBuy](FR-API-UO-AutoBuy) · [UO.AutoBuyEx](FR-API-UO-AutoBuyEx) · [UO.AutoSell](FR-API-UO-AutoSell) · [UO.ClearShopList](FR-API-UO-ClearShopList) · [UO.GetShopList](FR-API-UO-GetShopList) · [UO.SendShopReply](FR-API-UO-SendShopReply)
+[UO.Buy](FR-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](FR-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](FR-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](FR-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](FR-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](FR-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](FR-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](FR-UO-Topic-shops-vendors#uo-sendshopreply)
 
 ## Qu’est-ce qu’une liste exactement ?
 
 - **Listes nommées Bad Newbie** - vos ensembles de règles d'achat/vente dans les paramètres de votre profil. Dans la section acheter ou vendre, créez une liste, définissez un nom, ajoutez des articles et activez les listes souhaitées. Le nom de l'ensemble est choisi par l'utilisateur ; Il n’existe pas de catalogue général de titres pour tout le monde.
 - **Règles Buy/AutoBuy et Sell/AutoSell** - modifications apportées à la liste principale (par défaut). L'argument name de Buy/AutoBuyEx est un filtre pour le nom du produit, PAS le nom de la liste. Ces arguments ne peuvent pas sélectionner un ensemble nommé arbitrairement. Les nouvelles règles sont activées et enregistrées dans le profil.
 - **GetShopList** - lignes de la fenêtre du vendeur NPC déjà ouverte, et non une liste de vos règles enregistrées. S'il n'y a pas de fenêtre, le tableau est vide. ShopBuyRestock/Rstk est la couche 26 du vendeur, PAS une règle d'achat ni une fonction d'ouverture de magasin.
-- **AllPrice/MassPriceMove** — fixation du prix des biens d'un vendeur personnel. Il s'agit d'un scénario différent ; voir [UO.AllPrice](FR-API-UO-AllPrice) et [UO.MassPriceMove](FR-API-UO-MassPriceMove).
+- **AllPrice/MassPriceMove** — fixation du prix des biens d'un vendeur personnel. Il s'agit d'un scénario différent ; voir [UO.AllPrice](FR-UO-Topic-shops-vendors#uo-allprice) et [UO.MassPriceMove](FR-UO-Topic-shops-vendors#uo-masspricemove).
 
 ## Procédure
 

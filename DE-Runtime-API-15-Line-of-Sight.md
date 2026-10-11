@@ -7,14 +7,14 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](DE-API-UO-CloseClientUIWindow)
+### [UO.CloseClientUIWindow](DE-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 [Client UI](DE-UO-Topic-client-ui)
 
 Closes a supported ClassicUO client window matching UIWindowType and ID. The bridge maps 0 to PaperDollGump, 1 to StatusGumpBase, 2 to ProfileGump, and 3 to ContainerGump; unsupported type values match null.
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](DE-API-UO-CloseHandle)
+### [UO.CloseHandle](DE-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](DE-UO-Topic-client-ui)
 

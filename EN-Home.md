@@ -17,10 +17,13 @@
 
 - [Bad Newbie](EN-Bad-Newbie-Features)
 - [Profiles and Settings](EN-Settings-and-Profiles)
-- [Age of Power](EN-Age-of-Power)
 - [Catalogs and directories](EN-Reference-Catalogs)
 - [Multilingual Game Guides](EN-Languages)
 
 ## Complete reference book of designs
 
 [Complete reference of C#](EN-CSharp-Complete-Reference) constructs - keywords, operators and directives with separate complete examples.
+
+## Age of Power
+
+- [Shard guide](EN-Age-of-Power)

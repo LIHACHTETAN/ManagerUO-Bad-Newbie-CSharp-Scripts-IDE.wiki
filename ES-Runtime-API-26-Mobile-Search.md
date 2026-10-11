@@ -7,14 +7,14 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](ES-API-UO-FindByNotoriety)
+### [UO.FindByNotoriety](ES-UO-Topic-search#uo-findbynotoriety)
 
 [Buscar](ES-UO-Topic-search)
 
 Busca un personaje cargado por distancia y máscara de notoriedad. Devuelve serial o 0. Acepta argumentos de 2 a 32: distancia y valores de notoriedad hasta 31. La máscara también se puede pasar como una cadena o una matriz; Se aplican filtros de búsqueda generales.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](ES-API-UO-FindMobile)
+### [UO.FindMobile](ES-UO-Topic-search#uo-findmobile)
 
 Encuentra el personaje/criatura cargado más cercano usando filtros de cadena conjunta. El propio jugador queda excluido.
 

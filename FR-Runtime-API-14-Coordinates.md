@@ -7,49 +7,49 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](FR-API-UO-GetX)
+### [UO.GetX](FR-UO-Topic-world-geometry#uo-getx)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Renvoie la coordonnée X d'un objet ou d'un mobile avec l'ObjID spécifié.
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](FR-API-UO-GetY)
+### [UO.GetY](FR-UO-Topic-world-geometry#uo-gety)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Renvoie la coordonnée Y d'un objet ou d'un mobile avec l'ObjID spécifié.
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](FR-API-UO-GetYellowBar)
+### [UO.GetYellowBar](FR-UO-Topic-character-Part-2#uo-getyellowbar)
 
 [Personnage](FR-UO-Topic-character)
 
 Renvoie 1 si le personnage chargé a un indicateur de barre de santé jaune défini (IsYellowHits), 0 sinon. Il s'agit d'un indicateur client et non d'une preuve indépendante de l'invulnérabilité du serveur.
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](FR-API-UO-GetZ)
+### [UO.GetZ](FR-UO-Topic-world-geometry#uo-getz)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
 Renvoie la coordonnée Z (hauteur) d'un objet ou d'un mobile avec l'ObjID spécifié.
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](FR-API-UO-LastTargetX)
+### [UO.LastTargetX](FR-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](FR-UO-Topic-targeting)
 
 Renvoie la coordonnée X du jeu de l'objet chargé LastTarget.
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](FR-API-UO-LastTargetY)
+### [UO.LastTargetY](FR-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](FR-UO-Topic-targeting)
 
 Renvoie la coordonnée Y du jeu de l'objet chargé LastTarget.
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](FR-API-UO-WaitTargetXYZ)
+### [UO.WaitTargetXYZ](FR-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](FR-UO-Topic-targeting)
 

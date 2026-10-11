@@ -39,7 +39,7 @@
 | [簡介與設定](ZH-TW-UO-Topic-profiles-configuration) |設定檔、儲存設定、全域值和熱鍵。全域運行時值和局部製程變數具有不同的生存期。 |
 | [腳本和運行時](ZH-TW-UO-Topic-scripts-runtime) |啟動、暫停、停止腳本和程序、實例資訊、事件和等待。 Terminate和StopScript在不同的執行等級上運行。 |
 | [錄音/回放](ZH-TW-UO-Topic-record-playback) |記錄並重複支援的操作。錄製和播放限制的構成是由命令的執行決定的。 |
-| [HTTP](ZH-TW-UO-Topic-http) | HTTP-查詢並讀取回應。狀態代碼、標頭和回應正文是單獨的資料。 [UO.Messenger](ZH-TW-API-UO-Messenger) ​​- Telegram、Discord 和 Viber 上的簡訊。 |
+| [HTTP](ZH-TW-UO-Topic-http) | HTTP-查詢並讀取回應。狀態代碼、標頭和回應正文是單獨的資料。 [UO.Messenger](ZH-TW-UO-Topic-http#uo-messenger) ​​- Telegram、Discord 和 Viber 上的簡訊。 |
 | [檔案/JSON/資料](ZH-TW-UO-Topic-files-json-data) |檔案、JSON、C#陣列與集合，以及相容的UO幫助程式。內建函數C#是在沒有UO的情況下編寫的。 |
 | [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility) |轉換數字、serial 與舊腳本格式。相容名稱可能有限製或明確禁止的操作 - 這在卡上註明。 |
 | [本地化](ZH-TW-UO-Topic-localization) |檢索本地化的 cliloc 文字和編碼資訊。更改語言時，指令名稱API不會翻譯。 |

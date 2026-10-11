@@ -7,112 +7,112 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](API-UO-CancelTrade)
+### [UO.CancelTrade](UO-Topic-trade#uo-canceltrade)
 
 [Торгівля](UO-Topic-trade)
 
 Скасує вікно обміну з індексом TradeNum зі списку активних обмінів.
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](API-UO-ClearShopList)
+### [UO.ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
 Очищає збережений вміст списку товарів вендора.
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](API-UO-ConfirmTrade)
+### [UO.ConfirmTrade](UO-Topic-trade#uo-confirmtrade)
 
 [Торгівля](UO-Topic-trade)
 
 Підтверджує обмін, встановлюючи прапорець підтвердження для обміну з індексом TradeNum у списку активних обмінів.
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](API-UO-GetShopList)
+### [UO.GetShopList](UO-Topic-shops-vendors#uo-getshoplist)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
 Повертає вміст останнього списку товарів вендора як масиву рядків.
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](API-UO-GetTradeContainer)
+### [UO.GetTradeContainer](UO-Topic-trade#uo-gettradecontainer)
 
 [Торгівля](UO-Topic-trade)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](API-UO-GetTradeOpponent)
+### [UO.GetTradeOpponent](UO-Topic-trade#uo-gettradeopponent)
 
 [Торгівля](UO-Topic-trade)
 
 Повертає серійний номер (ID) опонента у вказаному вікні безпечного обміну.
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](API-UO-GetTradeOpponentName)
+### [UO.GetTradeOpponentName](UO-Topic-trade#uo-gettradeopponentname)
 
 [Торгівля](UO-Topic-trade)
 
 Повертає ім'я опонента у вікні безпечного обміну.
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](API-UO-IsTrade)
+### [UO.IsTrade](UO-Topic-trade#uo-istrade)
 
 [Торгівля](UO-Topic-trade)
 
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](API-UO-SendShopReply)
+### [UO.SendShopReply](UO-Topic-shops-vendors#uo-sendshopreply)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
 Передає рядок відповіді останньому відкритому вікну магазину. Якщо вікна магазину немає, повідомляє про помилку. Рядок повинен відповідати контракту SendYokoShopReply поточного вікна; це не звичайна репліка NPC.
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](API-UO-Shop)
+### [UO.Shop](UO-Topic-shops-vendors#uo-shop)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
 Відкриває меню редактора списків купівлі та продажу.
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](API-UO-TradeCheck)
+### [UO.TradeCheck](UO-Topic-trade#uo-tradecheck)
 
 [Торгівля](UO-Topic-trade)
 
 Повертає стан "галочки" (прийняття) учасника вікна безпечної торгівлі.
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](API-UO-TradeContainer)
+### [UO.TradeContainer](UO-Topic-trade#uo-tradecontainer)
 
 [Торгівля](UO-Topic-trade)
 
 Reads or mutates the current ClassicUO item/equipment state through the registered runtime route and client action queue.
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](API-UO-TradeCount)
+### [UO.TradeCount](UO-Topic-trade#uo-tradecount)
 
 [Торгівля](UO-Topic-trade)
 
 Повертає кількість активних вікон безпечної торгівлі.
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](API-UO-TradeName)
+### [UO.TradeName](UO-Topic-trade#uo-tradename)
 
 [Торгівля](UO-Topic-trade)
 
 Повертає ім'я іншої сторони з активного вікна обміну за індексом вікна від 0. Це дані клієнтського вікна, а не пошук персонажа світу.
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](API-UO-TradeOpponent)
+### [UO.TradeOpponent](UO-Topic-trade#uo-tradeopponent)
 
 [Торгівля](UO-Topic-trade)
 
 Повертає serial з іншого боку активного вікна обміну як hex-рядок. Аргумент - індекс активного вікна від 0.
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](API-UO-VendorMenu)
+### [UO.VendorMenu](UO-Topic-shops-vendors#uo-vendormenu)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 

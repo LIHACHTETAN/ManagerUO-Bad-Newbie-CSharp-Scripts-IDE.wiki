@@ -7,49 +7,49 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](API-UO-GetAbilityID)
+### [UO.GetAbilityID](UO-Topic-combat#uo-getabilityid)
 
 [Бій](UO-Topic-combat)
 
 Дозволяє назву здатності зброї в її числовому ID через каталог здібностей клієнта. Для зворотного перетворення служить GetAbilityName.
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](API-UO-GetAbilityName)
+### [UO.GetAbilityName](UO-Topic-combat#uo-getabilityname)
 
 [Бій](UO-Topic-combat)
 
 Повертає ім'я здатності зброї по ID, починаючи з 1. Невідомий ID повертає порожній рядок.
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](API-UO-GetActiveAbility)
+### [UO.GetActiveAbility](UO-Topic-combat#uo-getactiveability)
 
 [Бій](UO-Topic-combat)
 
 Повертає ім'я активної бойової здатності персонажа у вигляді рядка.
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](API-UO-GetWeaponAbilities)
+### [UO.GetWeaponAbilities](UO-Topic-combat#uo-getweaponabilities)
 
 [Бій](UO-Topic-combat)
 
 Повертає масив позитивних ID здібностей зброї поточного персонажа. Прапор активної здатності видаляється з ID. Якщо персонажа/здібностей немає, масив порожній.
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](API-UO-UseAbility)
+### [UO.UseAbility](UO-Topic-combat#uo-useability)
 
 [Бій](UO-Topic-combat)
 
 Активує здатність зброї по її імені або числовому ID. CastAbility є аліасом UseAbility. Повертає 0 при невірному ID/відсутності персонажа; Прийняття запиту не гарантує успішного удару на сервері.
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](API-UO-UsePrimaryAbility)
+### [UO.UsePrimaryAbility](UO-Topic-combat#uo-useprimaryability)
 
 [Бій](UO-Topic-combat)
 
 Активує основну здатність зброї (primary ability) поточної екіпірованої зброї.
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](API-UO-UseSecondaryAbility)
+### [UO.UseSecondaryAbility](UO-Topic-combat#uo-usesecondaryability)
 
 [Бій](UO-Topic-combat)
 

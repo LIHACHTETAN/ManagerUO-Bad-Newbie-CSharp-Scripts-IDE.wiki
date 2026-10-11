@@ -7,14 +7,14 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](ZH-TW-API-UO-GetNotoriety)
+### [UO.GetNotoriety](ZH-TW-UO-Topic-mobiles#uo-getnotoriety)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
 傳回具有 ObjID 的行動公證值（請參閱。
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](ZH-TW-API-UO-Notoriety)
+### [UO.Notoriety](ZH-TW-UO-Topic-mobiles#uo-notoriety)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 

@@ -7,196 +7,196 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](ES-API-UO-Backpack)
+### [UO.Backpack](ES-UO-Topic-containers#uo-backpack)
 
 [Contenedores](ES-UO-Topic-containers)
 
 Devuelve ID de la mochila del personaje actual.
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](ES-API-UO-Connected)
+### [UO.Connected](ES-UO-Topic-client-connection#uo-connected)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
 Operates on the active C#/ClassicUO runtime, network or profile state through the registered implementation route.
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](ES-API-UO-Dir)
+### [UO.Dir](ES-UO-Topic-movement#uo-dir)
 
 [Movimiento](ES-UO-Topic-movement)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](ES-API-UO-Direction)
+### [UO.Direction](ES-UO-Topic-movement#uo-direction)
 
 [Movimiento](ES-UO-Topic-movement)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](ES-API-UO-FindItem)
+### [UO.FindItem](ES-UO-Topic-search#uo-finditem)
 
 [Buscar](ES-UO-Topic-search)
 
 Devuelve ID del último objeto encontrado a través de FindType, FindTypeEx o FindTypesArrayEx.
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](ES-API-UO-Followers)
+### [UO.Followers](ES-UO-Topic-mobiles#uo-followers)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](ES-API-UO-FollowersMax)
+### [UO.FollowersMax](ES-UO-Topic-mobiles#uo-followersmax)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](ES-API-UO-GetFollowers)
+### [UO.GetFollowers](ES-UO-Topic-mobiles#uo-getfollowers)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](ES-API-UO-GetFollowersMax)
+### [UO.GetFollowersMax](ES-UO-Topic-mobiles#uo-getfollowersmax)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](ES-API-UO-GetGold)
+### [UO.GetGold](ES-UO-Topic-character#uo-getgold)
 
 [Personaje](ES-UO-Topic-character)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](ES-API-UO-GetPetsCurrent)
+### [UO.GetPetsCurrent](ES-UO-Topic-mobiles#uo-getpetscurrent)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](ES-API-UO-GetPetsMax)
+### [UO.GetPetsMax](ES-UO-Topic-mobiles#uo-getpetsmax)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](ES-API-UO-GetWorldNum)
+### [UO.GetWorldNum](ES-UO-Topic-world-geometry#uo-getworldnum)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](ES-API-UO-Gold)
+### [UO.Gold](ES-UO-Topic-character-Part-2#uo-gold)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve la cantidad de oro actual del personaje (como se muestra en la ventana de estado).
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](ES-API-UO-IsMoving)
+### [UO.IsMoving](ES-UO-Topic-movement#uo-ismoving)
 
 [Movimiento](ES-UO-Topic-movement)
 
 Lee el estado de movimiento del personaje actual: 1 - en movimiento, 0 - sin moverse. La lectura por sí sola no provoca movimiento.
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](ES-API-UO-IsOnline)
+### [UO.IsOnline](ES-UO-Topic-client-connection#uo-isonline)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](ES-API-UO-LastStatus)
+### [UO.LastStatus](ES-UO-Topic-character-Part-3#uo-laststatus)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve el número de serie (ID) del último móvil u objeto del que se obtuvo el estado.
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](ES-API-UO-LastTarget)
+### [UO.LastTarget](ES-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](ES-UO-Topic-targeting)
 
 Devuelve el número de serie (ID) del último objeto o móvil al que se dirigió.
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](ES-API-UO-Moving)
+### [UO.Moving](ES-UO-Topic-movement#uo-moving)
 
 [Movimiento](ES-UO-Topic-movement)
 
 Lee el estado de movimiento del personaje actual: 1 - en movimiento, 0 - sin moverse. La lectura por sí sola no provoca movimiento.
 
 <a id="api-uo-name"></a>
-### [UO.Name](ES-API-UO-Name)
+### [UO.Name](ES-UO-Topic-items#uo-name)
 
 [Objetos](ES-UO-Topic-items)
 
 Para configurar los nombres de las listas de compra y venta de los equipos Buy, Sell, listas de prendas de vestir de los equipos Dress, Arm, tipos y objetos individuales, equipos AddObject, AddType, se utilizan los nombres que se le ocurren al usuario.
 
 <a id="api-uo-online"></a>
-### [UO.Online](ES-API-UO-Online)
+### [UO.Online](ES-UO-Topic-client-connection#uo-online)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](ES-API-UO-PetsCurrent)
+### [UO.PetsCurrent](ES-UO-Topic-mobiles#uo-petscurrent)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Devuelve el número actual de mascotas/seguidores del personaje.
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](ES-API-UO-PetsMax)
+### [UO.PetsMax](ES-UO-Topic-mobiles#uo-petsmax)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
 Devuelve el número máximo de mascotas/seguidores que puede tener un personaje.
 
 <a id="api-uo-self"></a>
-### [UO.Self](ES-API-UO-Self)
+### [UO.Self](ES-UO-Topic-character-Part-3#uo-self)
 
 [Personaje](ES-UO-Topic-character)
 
 Devuelve el serial (ID) del personaje actual (jugador).
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](ES-API-UO-WorldNum)
+### [UO.WorldNum](ES-UO-Topic-world-geometry#uo-worldnum)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Devuelve el número del mundo actual (faceta) en el que se encuentra el personaje.
 
 <a id="api-uo-x"></a>
-### [UO.X](ES-API-UO-X)
+### [UO.X](ES-UO-Topic-world-geometry-Part-2#uo-x)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-y"></a>
-### [UO.Y](ES-API-UO-Y)
+### [UO.Y](ES-UO-Topic-world-geometry-Part-2#uo-y)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 
 Lee el valor registrado del carácter/estado del cliente actual o del tiempo de ejecución. El tipo se especifica en la firma; para escribir, utilice el método Set apropiado si está registrado.
 
 <a id="api-uo-z"></a>
-### [UO.Z](ES-API-UO-Z)
+### [UO.Z](ES-UO-Topic-world-geometry-Part-2#uo-z)
 
 [Mundo y geometría](ES-UO-Topic-world-geometry)
 

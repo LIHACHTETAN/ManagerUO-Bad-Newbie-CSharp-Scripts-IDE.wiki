@@ -7,14 +7,14 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](DE-API-UO-FindByNotoriety)
+### [UO.FindByNotoriety](DE-UO-Topic-search#uo-findbynotoriety)
 
 [Suchen](DE-UO-Topic-search)
 
 Sucht nach einem geladenen Charakter anhand der Entfernung und Bekanntheitsmaske. Returns serial or 0. Akzeptiert 2 bis 32 Argumente: Distanz und bis zu 31 Bekanntheitswerte. Die Maske kann auch als String oder Array übergeben werden; General search filters are applied.
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](DE-API-UO-FindMobile)
+### [UO.FindMobile](DE-UO-Topic-search#uo-findmobile)
 
 Findet mithilfe gemeinsamer Zeichenfolgenfilter den nächstgelegenen geladenen Charakter bzw. die geladene Kreatur. Der Spieler selbst ist ausgeschlossen.
 
