@@ -1,3 +1,3 @@
 # Getting Started
 
-Актуальное руководство 60.0.1: [CSharp Quick Start](CSharp-Quick-Start).
+Актуальное руководство: [CSharp Quick Start](CSharp-Quick-Start).

@@ -1,4 +1,4 @@
-# ClassicUO C# Scripts IDE — 60.0.1
+# ClassicUO C# Scripts IDE
 
 Scripts use `.csx` files, Roslyn compilation and the ordinary .NET 10 runtime. The editor remains Monaco inside Eclipse Theia. The profile manager retains separate game sessions.
 
