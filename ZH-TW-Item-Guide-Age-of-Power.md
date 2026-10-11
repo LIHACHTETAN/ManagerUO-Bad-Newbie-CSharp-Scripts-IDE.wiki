@@ -1812,7 +1812,7 @@
 
 - **圖片：** [<img src="images/aop/crafting/carpentry/draconian-staff.jpg" alt="Draconian Staff" width="160">](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
 - **獲得：**工藝品
-- **配方/來源：** [15龍血樹](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [3聖板](ZH-TW-Age-of-Power-Resources#metals-and-ingots)+ [1血族](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](Age-of-Power-Crafting-Carpentry血族]
+- **配方/來源：** [15龍血樹](ZH-TW-Age-of-Power-Resources#wood-and-boards) + [3聖板](ZH-TW-Age-of-Power-Resources#metals-and-ingots)+ [1血族](ZH-TW-Age-of-Power-Resources#unique-reagents); [工藝](ZH-TW-Age-of-Power-Crafting-Carpentry)
 - **技能：**木工97%，魔法89%
 - **工具：** [Carpentry tool (standard tool; exact variant not specified)](ZH-TW-Age-of-Power-Crafting-Tinkering)
 - **物品庫：** [物品庫](ZH-TW-Age-of-Power-Crafting-Carpentry-Gallery)
